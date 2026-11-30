@@ -1,6 +1,30 @@
 {
   "alerts": [
     {
+      "time": "2026-11-29T23:14:47-03:00",
+      "published": "2026-11-29T23:01:02-03:00",
+      "title": "Inmet emite alerta de perigo para chuvas intensas no Rio de Janeiro",
+      "fact": "O Instituto Nacional de Meteorologia (Inmet) emitiu aviso de perigo para chuvas intensas no Rio de Janeiro, São Paulo e Minas Gerais. A previsão indica volumes entre 50 e 100 milímetros por dia, com risco de alagamentos, deslizamentos de encostas e transbordamentos de rios. A população deve ficar atenta e tomar precauções diante do cenário de chuvas fortes.",
+      "sources": [
+        {
+          "name": "Jovem Pan",
+          "url": "https://jovempan.com.br/brasil/inmet-emite-aviso-de-perigo-para-chuvas-intensas-em-sp-mg-e-rj/"
+        },
+        {
+          "name": "Meia Hora",
+          "url": "https://www.meiahora.com.br/geral/2026/11/7326957-inmet-emite-alerta-de-perigo-para-chuvas-intensas-em-sao-paulo-minas-gerais-e-rio-de-janeiro.html"
+        }
+      ],
+      "suggestion": "slide para redes sociais, publicação imediata",
+      "hook": "Alerta de chuvas intensas no Rio de Janeiro: prepare-se para o risco de alagamentos e deslizamentos",
+      "script": "O Inmet emitiu um alerta de perigo para chuvas intensas no Rio de Janeiro, com previsão de até 100 milímetros por dia. O risco de alagamentos e deslizamentos de encostas exige atenção redobrada da população. Você já está preparado para enfrentar essa situação? Compartilhe essa informação e fique seguro.",
+      "timeline": {
+        "rende": "alto",
+        "angle": "alerta de segurança pública e prevenção de desastres naturais"
+      },
+      "image_prompt": "Crie uma ilustração editorial vertical 4:5 (1080x1350), estilo charge política em HQ / graphic novel, traço de nanquim marcado, hachuras e sombreamento chapado, paleta quente e dessaturada. Apresente um personagem público do governo estadual do Rio de Janeiro em pose de alerta, expressão séria, apontando para um mapa do estado com áreas destacadas em vermelho indicando risco de chuva intensa. Fundo com textura escura e elementos simbólicos do Rio, como o Cristo Redentor ao fundo. Texto no alto em letras brancas: \"Alerta de Chuvas Intensas no RJ\". Em quadro amarelo, número \"50 a 100 mm/dia\". No rodapé, centralizado, em letras pequenas e discretas: \"Siga\" + ícone do Instagram + \"@rogerrio\" + ícone do X + \"@rogerrioX\". Se não puder retratar essas pessoas, use silhuetas reconhecíveis pelo contexto e mantenha o resto da composição."
+    },
+    {
       "time": "2026-11-05T22:10:38-03:00",
       "published": "2026-11-05T20:53:00-03:00",
       "title": "Lula chama Flávio Bolsonaro de \"pé-frio\" em live com Janones e diz que ele terá de voltar ao Brasil",
