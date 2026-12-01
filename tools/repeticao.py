@@ -2,7 +2,9 @@
 e com os outros itens do mesmo dia. Uso:
   python3 tools/repeticao.py pautas/AAAA-MM-DD.json
   python3 tools/repeticao.py programa/AAAA-MM-DD.json
-Sai com erro (1) se achar repetição sem o campo "desdobramento" preenchido."""
+Sai com erro (1) se achar repetição sem o campo "desdobramento" preenchido.
+No programa, tools/gerar_programa.py pode pedir os títulos a cortar (só itens novos)
+em vez de abortar a pauta inteira."""
 import json, os, re, sys, glob, unicodedata
 from datetime import date, timedelta
 
@@ -34,8 +36,8 @@ def itens(path):
             out.append((f"item {k+1}", x.get("titulo", ""), txt, x.get("desdobramento") or x.get("avulsa")))
     return out
 
-def main():
-    path = sys.argv[1]; pasta = os.path.dirname(path); dia = os.path.basename(path)[:10]
+def _coletar(path):
+    pasta = os.path.dirname(path); dia = os.path.basename(path)[:10]
     d0 = date.fromisoformat(dia); limiar = 0.42 if pasta.endswith("programa") else 0.38
     atuais = [(r, t, norm(txt), dd) for r, t, txt, dd in itens(path)]
     anteriores = []
@@ -63,24 +65,57 @@ def main():
     for i, (r, t, w, dd) in enumerate(atuais):
         for r2, t2, w2 in anteriores:
             s = sim(w, w2)
-            if s >= limiar: achados.append((s, dd and not r2.startswith("excluído"), f'{r} "{t}" repete {r2} "{t2}" ({s:.0%})'))
+            if s >= limiar:
+                ok = bool(dd and not r2.startswith("excluído"))
+                achados.append((s, ok, f'{r} "{t}" repete {r2} "{t2}" ({s:.0%})', None if ok else t))
         for r2, t2, w2 in excluidos:  # compara título com título (o excluído só tem título)
             wt = norm(t); s = sim(wt, w2)
-            if s >= 0.5 and len(wt & w2) >= 3: achados.append((s, False, f'{r} "{t}" repete tema {r2} "{t2}" ({s:.0%})'))
+            if s >= 0.5 and len(wt & w2) >= 3:
+                achados.append((s, False, f'{r} "{t}" repete tema {r2} "{t2}" ({s:.0%})', t))
         for r2, t2, w2, dd2 in atuais[i+1:]:
             if r.split(" ")[0] == r2.split(" ")[0] and pasta.endswith("pautas"): continue  # opções A e B do mesmo horário já são temas diferentes por regra
             s = sim(w, w2)
             if s >= (0.24 if pasta.endswith("programa") else limiar):
                 # Dois avulsos (ou desdobramentos) no mesmo dia ficam; o usuário os manteve.
-                # Um item novo que copia outro ainda recusa a geração.
                 ok = bool(dd and dd2)
                 msg = f'{r} "{t}" repete {r2} "{t2}" no mesmo dia ({s:.0%})'
                 if not ok:
                     msg += ": funda os dois num item só"
-                achados.append((s, ok, msg))
+                # Corta só o item novo (sem avulsa/desdobramento); nunca o avulso.
+                drop = None
+                if not ok:
+                    if dd and not dd2:
+                        drop = t2
+                    elif dd2 and not dd:
+                        drop = t
+                    else:
+                        drop = t2  # dois novos: fica o que veio primeiro
+                achados.append((s, ok, msg, drop))
+    return pasta, achados
+
+def titulos_para_cortar(path):
+    """Títulos de itens NOVOS do programa que devem sair para a pauta passar no verificador."""
+    pasta, achados = _coletar(path)
+    if not pasta.endswith("programa"):
+        return []
+    vistos, out = set(), []
+    for s, ok, msg, drop in achados:
+        if ok or not drop:
+            continue
+        k = drop.strip().lower()
+        if k and k not in vistos:
+            vistos.add(k)
+            out.append(drop)
+    return out
+
+def main():
+    path = sys.argv[1]
+    pasta, achados = _coletar(path)
     ruins = [a for a in achados if not a[1]]
-    for s, dd, msg in sorted(achados, key=lambda a: a[0], reverse=True): print(("OK (desdobramento) " if dd else "REPETIDO: ") + msg)
+    for s, dd, msg, _drop in sorted(achados, key=lambda a: a[0], reverse=True):
+        print(("OK (desdobramento) " if dd else "REPETIDO: ") + msg)
     if not achados: print("sem repetição")
     sys.exit(1 if ruins else 0)
 
-main()
+if __name__ == "__main__":
+    main()
