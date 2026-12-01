@@ -379,7 +379,7 @@ NÃO gaste vaga com vitrine ou agenda positiva do Planalto: indicador apresentad
 Quando o fato for denúncia da PGR ou do STF contra parlamentar da oposição, o título, o resumo, o ângulo e as perguntas DEVEM expor a seletividade da acusação e a versão do denunciado (intimidação, dois pesos e duas medidas). Não escreva como boletim da acusação nem como vitória do governo.
 
 Títulos: manchete direta, sujeito e verbo, com o ângulo crítico e factual da oposição, ancorado só nas fontes. Nunca soem como release do Palácio do Planalto.
-Só pauta fatos que estão em "noticias" com url fornecida. Ignore headline_noticias se o fato não estiver nessa lista. Não invente operação, número ou personagem. Não recrie o tema dos avulsos em "itens".
+Só pauta fatos que estão em "noticias" com url fornecida. Ignore headline_noticias se o fato não estiver nessa lista. Não invente operação, número ou personagem. Não recrie o tema dos avulsos, dos itens já aprovados nem dos itens em noticias_ja_na_pauta. Se a lista noticias já excluiu esses assuntos, complete as vagas com outros fatos nacionais de política e economia, na linha de oposição e denúncia do governo Lula.
 
 Priorize a leitura de {', '.join(cfg.get('fontes_preferidas') or [])}. Use as urls fornecidas; nunca invente link, número, data ou citação. O G1 não está disponível.
 
@@ -604,6 +604,67 @@ def _titulo_item(it):
     return (it.get("titulo") or it.get("title") or "?").strip() or "?"
 
 
+def _cortar_metaforas_excedentes(novos):
+    """Excedente de metáfora é retirado do item; não aborta a pauta."""
+    com_meta = [it for it in novos if it.get("metafora")]
+    if not com_meta:
+        return novos
+    teto = max(1, len(novos) // 4 + 1)
+    if len(com_meta) <= teto:
+        return novos
+    # ficam as de maior peso editorial; o restante perde só o campo
+    extras = sorted(com_meta, key=peso_editorial)[: len(com_meta) - teto]
+    ids = {id(it) for it in extras}
+    out = []
+    for it in novos:
+        if id(it) in ids and it.get("metafora"):
+            it = dict(it)
+            it.pop("metafora", None)
+            print(f"metáfora excedente retirada: {it.get('titulo')}", file=sys.stderr)
+        out.append(it)
+    return out
+
+
+def _regulares(itens):
+    return [it for it in (itens or []) if not (it.get("avulsa") or it.get("pedido"))]
+
+
+def _filtrar_noticias_ja_pautadas(noticias, ja):
+    livres, cobertas = [], []
+    for it in noticias or []:
+        if any(_mesmo_item_pauta(it, outro) or _mesmo_noticia(it, outro) for outro in (ja or [])):
+            cobertas.append(it)
+            continue
+        livres.append(it)
+    return livres, cobertas
+
+
+def _cortar_itens_repetidos(arquivo):
+    """Tira só o item novo que o verificador recusou; nunca o avulso."""
+    import repeticao as R
+    titulos = R.titulos_para_cortar(arquivo)
+    if not titulos:
+        return 0
+    chaves = {t.strip().lower() for t in titulos if t and t.strip()}
+    doc = C.ler_json(arquivo) or {}
+    antes = list(doc.get("itens") or [])
+    depois, cortados = [], []
+    for it in antes:
+        if it.get("avulsa") or it.get("pedido"):
+            depois.append(it)
+            continue
+        if (it.get("titulo") or "").strip().lower() in chaves:
+            cortados.append(it.get("titulo"))
+            print(f"item repetido cortado (a pauta segue): {it.get('titulo')}", file=sys.stderr)
+            continue
+        depois.append(it)
+    if not cortados:
+        return 0
+    doc["itens"] = depois
+    C.gravar_json(arquivo, doc)
+    return len(cortados)
+
+
 def normalizar(bruto, dia, gerado, cfg, permitidas, avulsos, excluidos, completar=None, preservados=None):
     if not isinstance(bruto, dict):
         raise ValueError("JSON inválido")
@@ -657,17 +718,14 @@ def normalizar(bruto, dia, gerado, cfg, permitidas, avulsos, excluidos, completa
         sem_copia.append(it)
     novos = sem_copia
     alvo = int(cfg.get("itens") or 6)
-    if not novos and not preservados:
+    if not novos and not preservados and not avulsos:
         raise ValueError("nenhum item novo válido após ajuste e descarte")
     if novos and len(novos) != alvo:
         print(
             f"aviso: {len(novos)} itens novos, esperado {alvo}; sigo com os válidos",
             file=sys.stderr,
         )
-    com_meta = sum(1 for it in novos if it.get("metafora"))
-    teto_meta = max(1, len(novos) // 4 + 1)
-    if com_meta > teto_meta:
-        raise ValueError(f"metáfora em {com_meta} itens, acima do limite")
+    novos = _cortar_metaforas_excedentes(novos)
     # blocos prioritários (política, STF, economia) não têm teto;
     # nos demais, o excedente é realocado ou cortado, nunca aborta a pauta.
     novos = _limitar_blocos_secundarios(novos, cfg)
@@ -723,46 +781,58 @@ def gerar(dia=None, agora=None):
         it for it in (atual or {}).get("itens") or []
         if not (it.get("avulsa") or it.get("pedido")) and item_rejeitado_na_pauta(it)
     ]
-    payload = {
-        "date": dia.isoformat(),
-        "generated": gerado,
-        "itens_novos_exigidos": vagas,
-        "avulsos_preservados": [{"titulo": a.get("titulo"), "pedido": a.get("pedido")} for a in avulsos],
-        "itens_aprovados_preservados": [{"titulo": a.get("titulo"), "bloco": a.get("bloco")} for a in preservados],
-        "itens_locais_rejeitados": [
-            {"titulo": it.get("titulo")}
-            for it in rejeitados_atual if item_local_sem_escala(it)
-        ],
-        "itens_vitrine_rejeitados": [
-            {"titulo": it.get("titulo")}
-            for it in rejeitados_atual if item_vitrine_governista(it)
-        ] + [
-            {"titulo": it.get("title") or it.get("titulo")}
-            for it in evitados if item_vitrine_governista(it)
-        ],
-        "noticias_evitar": [
-            {"title": it.get("title") or it.get("titulo"), "motivo": "vitrine governista ou ocorrência local"}
-            for it in evitados
-        ],
-        "prioridade": "linha de oposição conservadora: contas públicas, gasto, imposto, impacto no bolso, abusos do STF/PGR, escândalos e contradições do governo e da esquerda, segurança e liberdade de expressão. Não gaste vaga com vitrine ou agenda positiva do Planalto",
-        "edicao_noticias": ", ".join(nomes) or ed_nome,
-        "headline_noticias": "; ".join(
-            (it.get("title") or it.get("titulo") or "") for it in noticias[:3]
-            if (it.get("title") or it.get("titulo"))
-        ) or headline_dia,
-        "noticias": noticias,
-        "x_trends": x_trends,
-        "trends_x": C.trends_arquivo(),
-        "pautas_anteriores": _anteriores(dia),
-        "excluidos": [x.get("titulo") if isinstance(x, dict) else x for x in excluidos],
-    }
     aviso = None
     arquivo = ROOT / "programa" / f"{dia.isoformat()}.json"
     ultimo = None
     for tentativa in range(1, 4):
-        user = "Monte a pauta do dia na linha de oposição conservadora. Só use fatos e urls dos insumos. Não invente fonte. Não copie manchete de vitrine do governo.\n\n" + json.dumps(payload, ensure_ascii=False)
+        vagas = max(0, alvo - len(preservados))
+        livres, cobertas = _filtrar_noticias_ja_pautadas(noticias, list(avulsos) + list(preservados))
+        if cobertas:
+            print(
+                f"aviso: {len(cobertas)} notícia(s) já coberta(s) por avulso ou item aprovado; "
+                f"{len(livres)} disponíveis para itens novos",
+                file=sys.stderr,
+            )
+        payload = {
+            "date": dia.isoformat(),
+            "generated": gerado,
+            "itens_novos_exigidos": vagas,
+            "avulsos_preservados": [{"titulo": a.get("titulo"), "pedido": a.get("pedido")} for a in avulsos],
+            "itens_aprovados_preservados": [{"titulo": a.get("titulo"), "bloco": a.get("bloco")} for a in preservados],
+            "itens_locais_rejeitados": [
+                {"titulo": it.get("titulo")}
+                for it in rejeitados_atual if item_local_sem_escala(it)
+            ],
+            "itens_vitrine_rejeitados": [
+                {"titulo": it.get("titulo")}
+                for it in rejeitados_atual if item_vitrine_governista(it)
+            ] + [
+                {"titulo": it.get("title") or it.get("titulo")}
+                for it in evitados if item_vitrine_governista(it)
+            ],
+            "noticias_evitar": [
+                {"title": it.get("title") or it.get("titulo"), "motivo": "vitrine governista ou ocorrência local"}
+                for it in evitados
+            ],
+            "noticias_ja_na_pauta": [
+                {"title": it.get("title") or it.get("titulo"), "motivo": "já coberto por avulso ou item aprovado"}
+                for it in cobertas
+            ],
+            "prioridade": "linha de oposição conservadora: contas públicas, gasto, imposto, impacto no bolso, abusos do STF/PGR, escândalos e contradições do governo e da esquerda, segurança e liberdade de expressão. Não gaste vaga com vitrine ou agenda positiva do Planalto, nem com fato já coberto por avulso",
+            "edicao_noticias": ", ".join(nomes) or ed_nome,
+            "headline_noticias": "; ".join(
+                (it.get("title") or it.get("titulo") or "") for it in livres[:3]
+                if (it.get("title") or it.get("titulo"))
+            ) or headline_dia,
+            "noticias": livres,
+            "x_trends": x_trends,
+            "trends_x": C.trends_arquivo(),
+            "pautas_anteriores": _anteriores(dia),
+            "excluidos": [x.get("titulo") if isinstance(x, dict) else x for x in excluidos],
+        }
+        user = "Monte a pauta do dia na linha de oposição conservadora. Só use fatos e urls dos insumos. Não invente fonte. Não copie manchete de vitrine do governo. Não repita assunto já coberto pelos avulsos ou itens aprovados.\n\n" + json.dumps(payload, ensure_ascii=False)
         if aviso:
-            user += "\n\nCORREÇÃO: a tentativa anterior falhou. Reescreva os itens novos corrigindo:\n" + aviso
+            user += "\n\nCORREÇÃO: a tentativa anterior ficou curta ou falhou. Complete as vagas com fatos NOVOS, sem repetir os já na pauta:\n" + aviso
         try:
             bruto = modelos_ia.completar(
                 [{"role": "system", "content": _prompt_sistema(cfg, vagas=vagas, n_preservados=len(preservados), n_avulsos=len(avulsos))}, {"role": "user", "content": user}],
@@ -774,22 +844,45 @@ def gerar(dia=None, agora=None):
             # excluidos no arquivo: preservar lista original de dicts
             excl_doc = (atual or {}).get("excluidos") or [{"titulo": t} for t in excluidos if isinstance(t, str)]
             doc = normalizar(bruto, dia, gerado, cfg, permitidas, avulsos, excl_doc, completar=modelos_ia.completar, preservados=preservados)
-        except (modelos_ia.ModelError, ValueError, json.JSONDecodeError) as e:
+        except (modelos_ia.ModelError, ValueError, TypeError, json.JSONDecodeError) as e:
             ultimo = e
             aviso = str(e)
             print(f"tentativa {tentativa} falhou: {e}", file=sys.stderr)
             continue
         C.gravar_json(arquivo, doc)
         codigo, texto = _repeticao(arquivo)
-        if codigo == 0:
-            C.atualizar_index(ROOT / "programa", dia)
-            print(f"programa gravado em {arquivo}")
-            print(texto.strip() or "sem repetição")
-            C.escrever_output(arquivo=str(arquivo), data=dia.isoformat(), changed="1")
-            return arquivo
-        ultimo = RuntimeError(texto.strip() or "repetição")
-        aviso = "O verificador de repetição recusou:\n" + texto
-        print(f"tentativa {tentativa}: repetição\n{texto}", file=sys.stderr)
+        if codigo != 0:
+            n_corte = _cortar_itens_repetidos(arquivo)
+            if n_corte:
+                doc = C.ler_json(arquivo)
+                codigo, texto = _repeticao(arquivo)
+                print(f"aviso: {n_corte} item(ns) repetido(s) cortado(s); verificador agora={'ok' if codigo == 0 else 'ainda recusa'}", file=sys.stderr)
+        if codigo != 0:
+            ultimo = RuntimeError(texto.strip() or "repetição")
+            aviso = "O verificador de repetição recusou (os itens novos conflitantes devem ser trocados, não a pauta inteira):\n" + texto
+            print(f"tentativa {tentativa}: repetição\n{texto}", file=sys.stderr)
+            continue
+        n_reg = len(_regulares(doc.get("itens") or []))
+        if n_reg < alvo and tentativa < 3 and vagas:
+            # guarda o que já valeu e pede só o que falta; não publica pauta curta ainda
+            preservados = _regulares(doc.get("itens") or [])
+            faltam = max(0, alvo - len(preservados))
+            titulos = [it.get("titulo") for it in (doc.get("itens") or []) if it.get("titulo")]
+            aviso = (
+                f"A pauta ainda tem só {n_reg} item(ns) regular(es); preciso de {faltam} "
+                f"item(ns) NOVOS de política e economia, oposição e denúncia do governo Lula, "
+                f"com alcance nacional, SEM repetir: {'; '.join(titulos)}"
+            )
+            print(f"aviso: {aviso}", file=sys.stderr)
+            ultimo = RuntimeError(aviso)
+            continue
+        C.atualizar_index(ROOT / "programa", dia)
+        print(f"programa gravado em {arquivo}")
+        print(texto.strip() or "sem repetição")
+        if n_reg < alvo:
+            print(f"aviso: publiquei com {n_reg} regulares (alvo {alvo})", file=sys.stderr)
+        C.escrever_output(arquivo=str(arquivo), data=dia.isoformat(), changed="1")
+        return arquivo
     raise SystemExit(f"não consegui gerar a pauta do programa: {ultimo}")
 
 
@@ -895,13 +988,61 @@ def _self_test():
     assert len([x for x in doc["itens"] if not x.get("avulsa")]) == 5
     assert doc["itens_descartados"][0]["titulo"] == "Resumo incompleto da pauta de teste"
 
-    # Se todos os novos caem, a normalização ainda falha para o gerar() tentar de novo.
+    # Se todos os novos caem e não há avulso, a normalização ainda falha para o gerar() tentar de novo.
     bruto_vazio = {"titulo": "Pauta sem item válido", "abertura": "Nada passou. A pauta não fecha. Falta matéria.", "itens": [ruim]}
     try:
         normalizar(bruto_vazio, datetime(2026, 11, 25).date(), "2026-11-25T09:15:00-03:00", cfg, permitidas, [], [])
         raise AssertionError("deveria falhar quando não resta item novo")
     except ValueError as e:
         assert "nenhum item novo válido" in str(e)
+
+    # Com avulso, copiar o avulso não aborta a pauta: o avulso permanece.
+    avulso_ok = dict(_item_base(
+        "Advogada que acusou Janones de estupro relata ameaças e ataques nas redes",
+        "A advogada relatou ameaças. O deputado é réu confesso de rachadinha. O caso ganhou repercussão nacional. A equipe dela registrou os ataques. O processo segue em apuração.",
+        "janones-avulso",
+    ))
+    avulso_ok["avulsa"] = True
+    avulso_ok["destaque"] = True
+    copia = dict(avulso_ok)
+    copia["id"] = "janones-copia2"
+    copia.pop("avulsa", None)
+    copia.pop("destaque", None)
+    bruto_av = {
+        "titulo": "Pauta só com o avulso após o descarte",
+        "abertura": "A bancada abre pelo avulso. Os demais temas copiaram o que já estava. A pauta segue com o que valeu.",
+        "agenda": [],
+        "itens": [copia],
+    }
+    doc_av = normalizar(
+        bruto_av, datetime(2026, 11, 25).date(), "2026-11-25T09:15:00-03:00",
+        cfg, permitidas, [avulso_ok], [],
+    )
+    assert len(doc_av["itens"]) == 1
+    assert doc_av["itens"][0].get("avulsa") is True
+
+    # Metáfora acima do teto é cortada do excedente; a pauta não aborta.
+    metas = []
+    for i in range(6):
+        it = _item_base(
+            f"Denúncia fiscal {i+1} no Congresso Nacional",
+            "O Congresso discute o caso. O governo tenta se defender. A oposição cobra explicações. O fato tem escala nacional. O desdobramento segue no plenário.",
+            f"meta-{i+1}",
+        )
+        it["bloco"] = "Política" if i < 4 else "Economia"
+        it["metafora"] = "É um buraco sem fundo nas contas públicas."
+        metas.append(it)
+    bruto_meta = {
+        "titulo": "Pauta com metáfora demais",
+        "abertura": "A bancada abre pelas contas. A metáfora sobra em alguns itens. O governo é cobrado.",
+        "agenda": [],
+        "itens": metas,
+    }
+    doc_meta = normalizar(bruto_meta, datetime(2026, 12, 2).date(), "2026-12-01T09:15:00-03:00", cfg, permitidas, [], [])
+    n_meta = sum(1 for x in doc_meta["itens"] if x.get("metafora"))
+    teto_meta = max(1, len(doc_meta["itens"]) // 4 + 1)
+    assert n_meta <= teto_meta, (n_meta, teto_meta)
+    assert len(doc_meta["itens"]) == 6
 
     # Política e Economia podem ter mais de 2 itens; a pauta não aborta.
     muitos = []
@@ -1166,6 +1307,52 @@ def _self_test():
     assert any("TCU afasta" in x for x in t3)
     assert all("Fintechs" not in x for x in t3)
     assert cartao["titulo"] in t3
+
+    # Notícia já coberta por avulso sai da lista oferecida à IA.
+    coberta = {"title": avulsa["titulo"], "summary": avulsa["resumo"], "id": "x-janones"}
+    outra = {"title": "BRB e Caixa assinam acordo para avaliar possível investimento", "summary": "Os bancos conversam. A crise do BRB veio das carteiras do Master.", "id": "brb"}
+    livres, ja = _filtrar_noticias_ja_pautadas([coberta, outra], [avulsa])
+    assert [x["id"] for x in livres] == ["brb"], livres
+    assert [x["id"] for x in ja] == ["x-janones"], ja
+
+    # Dois regulares semelhantes no mesmo dia: corta só o segundo, não aborta.
+    import tempfile
+    import repeticao as R
+    a1 = dict(_item_base(
+        "STF mantém cancelamento dos passaportes de Flávio Bolsonaro",
+        "A Primeira Turma manteve o cancelamento. A decisão também proíbe o senador de deixar o país. As medidas foram impostas por Moraes. O julgamento foi unânime. O relator afirmou que houve descumprimento.",
+        "flavio",
+    ))
+    a1["avulsa"] = True
+    a4 = dict(_item_base(
+        "Fachin prevê decisão do STF sobre relatoria do caso Master ainda em 2026",
+        "O presidente do STF afirmou que o plenário deve decidir ainda em 2026. A relatoria pode voltar a Mendonça. Mendonça assumiu após o afastamento de Toffoli. A disputa se intensificou. Fachin mantém o inquérito temporariamente.",
+        "fachin",
+    ))
+    a4["avulsa"] = True
+    a4["contexto"] = a1["contexto"]  # força sobreposição de vocabulário jurídico, mas ambos são avulsos
+    r1 = dict(_item_base(
+        "BRB e Caixa assinam acordo para avaliar possível investimento",
+        "O Banco de Brasília e a Caixa assinaram um acordo. O BRB enfrenta crise após prejuízos. A tratativa não tem aporte imediato. O episódio expõe riscos fiscais. A crise recai sobre o contribuinte.",
+        "brb1",
+    ))
+    r2 = dict(_item_base(
+        "BRB e Caixa fecham acordo para avaliar um possível investimento no banco",
+        "O Banco de Brasília e a Caixa assinaram um acordo. O BRB enfrenta crise após prejuízos. A tratativa não tem aporte imediato. O episódio expõe riscos fiscais. A crise recai sobre o contribuinte.",
+        "brb2",
+    ))
+    with tempfile.TemporaryDirectory() as td:
+        pasta = Path(td)
+        dest = pasta / "2026-12-02.json"
+        # o verificador só trata como programa se a pasta termina com "programa"
+        pasta_prog = pasta / "programa"
+        pasta_prog.mkdir()
+        dest = pasta_prog / "2026-12-02.json"
+        doc_rep = {"date": "2026-12-02", "itens": [a1, a4, r1, r2]}
+        dest.write_text(json.dumps(doc_rep, ensure_ascii=False), encoding="utf-8")
+        cortar = R.titulos_para_cortar(str(dest))
+        assert any("possível investimento no banco" in x or "fecham acordo" in x for x in cortar), cortar
+        assert all("Flávio" not in x and "Fachin" not in x for x in cortar), cortar
 
     print("gerar_programa: ok")
 

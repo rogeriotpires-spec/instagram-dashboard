@@ -91,6 +91,45 @@ def sem_travessao(valor):
     return valor
 
 
+def _campo_str(valor):
+    """Texto plano: a IA às vezes devolve lista no lugar de string (ex.: faces)."""
+    if isinstance(valor, list):
+        partes = []
+        for x in valor:
+            if isinstance(x, dict):
+                s = " ".join(str(v).strip() for v in x.values() if str(v).strip())
+            else:
+                s = str(x).strip()
+            if s:
+                partes.append(s)
+        return ", ".join(partes)
+    if valor is None:
+        return ""
+    return str(valor).strip()
+
+
+ESTILOS_VALIDOS = {"ilustracao", "realista", "foto-oficial", "cartaz", "print"}
+ESTILO_PADRAO = "ilustracao"
+
+
+def _normalizar_style(valor, titulo=""):
+    estilo = _campo_str(valor).lower().replace("ç", "c").replace("ã", "a")
+    estilo = estilo.replace("á", "a").replace("é", "e")
+    if estilo in ESTILOS_VALIDOS:
+        return estilo
+    if estilo:
+        print(
+            f"aviso: style {valor!r} em '{titulo}' trocado por '{ESTILO_PADRAO}'",
+            file=sys.stderr,
+        )
+    else:
+        print(
+            f"aviso: style vazio em '{titulo}' preenchido com '{ESTILO_PADRAO}'",
+            file=sys.stderr,
+        )
+    return ESTILO_PADRAO
+
+
 def normalizar_hora(valor, texto=""):
     """Devolve hora no formato 7h / 14h30, ou None se não for horário de relógio."""
     v = (valor or "").strip().lower().replace(" ", "")
@@ -431,7 +470,7 @@ REGRAS DE SAÍDA:
 - slots: use exatamente os slots informados (mesmo time e type). kind pode ser reescrito para o fato de hoje, sem repetir tema velho do plano (Enem, feriado já passado, etc.).
 - Cada slot tem exatamente DUAS options (A e B) com temas diferentes.
 - Todo fato tem 1 a 3 sources com name e url. Use SOMENTE urls fornecidas nos insumos. Nunca invente link, número, data ou citação.
-- Imagem (type i): art_text (linhas exatas da arte, incluindo "Siga @rogerrio (Instagram) @rogerrioX (X)"), faces, prompt completo em português para o ChatGPT, style (ilustracao, realista, foto-oficial, cartaz ou print), caption curta terminando em pergunta fechada.
+- Imagem (type i): art_text (linhas exatas da arte, incluindo "Siga @rogerrio (Instagram) @rogerrioX (X)"), faces (uma STRING com os nomes, nunca uma lista), prompt completo em português para o ChatGPT, style OBRIGATÓRIO (só: ilustracao, realista, foto-oficial, cartaz ou print), caption curta terminando em pergunta fechada.
 - Reel (type r): duration (notícia ou reação até 30s; análise até 60s; teste com 2 ganchos em hooks), script corrido para teleprompter (frase mais forte primeiro, fecha com pergunta fechada ou pedido de envio), screen_text com 2 a 4 linhas, hooks quando for teste.
 - Carrossel (type c): slides com 6 a 10 strings (capa com gancho, um dado por slide, último pedindo salvar ou enviar); prompt e art_text para a capa; style.
 - Stories (type s): poll com question e options (duas respostas curtas). slides opcionais de resumo.
@@ -568,7 +607,7 @@ def _normalizar_option(opt, tipo, permitidas):
     if not fontes:
         raise ValueError(f"option '{title}' ficou sem fonte válida (url precisa ter vindo dos insumos)")
     risk, risk_bruto = _normalizar_risco(opt.get("risk") or opt.get("risco"))
-    risk_note = sem_travessao((opt.get("risk_note") or opt.get("nota_risco") or "").strip())
+    risk_note = sem_travessao(_campo_str(opt.get("risk_note") or opt.get("nota_risco")))
     if risk is None:
         print(
             f"aviso: risk {risk_bruto!r} em '{title}' trocado por '{RISCO_PADRAO}'",
@@ -590,10 +629,10 @@ def _normalizar_option(opt, tipo, permitidas):
         timeline["motivo"] = sem_travessao((tl.get("motivo") or tl.get("angle") or "").strip()) or "Não sustenta artigo agora."
     out = {
         "title": title,
-        "tone": sem_travessao((opt.get("tone") or "").strip()),
+        "tone": sem_travessao(_campo_str(opt.get("tone"))),
         "fact": fact,
         "sources": fontes,
-        "caption": sem_travessao((opt.get("caption") or "").strip()),
+        "caption": sem_travessao(_campo_str(opt.get("caption"))),
         "risk": risk,
         "risk_note": risk_note,
         "timeline": timeline,
@@ -601,24 +640,22 @@ def _normalizar_option(opt, tipo, permitidas):
     if opt.get("desdobramento"):
         out["desdobramento"] = sem_travessao(str(opt.get("desdobramento")).strip())
     if tipo == "i":
-        estilo = (opt.get("style") or "").strip()
-        if estilo not in {"ilustracao", "realista", "foto-oficial", "cartaz", "print"}:
-            raise ValueError(f"style inválido em '{title}': {estilo}")
+        estilo = _normalizar_style(opt.get("style"), title)
         art = opt.get("art_text") or []
         if isinstance(art, str):
             art = [art]
         out["style"] = estilo
         out["art_text"] = [sem_travessao(str(x)) for x in art if str(x).strip()]
-        out["faces"] = sem_travessao((opt.get("faces") or "").strip())
-        out["prompt"] = sem_travessao((opt.get("prompt") or "").strip())
+        out["faces"] = sem_travessao(_campo_str(opt.get("faces")))
+        out["prompt"] = sem_travessao(_campo_str(opt.get("prompt")))
         if not out["prompt"] or not out["art_text"]:
             raise ValueError(f"imagem '{title}' sem prompt ou art_text")
     elif tipo == "r":
-        out["duration"] = sem_travessao((opt.get("duration") or "").strip())
+        out["duration"] = sem_travessao(_campo_str(opt.get("duration")))
         hooks = opt.get("hooks") or []
         if hooks:
             out["hooks"] = [sem_travessao(str(x)) for x in hooks[:4]]
-        out["script"] = sem_travessao((opt.get("script") or "").strip())
+        out["script"] = sem_travessao(_campo_str(opt.get("script")))
         st = opt.get("screen_text") or []
         if isinstance(st, str):
             st = [st]
@@ -642,7 +679,7 @@ def _normalizar_option(opt, tipo, permitidas):
                 art = [art]
             out["art_text"] = [sem_travessao(str(x)) for x in art]
         if opt.get("faces"):
-            out["faces"] = sem_travessao((opt.get("faces") or "").strip())
+            out["faces"] = sem_travessao(_campo_str(opt.get("faces")))
     elif tipo == "s":
         poll = opt.get("poll") or {}
         if not isinstance(poll, dict) or not poll.get("question") or not poll.get("options"):
@@ -787,7 +824,7 @@ def gerar(dia=None, agora=None):
             doc = normalizar_pauta(
                 bruto, dia, gerado, insumos["slots"], permitidas, insumos["excluidos_hoje"],
             )
-        except (modelos_ia.ModelError, ValueError, json.JSONDecodeError) as e:
+        except (modelos_ia.ModelError, ValueError, TypeError, AttributeError, json.JSONDecodeError) as e:
             ultimo_erro = e
             aviso = str(e)
             print(f"tentativa {tentativa} falhou: {e}", file=sys.stderr)
@@ -897,6 +934,41 @@ def _self_test():
         raise SystemExit("deveria recusar url inventada")
     except ValueError as e:
         assert "fonte válida" in str(e)
+
+    # faces como lista e style vazio não derrubam a option (só normalizam)
+    opt_i = {
+        "title": "Lula oficializa Geraldo Alckmin como ministro da Segurança Pública",
+        "tone": "contundente",
+        "fact": "O presidente formalizou a escolha. O anúncio foi feito em Brasília.",
+        "sources": [{"name": "Exemplo", "url": "https://exemplo.com/materia"}],
+        "caption": "Alckmin assume a Segurança. Você confia nessa escolha, sim ou não?",
+        "risk": "médio",
+        "risk_note": "Anúncio oficial.",
+        "timeline": {"rende": False, "motivo": "Nomeação pontual."},
+        "style": "",
+        "faces": ["Lula", "Alckmin"],
+        "art_text": ["Alckmin na Segurança", "Siga @rogerrio (Instagram) @rogerrioX (X)"],
+        "prompt": "Ilustração de posse ministerial em Brasília, tom sóbrio.",
+    }
+    oi = _normalizar_option(opt_i, "i", permitidas)
+    assert oi["style"] == "ilustracao", oi["style"]
+    assert isinstance(oi["faces"], str) and "Lula" in oi["faces"] and "Alckmin" in oi["faces"], oi["faces"]
+    opt_i2 = dict(opt_i, style="cartaz", faces="Lula")
+    assert _normalizar_option(opt_i2, "i", permitidas)["style"] == "cartaz"
+    opt_c = {
+        "title": "Os 7 fatos que explicam a crise fiscal",
+        "tone": "contundente",
+        "fact": "O governo amplia gastos. O teto volta ao centro do debate.",
+        "sources": [{"name": "Exemplo", "url": "https://exemplo.com/materia"}],
+        "caption": "A crise fiscal aperta. O governo deve conter os gastos, sim ou não?",
+        "risk": "baixo",
+        "risk_note": "Debate público.",
+        "timeline": {"rende": False, "motivo": "Resumo do dia."},
+        "slides": ["Capa", "Dado 1", "Dado 2", "Dado 3", "Dado 4", "Dado 5", "Envie este card"],
+        "faces": ["Lula", "Haddad"],
+    }
+    oc = _normalizar_option(opt_c, "c", permitidas)
+    assert isinstance(oc["faces"], str) and "Haddad" in oc["faces"], oc["faces"]
 
     # week_plan
     plano = {"week_plan": [["Sex", [["r", "8h", "tema velho"], ["s", "Noite", "enquete"]]]]}
