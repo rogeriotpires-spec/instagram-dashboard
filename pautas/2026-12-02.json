@@ -1,0 +1,143 @@
+{
+  "date": "2026-12-02",
+  "weekday": "Qua",
+  "generated": "2026-12-01T13:27:05-03:00",
+  "summary": "Lula oficializa Geraldo Alckmin como ministro da Segurança Pública, STF mantém cancelamento dos passaportes de Flávio Bolsonaro e Moraes autoriza ex-ministro de Bolsonaro condenado por tentativa de golpe a prestar Enem. No cenário internacional, Kim Jong Un visita a China a convite de Xi Jinping.",
+  "agenda": [
+    {
+      "time": "19h",
+      "text": "Opinião sobre a oficialização de Geraldo Alckmin como ministro da Segurança Pública e críticas ao governo Lula",
+      "source": {
+        "name": "Valor Econômico",
+        "url": "https://valor.globo.com/politica/noticia/2026/11/30/com-alckmin-lula-idealizou-trio-de-paulistas-na-linha-de-frente-da-seguranca-publica.ghtml"
+      }
+    },
+    {
+      "time": "20h",
+      "text": "Reação política à autorização de Moraes para ex-ministro de Bolsonaro condenado prestar Enem e manutenção do cancelamento dos passaportes de Flávio Bolsonaro pelo STF",
+      "source": {
+        "name": "O Tempo",
+        "url": "https://www.otempo.com.br/politica/congresso/2026/11/30/moraes-autoriza-ex-comandante-do-exercito-condenado-por-trama-golpista-a-fazer-enem"
+      }
+    }
+  ],
+  "slots": [
+    {
+      "time": "19h",
+      "type": "i",
+      "kind": "Opinião",
+      "options": [
+        {
+          "title": "Lula oficializa Geraldo Alckmin como ministro da Segurança Pública",
+          "tone": "contundente",
+          "fact": "O presidente Lula oficializou o vice-presidente Geraldo Alckmin como ministro da Segurança Pública, pasta que será criada no próximo mandato e depende da aprovação da PEC da Segurança Pública.",
+          "sources": [
+            {
+              "name": "Valor Econômico",
+              "url": "https://valor.globo.com/politica/noticia/2026/11/30/com-alckmin-lula-idealizou-trio-de-paulistas-na-linha-de-frente-da-seguranca-publica.ghtml"
+            }
+          ],
+          "caption": "Lula aposta em Alckmin para a Segurança Pública, mas o governo segue errando na estratégia. O que isso significa para o país?",
+          "risk": "baixo",
+          "risk_note": "Fato confirmado, sem acusações judiciais.",
+          "timeline": {
+            "rende": true,
+            "angle": "Análise crítica da escolha de Alckmin e da criação da pasta no contexto do governo Lula."
+          },
+          "style": "ilustracao",
+          "art_text": [
+            "Lula oficializa Alckmin na Segurança Pública\n\"Nova pasta, velhos erros?\"\nSiga @rogerrio (Instagram) @rogerrioX (X)"
+          ],
+          "faces": "Geraldo Alckmin, presidente Lula",
+          "prompt": "Crie uma ilustração editorial vertical 4:5 (1080x1350), estilo charge política em HQ / graphic novel, traço de nanquim marcado, hachuras e sombreamento chapado, paleta quente e dessaturada. Aparecem Geraldo Alckmin (ministro da Segurança Pública) e Lula (presidente), Alckmin com expressão séria e Lula com semblante de comando, ambos no Palácio do Planalto. No alto, texto grande branco: \"Lula oficializa Alckmin na Segurança Pública\". Em quadro amarelo, abaixo, \"Nova pasta, velhos erros?\". No rodapé, centralizado, em letras pequenas e discretas: \"Siga\" + ícone do Instagram + \"@rogerrio\" + ícone do X + \"@rogerrioX\". Se não puder retratar essas pessoas, use silhuetas reconhecíveis pelo contexto e mantenha o resto da composição."
+        },
+        {
+          "title": "PF indiciou Vorcaro e mais 13 pessoas por atuação de milícia privada",
+          "tone": "contundente",
+          "fact": "A Polícia Federal indiciou Daniel Vorcaro, ex-dono do Banco Master, e 13 pessoas por atuação de milícia privada que ameaçava desafetos e invadia sistemas para obter informações sigilosas.",
+          "sources": [
+            {
+              "name": "Gazeta do Povo",
+              "url": "https://www.gazetadopovo.com.br/republica/pf-indicia-vorcaro-e-mais-13-em-inquerito-sobre-milicia-privada-a-turma/"
+            }
+          ],
+          "caption": "Vorcaro e grupo 'A Turma' expostos pela PF: o que isso revela sobre a segurança e o sistema de justiça?",
+          "risk": "baixo",
+          "risk_note": "Indiciamento formal, sem condenação.",
+          "timeline": {
+            "rende": false,
+            "motivo": "Notícia de desdobramento, mas não rende artigo longo."
+          },
+          "style": "ilustracao",
+          "art_text": [
+            "PF indicia Vorcaro e grupo por milícia privada\n\"A Turma sob investigação\"\nSiga @rogerrio (Instagram) @rogerrioX (X)"
+          ],
+          "faces": "Daniel Vorcaro",
+          "prompt": "Crie uma ilustração editorial vertical 4:5 (1080x1350), estilo charge política em HQ / graphic novel, traço de nanquim marcado, hachuras e sombreamento chapado, paleta quente e dessaturada. Aparece Daniel Vorcaro com expressão de desafio, ao lado símbolos que remetem a espionagem e ameaças. Fundo escuro com textura. Texto no alto: \"PF indicia Vorcaro e grupo por milícia privada\". Quadro vermelho com \"A Turma sob investigação\". Rodapé com assinatura \"Siga @rogerrio (Instagram) @rogerrioX (X)\". Se não puder retratar a pessoa, use silhueta reconhecível e mantenha o resto da composição."
+        }
+      ]
+    },
+    {
+      "time": "20h",
+      "type": "r",
+      "kind": "Política",
+      "options": [
+        {
+          "title": "Moraes autoriza ex-ministro da Defesa de Bolsonaro condenado por tentativa de golpe a prestar Enem",
+          "tone": "contundente",
+          "fact": "O ministro Alexandre de Moraes autorizou o ex-ministro da Defesa Paulo Sérgio Nogueira, condenado a mais de 19 anos por tentativa de golpe, a realizar o Enem em batalhão do Exército em Brasília.",
+          "sources": [
+            {
+              "name": "O Tempo",
+              "url": "https://www.otempo.com.br/politica/congresso/2026/11/30/moraes-autoriza-ex-comandante-do-exercito-condenado-por-trama-golpista-a-fazer-enem"
+            }
+          ],
+          "caption": "Moraes libera ex-ministro condenado por golpe a fazer Enem: qual o recado para a Justiça e a política?",
+          "risk": "baixo",
+          "risk_note": "Decisão judicial confirmada, sem controvérsia jurídica.",
+          "timeline": {
+            "rende": false,
+            "motivo": "Notícia para comentário e reação, não análise longa."
+          },
+          "duration": "30",
+          "hooks": [
+            "Moraes autoriza ex-ministro condenado a fazer Enem",
+            "O que isso diz sobre o STF e a política?"
+          ],
+          "script": "O ministro Alexandre de Moraes autorizou o ex-ministro da Defesa Paulo Sérgio Nogueira, condenado por tentativa de golpe, a prestar o Enem. A decisão mostra o ativismo do STF em casos ligados ao governo Bolsonaro. O que isso revela sobre o Judiciário e o tratamento dado aos aliados do ex-presidente? Envie sua opinião.",
+          "screen_text": [
+            "Moraes autoriza ex-ministro condenado a prestar Enem\nAtivismo judicial em foco\nVocê concorda?"
+          ]
+        },
+        {
+          "title": "STF mantém cancelamento dos passaportes de Flávio Bolsonaro",
+          "tone": "contundente",
+          "fact": "A Primeira Turma do STF manteve o cancelamento dos passaportes do senador Flávio Bolsonaro, proibindo sua saída do país e contato com advogado Willer Tomaz, decisão do ministro Alexandre de Moraes.",
+          "sources": [
+            {
+              "name": "Valor Econômico",
+              "url": "https://valor.globo.com/politica/noticia/2026/11/30/por-unanimidade-1a-turma-do-stf-mantem-passaportes-de-flavio-bolsonaro-cancelados.ghtml"
+            }
+          ],
+          "caption": "STF mantém passaportes de Flávio Bolsonaro cancelados: até onde vai o ativismo judicial contra a direita?",
+          "risk": "baixo",
+          "risk_note": "Decisão judicial unânime confirmada.",
+          "timeline": {
+            "rende": false,
+            "motivo": "Notícia para comentário e reação, não análise longa."
+          },
+          "duration": "30",
+          "hooks": [
+            "STF mantém passaportes de Flávio Bolsonaro cancelados",
+            "Até onde vai o ativismo do STF?"
+          ],
+          "script": "A Primeira Turma do STF manteve o cancelamento dos passaportes de Flávio Bolsonaro, impedindo sua saída do país e contato com seu advogado. A decisão reforça o ativismo do ministro Alexandre de Moraes contra aliados do ex-presidente. Como você avalia essa postura do STF? Compartilhe sua opinião.",
+          "screen_text": [
+            "STF mantém cancelamento dos passaportes de Flávio Bolsonaro\nAtivismo judicial em evidência\nVocê concorda?"
+          ]
+        }
+      ]
+    }
+  ],
+  "excluidos": []
+}
