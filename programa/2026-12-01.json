@@ -1,9 +1,9 @@
 {
   "date": "2026-12-01",
-  "generated": "2026-12-01T10:17:26-03:00",
+  "generated": "2026-12-01T11:11:04-03:00",
   "programa": "Conversa Timeline",
-  "titulo": "Governo Lula propõe troca de carne por insetos e vegetais; STF decide sobre relatoria do caso Master e Venezuela renegocia dívida",
-  "abertura": "O governo Lula apresenta um novo Plano Clima que sugere substituir o consumo de carne por proteínas alternativas como insetos e vegetais para reduzir o impacto ambiental. No Supremo Tribunal Federal, o presidente Edson Fachin prevê decisão ainda em 2026 sobre quem ficará responsável pela relatoria das investigações das fraudes do Banco Master. Internacionalmente, a Venezuela se compromete a renegociar uma dívida bilionária com o Brasil, fortalecendo as relações bilaterais. Além disso, o ministro Alexandre de Moraes autoriza o ex-comandante do Exército condenado a prestar o Enem sob escolta, e o STF mantém o cancelamento dos passaportes do senador Flávio Bolsonaro.",
+  "titulo": "STF mantém cancelamento dos passaportes de Flávio Bolsonaro; Moraes autoriza ex-ministro condenado a fazer Enem; Venezuela renegocia dívida com Brasil",
+  "abertura": "O STF manteve o cancelamento dos passaportes do senador Flávio Bolsonaro, reforçando a seletividade da Corte contra parlamentares da oposição. Alexandre de Moraes autorizou que o ex-ministro da Defesa de Bolsonaro, condenado por tentativa de golpe, realize o Enem sob escolta, evidenciando o tratamento diferenciado dado a aliados do regime. No campo econômico, a Venezuela se comprometeu a renegociar uma dívida bilionária com o Brasil, um sinal da fragilidade das contas públicas diante da gestão Lula. Esses fatos mostram o peso do ativismo judicial e os desafios fiscais que impactam o bolso do brasileiro.",
   "agenda": [],
   "itens": [
     {
@@ -171,7 +171,61 @@
       "avulsa": true,
       "destaque": true,
       "pedido": "https://www.gazetadopovo.com.br/vida-e-cidadania/governo-lula-sugere-troca-de-carne-por-insetos-e-vegetais-em-novo-plano-climatico/"
+    },
+    {
+      "id": "brb-caixa-acordo-investimento",
+      "bloco": "Economia",
+      "titulo": "BRB e Caixa assinam acordo para avaliar possível investimento",
+      "subtitulo": "Banco de Brasília enfrenta crise financeira após prejuízos com carteiras fraudulentas",
+      "resumo": "O Banco de Brasília (BRB) e a Caixa Econômica Federal assinaram um acordo para compartilhar informações e avaliar possível investimento, sem compromisso de aporte imediato. O BRB enfrenta grave crise financeira após prejuízos decorrentes da compra de carteiras de crédito fraudulentas ligadas ao Banco Master. A tratativa revela a fragilidade do sistema financeiro público e a necessidade de intervenção para evitar colapso. O episódio expõe a má gestão e os riscos fiscais que podem recair sobre o contribuinte. A crise no BRB é mais um reflexo da irresponsabilidade econômica do governo Lula.",
+      "contexto": [
+        "Assinatura de acordo entre BRB e Caixa para avaliação de investimento",
+        "Crise financeira do BRB após prejuízos com carteiras fraudulentas",
+        "Ligação com o escândalo do Banco Master",
+        "Fragilidade do sistema financeiro público brasileiro",
+        "Riscos fiscais e impacto para o contribuinte"
+      ],
+      "angulo": [
+        "Má gestão pública gera prejuízos bilionários",
+        "Governo Lula expõe o contribuinte a riscos financeiros",
+        "Necessidade de intervenção para evitar colapso bancário",
+        "Crise evidencia falta de responsabilidade fiscal"
+      ],
+      "perguntas": [
+        "Quais as consequências da crise do BRB para os cofres públicos?",
+        "Como o governo Lula responde à má gestão e aos prejuízos financeiros?",
+        "De que forma a parceria com a Caixa pode resolver ou agravar a situação?"
+      ],
+      "fontes": [
+        {
+          "name": "CartaCapital",
+          "url": "https://www.cartacapital.com.br/economia/brb-confirma-conversas-com-caixa-para-parceria-financeira-e-alternativas-de-investimento/"
+        },
+        {
+          "name": "CNN Brasil",
+          "url": "https://www.cnnbrasil.com.br/economia/money/negocios/brb-e-caixa-assinam-acordo-de-confidencialidade-sobre-possivel-investimento/"
+        }
+      ]
     }
   ],
-  "atualizado": "2026-12-01T10:47:25-03:00"
+  "excluidos": [
+    {
+      "titulo": "MP denuncia ex-boxeador por espancar homem até a morte em SC"
+    },
+    {
+      "titulo": "Xi defende integração econômica e cooperação entre países da Ásia-Pacífico"
+    },
+    {
+      "titulo": "EUA e Venezuela assinam acordo de cooperação militar em Caracas"
+    },
+    {
+      "titulo": "Niterói registra menor índice de roubos de rua desde 2003"
+    },
+    {
+      "titulo": "Milton Leite passa mal na prisão, é hospitalizado e retorna ao presídio"
+    },
+    {
+      "titulo": "Curto-circuito provoca incêndio e paralisação de trens na região do Brás"
+    }
+  ]
 }
