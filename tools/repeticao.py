@@ -67,10 +67,17 @@ def main():
         for r2, t2, w2 in excluidos:  # compara título com título (o excluído só tem título)
             wt = norm(t); s = sim(wt, w2)
             if s >= 0.5 and len(wt & w2) >= 3: achados.append((s, False, f'{r} "{t}" repete tema {r2} "{t2}" ({s:.0%})'))
-        for r2, t2, w2, _ in atuais[i+1:]:
+        for r2, t2, w2, dd2 in atuais[i+1:]:
             if r.split(" ")[0] == r2.split(" ")[0] and pasta.endswith("pautas"): continue  # opções A e B do mesmo horário já são temas diferentes por regra
             s = sim(w, w2)
-            if s >= (0.24 if pasta.endswith("programa") else limiar): achados.append((s, False, f'{r} "{t}" repete {r2} "{t2}" no mesmo dia ({s:.0%}): funda os dois num item só'))
+            if s >= (0.24 if pasta.endswith("programa") else limiar):
+                # Dois avulsos (ou desdobramentos) no mesmo dia ficam; o usuário os manteve.
+                # Um item novo que copia outro ainda recusa a geração.
+                ok = bool(dd and dd2)
+                msg = f'{r} "{t}" repete {r2} "{t2}" no mesmo dia ({s:.0%})'
+                if not ok:
+                    msg += ": funda os dois num item só"
+                achados.append((s, ok, msg))
     ruins = [a for a in achados if not a[1]]
     for s, dd, msg in sorted(achados, key=lambda a: a[0], reverse=True): print(("OK (desdobramento) " if dd else "REPETIDO: ") + msg)
     if not achados: print("sem repetição")
