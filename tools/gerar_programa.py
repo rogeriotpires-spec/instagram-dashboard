@@ -363,7 +363,7 @@ VOZ EDITORIAL:
 {voz}
 
 LINHA: {linha}
-A Revista Timeline e o Conversa Timeline fazem oposição ao governo Lula e ao seu regime. Não invente dado; o enquadramento é firme e conservador.
+A Revista Timeline e o Conversa Timeline fazem oposição ao governo Lula e ao seu regime. A pauta precisa ser prioritariamente política e econômica, com foco permanente em denunciar o atual governo. Não invente dado; o enquadramento é firme e conservador.
 {preserva}
 A pauta é de relevância NACIONAL (Brasil inteiro). Não gaste vaga com ocorrência local restrita a um único estado (chuva local, crime local sem repercussão nacional), salvo se o assunto tiver escala nacional ou já estiver na pauta como item avulso. Se o insumo trouxer itens_locais_rejeitados, itens_vitrine_rejeitados ou noticias_evitar, não os recoloque nem recicle o enquadramento de vitrine.
 
@@ -388,7 +388,7 @@ SAÍDA:
 - titulo: manchete afirmativa e direta juntando os 2 ou 3 fatos principais, começando pelos itens avulsos se houver. Sem pergunta retórica nem metáfora.
 - abertura: 3 a 4 frases ligando os temas, começando pelos avulsos.
 - agenda: só compromissos do DIA da pauta com hora marcada. Campo time é relógio (10h, 14h30), nunca data (11/11, 8/11). Pode ser vazia.
-- {vagas_txt}Máximo 2 do mesmo bloco. Blocos: {blocos}.
+- {vagas_txt}A pauta deve ser majoritariamente de Política (incluindo STF e instituições) e Economia, sempre na linha de oposição e denúncia do governo Lula, com alcance nacional. Não há teto de itens nesses blocos prioritários. Nos demais blocos, no máximo 2 itens; o excedente é realocado para Política ou Economia, ou deixado de fora, sem derrubar a pauta. Blocos: {blocos}.
 - Cada item: id (curto, sem espaços), bloco, titulo (manchete direta, sujeito e verbo, até ~90 caracteres, ângulo da oposição, sem metáfora e sem tom de release do governo), subtitulo, resumo com EXATAMENTE {frases} frases na leitura conservadora, contexto (3 a 5 tópicos), angulo (2 a 4 tópicos assertivos, sem 'Análise do programa:'), perguntas ({perguntas} perguntas abertas), atencao (opcional), fontes (2 a 4 objetos {{name, url}} só com urls fornecidas).
 - metafora: só em no máximo 25% dos itens, 1 a 2 frases, quando realmente esclarece; nos demais, omita o campo.
 - Não repita tema das 3 pautas anteriores, dos avulsos, nem dos excluídos. Desdobramento novo de verdade: preencha "desdobramento".
@@ -446,6 +446,103 @@ def reescrever_resumo(item, frases, completar):
     return novo
 
 
+
+def _chave_bloco(nome):
+    import unicodedata
+    s = unicodedata.normalize("NFKD", (nome or "")).encode("ascii", "ignore").decode("ascii")
+    return re.sub(r"\s+", " ", s).strip().lower()
+
+
+def bloco_prioritario(nome):
+    """Política, STF/instituições e Economia não têm teto de itens."""
+    k = _chave_bloco(nome)
+    return (
+        k.startswith("politica")
+        or k.startswith("stf")
+        or "instituico" in k
+        or k.startswith("econom")
+    )
+
+
+def _normalizar_bloco(bloco, cfg):
+    """Mapeia variação ('politica', 'STF') para o nome oficial da configuração."""
+    nomes = cfg.get("blocos") or []
+    bloco = (bloco or "").strip()
+    if not nomes:
+        return bloco
+    if bloco in nomes:
+        return bloco
+    chave = _chave_bloco(bloco)
+    for oficial in nomes:
+        if _chave_bloco(oficial) == chave:
+            return oficial
+
+    def _primeiro(pred):
+        for oficial in nomes:
+            if pred(_chave_bloco(oficial)):
+                return oficial
+        return None
+
+    if chave.startswith("politica"):
+        return _primeiro(lambda k: k.startswith("politica")) or bloco or nomes[0]
+    if chave.startswith("stf") or "instituico" in chave:
+        return _primeiro(lambda k: k.startswith("stf") or "instituico" in k) or bloco or nomes[0]
+    if chave.startswith("econom"):
+        return _primeiro(lambda k: k.startswith("econom")) or bloco or nomes[0]
+    for oficial in nomes:
+        ko = _chave_bloco(oficial)
+        if chave and (chave in ko or ko in chave):
+            return oficial
+    return bloco or nomes[0]
+
+
+def _bloco_prioritario_oficial(cfg, preferencia="politica"):
+    nomes = cfg.get("blocos") or []
+    chave_pref = _chave_bloco(preferencia)
+    for oficial in nomes:
+        k = _chave_bloco(oficial)
+        if chave_pref.startswith("econom") and k.startswith("econom"):
+            return oficial
+        if (chave_pref.startswith("politica") or chave_pref.startswith("stf")) and (
+            k.startswith("politica") or k.startswith("stf") or "instituico" in k
+        ):
+            return oficial
+    for oficial in nomes:
+        if bloco_prioritario(oficial):
+            return oficial
+    return nomes[0] if nomes else "Política nacional"
+
+
+def _limitar_blocos_secundarios(novos, cfg):
+    """Excedente em bloco não prioritário é realocado ou cortado; nunca aborta a pauta."""
+    from collections import defaultdict
+    grupos = defaultdict(list)
+    for i, it in enumerate(novos):
+        grupos[it.get("bloco") or ""].append((i, it))
+    destino_pol = _bloco_prioritario_oficial(cfg, "politica")
+    destino_eco = _bloco_prioritario_oficial(cfg, "economia")
+    manter = [True] * len(novos)
+    for bloco, pares in grupos.items():
+        if bloco_prioritario(bloco) or len(pares) <= 2:
+            continue
+        ranque = sorted(pares, key=lambda p: (-peso_editorial(p[1]), p[0]))
+        keep_idx = {p[0] for p in ranque[:2]}
+        for i, it in pares:
+            if i in keep_idx:
+                continue
+            blob = _texto_norm(it)
+            if any(s in blob for s in ("inflacao", "inflação", "ipca", "selic", "imposto", "fiscal", "gasto", "teto", "dolar", "dólar", "credito", "crédito", "bolso", "divida", "dívida")):
+                it["bloco"] = destino_eco
+                print(f"item excedente do bloco {bloco} realocado para {destino_eco}: {it.get('titulo')}", file=sys.stderr)
+            elif item_local_sem_escala(it):
+                manter[i] = False
+                print(f"item excedente do bloco {bloco} descartado: {it.get('titulo')}", file=sys.stderr)
+            else:
+                it["bloco"] = destino_pol
+                print(f"item excedente do bloco {bloco} realocado para {destino_pol}: {it.get('titulo')}", file=sys.stderr)
+    return [it for i, it in enumerate(novos) if manter[i]]
+
+
 def _normalizar_item(it, cfg, permitidas):
     if not isinstance(it, dict):
         raise ValueError("item inválido")
@@ -465,10 +562,7 @@ def _normalizar_item(it, cfg, permitidas):
     fontes = C.filtrar_fontes(it.get("fontes") or it.get("sources") or [], permitidas, minimo=1, maximo=4)
     if not fontes:
         raise ValueError(f"item '{titulo}' sem fonte válida")
-    bloco = (it.get("bloco") or "").strip()
-    if (cfg.get("blocos") or []) and bloco not in cfg["blocos"]:
-        # aceita variação próxima; se vazio, cai no primeiro
-        bloco = bloco or (cfg["blocos"][0])
+    bloco = _normalizar_bloco(it.get("bloco") or "", cfg)
     perguntas = [C.sem_travessao(str(x).strip()) for x in (it.get("perguntas") or []) if str(x).strip()]
     if len(perguntas) < int(cfg.get("perguntas_por_item") or 3):
         raise ValueError(f"item '{titulo}' sem perguntas suficientes")
@@ -574,12 +668,9 @@ def normalizar(bruto, dia, gerado, cfg, permitidas, avulsos, excluidos, completa
     teto_meta = max(1, len(novos) // 4 + 1)
     if com_meta > teto_meta:
         raise ValueError(f"metáfora em {com_meta} itens, acima do limite")
-    # blocos: no máximo 2 do mesmo
-    from collections import Counter
-    cnt = Counter(it["bloco"] for it in novos)
-    demais = [b for b, n in cnt.items() if n > 2]
-    if demais:
-        raise ValueError(f"mais de 2 itens no bloco {demais[0]}")
+    # blocos prioritários (política, STF, economia) não têm teto;
+    # nos demais, o excedente é realocado ou cortado, nunca aborta a pauta.
+    novos = _limitar_blocos_secundarios(novos, cfg)
     avulsos = [marcar_destaque_avulso(it) for it in (avulsos or [])]
     itens = avulsos + list(preservados or []) + novos
     doc = {
@@ -812,7 +903,60 @@ def _self_test():
     except ValueError as e:
         assert "nenhum item novo válido" in str(e)
 
+    # Política e Economia podem ter mais de 2 itens; a pauta não aborta.
+    muitos = []
+    for i, bloco in enumerate(["Política", "Política", "Política", "Política", "Economia", "Economia"]):
+        it = _item_base(
+            f"Denúncia {i+1} do governo no Congresso Nacional",
+            "O Congresso discute o caso. O governo tenta se defender. A oposição cobra explicações. O fato tem escala nacional. O desdobramento segue no plenário.",
+            f"denuncia-{i+1}",
+        )
+        it["bloco"] = bloco
+        muitos.append(it)
+    bruto_pol = {
+        "titulo": "Pauta majoritariamente política e econômica",
+        "abertura": "A bancada abre pelas denúncias. A economia entra em seguida. O governo é cobrado.",
+        "agenda": [],
+        "itens": muitos,
+    }
+    doc_pol = normalizar(bruto_pol, datetime(2026, 12, 1).date(), "2026-12-01T09:15:00-03:00", cfg, permitidas, [], [])
+    cnt_pol = sum(1 for x in doc_pol["itens"] if x["bloco"] == "Política")
+    cnt_eco = sum(1 for x in doc_pol["itens"] if x["bloco"] == "Economia")
+    assert cnt_pol == 4 and cnt_eco == 2, (cnt_pol, cnt_eco, [x["bloco"] for x in doc_pol["itens"]])
+    assert _normalizar_bloco("politica", cfg) == "Política"
+    assert bloco_prioritario("Política nacional") and bloco_prioritario("STF e instituições") and bloco_prioritario("Economia")
+    assert not bloco_prioritario("Esportes")
+
+    # Excedente de bloco secundário é realocado; a pauta não cai.
+    secundarios = []
+    for i, bloco in enumerate(["Esportes", "Esportes", "Esportes", "Economia", "Economia", "Política"]):
+        it = _item_base(
+            f"Tema nacional {i+1} em discussão no país",
+            "O assunto repercutiu em escala nacional. O governo foi cobrado. A oposição reagiu. O fato está nas matérias do dia. O desdobramento continua.",
+            f"sec-{i+1}",
+        )
+        it["bloco"] = bloco
+        secundarios.append(it)
+    bruto_sec = {
+        "titulo": "Pauta com excedente em bloco secundário",
+        "abertura": "A bancada recorta o excedente. A linha política segue. A economia permanece.",
+        "agenda": [],
+        "itens": secundarios,
+    }
+    buf = io.StringIO()
+    antigo = sys.stderr
+    sys.stderr = buf
+    try:
+        doc_sec = normalizar(bruto_sec, datetime(2026, 12, 1).date(), "2026-12-01T09:15:00-03:00", cfg, permitidas, [], [])
+    finally:
+        sys.stderr = antigo
+    log_sec = buf.getvalue()
+    assert "realocado" in log_sec, log_sec
+    assert sum(1 for x in doc_sec["itens"] if x["bloco"] == "Esportes") == 2
+    assert len(doc_sec["itens"]) == 6
+
     # Preserva itens aprovados, dá destaque ao avulso e barra pauta só local.
+
     chuva = {
         "id": "chuva-rio", "bloco": "Rio de Janeiro",
         "titulo": "Rio amanhece sob chuva forte com previsão de novos temporais",
