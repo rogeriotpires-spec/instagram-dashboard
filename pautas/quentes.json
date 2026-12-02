@@ -1,6 +1,77 @@
 {
   "alerts": [
     {
+      "time": "2026-12-02T06:30:10-03:00",
+      "published": "2026-12-02T03:37:47-03:00",
+      "title": "Inmet emite alerta laranja de tempestade para o Centro-Sul do país",
+      "fact": "O Instituto Nacional de Meteorologia (Inmet) emitiu alerta laranja de tempestade para São Paulo, Paraná, Mato Grosso do Sul, Minas Gerais e Goiás. A previsão para esta quarta-feira é de chuva com acumulados de até 100 milímetros, ventos de até 100 km/h e queda de granizo. A população deve ficar atenta aos riscos e tomar precauções.",
+      "sources": [
+        {
+          "name": "CNN Brasil",
+          "url": "https://www.cnnbrasil.com.br/nacional/sudeste/brasil-emite-alerta-laranja-de-tempestade-para-o-centro-sul-do-pais/"
+        },
+        {
+          "name": "Revista Oeste",
+          "url": "https://revistaoeste.com/brasil/inmet-emite-alerta-de-tempestade-com-ventos-de-ate-100-km-h-em-5-estados/"
+        }
+      ],
+      "suggestion": "formato vídeo para redes sociais, horário manhã",
+      "hook": "Alerta laranja de tempestade no Centro-Sul: prepare-se para ventos fortes e chuva intensa",
+      "script": "O Inmet emitiu alerta laranja para cinco estados do Centro-Sul do Brasil. São Paulo, Paraná, Mato Grosso do Sul, Minas Gerais e Goiás enfrentam ventos de até 100 km/h, chuva forte e risco de granizo. Fique atento e proteja sua família. Você está preparado para essa tempestade?",
+      "timeline": {
+        "rende": "alto",
+        "angle": "alerta de segurança para a população, reforçando a necessidade de preparo"
+      },
+      "image_prompt": "Crie uma ilustração editorial vertical 4:5 (1080x1350), estilo charge política em HQ / graphic novel, traço de nanquim marcado, hachuras e sombreamento chapado, paleta quente e dessaturada. Aparecem personagens representando o Inmet e uma família se protegendo da tempestade, com guarda-chuvas e ventos fortes ao fundo. Fundo com símbolos do Centro-Sul do Brasil (mapa estilizado com os estados afetados destacados). Texto no alto: \"Alerta Laranja de Tempestade\" em letras brancas e pesadas. No rodapé, centralizado, em letras pequenas e discretas: \"Siga\" + ícone do Instagram + \"@rogerrio\" + ícone do X + \"@rogerrioX\". Se não puder retratar essas pessoas, use silhuetas reconhecíveis pelo contexto e mantenha o resto da composição."
+    },
+    {
+      "time": "2026-12-02T06:30:10-03:00",
+      "published": "2026-12-02T04:00:00.600000-03:00",
+      "title": "Avanço do Comando Vermelho em Jacarepaguá provoca operações da PM",
+      "fact": "A Polícia Militar realiza operações pelo segundo dia consecutivo na região da Grande Jacarepaguá, Zona Sudoeste do Rio, para conter o avanço do Comando Vermelho. Criminosos enviaram coroas de flores com nomes de dois capitães ao 18º BPM, demonstrando a pressão sobre os policiais. A situação exige resposta firme para garantir a segurança da população.",
+      "sources": [
+        {
+          "name": "O Globo",
+          "url": "https://oglobo.globo.com/rio/noticia/2026/12/02/avanco-do-cv-em-jacarepagua-faz-pm-deixar-casa-e-outro-buscar-abrigo-em-batalhao.ghtml"
+        },
+        {
+          "name": "Extra",
+          "url": "https://extra.globo.com/rio/casos-de-policia/noticia/2026/12/avanco-do-cv-em-jacarepagua-ofensiva-faz-um-pm-deixar-casa-e-outro-buscar-abrigo-em-batalhao.ghtml"
+        }
+      ],
+      "suggestion": "formato reportagem para telejornal, horário manhã",
+      "hook": "Comando Vermelho avança em Jacarepaguá e desafia a PM",
+      "script": "O Comando Vermelho avança em Jacarepaguá, no Rio, e a Polícia Militar intensifica operações para conter a ameaça. Criminosos chegaram a enviar coroas de flores para o 18º BPM, pressionando os policiais. A segurança da população está em risco e a resposta das forças de segurança precisa ser firme. Como garantir a ordem diante desse avanço?",
+      "timeline": {
+        "rende": "alto",
+        "angle": "segurança pública e combate ao crime organizado no Rio"
+      },
+      "image_prompt": "Crie uma ilustração editorial vertical 4:5 (1080x1350), estilo charge política em HQ / graphic novel, traço de nanquim marcado, hachuras e sombreamento chapado, paleta quente e dessaturada. Aparecem policiais em operação na favela de Jacarepaguá, com símbolos do Comando Vermelho ao fundo. Expressões de tensão e determinação. Texto no alto: \"Avanço do Comando Vermelho em Jacarepaguá\" em letras brancas e pesadas. No rodapé, centralizado, em letras pequenas e discretas: \"Siga\" + ícone do Instagram + \"@rogerrio\" + ícone do X + \"@rogerrioX\". Se não puder retratar essas pessoas, use silhuetas reconhecíveis pelo contexto e mantenha o resto da composição."
+    },
+    {
+      "time": "2026-12-02T06:30:10-03:00",
+      "published": "2026-12-02T04:15:16-03:00",
+      "title": "Há caminho para o ajuste fiscal na política",
+      "fact": "O ministro da Fazenda competente e um time técnico capacitado são essenciais para a arrumação da política fiscal. O caminho para o ajuste existe, mas depende da capacidade de articulação política do governo no Congresso. Parlamentares ainda são mais influenciados por lobbies e interesses locais do que pelo bem comum, o que dificulta o processo.",
+      "sources": [
+        {
+          "name": "Gazeta do Povo",
+          "url": "https://www.gazetadopovo.com.br/economia/discurso-de-trabuco-frustra-mercado-e-aumenta-pressao-por-ajuste-fiscal/"
+        },
+        {
+          "name": "CartaCapital",
+          "url": "https://www.cartacapital.com.br/politica/lider-do-pt-diz-que-vai-propor-ajuste-fiscal-de-r-1-tri-com-corte-de-emendas-e-aposentadorias-de-militares/"
+        }
+      ],
+      "suggestion": "formato artigo para Timeline, horário manhã",
+      "hook": "O ajuste fiscal é possível, mas exige articulação política forte",
+      "script": "O ajuste fiscal no Brasil é possível e necessário para garantir estabilidade econômica. Com um ministro da Fazenda competente e equipe técnica qualificada, o governo pode avançar. Porém, o desafio está na articulação política no Congresso, onde interesses locais ainda predominam. Como a direita pode apoiar esse caminho para o equilíbrio das contas públicas?",
+      "timeline": {
+        "rende": "médio",
+        "angle": "economia e política fiscal com foco na responsabilidade e articulação"
+      }
+    },
+    {
       "time": "2026-11-29T23:14:47-03:00",
       "published": "2026-11-29T23:01:02-03:00",
       "title": "Inmet emite alerta de perigo para chuvas intensas no Rio de Janeiro",
