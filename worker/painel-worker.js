@@ -3,20 +3,22 @@
 // fora do site público. Segredos configurados na Cloudflare (nunca no código):
 //   GH_TOKEN    token do GitHub (fine-grained: Actions e Issues com leitura e escrita)
 //   PAINEL_KEY  senha do painel, digitada uma vez no navegador
-// Agenda (horários das edições, geridos na página agenda.html do painel):
+// Agenda única (todos os horários automáticos do painel, editados em agenda.html):
 //   AGENDA      armazenamento KV ligado a este Worker (guarda os horários e o que já foi disparado)
-//   Cron Trigger "*/5 * * * *" (a cada 5 minutos): o Worker confere a agenda e aciona o GitHub no minuto certo
-//   Produção: este arquivo só vale depois de um deploy na Cloudflare. A agenda no KV
-//   deve ter um único item de notícias (05:00, todos os dias). Horários de 9h30 e 18h
-//   ainda disparariam o workflow (que hoje aborta em segundos) se permanecerem no KV.
+//   Cron Trigger "*/5 * * * *" (a cada 5 minutos): o Worker confere a agenda e aciona o GitHub no minuto certo.
+//   O agendador nativo do GitHub (schedule) atrasava horas e pulava execuções; nenhum workflow usa mais cron.
+//   Produção: este arquivo só vale depois de um deploy na Cloudflare.
 const REPO = "rogeriotpires-spec/instagram-dashboard";
 const ORIGINS = ["https://rogeriotpires-spec.github.io"];
 const JOBS = {
   coleta: "coleta-instagram.yml",
+  "coleta-completa": "coleta-instagram.yml",
   noticias: "noticias.yml",
   pautas: "pautas.yml",
   sobdemanda: "sob-demanda.yml",
   programa: "programa.yml",
+  analises: "analises.yml",
+  quentes: "quentes.yml",
 };
 // Ações novas não exigem trocar este código: um nome simples (letras, números e hífen)
 // aciona o arquivo .github/workflows/<nome>.yml, se ele existir no repositório.
@@ -24,11 +26,37 @@ const wfFor = (job) => JOBS[job] || (/^[a-z0-9-]{3,40}$/.test(job) ? `${job}.yml
 
 // ---------- Agenda: horários das edições, editados na página agenda.html ----------
 const TZ = "America/Sao_Paulo";
-const AGENDAVEIS = { noticias: "Edições de notícias", programa: "Pauta do programa" }; // ações que a agenda pode disparar
+// ações que a agenda pode disparar, com o nome mostrado em agenda.html
+const AGENDAVEIS = {
+  noticias: "Edição de notícias (6h)",
+  programa: "Pauta do programa",
+  pautas: "Pauta do dia seguinte",
+  analises: "Análise por período",
+  quentes: "Alerta de pauta quente",
+  coleta: "Coleta rápida do Instagram",
+  "coleta-completa": "Coleta completa do Instagram",
+};
+// inputs enviados no disparo agendado (cada workflow declara agendado; a coleta também declara completa)
+const INPUTS_AGENDA = {
+  coleta: { agendado: "sim", completa: "false" },
+  "coleta-completa": { agendado: "sim", completa: "true" },
+};
+const inputsAgenda = (job) => INPUTS_AGENDA[job] || { agendado: "sim" };
 const JANELA_MIN = 20; // se um tique de 5 em 5 minutos falhar, ainda dispara até 20 minutos depois do horário
 const TODOS_DIAS = [0, 1, 2, 3, 4, 5, 6]; // 0 = domingo
+const UTEIS = [1, 2, 3, 4, 5];
+// Horários de Brasília. Substituem os crons que ficavam nos workflows do GitHub.
 const PADRAO = [
+  { id: "coleta-completa", job: "coleta-completa", hora: "04:20", dias: TODOS_DIAS, ativo: true },
+  { id: "coleta-hora", job: "coleta", hora: "00:35", dias: TODOS_DIAS, ativo: true, repetir: 60 },
   { id: "ed-manha", job: "noticias", hora: "05:00", dias: TODOS_DIAS, ativo: true },
+  { id: "analises", job: "analises", hora: "05:40", dias: TODOS_DIAS, ativo: true },
+  { id: "quentes-1", job: "quentes", hora: "08:52", dias: TODOS_DIAS, ativo: true },
+  { id: "programa", job: "programa", hora: "09:15", dias: UTEIS, ativo: true },
+  { id: "quentes-2", job: "quentes", hora: "11:52", dias: TODOS_DIAS, ativo: true },
+  { id: "quentes-3", job: "quentes", hora: "14:52", dias: TODOS_DIAS, ativo: true },
+  { id: "quentes-4", job: "quentes", hora: "17:52", dias: TODOS_DIAS, ativo: true },
+  { id: "pautas", job: "pautas", hora: "19:40", dias: TODOS_DIAS, ativo: true },
 ];
 const agoraSP = (d = new Date()) => {
   const p = new Intl.DateTimeFormat("en-CA", {
@@ -56,7 +84,12 @@ const limparAgenda = (arr) => {
     let id = /^[a-z0-9-]{2,24}$/.test(String(x.id || "")) ? String(x.id) : "h" + Math.random().toString(36).slice(2, 8);
     while (ids.has(id)) id = "h" + Math.random().toString(36).slice(2, 8);
     ids.add(id);
-    return { id, job, hora, dias, ativo: x.ativo !== false };
+    const repetir = Number(x.repetir || 0);
+    if (repetir && (!Number.isInteger(repetir) || repetir < 30 || repetir > 720))
+      throw new Error(`Repetição inválida na linha ${i + 1} (de 30 a 720 minutos).`);
+    const out = { id, job, hora, dias, ativo: x.ativo !== false };
+    if (repetir) out.repetir = repetir;
+    return out;
   });
 };
 const lerAgenda = async (env) => {
@@ -91,27 +124,38 @@ const dispararAgendado = async (env, job) => {
   if (last && last.status !== "completed" && Date.now() - new Date(last.created_at).getTime() < 60 * 60e3)
     return { ok: true, resultado: "já em andamento, não duplicou" };
   const d = await ghx(env, `/actions/workflows/${wf}/dispatches`, {
-    method: "POST", body: JSON.stringify({ ref: "main", inputs: { agendado: "sim" } }),
+    method: "POST", body: JSON.stringify({ ref: "main", inputs: inputsAgenda(job) }),
   });
   if (d.status === 204) return { ok: true, resultado: "disparado" };
   return { ok: false, resultado: `GitHub respondeu ${d.status}: ${(await d.text()).slice(0, 160)}` };
 };
+// Horário (em minutos do dia) que vale agora para o item, ou null. Com repetir, o item
+// dispara a cada N minutos a partir da hora marcada até o fim do dia.
+const slotAtual = (it, min) => {
+  const alvo = hm(it.hora);
+  if (!it.repetir) return min >= alvo && min < alvo + JANELA_MIN ? alvo : null;
+  if (min < alvo) return null;
+  const s = alvo + Math.floor((min - alvo) / it.repetir) * it.repetir;
+  return min < s + Math.min(JANELA_MIN, it.repetir) ? s : null;
+};
+const hhmm = (m) => `${String(Math.floor(m / 60)).padStart(2, "0")}:${String(m % 60).padStart(2, "0")}`;
 const rodarAgenda = async (env) => {
   if (!env.AGENDA || !env.GH_TOKEN) return;
   const itens = await lerAgenda(env);
   const n = agoraSP();
   for (const it of itens) {
-    if (!it.ativo || !it.dias.includes(n.dia)) continue;
-    // Notícias automáticas só na edição das 06h. 12h e 19h ficam no botão do GitHub.
-    // A agenda salva no KV pode ainda ter os horários antigos; este filtro ignora.
+    if (!it.ativo || !it.dias.includes(n.dia) || !JOBS[it.job]) continue;
+    // Notícias automáticas só na edição das 06h. 12h e 19h ficam no botão do painel.
     if (it.job === "noticias" && (n.min < 5 * 60 || n.min >= 8 * 60)) continue;
-    const alvo = hm(it.hora);
-    if (n.min < alvo || n.min >= alvo + JANELA_MIN) continue;
-    if ((await env.AGENDA.get(`ult:${it.id}`)) === n.data) continue;
-    await env.AGENDA.put(`ult:${it.id}`, n.data, { expirationTtl: 172800 }); // marca antes, para nunca disparar duas vezes
+    const slot = slotAtual(it, n.min);
+    if (slot === null) continue;
+    const marca = it.repetir ? `${n.data} ${hhmm(slot)}` : n.data;
+    if ((await env.AGENDA.get(`ult:${it.id}`)) === marca) continue;
+    await env.AGENDA.put(`ult:${it.id}`, marca, { expirationTtl: 172800 }); // marca antes, para nunca disparar duas vezes
     let res;
     try { res = await dispararAgendado(env, it.job); } catch (e) { res = { ok: false, resultado: "erro: " + String(e).slice(0, 120) }; }
-    await anotar(env, { id: it.id, job: it.job, hora: it.hora, ok: res.ok, resultado: res.resultado });
+    // a coleta de hora em hora não enche o log (que guarda só 30 linhas); falhas entram sempre
+    if (!(it.repetir && res.ok)) await anotar(env, { id: it.id, job: it.job, hora: it.repetir ? hhmm(slot) : it.hora, ok: res.ok, resultado: res.resultado });
   }
 };
 
@@ -215,7 +259,7 @@ export default {
       const itens = await lerAgenda(env);
       const ultimos = {};
       for (const it of itens) ultimos[it.id] = (await env.AGENDA.get(`ult:${it.id}`)) || null;
-      return json({ itens, ultimos, log: await lerLog(env), agora: agoraSP(), cron: !!env.AGENDA });
+      return json({ itens, ultimos, jobs: AGENDAVEIS, log: await lerLog(env), agora: agoraSP(), cron: !!env.AGENDA });
     }
 
     return json({ error: "Rota desconhecida." }, 404);

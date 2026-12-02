@@ -1,9 +1,13 @@
 name: Alerta de pauta quente
 
 on:
-  schedule:
-    - cron: "52 11,14,17,20 * * *"   # 08h52, 11h52, 14h52 e 17h52 em Brasília
+  # Horários (08h52, 11h52, 14h52 e 17h52 de Brasília) na agenda do painel (Worker da Cloudflare).
   workflow_dispatch:
+    inputs:
+      agendado:
+        description: "sim = disparo do agendador do painel (Worker da Cloudflare); deixe nao no botão"
+        required: false
+        default: "nao"
 
 permissions:
   contents: write
