@@ -54,7 +54,7 @@ jobs:
           H=$(date +%F)
           # só conta como "já gerada" se a pauta tiver itens próprios; um arquivo criado apenas por itens avulsos não basta
           G=$(python3 -c "import json;p=json.load(open('programa/$H.json'));n=sum(1 for i in p.get('itens',[]) if not (i.get('avulsa') or i.get('pedido')));print(p.get('generated','') if n>=3 else '')" 2>/dev/null || true)
-          if [ "${{ github.event_name }}" = "schedule" ] && [[ "$G" == $H* ]] && [[ "${G:11:5}" > "08:00" ]]; then echo "skip=1" >> "$GITHUB_OUTPUT"; echo "::notice::Pauta de hoje já gerada às ${G:11:5}; nada a fazer."; fi
+          if [ "${{ github.event.inputs.agendado }}" = "sim" ] && [ "${{ github.event.inputs.refazer }}" != "sim" ] && [[ "$G" == $H* ]] && [[ "${G:11:5}" > "08:00" ]]; then echo "skip=1" >> "$GITHUB_OUTPUT"; echo "::notice::Pauta de hoje já gerada às ${G:11:5}; nada a fazer."; fi
       - name: Gerar pauta do programa com IA
         id: ia
         if: steps.chk.outputs.skip != '1'
