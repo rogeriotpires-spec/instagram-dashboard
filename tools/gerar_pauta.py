@@ -622,11 +622,12 @@ def _normalizar_option(opt, tipo, permitidas):
     rende = bool(tl.get("rende"))
     timeline = {"rende": rende}
     if rende:
-        timeline["angle"] = sem_travessao((tl.get("angle") or "").strip())
+        timeline["angle"] = sem_travessao(_campo_str(tl.get("angle")))
         if not timeline["angle"]:
-            raise ValueError(f"timeline.angle vazio em '{title}'")
+            # sem ângulo não há artigo, mas a option continua válida
+            timeline = {"rende": False, "motivo": "Ângulo de artigo não informado."}
     else:
-        timeline["motivo"] = sem_travessao((tl.get("motivo") or tl.get("angle") or "").strip()) or "Não sustenta artigo agora."
+        timeline["motivo"] = sem_travessao(_campo_str(tl.get("motivo") or tl.get("angle"))) or "Não sustenta artigo agora."
     out = {
         "title": title,
         "tone": sem_travessao(_campo_str(opt.get("tone"))),
@@ -638,7 +639,7 @@ def _normalizar_option(opt, tipo, permitidas):
         "timeline": timeline,
     }
     if opt.get("desdobramento"):
-        out["desdobramento"] = sem_travessao(str(opt.get("desdobramento")).strip())
+        out["desdobramento"] = sem_travessao(_campo_str(opt.get("desdobramento")))
     if tipo == "i":
         estilo = _normalizar_style(opt.get("style"), title)
         art = opt.get("art_text") or []
@@ -670,9 +671,9 @@ def _normalizar_option(opt, tipo, permitidas):
         if not (6 <= len(out["slides"]) <= 10):
             raise ValueError(f"carrossel '{title}' precisa de 6 a 10 slides (veio {len(out['slides'])})")
         if opt.get("style"):
-            out["style"] = (opt.get("style") or "").strip()
+            out["style"] = _campo_str(opt.get("style"))
         if opt.get("prompt"):
-            out["prompt"] = sem_travessao((opt.get("prompt") or "").strip())
+            out["prompt"] = sem_travessao(_campo_str(opt.get("prompt")))
         if opt.get("art_text"):
             art = opt.get("art_text")
             if isinstance(art, str):
@@ -697,7 +698,7 @@ def _normalizar_option(opt, tipo, permitidas):
                 slides = [slides]
             out["slides"] = [sem_travessao(str(x)) for x in slides if str(x).strip()]
         if opt.get("style"):
-            out["style"] = (opt.get("style") or "").strip()
+            out["style"] = _campo_str(opt.get("style"))
     else:
         raise ValueError(f"tipo de slot desconhecido: {tipo}")
     if not out.get("caption"):
@@ -711,39 +712,55 @@ def normalizar_pauta(bruto, dia, gerado, slots_esperados, permitidas, excluidos_
     if TRAVESSAO_RE.search(json.dumps(bruto, ensure_ascii=False)):
         bruto = sem_travessao(bruto)
     slots_in = bruto.get("slots") or []
+    if isinstance(slots_in, dict):
+        slots_in = list(slots_in.values())
     if len(slots_in) != len(slots_esperados):
-        raise ValueError(f"esperava {len(slots_esperados)} slots, veio {len(slots_in)}")
-    slots = []
+        print(f"aviso: esperava {len(slots_esperados)} slots, veio {len(slots_in)}; sigo com os que vieram", file=sys.stderr)
+    slots, problemas = [], []
     for esp, s in zip(slots_esperados, slots_in):
         if not isinstance(s, dict):
-            raise ValueError("slot inválido")
-        tipo = s.get("type") or esp["type"]
-        if tipo != esp["type"]:
-            raise ValueError(f"slot type {tipo} != {esp['type']}")
+            problemas.append(f"slot {esp['time']} inválido")
+            continue
+        tipo = esp["type"]  # o tipo do slot é o da grade, não o que o modelo escreveu
         opts = s.get("options") or []
         if isinstance(opts, dict):
             opts = list(opts.values())
-        if len(opts) != 2:
-            raise ValueError(f"slot {esp['time']} precisa de 2 options, veio {len(opts)}")
+        boas = []
+        for o in opts:
+            try:
+                boas.append(_normalizar_option(o, tipo, permitidas))
+            except (ValueError, TypeError, AttributeError) as e:
+                # descarta só a option ruim; a outra segue
+                problemas.append(str(e))
+                print(f"aviso: option descartada no slot {esp['time']}: {e}", file=sys.stderr)
+            if len(boas) == 2:
+                break
+        if not boas:
+            problemas.append(f"slot {esp['time']} sem option válida")
+            continue
         slots.append({
             "time": esp["time"],
             "type": esp["type"],
-            "kind": sem_travessao((s.get("kind") or esp.get("kind") or "").strip()),
-            "options": [_normalizar_option(o, tipo, permitidas) for o in opts],
+            "kind": sem_travessao(_campo_str(s.get("kind") or esp.get("kind"))),
+            "options": boas,
         })
+    if not slots:
+        raise ValueError("nenhum slot válido: " + "; ".join(problemas[:4]))
     doc = {
         "date": dia.isoformat(),
         "weekday": weekday_de(dia),
         "generated": gerado,
-        "summary": sem_travessao((bruto.get("summary") or "").strip()),
+        "summary": sem_travessao(_campo_str(bruto.get("summary"))) or "Conteúdo do dia: " + "; ".join(
+            s["options"][0]["title"] for s in slots[:3]
+        ) + ".",
         "agenda": limpar_agenda(bruto.get("agenda") or []),
         "slots": slots,
         "excluidos": excluidos_hoje or [],
     }
-    if not doc["summary"]:
-        raise ValueError("summary vazio")
+    if problemas:
+        doc["avisos"] = problemas[:10]
     if TRAVESSAO_RE.search(json.dumps(doc, ensure_ascii=False)):
-        raise ValueError("ainda há travessão no JSON")
+        doc = sem_travessao(doc)
     return doc
 
 
@@ -808,6 +825,7 @@ def gerar(dia=None, agora=None):
     arquivo = ROOT / "pautas" / f"{dia.isoformat()}.json"
     aviso = None
     ultimo_erro = None
+    melhor = None
     for tentativa in range(1, 4):
         mensagens = [
             {"role": "system", "content": _prompt_sistema(insumos.get("seguidores"))},
@@ -829,6 +847,13 @@ def gerar(dia=None, agora=None):
             aviso = str(e)
             print(f"tentativa {tentativa} falhou: {e}", file=sys.stderr)
             continue
+        if melhor is None or _n_options(doc) >= _n_options(melhor):
+            melhor = doc
+        if _n_options(doc) < 2 * len(insumos["slots"]) and tentativa < 3:
+            ultimo_erro = ValueError("pauta incompleta: " + "; ".join(doc.get("avisos") or []))
+            aviso = "Algumas options vieram inválidas e foram descartadas; refaça todas completas:\n" + "\n".join(doc.get("avisos") or [])
+            print(f"tentativa {tentativa}: {ultimo_erro}", file=sys.stderr)
+            continue
         _gravar(doc, arquivo)
         codigo, texto = _rodar_repeticao(arquivo)
         if codigo == 0:
@@ -842,7 +867,19 @@ def gerar(dia=None, agora=None):
         ultimo_erro = RuntimeError(texto.strip() or "repetição")
         aviso = "O verificador de repetição recusou a pauta:\n" + texto
         print(f"tentativa {tentativa}: repetição\n{texto}", file=sys.stderr)
+    if melhor is not None:
+        # três tentativas sem pauta perfeita: publica a melhor versão válida, com aviso
+        _gravar(melhor, arquivo)
+        atualizar_index(dia)
+        print(f"aviso: publiquei a melhor versão após 3 tentativas ({_n_options(melhor)} options); último problema: {ultimo_erro}", file=sys.stderr)
+        print(f"pauta gravada em {arquivo}")
+        _escrever_output(arquivo, dia)
+        return arquivo
     raise SystemExit(f"não consegui gerar uma pauta válida: {ultimo_erro}")
+
+
+def _n_options(doc):
+    return sum(len(s.get("options") or []) for s in (doc or {}).get("slots") or [])
 
 
 def _self_test():
@@ -927,13 +964,32 @@ def _self_test():
     b2["slots"][0]["options"] = {"A": b2["slots"][0]["options"][0], "B": b2["slots"][0]["options"][1]}
     assert len(normalizar_pauta(b2, datetime(2026, 11, 20).date(), "2026-11-19T20:00:00-03:00", slots, permitidas, [])["slots"][0]["options"]) == 2
 
+    # option com url inventada sai sozinha; o slot segue com a outra
+    ruim = json.loads(json.dumps(bruto))
+    ruim["slots"][0]["options"][0]["sources"] = [{"name": "Fake", "url": "https://inventado.example/x"}]
+    d_ruim = normalizar_pauta(ruim, datetime(2026, 11, 20).date(), "2026-11-19T20:00:00-03:00", slots, permitidas, [])
+    assert len(d_ruim["slots"][0]["options"]) == 1 and any("fonte válida" in a for a in d_ruim["avisos"])
+    assert _n_options(d_ruim) == _n_options(doc) - 1
+    # todas as options ruins: aí sim falha (o gerar tenta de novo)
+    pior = json.loads(json.dumps(bruto))
+    for sl in pior["slots"]:
+        for op in sl["options"]:
+            op["sources"] = [{"name": "Fake", "url": "https://inventado.example/x"}]
     try:
-        ruim = json.loads(json.dumps(bruto))
-        ruim["slots"][0]["options"][0]["sources"] = [{"name": "Fake", "url": "https://inventado.example/x"}]
-        normalizar_pauta(ruim, datetime(2026, 11, 20).date(), "2026-11-19T20:00:00-03:00", slots, permitidas, [])
-        raise SystemExit("deveria recusar url inventada")
+        normalizar_pauta(pior, datetime(2026, 11, 20).date(), "2026-11-19T20:00:00-03:00", slots, permitidas, [])
+        raise SystemExit("deveria recusar pauta sem nenhuma option válida")
     except ValueError as e:
-        assert "fonte válida" in str(e)
+        assert "nenhum slot válido" in str(e)
+    # duration numérica, summary vazio e timeline.angle como lista não derrubam
+    b3 = json.loads(json.dumps(bruto))
+    b3["summary"] = ""
+    for sl in b3["slots"]:
+        for op in sl["options"]:
+            op["duration"] = 45
+            op["timeline"] = {"rende": True, "angle": ["Custo", "do ajuste"]}
+    d3 = normalizar_pauta(b3, datetime(2026, 11, 20).date(), "2026-11-19T20:00:00-03:00", slots, permitidas, [])
+    assert d3["summary"].startswith("Conteúdo do dia")
+    assert d3["slots"][0]["options"][0]["timeline"]["angle"] == "Custo, do ajuste"
 
     # faces como lista e style vazio não derrubam a option (só normalizam)
     opt_i = {
