@@ -1,9 +1,13 @@
 name: Análise por período
 
 on:
-  schedule:
-    - cron: "40 8 * * *"   # 05h40 em Brasília, depois da atualização diária dos dados
+  # Horário (05h40 de Brasília, depois da coleta completa das 04h20) na agenda do painel (Worker da Cloudflare).
   workflow_dispatch:
+    inputs:
+      agendado:
+        description: "sim = disparo do agendador do painel (Worker da Cloudflare); deixe nao no botão"
+        required: false
+        default: "nao"
 
 permissions:
   contents: write

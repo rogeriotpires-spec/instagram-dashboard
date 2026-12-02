@@ -1,9 +1,13 @@
 name: Gerar pauta do dia seguinte
 
 on:
-  schedule:
-    - cron: "40 22 * * *"   # 19h40 em Brasília
+  # Horário (19h40 de Brasília) na agenda do painel (Worker da Cloudflare).
   workflow_dispatch:
+    inputs:
+      agendado:
+        description: "sim = disparo do agendador do painel (Worker da Cloudflare); deixe nao no botão"
+        required: false
+        default: "nao"
 
 permissions:
   contents: write
@@ -42,7 +46,7 @@ jobs:
         id: chk
         run: |
           A=$(date -d tomorrow +%F); H=$(date +%F); G=$(python3 -c "import json;print(json.load(open('pautas/$A.json')).get('generated',''))" 2>/dev/null || true)
-          if [ "${{ github.event_name }}" = "schedule" ] && [[ "$G" == $H* ]] && [[ "${G:11:5}" > "15:00" ]]; then echo "skip=1" >> "$GITHUB_OUTPUT"; echo "::notice::Conteúdo de amanhã já gerado hoje às ${G:11:5} pelo botão; mantido."; fi
+          if [ "${{ github.event.inputs.agendado }}" = "sim" ] && [[ "$G" == $H* ]] && [[ "${G:11:5}" > "15:00" ]]; then echo "skip=1" >> "$GITHUB_OUTPUT"; echo "::notice::Conteúdo de amanhã já gerado hoje às ${G:11:5} pelo botão; mantido."; fi
       - name: Gerar pauta com IA
         id: ia
         if: steps.chk.outputs.skip != '1'

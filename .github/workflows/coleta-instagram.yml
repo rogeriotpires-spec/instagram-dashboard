@@ -1,11 +1,15 @@
 name: Coleta API do Instagram
 
 on:
-  schedule:
-    - cron: "20 7 * * *"   # 04:20 em Brasília: coleta completa (posts de 180 dias, conta, público) e build completo do painel
-    - cron: "35 * * * *"   # de hora em hora: coleta rápida (seguidores por hora e stories, que somem em 24h)
+  # Horários na agenda do painel (agenda.html, Worker da Cloudflare, pontual):
+  # 04h20 coleta completa (completa=true) e de hora em hora, aos 35 minutos, a coleta rápida.
+  # O cron do GitHub atrasava horas e pulava execuções (25 de ~175 em 7 dias).
   workflow_dispatch:
     inputs:
+      agendado:
+        description: "sim = disparo do agendador do painel"
+        required: false
+        default: "nao"
       completa:
         description: "Coleta completa (posts de 180 dias, conta e público), como a das 4h20"
         type: boolean
@@ -23,7 +27,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 50
     env:
-      FULL: ${{ github.event.schedule == '20 7 * * *' || inputs.completa == true }}
+      FULL: ${{ github.event.inputs.completa == 'true' }}
     steps:
       - uses: actions/checkout@v4
 
@@ -36,8 +40,8 @@ jobs:
           IG_TOKEN: ${{ secrets.IG_TOKEN }}
           GH_TOKEN: ${{ secrets.GH_SECRETS_TOKEN }}
         run: |
-          # Renova uma vez por semana (domingo)
-          if [ "$(date -u +%u)" = "7" ]; then
+          # Renova uma vez por semana: na coleta completa de domingo (04h20 de Brasília)
+          if [ "$FULL" = "true" ] && [ "$(TZ=America/Sao_Paulo date +%u)" = "7" ]; then
             NEW=$(curl -s "https://graph.instagram.com/refresh_access_token?grant_type=ig_refresh_token&access_token=${IG_TOKEN}" | python3 -c "import sys,json;print(json.load(sys.stdin).get('access_token',''))")
             if [ -n "$NEW" ]; then
               echo "::add-mask::$NEW"
