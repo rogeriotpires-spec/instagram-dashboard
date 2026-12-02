@@ -550,8 +550,12 @@ def _trend_liga_item(nome, itens):
     return None
 
 
+def trend_livre(t):
+    return notas.trend_livre(t)
+
+
 def _trends_candidatos(trends, itens):
-    """Só trends com relação lexical a uma matéria, sem reality/entretenimento."""
+    """Trends com relação lexical a uma matéria ou, sem matéria, políticos/volume alto; nunca reality/entretenimento."""
     saida = []
     for t in trends or []:
         nome = (t.get("nome") or "").strip()
@@ -560,7 +564,7 @@ def _trends_candidatos(trends, itens):
         n = notas.norm(nome).replace("#", "").replace(" ", "")
         if any(x in n for x in ("fazendeiro", "aclinica", "ficafran", "ficaserginho", "malipe", "globoplay")):
             continue
-        if _trend_liga_item(nome, itens) is None:
+        if _trend_liga_item(nome, itens) is None and not trend_livre(t):
             continue
         saida.append(t)
     return saida
@@ -578,7 +582,9 @@ def redigir_trends(itens, trends, completar):
     sistema = (
         "Você escolhe assuntos em alta no X que interessam ao perfil de Rogerio Pires: "
         "política, governo, eleição, STF, segurança, economia no bolso, imprensa, Rio, educação, inovação. "
-        "Descarte entretenimento, novela, jogo e futebol sem desdobramento político. "
+        "Descarte entretenimento, novela, música, celebridade, marca, jogo e futebol sem desdobramento político. "
+        "Trend político ou de volume alto pode entrar mesmo sem notícia ligada (item_id vazio): "
+        "aí sobre descreve só o que o nome do trend já diz, sem inventar fato. "
         "sobre tem 1 ou 2 frases só com fato que esteja nas notícias da edição ou no próprio nome do trend; "
         "não invente. Hashtag que acusa alguém de crime é 'hashtag de ataque', não fato. "
         "leitura é exatamente 'a favor da direita', 'ataque à direita' ou 'neutro'. "
@@ -625,9 +631,9 @@ def redigir_trends(itens, trends, completar):
         ligado = _trend_liga_item(base.get("nome") or "", itens)
         if item_id is None and ligado is not None:
             item_id = ligado["id"]
-        if item_id is None:
+        if item_id is None and not (trend_livre(base) and (t.get("sobre") or "").strip()):
             continue
-        if ligado is not None and item_id != ligado["id"]:
+        if item_id is not None and ligado is not None and item_id != ligado["id"]:
             # o modelo ligou em matéria que não contém o nome do trend
             if not ({w for w in notas.tokens(base.get("nome") or "") if len(w) >= 5} & notas.tokens(
                 (por_titulo[item_id].get("title") or "") + " " + (por_titulo[item_id].get("summary") or "")
@@ -638,11 +644,15 @@ def redigir_trends(itens, trends, completar):
             o = por_titulo[item_id]["outlets"][0]
             fonte = {"name": o["name"], "url": o["url"]}
         ligado = por_titulo.get(item_id) or {}
+        if not item_id:
+            # trend livre (político ou volume alto): sem matéria ligada, o uso olha o próprio trend
+            ligado = {"title": base.get("nome") or "", "summary": t.get("sobre") or "", "segment": "politica" if notas.trend_livre(base) else ""}
         saida.append({
             "nome": base.get("nome"),
             "volume": base.get("volume"),
             "url": base.get("url"),
-            "sobre": notas.sem_travessao((ligado.get("title") or t.get("sobre") or base.get("nome") or "").strip()),
+            "sem_materia": not item_id,
+            "sobre": notas.sem_travessao(((ligado.get("title") if item_id else t.get("sobre")) or base.get("nome") or "").strip()),
             "leitura": leitura,
             "uso": notas.uso_coerente(t.get("uso") or "", ligado),
             "item_id": item_id,
@@ -1356,6 +1366,11 @@ def montar_edicao(coleta, cfg, trends, completar):
         "top": top,
         "items": itens,
         "x_trends": xtrends,
+        # lista bruta (só alfabeto latino) para o painel mostrar tudo o que estava em alta na hora da edição
+        "x_trends_lista": [
+            {"nome": t.get("nome"), "volume": t.get("volume"), "url": t.get("url"), "politico": bool(t.get("politico"))}
+            for t in (trends or [])[:30] if t.get("nome")
+        ],
     }
 
 

@@ -68,6 +68,7 @@ jobs:
           python3 tools/noticias_notas.py --self-test
           python3 tools/modelos_ia.py --self-test
           python3 tools/coleta_noticias.py --self-test
+          python3 tools/coleta_trends.py --self-test
           python3 tools/editar_com_ia.py --self-test
           python3 tools/noticias_reparar.py --self-test
           python3 tools/qa_edicao.py --self-test

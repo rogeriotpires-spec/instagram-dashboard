@@ -389,13 +389,17 @@ def limpar_trends(trends, itens):
                 if notas.trend_casa_no_item(nome, it):
                     item_id = it.get("id")
                     break
-        if item_id is None:
-            # sem matéria correspondente, o trend não entra na edição
+        if item_id is None and not notas.trend_livre(t):
+            # sem matéria correspondente, só trend político ou de volume alto entra
             continue
         if notas.eh_entretenimento(nome, "", sobre):
             continue
         ligado = por_id.get(item_id) or {}
-        sobre = notas.sem_travessao((ligado.get("title") or sobre or nome).strip())
+        if item_id:
+            sobre = notas.sem_travessao((ligado.get("title") or sobre or nome).strip())
+        else:
+            sobre = notas.sem_travessao((sobre or nome).strip())
+            ligado = {"title": nome, "summary": sobre}
         uso = notas.uso_coerente(t.get("uso") or "", ligado)
         vistos.add(chave)
         saida.append({
@@ -573,6 +577,11 @@ def conferir_graves(edicao, cfg):
 
 
 def _self_test():
+    livres = limpar_trends([
+        {"nome": "#ForaLula", "sobre": "Hashtag pede a saída de Lula", "uso": "", "item_id": "x"},
+        {"nome": "Ferrugem", "sobre": "Cantor", "uso": "", "item_id": ""},
+    ], [])
+    assert [t["nome"] for t in livres] == ["#ForaLula"] and livres[0]["item_id"] is None, livres
     assert desenrolar_url("https://redir.folha.com.br/redir/x/*https://www1.folha.uol.com.br/poder/abc.shtml") == "https://www1.folha.uol.com.br/poder/abc.shtml"
     assert _id_google("https://news.google.com/rss/articles/CBMihwFB?oc=5") == "CBMihwFB"
     assert link_combina_fato(
