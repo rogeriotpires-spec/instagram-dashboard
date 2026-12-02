@@ -441,7 +441,7 @@ def ler_pagina(url, limite=4000):
     desc = re.search(r'<meta[^>]+name=["\']description["\'][^>]+content=["\'](.*?)["\']', html, re.I) or \
         re.search(r'<meta[^>]+content=["\'](.*?)["\'][^>]+name=["\']description["\']', html, re.I)
     def limpa(s):
-        s = re.sub(r"<[^>]+>", "", s or "")
+        s = _html.unescape(re.sub(r"<[^>]+>", "", s or ""))
         return re.sub(r"\s+", " ", s).strip()
     return {
         "url": url,
@@ -452,6 +452,137 @@ def ler_pagina(url, limite=4000):
         "text": extrair_corpo(html),
     }
 
+
+
+# ---------- Fontes de reserva para pedidos com link que não dá para ler (G1, X) ----------
+_STOP_BUSCA = set("""a o os as de da do das dos e em no na nos nas um uma para por com sem que se ao aos
+pelo pela mais menos sobre apos após entre ate até diz veja entenda noticia noticias""".split())
+
+
+def _sem_acento(t):
+    import unicodedata
+    t = unicodedata.normalize("NFD", str(t or "").lower())
+    return "".join(c for c in t if unicodedata.category(c) != "Mn")
+
+
+def palavras_busca(texto_item):
+    return [w for w in re.findall(r"[a-z0-9]+", _sem_acento(texto_item)) if len(w) >= 3 and w not in _STOP_BUSCA]
+
+
+def eh_link_x(url):
+    host = urllib.parse.urlparse(url or "").netloc.lower()
+    return host.endswith("x.com") or host.endswith("twitter.com")
+
+
+def eh_link_g1(url):
+    return "g1.globo.com" in (url or "")
+
+
+def termo_de_url(url):
+    """Assunto de um link que não se lê: busca do X (q=...), ou o slug do endereço (G1 e outros)."""
+    if not url:
+        return ""
+    u = urllib.parse.urlparse(url)
+    if eh_link_x(url):
+        q = urllib.parse.parse_qs(u.query).get("q") or []
+        return urllib.parse.unquote_plus(q[0]).strip() if q else ""
+    partes = [p for p in u.path.split("/") if p]
+    if not partes:
+        return ""
+    slug = re.sub(r"\.(ghtml|html|htm|shtml|php)$", "", partes[-1])
+    if slug in ("amp", "index") and len(partes) > 1:
+        slug = re.sub(r"\.(ghtml|html|htm)$", "", partes[-2])
+    slug = re.sub(r"[-_]+", " ", slug)
+    slug = re.sub(r"\b(19|20)\d{2}\b", " ", slug) if len(palavras_busca(slug)) > 4 else slug
+    return re.sub(r"\s+", " ", slug).strip()
+
+
+def buscar_google_news(termo, n=5, timeout=15):
+    """Manchetes do Google Notícias (RSS público) para um termo. Cada item: url, titulo, fonte, publicado."""
+    termo = (termo or "").strip()
+    if not termo:
+        return []
+    url = "https://news.google.com/rss/search?" + urllib.parse.urlencode({"q": termo, "hl": "pt-BR", "gl": "BR", "ceid": "BR:pt-419"})
+    try:
+        req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 PainelRogerrio/1.0"})
+        with urllib.request.urlopen(req, timeout=timeout) as r:
+            xml = r.read(600_000).decode("utf-8", "replace")
+    except Exception as e:
+        print(f"aviso: Google Notícias sem resposta para {termo!r}: {type(e).__name__}", file=sys.stderr)
+        return []
+    out = []
+    for bloco in re.findall(r"<item>(.*?)</item>", xml, re.S):
+        def tag(nome):
+            m = re.search(rf"<{nome}[^>]*>(.*?)</{nome}>", bloco, re.S)
+            return _html.unescape(re.sub(r"<!\[CDATA\[|\]\]>", "", m.group(1))).strip() if m else ""
+        titulo, fonte = tag("title"), tag("source")
+        if fonte and titulo.endswith(" - " + fonte):
+            titulo = titulo[: -len(fonte) - 3].strip()
+        link = tag("link")
+        if not titulo or not link.startswith("http"):
+            continue
+        out.append({"url": link, "titulo": sem_travessao(titulo), "fonte": fonte, "publicado": tag("pubDate")})
+        if len(out) >= n:
+            break
+    return out
+
+
+def manchetes_parecidas(termo, edicoes=3, minimo=0.6):
+    """Matérias das últimas edições do portal com o mesmo assunto (título e resumo), com os links dos portais."""
+    chave = set(palavras_busca(termo))
+    if len(chave) < 2:
+        return []
+    ix = ler_json(ROOT / "noticias" / "index.json") or {}
+    achados = []
+    for nome in list(reversed(ix.get("editions") or []))[:edicoes]:
+        ed = ler_json(ROOT / "noticias" / f"{nome}.json") or {}
+        for it in ed.get("items") or []:
+            alvo = set(palavras_busca((it.get("title") or "") + " " + (it.get("summary") or "")[:400]))
+            if not alvo:
+                continue
+            comuns = {w for w in chave & alvo if not w.isdigit()}
+            nota = len(chave & alvo) / len(chave)
+            if nota >= minimo and len(comuns) >= 2:
+                achados.append((nota, nome, it))
+    achados.sort(key=lambda x: -x[0])
+    return [{"edicao": nome, "nota": round(nota, 2), "item": it} for nota, nome, it in achados[:2]]
+
+
+def paginas_de_reserva(url, pedido="", n=4):
+    """Para link que não se lê (G1 bloqueia, X pede login): monta páginas a partir das matérias do
+    portal sobre o mesmo assunto (links de outros portais, lidos de verdade) e do Google Notícias.
+    O link do pedido entra como fonte quando não é do X, com título e resumo vindos dessas buscas."""
+    termo = termo_de_url(url) if url else ""
+    if not termo or (eh_link_x(url) and not urllib.parse.urlparse(url).query):
+        termo = (pedido or "").strip()
+    termo = re.sub(r"https?://\S+", " ", termo).strip()[:160]
+    paginas, vistos = [], set()
+    gn = buscar_google_news(termo, n=n)
+    # a manchete do Google Notícias descreve melhor o fato do que o slug do link
+    for m in manchetes_parecidas(gn[0]["titulo"] if gn else termo):
+        it = m["item"]
+        for o in (it.get("outlets") or [])[:6]:
+            u = (o or {}).get("url") or ""
+            if not u.startswith("http") or eh_link_g1(u) or u in vistos:
+                continue
+            pag = ler_pagina(u)
+            if pag:
+                vistos.add(u)
+                paginas.append(pag)
+            if len(paginas) >= 2:
+                break
+        if paginas:
+            break
+    for g in gn:
+        if g["url"] in vistos:
+            continue
+        vistos.add(g["url"])
+        paginas.append({"url": g["url"], "title": g["titulo"], "description": f"Manchete de {g['fonte'] or 'portal'} no Google Notícias ({g['publicado']}). Só a manchete: não acrescente detalhe que ela não traz.", "so_manchete": True})
+    if url and not eh_link_x(url) and url not in vistos:
+        base = paginas[0] if paginas else None
+        titulo = (gn[0]["titulo"] if gn else "") or (base or {}).get("title") or termo
+        paginas.insert(0, {"url": url, "title": titulo, "description": f"Link do pedido (não foi possível ler a página; assunto: {termo}). Use os fatos das outras páginas.", "so_manchete": True})
+    return termo, paginas
 
 
 def parse_iso(valor):
