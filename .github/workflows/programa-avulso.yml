@@ -39,6 +39,13 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+      - name: Juntar pedidos feitos em sequência (um lote, um PDF)
+        if: github.event_name == 'issues'
+        run: |
+          # Quem inclui vários itens seguidos abre várias issues. Esta execução espera um pouco e
+          # processa todas as issues abertas de uma vez; as execuções seguintes acham a fila vazia
+          # e terminam em segundos, sem gerar outro PDF.
+          sleep 45
       - name: Esperar a vez (outra ação mexendo no mesmo arquivo)
         env:
           GH_TOKEN: ${{ github.token }}
@@ -63,9 +70,11 @@ jobs:
       - name: Publicar
         if: steps.ia.outputs.changed == '1'
         run: |
+          DATA="${{ steps.ia.outputs.data }}"
+          # mesmo verificador da pauta do programa: o regular repetido do avulso já foi cortado no script
+          if [ -n "$DATA" ] && [ -f "programa/$DATA.json" ]; then python3 tools/repeticao.py "programa/$DATA.json"; fi
           git add programa/
           if ! git diff --cached --quiet; then
-            DATA="${{ steps.ia.outputs.data }}"
             MSG=$(python3 -c "from datetime import date; d=date.fromisoformat('$DATA' or date.today().isoformat()); print(f'Pauta avulsa {d.day:02d}/{d.month:02d}')")
             git commit -m "$MSG"
             ok=0
