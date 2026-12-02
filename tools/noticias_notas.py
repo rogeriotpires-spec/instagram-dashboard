@@ -508,6 +508,9 @@ SINAIS_TREND_EDITORIAL = (
     "governo", "ministro", "ministerio", "eleicao", "tse", "tcu", "pgr",
     "ipca", "inflacao", "imposto", "tarifa", "orcamento", "fiscal", "dolar",
     "selic", "banco central", "fazenda publica", "pf", "planalto",
+    "pib", "inss", "cpi", "cpmi", "corrupcao", "haddad", "alckmin", "gleisi", "janones", "boulos",
+    "tarcisio", "michelle", "nikolas", "eduardo bolsonaro", "flavio bolsonaro", "gonet", "dino",
+    "impeachment", "anistia", "censura", "foralula", "lula ladrao",
 )
 
 
@@ -552,6 +555,23 @@ def trend_nome_ambiguo(nome, trend=None):
         return True
     contexto = norm(_texto_do_trend(bruto, trend))
     return not any(e in contexto for e in exigidos)
+
+
+TREND_VOLUME_ALTO = 50000
+
+
+def trend_livre(t):
+    """Trend político ou de volume alto pode entrar sem matéria ligada na edição."""
+    nome = (t.get("nome") or "").strip()
+    if not nome or eh_entretenimento(nome) or trend_nome_ambiguo(nome, t):
+        return False
+    n = norm(re.sub(r"([a-zà-ú])([A-ZÀ-Ú])", r"\1 \2", nome)).replace("#", " ")
+    if t.get("politico") or any(contem_termo(n, k) for k in SINAIS_TREND_EDITORIAL):
+        return True
+    try:
+        return int(t.get("volume") or 0) >= TREND_VOLUME_ALTO
+    except (TypeError, ValueError):
+        return False
 
 
 def trend_casa_no_item(nome, item, trend=None):
@@ -876,6 +896,11 @@ def _self_test():
     assert peso_voce_codigo("Ingressos para a Copa do Mundo Feminina esgotam", "", "esportes") == 3
     assert peso_voce_codigo("El Salvador inicia julgamento de gangue", "", "internacional") == 3
     assert peso_voce_codigo("Trump impõe tarifa ao Brasil", "", "internacional") == 10
+    assert trend_livre({"nome": "#ForaLula"}) and trend_livre({"nome": "Moraes"})
+    assert trend_livre({"nome": "O PIB"})
+    assert trend_livre({"nome": "Padre Júlio Lancellotti", "volume": 80000})
+    assert not trend_livre({"nome": "Ferrugem", "volume": 1000})
+    assert not trend_livre({"nome": "A Fazenda", "volume": 900000})
     print("noticias_notas: ok")
 
 
