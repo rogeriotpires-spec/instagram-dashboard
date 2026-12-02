@@ -1,47 +1,47 @@
 {
-  "generated": "2026-11-22T13:36:03-03:00",
+  "generated": "2026-12-02T03:05:02-03:00",
   "dias": 90,
   "period": {
-    "start": "2026-08-24",
-    "end": "2026-11-21"
+    "start": "2026-09-03",
+    "end": "2026-12-01"
   },
-  "compare": "2026-05-26 a 2026-08-23",
-  "headline": "Nos últimos 90 dias, o Instagram teve 43.310.876 views, aumento de 285,8% em relação ao trimestre anterior.",
+  "compare": "2026-06-05 a 2026-09-02",
+  "headline": "Em 90 dias, 42.504.058 views (+200,5%) e 67.669 comentários em 159 posts, com alcance médio diário de 156.877 e 50.755 novos seguidores.",
   "kpis": [
     {
       "label": "Views recebidas pela conta",
-      "value": "43,31 mi",
-      "delta": "+285,8%",
+      "value": "42,5 mi",
+      "delta": "+200,5%",
       "dir": "up"
     },
     {
       "label": "Novos seguidores",
-      "value": "48.729",
+      "value": "50.755",
       "delta": "sem comparação",
       "dir": "na"
     },
     {
       "label": "Deixaram de seguir",
-      "value": "2.770",
+      "value": "3.228",
       "delta": "sem comparação",
       "dir": "na"
     },
     {
       "label": "Compartilhamentos recebidos",
-      "value": "792 mil",
+      "value": "825 mil",
       "delta": "sem comparação",
       "dir": "na"
     },
     {
       "label": "Comentários recebidos",
-      "value": "56.793",
+      "value": "67.669",
       "delta": "sem comparação",
       "dir": "na"
     },
     {
       "label": "Alcance médio por dia",
-      "value": "166 mil",
-      "delta": "+164,5%",
+      "value": "157 mil",
+      "delta": "+124%",
       "dir": "up"
     }
   ],
@@ -50,58 +50,57 @@
       "title": "O que funcionou",
       "status": "good",
       "status_label": "Repetir",
-      "diagnosis": "Posts de opinião como 'Fica a reflexão.' (Dd8pQedtGZL) e 'Ninguém aguenta mais o Lula e o PT!' (Dd08gl4tibs) tiveram mais de 900 mil views cada, atraindo muitos seguidores.",
+      "diagnosis": "Posts de opinião como 'Fica a reflexão.' com 1.237.959 views e 1.188 seguidores ganhos foram destaque, mostrando força do conteúdo opinativo.",
       "actions": [
-        "Continue focando em temas de opinião relevantes.",
-        "Produza conteúdos que gerem debates.",
-        "Use formatos que geram alto alcance.",
-        "Aposte em temas polêmicos para engajamento."
+        "Mantenha foco em posts opinativos e reflexivos.",
+        "Aposte em imagens impactantes para opinião.",
+        "Estimule compartilhamentos para ampliar alcance."
       ],
       "posts": [
-        "Dd8pQedtGZL",
-        "Dd08gl4tibs"
+        "Dd8pQedtGZL"
       ]
     },
     {
       "title": "O que não funcionou",
       "status": "warn",
       "status_label": "Ajustar",
-      "diagnosis": "Posts com baixa performance, como 'O STF virou um manicômio institucional' (Dc3EY5cNint) com 537 views, indicam necessidade de ajustes em temas ou formatos.",
+      "diagnosis": "Alguns reels com baixo desempenho, como 'O STF virou um manicômio institucional' com 537 views, mostram que nem todo conteúdo político tem boa recepção.",
       "actions": [
-        "Revise conteúdos que não performam.",
-        "Teste novos formatos e abordagens.",
-        "Analise o público para alinhar temas.",
-        "Aposte em conteúdos mais dinâmicos."
+        "Refine abordagem em temas sensíveis.",
+        "Teste formatos mais leves para assuntos polêmicos.",
+        "Monitore feedback para ajustar conteúdo."
       ],
       "posts": [
         "Dc3EY5cNint"
       ]
     },
     {
-      "title": "Maior mudança positiva: views",
+      "title": "Maior aumento: views totais e alcance",
       "status": "good",
       "status_label": "Repetir",
-      "diagnosis": "Views aumentaram 285,8%, mostrando crescimento consistente e expressivo do perfil.",
+      "diagnosis": "Views aumentaram 200,5% e alcance médio diário 124%, com posts como 'Fiz a conta do primeiro para o segundo turno e ela não…' alcançando mais de 680 mil pessoas.",
       "actions": [
-        "Mantenha frequência e qualidade das postagens.",
-        "Explore novos temas que atraem público.",
+        "Continue investindo em temas políticos relevantes.",
         "Use dados para otimizar horários de postagem.",
-        "Invista em conteúdos que geram alto alcance."
+        "Aposte em vídeos longos e explicativos."
       ],
-      "posts": []
+      "posts": [
+        "De8Q_S9MAJt"
+      ]
     },
     {
-      "title": "Maior mudança negativa: alcance médio diário",
+      "title": "Maior queda: posts com menos de 1.000 views",
       "status": "warn",
       "status_label": "Ajustar",
-      "diagnosis": "Alcance médio diário subiu 164,5%, mas ainda pode ser melhor explorado para ampliar visibilidade.",
+      "diagnosis": "Posts com menos de 1.000 views, como 'Se liga!!!' com 864 views, indicam que alguns conteúdos precisam de revisão.",
       "actions": [
-        "Ajuste estratégias para ampliar alcance.",
-        "Use anúncios para potencializar posts.",
-        "Aposte em conteúdos virais e compartilháveis.",
-        "Monitore desempenho para ajustes contínuos."
+        "Avalie temas e formatos desses posts.",
+        "Melhore qualidade visual e narrativa.",
+        "Considere eliminar conteúdos com baixo desempenho."
       ],
-      "posts": []
+      "posts": [
+        "De6lr9Ft3I5"
+      ]
     }
   ]
 }

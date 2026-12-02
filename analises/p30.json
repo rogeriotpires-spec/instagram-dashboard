@@ -1,106 +1,107 @@
 {
-  "generated": "2026-11-22T13:36:03-03:00",
+  "generated": "2026-12-02T03:05:02-03:00",
   "dias": 30,
   "period": {
-    "start": "2026-10-23",
-    "end": "2026-11-21"
+    "start": "2026-11-02",
+    "end": "2026-12-01"
   },
-  "compare": "2026-09-23 a 2026-10-22",
-  "headline": "Nos últimos 30 dias, o Instagram teve 15.047.388 views, queda de 13,5% em relação ao mês anterior.",
+  "compare": "2026-10-03 a 2026-11-01",
+  "headline": "Em 30 dias, 5.707.926 views (-76,0%) e 18.264 comentários (-50,0%) em 27 posts, com queda de 78,0% em novos seguidores.",
   "kpis": [
     {
       "label": "Views recebidas pela conta",
-      "value": "15,05 mi",
-      "delta": "−13,5%",
+      "value": "5,71 mi",
+      "delta": "−76%",
       "dir": "down"
     },
     {
       "label": "Novos seguidores",
-      "value": "30.393",
-      "delta": "+132,4%",
-      "dir": "up"
-    },
-    {
-      "label": "Deixaram de seguir",
-      "value": "2.020",
-      "delta": "+277,6%",
+      "value": "7.512",
+      "delta": "−78%",
       "dir": "down"
     },
     {
+      "label": "Deixaram de seguir",
+      "value": "1.433",
+      "delta": "−1,2%",
+      "dir": "up"
+    },
+    {
       "label": "Compartilhamentos recebidos",
-      "value": "318 mil",
-      "delta": "−15,2%",
+      "value": "168 mil",
+      "delta": "−61,8%",
       "dir": "down"
     },
     {
       "label": "Comentários recebidos",
-      "value": "25.338",
-      "delta": "+16,2%",
-      "dir": "up"
+      "value": "18.264",
+      "delta": "−50%",
+      "dir": "down"
     },
     {
       "label": "Alcance médio por dia",
-      "value": "140 mil",
-      "delta": "−46%",
+      "value": "49.575",
+      "delta": "−81,2%",
       "dir": "down"
     }
   ],
   "cards": [
     {
       "title": "O que funcionou",
-      "status": "good",
-      "status_label": "Repetir",
-      "diagnosis": "Posts como 'Fiz a conta do primeiro para o segundo turno e ela não…' (De8Q_S9MAJt) alcançaram 983.172 views e 19.590 compartilhamentos, mantendo o interesse em política.",
+      "status": "warn",
+      "status_label": "Ajustar",
+      "diagnosis": "Posts de opinião como 'Agora sim, ninguém invade minha internet!' geraram 32 seguidores e bom alcance, mostrando potencial em temas pessoais e opinativos.",
       "actions": [
-        "Continue investindo em vídeos explicativos sobre política.",
-        "Use dados para criar conteúdos aprofundados.",
-        "Explore temas eleitorais e análises.",
-        "Incentive compartilhamentos para ampliar alcance."
+        "Aumente a frequência de posts de opinião.",
+        "Explore formatos variados para esses temas.",
+        "Engaje seguidores com chamadas para ação."
       ],
       "posts": [
-        "De8Q_S9MAJt"
+        "DgFjjHAt7c_"
       ]
     },
     {
       "title": "O que não funcionou",
       "status": "bad",
-      "status_label": "Ajustar",
-      "diagnosis": "Houve queda de 15,2% em compartilhamentos e 46% no alcance médio diário, indicando menor distribuição e visibilidade dos posts.",
+      "status_label": "Atenção",
+      "diagnosis": "Queda acentuada em views (-76%) e novos seguidores (-78%) indica perda de alcance e atração. Postagens recentes como 'A picanha virou abóbora...' tiveram baixo desempenho.",
       "actions": [
-        "Revise estratégias para aumentar alcance.",
-        "Teste novos horários de postagem.",
-        "Invista em conteúdos que incentivem compartilhamento.",
-        "Aposte em formatos variados para atrair público."
-      ],
-      "posts": []
-    },
-    {
-      "title": "Maior mudança positiva: novos seguidores",
-      "status": "good",
-      "status_label": "Repetir",
-      "diagnosis": "Novos seguidores cresceram 132,4%, com destaque para posts de opinião como 'Flávio Livre.' (DfBOEyBsDWf) que gerou 284 seguidores.",
-      "actions": [
-        "Produza mais conteúdos de opinião para atrair seguidores.",
-        "Use chamadas para seguir o perfil.",
-        "Interaja com novos seguidores para fidelizar.",
-        "Monitore temas que atraem mais seguidores."
+        "Revise estratégia de conteúdo para ampliar alcance.",
+        "Invista em reels com maior potencial viral.",
+        "Reforce promoção cruzada em outras redes."
       ],
       "posts": [
-        "DfBOEyBsDWf"
+        "DgaLqCPth7L"
       ]
     },
     {
-      "title": "Maior mudança negativa: alcance médio diário",
-      "status": "bad",
-      "status_label": "Ajustar",
-      "diagnosis": "Alcance médio diário caiu 46%, o que reduz a exposição geral dos posts e pode impactar o crescimento.",
+      "title": "Maior aumento: seguidores em post de opinião",
+      "status": "good",
+      "status_label": "Repetir",
+      "diagnosis": "Posts de opinião como 'Agora sim, ninguém invade minha internet!' e 'O brasileiro já entrou na escala 6 por 1.' atraíram seguidores consistentemente.",
       "actions": [
-        "Ajuste horários e frequência de postagens.",
-        "Use anúncios para aumentar alcance.",
-        "Aposte em conteúdos virais e compartilháveis.",
-        "Analise concorrência para identificar oportunidades."
+        "Produza mais conteúdo opinativo.",
+        "Use imagens e textos que provoquem reflexão.",
+        "Estimule compartilhamentos para ampliar alcance."
       ],
-      "posts": []
+      "posts": [
+        "DgFjjHAt7c_",
+        "Df8HkZuNtxs"
+      ]
+    },
+    {
+      "title": "Maior queda: engajamento geral",
+      "status": "bad",
+      "status_label": "Atenção",
+      "diagnosis": "Engajamento geral caiu, com menos shares e saves, e posts com baixo desempenho como 'Zumbi resistiu.' com 5.401 views e 9 comentários.",
+      "actions": [
+        "Ajuste temas para maior relevância.",
+        "Teste novos formatos e horários.",
+        "Incentive interações com perguntas e enquetes."
+      ],
+      "posts": [
+        "Df96zRdtevy"
+      ]
     }
   ]
 }

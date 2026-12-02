@@ -1,17 +1,17 @@
 {
-  "generated": "2026-11-22T13:36:03-03:00",
+  "generated": "2026-12-02T03:05:02-03:00",
   "dias": 1,
   "period": {
-    "start": "2026-11-21",
-    "end": "2026-11-21"
+    "start": "2026-12-01",
+    "end": "2026-12-01"
   },
   "compare": "média dos 7 dias anteriores",
-  "headline": "No dia 21/11/2026, o Instagram teve 470.495 views, aumento de 530,7% em relação à média dos 7 dias anteriores.",
+  "headline": "Em 1 dia, 303.854 views (+55,7%) e 1.602 comentários (+37,1%) em 1 reel.",
   "kpis": [
     {
       "label": "Views recebidas pela conta",
-      "value": "470 mil",
-      "delta": "+530,7%",
+      "value": "304 mil",
+      "delta": "+55,7%",
       "dir": "up"
     },
     {
@@ -28,21 +28,21 @@
     },
     {
       "label": "Compartilhamentos recebidos",
-      "value": "11.496",
-      "delta": "+350,2%",
-      "dir": "up"
+      "value": "2.603",
+      "delta": "−31,6%",
+      "dir": "down"
     },
     {
       "label": "Comentários recebidos",
-      "value": "436",
-      "delta": "+93,3%",
+      "value": "1.602",
+      "delta": "+37,1%",
       "dir": "up"
     },
     {
       "label": "Alcance médio por dia",
-      "value": "295 mil",
-      "delta": "+1134,3%",
-      "dir": "up"
+      "value": "9.106",
+      "delta": "−61,9%",
+      "dir": "down"
     }
   ],
   "cards": [
@@ -50,53 +50,56 @@
       "title": "O que funcionou",
       "status": "good",
       "status_label": "Repetir",
-      "diagnosis": "Mesmo sem publicações no dia, o alcance médio diário subiu 1134,3% e as contas com interação aumentaram 333,6%. Isso indica forte engajamento com conteúdos anteriores.",
+      "diagnosis": "O único post do dia foi o reel 'A picanha virou abóbora, ovo e agora vai virar inseto.' com 2.881 views e 8 comentários, superando a média da semana anterior em views e comentários.",
       "actions": [
-        "Continue promovendo conteúdos que geram alto engajamento.",
-        "Monitore o desempenho dos posts anteriores para entender o pico.",
-        "Aproveite para interagir com seguidores ativos.",
-        "Planeje publicações para manter o interesse elevado."
+        "Produza mais reels curtos com temas políticos atuais.",
+        "Mantenha o formato de vídeo dinâmico e direto.",
+        "Explore temas que gerem comentários para aumentar o engajamento."
       ],
-      "posts": []
+      "posts": [
+        "DgaLqCPth7L"
+      ]
     },
     {
       "title": "O que não funcionou",
       "status": "warn",
       "status_label": "Ajustar",
-      "diagnosis": "Não houve publicações no dia, o que pode limitar o crescimento orgânico e o engajamento futuro.",
+      "diagnosis": "Apesar do aumento em views e comentários, os shares caíram 31,6% e o alcance médio diário caiu 61,9%, indicando menor distribuição do conteúdo.",
       "actions": [
-        "Retome as publicações diárias para manter o público engajado.",
-        "Diversifique formatos para testar respostas.",
-        "Planeje conteúdos que incentivem compartilhamentos e comentários.",
-        "Avalie o calendário editorial para evitar dias sem posts."
+        "Incentive o compartilhamento com chamadas claras.",
+        "Teste horários diferentes para publicação.",
+        "Avalie o uso de legendas para ampliar o alcance."
       ],
-      "posts": []
+      "posts": [
+        "DgaLqCPth7L"
+      ]
     },
     {
-      "title": "Maior aumento: alcance médio diário",
+      "title": "Maior aumento: views",
       "status": "good",
       "status_label": "Repetir",
-      "diagnosis": "O alcance médio diário subiu 1134,3%, um salto significativo que mostra que o conteúdo anterior continua atraindo visualizações.",
+      "diagnosis": "Views subiram 55,7% em relação à média dos 7 dias anteriores, impulsionadas pelo reel do dia 1.",
       "actions": [
-        "Continue investindo em conteúdos com alto alcance.",
-        "Use dados de alcance para ajustar horários de postagem.",
-        "Explore temas que geram maior visibilidade.",
-        "Analise o perfil dos seguidores alcançados."
+        "Continue investindo em reels com temas políticos.",
+        "Monitore o desempenho para identificar padrões de sucesso."
       ],
-      "posts": []
+      "posts": [
+        "DgaLqCPth7L"
+      ]
     },
     {
-      "title": "Maior aumento: shares",
-      "status": "good",
-      "status_label": "Repetir",
-      "diagnosis": "Compartilhamentos cresceram 350,2%, indicando que os seguidores estão distribuindo o conteúdo para suas redes.",
+      "title": "Maior queda: alcance médio diário",
+      "status": "bad",
+      "status_label": "Atenção",
+      "diagnosis": "O alcance médio diário caiu 61,9%, o que pode limitar o crescimento da audiência e engajamento futuro.",
       "actions": [
-        "Incentive compartilhamentos com chamadas claras.",
-        "Crie conteúdos que provoquem reações e debates.",
-        "Use hashtags relevantes para ampliar alcance.",
-        "Monitore quais posts são mais compartilhados."
+        "Revise estratégias de distribuição e hashtags.",
+        "Considere parcerias para ampliar alcance.",
+        "Analise se o conteúdo está alinhado com o público-alvo."
       ],
-      "posts": []
+      "posts": [
+        "DgaLqCPth7L"
+      ]
     }
   ]
 }

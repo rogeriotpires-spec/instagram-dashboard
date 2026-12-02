@@ -1,47 +1,47 @@
 {
-  "generated": "2026-11-22T13:36:03-03:00",
+  "generated": "2026-12-02T03:05:02-03:00",
   "dias": 60,
   "period": {
-    "start": "2026-09-23",
-    "end": "2026-11-21"
+    "start": "2026-10-03",
+    "end": "2026-12-01"
   },
-  "compare": "2026-07-25 a 2026-09-22",
-  "headline": "Nos últimos 60 dias, o Instagram teve 32.434.186 views, aumento de 59,5% em relação ao bimestre anterior.",
+  "compare": "2026-08-04 a 2026-10-02",
+  "headline": "Em 60 dias, 29.533.081 views (+37,4%) e 54.759 comentários (+324,2%) em 98 posts, com crescimento de 361,8% em novos seguidores.",
   "kpis": [
     {
       "label": "Views recebidas pela conta",
-      "value": "32,43 mi",
-      "delta": "+59,5%",
+      "value": "29,53 mi",
+      "delta": "+37,4%",
       "dir": "up"
     },
     {
       "label": "Novos seguidores",
-      "value": "43.469",
-      "delta": "+726,4%",
+      "value": "41.721",
+      "delta": "+361,8%",
       "dir": "up"
     },
     {
       "label": "Deixaram de seguir",
-      "value": "2.555",
-      "delta": "+1088,4%",
+      "value": "2.883",
+      "delta": "+735,7%",
       "dir": "down"
     },
     {
       "label": "Compartilhamentos recebidos",
-      "value": "692 mil",
-      "delta": "+594,2%",
+      "value": "609 mil",
+      "delta": "+182,8%",
       "dir": "up"
     },
     {
       "label": "Comentários recebidos",
-      "value": "47.142",
-      "delta": "+388,5%",
+      "value": "54.759",
+      "delta": "+324,2%",
       "dir": "up"
     },
     {
       "label": "Salvamentos recebidos",
-      "value": "84.104",
-      "delta": "+593,5%",
+      "value": "81.914",
+      "delta": "+326,3%",
       "dir": "up"
     }
   ],
@@ -50,57 +50,57 @@
       "title": "O que funcionou",
       "status": "good",
       "status_label": "Repetir",
-      "diagnosis": "Posts de opinião como 'Fica a reflexão.' (Dd8pQedtGZL) tiveram 1.237.927 views e 1.188 seguidores ganhos, mostrando forte atração por temas opinativos.",
+      "diagnosis": "Posts como 'Fiz a conta do primeiro para o segundo turno e ela não…' tiveram quase 1 milhão de views e 210 comentários, impulsionando o crescimento.",
       "actions": [
-        "Produza mais posts de opinião com temas atuais.",
-        "Estimule seguidores a comentar e compartilhar.",
-        "Use formatos variados para manter interesse.",
-        "Aposte em análises profundas e reflexivas."
+        "Continue produzindo reels políticos detalhados.",
+        "Explore vídeos explicativos e análises.",
+        "Mantenha frequência alta de publicações."
       ],
       "posts": [
-        "Dd8pQedtGZL"
+        "De8Q_S9MAJt"
       ]
     },
     {
       "title": "O que não funcionou",
       "status": "warn",
       "status_label": "Ajustar",
-      "diagnosis": "Posts com baixa visualização, como 'Se liga!!!' (De6lr9Ft3I5) com 864 views, indicam que alguns conteúdos não engajam.",
+      "diagnosis": "Alguns reels com baixa performance, como 'Se liga!!!' com 864 views, indicam necessidade de melhorar conteúdo ou formato em posts menos populares.",
       "actions": [
-        "Revise temas e formatos que não performam.",
-        "Teste conteúdos mais curtos e diretos.",
-        "Analise feedback dos seguidores.",
-        "Aposte em conteúdos com maior potencial viral."
+        "Analise motivos de baixo desempenho.",
+        "Ajuste duração e estilo dos vídeos.",
+        "Teste temas alternativos para esses posts."
       ],
       "posts": [
         "De6lr9Ft3I5"
       ]
     },
     {
-      "title": "Maior mudança positiva: shares",
+      "title": "Maior aumento: comentários e saves",
       "status": "good",
       "status_label": "Repetir",
-      "diagnosis": "Compartilhamentos subiram 594,2%, aumentando a distribuição orgânica dos posts.",
+      "diagnosis": "Comentários cresceram 324,2% e saves 326,3%, mostrando maior engajamento qualitativo, com posts como 'Lula não ganhou a eleição.' gerando 663 comentários e 4.037 saves.",
       "actions": [
-        "Incentive compartilhamentos com chamadas claras.",
-        "Crie conteúdos que provoquem reações.",
-        "Use hashtags relevantes para ampliar alcance.",
-        "Monitore posts mais compartilhados para replicar."
+        "Estimule comentários com perguntas diretas.",
+        "Crie conteúdo que incentive salvar para referência.",
+        "Interaja com seguidores para manter engajamento."
       ],
-      "posts": []
+      "posts": [
+        "DfZXNLStwXv"
+      ]
     },
     {
-      "title": "Maior mudança negativa: contas com interação média diária",
+      "title": "Maior queda: posts de menor alcance",
       "status": "warn",
       "status_label": "Ajustar",
-      "diagnosis": "Contas com interação média diária subiram 75%, mas ainda há espaço para melhorar o engajamento qualitativo.",
+      "diagnosis": "Posts com menos de 2.000 views, como 'Sabe se isso é IA?' com 1.350 views, indicam que nem todos os conteúdos alcançam o público esperado.",
       "actions": [
-        "Estimule comentários e saves.",
-        "Responda interações para aumentar engajamento.",
-        "Use enquetes e perguntas nos stories.",
-        "Promova lives para interação direta."
+        "Reavalie temas e formatos desses posts.",
+        "Use dados para focar no que gera mais views.",
+        "Invista em edição para melhorar qualidade visual."
       ],
-      "posts": []
+      "posts": [
+        "DeKCMhiNIxP"
+      ]
     }
   ]
 }

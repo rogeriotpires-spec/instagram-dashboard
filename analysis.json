@@ -1,49 +1,49 @@
 {
-  "generated": "2026-11-22T13:36:03-03:00",
+  "generated": "2026-12-02T03:05:02-03:00",
   "period": {
-    "start": "2026-11-15",
-    "end": "2026-11-21"
+    "start": "2026-11-25",
+    "end": "2026-12-01"
   },
   "compare": {
-    "start": "2026-11-08",
-    "end": "2026-11-14"
+    "start": "2026-11-18",
+    "end": "2026-11-24"
   },
-  "headline": "Na semana de 15 a 21/11/2026, o Instagram teve 930.045 views, aumento de 6,9% em relação à semana anterior.",
+  "headline": "Em 7 dias, 1.370.321 views (-9,7%) e 8.151 comentários (+92,4%) em 5 posts, com queda de 60,8% em novos seguidores.",
   "kpis": [
     {
       "label": "Views recebidas pela conta",
-      "value": "930 mil",
-      "delta": "+6,9%",
-      "dir": "up"
+      "value": "1,37 mi",
+      "delta": "−9,7%",
+      "dir": "down"
     },
     {
       "label": "Novos seguidores",
-      "value": "816",
-      "delta": "−49,4%",
+      "value": "693",
+      "delta": "−60,8%",
       "dir": "down"
     },
     {
       "label": "Deixaram de seguir",
-      "value": "342",
-      "delta": "+8,2%",
-      "dir": "down"
+      "value": "280",
+      "delta": "−26,7%",
+      "dir": "up"
     },
     {
       "label": "Compartilhamentos recebidos",
-      "value": "25.645",
-      "delta": "+6%",
-      "dir": "up"
+      "value": "20.533",
+      "delta": "−34,5%",
+      "dir": "down"
     },
     {
       "label": "Comentários recebidos",
-      "value": "1.816",
-      "delta": "+23%",
+      "value": "8.151",
+      "delta": "+92,4%",
       "dir": "up"
     },
     {
-      "label": "Salvamentos recebidos",
-      "value": "2.186",
-      "delta": "−18,9%",
+      "label": "Alcance médio por dia",
+      "value": "19.373",
+      "delta": "−72,6%",
       "dir": "down"
     }
   ],
@@ -52,57 +52,58 @@
       "title": "O que funcionou",
       "status": "good",
       "status_label": "Repetir",
-      "diagnosis": "O post 'Engraçadinhos?' (Df-_XyhsPuG) teve 509.056 views, 12.043 compartilhamentos e 716 comentários, mostrando forte engajamento em política.",
+      "diagnosis": "Comentários cresceram 92,4%, com destaque para o post 'Senhoras e senhores, vossa alteza real: Elisabeth!!' que teve 132 comentários e 13 seguidores ganhos.",
       "actions": [
-        "Produza mais reels sobre política com tom provocativo.",
-        "Estimule comentários e compartilhamentos.",
-        "Use formatos curtos para manter atenção.",
-        "Aposte em temas atuais e polêmicos."
+        "Estimule debates nos posts para manter alta interação.",
+        "Produza mais conteúdo opinativo que gera comentários.",
+        "Use carrosséis para aprofundar temas e engajar."
       ],
       "posts": [
-        "Df-_XyhsPuG"
+        "DgOeEGTDF8W"
       ]
     },
     {
       "title": "O que não funcionou",
-      "status": "warn",
-      "status_label": "Ajustar",
-      "diagnosis": "Apesar do aumento em views e comentários, os saves caíram 18,9% e novos seguidores diminuíram 49,4%, indicando perda de interesse em conteúdos recentes.",
+      "status": "bad",
+      "status_label": "Atenção",
+      "diagnosis": "Views caíram 9,7% e shares tiveram queda de 34,5%, além da perda de 60,8% em novos seguidores, indicando necessidade de ajustes na atração e retenção.",
       "actions": [
-        "Crie conteúdos que incentivem salvar para consulta futura.",
-        "Analise motivos da queda em novos seguidores.",
-        "Teste novos formatos para atrair seguidores.",
-        "Faça enquetes para entender preferências."
-      ],
-      "posts": []
-    },
-    {
-      "title": "Maior mudança positiva: comentários",
-      "status": "good",
-      "status_label": "Repetir",
-      "diagnosis": "Comentários subiram 23%, com destaque para o post 'Engraçadinhos?' com 716 comentários, mostrando maior interação qualitativa.",
-      "actions": [
-        "Estimule debates nos posts.",
-        "Responda comentários para aumentar engajamento.",
-        "Use perguntas nos textos para gerar respostas.",
-        "Promova lives para interação direta."
+        "Avalie temas que atraem seguidores e ajuste o calendário editorial.",
+        "Invista em reels com maior potencial de compartilhamento.",
+        "Reforce chamadas para ação para seguir o perfil."
       ],
       "posts": [
-        "Df-_XyhsPuG"
+        "DgaLqCPth7L"
       ]
     },
     {
-      "title": "Maior mudança negativa: saves",
-      "status": "bad",
-      "status_label": "Ajustar",
-      "diagnosis": "Saves caíram 18,9%, o que pode indicar menor interesse em guardar conteúdos para depois.",
+      "title": "Maior aumento: comentários",
+      "status": "good",
+      "status_label": "Repetir",
+      "diagnosis": "Comentários quase dobraram, impulsionados por posts como 'Senhoras e senhores, vossa alteza real: Elisabeth!!' e 'Hoje a Espanha conta voto no papel.'",
       "actions": [
-        "Crie conteúdos úteis e informativos para salvar.",
-        "Use chamadas para ação para salvar posts.",
-        "Teste carrosséis com dicas e análises.",
-        "Avalie temas que geram mais saves."
+        "Continue a promover temas que geram debate.",
+        "Responda comentários para aumentar engajamento.",
+        "Use perguntas e enquetes para estimular participação."
       ],
-      "posts": []
+      "posts": [
+        "DgOeEGTDF8W",
+        "DgVx38JtMGm"
+      ]
+    },
+    {
+      "title": "Maior queda: novos seguidores",
+      "status": "bad",
+      "status_label": "Atenção",
+      "diagnosis": "Novos seguidores caíram 60,8%, mesmo com aumento nos comentários, sugerindo que o conteúdo não está convertendo visitantes em seguidores.",
+      "actions": [
+        "Inclua chamadas claras para seguir o perfil.",
+        "Ofereça conteúdo exclusivo para seguidores.",
+        "Analise a jornada do usuário para identificar barreiras."
+      ],
+      "posts": [
+        "DgOeEGTDF8W"
+      ]
     }
   ],
   "week_plan": [
@@ -111,13 +112,18 @@
       [
         [
           "r",
-          "20h",
-          "Política"
+          "8h",
+          "Política atual"
         ],
         [
           "i",
-          "19h",
-          "Opinião"
+          "12h",
+          "Opinião forte"
+        ],
+        [
+          "r",
+          "18h",
+          "Análise eleitoral"
         ]
       ]
     ],
@@ -126,13 +132,13 @@
       [
         [
           "r",
-          "18h",
-          "Política"
+          "7h30",
+          "Bastidores políticos"
         ],
         [
           "r",
-          "21h",
-          "Política"
+          "19h",
+          "Explicação de dados"
         ]
       ]
     ],
@@ -141,13 +147,13 @@
       [
         [
           "i",
-          "19h",
-          "Opinião"
+          "8h",
+          "Reflexão política"
         ],
         [
           "r",
           "20h",
-          "Política"
+          "Atualização de notícias"
         ]
       ]
     ],
@@ -156,13 +162,13 @@
       [
         [
           "r",
-          "20h",
-          "Política"
+          "9h",
+          "Debate político"
         ],
         [
-          "i",
-          "19h",
-          "Opinião"
+          "c",
+          "22h",
+          "Opinião em carrossel"
         ]
       ]
     ],
@@ -171,13 +177,13 @@
       [
         [
           "r",
-          "21h",
-          "Política"
+          "8h",
+          "Resumo semanal"
         ],
         [
           "r",
-          "18h",
-          "Política"
+          "19h",
+          "Polêmica do dia"
         ]
       ]
     ],
@@ -185,9 +191,14 @@
       "Sáb",
       [
         [
-          "i",
-          "20h",
-          "Opinião"
+          "s",
+          "Dia todo",
+          "Interação com seguidores"
+        ],
+        [
+          "r",
+          "18h",
+          "Vídeo explicativo"
         ]
       ]
     ],
@@ -195,14 +206,14 @@
       "Dom",
       [
         [
-          "r",
-          "19h",
-          "Política"
+          "i",
+          "11h",
+          "Opinião pessoal"
         ],
         [
-          "i",
-          "18h",
-          "Opinião"
+          "r",
+          "20h",
+          "Análise de discurso"
         ]
       ]
     ]
