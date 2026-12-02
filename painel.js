@@ -31,17 +31,32 @@ window.Painel = (() => {
     throw new Error("Senha incorreta.");
   }
   const sleep = ms => new Promise(r => setTimeout(r, ms));
-  const lastRun = wf => fetch(`${GH}/actions/workflows/${wf}/runs?per_page=1`, { cache: "no-store" })
+  const publico = wf => fetch(`${GH}/actions/workflows/${wf}/runs?per_page=1`, { cache: "no-store" })
     .then(r => r.ok ? r.json() : null).then(j => j && j.workflow_runs && j.workflow_runs[0]).catch(() => null);
+  /* Situação pelo Worker (token guardado lá); sem senha salva neste aparelho, cai na API pública do GitHub. */
+  async function status(wf, runId, since) {
+    const k = mem || ls.get("painel_key");
+    if (API && k) {
+      try {
+        const r = await fetch(API + "/status", { method: "POST", headers: { "Content-Type": "application/json", "X-Painel-Key": k },
+          body: JSON.stringify({ wf, run_id: runId || undefined, since: since ? since.toISOString() : undefined }) });
+        if (r.ok) { const j = await r.json(); return j.run || null }
+      } catch (e) {}
+    }
+    const run = await publico(wf);
+    return runId && run && run.id !== runId ? null : run;
+  }
+  const lastRun = wf => status(wf);
 
   /* Acompanha a execução: espera o GitHub terminar e o site publicar o arquivo novo. */
-  async function track({ wf, since, stamp, say, minutes = 12, labels = {}, after }) {
+  async function track({ wf, since, stamp, say, minutes = 12, labels = {}, after, runId }) {
     const base = await stamp().catch(() => null), t0 = Date.now();
     let finished = false;
     while (Date.now() - t0 < minutes * 60e3) {
       await sleep(finished ? 10000 : 20000);
       if (!finished) {
-        const run = await lastRun(wf);
+        // com run_id acompanha a execução deste clique; sem ele, a primeira criada depois do clique
+        const run = await status(wf, runId, runId ? null : since);
         if (!run || new Date(run.created_at) < since) { say(labels.wait || "Aguardando o GitHub começar…"); continue }
         if (run.status !== "completed") { say(labels.running || "Em andamento…"); continue }
         if (run.conclusion !== "success") { say("Não deu certo desta vez. Tente de novo em alguns minutos."); return false }
@@ -68,11 +83,12 @@ window.Painel = (() => {
           say("Enviando…");
           const j = await call("/run", { job });
           say(j.already ? "Já estava em andamento. Acompanhando…" : (labels && labels.running) || "Em andamento…");
+          var runId = j.run_id || null;
         } else {
           window.open(`https://github.com/${REPO}/actions/workflows/${wf}`, "_blank", "noopener");
           say("Na página do GitHub, clique em “Run workflow” e confirme no botão verde.");
         }
-        await track({ wf, since, stamp, say, minutes, labels, after });
+        await track({ wf, since, stamp, say, minutes, labels, after, runId: typeof runId !== "undefined" ? runId : null });
       } catch (e) { say(e.message) }
       btn.disabled = false;
     };
@@ -84,5 +100,5 @@ window.Painel = (() => {
     });
   }
 
-  return { API, REPO, call, wire, track, lastRun };
+  return { API, REPO, call, wire, track, lastRun, status };
 })();
