@@ -19,7 +19,7 @@ jobs:
       TZ: America/Sao_Paulo
       PAYLOAD: ${{ inputs.payload }}
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
       - name: Ler o pedido
         id: ped
         run: |
