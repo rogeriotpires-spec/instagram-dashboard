@@ -97,4 +97,34 @@ assert.equal(r.status, 200);
 assert.ok(j.itens.length >= 10 && j.jobs.pautas);
 const salvo = await worker.fetch(new Request("https://w/agenda/salvar", { method: "POST", headers: { "X-Painel-Key": "k" }, body: JSON.stringify({ itens: j.itens }) }), a.env);
 assert.equal(salvo.status, 200);
+// 8) clique no botão devolve o run_id da execução criada por ele; /status lê com o token do Worker
+{
+  const pedidos = [];
+  const env = { GH_TOKEN: "x", PAINEL_KEY: "k" };
+  const criado = new Date(Date.now() + 1000).toISOString();
+  globalThis.fetch = async (url, init = {}) => {
+    const u = String(url);
+    pedidos.push(u);
+    if (u.endsWith("/dispatches")) return new Response(null, { status: 204 });
+    if (u.includes("/actions/runs/777")) return new Response(JSON.stringify({ id: 777, path: ".github/workflows/noticias.yml", status: "in_progress", conclusion: null, created_at: criado }), { status: 200 });
+    if (u.includes("/actions/runs/888")) return new Response(JSON.stringify({ id: 888, path: ".github/workflows/pautas.yml", status: "completed" }), { status: 200 });
+    if (u.includes("event=workflow_dispatch")) return new Response(JSON.stringify({ workflow_runs: [{ id: 777, created_at: criado, status: "queued" }] }), { status: 200 });
+    return new Response(JSON.stringify({ workflow_runs: [{ id: 700, created_at: "2026-12-01T10:00:00Z", status: "completed", conclusion: "success" }] }), { status: 200 });
+  };
+  const post = (rota, corpo, chave = "k") => worker.fetch(new Request("https://w" + rota, { method: "POST", headers: { "X-Painel-Key": chave }, body: JSON.stringify(corpo) }), env);
+  const rr = await post("/run", { job: "noticias" });
+  const jr = await rr.json();
+  assert.equal(rr.status, 200);
+  assert.equal(jr.run_id, 777);
+  const st = await (await post("/status", { wf: "noticias.yml", run_id: 777 })).json();
+  assert.equal(st.run.id, 777);
+  assert.equal(st.run.status, "in_progress");
+  assert.equal((await post("/status", { wf: "noticias.yml", run_id: 888 })).status, 400); // run de outro workflow
+  assert.equal((await post("/status", { wf: "../segredo" })).status, 400);
+  assert.equal((await post("/status", { wf: "noticias.yml" }, "errada")).status, 401);
+  const ult = await (await post("/status", { job: "noticias" })).json();
+  assert.equal(ult.run.id, 700);
+  const depois = await (await post("/status", { wf: "noticias.yml", since: "2026-12-02T00:00:00Z" })).json();
+  assert.equal(depois.run, null);
+}
 console.log("painel-worker: ok");

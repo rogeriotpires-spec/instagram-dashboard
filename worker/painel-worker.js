@@ -190,6 +190,21 @@ export default {
           "Content-Type": "application/json",
         },
       });
+    const resumoRun = (x) => x && ({
+      id: x.id, status: x.status, conclusion: x.conclusion, created_at: x.created_at,
+      updated_at: x.updated_at, event: x.event, html_url: x.html_url,
+    });
+    const acharRun = async (wf, inicio, tentativas = 4) => {
+      for (let i = 0; i < tentativas; i++) {
+        await new Promise((ok) => setTimeout(ok, i === 0 ? 1200 : 2000));
+        const r = await gh(`/actions/workflows/${wf}/runs?event=workflow_dispatch&per_page=5`).catch(() => null);
+        if (!r || !r.ok) continue;
+        const runs = (await r.json()).workflow_runs || [];
+        const meu = runs.find((x) => new Date(x.created_at).getTime() >= inicio - 5000);
+        if (meu) return meu.id;
+      }
+      return null;
+    };
     const dispatch = async (job, inputs) => {
       const wf = wfFor(job);
       if (!wf) return { status: 400, body: { error: "Ação desconhecida." } };
@@ -198,8 +213,13 @@ export default {
       const last = r.ok ? ((await r.json()).workflow_runs || [])[0] : null;
       if (!inputs && last && last.status !== "completed")
         return { status: 200, body: { ok: true, already: true, started: last.created_at } };
+      const inicio = Date.now();
       const d = await gh(`/actions/workflows/${wf}/dispatches`, { method: "POST", body: JSON.stringify(inputs ? { ref: "main", inputs } : { ref: "main" }) });
-      if (d.status === 204) return { status: 200, body: { ok: true, started: new Date().toISOString() } };
+      if (d.status === 204) {
+        // acha a execução criada por ESTE clique, para o painel acompanhar ela e não a última qualquer
+        const run_id = await acharRun(wf, inicio);
+        return { status: 200, body: { ok: true, started: new Date(inicio).toISOString(), run_id } };
+      }
       return { status: 502, body: { error: `GitHub respondeu ${d.status}`, detail: (await d.text()).slice(0, 300) } };
     };
 
@@ -208,6 +228,27 @@ export default {
     if (url.pathname === "/run") {
       const r = await dispatch(String(input.job || ""));
       return json(r.body, r.status);
+    }
+
+    if (url.pathname === "/status") {
+      // situação de uma execução (run_id) ou da última de um workflow, lida com o token daqui:
+      // o site não depende mais da API pública do GitHub (60 consultas por hora por IP)
+      const wf = String(input.wf || "") || wfFor(String(input.job || "")) || "";
+      if (!/^[a-z0-9-]{3,40}\.yml$/.test(wf)) return json({ error: "Workflow inválido." }, 400);
+      const runId = Number(input.run_id || 0);
+      if (runId > 0) {
+        const r = await gh(`/actions/runs/${runId}`);
+        if (!r.ok) return json({ error: `GitHub respondeu ${r.status}` }, 502);
+        const run = await r.json();
+        if (!String(run.path || "").endsWith(`/${wf}`)) return json({ error: "Execução de outro workflow." }, 400);
+        return json({ ok: true, run: resumoRun(run) });
+      }
+      const r = await gh(`/actions/workflows/${wf}/runs?per_page=5`);
+      if (r.status === 404) return json({ ok: true, run: null });
+      if (!r.ok) return json({ error: `GitHub respondeu ${r.status}` }, 502);
+      const desde = input.since ? new Date(input.since).getTime() : 0;
+      const runs = ((await r.json()).workflow_runs || []).filter((x) => new Date(x.created_at).getTime() >= desde);
+      return json({ ok: true, run: resumoRun(runs[0] || null) });
     }
 
     if (url.pathname === "/acao") {
