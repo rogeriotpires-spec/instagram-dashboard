@@ -20,7 +20,7 @@ jobs:
       PAYLOAD: ${{ inputs.payload }}
       GH_TOKEN: ${{ github.token }}
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
       - name: Esperar a vez (outra ação mexendo no mesmo arquivo)
         run: python3 tools/esperar.py programa.yml programa-avulso.yml pautas.yml sob-demanda.yml quentes.yml pauta-excluir.yml
       - name: Excluir e publicar

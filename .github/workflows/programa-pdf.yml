@@ -22,7 +22,7 @@ jobs:
     env:
       TZ: America/Sao_Paulo
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
       - name: Gerar PDFs
         run: |
           npm i --silent --no-save playwright@1.47.2

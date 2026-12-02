@@ -29,13 +29,15 @@ jobs:
     env:
       FULL: ${{ github.event.inputs.completa == 'true' }}
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
 
       - name: Instalar ffprobe
         if: env.FULL == 'true'
         run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg >/dev/null
 
       - name: Renovar token do Instagram (vale 60 dias)
+        # o token que grava segredos só entra no passo da coleta completa (não nas 23 coletas rápidas do dia)
+        if: env.FULL == 'true'
         env:
           IG_TOKEN: ${{ secrets.IG_TOKEN }}
           GH_TOKEN: ${{ secrets.GH_SECRETS_TOKEN }}

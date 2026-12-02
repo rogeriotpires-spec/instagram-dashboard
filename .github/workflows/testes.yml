@@ -1,0 +1,50 @@
+name: Testes
+
+# Roda os testes de cada gerador em todo PR e em todo push na main.
+# Não publica nada, não chama a IA e não usa segredos.
+on:
+  pull_request:
+  push:
+    branches: [main]
+    paths:
+      - "tools/**"
+      - "worker/**"
+      - "painel.js"
+      - ".github/workflows/**"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: testes-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  testes:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      TZ: America/Sao_Paulo
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: "24"
+      - name: Testes dos geradores (Python)
+        run: |
+          set -e
+          for t in modelos_ia ia_comum noticias_notas editar_com_ia qa_edicao noticias_reparar \
+                   gerar_programa gerar_programa_avulso gerar_pauta gerar_analises coleta_trends; do
+            echo "::group::$t"
+            python3 "tools/$t.py" --self-test
+            echo "::endgroup::"
+          done
+      - name: Teste do Worker (agenda e status)
+        run: node worker/painel-worker.test.mjs
+      - name: Sintaxe do painel
+        run: node --check painel.js && node --check worker/painel-worker.js
+      - name: Workflows em YAML válido
+        run: |
+          python3 -m pip install -q pyyaml 2>/dev/null || true
+          python3 -c "import glob,yaml;[yaml.safe_load(open(f)) for f in glob.glob('.github/workflows/*.yml')];print('ok')"
