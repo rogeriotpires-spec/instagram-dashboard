@@ -340,7 +340,11 @@ def _prompt_redacao(grupos, por_id, recentes_txt, cfg):
         "abono, salário, INSS, FGTS, imposto, dólar, juros, Selic, fiscal, bolsa e PIB são economia; "
         "polícia, prisão, tráfico e homicídio são seguranca; escola, Enem e professor são educacao; "
         "clube, seleção e campeonato são esportes; pesquisa, vacina e tecnologia são ciencia; "
-        "Rio, Niterói, Paes e Castro são rio; país de fora, Trump, Ucrânia e China são internacional; "
+        "Rio, Niterói, Paes, Castro, Baixada Fluminense, Liesa, escola de samba e carnaval do Rio são rio "
+        "('escola de samba' não é educacao; 'fluminense' de lugar não é o clube); "
+        "país de fora (Trump, Ucrânia, China, Paraguai, Chile, El Salvador, Argentina, Venezuela) é internacional; "
+        "fato passado no Brasil NUNCA é internacional: alerta do Inmet, tempestade, chuva e Defesa Civil no Brasil "
+        "são rio quando no estado do Rio e ciencia (meteorologia) quando nacional; "
         "o resto de governo, Congresso, STF e eleição é politica. "
         "resumo tem exatamente 5 frases. Cada frase é um fato que já está na manchete ou na descrição/lead. "
         "Se o texto da fonte não sustenta a frase, não escreva a frase. Não invente contexto, repercussão nem número. "
@@ -487,7 +491,8 @@ def montar_itens(brutos, grupos, por_id, cfg, disponiveis, recentes_lista, dia):
             "cobertura": notas.cobertura(len(outlets)),
             "destaque": notas.destaque(outlets, tiers),
             "persistencia": notas.persistencia(bool(desd), viu, atravessa and bool(desd)),
-            "peso_voce": notas.peso_voce(bruto.get("peso_voce"), seg),
+            # por código: a nota não depende do palpite da IA (mesmo fato, mesma nota em toda edição)
+            "peso_voce": notas.peso_voce_codigo(titulo, resumo, seg),
         }
         flag, note = notas.assimetria(outlets, disponiveis)
         item = {
@@ -870,7 +875,8 @@ _CRITERIOS_SECAO = (
     "esportes: clube, seleção, campeonato, placar. "
     "ciencia: pesquisa, vacina, tecnologia. "
     "rio: fato do Rio de Janeiro, Niterói, baixada, Paes, Castro ou Alerj, e não uma notícia nacional que só cita RJ. "
-    "internacional: outro país, Trump, Ucrânia, China, guerra. "
+    "internacional: outro país (Trump, Ucrânia, China, Paraguai, Chile, El Salvador, Argentina), guerra; nunca fato passado no Brasil. "
+    "Liesa, escola de samba e carnaval do Rio são rio, não educacao. Alerta do Inmet ou tempestade no Brasil: rio se no estado do Rio, senão ciencia. "
 )
 
 
