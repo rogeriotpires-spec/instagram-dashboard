@@ -24,7 +24,7 @@ jobs:
     env:
       TZ: America/Sao_Paulo
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
       - name: Teste rápido do gerador
         run: |
           python3 tools/modelos_ia.py --self-test

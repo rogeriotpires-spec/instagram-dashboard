@@ -60,6 +60,8 @@ def configuracao():
             "chave": openai,
             "modelo": os.environ.get("OPENAI_MODEL") or "gpt-4.1-mini",
             "mini": os.environ.get("OPENAI_MODEL_MINI") or "gpt-4.1-mini",
+            # reserva de verdade: outro modelo, para quando o principal falha (antes os dois eram o mesmo)
+            "reserva": os.environ.get("OPENAI_MODEL_RESERVA") or "gpt-4.1",
         }
     token = (os.environ.get("GITHUB_TOKEN") or os.environ.get("GH_TOKEN") or os.environ.get("GITHUB_MODELS_TOKEN") or "").strip()
     if not token:
@@ -71,7 +73,18 @@ def configuracao():
         "chave": token,
         "modelo": os.environ.get("GITHUB_MODELS_MODEL") or "openai/gpt-4.1-mini",
         "mini": os.environ.get("GITHUB_MODELS_MODEL_MINI") or "openai/gpt-4.1-mini",
+        "reserva": os.environ.get("GITHUB_MODELS_MODEL_RESERVA") or "openai/gpt-4.1",
     }
+
+
+def ordem_modelos(cfg, barato=False):
+    """Principal, menor e reserva, sem repetir. A reserva é sempre um modelo diferente."""
+    fila = (cfg["mini"], cfg["modelo"]) if barato else (cfg["modelo"], cfg["mini"])
+    ordem = []
+    for m in list(fila) + [cfg.get("reserva")]:
+        if m and m not in ordem:
+            ordem.append(m)
+    return ordem
 
 
 def modelos_usados():
@@ -153,6 +166,37 @@ def custo_usd():
     return round(total, 4), por
 
 
+def _registrar_custo():
+    """No fim de cada script, grava tokens e custo estimado no resumo da execução do GitHub
+    (aba Summary da run) e numa linha do log. Nada é commitado."""
+    if not _estado.get("uso"):
+        return
+    try:
+        total, por = custo_usd()
+        script = os.path.basename(sys.argv[0] or "script")
+        linhas = [f"custo IA ({script}): ~US$ {total:.4f}"]
+        for nome, b in por.items():
+            linhas.append(f"  {nome}: {b['prompt']} tokens de entrada, {b['saida']} de saída, ~US$ {b['usd']:.4f}")
+        print("\n".join(linhas), file=sys.stderr)
+        dest = os.environ.get("GITHUB_STEP_SUMMARY")
+        if dest:
+            with open(dest, "a", encoding="utf-8") as fh:
+                fh.write(f"### Custo de IA: {script}\n\n| modelo | entrada | saída | US$ |\n|---|---:|---:|---:|\n")
+                for nome, b in por.items():
+                    fh.write(f"| {nome} | {b['prompt']} | {b['saida']} | {b['usd']:.4f} |\n")
+                fh.write(f"| **total** | | | **{total:.4f}** |\n\n")
+        arq = os.environ.get("IA_CUSTO_ARQUIVO")
+        if arq:
+            with open(arq, "a", encoding="utf-8") as fh:
+                fh.write(json.dumps({"script": script, "usd": total, "por_modelo": por, "quando": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime())}, ensure_ascii=False) + "\n")
+    except Exception:
+        pass
+
+
+import atexit as _atexit
+_atexit.register(_registrar_custo)
+
+
 def extrair_json(conteudo):
     s = (conteudo or "").strip()
     s = re.sub(r"^```(?:json)?\s*", "", s)
@@ -206,11 +250,7 @@ def completar(mensagens, *, schema=None, schema_nome="resposta", max_tokens=4000
     """
     cfg = configuracao()
     url = cfg["base"] + "/chat/completions"
-    ordem = []
-    fila = (cfg["mini"], cfg["modelo"]) if barato else (cfg["modelo"], cfg["mini"])
-    for m in fila:
-        if m not in ordem:
-            ordem.append(m)
+    ordem = ordem_modelos(cfg, barato)
     erros = []
     for modelo in ordem:
         usar_schema = bool(schema)
@@ -290,6 +330,20 @@ def _self_test():
         assert "não devolveu" in str(e)
     mascarado = _redigir("Bearer ghs_abcdefghijklmnop e sk-proj-abcdefghij")
     assert "ghs_abcdefghijklmnop" not in mascarado and "sk-proj" not in mascarado
+    cfg = {"modelo": "gpt-4.1-mini", "mini": "gpt-4.1-mini", "reserva": "gpt-4.1"}
+    assert ordem_modelos(cfg) == ["gpt-4.1-mini", "gpt-4.1"]
+    assert ordem_modelos(cfg, barato=True) == ["gpt-4.1-mini", "gpt-4.1"]
+    assert ordem_modelos({"modelo": "gpt-4.1", "mini": "gpt-4.1-mini", "reserva": "gpt-4.1"}) == ["gpt-4.1", "gpt-4.1-mini"]
+    import tempfile
+    with tempfile.TemporaryDirectory() as td:
+        _estado["uso"] = [{"modelo": "gpt-4.1-mini", "prompt": 1000, "saida": 500}]
+        os.environ["GITHUB_STEP_SUMMARY"] = os.path.join(td, "sum.md")
+        os.environ["IA_CUSTO_ARQUIVO"] = os.path.join(td, "custo.jsonl")
+        _registrar_custo()
+        assert "gpt-4.1-mini" in open(os.environ["GITHUB_STEP_SUMMARY"]).read()
+        assert json.loads(open(os.environ["IA_CUSTO_ARQUIVO"]).read())["usd"] > 0
+        del os.environ["GITHUB_STEP_SUMMARY"], os.environ["IA_CUSTO_ARQUIVO"]
+        _estado["uso"] = []
     print("modelos_ia: ok")
 
 
