@@ -1,0 +1,177 @@
+{
+  "date": "2026-12-03",
+  "weekday": "Qui",
+  "generated": "2026-12-02T19:40:35-03:00",
+  "summary": "Alckmin assume Ministério da Segurança Pública com foco no combate às facções e enfrenta críticas da oposição; ingressos para a Copa do Mundo Feminina de 2027 esgotam rapidamente, mostrando a força do evento; alerta laranja de tempestade atinge Centro-Sul do país; análise do caminho para ajuste fiscal na política.",
+  "agenda": [
+    {
+      "time": "9h",
+      "text": "Debate político com foco na segurança pública e economia",
+      "source": {
+        "name": "Diário do Poder",
+        "url": "https://diariodopoder.com.br/brasil-e-regioes/sao-paulo/ttc-sao-paulo/oposicao-critica-indicacao-de-alckmin-para-a-seguranca-publica"
+      }
+    },
+    {
+      "time": "22h",
+      "text": "Carrossel de opinião sobre segurança pública, Copa Feminina e ajuste fiscal",
+      "source": {
+        "name": "Terra",
+        "url": "https://www.terra.com.br/esportes/copa-do-mundo-feminina-2027-1-dia-de-vendas-tem-ingressos-para-jogos-da-selecao-esgotados-em-90-minutos,fbabfc9d33f8965095cb42a78ab47da536925rxj.html"
+      }
+    }
+  ],
+  "slots": [
+    {
+      "time": "9h",
+      "type": "r",
+      "kind": "Debate político",
+      "options": [
+        {
+          "title": "Alckmin assume Ministério da Segurança Pública com foco no combate às facções e enfrenta críticas da oposição",
+          "tone": "contundente",
+          "fact": "O presidente Lula oficializou Geraldo Alckmin como ministro da Segurança Pública, com a orientação de priorizar o cerco financeiro às facções criminosas; a oposição criticou a indicação, mas Alckmin é visto como escolha técnica para o cargo.",
+          "sources": [
+            {
+              "name": "Diário do Poder",
+              "url": "https://diariodopoder.com.br/brasil-e-regioes/sao-paulo/ttc-sao-paulo/oposicao-critica-indicacao-de-alckmin-para-a-seguranca-publica"
+            },
+            {
+              "name": "Metrópoles",
+              "url": "https://www.metropoles.com/brasil/alckmin-tera-desafio-de-combater-faccoes-e-feminicidio-na-seguranca-publica"
+            }
+          ],
+          "caption": "Alckmin assume com missão clara: sufocar facções. Será que a oposição entende isso? Confira.",
+          "risk": "baixo",
+          "risk_note": "Notícia factual, sem acusações criminais.",
+          "timeline": {
+            "rende": true,
+            "angle": "Análise do impacto da nomeação de Alckmin na segurança pública e reação da oposição."
+          },
+          "duration": "30",
+          "script": "Alckmin assume o Ministério da Segurança Pública com a missão clara de atacar as finanças das facções criminosas, conforme orientação do presidente Lula. A oposição tenta desqualificar a escolha, mas Alckmin tem perfil técnico para o desafio. Vamos analisar o que isso significa para a segurança do país. Você concorda com essa estratégia? Envie sua opinião.",
+          "screen_text": [
+            "Alckmin na Segurança Pública\nFoco no combate às facções\nOposição critica, mas missão é clara"
+          ]
+        },
+        {
+          "title": "Ingressos para Copa do Mundo Feminina de 2027 esgotam rapidamente e mostram força do evento",
+          "tone": "contundente",
+          "fact": "No primeiro dia de vendas, 450 mil ingressos foram vendidos em cerca de três horas e meia, com os ingressos para jogos da seleção brasileira esgotando em apenas 90 minutos, demonstrando o enorme interesse e potencial do evento.",
+          "sources": [
+            {
+              "name": "Terra",
+              "url": "https://www.terra.com.br/esportes/copa-do-mundo-feminina-2027-1-dia-de-vendas-tem-ingressos-para-jogos-da-selecao-esgotados-em-90-minutos,fbabfc9d33f8965095cb42a78ab47da536925rxj.html"
+            }
+          ],
+          "caption": "Ingressos esgotam em horas e mostram que o futebol feminino cresce. Você acompanha essa evolução?",
+          "risk": "baixo",
+          "risk_note": "Fato confirmado pela imprensa esportiva.",
+          "timeline": {
+            "rende": false,
+            "motivo": "Notícia factual para debate, sem necessidade de artigo longo."
+          },
+          "duration": "30",
+          "script": "A Copa do Mundo Feminina de 2027 já mostra sua força: 450 mil ingressos vendidos em poucas horas, com os jogos do Brasil esgotando em 90 minutos. O evento cresce e ganha espaço, mostrando que o futebol feminino é cada vez mais relevante. Você acompanha essa evolução? Mande sua mensagem.",
+          "screen_text": [
+            "Copa Feminina 2027\nIngressos esgotam rápido\nFutebol feminino em alta"
+          ]
+        }
+      ]
+    },
+    {
+      "time": "22h",
+      "type": "c",
+      "kind": "Opinião em carrossel",
+      "options": [
+        {
+          "title": "Desafios e expectativas para o Ministério da Segurança Pública com Alckmin e força do futebol feminino",
+          "tone": "contundente",
+          "fact": "Alckmin assume o Ministério da Segurança Pública com o desafio de sufocar as finanças das facções criminosas e enfrenta críticas da oposição; a Copa do Mundo Feminina de 2027 tem ingressos esgotados rapidamente, mostrando a força do evento no país; o ajuste fiscal depende de articulação política e competência técnica para avançar.",
+          "sources": [
+            {
+              "name": "Diário do Poder",
+              "url": "https://diariodopoder.com.br/brasil-e-regioes/sao-paulo/ttc-sao-paulo/oposicao-critica-indicacao-de-alckmin-para-a-seguranca-publica"
+            },
+            {
+              "name": "Terra",
+              "url": "https://www.terra.com.br/esportes/copa-do-mundo-feminina-2027-1-dia-de-vendas-tem-ingressos-para-jogos-da-selecao-esgotados-em-90-minutos,fbabfc9d33f8965095cb42a78ab47da536925rxj.html"
+            },
+            {
+              "name": "Gazeta do Povo",
+              "url": "https://www.gazetadopovo.com.br/economia/discurso-de-trabuco-frustra-mercado-e-aumenta-pressao-por-ajuste-fiscal/"
+            }
+          ],
+          "caption": "Segurança e esporte em foco: qual o impacto para o Brasil? Veja o carrossel.",
+          "risk": "baixo",
+          "risk_note": "Conteúdo baseado em fatos confirmados e análise conservadora.",
+          "timeline": {
+            "rende": true,
+            "angle": "Análise integrada dos temas do dia com foco na segurança, esporte e política fiscal."
+          },
+          "slides": [
+            "Alckmin assume Ministério da Segurança Pública com foco no combate às facções criminosas.",
+            "Oposição critica, mas a missão é técnica e necessária para o país.",
+            "Ingressos para a Copa do Mundo Feminina de 2027 esgotam em poucas horas, mostrando a força do evento.",
+            "O futebol feminino cresce e conquista espaço no Brasil e no mundo.",
+            "O ajuste fiscal depende de um ministro da Fazenda competente e articulação política no Congresso.",
+            "Parlamentares ainda resistem, mas o caminho para o ajuste existe e é essencial.",
+            "Segurança, esporte e economia: temas que impactam diretamente o cidadão.",
+            "Fique atento e compartilhe para informar quem você conhece.",
+            "Quer saber mais? Salve este carrossel e envie para seus contatos."
+          ],
+          "style": "ilustracao",
+          "prompt": "Crie uma ilustração editorial vertical 4:5 (1080x1350), estilo charge política em HQ / graphic novel, traço de nanquim marcado, hachuras e sombreamento chapado, paleta quente e dessaturada. Aparecem Geraldo Alckmin (ministro da Segurança Pública) com expressão séria e postura firme, e uma multidão vibrando com ingressos da Copa do Mundo Feminina. Fundo com elementos simbólicos: Congresso Nacional e bola de futebol. Texto no topo em letras brancas e pesadas: \"Segurança e Futebol em Debate\". Quadros de destaque em amarelo com números \"450 mil ingressos vendidos\" e \"Foco no combate às facções\". Embaixo, frase em vermelho sublinhado: \"O que está em jogo para o Brasil?\". No rodapé, centralizado, em letras pequenas e discretas: \"Siga\" + ícone do Instagram + \"@rogerrio\" + ícone do X + \"@rogerrioX\". Se não puder retratar essas pessoas, use silhuetas reconhecíveis pelo contexto e mantenha o resto da composição.",
+          "art_text": [
+            "Segurança e Futebol em Debate",
+            "450 mil ingressos vendidos",
+            "Foco no combate às facções",
+            "O que está em jogo para o Brasil?",
+            "Siga @rogerrio (Instagram) @rogerrioX (X)"
+          ],
+          "faces": "Geraldo Alckmin, multidão com ingressos da Copa Feminina"
+        },
+        {
+          "title": "Alerta laranja de tempestade no Centro-Sul e caminho para ajuste fiscal na política",
+          "tone": "contundente",
+          "fact": "O Instituto Nacional de Meteorologia emitiu alerta laranja para tempestades com ventos de até 100 km/h em cinco estados do Centro-Sul; o ajuste fiscal no país depende de capacidade técnica e articulação política, mas enfrenta resistência no Congresso.",
+          "sources": [
+            {
+              "name": "Revista Oeste",
+              "url": "https://revistaoeste.com/brasil/inmet-emite-alerta-de-tempestade-com-ventos-de-ate-100-km-h-em-5-estados/"
+            },
+            {
+              "name": "Gazeta do Povo",
+              "url": "https://www.gazetadopovo.com.br/economia/discurso-de-trabuco-frustra-mercado-e-aumenta-pressao-por-ajuste-fiscal/"
+            }
+          ],
+          "caption": "Alerta laranja para tempestades no Centro-Sul: você está preparado?",
+          "risk": "baixo",
+          "risk_note": "Informações oficiais e análise política conservadora.",
+          "timeline": {
+            "rende": false,
+            "motivo": "Notícia factual e análise breve para carrossel."
+          },
+          "slides": [
+            "Inmet emite alerta laranja de tempestade para São Paulo, Paraná, Mato Grosso do Sul, Minas Gerais e Goiás.",
+            "Previsão de ventos de até 100 km/h e chuva intensa para o Centro-Sul do país.",
+            "População deve se preparar para possíveis transtornos e riscos.",
+            "Ministro da Fazenda e equipe técnica são essenciais para o ajuste fiscal.",
+            "O caminho existe, mas depende da articulação política no Congresso.",
+            "Parlamentares resistem a medidas que atendam ao bem comum.",
+            "Sem ajuste, a economia e o cidadão pagam o preço.",
+            "Fique atento às notícias e compartilhe informação verdadeira.",
+            "Salve este carrossel e envie para quem precisa saber."
+          ],
+          "style": "realista",
+          "prompt": "Crie uma imagem fotográfica realista, vertical 4:5 (1080x1350), estilo fotojornalismo, mostrando nuvens escuras e ventos fortes em área urbana do Centro-Sul do Brasil, com placas de alerta e pessoas se protegendo da chuva. Sobre a imagem, frase curta em letras brancas: \"Alerta laranja de tempestade no Centro-Sul\". No rodapé, pequeno selo \"Imagem ilustrativa\" no canto esquerdo e assinatura no canto direito: \"Siga\" + ícone do Instagram + \"@rogerrio\" + ícone do X + \"@rogerrioX\".",
+          "art_text": [
+            "Alerta laranja de tempestade no Centro-Sul",
+            "Siga @rogerrio (Instagram) @rogerrioX (X)"
+          ]
+        }
+      ]
+    }
+  ],
+  "excluidos": []
+}
