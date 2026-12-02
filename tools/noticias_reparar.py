@@ -418,8 +418,7 @@ def recontar(item, cfg, tiers):
     scores["destaque"] = notas.destaque(outlets, tiers)
     if "persistencia" not in scores:
         scores["persistencia"] = 4
-    if "peso_voce" not in scores:
-        scores["peso_voce"] = notas.peso_voce(None, item.get("segment") or "")
+    scores["peso_voce"] = notas.peso_voce_codigo(item.get("title") or "", item.get("summary") or "", item.get("segment") or "")
     item["scores"] = scores
     item["score"] = notas.nota_final(scores, pesos)
     return item

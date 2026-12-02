@@ -45,15 +45,23 @@ PALAVRAS = {
                 "biodiversidade", "especie ameacada", "extincao"),
     "rio": ("rio de janeiro", "baixada", "niteroi", "alerj", "duque de caxias",
             "prefeitura do rio", "governo do rio", "marica", "sao goncalo",
-            "eduardo paes", "claudio castro", "camara do rio", "mare", "jacarepagua", "rj"),
+            "eduardo paes", "claudio castro", "camara do rio", "mare", "jacarepagua", "rj",
+            "baixada fluminense", "estado fluminense", "interior fluminense", "litoral fluminense",
+            "governo fluminense", "capital fluminense"),
     "seguranca": ("policia", "policial", "prisao", "preso", "trafico", "faccao",
                   "homicidio", "assassinato", "feminicidio", "operacao policial", "milicia",
                   "municao", "municoes", "pericia", "estupro", "explosivo"),
     "economia": ("inflacao", "selic", "juros", "dolar", "bolsa", "pib", "imposto", "economica",
                  "receita federal", "desemprego", "salario", "salarial", "abono", "beneficio",
                  "inss", "fgts", "banco central", "copom", "arcabouco", "fiscal"),
-    "internacional": ("trump", "putin", "ucrania", "russia", "estados unidos", "china",
-                      "israel", "ira", "iraque", "venezuela", "argentina", "onu", "otan", "california"),
+    # "ira" sozinho não entra: sem acento ele é o verbo "irá" ("Bolsa Família irá antecipar").
+    "internacional": ("trump", "putin", "ucrania", "russia", "estados unidos", "eua", "china",
+                      "israel", "o ira ", "do ira ", "no ira ", "ao ira ", "irani", "iraniano", "teera",
+                      "iraque", "venezuela", "maduro", "argentina", "milei", "onu", "otan", "california",
+                      "paraguai", "paraguaio", "paraguaia", "chile", "chileno", "chilena", "el salvador",
+                      "bukele", "bolivia", "colombia", "uruguai", "equador", "mexico", "cuba", "nicaragua",
+                      "peruano", "peruana", "alemanha", "reino unido", "inglaterra", "japao", "india",
+                      "macron", "gaza", "hamas", "uniao europeia", "europa"),
 }
 
 
@@ -249,7 +257,75 @@ SINAIS_OUTRO_UF = (
 )
 SINAIS_CLIMA = (
     "temporal", "temporais", "chuva forte", "enchente", "alagamento", "deslizamento",
+    "tempestade", "tempestades", "inmet", "alerta laranja", "alerta vermelho", "alerta amarelo",
+    "defesa civil", "ciclone", "granizo", "vendaval", "onda de calor", "frente fria",
 )
+# Carnaval do Rio: "escolas" aqui são de samba, não de ensino.
+SINAIS_CARNAVAL = (
+    "escola de samba", "escolas de samba", "liesa", "carnaval", "sambodromo", "sapucai",
+    "grupo especial", "serie ouro", "enredo", "desfile das escolas",
+)
+SINAIS_CARNAVAL_SP = ("anhembi", "liga sp", "carnaval de sao paulo", "carnaval paulistano", "salvador", "recife", "olinda")
+# Fato passado no Brasil (ou do governo) nunca é Internacional.
+SINAIS_BRASIL = (
+    "brasil", "brasileiro", "brasileira", "brasileiros", "brasileiras", "governo federal", "lula",
+    "planalto", "itamaraty", "congresso", "stf", "inmet", "centro-sul", "nordeste", "sudeste",
+    "norte do pais", "sul do pais", "todo o pais", "sao paulo", "brasilia",
+)
+SINAIS_BRASIL_INSTITUICAO = ("governo federal", "lula", "planalto", "itamaraty", "congresso", "stf", "inmet", "governo brasileiro")
+# Termos que pesam forte na linha do perfil (peso_voce por código, sem palpite da IA).
+SINAIS_PESO_FORTE = (
+    "stf", "supremo", "moraes", "corrupcao", "fraude", "desvio", "propina", "lavagem", "lula",
+    "governo federal", "planalto", "ministro", "ministra", "congresso", "camara", "senado", "cpi",
+    "cpmi", "eleicao", "eleitoral", "imposto", "tributo", "inflacao", "juros", "selic", "inss",
+    "gasto", "fiscal", "divida", "policia federal", "pgr", "tcu", "censura", "liberdade de expressao",
+    "imprensa", "faccao", "faccoes", "milicia", "comando vermelho", "bolsonaro", "oposicao", "tarifa", "tarifas",
+)
+
+
+def _fluminense_adjetivo(texto):
+    """'Baixada Fluminense', 'interior fluminense': é o estado do Rio, não o clube."""
+    return re.sub(
+        r"\b(baixada|estado|interior|capital|litoral|governo|policia|regiao|serra|costa|municipios?|cidades?|"
+        r"norte|sul|noroeste|centro|assembleia|justica|sociedade|eleitor(?:es|ado)?|deputados?|prefeitos?) fluminense\b",
+        r"\1 rio de janeiro",
+        norm(texto),
+    )
+
+
+def eh_carnaval_do_rio(texto):
+    t = norm(texto)
+    return any(contem_termo(t, k) for k in SINAIS_CARNAVAL) and not any(contem_termo(t, k) for k in SINAIS_CARNAVAL_SP)
+
+
+def eh_fato_no_brasil(titulo):
+    """Título com sinal de Brasil e sem país de fora (ou com instituição brasileira em ação)."""
+    t = " " + norm(titulo) + " "
+    if not any(contem_termo(t, k) for k in SINAIS_BRASIL) and not tem_sinal_rio(titulo) and not tem_outro_estado(titulo):
+        return False
+    fora = any(contem_termo(t, k) or (k.endswith(" ") and k in t) for k in PALAVRAS["internacional"])
+    return not fora or any(contem_termo(t, k) for k in SINAIS_BRASIL_INSTITUICAO)
+
+
+def eh_fato_de_fora(titulo):
+    t = " " + norm(titulo) + " "
+    fora = any(contem_termo(t, k) or (k.endswith(" ") and k in t) for k in PALAVRAS["internacional"])
+    return fora and not eh_fato_no_brasil(titulo)
+
+
+def peso_voce_codigo(titulo, resumo, segmento):
+    """Peso para você calculado por regra: forte (10) nas áreas do perfil, média (6), fraca (3)."""
+    titulo_n = norm(titulo)
+    if segmento in ("politica", "economia", "seguranca", "rio", "educacao"):
+        return 10
+    if any(contem_termo(titulo_n, k) for k in SINAIS_PESO_FORTE):
+        return 10
+    texto = norm(" ".join(x for x in (titulo, resumo) if x))
+    if segmento == "internacional":
+        return 6 if any(contem_termo(texto, k) for k in SINAIS_BRASIL + SINAIS_PESO_FORTE) else 3
+    if segmento == "ciencia":
+        return 6
+    return 3
 
 
 def tem_sinal_rio(texto):
@@ -271,12 +347,17 @@ def tem_judiciario_ou_eleicao(texto):
 
 
 def segmento_por_titulo(titulo, dica=""):
+    titulo = _fluminense_adjetivo(titulo)
     t = norm(titulo)
     # Judiciário e eleição nacionais vêm antes do "Rio de Janeiro" no título.
     if tem_judiciario_ou_eleicao(titulo):
         return "politica"
+    if eh_carnaval_do_rio(titulo):
+        return "rio"
     for seg in ("educacao", "esportes", "ciencia", "seguranca", "economia", "internacional"):
-        if any(contem_termo(t, k) for k in PALAVRAS[seg]):
+        if seg == "internacional" and not eh_fato_de_fora(titulo):
+            continue
+        if any(contem_termo(t, k) or (k.endswith(" ") and k in " " + t + " ") for k in PALAVRAS[seg]):
             return seg
     if tem_sinal_rio(titulo) and not tem_outro_estado(titulo):
         return "rio"
@@ -292,9 +373,28 @@ def ajustar_segmento(titulo, segmento, dica="", url="", resumo=""):
     """Corrige seção óbvia (STF em Economia, temporal do PR em Rio) sem inventar bloco."""
     if eh_entretenimento(titulo, url, resumo):
         return None
+    final = _ajustar_segmento(titulo, segmento, dica, url, resumo)
+    if final == "internacional" and eh_fato_no_brasil(titulo):
+        # fato no Brasil nunca é Internacional: clima vai para Rio (se for no Rio) ou Ciência (meteorologia)
+        texto = " ".join(x for x in (titulo, resumo) if x)
+        if any(contem_termo(texto, k) for k in SINAIS_CLIMA):
+            return "rio" if tem_sinal_rio(titulo) else "ciencia"
+        auto = segmento_por_titulo(titulo, "")
+        return auto if auto and auto != "internacional" else "politica"
+    if final in ("economia", "politica", "seguranca", "ciencia") and eh_fato_de_fora(titulo):
+        return "internacional"
+    return final
+
+
+def _ajustar_segmento(titulo, segmento, dica="", url="", resumo=""):
+    titulo = _fluminense_adjetivo(titulo)
+    resumo = _fluminense_adjetivo(resumo) if resumo else resumo
     texto = " ".join(x for x in (titulo, resumo) if x)
     if any(contem_termo(texto, k) for k in SINAIS_FAUNA):
         return "ciencia"
+    # Liesa, escola de samba, Sapucaí: carnaval do Rio, não educação.
+    if eh_carnaval_do_rio(titulo) or (eh_carnaval_do_rio(texto) and not any(contem_termo(titulo, k) for k in ("enem", "professor", "universidade", "mec"))):
+        return "rio"
     # Escola + temporal no Rio é pauta local, não "educação".
     if any(contem_termo(texto, k) for k in SINAIS_CLIMA) and tem_sinal_rio(texto):
         return "rio"
@@ -749,6 +849,33 @@ def _self_test():
     assert not uso_faz.lower().startswith("explicar a notícia:")
     assert "bolso" in norm(uso_faz) or "contas publicas" in norm(uso_faz) or "governo" in norm(uso_faz)
 
+    # Manchetes reais da edição de 02/12/2026 (06h) com a seção certa.
+    casos_0212 = [
+        ("Brasil emite alerta laranja de tempestade para o Centro-Sul do país", "internacional", "ciencia"),
+        ("Liesa mantém rebaixamento e amplia acesso ao Grupo Especial para duas escolas no Carnaval 2027", "educacao", "rio"),
+        ("Ex-primeira dama do Paraguai é presa durante investigações do Ueno Bank", "economia", "internacional"),
+        ("El Salvador inicia julgamento de 563 membros de gangue", "seguranca", "internacional"),
+        ("Chile afirma que sítio arqueológico sofreu danos após acesso de atletas franceses", "ciencia", "internacional"),
+        ("Ministro do STF mantém prisão preventiva de dois investigados em fraude no INSS", "politica", "politica"),
+        ("Avanço do Comando Vermelho em Jacarepaguá provoca operações da PM", "rio", "rio"),
+        ("Alckmin assume Ministério da Segurança Pública com foco no combate às facções", "politica", "politica"),
+        ("Bolsa Família antecipará pagamentos para NIS com finais 4 a 0 em dezembro", "economia", "economia"),
+        ("Chuva forte deixa a Baixada Fluminense em estágio de alerta", "rio", "rio"),
+        ("Inmet emite alerta vermelho para temporais em Niterói e na capital", "internacional", "rio"),
+        ("Fluminense vence o Grêmio no Maracanã", "esportes", "esportes"),
+        ("Bolsa Família irá antecipar o pagamento de dezembro", "economia", "economia"),
+        ("Lula critica Trump por tarifas sobre o aço", "internacional", "politica"),
+        ("Trump anuncia tarifas de 50% contra a China", "economia", "internacional"),
+    ]
+    for titulo, ia, certo in casos_0212:
+        assert ajustar_segmento(titulo, ia) == certo, (titulo, ajustar_segmento(titulo, ia), certo)
+    assert segmento_por_titulo("Liesa divulga a ordem dos desfiles das escolas de samba") == "rio"
+    assert segmento_por_titulo("Escolas estaduais retomam aulas após greve") == "educacao"
+    assert segmento_por_titulo("Bolsa Família irá antecipar o pagamento") != "internacional"
+    assert peso_voce_codigo("Ministro do STF mantém prisão", "", "politica") == 10
+    assert peso_voce_codigo("Ingressos para a Copa do Mundo Feminina esgotam", "", "esportes") == 3
+    assert peso_voce_codigo("El Salvador inicia julgamento de gangue", "", "internacional") == 3
+    assert peso_voce_codigo("Trump impõe tarifa ao Brasil", "", "internacional") == 10
     print("noticias_notas: ok")
 
 

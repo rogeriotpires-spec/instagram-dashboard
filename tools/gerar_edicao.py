@@ -283,7 +283,7 @@ def main():
             "cobertura": notas.cobertura(len(items)),
             "destaque": notas.destaque(outlets, tiers),
             "persistencia": notas.persistencia(False, viu and not atravessa, False),
-            "peso_voce": 10 if seg in ("politica", "seguranca", "rio", "educacao", "economia") else 6,
+            "peso_voce": notas.peso_voce_codigo(title, "", seg),
         }
         ident = "-".join(sorted(tk)[:6])[:60] or "noticia"
         summary = resumo_de_itens(items)
