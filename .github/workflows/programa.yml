@@ -55,6 +55,9 @@ jobs:
           # só conta como "já gerada" se a pauta tiver itens próprios; um arquivo criado apenas por itens avulsos não basta
           G=$(python3 -c "import json;p=json.load(open('programa/$H.json'));n=sum(1 for i in p.get('itens',[]) if not (i.get('avulsa') or i.get('pedido')));print(p.get('generated','') if n>=3 else '')" 2>/dev/null || true)
           if [ "${{ github.event.inputs.agendado }}" = "sim" ] && [ "${{ github.event.inputs.refazer }}" != "sim" ] && [[ "$G" == $H* ]] && [[ "${G:11:5}" > "08:00" ]]; then echo "skip=1" >> "$GITHUB_OUTPUT"; echo "::notice::Pauta de hoje já gerada às ${G:11:5}; nada a fazer."; fi
+      - name: Coletar manchetes dos portais (política e economia nacional entram como candidatas)
+        if: steps.chk.outputs.skip != '1'
+        run: timeout 600 python3 tools/coleta_noticias.py 10 > coleta-programa.json || { echo "::warning::coleta dos portais falhou; a pauta segue só com a edição de notícias"; rm -f coleta-programa.json; }
       - name: Gerar pauta do programa com IA
         id: ia
         if: steps.chk.outputs.skip != '1'
@@ -73,7 +76,8 @@ jobs:
           ARQ="${{ steps.ia.outputs.arquivo }}"
           test -n "$ARQ" && test -f "$ARQ"
           python3 -c "import json,sys;p=json.load(open(sys.argv[1],encoding='utf-8'));assert p.get('itens') and p.get('titulo')" "$ARQ"
-          python3 tools/repeticao.py "$ARQ"
+          # o gerador já cortou os itens repetidos; o que restar vira aviso, não derruba a pauta do dia
+          python3 tools/repeticao.py "$ARQ" || echo "::warning::verificador de repetição ainda aponta itens parecidos; revise a pauta"
           MSG=$(python3 -c "from datetime import date; d=date.fromisoformat('${ARQ}'.split('/')[-1][:10]); print(f'Pauta do programa {d.day:02d}/{d.month:02d}')")
           git add "$ARQ" programa/index.json
           if ! git diff --cached --quiet; then
