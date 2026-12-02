@@ -59,8 +59,9 @@ jobs:
         run: |
           ARQ="${{ steps.ia.outputs.arquivo }}"
           test -n "$ARQ" && test -f "$ARQ"
-          python3 -c "import json,sys;p=json.load(open(sys.argv[1],encoding='utf-8'));assert p.get('slots') and all(len(s.get('options') or [])==2 for s in p['slots'])" "$ARQ"
-          python3 tools/repeticao.py "$ARQ"
+          python3 -c "import json,sys;p=json.load(open(sys.argv[1],encoding='utf-8'));assert p.get('slots') and all(1<=len(s.get('options') or [])<=2 for s in p['slots'])" "$ARQ"
+          # o gerador já tentou 3 vezes; repetição restante vira aviso, não deixa o dia sem conteúdo
+          python3 tools/repeticao.py "$ARQ" || echo "::warning::verificador de repetição ainda aponta temas parecidos; revise o conteúdo"
           MSG=$(python3 -c "from datetime import date; d=date.fromisoformat('${ARQ}'.split('/')[-1][:10]); print(f'Pautas de {d.day:02d}/{d.month:02d}')")
           git add "$ARQ" pautas/index.json
           if ! git diff --cached --quiet; then

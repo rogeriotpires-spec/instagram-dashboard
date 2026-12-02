@@ -98,9 +98,10 @@ def _normalizar_cards(cards, codigos):
             title = "O que funcionou"
         if i == 1 and title != "O que não funcionou":
             title = "O que não funcionou"
-        status = (c.get("status") or "").strip()
+        status = str(c.get("status") or "").strip().lower()
+        status = {"bom": "good", "ok": "good", "atencao": "warn", "ajustar": "warn", "ruim": "bad"}.get(status, status)
         if status not in {"good", "warn", "bad"}:
-            raise ValueError(f"status inválido em '{title}'")
+            status = "good" if i == 0 else "bad" if i == 1 else "warn"
         label = C.sem_travessao((c.get("status_label") or "").strip())
         if not label:
             label = {"good": "Repetir", "warn": "Ajustar", "bad": "Atenção"}[status]
@@ -120,42 +121,75 @@ def _normalizar_cards(cards, codigos):
     return out
 
 
-def _normalizar_plan(plan):
-    if not isinstance(plan, list) or len(plan) != 7:
+DIAS_PLAN = ["Seg", "Ter", "Qua", "Qui", "Sex", "Sáb", "Dom"]
+
+
+def _dia_plan(valor):
+    n = C.norm(str(valor or "")) if hasattr(C, "norm") else str(valor or "").lower()
+    n = n.strip().lower()[:3]
+    mapa = {"seg": "Seg", "ter": "Ter", "qua": "Qua", "qui": "Qui", "sex": "Sex", "sab": "Sáb", "sáb": "Sáb", "dom": "Dom",
+            "mon": "Seg", "tue": "Ter", "wed": "Qua", "thu": "Qui", "fri": "Sex", "sat": "Sáb", "sun": "Dom"}
+    return mapa.get(n)
+
+
+def _slot_plan(sl):
+    if isinstance(sl, dict):
+        sl = [sl.get("tipo") or sl.get("type") or sl.get("formato"), sl.get("hora") or sl.get("time") or sl.get("horario"),
+              sl.get("tema") or sl.get("theme") or sl.get("assunto") or sl.get("topic")]
+    if not isinstance(sl, (list, tuple)) or len(sl) < 3:
+        return None
+    tipo = str(sl[0] or "").strip().lower()[:1]
+    if tipo not in {"i", "r", "c", "s"}:
+        return None
+    hora = str(sl[1] or "").strip()
+    if not hora or C.DATA_RE.match(hora.replace(" ", "")):
+        return None
+    tema = C.sem_travessao(str(sl[2] or "").strip())
+    return [tipo, hora, tema] if tema else None
+
+
+def _plan_anterior():
+    try:
+        return {d[0]: d[1] for d in (C.ler_json(ROOT / "analysis.json") or {}).get("week_plan") or [] if isinstance(d, list) and len(d) == 2}
+    except Exception:
+        return {}
+
+
+def _normalizar_plan(plan, anterior=None):
+    """Aceita lista de [dia, slots], lista de objetos {dia, slots} ou objeto {dia: slots}.
+    Dia faltando ou sem slot válido herda o plano anterior; só falha se nada aproveitar."""
+    if isinstance(plan, dict):
+        plan = list(plan.items())
+    if not isinstance(plan, list):
         raise ValueError("week_plan precisa de 7 dias")
-    dias = ["Seg", "Ter", "Qua", "Qui", "Sex", "Sáb", "Dom"]
-    out = []
+    por_dia = {}
     for i, item in enumerate(plan):
-        if not isinstance(item, (list, tuple)) or len(item) != 2:
-            raise ValueError("dia do week_plan inválido")
-        nome, slots = item
-        nome = "Sáb" if str(nome).startswith("Sab") else (dias[i] if str(nome) != dias[i] and str(nome)[:3] != dias[i][:3] else str(nome)[:3] if str(nome) != "Sáb" else "Sáb")
-        # aceita "Sab" / "Sábado"
-        br = {"Sab": "Sáb", "Sábado": "Sáb", "Sabado": "Sáb", "Sáb": "Sáb"}
-        nome = br.get(str(item[0]), str(item[0]))
-        if nome not in dias:
-            nome = dias[i]
-        slots_out = []
-        for sl in slots or []:
-            if not isinstance(sl, (list, tuple)) or len(sl) < 3:
-                continue
-            tipo = str(sl[0]).strip().lower()
-            if tipo not in {"i", "r", "c", "s"}:
-                continue
-            hora = str(sl[1]).strip()
-            # rejeita data no lugar da hora
-            if C.DATA_RE.match(hora.replace(" ", "")):
-                continue
-            tema = C.sem_travessao(str(sl[2]).strip())
-            if not hora or not tema:
-                continue
-            slots_out.append([tipo, hora, tema])
-        if not slots_out:
-            raise ValueError(f"week_plan sem slots em {nome}")
-        out.append([nome, slots_out])
-    if [d[0] for d in out] != dias:
-        # força a ordem certa se os nomes vieram trocados mas há 7
-        out = [[dias[i], out[i][1]] for i in range(7)]
+        if isinstance(item, dict):
+            nome = item.get("dia") or item.get("day") or item.get("nome") or item.get("weekday")
+            slots = item.get("slots") or item.get("posts") or item.get("itens") or []
+        elif isinstance(item, (list, tuple)) and len(item) == 2:
+            nome, slots = item
+        else:
+            continue
+        dia = _dia_plan(nome) or (DIAS_PLAN[i] if i < 7 else None)
+        if not dia or dia in por_dia:
+            continue
+        ok = [x for x in (_slot_plan(sl) for sl in (slots or [])) if x]
+        if ok:
+            por_dia[dia] = ok
+    if not por_dia:
+        raise ValueError("week_plan precisa de 7 dias")
+    anterior = _plan_anterior() if anterior is None else anterior
+    out = []
+    for dia in DIAS_PLAN:
+        slots = por_dia.get(dia) or [x for x in (_slot_plan(sl) for sl in (anterior.get(dia) or [])) if x]
+        if not slots:
+            # sem plano anterior: repete o dia útil mais próximo já preenchido
+            slots = next((por_dia[d] for d in DIAS_PLAN if d in por_dia), [])
+        out.append([dia, slots])
+    faltam = [d for d in DIAS_PLAN if d not in por_dia]
+    if faltam:
+        print(f"aviso: week_plan veio sem {', '.join(faltam)}; completei com o plano anterior", file=sys.stderr)
     return out
 
 
@@ -225,8 +259,15 @@ def gerar():
                 per = periodos.get(str(n)) or periodos.get(n) or {}
                 b = blocos.get(str(n)) or blocos.get(n) or {}
                 docs[n] = montar_periodo(n, per, b, gerado)
-            plan = _normalizar_plan(bruto.get("week_plan") or [])
-        except (modelos_ia.ModelError, ValueError, json.JSONDecodeError) as e:
+            try:
+                plan = _normalizar_plan(bruto.get("week_plan") or [])
+            except ValueError as e_plan:
+                anterior = (C.ler_json(ROOT / "analysis.json") or {}).get("week_plan")
+                if tentativa < 3 or not anterior:
+                    raise
+                print(f"aviso: week_plan inválido ({e_plan}); mantive o plano anterior", file=sys.stderr)
+                plan = anterior
+        except (modelos_ia.ModelError, ValueError, TypeError, AttributeError, json.JSONDecodeError) as e:
             ultimo = e
             aviso = str(e)
             print(f"tentativa {tentativa} falhou: {e}", file=sys.stderr)
@@ -278,12 +319,29 @@ def _self_test():
     assert cards[0]["posts"] == ["abc123"]
     plan = _normalizar_plan([[d, [["r", "8h", "Reel de análise"], ["s", "Noite", "Enquete"]]] for d in ("Seg", "Ter", "Qua", "Qui", "Sex", "Sáb", "Dom")])
     assert plan[0][0] == "Seg" and plan[5][0] == "Sáb"
+    # hora=11/11 é recusada; o dia sem slot válido herda o plano anterior (nunca derruba as análises)
+    ant = {"Seg": [["i", "9h", "Imagem da semana"]]}
+    p2 = _normalizar_plan([["Seg", [["r", "11/11", "tema"]]]] + [[d, [["r", "8h", "t"]]] for d in ("Ter", "Qua", "Qui", "Sex", "Sáb", "Dom")], anterior=ant)
+    assert p2[0] == ["Seg", [["i", "9h", "Imagem da semana"]]], p2[0]
+    assert all(sl[1] != "11/11" for _, slots in p2 for sl in slots)
+    # formatos que derrubaram 6 de 7 rodadas: objeto por dia, lista de objetos, 5 dias só
+    p3 = _normalizar_plan({"Segunda": [{"tipo": "r", "hora": "8h", "tema": "Reel"}], "Terça": [["c", "12h", "Carrossel"]]}, anterior={})
+    assert len(p3) == 7 and p3[0][1] == [["r", "8h", "Reel"]] and p3[1][1] == [["c", "12h", "Carrossel"]]
+    assert all(slots for _, slots in p3)
+    p4 = _normalizar_plan([{"dia": "Sábado", "slots": [["s", "Noite", "Enquete"]]}], anterior={})
+    assert p4[5] == ["Sáb", [["s", "Noite", "Enquete"]]]
     try:
-        _normalizar_plan([["Seg", [["r", "11/11", "tema"]]] ] + [[d, [["r", "8h", "t"]]] for d in ("Ter", "Qua", "Qui", "Sex", "Sáb", "Dom")])
-        # first day only has a date-like hour, should fail empty slots
-        raise AssertionError("deveria recusar hora=11/11")
+        _normalizar_plan([], anterior={})
+        raise AssertionError("plano vazio deveria falhar")
     except ValueError:
         pass
+    c2 = _normalizar_cards([
+        {"title": "x", "status": "bom", "diagnosis": "d.", "actions": ["a.", "b."], "posts": []},
+        {"title": "y", "status": "", "diagnosis": "d.", "actions": ["a.", "b."], "posts": []},
+        {"title": "z", "status": "ajustar", "diagnosis": "d.", "actions": ["a.", "b."], "posts": []},
+        {"title": "w", "status": "?", "diagnosis": "d.", "actions": ["a.", "b."], "posts": []},
+    ], set())
+    assert [c["status"] for c in c2] == ["good", "bad", "warn", "warn"], c2
     print("gerar_analises: ok")
 
 
