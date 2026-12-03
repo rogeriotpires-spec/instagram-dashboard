@@ -16,7 +16,7 @@
       "id": "relator-maioridade-penal-anos-apresenta-reducao-parecer",
       "segment": "politica",
       "title": "Relator apresenta parecer pela redução da maioridade penal para 16 anos",
-      "summary": "A votação da PEC foi adiada por pedido de vista coletivo e nova reunião foi marcada para o dia 8. Um pedido de vista coletivo na comissão especial da Câmara adiou a votação do parecer da proposta de emenda à Constituição (PEC) que prevê a redução da maioridade penal para 16 anos, nesta quarta-feira (2). Uma nova reunião para discutir o texto foi marcada para o próximo dia 8.",
+      "summary": "A votação da PEC foi adiada por pedido de vista coletivo e nova reunião foi marcada para o dia 8. Ainda no começo da sessão, o PT também já havia tentado tirar o parecer da pauta. Relatório de Mendonça Filho propõe redução da maioridade penal para 16 anos em qualquer crime.",
       "scores": {
         "cobertura": 10,
         "destaque": 8,
@@ -332,56 +332,12 @@
       "desdobramento": "Atualização com manchete nova nas últimas 12 horas. Já tinha saído em 2026-12-02-06h."
     },
     {
-      "id": "paulo-policiais-sete-pcc-civis-condenados-sao-ligacao",
-      "segment": "seguranca",
-      "title": "Sete policiais civis de São Paulo são condenados por ligação com o PCC",
-      "summary": "A Justiça condenou sete policiais civis, um advogado e empresários delatados por Antonio Vinícius Lopes Gritzbach por crimes relacionados ao PCC. As penas incluem corrupção, lavagem de dinheiro e perda de cargos públicos. A Justiça condenou nesta quarta-feira (2) sete policiais civis delatados pelo empresário Antonio Vinícius Lopes Gritzbach , assassinado no aeroporto de Guarulhos, na Grande São Paulo , em novembro de 2024.",
-      "scores": {
-        "cobertura": 7.0,
-        "destaque": 8,
-        "persistencia": 4,
-        "peso_voce": 10
-      },
-      "score": 7.4,
-      "outlets": [
-        {
-          "name": "Veja",
-          "url": "https://veja.abril.com.br/brasil/policiais-civis-sao-condenados-por-simularem-operacoes-para-desvio-de-drogas/",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "CNN Brasil",
-          "url": "https://www.cnnbrasil.com.br/nacional/sudeste/sp/caso-gritzbach-justica-condena-policiais-e-empresarios-por-ligacao-com-pcc/",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "Folha de S.Paulo",
-          "url": "https://www1.folha.uol.com.br/cotidiano/2026/12/sete-policiais-civis-de-sp-delatados-por-gritzbach-sao-condenados-pela-justica-por-elo-com-pcc.shtml",
-          "camp": "centro-esquerda",
-          "position": "editoria"
-        },
-        {
-          "name": "Revista Oeste",
-          "url": "https://revistaoeste.com/politica/vereador-e-policiais-sao-presos-por-ligacao-com-milicia-no-rj/",
-          "camp": "direita",
-          "position": "editoria"
-        }
-      ],
-      "asymmetry": {
-        "flag": false,
-        "note": ""
-      },
-      "latest_source_at": "2026-12-02T23:42:46-03:00"
-    },
-    {
       "id": "proibe-alteracoes-projeto-senado-aprova-texto-biblia",
       "segment": "politica",
       "title": "Senado aprova projeto que proíbe alterações no texto da Bíblia",
       "summary": "O Senado aprovou projeto de lei que proíbe qualquer alteração no texto da Bíblia Sagrada. O texto segue para sanção do presidente Lula. Projeto de lei que proíbe qualquer alteração na Bíblia Sagrada segue para sanção presidencial.",
       "scores": {
-        "cobertura": 8.0,
+        "cobertura": 8,
         "destaque": 6,
         "persistencia": 4,
         "peso_voce": 10
@@ -436,7 +392,7 @@
       "id": "crueis-cronologia-brasileirao-rebaixamentos-botafogo-interna",
       "segment": "esportes",
       "title": "A cronologia dos cruéis rebaixamentos de Botafogo e Internacional no Brasileirão",
-      "summary": "Edição marcada por reviravoltas termina com título do Flamengo, quedas de Botafogo e Internacional e arrancadas históricas. O Glorioso foi derrotado pelo Santos na Vila Belmiro, por 4 a 0, em duelo transmitido ao vivo pela Rádio Nacional, e acabou ultrapassado pelo Grêmio, que superou o Mirassol na Arena por 1 a 0. Já o Colorado, no Mineirão, perdeu do Cruzeiro por 3 a 2.",
+      "summary": "Everton Cebolinha, três vezes, e Rollheiser marcaram os gols do confronto.Com este resultado, o Peixe garantiu a 7ª colocação e está classificado para a Libertadores. A equipe carioca termina em 17° com 43 pontos e cai para a segunda divisão junto de Internacional.",
       "scores": {
         "cobertura": 10,
         "destaque": 8,
@@ -482,12 +438,6 @@
           "position": "editoria"
         },
         {
-          "name": "BandNews",
-          "url": "https://www.band.com.br/esportes/futebol/brasileirao-serie-a/brasileirao-veja-os-rebaixados-para-a-serie-b",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
           "name": "ND Mais",
           "url": "https://ndmais.com.br/futebol/internacional-rebaixamento-derrota-brasileirao/",
           "camp": "regional",
@@ -510,13 +460,6 @@
           "url": "https://www.cnnbrasil.com.br/esportes/brasileirao/santos-x-botafogo-escalacoes-e-onde-assistir-a-ultima-rodada-do-brasileiro/",
           "camp": "centro",
           "position": "editoria"
-        },
-        {
-          "name": "Agência Brasil",
-          "url": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/inter-e-rebaixado-e-botafogo-cai-pela-4-vez",
-          "camp": "estatal",
-          "position": "editoria",
-          "via": "coleta"
         },
         {
           "name": "Revista Oeste",
@@ -624,9 +567,9 @@
       "id": "contas-ressalvas-pedem-lula-alckmin-pge-mil-394",
       "segment": "economia",
       "title": "PGE e MP recomendam aprovação das contas de Lula e Alckmin com ressalvas e pedem devolução de R$ 394 mil",
-      "summary": "PGE defende aprovação com ressalvas das contas de campanha de Lula e Alckmin. MP aponta falhas, mas diz que problemas não comprometem a regularidade geral das contas. O parecer do órgão é pela devolução de R$ 394 mil.",
+      "summary": "MP aponta falhas, mas diz que problemas não comprometem a regularidade geral das contas. A manifestação é assinada por Alexandre Espinosa Bravo Barbosa, vice-procurador-geral eleitoral, e foi enviada ao ministro Dias Toffoli, relator do caso. PGE defende aprovação com ressalvas das contas de campanha de Lula e Alckmin, mas pede devolução de R$ 394,8 mil aos cofres públicos.",
       "scores": {
-        "cobertura": 6.0,
+        "cobertura": 6,
         "destaque": 6,
         "persistencia": 4,
         "peso_voce": 10
@@ -666,17 +609,112 @@
       "latest_source_at": "2026-12-03T00:32:42-03:00"
     },
     {
+      "id": "paulo-policiais-sete-pcc-civis-condenados-sao-ligacao",
+      "segment": "seguranca",
+      "title": "Sete policiais civis de São Paulo são condenados por ligação com o PCC",
+      "summary": "A Justiça condenou sete policiais civis, um advogado e empresários delatados por Antonio Vinícius Lopes Gritzbach por crimes relacionados ao PCC. As penas incluem corrupção, lavagem de dinheiro e perda de cargos públicos. Um advogado e outras três pessoas também foram condenados.",
+      "scores": {
+        "cobertura": 6,
+        "destaque": 6,
+        "persistencia": 4,
+        "peso_voce": 10
+      },
+      "score": 6.5,
+      "outlets": [
+        {
+          "name": "Veja",
+          "url": "https://veja.abril.com.br/brasil/policiais-civis-sao-condenados-por-simularem-operacoes-para-desvio-de-drogas/",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "CNN Brasil",
+          "url": "https://www.cnnbrasil.com.br/nacional/sudeste/sp/caso-gritzbach-justica-condena-policiais-e-empresarios-por-ligacao-com-pcc/",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "Folha de S.Paulo",
+          "url": "https://www1.folha.uol.com.br/cotidiano/2026/12/sete-policiais-civis-de-sp-delatados-por-gritzbach-sao-condenados-pela-justica-por-elo-com-pcc.shtml",
+          "camp": "centro-esquerda",
+          "position": "editoria"
+        },
+        {
+          "name": "Revista Oeste",
+          "url": "https://revistaoeste.com/politica/vereador-e-policiais-sao-presos-por-ligacao-com-milicia-no-rj/",
+          "camp": "direita",
+          "position": "editoria"
+        }
+      ],
+      "asymmetry": {
+        "flag": false,
+        "note": ""
+      },
+      "latest_source_at": "2026-12-02T23:42:46-03:00"
+    },
+    {
+      "id": "enem-ministro-bolsonaro-autoriza-golpe-moraes-tentativa-cond",
+      "segment": "internacional",
+      "title": "Ex-general que liderou tentativa de golpe em 2024 é condenado na Bolívia",
+      "summary": "Um tribunal da Bolívia condenou o ex-general Juan José Zúñiga a 15 anos de prisão por liderar em 2024 uma tentativa de golpe militar contra o então presidente Luis Arce. O grupo de militares tentou derrubar o governo naquele ano. A sentença foi divulgada nesta quarta-feira.",
+      "scores": {
+        "cobertura": 7,
+        "destaque": 8,
+        "persistencia": 4,
+        "peso_voce": 3
+      },
+      "score": 5.8,
+      "outlets": [
+        {
+          "name": "O Globo",
+          "url": "https://oglobo.globo.com/mundo/noticia/2026/12/03/ex-general-que-liderou-tentativa-de-golpe-em-2024-e-condenado-na-bolivia.ghtml",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "O Povo",
+          "url": "https://www.opovo.com.br/noticias/mundo/2026/12/02/ex-general-que-liderou-tentativa-de-golpe-em-2024-e-condenado-na-bolivia.html",
+          "camp": "regional",
+          "position": "editoria"
+        },
+        {
+          "name": "UOL",
+          "url": "https://noticias.uol.com.br/ultimas-noticias/afp/2026/12/02/ex-general-que-liderou-tentativa-de-golpe-em-2024-e-condenado-na-bolivia.htm",
+          "camp": "centro-esquerda",
+          "position": "editoria"
+        },
+        {
+          "name": "Folha de S.Paulo",
+          "url": "https://www1.folha.uol.com.br/mundo/2026/12/ex-general-que-liderou-tentativa-de-golpe-em-2024-e-condenado-na-bolivia.shtml",
+          "camp": "centro-esquerda",
+          "position": "editoria"
+        },
+        {
+          "name": "Estadão",
+          "url": "https://www.estadao.com.br/internacional/ex-general-juan-jose-zuniga-e-condenado-na-bolivia-por-tentativa-de-golpe-npr/",
+          "camp": "centro",
+          "position": "editoria"
+        }
+      ],
+      "asymmetry": {
+        "flag": true,
+        "note": "Teve destaque na esquerda e no centro-esquerda (UOL, Folha de S.Paulo) e não apareceu nos portais de direita da coleta."
+      },
+      "latest_source_at": "2026-12-03T03:46:59-03:00",
+      "desdobramento": "Atualização com manchete nova nas últimas 12 horas. Já tinha saído em 2026-12-01-06h."
+    },
+    {
       "id": "gremio-santos-libertadores-vaga-2027-confirmam",
       "segment": "esportes",
       "title": "Santos e Grêmio confirmam vaga na Libertadores-2027",
       "summary": "O Santos ficou com a última vaga para a Libertadores -2027 e se juntou a Flamengo , Palmeiras , Cruzeiro , Fluminense , Athletico-PR, Bahia e Grêmio. Disputa por vagas na competição continental foi um dos principais destaques da última rodada do Brasileirão, disputada nesta quarta-feira (2). Tricolor Gaúcho começou nervoso, mas conseguiu marcar o gol no segundo tempo que garantiu sua permanência na Série A em 2027.",
       "scores": {
-        "cobertura": 9.3,
-        "destaque": 8,
+        "cobertura": 8.7,
+        "destaque": 6,
         "persistencia": 4,
         "peso_voce": 3
       },
-      "score": 6.5,
+      "score": 5.8,
       "outlets": [
         {
           "name": "A Tarde",
@@ -728,107 +766,10 @@
       "latest_source_at": "2026-12-03T02:32:51-03:00"
     },
     {
-      "id": "quarta-3006-divulgado-feira-concurso-nesta-lotomania-resulta",
-      "segment": "economia",
-      "title": "Resultado do concurso 3006 da Lotomania divulgado nesta quarta-feira",
-      "summary": "Foram sorteadas 20 dezenas no concurso 3006 da Lotomania. Foto: Divulgação \" data-large-file=\" />Veja as 20 dezenas sorteadas no concurso 3006 da Lotomania e confira o valor estimado do prêmio The post Lotomania: confira o resultado do concurso 3006 sorteado nesta quarta-feira (2) appeared first on InfoMoney. Prêmio de R$ 5 milhões no concurso 3006 da Lotomania; confira se você foi um dos sortudos.",
-      "scores": {
-        "cobertura": 6.0,
-        "destaque": 5,
-        "persistencia": 4,
-        "peso_voce": 10
-      },
-      "score": 6.3,
-      "outlets": [
-        {
-          "name": "InfoMoney",
-          "url": "https://www.infomoney.com.br/consumo/lotomania-confira-o-resultado-do-concurso-3006-sorteado-nesta-quarta-feira-2/",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "NSC Total",
-          "url": "https://www.nsctotal.com.br/loterias/resultado-lotomania-3006",
-          "camp": "regional",
-          "position": "editoria"
-        },
-        {
-          "name": "O Tempo",
-          "url": "https://www.otempo.com.br/loterias/2026/12/2/resultado-da-lotomania-3006-hoje-quarta-feira-02-12-veja-os-20-numeros.amp",
-          "camp": "regional",
-          "position": "editoria",
-          "via": "coleta"
-        },
-        {
-          "name": "ND Mais",
-          "url": "https://ndmais.com.br/loterias/veja-as-dezenas-da-lotomania-3006-de-hoje-212/",
-          "camp": "regional",
-          "position": "editoria",
-          "via": "coleta"
-        }
-      ],
-      "asymmetry": {
-        "flag": false,
-        "note": ""
-      },
-      "latest_source_at": "2026-12-02T21:10:39-03:00"
-    },
-    {
-      "id": "enem-ministro-bolsonaro-autoriza-golpe-moraes-tentativa-cond",
-      "segment": "internacional",
-      "title": "Ex-general que liderou tentativa de golpe em 2024 é condenado na Bolívia",
-      "summary": "Um tribunal da Bolívia condenou o ex-general Juan José Zúñiga a 15 anos de prisão por liderar em 2024 uma tentativa de golpe militar contra o então presidente Luis Arce. O grupo de militares tentou derrubar o governo naquele ano. A sentença foi divulgada nesta quarta-feira.",
-      "scores": {
-        "cobertura": 7.0,
-        "destaque": 8,
-        "persistencia": 4,
-        "peso_voce": 3
-      },
-      "score": 5.8,
-      "outlets": [
-        {
-          "name": "O Globo",
-          "url": "https://oglobo.globo.com/mundo/noticia/2026/12/03/ex-general-que-liderou-tentativa-de-golpe-em-2024-e-condenado-na-bolivia.ghtml",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "O Povo",
-          "url": "https://www.opovo.com.br/noticias/mundo/2026/12/02/ex-general-que-liderou-tentativa-de-golpe-em-2024-e-condenado-na-bolivia.html",
-          "camp": "regional",
-          "position": "editoria"
-        },
-        {
-          "name": "UOL",
-          "url": "https://noticias.uol.com.br/ultimas-noticias/afp/2026/12/02/ex-general-que-liderou-tentativa-de-golpe-em-2024-e-condenado-na-bolivia.htm",
-          "camp": "centro-esquerda",
-          "position": "editoria"
-        },
-        {
-          "name": "Folha de S.Paulo",
-          "url": "https://www1.folha.uol.com.br/mundo/2026/12/ex-general-que-liderou-tentativa-de-golpe-em-2024-e-condenado-na-bolivia.shtml",
-          "camp": "centro-esquerda",
-          "position": "editoria"
-        },
-        {
-          "name": "Estadão",
-          "url": "https://www.estadao.com.br/internacional/ex-general-juan-jose-zuniga-e-condenado-na-bolivia-por-tentativa-de-golpe-npr/",
-          "camp": "centro",
-          "position": "editoria"
-        }
-      ],
-      "asymmetry": {
-        "flag": true,
-        "note": "Teve destaque na esquerda e no centro-esquerda (UOL, Folha de S.Paulo) e não apareceu nos portais de direita da coleta."
-      },
-      "latest_source_at": "2026-12-03T03:46:59-03:00",
-      "desdobramento": "Atualização com manchete nova nas últimas 12 horas. Já tinha saído em 2026-12-01-06h."
-    },
-    {
       "id": "mobiliza-tributaria-reforma-reajustes-orgaos-provoca-explica",
       "segment": "politica",
       "title": "Reforma tributária provoca reajustes de preços e mobiliza órgãos para explicações",
-      "summary": "Consumidores enfrentam anúncios de reajustes de preços para 2027 com justificativa na reforma tributária. Os consumidores brasileiros estão vendo uma onda de anúncios de reajustes de preços para 2027 -ou tentativas de aumento- que têm como justificativa a reforma tributária. Ministro do STF busca adiamento da cobrança integral do novo imposto.",
+      "summary": "Consumidores enfrentam anúncios de reajustes de preços para 2027 com justificativa na reforma tributária. Ministro do STF busca adiamento da cobrança integral do novo imposto.",
       "scores": {
         "cobertura": 3.5,
         "destaque": 6,
@@ -857,49 +798,38 @@
       "latest_source_at": "2026-12-03T00:56:06-03:00"
     },
     {
-      "id": "estimado-milhao-1362-sorte-concurso-premio-resultado-dia",
+      "title": "Seis dias após ser indicado para a Fazenda, Trabuco estreia em Brasília ao lado do atual ministro e já discute pacote fiscal com Lula",
       "segment": "economia",
-      "title": "Resultado do concurso 1362 da Dia de Sorte com prêmio estimado em R$ 1,2 milhão",
-      "summary": "Loteria Dia de Sorte, da Caixa Econômica (Foto: Divulgação) \" data-large-file=\" />O prêmio estimado para este concurso era de R$ 1,2 milhão The post Dia de Sorte: confira o resultado do concurso 1362 sorteado nesta quarta (2) appeared first on InfoMoney. Sorteio do concurso 1362 do Dia de Sorte pode pagar R$ 1,2 milhões; confira aqui se as suas dezenas foram contempladas.",
-      "scores": {
-        "cobertura": 5.0,
-        "destaque": 4,
-        "persistencia": 4,
-        "peso_voce": 10
-      },
-      "score": 5.7,
+      "summary": "Luiz Carlos Trabuco já participa das decisões da equipe econômica do governo.",
       "outlets": [
         {
-          "name": "ND Mais",
-          "url": "https://ndmais.com.br/loterias/veja-o-resultado-da-dia-de-sorte-1362-de-hoje-212/",
-          "camp": "regional",
-          "position": "editoria"
-        },
-        {
-          "name": "InfoMoney",
-          "url": "https://www.infomoney.com.br/consumo/dia-de-sorte-confira-o-resultado-do-concurso-1362-sorteado-nesta-quarta-2/",
+          "name": "O Globo",
+          "url": "https://oglobo.globo.com/economia/noticia/2026/12/02/trabuco-estreia-em-brasilia-apos-se-anunciado-como-ministro-e-ja-discute-pacote-fiscal-com-lula.ghtml",
           "camp": "centro",
           "position": "editoria"
         },
         {
-          "name": "Diário do Nordeste",
-          "url": "https://diariodonordeste.verdesmares.com.br/loterias/resultado-dia-de-sorte-1362-de-hoje-0212-premio-e-de-r-12-milhao-1.3809546",
-          "camp": "regional",
-          "position": "editoria",
-          "via": "coleta"
+          "name": "R7",
+          "url": "https://noticias.r7.com/jr-na-tv/video/durigan-inicia-transicao-na-fazenda-e-discute-com-trabuco-medidas-de-ajuste-fiscal-03122026/",
+          "camp": "centro",
+          "position": "editoria"
         }
       ],
-      "asymmetry": {
-        "flag": false,
-        "note": ""
+      "id": "reserva-atual-brasilia-dias-discute-estreia-fazenda-fiscal",
+      "latest_source_at": "2026-12-03T00:50:50-03:00",
+      "scores": {
+        "cobertura": 3.5,
+        "destaque": 6,
+        "persistencia": 4,
+        "peso_voce": 10
       },
-      "latest_source_at": "2026-12-02T21:27:51-03:00"
+      "score": 5.7
     },
     {
       "id": "encontrado-amordacado-paulo-morto-leste-sao-amarrado-apartam",
       "segment": "seguranca",
       "title": "Homem é encontrado amordaçado, amarrado e morto em apartamento na zona leste de São Paulo",
-      "summary": "Um homem foi encontrado morto dentro do apartamento onde vivia com o marido na zona leste de São Paulo. Um homem foi encontrado amordaçado, amarrado e morto na terça-feira (1º), dentro do apartamento em que vivia com o marido, na zona leste de São Paulo.",
+      "summary": "Um homem foi encontrado morto dentro do apartamento onde vivia com o marido na zona leste de São Paulo.",
       "scores": {
         "cobertura": 3.5,
         "destaque": 6,
@@ -931,9 +861,9 @@
       "id": "2027-ingressos-feira-copa-terca-feminina-comeca-nesta",
       "segment": "esportes",
       "title": "Copa do Mundo Feminina de 2027 bate recorde de venda de ingressos",
-      "summary": "Torneio sediado no Brasil comercializou 518 mil entradas em 8 horas; edição anterior levou 53 dias para alcançar o mesmo volume. A Fifa comemora o interesse do público na abertura da venda de ingressos da Copa do Mundo feminina de 2027, no Brasil. De acordo com a entidade, em apenas oito horas o Mundial do ano que atingiu uma marca que a edição anterior levou 53 dias para bater.",
+      "summary": "Torneio sediado no Brasil comercializou 518 mil entradas em 8 horas; edição anterior levou 53 dias para alcançar o mesmo volume. Procura pelo Mundial no Brasil superou em menos de uma hora o total do primeiro dia de vendas de 2023; primeira fase de comercialização termina em 8 de dezembro.",
       "scores": {
-        "cobertura": 8.0,
+        "cobertura": 8,
         "destaque": 6,
         "persistencia": 4,
         "peso_voce": 3
@@ -985,10 +915,38 @@
       "desdobramento": "Atualização com manchete nova nas últimas 12 horas. Já tinha saído em 2026-12-02-06h."
     },
     {
+      "title": "Ajuste fiscal: Governo prepara mecanismos em PEC para cortar gastos e mira economia de até R$ 80 bi",
+      "segment": "economia",
+      "summary": "A Proposta de Emenda à Constituição (PEC) com ajustes fiscais atende a uma das principais reivindicações do mercado financeiro, que cobra medidas capazes de conter o avanço das despesas. Pesquisa AtlasIntel mostra que a população apoia corte de privilégios, mas resiste a mudanças em benefícios sociais.",
+      "outlets": [
+        {
+          "name": "Estadão",
+          "url": "https://www.estadao.com.br/economia/governo-prepara-mecanismos-em-pec-para-cortar-despesas-e-mira-economia-de-ate-r-80-bi/",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "JOTA",
+          "url": "https://www.jota.info/executivo/o-ajuste-fiscal-que-os-brasileiros-aceitam",
+          "camp": "centro",
+          "position": "editoria"
+        }
+      ],
+      "id": "reserva-ajuste-ate-cortar-economia-fiscal-gastos-mecanismos",
+      "latest_source_at": "2026-12-02T21:03:11-03:00",
+      "scores": {
+        "cobertura": 3.5,
+        "destaque": 5,
+        "persistencia": 4,
+        "peso_voce": 10
+      },
+      "score": 5.5
+    },
+    {
       "id": "rebaixamento-mantem-escolas-amplia-carnaval-2027-acesso-grup",
       "segment": "rio",
       "title": "Carnaval do Rio terá duas escolas promovidas ao Grupo Especial em 2027",
-      "summary": "A Liesa aprovou o regulamento do Carnaval 2027. Duas escolas de samba serão promovidas ao Grupo Especial em 2027.",
+      "summary": "A Liesa aprovou o regulamento do Carnaval 2027.",
       "scores": {
         "cobertura": 3.5,
         "destaque": 5,
@@ -1021,9 +979,9 @@
       "id": "ajuda-autoriza-envio-eua-militar-siria-trump",
       "segment": "internacional",
       "title": "Trump autoriza envio de ajuda militar dos EUA à Síria",
-      "summary": "O presidente dos Estados Unidos, Donald Trump, autorizou a Síria a receber assistência militar, equipamentos de defesa e serviços militares norte-americanos. A decisão abre caminho para a retomada da cooperação militar entre os dois países. A Síria foi devastada por uma guerra civil iniciada em 2011, que terminou com a queda do presidente Assad, no fim de 2024.",
+      "summary": "A Síria foi devastada por uma guerra civil iniciada em 2011, que terminou com a queda do presidente Assad, no fim de 2024.",
       "scores": {
-        "cobertura": 7.0,
+        "cobertura": 7,
         "destaque": 6,
         "persistencia": 4,
         "peso_voce": 3
@@ -1068,50 +1026,12 @@
       "latest_source_at": "2026-12-02T22:29:19-03:00"
     },
     {
-      "id": "fara-martin-apoio-comunidades-belem-indigenas-show-chris",
-      "segment": "ciencia",
-      "title": "Chris Martin fará show beneficente em Belém em apoio a comunidades indígenas e quilombolas",
-      "summary": "Chris Martin, vocalista do Coldplay, fará show beneficente no Theatro da Paz em Belém. O evento apoia comunidades quilombolas da Amazônia. Pouco mais de um ano após se apresentar em Belém durante a programação da COP30, Chris Martin, vocalista do Coldplay , volta aos palcos da capital paraense.",
-      "scores": {
-        "cobertura": 5.0,
-        "destaque": 6,
-        "persistencia": 4,
-        "peso_voce": 6
-      },
-      "score": 5.3,
-      "outlets": [
-        {
-          "name": "Folha de S.Paulo",
-          "url": "https://f5.folha.uol.com.br/musica/2026/12/chris-martin-do-coldplay-fara-show-beneficente-em-belem.shtml",
-          "camp": "centro-esquerda",
-          "position": "editoria"
-        },
-        {
-          "name": "BandNews",
-          "url": "https://www.band.com.br/nacional/pa/chris-martin-fara-show-beneficente-em-belem-em-apoio-aos-povos-indigenas",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "CNN Brasil",
-          "url": "https://www.cnnbrasil.com.br/pop/musica/chris-martin-vocalista-do-coldplay-se-apresenta-em-show-beneficente-hoje/",
-          "camp": "centro",
-          "position": "editoria"
-        }
-      ],
-      "asymmetry": {
-        "flag": false,
-        "note": ""
-      },
-      "latest_source_at": "2026-12-03T02:11:23-03:00"
-    },
-    {
       "id": "bull-red-sul-vence-vai-bragantino-fluminense-americana",
       "segment": "esportes",
       "title": "Red Bull Bragantino vence Fluminense e vai a Sul-Americana",
-      "summary": "Braga bateu o Flu por 2 a 1, e ficou com uma das vagas na Sula; Flu vai para a fase de grupos da Libertadores. Equipe de Bragança Paulista fez seu papel ao vencer o time reserva do Tricolor, mas a rodada não foi favorável para conseguir uma vaga na principal competição do continente. Deu Red Bull Bragantino: 2 a 1 sobre o Fluminense na quarta-feira (2), no Estádio Cícero de Souza Marques, em Bragança Paulista, pela 38ª rodada do Brasileirão.",
+      "summary": "Equipe de Bragança Paulista fez seu papel ao vencer o time reserva do Tricolor, mas a rodada não foi favorável para conseguir uma vaga na principal competição do continente. Deu Red Bull Bragantino: 2 a 1 sobre o Fluminense na quarta-feira (2), no Estádio Cícero de Souza Marques, em Bragança Paulista, pela 38ª rodada do Brasileirão.",
       "scores": {
-        "cobertura": 7.0,
+        "cobertura": 7,
         "destaque": 6,
         "persistencia": 4,
         "peso_voce": 3
@@ -1159,7 +1079,7 @@
       "id": "hiv-ampliada-anos-maiores-hpv-vacinacao",
       "segment": "educacao",
       "title": "Vacinação contra HPV é ampliada para maiores de 45 anos com HIV",
-      "summary": "O Ministério da Saúde ampliou a vacinação contra HPV para pessoas maiores de 45 anos que vivem com HIV, aids ou usam profilaxia pré-exposição ao HIV. O Ministério da Saúde ampliou a vacinação contra o papilomavírus humano (HPV) para todos maiores de 45 anos que vivem com HIV, aids ou usem a profilaxia pré-exposição ao HIV (PrEP). Antes, o imunizante contra o HPV era ofertada para crianças de 9 a 14 anos, na rotina do calendário, e para pessoas com HIV e usuários de PrEP de até 45 anos.",
+      "summary": "O Ministério da Saúde ampliou a vacinação contra HPV para pessoas maiores de 45 anos que vivem com HIV, aids ou usam profilaxia pré-exposição ao HIV. Antes, o imunizante contra o HPV era ofertada para crianças de 9 a 14 anos, na rotina do calendário, e para pessoas com HIV e usuários de PrEP de até 45 anos.",
       "scores": {
         "cobertura": 3.5,
         "destaque": 4,
@@ -1188,102 +1108,70 @@
       "latest_source_at": "2026-12-02T19:29:00-03:00"
     },
     {
-      "title": "Entrevista: 'É impossível haver 21 mil incendiários na Amazônia', afirma pesquisadora de Oxford",
+      "title": "Fogo na Amazônia expõe despreparo das autoridades",
       "segment": "educacao",
-      "summary": "Desde o início das queimadas na Amazônia, em outubro, o Ministério do Meio Ambiente e autoridades estaduais afirmam que, além do forte El Niño, ações criminosas seriam as grandes responsáveis pela crise. Matéria exclusiva para assin.",
+      "summary": "Ante tanta perda, transtorno e risco à saúde, as autoridades revelam despreparo. Para ter acesso completo, acesse o link da matéria e faça o seu cadastro.",
       "outlets": [
         {
           "name": "O Globo",
-          "url": "https://oglobo.globo.com/brasil/noticia/2026/12/03/entrevista-e-impossivel-haver-21-mil-incendiarios-na-amazonia-afirma-pesquisadora-de-oxford.ghtml",
+          "url": "https://oglobo.globo.com/opiniao/editorial/coluna/2026/12/fogo-na-amazonia-expoe-despreparo-das-autoridades.ghtml",
           "camp": "centro",
           "position": "editoria"
         }
       ],
-      "id": "reserva-afirma-amazonia-entrevista-haver-impossivel-incendiarios-mil",
-      "latest_source_at": "2026-12-03T03:30:00-03:00",
+      "id": "reserva-amazonia-autoridades-despreparo-expoe-fogo",
+      "latest_source_at": "2026-12-03T00:10:01-03:00",
       "scores": {
-        "cobertura": 2.0,
+        "cobertura": 2,
         "destaque": 5,
         "persistencia": 4,
         "peso_voce": 10
       },
-      "score": 5.0
+      "score": 5
     },
     {
-      "title": "Lasai e Lumio de portas abertas: conheça outros restaurantes de hotel que valem a visita no Rio",
+      "title": "Centro Cultural Cauby Peixoto recebe 1º Festival Niterói Medieval",
       "segment": "rio",
-      "summary": "Além das novidades, muitos outros restaurantes são jóias da hotelaria da cidade. Com menus que vão do autoral à experiência de luxo, diversos restaurantes instalados em hotéis da cidade valem uma visita. A seguir, um roteiro por casas que fazem da boa mesa parte da experiência de viver o Rio.",
+      "summary": "Evento gratuito acontece neste domingo (6), no Fonseca, com feira de artesanato, concurso de fantasias, teatro e atrações para toda a família.",
       "outlets": [
         {
-          "name": "O Globo",
-          "url": "https://oglobo.globo.com/rioshow/gastronomia/guia/lasai-e-lumio-de-portas-abertas-conheca-outros-restaurantes-de-hotel-que-valem-a-visita-no-rio.ghtml",
-          "camp": "centro",
+          "name": "O Dia",
+          "url": "https://odia.ig.com.br/niteroi/2026/12/7327739-centro-cultural-cauby-peixoto-recebe-1-festival-niteroi-medieval.html",
+          "camp": "rio",
           "position": "editoria"
         }
       ],
-      "id": "reserva-abertas-conheca-hotel-lasai-lumio-outros-portas",
-      "latest_source_at": "2026-12-03T03:30:00-03:00",
+      "id": "reserva-cauby-centro-cultural-festival-medieval-niteroi-peixoto",
+      "latest_source_at": "2026-12-03T00:10:00-03:00",
       "scores": {
-        "cobertura": 2.0,
-        "destaque": 5,
+        "cobertura": 2,
+        "destaque": 3,
         "persistencia": 4,
         "peso_voce": 10
       },
-      "score": 5.0
+      "score": 4.5
     },
     {
-      "title": "Temporal provoca alagamentos e paralisa transporte no Rio",
+      "title": "Simpósio da Oncomed debate IA na medicina e saúde mental em Niterói",
       "segment": "rio",
-      "summary": "Um temporal atingiu o Rio de Janeiro na tarde desta quarta-feira, 2, e provocou transtornos em diferentes regiões da capital. A chuva causou alagamentos, prejudicou o transporte público e interrompeu o fornecimento de energia elétrica. Os problemas também afetaram a Baixada Fluminense e municípios do interior do Estado.",
+      "summary": "Encontro reuniu 300 profissionais e estudantes no H Niterói Hotel para discutir psico-oncologia, luto, depressão e atendimento humanizado.",
       "outlets": [
         {
-          "name": "Revista Oeste",
-          "url": "https://revistaoeste.com/brasil/temporal-provoca-alagamentos-e-paralisa-transporte-no-rio/",
-          "camp": "direita",
+          "name": "O Dia",
+          "url": "https://odia.ig.com.br/niteroi/2026/12/7327828-simposio-da-oncomed-debate-ia-na-medicina-e-saude-mental-em-niteroi.html",
+          "camp": "rio",
           "position": "editoria"
         }
       ],
-      "id": "reserva-alagamentos-paralisa-provoca-rio-temporal-transporte",
-      "latest_source_at": "2026-12-02T21:59:40-03:00",
+      "id": "reserva-debate-medicina-mental-niteroi-oncomed-saude-simposio",
+      "latest_source_at": "2026-12-03T00:50:00-03:00",
       "scores": {
-        "cobertura": 2.0,
-        "destaque": 5,
+        "cobertura": 2,
+        "destaque": 3,
         "persistencia": 4,
         "peso_voce": 10
       },
-      "score": 5.0
-    },
-    {
-      "id": "diegues-vigo-traz-documentario-caca-voy",
-      "segment": "ciencia",
-      "title": "Documentário 'Para Vigo me voy!' traz Cacá Diegues por Cacá Diegues",
-      "summary": "O documentário é um passeio pelo cinema de Cacá Diegues guiado pela emoção.",
-      "scores": {
-        "cobertura": 3.5,
-        "destaque": 5,
-        "persistencia": 4,
-        "peso_voce": 6
-      },
-      "score": 4.5,
-      "outlets": [
-        {
-          "name": "Estado de Minas",
-          "url": "https://www.em.com.br/cultura/2026/12/7548284-documentario-para-vigo-me-voy-traz-caca-diegues-por-caca-diegues.html",
-          "camp": "regional",
-          "position": "editoria"
-        },
-        {
-          "name": "O Globo",
-          "url": "https://oglobo.globo.com/rioshow/cinema/guia/para-vigo-me-voy-doc-e-passeio-pelo-cinema-de-caca-diegues-guiado-pela-emocao-diz-critico.ghtml",
-          "camp": "centro",
-          "position": "editoria"
-        }
-      ],
-      "asymmetry": {
-        "flag": false,
-        "note": ""
-      },
-      "latest_source_at": "2026-12-03T03:30:00-03:00"
+      "score": 4.5
     },
     {
       "title": "Lula quer João Campos no comando de Ciência e Tecnologia",
@@ -1300,7 +1188,7 @@
       "id": "reserva-campos-ciencia-comando-joao-lula-quer-tecnologia",
       "latest_source_at": "2026-12-02T18:45:00-03:00",
       "scores": {
-        "cobertura": 2.0,
+        "cobertura": 2,
         "destaque": 3,
         "persistencia": 4,
         "peso_voce": 10
@@ -1308,36 +1196,48 @@
       "score": 4.5
     },
     {
-      "id": "mortos-russos-ataques-violencia-matam-ferem-guatemala-ucrani",
-      "segment": "internacional",
-      "title": "Ataques russos matam 24 e ferem mais de 90 na Ucrânia; violência na Guatemala deixa mortos",
-      "summary": "Ataques russos atingiram 14 regiões da Ucrânia, incluindo Kiev, com 24 mortos e mais de 90 feridos. Ao menos 24 pessoas morreram e mais de 90 ficaram feridas em ataques russos contra a Ucrânia nesta quarta-feira, 2. Os bombardeios atingiram 14 regiões do país, incluindo a capital, Kiev.",
-      "scores": {
-        "cobertura": 3.5,
-        "destaque": 5,
-        "persistencia": 4,
-        "peso_voce": 3
-      },
-      "score": 3.9,
+      "title": "Diretor jurídico da Nvidia afirmou em depoimento que suposta espiã chinesa pediu emprego ao CEO, dizem parlamentares",
+      "segment": "ciencia",
+      "summary": "O depoimento a portas fechadas do diretor jurídico da Nvidia, Tim Teter, a líderes de comissões da Câmara dos Representantes dos Estados Unidos nesta quarta-feira contradisse partes das declarações feitas pelo CEO da companhia, Jensen Huang, no dia anterior. Um dia após depor no Congresso dos EUA: CEO da Nvidia faz aparição surpresa em feira anual da empresa Aperto dos EUA: Secretário de Estado Marco Rubio pede 'responsabilização' caso chips da Nvidia tenham sido desviados para a China Ele revel.",
       "outlets": [
         {
-          "name": "O Povo",
-          "url": "https://www.opovo.com.br/noticias/mundo/2026/12/02/ataques-armados-deixam-dezena-de-mortos-na-guatemala.html",
-          "camp": "regional",
-          "position": "editoria"
-        },
-        {
-          "name": "Revista Oeste",
-          "url": "https://revistaoeste.com/mundo/ataques-russos-deixam-24-mortos-e-mais-de-90-feridos-na-ucrania/",
-          "camp": "direita",
+          "name": "O Globo",
+          "url": "https://oglobo.globo.com/economia/tecnologia/noticia/2026/12/02/diretor-juridico-da-nvidia-contradisse-ceo-e-afirmou-em-depoimento-que-suposta-espia-chinesa-pediu-emprego-na-nvidia-dizem-parlamentares.ghtml",
+          "camp": "centro",
           "position": "editoria"
         }
       ],
-      "asymmetry": {
-        "flag": false,
-        "note": ""
+      "id": "reserva-afirmou-ceo-chinesa-depoimento-diretor-dizem-emprego",
+      "latest_source_at": "2026-12-03T01:18:33-03:00",
+      "scores": {
+        "cobertura": 2,
+        "destaque": 5,
+        "persistencia": 4,
+        "peso_voce": 6
       },
-      "latest_source_at": "2026-12-02T23:28:43-03:00"
+      "score": 4.1
+    },
+    {
+      "title": "Anvisa aprova lenacapavir contra HIV, mas preço alto limita possível uso no SUS",
+      "segment": "ciencia",
+      "summary": "Uma dose do antiviral lenacapavir a cada seis meses evita a transmissão do HIV, em mais de 95% dos casos. Esse talvez tenha sido o maior avanço na prevenção à Aids , desde a demonstração do papel protetor da camisinha.",
+      "outlets": [
+        {
+          "name": "Folha de S.Paulo",
+          "url": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/drauziovarella/2026/12/anvisa-aprova-lenacapavir-contra-hiv-mas-preco-alto-limita-possivel-uso-no-sus.shtml",
+          "camp": "centro-esquerda",
+          "position": "editoria"
+        }
+      ],
+      "id": "reserva-alto-anvisa-aprova-hiv-lenacapavir-limita-mas",
+      "latest_source_at": "2026-12-02T22:50:00-03:00",
+      "scores": {
+        "cobertura": 2,
+        "destaque": 5,
+        "persistencia": 4,
+        "peso_voce": 6
+      },
+      "score": 4.1
     },
     {
       "id": "suprema-proibicao-corte-analisa-eua-fuzis",

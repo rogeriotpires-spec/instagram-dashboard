@@ -193,7 +193,7 @@ def limpar_frase_resumo(frase):
     if not 24 <= len(frase) <= 265 or frase_lixo(frase):
         return ""
     texto = norm(frase)
-    if re.search(r"\b(?:o post|apareceu primeiro em|quem e|leia tambem|veja tambem)\b", texto):
+    if re.search(r"\b(?:o post|the post|appeared first|apareceu primeiro em|quem e|leia tambem|veja tambem|exclusiv[ao] para assin\w*|foto:\s*divulgacao)\b|data-[\w-]+\s*=|</?\w+|instagram:\s*twitter:|@\w+", texto):
         return ""
     palavras = re.findall(r"\w+", texto)
     if any(a == b for a, b in zip(palavras, palavras[1:]) if len(a) > 2):
@@ -204,10 +204,30 @@ def limpar_frase_resumo(frase):
     return frase
 
 
+def detalhes_do_resumo(texto):
+    """Termos de informação de cada oração, com flexões editoriais frequentes."""
+    texto = norm(texto)
+    texto = re.sub(r"\badi(?:ou|ad[ao]s?|amento)\b", "adiamento", texto)
+    texto = re.sub(r"\b(?:marcou|marcad[ao]s?)\b", "marcacao", texto)
+    texto = re.sub(r"\bcoletiv[ao]s?\b", "coletivo", texto)
+    texto = re.sub(r"\bdia\s+(\d+)\b", r"dia\1", texto)
+    pontuacao = re.split(r"\s+e\s+|[;:]", texto)
+    generic = {"que", "foi", "sao", "dia", "ser", "tera", "continua", "novo", "nova", "fato", "durante"}
+    return [tokens(p) - generic for p in pontuacao]
+
+
+def detalhe_repetido(atuais, anteriores):
+    return any(
+        len(a & b) >= 3 and len(a & b) / min(len(a), len(b)) >= 0.72
+        for a in atuais for b in anteriores if a and b
+    )
+
+
 def frases_distintas(frases, titulo="", limite=MAX_FRASES_RESUMO):
     """Preserva só detalhes com conteúdo distinto, na ordem de origem."""
     anteriores = [tokens(titulo)] if titulo else []
-    aceitas = []
+    aceitas, detalhes = [], []
+    termos_titulo = detalhes_do_resumo(titulo)
     for texto in frases:
         frase = limpar_frase_resumo(texto)
         if not frase:
@@ -219,6 +239,13 @@ def frases_distintas(frases, titulo="", limite=MAX_FRASES_RESUMO):
             continue
         if anteriores and len(termos - anteriores[0]) <= 1:
             continue
+        partes = detalhes_do_resumo(frase)
+        if detalhe_repetido(partes, detalhes):
+            continue
+        # Uma reformulação da manchete com quase nenhum detalhe adicional.
+        if len(termos - (anteriores[0] if titulo else set())) <= 2 and detalhe_repetido(partes, termos_titulo):
+            continue
+        detalhes.extend(partes)
         anteriores.append(termos)
         aceitas.append(frase if frase.endswith(("!", "?")) else frase + ".")
         if len(aceitas) >= limite:
@@ -277,6 +304,15 @@ def eh_entretenimento(titulo, url="", resumo=""):
     """
     texto = " ".join(x for x in (titulo, resumo) if x)
     endereco = norm(url or "")
+    manchete = norm(titulo)
+    if re.search(r"\b(?:lotomania|lotofacil|mega-sena|quina|dia de sorte)\b", manchete) and re.search(
+        r"\b(?:sorteio|sortead[ao]s?|dezenas|concurso|resultado)\b", manchete
+    ):
+        return True
+    if re.search(r"\b(?:documentario|show beneficente|restaurantes?|festival home theatre|iluminacao de natal)\b", manchete) and re.search(
+        r"\b(?:cinema|estreia|fara show|portas abertas|valem a visita|documentario|apresentacoes|inaugura iluminacao)\b", manchete
+    ):
+        return not any(contem_termo(manchete, k) for k in SINAIS_POLITICA)
     if any(p in endereco for p in CAMINHOS_ENTRETENIMENTO):
         return not any(contem_termo(texto, k) for k in SINAIS_POLITICA)
     if not any(contem_termo(texto, k) for k in ENTRETENIMENTO):

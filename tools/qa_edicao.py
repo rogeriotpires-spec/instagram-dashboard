@@ -333,6 +333,9 @@ def reparar_itens_reprovados(edicao, coleta):
     restantes, descartados = [], []
     for it in list(edicao.get("items") or []):
         titulo = it.get("title") or ""
+        if notas.eh_entretenimento(titulo, " ".join(o.get("url") or "" for o in it.get("outlets", []))):
+            descartados.append({"titulo": titulo, "motivo": "fora do escopo editorial"})
+            continue
         apoio = _apoio(it, manchetes)
         outlets, apoio = _outlets_do_nucleo(it, apoio)
         if not outlets or not apoio:
@@ -918,6 +921,13 @@ def _self_test():
     cabecalho = "Padre Julio Lancellotti é atingido por spray de pimenta"
     repetida = f"{cabecalho} {cabecalho} Pleno."
     assert not notas.limpar_frase_resumo(repetida)
+    assert not notas.limpar_frase_resumo('Foto: Divulgação " data-large-file=" />Veja as dezenas sorteadas')
+    assert notas.eh_entretenimento("Resultado do concurso 3006 da Lotomania divulgado nesta quarta-feira")
+    assert len(notas.frases_distintas([
+        "A votação da PEC foi adiada por pedido de vista coletivo e nova reunião foi marcada para o dia 8.",
+        "Um pedido de vista coletivo na comissão especial da Câmara adiou a votação do parecer.",
+        "Uma nova reunião para discutir o texto foi marcada para o próximo dia 8.",
+    ])) == 1
     maioridade = {
         "title": "Relator apresenta parecer pela redução da maioridade penal para 16 anos",
         "segment": "politica",
