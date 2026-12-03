@@ -425,6 +425,35 @@ function fbarSetup(){const nav=document.querySelector("nav"),fb=$("#fbar");const
   addEventListener("scroll",()=>{const top=fb.getBoundingClientRect().top,nh=nav?nav.offsetHeight:0;fb.classList.toggle("stuck",top<=nh+1&&scrollY>40)},{passive:true})}
 function afterFilter(){const fb=$("#fbar");if(fb.classList.contains("stuck")){const nh=document.querySelector("nav")?.offsetHeight||0;scrollTo({top:$("#list").getBoundingClientRect().top+scrollY-nh-fb.offsetHeight-6})}
 }
+let IMPRENSA_ESTRANGEIRA=[];
+fetch("noticias/brasil-no-exterior.json",{cache:"no-store"})
+  .then(r=>r.ok?r.json():{})
+  .then(d=>{IMPRENSA_ESTRANGEIRA=Array.isArray(d.items)?d.items:[];if(ED&&SEG==="internacional")render()})
+  .catch(()=>{});
+
+function imprensaEstrangeira(){
+  if(SEG!=="internacional"||ED.id!==EDS.at(-1))return "";
+  const itens=IMPRENSA_ESTRANGEIRA.filter(x=>{
+    const idade=Date.now()-Date.parse(x.publicado_em);
+    return idade>=-15*60000&&idade<=48*36e5&&/^https:\/\//i.test(x.url||"");
+  });
+  if(!itens.length)return "";
+  return `<section class="card" aria-labelledby="imprensa-estrangeira" style="margin-bottom:16px">
+    <div class="sec-h"><h2 id="imprensa-estrangeira">Brasil na imprensa internacional</h2><p>Últimas 48 horas</p></div>
+    ${itens.map(x=>{
+      const dia=x.publicado_em.slice(0,10).split("-").reverse().join("/");
+      return `<article class="news" style="margin-bottom:9px">
+        <div class="pills">${seal(esc(x.pais),"neutral")}${seal(esc(x.tema),"info")}</div>
+        <h3>${esc(x.titulo||x.titulo_original)}</h3>
+        ${x.resumo?`<p class="sum">${esc(x.resumo)}</p>`:""}
+        <p class="small-n"><b>Pergunta para a pauta</b> · ${esc(x.pergunta)}</p>
+        <a class="out" href="${esc(x.url)}" target="_blank" rel="noopener">Ler em ${esc(x.veiculo)} ↗</a>
+        <span class="small-n"> ${esc(dia)}</span>
+      </article>`;
+    }).join("")}
+  </section>`;
+}
+
 function render(){
   const items=ED.items||[];
   const destaques=[...new Set(ED.top||[])].map(id=>items.find(it=>it.id===id)).filter(Boolean);
@@ -438,7 +467,7 @@ function render(){
   $("#novbar").innerHTML=!ready?`<span class="lbl">Conferindo o que é novo desde as edições anteriores…</span>`:`<span class="lbl">Mostrar:</span>`+[["all","Todas",L0.length],["new","Novas",nN],["rep","Repetidas",nR]].map(([k,t,n])=>`<button class="${NF===k?"on":""}" data-nf="${k}">${t} <small>${n}</small></button>`).join("");
   document.querySelectorAll("#novbar button").forEach(b=>b.onclick=()=>{NF=b.dataset.nf;render();afterFilter()});
   const L=L0.filter(it=>!ready||NF==="all"||(NF==="rep")===isRep(it));
-  $("#list").innerHTML=L.length?L.map(it=>card(it,L0.indexOf(it)+1)).join(""):`<div class="empty">${L0.length?(NF==="new"?"Nenhuma notícia nova neste bloco nesta edição.":"Nenhuma notícia repetida neste bloco nesta edição."):"Nenhuma notícia neste bloco nesta edição."}</div>`;
+  $("#list").innerHTML=imprensaEstrangeira()+(L.length?L.map(it=>card(it,L0.indexOf(it)+1)).join(""):`<div class="empty">${L0.length?(NF==="new"?"Nenhuma notícia nova neste bloco nesta edição.":"Nenhuma notícia repetida neste bloco nesta edição."):"Nenhuma notícia neste bloco nesta edição."}</div>`);
 }
 function method(){
   const W=CFG.criteria.reduce((s,c)=>s+c.weight,0);
