@@ -449,6 +449,7 @@ function imprensaEstrangeira(){
         <p class="small-n"><b>Pergunta para a pauta</b> · ${esc(x.pergunta)}</p>
         <a class="out" href="${esc(x.url)}" target="_blank" rel="noopener">Ler em ${esc(x.veiculo)} ↗</a>
         <span class="small-n"> ${esc(dia)}</span>
+        ${(x.outras_fontes||[]).filter(f=>/^https:\/\//i.test(f.url||"")).map(f=>` <a class="out" href="${esc(f.url)}" target="_blank" rel="noopener">${esc(f.veiculo)} ↗</a>`).join("")}
       </article>`;
     }).join("")}
   </section>`;

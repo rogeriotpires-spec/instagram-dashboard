@@ -36,7 +36,14 @@ MERCADOS = (
     ("it-IT", "IT", "it", "Itália", {"ansa.it": "ANSA", "corriere.it": "Corriere della Sera"}),
     ("es-419", "MX", "es-419", "México", {"eluniversal.com.mx": "El Universal"}),
 )
-BRASIL = re.compile(r"\b(?:brasil\w*|brazil\w*|bresil\w*|brasilien\w*|lula|planalto)\b")
+BRASIL = re.compile(r"\b(?:brasil|brazil|bresil|brasilien|lula|planalto|brasilia)\b")
+ADJETIVO = re.compile(r"\b(?:brasileir\w*|brazilian\w*|bresilien\w*|brasilianisch\w*)\b")
+ASSUNTO_NACIONAL = re.compile(r"\b(?:amazoni\w*|econom\w*|gouvernement|government|governo|gobierno|debt|divida|dette|deuda|inflacao|inflation)\b")
+
+
+def trata_do_brasil(titulo):
+    texto = notas.norm(titulo)
+    return bool(BRASIL.search(texto) or (ADJETIVO.search(texto) and ASSUNTO_NACIONAL.search(texto)))
 FOCOS = (
     ("Contas públicas e economia", r"fiscal|gdp|pib|debt|dette|deuda|divida|schulden|budget|deficit|inflation|inflacion|inflacao|arancel|tariff|tarifa|impuesto|imposto|cambio|steuer|zins|wirtschaft|econom"),
     ("Segurança pública", r"securite|seguridad|seguranca|security|ministry of justice|policing|crime organi|organized crime|faction|faccoes|police|policia"),
@@ -72,7 +79,7 @@ def ler_resultados(dados, agora, pais, dominios):
             continue
         titulo = (item.findtext("title") or "").strip().removesuffix(" - " + (fonte.text or "").strip())
         texto = notas.norm(titulo)
-        if not BRASIL.search(texto) or re.search(r"\b(?:opinion|opini[aã]o|opini[oó]n|editorial|meinung)\b", texto):
+        if not trata_do_brasil(titulo) or re.search(r"\b(?:opinion|opini[aã]o|opini[oó]n|editorial|meinung)\b", texto):
             continue
         foco = next((tema for tema, termos in FOCOS if re.search(termos, texto)), None)
         if not foco:
@@ -155,6 +162,48 @@ def coletar(agora):
     return saida
 
 
+def chave_url(url):
+    return urlsplit(url)._replace(query="", fragment="").geturl()
+
+
+def mesmo_fato(a, b):
+    if a["tema"] != b["tema"]:
+        return False
+    ta = a.get("titulo") or a["titulo_original"]
+    tb = b.get("titulo") or b["titulo_original"]
+    if notas.mesmo_fato(notas.tokens(ta), notas.tokens(tb), ta, tb):
+        return True
+    if a["tema"] == "Contas públicas e economia":
+        def queda_pib(titulo):
+            t = notas.norm(titulo)
+            return (re.search(r"pib|gdp|economia", t) and re.search(r"cai|queda|encolh|contrai|recu", t)
+                    and re.search(r"trimestre|primeir\w*|2021", t))
+        return bool(queda_pib(ta) and queda_pib(tb) and not notas.conflito_numeros(ta, tb))
+    return False
+
+
+def agrupar(itens):
+    urls = {}
+    for item in itens:
+        for x in [item, *item.get("outras_fontes", [])]:
+            if trata_do_brasil(x["titulo_original"]):
+                urls[chave_url(x["url"])] = {k: v for k, v in x.items() if k != "outras_fontes"}
+    # Prefere uma chamada com resumo verificado; as demais ficam acessíveis como fontes.
+    ranking = sorted(urls.values(), key=lambda x: (bool(x.get("resumo")), x["publicado_em"]), reverse=True)
+    grupos = []
+    for x in ranking:
+        grupo = next((i for i in grupos if mesmo_fato(i, x) or any(
+            mesmo_fato(fonte, x) for fonte in i.get("outras_fontes", [])
+        )), None)
+        if grupo is None:
+            grupos.append(x)
+        elif x["veiculo"] != grupo["veiculo"]:
+            fontes = grupo.setdefault("outras_fontes", [])
+            if len(fontes) < 5 and all(f["veiculo"] != x["veiculo"] for f in fontes):
+                fontes.append(x)
+    return sorted(grupos, key=lambda x: x["publicado_em"], reverse=True)[:8]
+
+
 def self_test():
     agora = datetime(2026, 12, 3, 7, tzinfo=timezone.utc)
     def item(titulo, fonte="https://elpais.com", data="Wed, 02 Dec 2026 16:00:00 GMT"):
@@ -166,6 +215,9 @@ def self_test():
     itens = ler_resultados(xml, agora, "Espanha", {"elpais.com": "El País"})
     assert len(itens) == 1 and itens[0]["tema"] == "Contas públicas e economia", itens
     assert veiculo("https://elpais.com.evil.example/artigo", {"elpais.com": "El País"}) is None
+    assert not trata_do_brasil("Brasileira volta ao Parlamento para defender mais segurança nas escolas de Portugal")
+    assert trata_do_brasil("Le président Lula nomme un ministre")
+    assert trata_do_brasil("L’économie brésilienne se contracte")
     print("brasil_exterior: ok")
 
 
@@ -184,19 +236,18 @@ def main():
         anteriores = json.loads(arquivo.read_text(encoding="utf-8")).get("items", [])
     except (OSError, ValueError):
         anteriores = []
-    por_link = {urlsplit(x["url"])._replace(query="", fragment="").geturl(): x for x in novos}
+    vigentes = []
     for x in anteriores:
-        try:
-            data = datetime.fromisoformat(x["publicado_em"])
-        except (KeyError, TypeError, ValueError):
-            continue
-        if data.tzinfo is None:
-            data = data.replace(tzinfo=timezone.utc)
-        if agora - JANELA <= data <= agora + timedelta(minutes=15):
-            # Preserva a chamada já revisada, dado extra e respectiva fonte.
-            anterior = urlsplit(x["url"])
-            por_link[anterior._replace(query="", fragment="").geturl()] = x
-    itens = sorted(por_link.values(), key=lambda x: x["publicado_em"], reverse=True)[:8]
+        for fonte in [x, *x.get("outras_fontes", [])]:
+            try:
+                data = datetime.fromisoformat(fonte["publicado_em"])
+            except (KeyError, TypeError, ValueError):
+                continue
+            if data.tzinfo is None:
+                data = data.replace(tzinfo=timezone.utc)
+            if agora - JANELA <= data <= agora + timedelta(minutes=15):
+                vigentes.append({k: v for k, v in fonte.items() if k != "outras_fontes"})
+    itens = agrupar(novos + vigentes)
     arquivo.write_text(json.dumps({"atualizado": agora.isoformat(), "items": itens}, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
     print(f"Radar: {len(novos)} chamadas internacionais verificadas no domínio de origem")
 
