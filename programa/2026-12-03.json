@@ -2,8 +2,8 @@
   "date": "2026-12-03",
   "generated": "2026-12-03T10:21:03-03:00",
   "programa": "Conversa Timeline",
-  "titulo": "PIB recua 0,4%, facções avançam na Amazônia e governo negocia ajuste fiscal",
-  "abertura": "O PIB voltou a cair no trimestre, com recuo no consumo das famílias e nos investimentos. Na Amazônia Legal, um novo levantamento mapeia o alcance das facções e dá ao governo uma medida para prestar contas da política de segurança. Em Brasília, o governo negocia a PEC fiscal, enquanto o Senado discute as travas para indicações a agências reguladoras. O programa também acompanha a cúpula do Mercosul e os desdobramentos no Supremo.",
+  "titulo": "Senado aprova proteção ao texto da Bíblia; PIB recua e facções avançam na Amazônia",
+  "abertura": "O Senado aprovou projeto que protege o texto original da Bíblia, reforçando a preservação dos valores cristãos no país. O PIB brasileiro voltou a recuar no terceiro trimestre, com queda no consumo e investimentos. Na Amazônia, facções criminosas ampliam sua presença em centenas de municípios. O governo negocia uma nova PEC para conter despesas obrigatórias e o Senado adia votação sobre agências reguladoras.",
   "agenda": [
     {
       "time": "11:00",
@@ -15,6 +15,74 @@
     }
   ],
   "itens": [
+    {
+      "id": "11",
+      "bloco": "Política nacional",
+      "titulo": "Senado aprova projeto que restringe alterações no texto da Bíblia",
+      "subtitulo": "Projeto segue para sanção presidencial e mantém liberdade de tradução a partir de manuscritos reconhecidos",
+      "resumo": "O Senado aprovou projeto que proíbe alterações no texto da Bíblia, garantindo a preservação do conteúdo original. A proposta mantém a liberdade de tradução das escrituras, desde que baseadas em manuscritos reconhecidos pelas igrejas cristãs. O texto segue agora para sanção presidencial. A medida reforça o respeito às tradições religiosas e protege a integridade do texto sagrado. O projeto foi aprovado com apoio majoritário no Senado.",
+      "contexto": [
+        "Projeto aprovado pelo Senado brasileiro em 2026",
+        "Busca preservar o texto original da Bíblia",
+        "Mantém liberdade de tradução reconhecida pelas igrejas cristãs",
+        "Segue para sanção presidencial",
+        "Aprovação ocorre em meio a debates sobre valores culturais e religiosos"
+      ],
+      "angulo": [
+        "Proteção da integridade do texto bíblico contra alterações não autorizadas",
+        "Respeito às tradições religiosas cristãs no Brasil",
+        "Apoio do Senado a medidas que valorizam a fé e a cultura conservadora"
+      ],
+      "perguntas": [
+        "Quais os impactos dessa aprovação para as igrejas e a sociedade?",
+        "Como o projeto equilibra preservação do texto e liberdade de tradução?",
+        "Qual a importância dessa medida para o debate cultural e religioso no Brasil?"
+      ],
+      "fontes": [
+        {
+          "name": "InfoMoney",
+          "url": "https://www.infomoney.com.br/politica/senado-aprova-projeto-que-proibe-alteracoes-na-biblia-veja-o-que-sera-permitido/"
+        },
+        {
+          "name": "Gazeta do Povo",
+          "url": "https://www.gazetadopovo.com.br/vida-e-cidadania/senado-aprova-projeto-que-proibe-alteracoes-na-biblia/"
+        },
+        {
+          "name": "Congresso em Foco",
+          "url": "https://www.congressoemfoco.com.br/noticia/132127/senado-aprova-projeto-que-proibe-alteracoes-no-texto-da-biblia-sagrada"
+        },
+        {
+          "name": "Pleno.News",
+          "url": "https://pleno.news/brasil/politica-nacional/senado-aprova-projeto-que-proibe-alteracoes-no-texto-da-biblia.html"
+        }
+      ],
+      "avulsa": true,
+      "destaque": true,
+      "pedido": "Senado aprova projeto que restringe alterações no texto da Bíblia https://www.infomoney.com.br/politica/senado-aprova-projeto-que-proibe-alteracoes-na-biblia-veja-o-que-sera-permitido/",
+      "issue": 222,
+      "noticia_origem": {
+        "edicao": "2026-12-03-12h",
+        "id": "biblia-permitido-projeto-aprova-sera-alteracoes-senado-proib"
+      },
+      "fontes_da_edicao": [
+        {
+          "name": "InfoMoney",
+          "url": "https://www.infomoney.com.br/politica/senado-aprova-projeto-que-proibe-alteracoes-na-biblia-veja-o-que-sera-permitido/"
+        },
+        {
+          "name": "Gazeta do Povo",
+          "url": "https://www.gazetadopovo.com.br/vida-e-cidadania/senado-aprova-projeto-que-proibe-alteracoes-na-biblia/"
+        },
+        {
+          "name": "Congresso em Foco",
+          "url": "https://www.congressoemfoco.com.br/noticia/132127/senado-aprova-projeto-que-proibe-alteracoes-no-texto-da-biblia-sagrada"
+        },
+        {
+          "name": "Pleno.News",
+          "url": "https://pleno.news/brasil/politica-nacional/senado-aprova-projeto-que-proibe-alteracoes-no-texto-da-biblia.html"
+        }
+      ]
+    },
     {
       "id": "pib-terceiro-trimestre",
       "bloco": "Economia",
@@ -369,5 +437,6 @@
     {
       "titulo": "Curto-circuito provoca incêndio e paralisação de trens na região do Brás"
     }
-  ]
+  ],
+  "atualizado": "2026-12-03T11:54:16-03:00"
 }
