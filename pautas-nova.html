@@ -405,8 +405,19 @@ function updHero(){const g=TAB==="programa"?window._pg:window._cg,n=nextRun(TAB)
   $("#updated").innerHTML=`${g?`<b>Última geração:</b> ${quando(g)}`:"Ainda sem geração"} · <b>Próxima automática:</b> ${n?quando(n):"sem previsão"} <span class="small-n">(horário de Brasília)</span>`}
 
 /* ---------- pauta do programa ---------- */
-async function pdfLink(d){const a=$("#pdf");a.href=`programa-pdf.html?d=${d}`;a.removeAttribute("download");
-  try{const r=await fetch(`programa/${d}.pdf`,{method:"HEAD",cache:"no-store"});if(r.ok){a.href=`programa/${d}.pdf`;a.setAttribute("download",`Pauta-Conversa-Timeline-${d}.pdf`)}}catch(e){}}
+async function pdfLink(d, versao){
+  const a=$("#pdf");
+  const pdf=`programa/${d}.pdf?rev=${encodeURIComponent(versao||d)}`;
+  a.href=`programa-pdf.html?d=${d}`;
+  a.removeAttribute("download");
+  try{
+    const r=await fetch(pdf,{method:"HEAD",cache:"no-store"});
+    if(r.ok&&P_CUR===d){
+      a.href=pdf;
+      a.setAttribute("download",`Pauta-Conversa-Timeline-${d}.pdf`);
+    }
+  }catch(e){}
+}
 async function loadP(d){
   P_CUR=d;$("#p-day").value=d;const i=P_DAYS.indexOf(d);$("#p-prev").disabled=i<=0;$("#p-next").disabled=i>=P_DAYS.length-1;
   try{const [p,sd]=await Promise.all([nocache(`programa/${d}.json`).then(r=>r.json()),nocache("pautas/sob-demanda.json").then(r=>r.ok?r.json():{items:[]}).catch(()=>({items:[]}))]);window._pg=[p.generated,p.atualizado].filter(Boolean).sort().pop();
@@ -428,7 +439,7 @@ async function loadP(d){
         ${x.atencao?`<div class="note"><b>Atenção:</b> ${esc(x.atencao)}</div>`:""}
         <div class="src">${srcs(x.fontes)}</div>
         <div class="vc">${progArtBtn(x,d,k)}${VC.has(x.titulo)?`<a class="act" href="#sob-demanda" data-gosd="1">Virou conteúdo ✓ Ver no Instagram</a>`:`<button class="act" type="button" data-vc="${esc(x.titulo)}" data-vd="${esc(d)}">📲 Virar conteúdo do Instagram</button><span class="small-n vst"></span>`}</div></article>`).join("")}`;
-    pdfLink(d);if(TAB==="programa"){history.replaceState(null,"","#programa/"+d);updHero()}
+    pdfLink(d,p.atualizado||p.generated);if(TAB==="programa"){history.replaceState(null,"","#programa/"+d);updHero()}
   }catch(e){$("#p-body").innerHTML=`<div class="empty">Não foi possível carregar a pauta de ${dBR(d)}.</div>`}
 }
 
