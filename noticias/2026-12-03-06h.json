@@ -1,22 +1,22 @@
 {
-  "collected_at": "2026-12-03T03:37:23-03:00",
-  "generated": "2026-12-03T03:39:31-03:00",
+  "collected_at": "2026-12-03T05:01:00-03:00",
+  "generated": "2026-12-03T05:03:47-03:00",
   "gerador": "ia",
-  "modelo": "gpt-4.1-mini",
-  "headline": "Relator apresenta parecer pela redução da maioridade penal para 16 anos; Câmara aprova transporte gratuito para estudantes nos dias do Enem; Padre Julio Lancellotti é atingido por spray de pimenta em ação da Guarda Civil em São Paulo",
+  "modelo": "gpt-4.1-mini, gpt-4.1",
+  "headline": "Relator apresenta parecer favorável à redução da maioridade penal para 16 anos; Padre Julio Lancellotti é atingido por spray de pimenta durante operação da Guarda Civil em SP; RJ: vereador e policiais são presos por envolvimento com milícia",
   "top": [
-    "relator-maioridade-penal-anos-apresenta-reducao-parecer",
-    "dias-gratuito-transporte-estudantes-enem-aprova-camara",
-    "paulo-policiais-sete-pcc-civis-condenados-sao-ligacao",
-    "fiscal-politica-caminho-ajuste",
-    "lancellotti-pimenta-paulo-acao-julio-civil-atingido-padre"
+    "penal-reducao-relator-parecer-apresenta-favoravel-anos-maior",
+    "atingido-padre-operacao-pimenta-civil-spray-julio-guarda",
+    "vereador-milicia-presos-envolvimento-policiais-sao",
+    "ligadas-barrar-contratos-publicos-lula-empresas-envia-projet",
+    "pede-interferencia-suposta-inquerito-bolsonaro-pgr-arquivame"
   ],
   "items": [
     {
-      "id": "relator-maioridade-penal-anos-apresenta-reducao-parecer",
+      "id": "penal-reducao-relator-parecer-apresenta-favoravel-anos-maior",
       "segment": "politica",
-      "title": "Relator apresenta parecer pela redução da maioridade penal para 16 anos",
-      "summary": "A votação da PEC foi adiada por pedido de vista coletivo e nova reunião foi marcada para o dia 8. Ainda no começo da sessão, o PT também já havia tentado tirar o parecer da pauta. Relatório de Mendonça Filho propõe redução da maioridade penal para 16 anos em qualquer crime.",
+      "title": "Relator apresenta parecer favorável à redução da maioridade penal para 16 anos",
+      "summary": "O deputado Mendonça Filho apresentou parecer que propõe a responsabilização criminal para adolescentes a partir dos 16 anos. O relatório sugere alterar o Artigo 228 da Constituição para reduzir a idade penal para todos os tipos de crimes. Texto ainda será votado na comissão especial antes de seguir para o Plenário da Câmara, possivelmente na quarta-feira. \"Está consolidado\", diz.",
       "scores": {
         "cobertura": 10,
         "destaque": 8,
@@ -26,80 +26,26 @@
       "score": 8.3,
       "outlets": [
         {
-          "name": "UOL",
-          "url": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/02/camara-pec-maioridade-penal-comissao-especial.ghtm",
-          "camp": "centro-esquerda",
-          "position": "editoria"
-        },
-        {
-          "name": "Diário do Poder",
-          "url": "https://diariodopoder.com.br/brasil-e-regioes/ttc-brasil/relator-propoe-reduzir-maioridade-penal-a-16-anos-para-todos-os-crimes-como-querem-92-dos-brasileiros",
-          "camp": "direita",
-          "position": "editoria"
-        },
-        {
-          "name": "Valor Econômico",
-          "url": "https://valor.globo.com/politica/noticia/2026/12/02/pedido-de-vista-coletivo-adia-votao-da-pec-que-prev-reduo-da-maioridade-penal.ghtml",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "Brasil 247",
-          "url": "https://www.brasil247.com/entrevistas/marcio-jerry-reduzir-a-maioridade-penal-e-uma-simplificacao-demagogica/",
-          "camp": "esquerda",
-          "position": "editoria"
-        },
-        {
-          "name": "R7",
-          "url": "https://noticias.r7.com/jr-na-tv/relator-propoe-reduzir-maioridade-penal-para-16-anos-em-todos-os-tipos-de-crime-jr24h-shorts-03122026/",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "Pleno.News",
-          "url": "https://pleno.news/brasil/politica-nacional/pt-na-camara-votara-contra-a-reducao-da-maioridade-penal.html",
-          "camp": "direita",
-          "position": "editoria"
-        },
-        {
-          "name": "Meia Hora",
-          "url": "https://www.meiahora.com.br/geral/2026/12/7328139-relator-faz-parecer-por-reducao-da-maioridade-penal-para-16-anos.html",
-          "camp": "rio",
-          "position": "editoria"
-        },
-        {
-          "name": "Gazeta do Povo",
-          "url": "https://www.gazetadopovo.com.br/republica/comissao-da-camara-adia-votacao-da-pec-que-reduz-maioridade-penal/",
-          "camp": "direita",
-          "position": "editoria"
-        },
-        {
-          "name": "Correio Braziliense",
-          "url": "https://www.correiobraziliense.com.br/politica/2026/12/7548102-mendonca-propoe-reduzir-maioridade-penal-para-16-anos-em-todos-os-crimes.html",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "Jornal do Commercio",
-          "url": "https://jc.uol.com.br/politica/2026/12/02/mendonca-filho-relatorio-da-maioridade-penal-estabelece-16-anos-para-todos-os-crimes.html",
+          "name": "Diário de Pernambuco",
+          "url": "https://www.diariodepernambuco.com.br/amp/pernambuco/2026/12/11730562-mendonca-filho-apresenta-parecer-de-comissao-especial-sobre-pec-da-reducao-da-maioridade-penal.html",
           "camp": "regional",
+          "position": "editoria"
+        },
+        {
+          "name": "CBN",
+          "url": "https://cbn.globo.com/politica/noticia/2026/12/02/relator-propoe-reducao-da-maioridade-penal-a-16-anos-para-qualquer-crime.ghtml",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "Portal iG",
+          "url": "https://ultimosegundo.ig.com.br/2026-12-02/relator-da-parecer-por-reducao-da-maioridade-penal-para-16-anos.html",
+          "camp": "centro",
           "position": "editoria"
         },
         {
           "name": "Correio do Povo",
           "url": "https://www.correiodopovo.com.br/not%C3%ADcias/pol%C3%ADtica/relator-apresenta-parecer-da-pec-da-maioridade-penal-veja-o-que-esta-no-texto-1.1769848",
-          "camp": "regional",
-          "position": "editoria"
-        },
-        {
-          "name": "NSC Total",
-          "url": "https://www.nsctotal.com.br/politica/texto-da-pec-da-maioridade-penal-mantem-reducao-para-16-anos-em-todos-os-crimes-mas-com-regras-diferentes",
-          "camp": "regional",
-          "position": "editoria"
-        },
-        {
-          "name": "Diário de Pernambuco",
-          "url": "https://www.diariodepernambuco.com.br/amp/pernambuco/2026/12/11730562-mendonca-filho-apresenta-parecer-de-comissao-especial-sobre-pec-da-reducao-da-maioridade-penal.html",
           "camp": "regional",
           "position": "editoria"
         },
@@ -110,100 +56,52 @@
           "position": "editoria"
         },
         {
-          "name": "Portal iG",
-          "url": "https://ultimosegundo.ig.com.br/2026-12-02/relator-da-parecer-por-reducao-da-maioridade-penal-para-16-anos.html",
-          "camp": "centro",
-          "position": "editoria",
-          "via": "coleta"
-        },
-        {
-          "name": "CBN",
-          "url": "https://cbn.globo.com/politica/noticia/2026/12/02/relator-propoe-reducao-da-maioridade-penal-a-16-anos-para-qualquer-crime.ghtml",
-          "camp": "centro",
-          "position": "editoria",
-          "via": "coleta"
-        }
-      ],
-      "asymmetry": {
-        "flag": false,
-        "note": ""
-      },
-      "latest_source_at": "2026-12-02T22:56:44-03:00",
-      "desdobramento": "Votação da PEC adiada para 8 de dezembro."
-    },
-    {
-      "id": "dias-gratuito-transporte-estudantes-enem-aprova-camara",
-      "segment": "educacao",
-      "title": "Câmara aprova transporte gratuito para estudantes nos dias do Enem",
-      "summary": "A medida valerá para aqueles que tenham isenção de taxa por serem de baixa renda. Proposta garante gratuidade no deslocamento de ida e volta aos locais de prova para candidatos isentos da taxa de inscrição no exame.",
-      "scores": {
-        "cobertura": 9.3,
-        "destaque": 8,
-        "persistencia": 4,
-        "peso_voce": 10
-      },
-      "score": 8.1,
-      "outlets": [
-        {
           "name": "UOL",
-          "url": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/02/camara-aprova-passe-gratis-no-enem-para-estudantes-de-baixa-renda.amp.htm",
+          "url": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/02/camara-pec-maioridade-penal-comissao-especial.ghtm",
           "camp": "centro-esquerda",
-          "position": "editoria"
+          "position": "editoria",
+          "via": "coleta"
         },
         {
-          "name": "O Antagonista",
-          "url": "https://oantagonista.com.br/brasil/camara-aprova-gratuidade-no-transporte-para-candidatos-do-enem/",
-          "camp": "centro-direita",
-          "position": "editoria"
-        },
-        {
-          "name": "CNN Brasil",
-          "url": "https://www.cnnbrasil.com.br/politica/camara-aprova-transporte-gratuito-para-participantes-nos-dias-do-enem/",
-          "camp": "centro",
-          "position": "editoria"
+          "name": "Pleno.News",
+          "url": "https://pleno.news/brasil/politica-nacional/pt-na-camara-votara-contra-a-reducao-da-maioridade-penal.html",
+          "camp": "direita",
+          "position": "editoria",
+          "via": "coleta"
         },
         {
           "name": "R7",
-          "url": "https://noticias.r7.com/brasilia/passe-enem-camara-aprova-transporte-gratuito-para-estudantes-nos-dias-de-prova-02122026/",
+          "url": "https://noticias.r7.com/jr-na-tv/relator-propoe-reduzir-maioridade-penal-para-16-anos-em-todos-os-tipos-de-crime-jr24h-shorts-03122026/",
           "camp": "centro",
-          "position": "editoria"
+          "position": "editoria",
+          "via": "coleta"
         },
         {
-          "name": "Metrópoles",
-          "url": "https://www.metropoles.com/brasil/camara-aprova-passe-livre-no-transporte-publico-para-candidatos-do-enem",
-          "camp": "centro",
-          "position": "editoria"
+          "name": "Meia Hora",
+          "url": "https://www.meiahora.com.br/geral/2026/12/7328139-relator-faz-parecer-por-reducao-da-maioridade-penal-para-16-anos.html",
+          "camp": "rio",
+          "position": "editoria",
+          "via": "coleta"
         },
         {
-          "name": "O Globo",
-          "url": "https://oglobo.globo.com/brasil/noticia/2026/12/02/camara-aprova-passe-livre-estudantes-realizarem-enem.ghtml",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "Congresso em Foco",
-          "url": "https://www.congressoemfoco.com.br/noticia/132120/camara-aprova-transporte-gratuito-a-participantes-do-enem",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "CartaCapital",
-          "url": "https://www.cartacapital.com.br/politica/camara-aprova-transporte-gratuito-para-estudantes-nos-dias-de-provas-do-enem/",
-          "camp": "esquerda",
-          "position": "editoria"
+          "name": "Jornal do Commercio",
+          "url": "https://jc.uol.com.br/colunas/politica-em-brasilia/2026/12/02/relatorio-de-mendonca-filho-reduz-maioridade-penal-para-16-anos.html",
+          "camp": "regional",
+          "position": "editoria",
+          "via": "coleta"
         }
       ],
       "asymmetry": {
         "flag": false,
         "note": ""
       },
-      "latest_source_at": "2026-12-02T21:05:00-03:00"
+      "latest_source_at": "2026-12-02T19:54:00-03:00"
     },
     {
-      "id": "lancellotti-pimenta-paulo-acao-julio-civil-atingido-padre",
+      "id": "atingido-padre-operacao-pimenta-civil-spray-julio-guarda",
       "segment": "seguranca",
-      "title": "Padre Julio Lancellotti é atingido por spray de pimenta em ação da Guarda Civil em São Paulo",
-      "summary": "O prefeito classificou a ação como 'totalmente desnecessária' e prometeu apuração. Vereador Rubinho Nunes defende o guarda que disparou o spray. A ação ocorria próximo à paróquia administrada pelo padre, que distribuía alimentos na rua quando foi chamado para acompanhar o trabalho dos agentes.",
+      "title": "Padre Julio Lancellotti é atingido por spray de pimenta durante operação da Guarda Civil em SP",
+      "summary": "A Arquidiocese de São Paulo divulgou, nesta terça-feira uma nota, em que manifesta solidariedade ao padre Júlio Lancellotti, atingido por um spray de gás lacrimogênio em uma manifestação na Mooca. No texto, a arquidiocese diz ainda ter solicitado providências diretamente à Prefeitura de São Paulo. A ação ocorria próximo à paróquia administrada pelo padre, que distribuía alimentos na rua quando foi chamado para acompanhar o trabalho dos agentes.",
       "scores": {
         "cobertura": 9.3,
         "destaque": 6,
@@ -213,21 +111,9 @@
       "score": 7.6,
       "outlets": [
         {
-          "name": "Portal iG",
-          "url": "https://ultimosegundo.ig.com.br/brasil/sp/2026-12-02/nunes-critica-acao-da-gcm-contra-padre-julio-lancellotti-em-sp.html",
+          "name": "CBN",
+          "url": "https://cbn.globo.com/sao-paulo/noticia/2026/12/02/padre-julio-lancellotti-e-atingido-por-spray-de-pimenta-em-acao-da-gcm-em-sp.ghtml",
           "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "Correio Braziliense",
-          "url": "https://1news.correiobraziliense.com.br/noticia/914987/noticias/padre-julio-lancellotti-sofre-ataque-em-sao-paulo-e-imagens-acabam-gerando-revolta-meu-deus-02122026",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "ND Mais",
-          "url": "https://ndmais.com.br/politica/rubinho-nunes-vereador-de-sp-julio-lancellotti/",
-          "camp": "regional",
           "position": "editoria"
         },
         {
@@ -237,21 +123,27 @@
           "position": "editoria"
         },
         {
+          "name": "Diário do Nordeste",
+          "url": "https://diariodonordeste.verdesmares.com.br/ultima-hora/pais/padre-julio-lancellotti-e-atingido-por-spray-de-pimenta-durante-operacao-da-guarda-civil-em-sp-1.3809610",
+          "camp": "regional",
+          "position": "editoria"
+        },
+        {
+          "name": "Portal iG",
+          "url": "https://ultimosegundo.ig.com.br/brasil/sp/2026-12-02/nunes-critica-acao-da-gcm-contra-padre-julio-lancellotti-em-sp.html",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
           "name": "Pleno.News",
           "url": "https://pleno.news/fe/padre-julio-lancellotti-e-atingido-por-spray-de-pimenta.html",
           "camp": "direita",
           "position": "editoria"
         },
         {
-          "name": "CBN",
-          "url": "https://cbn.globo.com/sao-paulo/noticia/2026/12/02/padre-julio-lancellotti-e-atingido-por-spray-de-pimenta-em-acao-da-gcm-em-sp.ghtml",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "Diário do Nordeste",
-          "url": "https://diariodonordeste.verdesmares.com.br/ultima-hora/pais/padre-julio-lancellotti-e-atingido-por-spray-de-pimenta-durante-operacao-da-guarda-civil-em-sp-1.3809610",
-          "camp": "regional",
+          "name": "Extra",
+          "url": "https://extra.globo.com/brasil/noticia/2026/12/arquidiocese-cobra-providencias-da-prefeitura-de-sp-apos-padre-julio-lancelotti-ser-atingido-por-spray-de-gas-lacrimogenio.ghtml",
+          "camp": "rio",
           "position": "editoria"
         },
         {
@@ -260,19 +152,26 @@
           "camp": "centro-esquerda",
           "position": "editoria",
           "via": "coleta"
+        },
+        {
+          "name": "BandNews",
+          "url": "https://www.band.com.br/tudo-sobre/padre-julio-lancellotti",
+          "camp": "centro",
+          "position": "editoria",
+          "via": "coleta"
         }
       ],
       "asymmetry": {
         "flag": false,
         "note": ""
       },
-      "latest_source_at": "2026-12-02T23:41:23-03:00"
+      "latest_source_at": "2026-12-02T21:43:18-03:00"
     },
     {
-      "id": "fiscal-politica-caminho-ajuste",
-      "segment": "politica",
-      "title": "Governo espera fechar novas medidas de ajuste fiscal nesta quinta-feira",
-      "summary": "O ministro Bruno Moretti afirmou que o governo pretende concluir a Proposta de Emenda à Constituição com medidas de ajuste fiscal nesta quinta-feira. A transição no Ministério da Fazenda está alinhada para envio da proposta ao Congresso ainda em dezembro. A PEC deve prever corte de emendas e contenção na Previdência se a dívida pública subir.",
+      "id": "vereador-milicia-presos-envolvimento-policiais-sao",
+      "segment": "seguranca",
+      "title": "RJ: vereador e policiais são presos por envolvimento com milícia",
+      "summary": "O Grupo de Atuação Especial de Combate ao Crime Organizado do Ministério Público do Estado do Rio de Janeiro (Gaeco) denunciou à Justiça 25 pessoas acusadas de integrar uma milícia em Nova Iguaçu, na Baixada Fluminense. Entre os denunciados estão um vereador do município, quatro policiais militares, um policial civil e dois policiais penais. O Ministério Público do Rio de Janeiro (MPRJ) prendeu nesta quarta-feira, 2, o vereador Vagner Mateus dos Santos, conhecido como Vaguinho Neguinho (PRD), de Nova Iguaçu, na Baixada Fluminense, durante a Operação Reinado Unificado.",
       "scores": {
         "cobertura": 8.7,
         "destaque": 6,
@@ -282,102 +181,47 @@
       "score": 7.4,
       "outlets": [
         {
-          "name": "Estadão",
-          "url": "https://www.estadao.com.br/economia/moretti-diz-que-expectativa-do-governo-e-fechar-pec-com-novas-medidas-de-ajuste-fiscal-nesta-quinta/",
-          "camp": "centro",
+          "name": "Revista Oeste",
+          "url": "https://revistaoeste.com/politica/vereador-e-policiais-sao-presos-por-ligacao-com-milicia-no-rj/",
+          "camp": "direita",
           "position": "editoria"
         },
         {
-          "name": "Valor Econômico",
-          "url": "https://valor.globo.com/brasil/noticia/2026/12/02/moretti-diz-que-expectativa-no-governo-fechar-novas-medidas-de-ajuste-fiscal-nesta-quinta-feira.ghtml",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "ICL Notícias",
-          "url": "https://iclnoticias.com.br/pec-ajuste-fiscal-corte-emendas/",
-          "camp": "esquerda",
-          "position": "editoria"
-        },
-        {
-          "name": "BandNews",
-          "url": "https://www.band.com.br/economia/bancada-do-pt-apresenta-proposta-de-ajuste-fiscal-com-impacto-de-r-1-tri",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "JOTA",
-          "url": "https://www.jota.info/executivo/o-ajuste-fiscal-que-os-brasileiros-aceitam",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "CartaCapital",
-          "url": "https://www.cartacapital.com.br/economia/durigan-diz-que-trabuco-vai-participar-de-decisoes-sobre-novo-ajuste-fiscal/",
-          "camp": "esquerda",
-          "position": "editoria"
-        },
-        {
-          "name": "Jornal do Commercio",
-          "url": "https://jc.uol.com.br/economia/2026/12/02/dolar-fecha-praticamente-estavel-a-espera-de-novos-sinais-sobre-ajuste-fiscal.html",
+          "name": "O Povo",
+          "url": "https://www.opovo.com.br/noticias/brasil/2026/12/02/rj-vereador-e-policiais-sao-presos-por-envolvimento-com-milicia.html",
           "camp": "regional",
           "position": "editoria"
-        }
-      ],
-      "asymmetry": {
-        "flag": true,
-        "note": "Teve destaque na esquerda e no centro-esquerda (ICL Notícias, CartaCapital) e não apareceu nos portais de direita da coleta."
-      },
-      "latest_source_at": "2026-12-03T00:41:57-03:00",
-      "desdobramento": "Atualização com manchete nova nas últimas 12 horas. Já tinha saído em 2026-12-02-06h."
-    },
-    {
-      "id": "proibe-alteracoes-projeto-senado-aprova-texto-biblia",
-      "segment": "politica",
-      "title": "Senado aprova projeto que proíbe alterações no texto da Bíblia",
-      "summary": "O Senado aprovou projeto de lei que proíbe qualquer alteração no texto da Bíblia Sagrada. O texto segue para sanção do presidente Lula. Projeto de lei que proíbe qualquer alteração na Bíblia Sagrada segue para sanção presidencial.",
-      "scores": {
-        "cobertura": 8,
-        "destaque": 6,
-        "persistencia": 4,
-        "peso_voce": 10
-      },
-      "score": 7.2,
-      "outlets": [
-        {
-          "name": "Pleno.News",
-          "url": "https://pleno.news/brasil/politica-nacional/senado-aprova-projeto-que-proibe-alteracoes-no-texto-da-biblia.html",
-          "camp": "direita",
-          "position": "editoria"
         },
         {
-          "name": "Gazeta do Povo",
-          "url": "https://www.gazetadopovo.com.br/vida-e-cidadania/senado-aprova-projeto-que-proibe-alteracoes-na-biblia/",
-          "camp": "direita",
-          "position": "editoria"
-        },
-        {
-          "name": "Diário do Poder",
-          "url": "https://diariodopoder.com.br/brasil-e-regioes/e02-brasil/ccj-do-senado-aprova-projeto-que-veta-mudancas-no-texto-da-biblia-sagrada",
-          "camp": "direita",
-          "position": "editoria"
-        },
-        {
-          "name": "SBT News",
-          "url": "https://sbtnews.sbt.com.br/noticia/politica/senado-aprova-projeto-que-proibe-alterar-texto-da-biblia",
+          "name": "Veja",
+          "url": "https://veja.abril.com.br/brasil/vereador-mais-votado-e-policiais-sao-presos-por-ligacao-com-milicia-em-nova-iguacu-no-rio/",
           "camp": "centro",
           "position": "editoria"
         },
         {
-          "name": "CartaCapital",
-          "url": "https://www.cartacapital.com.br/politica/senado-aprova-projeto-que-proibe-mudancas-no-texto-da-biblia/",
-          "camp": "esquerda",
+          "name": "Agência Brasil",
+          "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/rj-vereador-e-policiais-sao-presos-por-envolvimento-com-milicia",
+          "camp": "estatal",
           "position": "editoria"
         },
         {
-          "name": "A Tarde",
-          "url": "https://atarde.com.br/politica/projeto-de-isidorio-que-proibe-alteracoes-na-biblia-e-aprovado-pelo-senado-1411511",
-          "camp": "regional",
+          "name": "Extra",
+          "url": "https://extra.globo.com/rio/casos-de-policia/noticia/2026/12/vereador-de-nova-iguacu-e-preso-em-operacao-do-ministerio-publico-contra-milicia-da-baixada.ghtml",
+          "camp": "rio",
+          "position": "editoria",
+          "via": "coleta"
+        },
+        {
+          "name": "R7",
+          "url": "https://noticias.r7.com/jr-na-tv/vereador-de-nova-iguacu-e-preso-no-ceara-suspeito-de-integrar-milicia-no-rj-jr24h-shorts-03122026/",
+          "camp": "centro",
+          "position": "editoria",
+          "via": "coleta"
+        },
+        {
+          "name": "Meia Hora",
+          "url": "https://www.meiahora.com.br/geral/2026/12/7328138-preso-em-operacao-contra-milicia-foi-o-vereador-mais-votado-de-nova-iguacu.html",
+          "camp": "rio",
           "position": "editoria",
           "via": "coleta"
         }
@@ -386,13 +230,63 @@
         "flag": false,
         "note": ""
       },
-      "latest_source_at": "2026-12-03T00:03:00-03:00"
+      "latest_source_at": "2026-12-03T00:02:35-03:00"
     },
     {
-      "id": "crueis-cronologia-brasileirao-rebaixamentos-botafogo-interna",
+      "id": "ligadas-barrar-contratos-publicos-lula-empresas-envia-projet",
+      "segment": "economia",
+      "title": "Lula envia ao Congresso projeto para barrar empresas ligadas a facções criminosas em contratos públicos",
+      "summary": "O presidente Lula encaminhou projeto de lei que visa impedir que empresas ligadas a organizações criminosas tenham acesso a contratos e benefícios públicos. O futuro ministro da Segurança Pública, Alckmin, afirmou que cortar o fluxo de dinheiro é a forma mais eficiente de combater facções.",
+      "scores": {
+        "cobertura": 7.0,
+        "destaque": 6,
+        "persistencia": 4,
+        "peso_voce": 10
+      },
+      "score": 6.8,
+      "outlets": [
+        {
+          "name": "Folha de Londrina",
+          "url": "https://www.folhadelondrina.com.br/politica/lula-envia-ao-congresso-pl-sobre-empresas-ligadas-a-faccoes-criminosas-3329950e.html",
+          "camp": "regional",
+          "position": "editoria"
+        },
+        {
+          "name": "UOL",
+          "url": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/02/lula-envia-projeto-antifaccao-servico-publico.ghtm",
+          "camp": "centro-esquerda",
+          "position": "editoria"
+        },
+        {
+          "name": "JOTA",
+          "url": "https://www.jota.info/legislativo/lula-assina-projeto-para-barrar-empresas-ligadas-a-faccoes-de-contratos-publicos",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "Diário de Pernambuco",
+          "url": "https://www.diariodepernambuco.com.br/amp/brasil/2026/12/11730571-lula-envia-pl-sobre-empresas-ligadas-a-faccoes-criminosas-ao-congresso.html",
+          "camp": "regional",
+          "position": "editoria"
+        },
+        {
+          "name": "Gazeta do Povo",
+          "url": "https://www.gazetadopovo.com.br/republica/lula-envia-congresso-projeto-barrar-empresas-de-faccoes-em-contratos-publicos/",
+          "camp": "direita",
+          "position": "editoria"
+        }
+      ],
+      "asymmetry": {
+        "flag": false,
+        "note": ""
+      },
+      "latest_source_at": "2026-12-02T22:58:11-03:00"
+    },
+    {
+      "id": "botafogo-serie-destino-outras-duplas-relembre-grandes-inter",
       "segment": "esportes",
-      "title": "A cronologia dos cruéis rebaixamentos de Botafogo e Internacional no Brasileirão",
-      "summary": "Everton Cebolinha, três vezes, e Rollheiser marcaram os gols do confronto.Com este resultado, o Peixe garantiu a 7ª colocação e está classificado para a Libertadores. A equipe carioca termina em 17° com 43 pontos e cai para a segunda divisão junto de Internacional.",
+      "title": "Inter e Botafogo caem juntos. Relembre o destino das outras duplas de grandes na Série B",
+      "summary": "Tricampeões brasileiros, Internacional e Botafogo vão se enfrentar pela primeira vez na Série B em 2027. Os dois caíram na quarta-feira (2), em derrotas fora de casa. No Mineirão, o Inter abriu o placar, levou a virada do Cruzeiro por 3 a 2 e terminou em 18º, com 41 pontos.",
       "scores": {
         "cobertura": 10,
         "destaque": 8,
@@ -402,27 +296,69 @@
       "score": 6.7,
       "outlets": [
         {
+          "name": "Estadão",
+          "url": "https://www.estadao.com.br/esportes/mauro-beting/a-cronologia-dos-crueis-rebaixamentos-de-botafogo-e-internacional-no-brasileirao/",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "CBN",
+          "url": "https://cbn.globo.com/esporte/noticia/2026/12/02/rebaixado-para-a-serie-b-botafogo-pode-ter-saidas-de-nomes-de-destaque-para-aliviar-contas-de-2027-veja.ghtml",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "Revista Oeste",
+          "url": "https://revistaoeste.com/brasil/brasileirao-chega-ao-fim-com-rebaixamentos-de-botafogo-e-internacional/",
+          "camp": "direita",
+          "position": "editoria"
+        },
+        {
+          "name": "BandNews",
+          "url": "https://www.band.com.br/esportes/futebol/brasileirao-serie-a/ultima-rodada-rebaixa-inter-e-botafogo-e-define-vaga-na-libertadores",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
           "name": "Folha de S.Paulo",
           "url": "https://www1.folha.uol.com.br/esporte/2026/12/internacional-e-botafogo-sao-rebaixados-a-serie-b-do-campeonato-brasileiro.shtml",
           "camp": "centro-esquerda",
           "position": "editoria"
         },
         {
-          "name": "Diário de Pernambuco",
-          "url": "https://www.diariodepernambuco.com.br/amp/esportes-dp/nacional/2026/12/11730590-botafogo-e-internacional-perdem-e-sao-rebaixados-para-a-serie-b-do-brasileiro.html",
-          "camp": "regional",
+          "name": "Agência Brasil",
+          "url": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/inter-e-rebaixado-e-botafogo-cai-pela-4-vez",
+          "camp": "estatal",
           "position": "editoria"
         },
         {
-          "name": "O Popular",
-          "url": "https://opopular.com.br/esporte/internacional-e-botafogo-s-o-rebaixados-a-serie-b-veja-classificac-o-final-do-brasileir-o-1.3487604",
-          "camp": "regional",
+          "name": "Extra",
+          "url": "https://extra.globo.com/esporte/botafogo/noticia/2026/12/botafogo-e-atropelado-pelo-santos-e-esta-rebaixado-a-serie-b-do-brasileirao-inter-tambem-cai.ghtml",
+          "camp": "rio",
           "position": "editoria"
         },
         {
-          "name": "SBT News",
-          "url": "https://sbtnews.sbt.com.br/noticia/brasil/tabela-do-brasileirao-inter-e-botafogo-sao-rebaixados",
+          "name": "O Dia",
+          "url": "https://odia.ig.com.br/esporte/botafogo/2026/12/7328158-botafogo-e-humilhado-na-vila-belmiro-e-esta-rebaixado-para-a-serie-b.html",
+          "camp": "rio",
+          "position": "editoria"
+        },
+        {
+          "name": "O Globo",
+          "url": "https://oglobo.globo.com/esportes/futebol/botafogo/noticia/2026/12/02/botafogo-e-atropelado-pelo-santos-e-esta-rebaixado-a-serie-b-do-brasileirao-inter-tambem-cai.ghtml",
           "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "Meia Hora",
+          "url": "https://www.meiahora.com.br/esportes/2026/12/7328177-gremio-vence-mirassol-conta-com-tropeco-do-botafogo-e-se-salva-da-serie-b.html",
+          "camp": "rio",
+          "position": "editoria"
+        },
+        {
+          "name": "Brasil 247",
+          "url": "https://www.brasil247.com/geral/botafogo-e-internacional-caem-para-a-serie-b/",
+          "camp": "esquerda",
           "position": "editoria"
         },
         {
@@ -438,33 +374,15 @@
           "position": "editoria"
         },
         {
-          "name": "ND Mais",
-          "url": "https://ndmais.com.br/futebol/internacional-rebaixamento-derrota-brasileirao/",
+          "name": "SBT News",
+          "url": "https://sbtnews.sbt.com.br/noticia/brasil/tabela-do-brasileirao-inter-e-botafogo-sao-rebaixados",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "Diário de Pernambuco",
+          "url": "https://www.diariodepernambuco.com.br/amp/esportes-dp/nacional/2026/12/11730590-botafogo-e-internacional-perdem-e-sao-rebaixados-para-a-serie-b-do-brasileiro.html",
           "camp": "regional",
-          "position": "editoria"
-        },
-        {
-          "name": "Extra",
-          "url": "https://extra.globo.com/esporte/botafogo/noticia/2026/12/botafogo-e-atropelado-pelo-santos-e-esta-rebaixado-a-serie-b-do-brasileirao-inter-tambem-cai.ghtml",
-          "camp": "rio",
-          "position": "editoria"
-        },
-        {
-          "name": "Metrópoles",
-          "url": "https://www.metropoles.com/esportes/botafogo-perde-para-o-santos-e-esta-rebaixado-para-a-serie-b-do-brasileirao",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "CNN Brasil",
-          "url": "https://www.cnnbrasil.com.br/esportes/brasileirao/santos-x-botafogo-escalacoes-e-onde-assistir-a-ultima-rodada-do-brasileiro/",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "Revista Oeste",
-          "url": "https://revistaoeste.com/brasil/brasileirao-chega-ao-fim-com-rebaixamentos-de-botafogo-e-internacional/",
-          "camp": "direita",
           "position": "editoria",
           "via": "coleta"
         }
@@ -473,13 +391,13 @@
         "flag": false,
         "note": ""
       },
-      "latest_source_at": "2026-12-03T02:46:16-03:00"
+      "latest_source_at": "2026-12-03T04:28:18-03:00"
     },
     {
-      "id": "dele-boto-flamengo-jardim-gente-oficializa-mesmo-muita",
+      "id": "flamengo-leonardo-deixa-jardim-comando-fim",
       "segment": "esportes",
-      "title": "Flamengo oficializa saídas de Boto e de Leonardo Jardim, que fala em insatisfação dele mesmo e de 'muita gente' com trabalho",
-      "summary": "Logo após o último jogo do Flamengo na temporada, a diretoria anunciou uma série de saídas no futebol. O treinador Leonardo Jardim, sua comissão técnica e o diretor José Boto não seguirão no ano de 2027. De acordo com o clube, a saída foi uma decisão de Jardim e de Boto, que alegaram \"motivos pessoais\".",
+      "title": "Leonardo Jardim deixa o comando do Flamengo após fim do Brasileiro",
+      "summary": "O técnico Leonardo Jardim e toda a sua comissão técnica e mais o diretor de futebol José Boto deixaram o Flamengo. O anúncio oficial ocorreu na madrugada desta quinta (3) após o empate sem gols com a lanterna Chapecoense, no Maracanã, pela última rodada do Brasileiro , conquistado pelo clube. O torcedor do Flamengo teve direito a uma noite de festa para comemorar o décimo título brasileiro e encerrar a temporada.",
       "scores": {
         "cobertura": 10,
         "destaque": 8,
@@ -489,32 +407,14 @@
       "score": 6.7,
       "outlets": [
         {
-          "name": "CNN Brasil",
-          "url": "https://www.cnnbrasil.com.br/esportes/futebol/flamengo/apos-titulo-do-brasileirao-flamengo-oficializa-saida-do-diretor-jose-boto/",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "Gazeta de Alagoas",
-          "url": "https://www.gazetaweb.com/noticias/esportes/nacional/flamengo-oficializa-saidas-do-tecnico-leonardo-jardim-e-jose-boto-953165",
-          "camp": "regional",
+          "name": "Extra",
+          "url": "https://extra.globo.com/esporte/flamengo/noticia/2026/12/leonardo-jardim-deixa-o-flamengo-com-quatro-derrotas-mesmo-numero-de-jorge-jesus.ghtml",
+          "camp": "rio",
           "position": "editoria"
         },
         {
           "name": "Estadão",
           "url": "https://www.estadao.com.br/esportes/futebol/flamengo-oficializa-saidas-de-leonardo-jardim-e-jose-boto-para-2027/",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "UOL",
-          "url": "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/03/flamengo-anuncia-saidas-de-leonardo-jardim-e-jose-boto.htm",
-          "camp": "centro-esquerda",
-          "position": "editoria"
-        },
-        {
-          "name": "O Globo",
-          "url": "https://oglobo.globo.com/google/amp/esportes/noticia/2026/12/03/leonardo-jardim-deixa-o-flamengo-com-quatro-derrotas-mesmo-numero-de-jorge-jesus.ghtml",
           "camp": "centro",
           "position": "editoria"
         },
@@ -525,15 +425,27 @@
           "position": "editoria"
         },
         {
+          "name": "Gazeta de Alagoas",
+          "url": "https://www.gazetaweb.com/noticias/esportes/nacional/flamengo-oficializa-saidas-do-tecnico-leonardo-jardim-e-jose-boto-953165",
+          "camp": "regional",
+          "position": "editoria"
+        },
+        {
+          "name": "O Globo",
+          "url": "https://oglobo.globo.com/google/amp/esportes/noticia/2026/12/03/leonardo-jardim-deixa-o-flamengo-com-quatro-derrotas-mesmo-numero-de-jorge-jesus.ghtml",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
           "name": "A Tarde",
           "url": "https://atarde.com.br/esportes/ecbahia/de-olho-em-ceni-flamengo-anuncia-saida-do-tecnico-leonardo-jardim-1411528",
           "camp": "regional",
           "position": "editoria"
         },
         {
-          "name": "Exame",
-          "url": "https://exame.com/esporte/flamengo-avalia-tres-tecnicos-brasileiros-para-substituir-leonardo-jardim-veja/",
-          "camp": "centro",
+          "name": "UOL",
+          "url": "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/03/flamengo-anuncia-saidas-de-leonardo-jardim-e-jose-boto.htm",
+          "camp": "centro-esquerda",
           "position": "editoria"
         },
         {
@@ -543,33 +455,83 @@
           "position": "editoria"
         },
         {
-          "name": "O Dia",
-          "url": "https://odia.ig.com.br/esporte/flamengo/2026/12/7328186-flamengo-confirma-saidas-de-leonardo-jardim-e-jose-boto.html",
-          "camp": "rio",
-          "position": "editoria",
-          "via": "coleta"
+          "name": "Exame",
+          "url": "https://exame.com/esporte/flamengo-avalia-tres-tecnicos-brasileiros-para-substituir-leonardo-jardim-veja/",
+          "camp": "centro",
+          "position": "editoria"
         },
         {
-          "name": "Extra",
-          "url": "https://extra.globo.com/esporte/flamengo/noticia/2026/12/flamengo-oficializa-saidas-de-boto-e-de-leonardo-jardim-que-fala-em-insatisfacao-dele-mesmo-e-de-muita-gente-com-trabalho.ghtml",
-          "camp": "rio",
-          "position": "editoria",
-          "via": "coleta"
+          "name": "Jovem Pan",
+          "url": "https://jovempan.com.br/esportes/futebol/flamengo-x-chapecoense-onde-assistir-02-12-2026/",
+          "camp": "direita",
+          "position": "editoria"
         }
       ],
       "asymmetry": {
         "flag": true,
         "note": "Teve destaque na esquerda e no centro-esquerda (UOL, Folha de S.Paulo) e não apareceu nos portais de direita da coleta."
       },
-      "latest_source_at": "2026-12-03T03:23:58-03:00"
+      "latest_source_at": "2026-12-03T04:04:34-03:00"
     },
     {
-      "id": "contas-ressalvas-pedem-lula-alckmin-pge-mil-394",
-      "segment": "economia",
-      "title": "PGE e MP recomendam aprovação das contas de Lula e Alckmin com ressalvas e pedem devolução de R$ 394 mil",
-      "summary": "MP aponta falhas, mas diz que problemas não comprometem a regularidade geral das contas. A manifestação é assinada por Alexandre Espinosa Bravo Barbosa, vice-procurador-geral eleitoral, e foi enviada ao ministro Dias Toffoli, relator do caso. PGE defende aprovação com ressalvas das contas de campanha de Lula e Alckmin, mas pede devolução de R$ 394,8 mil aos cofres públicos.",
+      "id": "situacao-municipios-amapa-todos-emergencia-tem",
+      "segment": "seguranca",
+      "title": "Amapá tem todos os 16 municípios em situação de emergência",
+      "summary": "Estiagem e incêndios, sob influência do El Niño, afetaram a Amazônia e levaram os 16 municípios do Amapá a decretar situação de emergência. Municípios de Oiapoque, Mazagão, Vitória do Jari e Laranjal do Jari sofrem com os incêndios. Governo federal aprovou 18 planos de ação de emergência que somam R$ 19,12 milhões.",
       "scores": {
-        "cobertura": 6,
+        "cobertura": 7.0,
+        "destaque": 5,
+        "persistencia": 4,
+        "peso_voce": 10
+      },
+      "score": 6.6,
+      "outlets": [
+        {
+          "name": "Agência Brasil",
+          "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/amapa-tem-todos-os-16-municipios-em-situacao-de-emergencia",
+          "camp": "estatal",
+          "position": "editoria"
+        },
+        {
+          "name": "Correio do Povo",
+          "url": "https://www.correiodopovo.com.br/not%C3%ADcias/cidades/amapa-tem-todos-os-16-municipios-em-situacao-de-emergencia-1.1769900",
+          "camp": "regional",
+          "position": "editoria"
+        },
+        {
+          "name": "Jornal do Commercio",
+          "url": "https://jc.uol.com.br/brasil/2026/12/02/amapa-tem-todos-os-16-municipios-em-situacao-de-emergencia.html",
+          "camp": "regional",
+          "position": "editoria"
+        },
+        {
+          "name": "Meia Hora",
+          "url": "https://www.meiahora.com.br/geral/2026/12/7328135-amapa-tem-todos-os-16-municipios-em-situacao-de-emergencia.html",
+          "camp": "rio",
+          "position": "editoria",
+          "via": "coleta"
+        },
+        {
+          "name": "O Povo",
+          "url": "https://www.opovo.com.br/noticias/brasil/2026/12/02/amapa-tem-todos-os-16-municipios-em-situacao-de-emergencia.html",
+          "camp": "regional",
+          "position": "editoria",
+          "via": "coleta"
+        }
+      ],
+      "asymmetry": {
+        "flag": false,
+        "note": ""
+      },
+      "latest_source_at": "2026-12-02T22:09:38-03:00"
+    },
+    {
+      "id": "alckmin-ministro-geraldo-seguranca-publica-oficializa-lula",
+      "segment": "politica",
+      "title": "Congresso promulga PEC da Segurança Pública com presença de Lula e Alckmin",
+      "summary": "A PEC amplia a participação do governo federal na segurança pública e prevê maior integração entre as polícias. A criação do Ministério da Segurança Pública foi condicionada à aprovação da proposta. Presidente e vice, Geraldo Alckmin, que será ministro da Segurança Pública, irão à cerimônia legislativa; petista havia condicionado criação da pasta à aprovação definitiva da proposta pelo Parlamento.",
+      "scores": {
+        "cobertura": 6.0,
         "destaque": 6,
         "persistencia": 4,
         "peso_voce": 10
@@ -577,26 +539,115 @@
       "score": 6.5,
       "outlets": [
         {
-          "name": "Diário de Pernambuco",
-          "url": "https://www.diariodepernambuco.com.br/pernambuco/2026/12/11730581-tce-pe-recomenda-aprovacao-das-contas-do-governo-raquel-lyra-de-2023.html",
-          "camp": "regional",
+          "name": "Metrópoles",
+          "url": "https://www.metropoles.com/brasil/com-lula-e-alckmin-congresso-promulga-pec-que-muda-regras-da-seguranca",
+          "camp": "centro",
           "position": "editoria"
         },
         {
           "name": "R7",
-          "url": "https://noticias.r7.com/brasilia/mp-recomenda-aprovacao-das-contas-de-lula-e-alckmin-mas-cobra-devolucao-de-r-394-mil-03122026/",
+          "url": "https://noticias.r7.com/brasilia/congresso-promulga-pec-da-seguranca-e-abre-caminho-para-lula-criar-ministerio-03122026/",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "CNN Brasil",
+          "url": "https://www.cnnbrasil.com.br/politica/com-lula-congresso-promulga-pec-da-seguranca-publica-nesta-quinta-feira/",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "Brasil 247",
+          "url": "https://www.brasil247.com/brasil/congresso-promulga-hoje-pec-da-seguranca-publica/",
+          "camp": "esquerda",
+          "position": "editoria"
+        }
+      ],
+      "asymmetry": {
+        "flag": false,
+        "note": ""
+      },
+      "latest_source_at": "2026-12-03T04:07:38-03:00",
+      "desdobramento": "Atualização com manchete nova nas últimas 12 horas. Já tinha saído em 2026-12-02-06h."
+    },
+    {
+      "id": "pede-interferencia-suposta-inquerito-bolsonaro-pgr-arquivame",
+      "segment": "politica",
+      "title": "PGR pede arquivamento de inquérito sobre suposta interferência de Bolsonaro na PF",
+      "summary": "O procurador-geral da República, Paulo Gonet, solicitou ao ministro Alexandre de Moraes, do STF, o arquivamento da investigação sobre suposta interferência do ex-presidente Jair Bolsonaro na Polícia Federal. Segundo Gonet, o tema já foi tratado em outras investigações. De lá para cá, o caso teve idas e vindas.",
+      "scores": {
+        "cobertura": 6.0,
+        "destaque": 6,
+        "persistencia": 4,
+        "peso_voce": 10
+      },
+      "score": 6.5,
+      "outlets": [
+        {
+          "name": "Gazeta do Povo",
+          "url": "https://www.gazetadopovo.com.br/republica/pgr-defende-fim-de-inquerito-sobre-suposta-interferencia-de-bolsonaro-na-pf/",
+          "camp": "direita",
+          "position": "editoria"
+        },
+        {
+          "name": "UOL",
+          "url": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/02/pgr-pede-fim-de-inquerito-sobre-suposta-interferencia-de-bolsonaro-na-pf.ghtm",
+          "camp": "centro-esquerda",
+          "position": "editoria"
+        },
+        {
+          "name": "Valor Econômico",
+          "url": "https://valor.globo.com/politica/noticia/2026/12/02/pgr-pede-arquivamento-de-inqurito-sobre-suposta-interferncia-de-bolsonaro-na-pf.ghtml",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "JOTA",
+          "url": "https://www.jota.info/stf/do-supremo/pgr-opina-pelo-arquivamento-de-investigacao-sobre-interferencia-de-bolsonaro-na-pf",
+          "camp": "centro",
+          "position": "editoria"
+        }
+      ],
+      "asymmetry": {
+        "flag": false,
+        "note": ""
+      },
+      "latest_source_at": "2026-12-03T00:39:30-03:00"
+    },
+    {
+      "id": "reuniao-lula-indicacao-alcolumbre-adia-stf-2027",
+      "segment": "politica",
+      "title": "Lula adia indicação ao STF para 2027 após reunião com Alcolumbre",
+      "summary": "O adiamento ocorreu devido ao pouco tempo e à quantidade de propostas que precisam ser votadas pelo Congresso antes do recesso. Pressões de ministros do Supremo, aliados políticos e da primeira-dama Janja dificultam decisão de Lula sobre substituto de Barroso.",
+      "scores": {
+        "cobertura": 6.0,
+        "destaque": 6,
+        "persistencia": 4,
+        "peso_voce": 10
+      },
+      "score": 6.5,
+      "outlets": [
+        {
+          "name": "CBN",
+          "url": "https://cbn.globo.com/politica/noticia/2026/12/02/alcolumbre-diz-ter-feito-acordo-com-lula-para-deixar-indicacao-ao-stf-para-2027.ghtml",
           "camp": "centro",
           "position": "editoria"
         },
         {
           "name": "Gazeta do Povo",
-          "url": "https://www.gazetadopovo.com.br/republica/pge-recomenda-aprovacao-com-ressalvas-das-contas-da-campanha-de-lula/",
+          "url": "https://www.gazetadopovo.com.br/republica/lula-adia-indicacao-stf-2027-apos-reuniao-alcolumbre/",
           "camp": "direita",
           "position": "editoria"
         },
         {
-          "name": "Valor Econômico",
-          "url": "https://valor.globo.com/politica/noticia/2026/12/02/mp-eleitoral-defende-aprovar-com-ressalvas-contas-de-lula-e-alckmin-e-devolver-r-394-mil.ghtml",
+          "name": "NSC Total",
+          "url": "https://www.nsctotal.com.br/politica/alcolumbre-critica-noticias-sobre-indicacao-ao-stf-e-diz-que-escolha-de-lula-ficara-para-2027-ha-muita-polemica",
+          "camp": "regional",
+          "position": "editoria"
+        },
+        {
+          "name": "Metrópoles",
+          "url": "https://www.metropoles.com/brasil/indicacao-stf-2027-cotados-decisao-lula",
           "camp": "centro",
           "position": "editoria",
           "via": "coleta"
@@ -606,15 +657,15 @@
         "flag": false,
         "note": ""
       },
-      "latest_source_at": "2026-12-03T00:32:42-03:00"
+      "latest_source_at": "2026-12-02T18:16:46-03:00"
     },
     {
-      "id": "paulo-policiais-sete-pcc-civis-condenados-sao-ligacao",
-      "segment": "seguranca",
-      "title": "Sete policiais civis de São Paulo são condenados por ligação com o PCC",
-      "summary": "A Justiça condenou sete policiais civis, um advogado e empresários delatados por Antonio Vinícius Lopes Gritzbach por crimes relacionados ao PCC. As penas incluem corrupção, lavagem de dinheiro e perda de cargos públicos. Um advogado e outras três pessoas também foram condenados.",
+      "id": "luz-milhares-imoveis-temporal-provoca-alagamentos-deixa-rio",
+      "segment": "rio",
+      "title": "Temporal provoca alagamentos e deixa milhares de imóveis sem luz no Rio",
+      "summary": "Temporal atingiu o Rio de Janeiro e causou alagamentos em diferentes regiões da capital. A chuva prejudicou o transporte público e interrompeu o fornecimento de energia elétrica. Problemas também afetaram a Baixada Fluminense e municípios do interior do estado.",
       "scores": {
-        "cobertura": 6,
+        "cobertura": 6.0,
         "destaque": 6,
         "persistencia": 4,
         "peso_voce": 10
@@ -622,26 +673,26 @@
       "score": 6.5,
       "outlets": [
         {
-          "name": "Veja",
-          "url": "https://veja.abril.com.br/brasil/policiais-civis-sao-condenados-por-simularem-operacoes-para-desvio-de-drogas/",
-          "camp": "centro",
+          "name": "Diário do Rio",
+          "url": "https://diariodorio.com/rio-de-janeiro/2026/12/02/chuva-forte-provoca-alagamentos-e-afeta-circulacao-de-trens-metro-e-vlt-no-rio.html",
+          "camp": "rio",
           "position": "editoria"
         },
         {
-          "name": "CNN Brasil",
-          "url": "https://www.cnnbrasil.com.br/nacional/sudeste/sp/caso-gritzbach-justica-condena-policiais-e-empresarios-por-ligacao-com-pcc/",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "Folha de S.Paulo",
-          "url": "https://www1.folha.uol.com.br/cotidiano/2026/12/sete-policiais-civis-de-sp-delatados-por-gritzbach-sao-condenados-pela-justica-por-elo-com-pcc.shtml",
+          "name": "UOL",
+          "url": "https://noticias.uol.com.br/cotidiano/ultimas-noticias/2026/12/02/temporal-provoca-alagamentos-e-deixa-milhares-de-imoveis-sem-luz-no-rio.ghtm",
           "camp": "centro-esquerda",
           "position": "editoria"
         },
         {
+          "name": "SBT News",
+          "url": "https://sbtnews.sbt.com.br/noticia/brasil/chuva-forte-no-rio-causa-alagamentos-e-afeta-transporte",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
           "name": "Revista Oeste",
-          "url": "https://revistaoeste.com/politica/vereador-e-policiais-sao-presos-por-ligacao-com-milicia-no-rj/",
+          "url": "https://revistaoeste.com/brasil/temporal-provoca-alagamentos-e-paralisa-transporte-no-rio/",
           "camp": "direita",
           "position": "editoria"
         }
@@ -650,39 +701,514 @@
         "flag": false,
         "note": ""
       },
-      "latest_source_at": "2026-12-02T23:42:46-03:00"
+      "latest_source_at": "2026-12-02T21:59:40-03:00"
     },
     {
-      "id": "enem-ministro-bolsonaro-autoriza-golpe-moraes-tentativa-cond",
-      "segment": "internacional",
-      "title": "Ex-general que liderou tentativa de golpe em 2024 é condenado na Bolívia",
-      "summary": "Um tribunal da Bolívia condenou o ex-general Juan José Zúñiga a 15 anos de prisão por liderar em 2024 uma tentativa de golpe militar contra o então presidente Luis Arce. O grupo de militares tentou derrubar o governo naquele ano. A sentença foi divulgada nesta quarta-feira.",
+      "id": "agencias-votacao-quarentena-reduz-projeto-reguladoras-indica",
+      "segment": "politica",
+      "title": "Senado adia votação de projeto que reduz quarentena para indicações políticas em agências reguladoras",
+      "summary": "O plenário do Senado adiou a votação do projeto que diminui o tempo de quarentena para indicações políticas a cargos em agências reguladoras. A resistência levou a deliberação da matéria a ser adiada para esta quinta-feira (3). Os senadores chegaram a um consenso sobre reduzir o período de quarentena para três meses, mas a oposição deseja que a vedação ao nepotismo se aplique também a parentes de membros do Legislativo.",
       "scores": {
-        "cobertura": 7,
-        "destaque": 8,
+        "cobertura": 6.0,
+        "destaque": 5,
         "persistencia": 4,
-        "peso_voce": 3
+        "peso_voce": 10
       },
-      "score": 5.8,
+      "score": 6.3,
       "outlets": [
         {
-          "name": "O Globo",
-          "url": "https://oglobo.globo.com/mundo/noticia/2026/12/03/ex-general-que-liderou-tentativa-de-golpe-em-2024-e-condenado-na-bolivia.ghtml",
+          "name": "Gazeta do Povo",
+          "url": "https://www.gazetadopovo.com.br/republica/senado-adia-votacao-de-projeto-que-facilita-nomeacoes-politicas-em-agencias-reguladoras/",
+          "camp": "direita",
+          "position": "editoria"
+        },
+        {
+          "name": "Valor Econômico",
+          "url": "https://valor.globo.com/politica/noticia/2026/12/02/vedacao-ao-nepotismo-emperra-votacao-de-quarentena-em-agencias-reguladoras.ghtml",
           "camp": "centro",
           "position": "editoria"
         },
         {
+          "name": "Veja",
+          "url": "https://veja.abril.com.br/politica/senado-vota-nesta-quinta-projeto-que-facilita-indicacao-de-politicos-em-agencias-reguladoras/",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "ICL Notícias",
+          "url": "https://iclnoticias.com.br/projeto-politicos-agencias-reguladoras-senado/",
+          "camp": "esquerda",
+          "position": "editoria"
+        }
+      ],
+      "asymmetry": {
+        "flag": false,
+        "note": ""
+      },
+      "latest_source_at": "2026-12-03T00:54:30-03:00"
+    },
+    {
+      "id": "franca-anunciam-pessoas-parceria-trafico",
+      "segment": "seguranca",
+      "title": "Brasil e França anunciam parceria contra tráfico de pessoas",
+      "summary": "Os governos do Brasil e da França lançaram oficialmente nesta quarta-feira (2) parceria para combate ao tráfico internacional de pessoas. O projeto foi lançado durante o Encontro Nacional da Rede de Enfrentamento ao Tráfico de Pessoas, em Brasília.",
+      "scores": {
+        "cobertura": 6.0,
+        "destaque": 5,
+        "persistencia": 4,
+        "peso_voce": 10
+      },
+      "score": 6.3,
+      "outlets": [
+        {
+          "name": "Agência Brasil",
+          "url": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/brasil-e-franca-anunciam-parceria-contra-trafico-de-pessoas",
+          "camp": "estatal",
+          "position": "editoria"
+        },
+        {
           "name": "O Povo",
-          "url": "https://www.opovo.com.br/noticias/mundo/2026/12/02/ex-general-que-liderou-tentativa-de-golpe-em-2024-e-condenado-na-bolivia.html",
+          "url": "https://www.opovo.com.br/noticias/brasil/2026/12/02/brasil-e-franca-anunciam-parceria-contra-trafico-de-pessoas.html",
+          "camp": "regional",
+          "position": "editoria"
+        },
+        {
+          "name": "Correio do Povo",
+          "url": "https://www.correiodopovo.com.br/not%C3%ADcias/mundo/brasil-e-franca-anunciam-parceria-contra-trafico-de-pessoas-1.1769919",
+          "camp": "regional",
+          "position": "editoria"
+        },
+        {
+          "name": "Meia Hora",
+          "url": "https://www.meiahora.com.br/geral/2026/12/7328162-brasil-e-franca-anunciam-parceria-contra-trafico-de-pessoas.html",
+          "camp": "rio",
+          "position": "editoria"
+        }
+      ],
+      "asymmetry": {
+        "flag": false,
+        "note": ""
+      },
+      "latest_source_at": "2026-12-02T22:22:43-03:00"
+    },
+    {
+      "id": "fiscal-politica-caminho-ajuste",
+      "segment": "economia",
+      "title": "Governo espera fechar PEC com novas medidas de ajuste fiscal nesta quinta-feira",
+      "summary": "O ministro do Planejamento, Bruno Moretti, afirmou que a expectativa do governo Lula é concluir a Proposta de Emenda à Constituição com a segunda parte do ajuste fiscal nesta quinta-feira. O objetivo é aprovar a proposta antes da votação final do Orçamento de 2027. Ele também afirmou que vai se reunir com os presidentes da Câmara, Hugo Motta (Republicanos-PB), e do Senado, Davi Alcolumbre (União-AP), para debater o assunto.",
+      "scores": {
+        "cobertura": 5.0,
+        "destaque": 6,
+        "persistencia": 4,
+        "peso_voce": 10
+      },
+      "score": 6.2,
+      "outlets": [
+        {
+          "name": "CNN Brasil",
+          "url": "https://www.cnnbrasil.com.br/politica/governo-deve-concluir-pec-da-segunda-rodada-do-ajuste-fiscal-nesta-quinta/",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "Estadão",
+          "url": "https://www.estadao.com.br/economia/moretti-diz-que-expectativa-do-governo-e-fechar-pec-com-novas-medidas-de-ajuste-fiscal-nesta-quinta/",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "Valor Econômico",
+          "url": "https://valor.globo.com/brasil/noticia/2026/12/02/moretti-diz-que-expectativa-no-governo-fechar-novas-medidas-de-ajuste-fiscal-nesta-quinta-feira.ghtml",
+          "camp": "centro",
+          "position": "editoria"
+        }
+      ],
+      "asymmetry": {
+        "flag": false,
+        "note": ""
+      },
+      "latest_source_at": "2026-12-03T04:00:37-03:00",
+      "desdobramento": "Atualização com manchete nova nas últimas 12 horas. Já tinha saído em 2026-12-02-06h."
+    },
+    {
+      "id": "serie-mirassol-vence-brasileirao-gremio-garante-permanencia",
+      "segment": "esportes",
+      "title": "Grêmio vence Mirassol e garante permanência na Série A do Brasileirão",
+      "summary": "Grêmio venceu o Mirassol por 1 a 0 na última rodada do Brasileirão. A vitória garantiu a permanência do Grêmio na Série A e o rebaixamento do Botafogo. Com gol de Gustavo Martins, Tricolor venceu na última rodada e garantiu a permanência; Mirassol também segue na elite em 2027.",
+      "scores": {
+        "cobertura": 10,
+        "destaque": 6,
+        "persistencia": 4,
+        "peso_voce": 3
+      },
+      "score": 6.2,
+      "outlets": [
+        {
+          "name": "Jovem Pan",
+          "url": "https://jovempan.com.br/esportes/futebol/gremio-vence-o-mirassol-com-gol-de-gustavo-martins-02-12-2026/",
+          "camp": "direita",
+          "position": "editoria"
+        },
+        {
+          "name": "CartaCapital",
+          "url": "https://www.cartacapital.com.br/esporte/gremio-vence-o-mirassol-e-os-dois-garantem-permanencia-na-serie-a/",
+          "camp": "esquerda",
+          "position": "editoria"
+        },
+        {
+          "name": "Zero Hora (GZH)",
+          "url": "https://gauchazh.clicrbs.com.br/esportes/gremio/noticia/2026/12/torcida-do-gremio-arremessa-sinalizadores-no-gramado-e-jogo-contra-o-mirassol-e-paralisado-cmx6xgbe9015k017q4lrqhmrx.html",
+          "camp": "regional",
+          "position": "editoria"
+        },
+        {
+          "name": "Correio do Povo",
+          "url": "https://www.correiodopovo.com.br/blogs/hiltormombach/serie-a-copa-do-brasil-e-libertadores-rendem-uma-fortuna-ao-gremio-1.1769933",
+          "camp": "regional",
+          "position": "editoria"
+        },
+        {
+          "name": "Gazeta de Alagoas",
+          "url": "https://www.gazetaweb.com/noticias/esportes/nacional/gremio-vence-o-mirassol-escapa-da-serie-b-e-garante-vaga-na-libertadores-953156",
+          "camp": "regional",
+          "position": "editoria"
+        },
+        {
+          "name": "ND Mais",
+          "url": "https://ndmais.com.br/futebol/gremio-se-livra-do-rebaixamento-em-noite-dramatica/",
+          "camp": "regional",
+          "position": "editoria"
+        },
+        {
+          "name": "NSC Total",
+          "url": "https://www.nsctotal.com.br/esportes/gremio-x-mirassol-ao-vivo-link-para-assistir-com-imagens-ao-jogo-do-brasileirao",
+          "camp": "regional",
+          "position": "editoria"
+        },
+        {
+          "name": "BandNews",
+          "url": "https://www.band.com.br/esportes/futebol/brasileirao-serie-a/brasileirao-acompanhe-o-pre-jogo-ao-vivo-da-ultima-rodada",
+          "camp": "centro",
+          "position": "editoria",
+          "via": "coleta"
+        },
+        {
+          "name": "Meia Hora",
+          "url": "https://www.meiahora.com.br/esportes/2026/12/7328177-gremio-vence-mirassol-conta-com-tropeco-do-botafogo-e-se-salva-da-serie-b.html",
+          "camp": "rio",
+          "position": "editoria",
+          "via": "coleta"
+        }
+      ],
+      "asymmetry": {
+        "flag": false,
+        "note": ""
+      },
+      "latest_source_at": "2026-12-03T01:28:21-03:00"
+    },
+    {
+      "id": "faetec-ensino-cursos-profissional-formacao-niveis-mil-oferec",
+      "segment": "educacao",
+      "title": "Faetec oferece mais de 12 mil vagas para cursos de diferentes níveis de ensino e formação profissional",
+      "summary": "Faetec abriu 12,3 mil vagas gratuitas para 2027.",
+      "scores": {
+        "cobertura": 5.0,
+        "destaque": 5,
+        "persistencia": 4,
+        "peso_voce": 10
+      },
+      "score": 5.9,
+      "outlets": [
+        {
+          "name": "Meia Hora",
+          "url": "https://www.meiahora.com.br/geral/2026/12/7328140-faetec-oferece-123-mil-vagas-gratuitas-para-2027.html",
+          "camp": "rio",
+          "position": "editoria"
+        },
+        {
+          "name": "O Dia",
+          "url": "https://odia.ig.com.br/economia/empregos-e-negocios/2026/12/amp/7328072-faetec-abre-123-mil-vagas-gratuitas-para-2027.html",
+          "camp": "rio",
+          "position": "editoria"
+        },
+        {
+          "name": "Diário do Rio",
+          "url": "https://diariodorio.com/educacao/2026/12/02/faetec-oferece-mais-de-12-mil-vagas-para-cursos-de-diferentes-niveis-de-ensino-e-formacao-profissional.html",
+          "camp": "rio",
+          "position": "editoria"
+        }
+      ],
+      "asymmetry": {
+        "flag": false,
+        "note": ""
+      },
+      "latest_source_at": "2026-12-02T23:33:00-03:00"
+    },
+    {
+      "id": "condena-criados-google-justica-milhoes-falsos-canais-medicos",
+      "segment": "seguranca",
+      "title": "Justiça condena Google a pagar R$ 2 milhões por canais com falsos médicos criados por IA",
+      "summary": "Canais usavam personagens de inteligência artificial para divulgar curas sem comprovação científica a idosos.",
+      "scores": {
+        "cobertura": 3.5,
+        "destaque": 6,
+        "persistencia": 4,
+        "peso_voce": 10
+      },
+      "score": 5.7,
+      "outlets": [
+        {
+          "name": "Folha de S.Paulo",
+          "url": "https://www1.folha.uol.com.br/equilibrioesaude/2026/12/justica-condena-google-a-pagar-r-2-mi-por-manter-no-youtube-canais-de-falsos-medicos-criados-por-ia.shtml",
+          "camp": "centro-esquerda",
+          "position": "editoria"
+        },
+        {
+          "name": "Poder360",
+          "url": "https://www.poder360.com.br/poder-justica/justica-condena-google-a-pagar-r-2-mi-por-falsos-medicos-no-youtube/",
+          "camp": "centro",
+          "position": "editoria"
+        }
+      ],
+      "asymmetry": {
+        "flag": false,
+        "note": ""
+      },
+      "latest_source_at": "2026-12-03T03:54:02-03:00"
+    },
+    {
+      "id": "embaixada-alema-kiev-ataques-russos-ucrania-danificam-matam",
+      "segment": "internacional",
+      "title": "Ataques russos matam 24 na Ucrânia e danificam embaixada alemã em Kiev",
+      "summary": "Ataques russos atingiram 14 regiões da Ucrânia, incluindo a capital Kiev, deixando ao menos 24 mortos e mais de 90 feridos. O ministro do Interior ucraniano divulgou os números. Ao menos 24 pessoas morreram e mais de 90 ficaram feridas em ataques russos contra a Ucrânia nesta quarta-feira, 2.",
+      "scores": {
+        "cobertura": 5.0,
+        "destaque": 6,
+        "persistencia": 4,
+        "peso_voce": 6
+      },
+      "score": 5.3,
+      "outlets": [
+        {
+          "name": "Revista Oeste",
+          "url": "https://revistaoeste.com/mundo/ataques-russos-deixam-24-mortos-e-mais-de-90-feridos-na-ucrania/",
+          "camp": "direita",
+          "position": "editoria"
+        },
+        {
+          "name": "Diário de Pernambuco",
+          "url": "https://www.diariodepernambuco.com.br/amp/mundo/2026/12/11730561-zelensky-denuncia-que-ataques-russos-matam-oito-pessoas-nos-arredores-de-kiev-e-danificam-embaixada-alema.html",
           "camp": "regional",
           "position": "editoria"
         },
         {
           "name": "UOL",
-          "url": "https://noticias.uol.com.br/ultimas-noticias/afp/2026/12/02/ex-general-que-liderou-tentativa-de-golpe-em-2024-e-condenado-na-bolivia.htm",
+          "url": "https://noticias.uol.com.br/internacional/ultimas-noticias/2026/12/02/ataques-russos-matam-24-na-ucrania-e-danificam-embaixada-alema-em-kiev.ghtm",
           "camp": "centro-esquerda",
           "position": "editoria"
+        }
+      ],
+      "asymmetry": {
+        "flag": false,
+        "note": ""
+      },
+      "latest_source_at": "2026-12-02T23:28:43-03:00"
+    },
+    {
+      "title": "Governo discute criar gatilhos de redução de gastos em pacote fiscal que tem impacto de até R$ 80 bi",
+      "segment": "economia",
+      "summary": "Entre as despesas que poderão ser alvo desses mecanismos, estão os gastos da União com precatórios e as emendas parlamentares. Também há previsão de metas anuais de economia com despesas de Previdência e Benefício de Prestaçã. Proposta prevê mecanismos automáticos de contenção de despesas associados à evolução da dívida pública, além de mudanças nos gastos com precatórios, emendas parlamentares e benefícios previdenciários e assistenciais.",
+      "outlets": [
+        {
+          "name": "Valor Econômico",
+          "url": "https://valor.globo.com/brasil/noticia/2026/12/02/governo-discute-criar-gatilhos-de-reducao-de-gastos-em-pacote-fiscal-com-impacto-de-ate-r-80-bi.ghtml",
+          "camp": "centro",
+          "position": "editoria"
         },
+        {
+          "name": "Brasil 247",
+          "url": "https://www.brasil247.com/economia/governo-discute-gatilhos-para-economizar-ate-r-80-bilhoes-em-novo-pacote-fiscal/",
+          "camp": "esquerda",
+          "position": "editoria"
+        }
+      ],
+      "id": "reserva-ate-criar-discute-fiscal-gastos-gatilhos-impacto",
+      "latest_source_at": "2026-12-02T22:27:34-03:00",
+      "scores": {
+        "cobertura": 3.5,
+        "destaque": 4,
+        "persistencia": 4,
+        "peso_voce": 10
+      },
+      "score": 5.2
+    },
+    {
+      "id": "ampliada-hiv-vacinacao-anos-maiores-hpv",
+      "segment": "educacao",
+      "title": "Vacinação contra HPV é ampliada para maiores de 45 anos com HIV",
+      "summary": "Ministério da Saúde ampliou vacinação contra HPV para todos maiores de 45 anos que vivem com HIV, aids ou usam profilaxia pré-exposição ao HIV. Antes, imunizante era ofertado para crianças de 9 a 14 anos e para pessoas com HIV e usuários de PrEP.",
+      "scores": {
+        "cobertura": 3.5,
+        "destaque": 4,
+        "persistencia": 4,
+        "peso_voce": 10
+      },
+      "score": 5.2,
+      "outlets": [
+        {
+          "name": "Agência Brasil",
+          "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/vacinacao-contra-hpv-e-ampliada-para-maiores-de-45-com-hiv",
+          "camp": "estatal",
+          "position": "editoria"
+        },
+        {
+          "name": "Meia Hora",
+          "url": "https://www.meiahora.com.br/geral/2026/12/7328130-vacinacao-contra-hpv-e-ampliada-para-maiores-de-45-com-hiv.html",
+          "camp": "rio",
+          "position": "editoria"
+        }
+      ],
+      "asymmetry": {
+        "flag": false,
+        "note": ""
+      },
+      "latest_source_at": "2026-12-02T19:29:00-03:00"
+    },
+    {
+      "id": "institutos-cientificos-temem-verba-corte-paulo-pesquisadores",
+      "segment": "educacao",
+      "title": "Pesquisadores temem corte de verba para institutos científicos em São Paulo",
+      "summary": "Projeto de lei enviado à Assembleia Legislativa de São Paulo propõe extinguir 43 fundos de despesas de órgãos estaduais. Gestão Tarcísio nega corte de verbas.",
+      "scores": {
+        "cobertura": 2.0,
+        "destaque": 5,
+        "persistencia": 4,
+        "peso_voce": 10
+      },
+      "score": 5.0,
+      "outlets": [
+        {
+          "name": "Folha de S.Paulo",
+          "url": "https://www1.folha.uol.com.br/cotidiano/2026/12/pesquisadores-temem-corte-de-verba-para-institutos-cientificos-e-gestao-tarcisio-nega-reducao-de-recursos.shtml",
+          "camp": "centro-esquerda",
+          "position": "editoria"
+        }
+      ],
+      "asymmetry": {
+        "flag": false,
+        "note": ""
+      },
+      "latest_source_at": "2026-12-02T23:00:00-03:00"
+    },
+    {
+      "id": "fraude-provao-bonus-calculo-denuncia-enem-paulo-paulista",
+      "segment": "educacao",
+      "title": "Governo de São Paulo usará Enem para cálculo de bônus após denúncia de fraude no Provão Paulista",
+      "summary": "Após denúncia de fraude no Provão Paulista, o governo de Tarcísio vai usar o Enem para cálculo de bônus.",
+      "scores": {
+        "cobertura": 2.0,
+        "destaque": 5,
+        "persistencia": 4,
+        "peso_voce": 10
+      },
+      "score": 5.0,
+      "outlets": [
+        {
+          "name": "Folha de S.Paulo",
+          "url": "https://www1.folha.uol.com.br/cotidiano/2026/12/apos-denuncia-de-fraude-no-provao-paulista-governo-tarcisio-vai-usar-enem-para-calculo-de-bonus.shtml",
+          "camp": "centro-esquerda",
+          "position": "editoria"
+        }
+      ],
+      "asymmetry": {
+        "flag": false,
+        "note": ""
+      },
+      "latest_source_at": "2026-12-02T17:28:00-03:00"
+    },
+    {
+      "id": "samba-inclui-forro-arvore-dia-rio-agenda-trem",
+      "segment": "rio",
+      "title": "Agenda cultural do Rio inclui Árvore de Natal, Trem do Samba e Dia do Forró",
+      "summary": "A programação da semana no Rio traz a inauguração da Árvore de Natal da Enseada de Botafogo com show dos Gilsons. Também haverá Trem do Samba com Leci Brandão e Neguinho da Beija-Flor, além do Dia do Forró.",
+      "scores": {
+        "cobertura": 2.0,
+        "destaque": 5,
+        "persistencia": 4,
+        "peso_voce": 10
+      },
+      "score": 5.0,
+      "outlets": [
+        {
+          "name": "O Globo",
+          "url": "https://oglobo.globo.com/rioshow/eventos/guia/arvores-de-natal-projecao-no-theatro-municipal-trem-do-samba-dia-do-forro-e-mais-eventos-no-rio.ghtml",
+          "camp": "centro",
+          "position": "editoria"
+        }
+      ],
+      "asymmetry": {
+        "flag": false,
+        "note": ""
+      },
+      "latest_source_at": "2026-12-03T04:00:01-03:00"
+    },
+    {
+      "title": "De olho nos tiroteios e nas áreas de risco: motoristas de aplicativo criam estratégias para escapar da violência no Rio",
+      "segment": "rio",
+      "summary": "Na tarde da última segunda-feira, um motorista de aplicativo foi baleado e morto enquanto trabalhava na Zona Norte do Rio. Identificado como Thiago Henrique, ele foi encontrado por policiais militares dentro do próprio carro, na Rua Lima Drumond, em Vaz Lobo. As informações preliminares apontam que ele foi atacado por homens armados nas proximidades do Morro do Juramento, área dominada pelo Comando Vermelho.",
+      "outlets": [
+        {
+          "name": "O Globo",
+          "url": "https://oglobo.globo.com/rio/noticia/2026/12/03/de-olho-nos-tiroteios-e-nas-areas-de-risco-motoristas-de-aplicativo-criam-estrategias-para-escapar-da-violencia-no-rio.ghtml",
+          "camp": "centro",
+          "position": "editoria"
+        }
+      ],
+      "id": "reserva-aplicativo-areas-criam-escapar-estrategias-motoristas-olho",
+      "latest_source_at": "2026-12-03T04:00:00-03:00",
+      "scores": {
+        "cobertura": 2.0,
+        "destaque": 5,
+        "persistencia": 4,
+        "peso_voce": 10
+      },
+      "score": 5.0
+    },
+    {
+      "title": "Advogado da Nvidia contradiz CEO em depoimento no Congresso dos EUA",
+      "segment": "ciencia",
+      "summary": "Parlamentares apontam divergências sobre o caso extraconjugal do CEO e questionam controles da empresa para evitar o envio ilegal de chips à China.",
+      "outlets": [
+        {
+          "name": "CNN Brasil",
+          "url": "https://www.cnnbrasil.com.br/internacional/advogado-da-nvidia-contradiz-ceo-em-depoimento-no-congresso-dos-eua/",
+          "camp": "centro",
+          "position": "editoria"
+        }
+      ],
+      "id": "reserva-advogado-ceo-congresso-contradiz-depoimento-eua-nvidia",
+      "latest_source_at": "2026-12-03T03:52:56-03:00",
+      "scores": {
+        "cobertura": 2.0,
+        "destaque": 5,
+        "persistencia": 4,
+        "peso_voce": 10
+      },
+      "score": 5.0
+    },
+    {
+      "id": "enem-ministro-bolsonaro-autoriza-golpe-moraes-tentativa-cond",
+      "segment": "internacional",
+      "title": "Ex-general que liderou tentativa de golpe em 2024 é condenado na Bolívia",
+      "summary": "Um tribunal boliviano condenou o ex-general Juan José Zúñiga a 15 anos de prisão por liderar uma tentativa de golpe militar em 2024 contra o então presidente Luis Arce. O grupo de militares liderado por Zúñiga tentou derrubar o governo há dois anos. A informação é da AFP, que teve acesso a um documento com a sentença.",
+      "scores": {
+        "cobertura": 6.0,
+        "destaque": 6,
+        "persistencia": 4,
+        "peso_voce": 3
+      },
+      "score": 4.9,
+      "outlets": [
         {
           "name": "Folha de S.Paulo",
           "url": "https://www1.folha.uol.com.br/mundo/2026/12/ex-general-que-liderou-tentativa-de-golpe-em-2024-e-condenado-na-bolivia.shtml",
@@ -694,160 +1220,17 @@
           "url": "https://www.estadao.com.br/internacional/ex-general-juan-jose-zuniga-e-condenado-na-bolivia-por-tentativa-de-golpe-npr/",
           "camp": "centro",
           "position": "editoria"
-        }
-      ],
-      "asymmetry": {
-        "flag": true,
-        "note": "Teve destaque na esquerda e no centro-esquerda (UOL, Folha de S.Paulo) e não apareceu nos portais de direita da coleta."
-      },
-      "latest_source_at": "2026-12-03T03:46:59-03:00",
-      "desdobramento": "Atualização com manchete nova nas últimas 12 horas. Já tinha saído em 2026-12-01-06h."
-    },
-    {
-      "id": "gremio-santos-libertadores-vaga-2027-confirmam",
-      "segment": "esportes",
-      "title": "Santos e Grêmio confirmam vaga na Libertadores-2027",
-      "summary": "O Santos ficou com a última vaga para a Libertadores -2027 e se juntou a Flamengo , Palmeiras , Cruzeiro , Fluminense , Athletico-PR, Bahia e Grêmio. Disputa por vagas na competição continental foi um dos principais destaques da última rodada do Brasileirão, disputada nesta quarta-feira (2). Tricolor Gaúcho começou nervoso, mas conseguiu marcar o gol no segundo tempo que garantiu sua permanência na Série A em 2027.",
-      "scores": {
-        "cobertura": 8.7,
-        "destaque": 6,
-        "persistencia": 4,
-        "peso_voce": 3
-      },
-      "score": 5.8,
-      "outlets": [
-        {
-          "name": "A Tarde",
-          "url": "https://atarde.com.br/esportes/ecbahia/bahia-garante-vaga-direta-na-libertadores-em-noite-de-despedida-para-everton-ribeiro-1411515",
-          "camp": "regional",
-          "position": "editoria"
-        },
-        {
-          "name": "O Tempo",
-          "url": "https://www.otempo.com.br/sports/atletico/2026/12/2/atletico-fica-sem-vaga-para-a-libertadores-pelo-terceiro-ano-consecutivo.amp",
-          "camp": "regional",
-          "position": "editoria"
-        },
-        {
-          "name": "CNN Brasil",
-          "url": "https://www.cnnbrasil.com.br/esportes/brasileirao/gremio-vence-o-mirassol-escapa-da-serie-b-e-garante-vaga-na-libertadores/",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "CartaCapital",
-          "url": "https://www.cartacapital.com.br/esporte/bahia-vence-o-atletico-mg-e-garante-vaga-na-fase-de-grupos-da-libertadores/",
-          "camp": "esquerda",
-          "position": "editoria"
-        },
-        {
-          "name": "Folha de S.Paulo",
-          "url": "https://www1.folha.uol.com.br/esporte/2026/12/santos-e-gremio-confirmam-vaga-na-libertadores-2027.shtml",
-          "camp": "centro-esquerda",
-          "position": "editoria"
-        },
-        {
-          "name": "Extra",
-          "url": "https://extra.globo.com/esporte/vasco/noticia/2026/12/vasco-supera-vitoria-pelo-brasileirao-mas-nao-consegue-vaga-na-libertadores.ghtml",
-          "camp": "rio",
-          "position": "editoria"
-        },
-        {
-          "name": "Zero Hora (GZH)",
-          "url": "https://gauchazh.clicrbs.com.br/esportes/libertadores/noticia/2026/12/se-o-gremio-for-rebaixado-quem-fica-com-a-vaga-na-libertadores-cmx6v9xsl015c017qqr9irhv7.html",
-          "camp": "regional",
-          "position": "editoria"
-        }
-      ],
-      "asymmetry": {
-        "flag": false,
-        "note": ""
-      },
-      "latest_source_at": "2026-12-03T02:32:51-03:00"
-    },
-    {
-      "id": "mobiliza-tributaria-reforma-reajustes-orgaos-provoca-explica",
-      "segment": "politica",
-      "title": "Reforma tributária provoca reajustes de preços e mobiliza órgãos para explicações",
-      "summary": "Consumidores enfrentam anúncios de reajustes de preços para 2027 com justificativa na reforma tributária. Ministro do STF busca adiamento da cobrança integral do novo imposto.",
-      "scores": {
-        "cobertura": 3.5,
-        "destaque": 6,
-        "persistencia": 4,
-        "peso_voce": 10
-      },
-      "score": 5.7,
-      "outlets": [
-        {
-          "name": "Folha de S.Paulo",
-          "url": "https://www1.folha.uol.com.br/blogs/que-imposto-e-esse/2026/12/reforma-tributaria-mobiliza-orgaos-contra-repasses-abusivos-de-precos.shtml",
-          "camp": "centro-esquerda",
-          "position": "editoria"
-        },
-        {
-          "name": "R7",
-          "url": "https://noticias.r7.com/jr-24h/boletim-jr-24h/video/toffoli-da-prazo-para-orgaos-explicarem-nova-etapa-da-reforma-tributaria-03122026/",
-          "camp": "centro",
-          "position": "editoria"
-        }
-      ],
-      "asymmetry": {
-        "flag": false,
-        "note": ""
-      },
-      "latest_source_at": "2026-12-03T00:56:06-03:00"
-    },
-    {
-      "title": "Seis dias após ser indicado para a Fazenda, Trabuco estreia em Brasília ao lado do atual ministro e já discute pacote fiscal com Lula",
-      "segment": "economia",
-      "summary": "Luiz Carlos Trabuco já participa das decisões da equipe econômica do governo.",
-      "outlets": [
-        {
-          "name": "O Globo",
-          "url": "https://oglobo.globo.com/economia/noticia/2026/12/02/trabuco-estreia-em-brasilia-apos-se-anunciado-como-ministro-e-ja-discute-pacote-fiscal-com-lula.ghtml",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "R7",
-          "url": "https://noticias.r7.com/jr-na-tv/video/durigan-inicia-transicao-na-fazenda-e-discute-com-trabuco-medidas-de-ajuste-fiscal-03122026/",
-          "camp": "centro",
-          "position": "editoria"
-        }
-      ],
-      "id": "reserva-atual-brasilia-dias-discute-estreia-fazenda-fiscal",
-      "latest_source_at": "2026-12-03T00:50:50-03:00",
-      "scores": {
-        "cobertura": 3.5,
-        "destaque": 6,
-        "persistencia": 4,
-        "peso_voce": 10
-      },
-      "score": 5.7
-    },
-    {
-      "id": "encontrado-amordacado-paulo-morto-leste-sao-amarrado-apartam",
-      "segment": "seguranca",
-      "title": "Homem é encontrado amordaçado, amarrado e morto em apartamento na zona leste de São Paulo",
-      "summary": "Um homem foi encontrado morto dentro do apartamento onde vivia com o marido na zona leste de São Paulo.",
-      "scores": {
-        "cobertura": 3.5,
-        "destaque": 6,
-        "persistencia": 4,
-        "peso_voce": 10
-      },
-      "score": 5.7,
-      "outlets": [
-        {
-          "name": "Folha de S.Paulo",
-          "url": "https://www1.folha.uol.com.br/cotidiano/2026/12/homem-e-encontrado-amordacado-amarrado-e-morto-em-apartamento-na-zona-leste-de-sao-paulo.shtml",
-          "camp": "centro-esquerda",
-          "position": "editoria"
         },
         {
           "name": "UOL",
-          "url": "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/12/02/quem-e-o-estudante-de-direito-encontrado-morto-em-apartamento-em-sao-paulo.htm",
+          "url": "https://noticias.uol.com.br/ultimas-noticias/afp/2026/12/02/ex-general-que-liderou-tentativa-de-golpe-em-2024-e-condenado-na-bolivia.htm",
           "camp": "centro-esquerda",
+          "position": "editoria"
+        },
+        {
+          "name": "O Povo",
+          "url": "https://www.opovo.com.br/noticias/mundo/2026/12/02/ex-general-que-liderou-tentativa-de-golpe-em-2024-e-condenado-na-bolivia.html",
+          "camp": "regional",
           "position": "editoria"
         }
       ],
@@ -855,323 +1238,53 @@
         "flag": true,
         "note": "Teve destaque na esquerda e no centro-esquerda (Folha de S.Paulo, UOL) e não apareceu nos portais de direita da coleta."
       },
-      "latest_source_at": "2026-12-02T23:02:00-03:00"
+      "latest_source_at": "2026-12-03T00:58:47-03:00",
+      "desdobramento": "Atualização com manchete nova nas últimas 12 horas. Já tinha saído em 2026-12-01-06h."
     },
     {
-      "id": "2027-ingressos-feira-copa-terca-feminina-comeca-nesta",
+      "id": "vaga-merecia-americana-2026-melhor-tem-remo-sul",
       "segment": "esportes",
-      "title": "Copa do Mundo Feminina de 2027 bate recorde de venda de ingressos",
-      "summary": "Torneio sediado no Brasil comercializou 518 mil entradas em 8 horas; edição anterior levou 53 dias para alcançar o mesmo volume. Procura pelo Mundial no Brasil superou em menos de uma hora o total do primeiro dia de vendas de 2023; primeira fase de comercialização termina em 8 de dezembro.",
+      "title": "Corinthians bate Remo, garante vaga na Sul-Americana e tem 2026 melhor do que merecia",
+      "summary": "O Corinthians teve um final mais feliz do que merecia no Campeonato Brasileiro. Com Sérgio Janikian como novo presidente, o Corinthians termina o ano repleto de dúvidas para a nova temporada. Timão garantiu vaga na Copa Sul-Americana de 2027 ao marcar três vezes na etapa final no Mangueirão, com Matheus Bidu, Yuri Alberto e Kaio César.",
       "scores": {
-        "cobertura": 8,
+        "cobertura": 6.0,
         "destaque": 6,
         "persistencia": 4,
         "peso_voce": 3
       },
-      "score": 5.6,
+      "score": 4.9,
       "outlets": [
         {
-          "name": "Extra",
-          "url": "https://extra.globo.com/esporte/noticia/2026/12/em-8-horas-copa-do-mundo-feminina-2027-supera-marca-de-ingressos-que-edicao-anterior-levou-53-dias-para-bater.ghtml",
-          "camp": "rio",
+          "name": "CNN Brasil",
+          "url": "https://www.cnnbrasil.com.br/esportes/brasileirao/corinthians-vence-remo-no-brasileirao-e-garante-vaga-na-sul-americana/",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "Estadão",
+          "url": "https://www.estadao.com.br/esportes/futebol/corinthians-bate-remo-garante-vaga-na-sul-americana-e-tem-2026-melhor-do-que-merecia/",
+          "camp": "centro",
           "position": "editoria"
         },
         {
           "name": "Meia Hora",
-          "url": "https://www.meiahora.com.br/esportes/2026/12/7328128-copa-do-mundo-feminina-no-brasil-bate-recorde-de-vendas-de-ingressos-em-apenas-oito-horas.html",
+          "url": "https://www.meiahora.com.br/esportes/2026/12/7328175-corinthians-bate-remo-garante-vaga-na-sul-americana-e-tem-2026-melhor-do-que-merecia.html",
           "camp": "rio",
-          "position": "editoria"
-        },
-        {
-          "name": "Correio do Povo",
-          "url": "https://www.correiodopovo.com.br/esportes/copa-feminina-de-2027-quebra-recorde-de-venda-de-ingressos-1.1769889",
-          "camp": "regional",
-          "position": "editoria"
-        },
-        {
-          "name": "Estadão",
-          "url": "https://www.estadao.com.br/esportes/futebol/copa-do-mundo-feminina-brasil-bate-recorde-venda-ingressos-8-horas-npres/",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "Poder360",
-          "url": "https://www.poder360.com.br/poder-sportsmkt/copa-do-mundo-feminina-de-2027-bate-recorde-de-venda-de-ingressos/",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "Exame",
-          "url": "https://exame.com/esporte/copa-feminina-bate-recorde-e-vende-quase-meio-milhao-de-ingressos-veja-como-comprar/",
-          "camp": "centro",
-          "position": "editoria"
-        }
-      ],
-      "asymmetry": {
-        "flag": false,
-        "note": ""
-      },
-      "latest_source_at": "2026-12-02T22:31:25-03:00",
-      "desdobramento": "Atualização com manchete nova nas últimas 12 horas. Já tinha saído em 2026-12-02-06h."
-    },
-    {
-      "title": "Ajuste fiscal: Governo prepara mecanismos em PEC para cortar gastos e mira economia de até R$ 80 bi",
-      "segment": "economia",
-      "summary": "A Proposta de Emenda à Constituição (PEC) com ajustes fiscais atende a uma das principais reivindicações do mercado financeiro, que cobra medidas capazes de conter o avanço das despesas. Pesquisa AtlasIntel mostra que a população apoia corte de privilégios, mas resiste a mudanças em benefícios sociais.",
-      "outlets": [
-        {
-          "name": "Estadão",
-          "url": "https://www.estadao.com.br/economia/governo-prepara-mecanismos-em-pec-para-cortar-despesas-e-mira-economia-de-ate-r-80-bi/",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "JOTA",
-          "url": "https://www.jota.info/executivo/o-ajuste-fiscal-que-os-brasileiros-aceitam",
-          "camp": "centro",
-          "position": "editoria"
-        }
-      ],
-      "id": "reserva-ajuste-ate-cortar-economia-fiscal-gastos-mecanismos",
-      "latest_source_at": "2026-12-02T21:03:11-03:00",
-      "scores": {
-        "cobertura": 3.5,
-        "destaque": 5,
-        "persistencia": 4,
-        "peso_voce": 10
-      },
-      "score": 5.5
-    },
-    {
-      "id": "rebaixamento-mantem-escolas-amplia-carnaval-2027-acesso-grup",
-      "segment": "rio",
-      "title": "Carnaval do Rio terá duas escolas promovidas ao Grupo Especial em 2027",
-      "summary": "A Liesa aprovou o regulamento do Carnaval 2027.",
-      "scores": {
-        "cobertura": 3.5,
-        "destaque": 5,
-        "persistencia": 4,
-        "peso_voce": 10
-      },
-      "score": 5.5,
-      "outlets": [
-        {
-          "name": "CBN",
-          "url": "https://cbn.globo.com/rio-de-janeiro/noticia/2026/12/02/carnaval-do-rio-tera-duas-escolas-promovidas-ao-grupo-especial-em-2027.ghtml",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "Terra",
-          "url": "https://www.terra.com.br/diversao/carnaval/liesa-aprova-regulamento-do-carnaval-2027-e-preve-13-escolas-no-especial-em-2028,ca5b7b790f39d352a63c89cc3beef19fj2ooebkp.html",
-          "camp": "centro",
-          "position": "editoria"
-        }
-      ],
-      "asymmetry": {
-        "flag": false,
-        "note": ""
-      },
-      "latest_source_at": "2026-12-02T16:33:00-03:00",
-      "desdobramento": "Atualização com manchete nova nas últimas 12 horas. Já tinha saído em 2026-12-02-06h."
-    },
-    {
-      "id": "ajuda-autoriza-envio-eua-militar-siria-trump",
-      "segment": "internacional",
-      "title": "Trump autoriza envio de ajuda militar dos EUA à Síria",
-      "summary": "A Síria foi devastada por uma guerra civil iniciada em 2011, que terminou com a queda do presidente Assad, no fim de 2024.",
-      "scores": {
-        "cobertura": 7,
-        "destaque": 6,
-        "persistencia": 4,
-        "peso_voce": 3
-      },
-      "score": 5.3,
-      "outlets": [
-        {
-          "name": "SBT News",
-          "url": "https://sbtnews.sbt.com.br/noticia/mundo/tribunal-dos-eua-autoriza-fuzilamento-de-ex-militar",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "O Povo",
-          "url": "https://www.opovo.com.br/noticias/mundo/2026/12/02/tribunal-nos-eua-autoriza-execucao-por-fuzilamento-de-autor-de-massacre-em-base-militar.html",
-          "camp": "regional",
-          "position": "editoria"
-        },
-        {
-          "name": "R7",
-          "url": "https://noticias.r7.com/internacional/tribunal-nos-eua-autoriza-execucao-por-fuzilamento-de-autor-de-massacre-da-base-militar-de-fort-hood-03122026/",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "CartaCapital",
-          "url": "https://www.cartacapital.com.br/mundo/trump-autoriza-ajuda-militar-dos-eua-para-a-siria/",
-          "camp": "esquerda",
-          "position": "editoria"
-        },
-        {
-          "name": "Revista Oeste",
-          "url": "https://revistaoeste.com/mundo/trump-autoriza-envio-de-ajuda-militar-dos-eua-a-siria/",
-          "camp": "direita",
-          "position": "editoria"
-        }
-      ],
-      "asymmetry": {
-        "flag": false,
-        "note": ""
-      },
-      "latest_source_at": "2026-12-02T22:29:19-03:00"
-    },
-    {
-      "id": "bull-red-sul-vence-vai-bragantino-fluminense-americana",
-      "segment": "esportes",
-      "title": "Red Bull Bragantino vence Fluminense e vai a Sul-Americana",
-      "summary": "Equipe de Bragança Paulista fez seu papel ao vencer o time reserva do Tricolor, mas a rodada não foi favorável para conseguir uma vaga na principal competição do continente. Deu Red Bull Bragantino: 2 a 1 sobre o Fluminense na quarta-feira (2), no Estádio Cícero de Souza Marques, em Bragança Paulista, pela 38ª rodada do Brasileirão.",
-      "scores": {
-        "cobertura": 7,
-        "destaque": 6,
-        "persistencia": 4,
-        "peso_voce": 3
-      },
-      "score": 5.3,
-      "outlets": [
-        {
-          "name": "CartaCapital",
-          "url": "https://www.cartacapital.com.br/esporte/red-bull-bragantino-vence-fluminense-e-vai-a-sul-americana/",
-          "camp": "esquerda",
-          "position": "editoria"
-        },
-        {
-          "name": "Gazeta de Alagoas",
-          "url": "https://www.gazetaweb.com/noticias/esportes/nacional/rb-bragantino-cumpre-dever-e-vence-fluminense-mas-nao-se-classifica-a-libertadores-953164",
-          "camp": "regional",
-          "position": "editoria"
-        },
-        {
-          "name": "CNN Brasil",
-          "url": "https://www.cnnbrasil.com.br/esportes/brasileirao/red-bull-bragantino-vence-fluminense-mas-nao-se-classifica-a-libertadores/",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "Terra",
-          "url": "https://www.terra.com.br/esportes/futebol/red-bull-bragantino-x-fluminense-pelo-brasileirao-onde-assistir-ao-vivo-horario-e-escalacao,eb82ed094fee20540859ecafcc6e3158txhnze2b.html",
-          "camp": "centro",
           "position": "editoria"
         },
         {
           "name": "Jovem Pan",
-          "url": "https://jovempan.com.br/esportes/futebol/red-bull-bragantino-vence-o-fluminense-por-2-a-1-02-12-2026/",
+          "url": "https://jovempan.com.br/esportes/futebol/corinthians/corinthians-bate-remo-escapa-do-rebaixamento-e-garante-vaga-na-sul-americana/",
           "camp": "direita",
-          "position": "editoria"
+          "position": "editoria",
+          "via": "coleta"
         }
       ],
       "asymmetry": {
         "flag": false,
         "note": ""
       },
-      "latest_source_at": "2026-12-03T00:03:41-03:00"
-    },
-    {
-      "id": "hiv-ampliada-anos-maiores-hpv-vacinacao",
-      "segment": "educacao",
-      "title": "Vacinação contra HPV é ampliada para maiores de 45 anos com HIV",
-      "summary": "O Ministério da Saúde ampliou a vacinação contra HPV para pessoas maiores de 45 anos que vivem com HIV, aids ou usam profilaxia pré-exposição ao HIV. Antes, o imunizante contra o HPV era ofertada para crianças de 9 a 14 anos, na rotina do calendário, e para pessoas com HIV e usuários de PrEP de até 45 anos.",
-      "scores": {
-        "cobertura": 3.5,
-        "destaque": 4,
-        "persistencia": 4,
-        "peso_voce": 10
-      },
-      "score": 5.2,
-      "outlets": [
-        {
-          "name": "Meia Hora",
-          "url": "https://www.meiahora.com.br/geral/2026/12/7328130-vacinacao-contra-hpv-e-ampliada-para-maiores-de-45-com-hiv.html",
-          "camp": "rio",
-          "position": "editoria"
-        },
-        {
-          "name": "Agência Brasil",
-          "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/vacinacao-contra-hpv-e-ampliada-para-maiores-de-45-com-hiv",
-          "camp": "estatal",
-          "position": "editoria"
-        }
-      ],
-      "asymmetry": {
-        "flag": false,
-        "note": ""
-      },
-      "latest_source_at": "2026-12-02T19:29:00-03:00"
-    },
-    {
-      "title": "Fogo na Amazônia expõe despreparo das autoridades",
-      "segment": "educacao",
-      "summary": "Ante tanta perda, transtorno e risco à saúde, as autoridades revelam despreparo. Para ter acesso completo, acesse o link da matéria e faça o seu cadastro.",
-      "outlets": [
-        {
-          "name": "O Globo",
-          "url": "https://oglobo.globo.com/opiniao/editorial/coluna/2026/12/fogo-na-amazonia-expoe-despreparo-das-autoridades.ghtml",
-          "camp": "centro",
-          "position": "editoria"
-        }
-      ],
-      "id": "reserva-amazonia-autoridades-despreparo-expoe-fogo",
-      "latest_source_at": "2026-12-03T00:10:01-03:00",
-      "scores": {
-        "cobertura": 2,
-        "destaque": 5,
-        "persistencia": 4,
-        "peso_voce": 10
-      },
-      "score": 5
-    },
-    {
-      "title": "Centro Cultural Cauby Peixoto recebe 1º Festival Niterói Medieval",
-      "segment": "rio",
-      "summary": "Evento gratuito acontece neste domingo (6), no Fonseca, com feira de artesanato, concurso de fantasias, teatro e atrações para toda a família.",
-      "outlets": [
-        {
-          "name": "O Dia",
-          "url": "https://odia.ig.com.br/niteroi/2026/12/7327739-centro-cultural-cauby-peixoto-recebe-1-festival-niteroi-medieval.html",
-          "camp": "rio",
-          "position": "editoria"
-        }
-      ],
-      "id": "reserva-cauby-centro-cultural-festival-medieval-niteroi-peixoto",
-      "latest_source_at": "2026-12-03T00:10:00-03:00",
-      "scores": {
-        "cobertura": 2,
-        "destaque": 3,
-        "persistencia": 4,
-        "peso_voce": 10
-      },
-      "score": 4.5
-    },
-    {
-      "title": "Simpósio da Oncomed debate IA na medicina e saúde mental em Niterói",
-      "segment": "rio",
-      "summary": "Encontro reuniu 300 profissionais e estudantes no H Niterói Hotel para discutir psico-oncologia, luto, depressão e atendimento humanizado.",
-      "outlets": [
-        {
-          "name": "O Dia",
-          "url": "https://odia.ig.com.br/niteroi/2026/12/7327828-simposio-da-oncomed-debate-ia-na-medicina-e-saude-mental-em-niteroi.html",
-          "camp": "rio",
-          "position": "editoria"
-        }
-      ],
-      "id": "reserva-debate-medicina-mental-niteroi-oncomed-saude-simposio",
-      "latest_source_at": "2026-12-03T00:50:00-03:00",
-      "scores": {
-        "cobertura": 2,
-        "destaque": 3,
-        "persistencia": 4,
-        "peso_voce": 10
-      },
-      "score": 4.5
+      "latest_source_at": "2026-12-03T02:32:51-03:00"
     },
     {
       "title": "Lula quer João Campos no comando de Ciência e Tecnologia",
@@ -1188,7 +1301,7 @@
       "id": "reserva-campos-ciencia-comando-joao-lula-quer-tecnologia",
       "latest_source_at": "2026-12-02T18:45:00-03:00",
       "scores": {
-        "cobertura": 2,
+        "cobertura": 2.0,
         "destaque": 3,
         "persistencia": 4,
         "peso_voce": 10
@@ -1196,71 +1309,27 @@
       "score": 4.5
     },
     {
-      "title": "Diretor jurídico da Nvidia afirmou em depoimento que suposta espiã chinesa pediu emprego ao CEO, dizem parlamentares",
-      "segment": "ciencia",
-      "summary": "O depoimento a portas fechadas do diretor jurídico da Nvidia, Tim Teter, a líderes de comissões da Câmara dos Representantes dos Estados Unidos nesta quarta-feira contradisse partes das declarações feitas pelo CEO da companhia, Jensen Huang, no dia anterior. Um dia após depor no Congresso dos EUA: CEO da Nvidia faz aparição surpresa em feira anual da empresa Aperto dos EUA: Secretário de Estado Marco Rubio pede 'responsabilização' caso chips da Nvidia tenham sido desviados para a China Ele revel.",
-      "outlets": [
-        {
-          "name": "O Globo",
-          "url": "https://oglobo.globo.com/economia/tecnologia/noticia/2026/12/02/diretor-juridico-da-nvidia-contradisse-ceo-e-afirmou-em-depoimento-que-suposta-espia-chinesa-pediu-emprego-na-nvidia-dizem-parlamentares.ghtml",
-          "camp": "centro",
-          "position": "editoria"
-        }
-      ],
-      "id": "reserva-afirmou-ceo-chinesa-depoimento-diretor-dizem-emprego",
-      "latest_source_at": "2026-12-03T01:18:33-03:00",
-      "scores": {
-        "cobertura": 2,
-        "destaque": 5,
-        "persistencia": 4,
-        "peso_voce": 6
-      },
-      "score": 4.1
-    },
-    {
-      "title": "Anvisa aprova lenacapavir contra HIV, mas preço alto limita possível uso no SUS",
-      "segment": "ciencia",
-      "summary": "Uma dose do antiviral lenacapavir a cada seis meses evita a transmissão do HIV, em mais de 95% dos casos. Esse talvez tenha sido o maior avanço na prevenção à Aids , desde a demonstração do papel protetor da camisinha.",
-      "outlets": [
-        {
-          "name": "Folha de S.Paulo",
-          "url": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/drauziovarella/2026/12/anvisa-aprova-lenacapavir-contra-hiv-mas-preco-alto-limita-possivel-uso-no-sus.shtml",
-          "camp": "centro-esquerda",
-          "position": "editoria"
-        }
-      ],
-      "id": "reserva-alto-anvisa-aprova-hiv-lenacapavir-limita-mas",
-      "latest_source_at": "2026-12-02T22:50:00-03:00",
-      "scores": {
-        "cobertura": 2,
-        "destaque": 5,
-        "persistencia": 4,
-        "peso_voce": 6
-      },
-      "score": 4.1
-    },
-    {
-      "id": "suprema-proibicao-corte-analisa-eua-fuzis",
+      "id": "deve-preve-super-nino-ate-persistir-marco-onu",
       "segment": "internacional",
-      "title": "Suprema Corte dos EUA analisa proibição de fuzis AR-15",
-      "summary": "Tribunal pode derrubar leis estaduais e municipais que banem posse e comercialização de fuzis semiautomáticos. Caso envolve proibição em duas regiões do país.",
+      "title": "Super El Niño mais intenso desde 1950 deve persistir até março de 2027, prevê agência da ONU",
+      "summary": "Fenômeno deve atingir o pico entre dezembro e janeiro, mas efeitos sobre temperaturas, chuvas e ecossistemas marinhos podem se estender ao longo do próximo ano.",
       "scores": {
         "cobertura": 3.5,
-        "destaque": 5,
+        "destaque": 6,
         "persistencia": 4,
         "peso_voce": 3
       },
-      "score": 3.9,
+      "score": 4.1,
       "outlets": [
         {
-          "name": "Veja",
-          "url": "https://veja.abril.com.br/mundo/suprema-corte-dos-eua-julga-se-proibicao-de-fuzis-como-o-ar-15-e-inconstitucional/",
-          "camp": "centro",
+          "name": "Folha de S.Paulo",
+          "url": "https://www1.folha.uol.com.br/ambiente/2026/12/el-nino-historico-se-aproxima-do-pico-que-deve-se-estender-ate-marco-de-2027.shtml",
+          "camp": "centro-esquerda",
           "position": "editoria"
         },
         {
-          "name": "R7",
-          "url": "https://noticias.r7.com/jr-na-tv/suprema-corte-dos-eua-analisa-proibicao-de-fuzis-ar-15-em-duas-regioes-do-pais-jr24h-shorts-03122026/",
+          "name": "CNN Brasil",
+          "url": "https://www.cnnbrasil.com.br/ciencia/super-el-nino-mais-intenso-desde-1950-deve-persistir-ate-marco-de-2027-preve-agencia-da-onu/",
           "camp": "centro",
           "position": "editoria"
         }
@@ -1269,121 +1338,102 @@
         "flag": false,
         "note": ""
       },
-      "latest_source_at": "2026-12-02T22:11:19-03:00"
+      "latest_source_at": "2026-12-03T04:01:09-03:00"
+    },
+    {
+      "title": "Setor de games no Brasil cresce em estúdios, mas esbarra em marketing, diz pesquisa",
+      "segment": "ciencia",
+      "summary": "Esta é a edição da Combo, a newsletter de games da Folha. Quer recebê-la todas as terças no seu email.",
+      "outlets": [
+        {
+          "name": "Folha de S.Paulo",
+          "url": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://c-level.folha.uol.com.br/negocios/2026/12/setor-de-games-no-brasil-cresce-em-estudios-mas-esbarra-em-marketing-diz-pesquisa.shtml",
+          "camp": "centro-esquerda",
+          "position": "editoria"
+        }
+      ],
+      "id": "reserva-cresce-esbarra-estudios-games-marketing-mas-pesquisa",
+      "latest_source_at": "2026-12-03T04:00:00-03:00",
+      "scores": {
+        "cobertura": 2.0,
+        "destaque": 5,
+        "persistencia": 4,
+        "peso_voce": 6
+      },
+      "score": 4.1
     }
   ],
   "x_trends": [
     {
+      "nome": "Remo",
+      "volume": 10563,
+      "url": "https://x.com/search?q=Remo",
+      "sem_materia": false,
+      "sobre": "Corinthians bate Remo, garante vaga na Sul-Americana e tem 2026 melhor do que merecia",
+      "leitura": "a favor da direita",
+      "uso": "Comentar o resultado esportivo a partir da matéria ligada, sem puxar outro assunto.",
+      "item_id": "vaga-merecia-americana-2026-melhor-tem-remo-sul",
+      "fonte": {
+        "name": "Terra",
+        "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOT2xuMW9sUlhzQUlMRWpQZ2tiUTlIQWcyTTVvR2tYNUEtd0NmbF9QRDhwQkhqdzVVZHFxYjhscjA4YTVDMVNFRHhrOTk4d25RSUlNYlkybWtKLVdBOFptVThlN1ppM1ZCUzRvUkF0QzNjblRLdklyTkVTN0EzNFZQODk4WDd2NXZuckFvYTVvQ000bUE2aXpRaHhwcmp0OWcxTmhJaDMtR05VQXBIX1A4RjVqdFphUTl0X21MUURHSGVmQ2tRVWJVYXFDTFNYLWg2ZnprWnNqLXFzVXdIeFdGN0QxTHZGbU5zUGo0Q3hn?oc=5"
+      }
+    },
+    {
       "nome": "Botafogo",
-      "volume": 160895,
+      "volume": 164172,
       "url": "https://x.com/search?q=Botafogo",
       "sem_materia": false,
-      "sobre": "A cronologia dos cruéis rebaixamentos de Botafogo e Internacional no Brasileirão",
-      "leitura": "neutro",
-      "uso": "Comentar o resultado esportivo a partir da matéria ligada, sem puxar outro assunto.",
-      "item_id": "crueis-cronologia-brasileirao-rebaixamentos-botafogo-interna",
-      "fonte": {
-        "name": "CartaCapital",
-        "url": "https://www.cartacapital.com.br/esporte/santos-goleia-o-botafogo-e-rebaixa-clube-carioca-para-a-serie-b/"
-      }
-    },
-    {
-      "nome": "Cruzeiro",
-      "volume": 61548,
-      "url": "https://x.com/search?q=Cruzeiro",
-      "sem_materia": true,
-      "sobre": "Cruzeiro é destaque em volume de buscas, sem notícia específica nesta edição.",
+      "sobre": "Inter e Botafogo caem juntos. Relembre o destino das outras duplas de grandes na Série B",
       "leitura": "neutro",
       "uso": "Usar o fato da matéria ligada para abrir o comentário, com o enquadramento do programa, sem repetir o título.",
-      "item_id": null,
-      "fonte": null
-    },
-    {
-      "nome": "Arena",
-      "volume": 88927,
-      "url": "https://x.com/search?q=Arena",
-      "sem_materia": true,
-      "sobre": "Arena é tema de buscas relevantes, sem notícia específica nesta edição.",
-      "leitura": "neutro",
-      "uso": "Usar o fato da matéria ligada para abrir o comentário, com o enquadramento do programa, sem repetir o título.",
-      "item_id": null,
-      "fonte": null
-    },
-    {
-      "nome": "Wesley",
-      "volume": 53277,
-      "url": "https://x.com/search?q=Wesley",
-      "sem_materia": true,
-      "sobre": "Wesley é destaque em volume de buscas, sem notícia específica nesta edição.",
-      "leitura": "neutro",
-      "uso": "Usar o fato da matéria ligada para abrir o comentário, com o enquadramento do programa, sem repetir o título.",
-      "item_id": null,
-      "fonte": null
-    },
-    {
-      "nome": "Gremio",
-      "volume": 118242,
-      "url": "https://x.com/search?q=Gremio",
-      "sem_materia": false,
-      "sobre": "Santos e Grêmio confirmam vaga na Libertadores-2027",
-      "leitura": "neutro",
-      "uso": "Comentar o resultado esportivo a partir da matéria ligada, sem puxar outro assunto.",
-      "item_id": "gremio-santos-libertadores-vaga-2027-confirmam",
+      "item_id": "botafogo-serie-destino-outras-duplas-relembre-grandes-inter",
       "fonte": {
-        "name": "A Tarde",
-        "url": "https://atarde.com.br/esportes/ecbahia/bahia-garante-vaga-direta-na-libertadores-em-noite-de-despedida-para-everton-ribeiro-1411515"
-      }
-    },
-    {
-      "nome": "Bragantino",
-      "volume": null,
-      "url": "https://x.com/search?q=Bragantino",
-      "sem_materia": false,
-      "sobre": "Red Bull Bragantino vence Fluminense e vai a Sul-Americana",
-      "leitura": "neutro",
-      "uso": "Comentar o resultado esportivo a partir da matéria ligada, sem puxar outro assunto.",
-      "item_id": "bull-red-sul-vence-vai-bragantino-fluminense-americana",
-      "fonte": {
-        "name": "CartaCapital",
-        "url": "https://www.cartacapital.com.br/esporte/red-bull-bragantino-vence-fluminense-e-vai-a-sul-americana/"
+        "name": "CNN Brasil",
+        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPeVFJc3F5Zk9sVk1OMEZadXBEempDTVJ1LWRLRzhuc0FSWHUtaWNQZTFVbDluZXpDcjYzcm1JUHRWeXY4NEpRQXJOMzJKMEpKTDRxckdGakNlS194cm91VDdSUG5aV1lSaVVycU5QYlVTd2xfUGRPSGNma3JxWlN5UGttWEwta2NpUm1oNl9yZzhXVGl6SVNiTDJka1FudW13bE1DQXhEeWVTNEpEV1I3SFctWDUtbDNBY2VZVFVfSHV2WGs?oc=5"
       }
     }
   ],
   "x_trends_lista": [
     {
       "nome": "Botafogo",
-      "volume": 160895,
+      "volume": 164172,
       "url": "https://x.com/search?q=Botafogo",
       "politico": false
     },
     {
       "nome": "Cruzeiro",
-      "volume": 61548,
+      "volume": 62176,
       "url": "https://x.com/search?q=Cruzeiro",
       "politico": false
     },
     {
       "nome": "Renato",
-      "volume": 41566,
+      "volume": 41985,
       "url": "https://x.com/search?q=Renato",
       "politico": false
     },
     {
       "nome": "Gremio",
-      "volume": 118242,
+      "volume": 120529,
       "url": "https://x.com/search?q=Gremio",
       "politico": false
     },
     {
       "nome": "Danilo",
-      "volume": 25553,
+      "volume": 25763,
       "url": "https://x.com/search?q=Danilo",
       "politico": false
     },
     {
       "nome": "Série B",
-      "volume": 48213,
+      "volume": 49325,
       "url": "https://x.com/search?q=S%C3%A9rie%20B",
+      "politico": false
+    },
+    {
+      "nome": "heather",
+      "volume": 45665,
+      "url": "https://x.com/search?q=heather",
       "politico": false
     },
     {
@@ -1393,27 +1443,15 @@
       "politico": false
     },
     {
-      "nome": "Cebolinha",
-      "volume": 28726,
-      "url": "https://x.com/search?q=Cebolinha",
-      "politico": false
-    },
-    {
       "nome": "Alex Telles",
       "volume": null,
       "url": "https://x.com/search?q=Alex%20Telles",
       "politico": false
     },
     {
-      "nome": "heather",
-      "volume": 44778,
-      "url": "https://x.com/search?q=heather",
-      "politico": false
-    },
-    {
-      "nome": "Sula",
-      "volume": null,
-      "url": "https://x.com/search?q=Sula",
+      "nome": "CEBOLINHA",
+      "volume": 29051,
+      "url": "https://x.com/search?q=CEBOLINHA",
       "politico": false
     },
     {
@@ -1423,15 +1461,15 @@
       "politico": false
     },
     {
-      "nome": "Vitinho",
+      "nome": "Sula",
       "volume": null,
-      "url": "https://x.com/search?q=Vitinho",
+      "url": "https://x.com/search?q=Sula",
       "politico": false
     },
     {
-      "nome": "kaio cesar",
-      "volume": 13111,
-      "url": "https://x.com/search?q=kaio%20cesar",
+      "nome": "Vitinho",
+      "volume": null,
+      "url": "https://x.com/search?q=Vitinho",
       "politico": false
     },
     {
@@ -1442,7 +1480,7 @@
     },
     {
       "nome": "Gabigol",
-      "volume": 17130,
+      "volume": 17985,
       "url": "https://x.com/search?q=Gabigol",
       "politico": false
     },
@@ -1450,6 +1488,12 @@
       "nome": "Baldasso",
       "volume": null,
       "url": "https://x.com/search?q=Baldasso",
+      "politico": false
+    },
+    {
+      "nome": "KAIO CESAR",
+      "volume": 13328,
+      "url": "https://x.com/search?q=KAIO%20CESAR",
       "politico": false
     },
     {
@@ -1471,39 +1515,33 @@
       "politico": false
     },
     {
-      "nome": "Gustavo Martins",
-      "volume": null,
-      "url": "https://x.com/search?q=Gustavo%20Martins",
-      "politico": false
-    },
-    {
       "nome": "#FicaAriela",
       "volume": null,
       "url": "https://x.com/search?q=%23FicaAriela",
       "politico": false
     },
     {
+      "nome": "Gustavo Martins",
+      "volume": null,
+      "url": "https://x.com/search?q=Gustavo%20Martins",
+      "politico": false
+    },
+    {
       "nome": "Bahia",
-      "volume": 22258,
+      "volume": 22483,
       "url": "https://x.com/search?q=Bahia",
       "politico": false
     },
     {
       "nome": "O Tite",
-      "volume": 21680,
+      "volume": 22031,
       "url": "https://x.com/search?q=O%20Tite",
       "politico": false
     },
     {
       "nome": "Lyon",
-      "volume": 18062,
+      "volume": 18131,
       "url": "https://x.com/search?q=Lyon",
-      "politico": false
-    },
-    {
-      "nome": "Remo",
-      "volume": 10563,
-      "url": "https://x.com/search?q=Remo",
       "politico": false
     },
     {
@@ -1513,23 +1551,29 @@
       "politico": false
     },
     {
-      "nome": "Felipe Neto",
-      "volume": null,
-      "url": "https://x.com/search?q=Felipe%20Neto",
-      "politico": false
-    },
-    {
       "nome": "Arena",
-      "volume": 88927,
+      "volume": 89730,
       "url": "https://x.com/search?q=Arena",
       "politico": false
     },
     {
-      "nome": "Wesley",
-      "volume": 53277,
-      "url": "https://x.com/search?q=Wesley",
+      "nome": "Moledo",
+      "volume": null,
+      "url": "https://x.com/search?q=Moledo",
+      "politico": false
+    },
+    {
+      "nome": "Remo",
+      "volume": 10563,
+      "url": "https://x.com/search?q=Remo",
+      "politico": false
+    },
+    {
+      "nome": "Felipe Neto",
+      "volume": null,
+      "url": "https://x.com/search?q=Felipe%20Neto",
       "politico": false
     }
   ],
-  "portais_na_coleta": 56
+  "portais_na_coleta": 55
 }
