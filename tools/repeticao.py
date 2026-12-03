@@ -29,21 +29,22 @@ def itens(path):
     if "slots" in d:
         for s in d["slots"]:
             for i, o in enumerate(s.get("options", [])):
-                out.append((f'{s.get("time","")} opção {"AB"[i] if i < 2 else i+1}', o.get("title", ""), (o.get("title", "") + " " + o.get("fact", "")), o.get("desdobramento")))
+                out.append((f'{s.get("time","")} opção {"AB"[i] if i < 2 else i+1}', o.get("title", ""), (o.get("title", "") + " " + o.get("fact", "")), o.get("desdobramento"), False))
     elif "itens" in d:
         for k, x in enumerate(d["itens"]):
             txt = " ".join([x.get("titulo", ""), x.get("resumo", "")] + list(x.get("contexto") or []))
-            out.append((f"item {k+1}", x.get("titulo", ""), txt, x.get("desdobramento") or x.get("avulsa")))
+            avulso = bool(x.get("avulsa") or x.get("pedido"))
+            out.append((f"item {k+1}", x.get("titulo", ""), txt, x.get("desdobramento") or avulso, avulso))
     return out
 
 def _coletar(path):
     pasta = os.path.dirname(path); dia = os.path.basename(path)[:10]
     d0 = date.fromisoformat(dia); limiar = 0.42 if pasta.endswith("programa") else 0.38
-    atuais = [(r, t, norm(txt), dd) for r, t, txt, dd in itens(path)]
+    atuais = [(r, t, norm(txt), dd, avulso) for r, t, txt, dd, avulso in itens(path)]
     anteriores = []
     for k in range(1, 4):
         f = os.path.join(pasta, (d0 - timedelta(days=k)).isoformat() + ".json")
-        if os.path.exists(f): anteriores += [(f"{os.path.basename(f)[:10]} {r}", t, norm(txt)) for r, t, txt, _ in itens(f)]
+        if os.path.exists(f): anteriores += [(f"{os.path.basename(f)[:10]} {r}", t, norm(txt)) for r, t, txt, _, _ in itens(f)]
     excluidos = []
     # temas apagados com a lixeira não voltam: os "excluidos" do próprio dia e dos 3 anteriores contam como já usados
     for k in range(0, 4):
@@ -62,7 +63,7 @@ def _coletar(path):
                     for o in x.get("options", []): anteriores.append((f"sob demanda {quando}", o.get("title", ""), norm(o.get("title", "") + " " + o.get("fact", ""))))
                 else: anteriores.append((f"pauta quente {quando}", x.get(campo_t, ""), norm(x.get(campo_t, "") + " " + x.get(campo_f, ""))))
     achados = []
-    for i, (r, t, w, dd) in enumerate(atuais):
+    for i, (r, t, w, dd, avulso) in enumerate(atuais):
         for r2, t2, w2 in anteriores:
             s = sim(w, w2)
             if s >= limiar:
@@ -72,16 +73,16 @@ def _coletar(path):
             wt = norm(t); s = sim(wt, w2)
             if s >= 0.5 and len(wt & w2) >= 3:
                 achados.append((s, False, f'{r} "{t}" repete tema {r2} "{t2}" ({s:.0%})', t))
-        for r2, t2, w2, dd2 in atuais[i+1:]:
+        for r2, t2, w2, dd2, avulso2 in atuais[i+1:]:
             if r.split(" ")[0] == r2.split(" ")[0] and pasta.endswith("pautas"): continue  # opções A e B do mesmo horário já são temas diferentes por regra
             s = sim(w, w2)
             if s >= (0.24 if pasta.endswith("programa") else limiar):
-                # Dois avulsos (ou desdobramentos) no mesmo dia ficam; o usuário os manteve.
-                ok = bool(dd and dd2)
+                # Um avulso é adicional aos itens já aprovados.
+                ok = avulso or avulso2 or bool(dd and dd2)
                 msg = f'{r} "{t}" repete {r2} "{t2}" no mesmo dia ({s:.0%})'
                 if not ok:
                     msg += ": funda os dois num item só"
-                # Corta só o item novo (sem avulsa/desdobramento); nunca o avulso.
+                # Entre itens regulares, preserve o que tiver um desdobramento.
                 drop = None
                 if not ok:
                     if dd and not dd2:
@@ -113,7 +114,7 @@ def main():
     pasta, achados = _coletar(path)
     ruins = [a for a in achados if not a[1]]
     for s, dd, msg, _drop in sorted(achados, key=lambda a: a[0], reverse=True):
-        print(("OK (desdobramento) " if dd else "REPETIDO: ") + msg)
+        print(("OK (mantido) " if dd else "REPETIDO: ") + msg)
     if not achados: print("sem repetição")
     sys.exit(1 if ruins else 0)
 

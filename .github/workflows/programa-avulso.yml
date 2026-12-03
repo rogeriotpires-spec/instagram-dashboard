@@ -71,7 +71,7 @@ jobs:
         if: steps.ia.outputs.changed == '1'
         run: |
           DATA="${{ steps.ia.outputs.data }}"
-          # mesmo verificador da pauta do programa: o regular repetido do avulso já foi cortado no script
+          # Confere os itens regulares e aceita a sobreposição com os avulsos.
           if [ -n "$DATA" ] && [ -f "programa/$DATA.json" ]; then python3 tools/repeticao.py "programa/$DATA.json"; fi
           git add programa/
           if ! git diff --cached --quiet; then

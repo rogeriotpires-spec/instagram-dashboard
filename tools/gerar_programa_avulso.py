@@ -263,28 +263,8 @@ def aplicar(path, atual, item, titulo, abertura, dia, cfg, agora):
             "itens": [item],
         }
         C.atualizar_index(ROOT / "programa", dia)
-    doc["itens"] = [
-        outro for outro in doc["itens"]
-        if outro.get("avulsa") or outro.get("pedido") or outro.get("desdobramento")
-        or not gerar_programa._mesmo_item_pauta(item, outro)
-    ]
     C.gravar_json(path, doc)
-    cortar_regulares_repetidos(path)
-    return C.ler_json(path) or doc
-
-
-def cortar_regulares_repetidos(path):
-    """O avulso manda: se um item regular (não avulso) repete o tema dele, sai o regular.
-    Usa o mesmo verificador da publicação (tools/repeticao.py); nunca corta avulso."""
-    try:
-        n = gerar_programa._cortar_itens_repetidos(Path(path))
-    except Exception as e:  # o verificador não pode impedir o avulso de entrar
-        print(f"aviso: verificador de repetição falhou: {e}", file=sys.stderr)
-        return 0
-    if n:
-        print(f"{n} item(ns) regular(es) repetido(s) do avulso cortado(s)", file=sys.stderr)
-    return n
-
+    return doc
 
 def numero_issue(valor):
     """Lê AVULSO_ISSUE ("163", "#163"); vazio devolve None; lixo dá erro."""
@@ -414,7 +394,7 @@ def _self_test():
     assert doc["itens"][1]["resumo"] == "O IPCA-15 subiu."  # texto do item antigo intacto
     assert doc["itens"][0]["destaque"] is True
     assert doc["titulo"] == "Janones e o IPCA"
-    # Avulso que repete um item regular: sai o regular, o avulso fica (Paraguai em 02/12)
+    # O avulso entra em destaque mesmo quando o assunto já tem um item regular.
     par_av = dict(item, id="paraguai-av", titulo="Ex-primeira-dama do Paraguai é presa no caso Ueno Bank",
                   resumo="A ex-primeira-dama do Paraguai foi presa. A investigação do Ueno Bank apura lavagem. O banco tem ligação com o ex-presidente. A prisão ocorreu em Assunção. O caso respinga no Brasil.")
     atual2 = {"date": "2026-12-02", "titulo": "T", "abertura": "A", "itens": [
@@ -422,7 +402,7 @@ def _self_test():
         {"id": "pib", "titulo": "PIB recua 0,4% no terceiro trimestre", "resumo": "O IBGE mostrou queda do PIB puxada pelos serviços."},
     ]}
     doc2 = aplicar(tmp_prog / "2026-12-02.json", atual2, par_av, "T2", "A2", ped["dia"], cfg, datetime(2026, 12, 2, 10, 0))
-    assert [x["id"] for x in doc2["itens"]] == ["paraguai-av", "pib"], [x["id"] for x in doc2["itens"]]
+    assert doc2["itens"] == [par_av, *atual2["itens"]]
     # Reproduz a entrada de uma notícia da edição, com todos os links usados pelo gerador.
     origem = parse_issue(dict(issue, body=issue["body"] + "\nEdição de origem: 2026-12-02-06h\nNotícia de origem: pib"))
     assert origem["origem"] == {"edicao": "2026-12-02-06h", "id": "pib"}
