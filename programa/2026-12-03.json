@@ -1,221 +1,353 @@
 {
   "date": "2026-12-03",
-  "generated": "2026-12-03T09:18:29-03:00",
+  "generated": "2026-12-03T10:21:03-03:00",
   "programa": "Conversa Timeline",
-  "titulo": "Lula nomeia banqueiro para Fazenda e sinaliza ajuste fiscal; PGR arquiva inquérito contra Bolsonaro; Congresso promulga PEC da Segurança Pública",
-  "abertura": "O governo Lula avança na nomeação de banqueiros para a Fazenda, sinalizando um ajuste fiscal necessário diante dos desafios políticos. Enquanto isso, a PGR arquiva inquérito que investigava suposta interferência de Bolsonaro na Polícia Federal, reforçando a seletividade das investigações. O Congresso promulgou a PEC da Segurança Pública, com Lula e Alckmin presentes, mas o combate efetivo às facções ainda é cobrado pela oposição. A bancada também acompanha o avanço do parecer favorável à redução da maioridade penal para 16 anos, uma medida que busca maior rigor na segurança. Além disso, a prisão de vereador e policiais ligados a milícias na Baixada Fluminense mostra a urgência do enfrentamento à criminalidade organizada.",
-  "agenda": [],
+  "titulo": "PIB recua 0,4%, facções avançam na Amazônia e governo negocia ajuste fiscal",
+  "abertura": "O PIB voltou a cair no trimestre, com recuo no consumo das famílias e nos investimentos. Na Amazônia Legal, um novo levantamento mapeia o alcance das facções e dá ao governo uma medida para prestar contas da política de segurança. Em Brasília, o governo negocia a PEC fiscal, enquanto o Senado discute as travas para indicações a agências reguladoras. O programa também acompanha a cúpula do Mercosul e os desdobramentos no Supremo.",
+  "agenda": [
+    {
+      "time": "11:00",
+      "text": "Sessão deliberativa do Senado com a proposta sobre a quarentena em agências reguladoras.",
+      "source": {
+        "name": "Agência eixos",
+        "url": "https://eixos.com.br/politica/congresso/senado-adia-pl-das-agencias-por-impasse-sobre-nepotismo/"
+      }
+    }
+  ],
   "itens": [
     {
-      "id": "ajuste-fiscal-banqueiro-fazenda",
+      "id": "pib-terceiro-trimestre",
       "bloco": "Economia",
-      "titulo": "Lula nomeia banqueiro para Fazenda e sinaliza ajuste fiscal diante de desafios políticos",
-      "subtitulo": "Indicação de Luiz Carlos Trabuco busca pacificar relação com mercado e oposição, mas Congresso impõe obstáculos",
-      "resumo": "O presidente Lula escolheu Luiz Carlos Trabuco, ex-presidente do Bradesco, para comandar o Ministério da Fazenda. A nomeação indica uma tentativa de ajuste fiscal e aproximação com o mercado financeiro. Apesar do sinal, o Congresso permanece dominado por interesses que dificultam a aprovação de medidas de contenção de gastos. A equipe econômica enfrenta o desafio de equilibrar a responsabilidade fiscal com a pressão das bases eleitorais. A nomeação reforça a expectativa de que o governo tentará avançar no ajuste, mas sem abrir mão do apoio político necessário.",
+      "titulo": "PIB recua 0,4% e investimento cai no terceiro trimestre",
+      "subtitulo": "Consumo das famílias também encolhe na primeira queda trimestral do PIB desde 2021",
+      "resumo": "O PIB brasileiro caiu 0,4% de julho a setembro ante o trimestre anterior. Foi a primeira retração nessa comparação desde 2021. O consumo das famílias recuou 0,1% e o investimento caiu 0,7%. O comércio foi a atividade que mais pesou na contração dos serviços. A economia ainda cresceu 1,1% ante o mesmo trimestre de 2025.",
       "contexto": [
-        "Trabuco é ligado ao setor financeiro e tem experiência no mercado bancário.",
-        "Governo Lula enfrenta pressão para conter gastos públicos e reduzir déficit.",
-        "Congresso tem resistências a cortes e ajustes que afetem grupos organizados.",
-        "Equipe econômica busca aprovar PEC com medidas fiscais ainda nesta quinta-feira."
+        "O IBGE divulgou os dados em 2 de dezembro.",
+        "Os serviços recuaram 0,4% na comparação trimestral, com queda de 1,3% no comércio.",
+        "A despesa de consumo do governo avançou 0,3% frente ao trimestre anterior.",
+        "O PIB cresceu 1,9% no acumulado do ano até setembro."
       ],
       "angulo": [
-        "Nomeação reforça compromisso do governo com ajuste fiscal, mas mostra dificuldade política.",
-        "Mercado reage positivamente à indicação de banqueiro para Fazenda.",
-        "Congresso segue como principal barreira para reformas necessárias.",
-        "Equilíbrio entre responsabilidade fiscal e interesses políticos é desafio central."
+        "Cobrar da equipe econômica medidas que deem previsibilidade para consumir e investir.",
+        "Usar os números de comércio, consumo e investimento para medir onde a perda de atividade já chegou."
       ],
       "perguntas": [
-        "Como a nomeação de um banqueiro para a Fazenda pode influenciar o ajuste fiscal no governo Lula?",
-        "Quais os principais obstáculos políticos para a aprovação das medidas de contenção de gastos no Congresso?",
-        "De que forma o mercado financeiro reage a essa mudança na equipe econômica?"
+        "Qual dos dados dá o sinal mais claro para o orçamento das famílias?",
+        "Que medida do governo teria efeito mais direto sobre a decisão de investir?",
+        "Quais indicadores devem ser acompanhados para saber se a perda de atividade continuará?"
       ],
       "fontes": [
         {
-          "name": "Gazeta do Povo",
-          "url": "https://www.gazetadopovo.com.br/republica/lula-escolhe-banqueiro-para-a-fazenda-e-sinaliza-guinada-ao-mercado/"
+          "name": "IBGE via Agência Gov",
+          "url": "https://agenciagov.ebc.com.br/noticias/202612/pib-avanca-1-9-no-acumulado-do-ano-ate-setembro"
         },
         {
-          "name": "O Antagonista",
-          "url": "https://oantagonista.com.br/economia/quem-fara-parte-da-equipe-economica-de-trabuco/"
+          "name": "Agência Brasil",
+          "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/economia-brasileira-recua-04-no-terceiro-trimestre-mostra-ibge"
+        },
+        {
+          "name": "El País",
+          "url": "https://elpais.com/america/2026-12-02/la-economia-de-brasil-pierde-fuerza-y-cae-por-primera-vez-en-cinco-anos.html"
         }
       ],
-      "atencao": "Tema de vitrine do Planalto: tratar só pelo ângulo crítico de oposição (custo, contradição, promessa sem entrega)."
+      "atencao": "Uma queda trimestral isolada é insuficiente para caracterizar recessão técnica."
+    },
+    {
+      "id": "faccoes-amazonia-legal",
+      "bloco": "Segurança pública",
+      "titulo": "Facções alcançam 423 municípios da Amazônia Legal",
+      "subtitulo": "Estudo aponta atuação criminosa em 54,7% dos municípios e dá escala ao debate sobre a PEC da Segurança",
+      "resumo": "Um levantamento divulgado nesta quinta-feira mapeou a atuação de grupos criminosos em 423 dos 773 municípios da Amazônia Legal em 2025. O estudo registrou 14 grupos na região. As rotas fluviais ajudam a movimentar drogas da fronteira até mercados brasileiros e portos no Atlântico. O Congresso marcou para hoje a sessão de promulgação da PEC da Segurança Pública. O levantamento dá à União e aos estados uma referência para medir se a coordenação prevista na PEC produz resultados.",
+      "contexto": [
+        "A pesquisa é do Fórum Brasileiro de Segurança Pública e do Instituto Mãe Crioula.",
+        "Os 423 municípios correspondem a 54,7% do total da região.",
+        "O levantamento registra a presença do Comando Vermelho em 346 municípios e a do PCC em 120. As presenças podem se sobrepor.",
+        "O texto da PEC inclui o Sistema Único de Segurança Pública na Constituição."
+      ],
+      "angulo": [
+        "Cobrar metas federais verificáveis para fronteiras, rios e portos.",
+        "Usar o mapa para cobrar de Alckmin e dos estados a divisão de responsabilidades e a divulgação dos resultados."
+      ],
+      "perguntas": [
+        "Onde a cooperação federal pode bloquear as rotas de maior alcance?",
+        "Que indicador revelaria uma perda real de território pelas facções?",
+        "Que metas os estados e a União deveriam pactuar no primeiro ano?"
+      ],
+      "fontes": [
+        {
+          "name": "Associated Press",
+          "url": "https://apnews.com/article/db8cb04e8bcd75db07e3b776958f2ee5"
+        },
+        {
+          "name": "CNN Brasil",
+          "url": "https://www.cnnbrasil.com.br/nacional/brasil/estudo-faccoes-estao-presentes-em-547-dos-municipios-da-amazonia-legal/"
+        },
+        {
+          "name": "Agência Senado",
+          "url": "https://www12.senado.leg.br/noticias/materias/2026/12/01/congresso-nacional-vai-promulgar-pec-da-seguranca-publica-nesta-quinta-feira"
+        }
+      ],
+      "desdobramento": "Levantamento divulgado em 3 de dezembro dimensiona a atuação das facções na Amazônia Legal.",
+      "atencao": "O estudo foi divulgado em dezembro de 2026 e descreve presença identificada em 2025."
+    },
+    {
+      "id": "pec-fiscal-em-negociacao",
+      "bloco": "Economia",
+      "titulo": "Governo negocia nova PEC para conter despesas obrigatórias",
+      "subtitulo": "Moretti prevê fechar o texto nesta quinta e Trabuco participa das decisões antes da posse",
+      "resumo": "O governo espera fechar nesta quinta-feira o texto de uma nova proposta de ajuste fiscal. O ministro do Planejamento, Bruno Moretti, disse que a equipe discute medidas para conter despesas obrigatórias. O atual ministro da Fazenda, Dario Durigan, incluiu Luiz Carlos Trabuco nas decisões da transição. Mudanças nas regras de precatórios também estão em discussão. A composição do pacote permitirá aferir quanto do ajuste depende de economia efetiva e quanto depende de receita adicional.",
+      "contexto": [
+        "A equipe econômica pretende enviar o texto ao Congresso ainda em dezembro.",
+        "O limite de despesas obrigatórias está entre os pontos discutidos.",
+        "Precatórios são dívidas do poder público reconhecidas pela Justiça.",
+        "A redação final depende de avaliação do presidente da República."
+      ],
+      "angulo": [
+        "Cobrar memória de cálculo e cronograma de cada medida anunciada.",
+        "Exigir que o governo esclareça os efeitos sobre a dívida, o contribuinte e os credores."
+      ],
+      "perguntas": [
+        "Quais despesas obrigatórias efetivamente mudariam de trajetória?",
+        "Qual parcela do ajuste dependeria de receita nova?",
+        "Como o Congresso poderá aferir as projeções e as consequências para os precatórios?"
+      ],
+      "fontes": [
+        {
+          "name": "Agência Brasil",
+          "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/durigan-dividira-com-trabuco-decisoes-sobre-nova-pec-fiscal"
+        },
+        {
+          "name": "Estadão via Terra",
+          "url": "https://www.terra.com.br/economia/moretti-diz-que-expectativa-do-governo-e-fechar-pec-com-novas-medidas-de-ajuste-fiscal-nesta-quinta%2C5a1c192e4f72256797b0e635931a595012pey2ay.html"
+        }
+      ],
+      "desdobramento": "Moretti deu prazo para concluir a proposta, e Durigan passou a dividir as decisões da PEC com Trabuco.",
+      "atencao": "As medidas estão em negociação. A economia projetada depende da redação final e da tramitação."
+    },
+    {
+      "id": "mercosul-canada-negociacao",
+      "bloco": "Brasil na imprensa internacional",
+      "titulo": "Brasil cogita negociar com o Canadá fora do Mercosul, diz La Nación",
+      "subtitulo": "Hipótese relatada pelo jornal argentino antecede a cúpula de Montevidéu",
+      "resumo": "O jornal argentino La Nación informou que Brasília cogita negociar por conta própria com o Canadá. A hipótese dependeria de Argentina e Uruguai continuarem buscando acordos fora do bloco. A cúpula do Mercosul reúne as delegações em Montevidéu nos dias 3 e 4. O Planalto informou que já houve três rodadas de negociação entre o bloco e o Canadá. A conversa interessa a exportadores que precisam conhecer as regras e os prazos de acesso a mercados.",
+      "contexto": [
+        "O Mercosul e o Canadá já negociam em conjunto.",
+        "A reportagem argentina foi publicada em 2 de dezembro, às vésperas da cúpula.",
+        "O governo brasileiro confirmou a presença de Lula em Montevidéu."
+      ],
+      "angulo": [
+        "Cobrar do Itamaraty quais objetivos comerciais e salvaguardas levará à mesa.",
+        "Avaliar o efeito que uma mudança nas negociações em bloco teria para os exportadores brasileiros."
+      ],
+      "perguntas": [
+        "Que setores brasileiros têm mais a ganhar com a negociação canadense?",
+        "Quais concessões podem exigir contrapartidas dos parceiros do Mercosul?",
+        "Que compromissos a delegação brasileira deve tornar públicos após a cúpula?"
+      ],
+      "fontes": [
+        {
+          "name": "La Nación",
+          "url": "https://www.lanacion.com.ar/politica/brasil-desafia-las-reglas-del-mercosur-amenaza-con-negociar-solo-con-canada-y-reforzar-el-control-nid02122026/"
+        },
+        {
+          "name": "Planalto",
+          "url": "https://www.gov.br/planalto/pt-br/acompanhe-o-planalto/noticias/2026/11/presidente-lula-participa-da-69a-cupula-do-mercosul-em-montevideu-nos-dias-3-e-4-de-dezembro/"
+        }
+      ],
+      "atencao": "A via bilateral é uma hipótese publicada pelo La Nación. O canal anunciado pelo Planalto é o do Mercosul."
     },
     {
       "id": "pgr-arquivamento-inquerito-bolsonaro",
-      "bloco": "Política nacional",
-      "titulo": "PGR pede arquivamento de inquérito sobre suposta interferência de Bolsonaro na Polícia Federal",
-      "subtitulo": "Paulo Gonet reforça seletividade das investigações ao solicitar fim da apuração no STF",
-      "resumo": "O procurador-geral da República, Paulo Gonet, solicitou ao ministro Alexandre de Moraes, do STF, o arquivamento do inquérito que investigava suposta interferência do ex-presidente Jair Bolsonaro na Polícia Federal. Segundo Gonet, o tema já foi tratado em outras investigações e não há elementos novos. A decisão reforça a seletividade das investigações contra parlamentares da oposição. O caso teve idas e vindas, mas a PGR optou por encerrar a apuração. A medida é vista como uma vitória para Bolsonaro e seu grupo político.",
+      "bloco": "STF e instituições",
+      "titulo": "PGR pede arquivamento de inquérito sobre Bolsonaro e a PF",
+      "subtitulo": "Paulo Gonet apresentou manifestação ao STF sobre a apuração de suposta interferência na Polícia Federal",
+      "resumo": "A Procuradoria-Geral da República pediu ao Supremo o arquivamento do inquérito sobre suposta interferência de Jair Bolsonaro na Polícia Federal. A apuração começou em 2020 após acusações feitas por Sergio Moro ao deixar o Ministério da Justiça. Paulo Gonet citou, entre as razões para encerrar o caso, a análise de episódios em outras apurações. A manifestação foi encaminhada a Alexandre de Moraes, relator do inquérito. O caso permite questionar os critérios para a duração e a delimitação de investigações paralelas.",
       "contexto": [
-        "Inquérito investigava suposta interferência política na PF por Bolsonaro.",
-        "PGR entendeu que o tema já foi suficientemente apurado.",
-        "STF vinha mantendo a investigação apesar das controvérsias.",
-        "Arquivamento reforça críticas à seletividade do Judiciário."
+        "O pedido apresentado em 2 de dezembro refere-se ao Inquérito 4.831.",
+        "A origem do caso remonta à saída de Sergio Moro do Ministério da Justiça.",
+        "A manifestação da PGR segue para apreciação do relator."
       ],
       "angulo": [
-        "PGR atua para evitar perseguição política contra Bolsonaro.",
-        "Inquéritos seletivos prejudicam a credibilidade das instituições.",
-        "Arquivamento mostra falta de provas contra o ex-presidente.",
-        "Oposição reforça discurso contra abusos do Judiciário."
+        "Cobrar prazos razoáveis para a investigação de autoridades e clareza sobre seu objeto.",
+        "Examinar quais episódios já foram tratados em outros procedimentos e quais justificariam apuração própria."
       ],
       "perguntas": [
-        "Quais as consequências do arquivamento do inquérito para Bolsonaro e a oposição?",
-        "Como a seletividade das investigações afeta a confiança nas instituições?",
-        "De que forma a PGR tem atuado para proteger direitos políticos na atual conjuntura?"
+        "Quais fundamentos do pedido exigem mais atenção do relator?",
+        "Como evitar apurações paralelas sobre os mesmos fatos?",
+        "Quais critérios deveriam orientar a duração de inquéritos desse tipo?"
       ],
       "fontes": [
         {
-          "name": "Gazeta do Povo",
-          "url": "https://www.gazetadopovo.com.br/republica/pgr-defende-fim-de-inquerito-sobre-suposta-interferencia-de-bolsonaro-na-pf/"
+          "name": "JOTA",
+          "url": "https://www.jota.info/stf/do-supremo/pgr-opina-pelo-arquivamento-de-investigacao-sobre-interferencia-de-bolsonaro-na-pf"
         },
         {
-          "name": "Valor Econômico",
-          "url": "https://valor.globo.com/politica/noticia/2026/12/02/pgr-pede-arquivamento-de-inqurito-sobre-suposta-interferncia-de-bolsonaro-na-pf.ghtml"
+          "name": "UOL",
+          "url": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/02/pgr-pede-fim-de-inquerito-sobre-suposta-interferencia-de-bolsonaro-na-pf.ghtm"
         }
-      ]
+      ],
+      "atencao": "O fato publicado é o pedido da PGR. O acompanhamento agora é da decisão do relator."
     },
     {
-      "id": "pec-seguranca-publica-promulgada",
-      "bloco": "Política nacional",
-      "titulo": "Congresso promulga PEC da Segurança Pública com presença de Lula e Alckmin",
-      "subtitulo": "Proposta amplia participação federal e integra polícias, mas estados cobram mais recursos e rigor",
-      "resumo": "A Proposta de Emenda à Constituição que amplia a participação do governo federal na segurança pública foi promulgada pelo Congresso. A cerimônia contou com a presença do presidente Lula e do vice-presidente Geraldo Alckmin, que assumirá o Ministério da Segurança Pública. A PEC prevê maior integração entre as polícias e cria a nova pasta, condicionada à aprovação da proposta. Gestões estaduais, de diferentes espectros políticos, manifestaram apoio, mas também cobraram mais rigor no combate ao crime e maior repasse de verbas. A oposição destaca a necessidade de ações efetivas contra facções criminosas.",
+      "id": "queimadas-amazonia-novembro",
+      "bloco": "Brasil na imprensa internacional",
+      "titulo": "Le Monde destaca recorde de focos de fogo na Amazônia em novembro",
+      "subtitulo": "Mais de 21,5 mil focos foram detectados no mês, o maior total para novembro em 22 anos",
+      "resumo": "A Amazônia brasileira registrou mais de 21,5 mil focos de fogo em novembro, segundo a cobertura do Le Monde com a AFP. Foi a maior contagem para esse mês em 22 anos. O monitoramento por satélite oferece uma referência para comparar a ocorrência de focos ao longo do tempo. O episódio amplia a repercussão internacional da resposta ambiental brasileira. A cobrança ao Executivo é por dados de prevenção, mobilização e fiscalização nas áreas de maior risco.",
       "contexto": [
-        "PEC cria o Ministério da Segurança Pública e amplia atuação federal.",
-        "Alckmin assume pasta com expectativa de combate mais firme ao crime.",
-        "Estados exigem recursos e políticas mais rigorosas.",
-        "A medida é vista como resposta à crise crescente na segurança."
+        "O Le Monde publicou a reportagem em 2 de dezembro.",
+        "O recorte histórico se refere a novembro na Amazônia brasileira.",
+        "O Programa Queimadas do INPE disponibiliza séries de focos detectados por satélite."
       ],
       "angulo": [
-        "Ampliação da segurança federal é passo necessário diante da ineficiência estadual.",
-        "Cobranças por mais rigor refletem insatisfação com resultados atuais.",
-        "Nova pasta pode centralizar esforços contra facções e violência.",
-        "Oposição monitora para garantir que medidas não sejam apenas retórica."
+        "Confrontar os compromissos ambientais do governo com dados de execução e de resposta em campo.",
+        "Cobrar a localização dos focos, as medidas de prevenção e os resultados por área."
       ],
       "perguntas": [
-        "Qual o impacto da criação do Ministério da Segurança Pública na luta contra o crime?",
-        "Como a integração das polícias pode melhorar a segurança nacional?",
-        "Quais os desafios para o governo federal atender às demandas dos estados?"
+        "O que explica a concentração de focos nesse período e onde a causa já foi identificada?",
+        "Que parte do esforço federal foi dedicada à prevenção e ao combate em campo?",
+        "Quais dados permitem avaliar se a fiscalização chegou às áreas de maior risco?"
       ],
       "fontes": [
         {
-          "name": "Metrópoles",
-          "url": "https://www.metropoles.com/brasil/com-lula-e-alckmin-congresso-promulga-pec-que-muda-regras-da-seguranca"
+          "name": "Le Monde com AFP",
+          "url": "https://www.lemonde.fr/planete/article/2026/12/02/l-amazonie-bresilienne-a-subi-un-nombre-record-d-incendies-pour-un-mois-de-novembre-en-vingt-deux-ans_6817487_3244.html"
         },
         {
-          "name": "Folha de S.Paulo",
-          "url": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/cotidiano/2026/12/alckmin-ganha-aval-de-estados-na-seguranca-sob-cobranca-por-verbas-fronteiras-e-faccoes.shtml"
+          "name": "INPE",
+          "url": "https://data.inpe.br/queimadas/situacao_atual/situacao_atual/pages/situacao_atual/index.html"
         }
-      ]
-    },
-    {
-      "id": "reduz-maioridade-penal",
-      "bloco": "Política nacional",
-      "titulo": "Relator apresenta parecer favorável à redução da maioridade penal para 16 anos",
-      "subtitulo": "Proposta amplia responsabilização criminal para adolescentes em todos os tipos de crimes",
-      "resumo": "O deputado Mendonça Filho apresentou parecer que propõe a redução da maioridade penal para 16 anos, alterando o Artigo 228 da Constituição. O relatório sugere que adolescentes a partir dessa idade possam ser responsabilizados criminalmente por qualquer tipo de crime. O texto será votado na comissão especial antes de seguir para o Plenário da Câmara, possivelmente na próxima quarta-feira. A proposta é vista como resposta à crescente violência e impunidade envolvendo jovens. A oposição apoia a medida como forma de endurecer a legislação penal e aumentar a segurança pública.",
-      "contexto": [
-        "Maioridade penal atual é de 18 anos para a maioria dos crimes.",
-        "Proposta busca ampliar responsabilização para reduzir criminalidade juvenil.",
-        "Relatório ainda precisa passar por votação na comissão e no plenário.",
-        "Tema é polêmico e divide opiniões na sociedade e no Congresso."
       ],
-      "angulo": [
-        "Redução da maioridade penal é medida necessária para combater a impunidade.",
-        "A proposta reforça o compromisso da oposição com a segurança pública.",
-        "A responsabilização de jovens infratores pode desestimular crimes graves.",
-        "O Congresso deve agir com firmeza diante da crise na segurança."
-      ],
-      "perguntas": [
-        "Quais os argumentos a favor da redução da maioridade penal para 16 anos?",
-        "Como a mudança pode impactar a segurança pública no Brasil?",
-        "Quais os desafios para aprovar essa proposta no Congresso?"
-      ],
-      "fontes": [
-        {
-          "name": "Diário de Pernambuco",
-          "url": "https://www.diariodepernambuco.com.br/amp/pernambuco/2026/12/11730562-mendonca-filho-apresenta-parecer-de-comissao-especial-sobre-pec-da-reducao-da-maioridade-penal.html"
-        },
-        {
-          "name": "CBN",
-          "url": "https://cbn.globo.com/politica/noticia/2026/12/02/relator-propoe-reducao-da-maioridade-penal-a-16-anos-para-qualquer-crime.ghtml"
-        }
-      ]
-    },
-    {
-      "id": "prisao-vereador-milicia-rj",
-      "bloco": "Segurança pública",
-      "titulo": "Vereador e policiais são presos por envolvimento com milícia na Baixada Fluminense",
-      "subtitulo": "Operação do Ministério Público do Rio denuncia 25 pessoas por ligação com organização criminosa",
-      "resumo": "O Grupo de Atuação Especial de Combate ao Crime Organizado do Ministério Público do Rio de Janeiro denunciou 25 pessoas acusadas de integrar uma milícia em Nova Iguaçu. Entre os denunciados estão um vereador do município, quatro policiais militares, um policial civil e dois policiais penais. O vereador Vagner Mateus dos Santos, conhecido como Vaguinho Neguinho, foi preso nesta quarta-feira. A ação reforça a necessidade de combate rigoroso às milícias que atuam com apoio de agentes públicos. A oposição destaca o papel do Ministério Público na luta contra a impunidade e a criminalidade organizada.",
-      "contexto": [
-        "Milícias atuam em diversas regiões do Rio com violência e corrupção.",
-        "Envolvimento de agentes públicos agrava o problema e dificulta combate.",
-        "Denúncia e prisões são resultado de investigações do Ministério Público.",
-        "O episódio evidencia a crise de segurança e a necessidade de ações firmes."
-      ],
-      "angulo": [
-        "Combate às milícias é prioridade para restaurar a segurança pública.",
-        "Envolvimento de políticos e policiais mostra a corrupção institucionalizada.",
-        "A atuação do Ministério Público é fundamental para enfrentar o crime organizado.",
-        "Oposição reforça demanda por rigor e transparência nas investigações."
-      ],
-      "perguntas": [
-        "Como o envolvimento de agentes públicos com milícias afeta a segurança no Rio?",
-        "Quais medidas podem ser adotadas para combater a corrupção e o crime organizado?",
-        "De que forma a sociedade pode apoiar o trabalho do Ministério Público nessa área?"
-      ],
-      "fontes": [
-        {
-          "name": "Revista Oeste",
-          "url": "https://revistaoeste.com/politica/vereador-e-policiais-sao-presos-por-ligacao-com-milicia-no-rj/"
-        },
-        {
-          "name": "Veja",
-          "url": "https://veja.abril.com.br/brasil/vereador-mais-votado-e-policiais-sao-presos-por-ligacao-com-milicia-em-nova-iguacu-no-rio/"
-        }
-      ]
+      "atencao": "A contagem se refere a focos detectados no mês. Área queimada, desmatamento e causas exigem dados próprios."
     },
     {
       "id": "senado-adia-votacao-quarentena-agencias",
       "bloco": "Política nacional",
-      "titulo": "Senado adia votação de projeto que reduz quarentena para indicações políticas em agências reguladoras",
-      "subtitulo": "Resistência e divergências atrasam decisão sobre redução do período de quarentena para nomeações políticas",
-      "resumo": "O plenário do Senado adiou a votação do projeto que diminui o tempo de quarentena para indicações políticas em agências reguladoras, prevista para esta quinta-feira. A proposta enfrenta resistência devido a divergências sobre a aplicação da vedação ao nepotismo, especialmente para parentes de membros do Legislativo. O consenso parcial prevê quarentena de três meses, mas a oposição quer regras mais rígidas para evitar nomeações políticas indevidas. A medida impacta diretamente no controle político sobre órgãos reguladores, tema sensível para o equilíbrio institucional. O adiamento expõe a dificuldade do Congresso em avançar em reformas que limitem o poder político e promovam a responsabilidade fiscal.",
+      "titulo": "Senado adia votação sobre quarentena em agências reguladoras",
+      "subtitulo": "Prazo para indicados com atuação em partidos ou campanhas e regras de nepotismo estão em discussão",
+      "resumo": "O Senado adiou na quarta-feira a votação do projeto que flexibiliza a indicação de dirigentes de agências reguladoras. O prazo vigente para quem atuou na estrutura decisória de partidos ou em campanhas é de 36 meses. A negociação discutiu reduzi-lo para 90 dias. A inclusão de proteção explícita contra nepotismo foi um dos pontos do impasse. A independência das agências interessa diretamente a quem depende de fiscalização e de serviços regulados.",
       "contexto": [
-        "Projeto visa reduzir quarentena para indicações políticas em agências reguladoras",
-        "Resistência ocorre por divergências sobre vedação ao nepotismo",
-        "Oposição quer ampliar restrições para parentes de legisladores",
-        "Agências reguladoras são alvo de controle político intenso",
-        "Adiamento revela dificuldades do Congresso em aprovar reformas"
+        "O projeto em análise é o PL 2.896/2022.",
+        "A Agência Senado informou que a deliberação seria retomada em 3 de dezembro.",
+        "O debate inclui regras para parentes de autoridades e dirigentes partidários.",
+        "Se o Senado aprovar o substitutivo, o projeto retorna à Câmara."
       ],
       "angulo": [
-        "Redução da quarentena pode facilitar nomeações políticas indevidas",
-        "Oposição defende maior rigor para evitar nepotismo e favorecimento",
-        "Adiamento demonstra resistência do Congresso a limites no poder político",
-        "Tema é crucial para controle fiscal e transparência institucional"
+        "Defender critérios técnicos verificáveis e transparência nas nomeações.",
+        "Cobrar vedação clara ao nepotismo e regras para conflitos de interesses."
       ],
       "perguntas": [
-        "Quais os riscos de reduzir a quarentena para indicações políticas em agências reguladoras?",
-        "Como a oposição pode pressionar para evitar nomeações políticas indevidas?",
-        "Que impacto essa decisão tem sobre a responsabilidade fiscal e o controle político?",
-        "Por que o Congresso resiste a reformas que limitam o poder político?"
+        "Quais cargos e vínculos políticos seriam alcançados pela redação em debate?",
+        "Onde as regras de nepotismo precisam ser explicitadas?",
+        "Que informação as sabatinas deveriam exigir para avaliar a independência dos indicados?"
+      ],
+      "fontes": [
+        {
+          "name": "Agência Senado",
+          "url": "https://www12.senado.leg.br/noticias/materias/2026/12/02/mudanca-na-quarentena-para-agencia-reguladora-sera-votada-nesta-quinta"
+        },
+        {
+          "name": "Agência eixos",
+          "url": "https://eixos.com.br/politica/congresso/senado-adia-pl-das-agencias-por-impasse-sobre-nepotismo/"
+        }
+      ],
+      "atencao": "Os 90 dias foram discutidos como proposta de acordo. O texto depende de deliberação."
+    },
+    {
+      "id": "reduz-maioridade-penal",
+      "bloco": "Política nacional",
+      "titulo": "Parecer propõe reduzir a maioridade penal para 16 anos",
+      "subtitulo": "Pedido de vista adiou a votação do relatório de Mendonça Filho na comissão da Câmara",
+      "resumo": "O deputado Mendonça Filho apresentou parecer favorável à redução da maioridade penal de 18 para 16 anos. A proposta altera o alcance da responsabilização criminal para adolescentes de 16 e 17 anos. A comissão especial da Câmara adiou a votação do relatório após pedido de vista. O texto ainda passará pelo processo de deliberação de uma emenda constitucional. O debate exige clareza sobre responsabilização, proteção das vítimas e capacidade de execução.",
+      "contexto": [
+        "A proposta em análise é a PEC 32/2015.",
+        "O parecer abrange a responsabilização de adolescentes de 16 e 17 anos.",
+        "A votação da comissão foi adiada em 2 de dezembro."
+      ],
+      "angulo": [
+        "Debater critérios de responsabilização e proteção das vítimas com base no texto do parecer.",
+        "Cobrar estimativas de vagas, custos e resultados para os sistemas penal e socioeducativo."
+      ],
+      "perguntas": [
+        "Qual mudança prática o parecer prevê para adolescentes de 16 e 17 anos?",
+        "Que dados poderiam medir os efeitos da proposta sobre reincidência?",
+        "Quais estruturas seriam necessárias para executar a mudança se a PEC for aprovada?"
+      ],
+      "fontes": [
+        {
+          "name": "Câmara dos Deputados",
+          "url": "https://www2.camara.leg.br/atividade-legislativa/comissoes/comissoes-temporarias/especiais/57a-legislatura/comissao-especial-sobre-a-maioridade-civil-e-penal-pec-32-15"
+        },
+        {
+          "name": "O Tempo",
+          "url": "https://www.otempo.com.br/politica/2026/12/2/vista-coletiva-adia-votacao-do-relatorio-de-mendonca-filho-que-reduz-maioridade-penal"
+        }
+      ],
+      "atencao": "A comissão ainda analisa o parecer. A idade penal vigente continua em 18 anos."
+    },
+    {
+      "id": "indicacao-stf-2027",
+      "bloco": "STF e instituições",
+      "titulo": "Lula deixa indicação para o STF para 2027",
+      "subtitulo": "Alcolumbre diz ter sugerido o adiamento da escolha para a cadeira aberta por Luís Roberto Barroso",
+      "resumo": "A indicação de Lula para a vaga aberta no Supremo ficará para 2027. O presidente do Senado, Davi Alcolumbre, disse que sugeriu adiar a escolha. O calendário do Congresso antes do recesso foi um dos motivos apresentados. Cabe ao Senado deliberar sobre o nome depois da indicação presidencial. O intervalo amplia o espaço para cobrar critérios públicos de escolha e de sabatina.",
+      "contexto": [
+        "A vaga foi aberta com a saída de Luís Roberto Barroso.",
+        "Alcolumbre tratou do calendário após reunião com Lula em 2 de dezembro.",
+        "A escolha do presidente ainda será submetida ao Senado."
+      ],
+      "angulo": [
+        "Cobrar que o Planalto exponha os critérios jurídicos e institucionais da indicação.",
+        "Defender uma sabatina capaz de examinar independência, trajetória profissional e impedimentos."
+      ],
+      "perguntas": [
+        "O que o adiamento revela sobre a relação entre o Planalto e o Senado?",
+        "Que critérios deveriam orientar a escolha do indicado?",
+        "Como a sabatina pode testar publicamente a independência do próximo ministro?"
       ],
       "fontes": [
         {
           "name": "Gazeta do Povo",
-          "url": "https://www.gazetadopovo.com.br/republica/senado-adia-votacao-de-projeto-que-facilita-nomeacoes-politicas-em-agencias-reguladoras/"
+          "url": "https://www.gazetadopovo.com.br/republica/lula-adia-indicacao-stf-2027-apos-reuniao-alcolumbre/"
         },
         {
-          "name": "Valor Econômico",
-          "url": "https://valor.globo.com/politica/noticia/2026/12/02/vedacao-ao-nepotismo-emperra-votacao-de-quarentena-em-agencias-reguladoras.ghtml"
-        },
-        {
-          "name": "Veja",
-          "url": "https://veja.abril.com.br/politica/senado-vota-nesta-quinta-projeto-que-facilita-indicacao-de-politicos-em-agencias-reguladoras/"
+          "name": "Band",
+          "url": "https://www.band.com.br/politica/sem-acordo-com-o-congresso-lula-adia-indicacao-ao-stf-para-2027"
         }
-      ]
+      ],
+      "atencao": "A notícia é sobre o calendário da indicação. Nomes mencionados na imprensa são especulações até anúncio formal."
+    },
+    {
+      "id": "prisao-vereador-milicia-rj",
+      "bloco": "Rio de Janeiro",
+      "titulo": "Operação contra milícia prende vereador de Nova Iguaçu",
+      "subtitulo": "O Ministério Público denunciou 25 pessoas, entre elas um vereador e sete policiais",
+      "resumo": "O Ministério Público do Rio deflagrou uma operação contra uma milícia que atua na Baixada Fluminense. Vagner Mateus dos Santos, vereador de Nova Iguaçu, foi preso em Fortaleza. A denúncia inclui 25 pessoas, entre elas quatro policiais militares, um civil e dois penais. O Ministério Público atribui ao vereador atuação como braço político do grupo. O caso expõe a necessidade de investigar como redes criminosas podem buscar proteção dentro do poder público.",
+      "contexto": [
+        "A Operação Reinado Unificado foi deflagrada em 2 de dezembro.",
+        "O Gaeco do Ministério Público do Rio apresentou a denúncia.",
+        "O vereador foi localizado em um hotel de Fortaleza."
+      ],
+      "angulo": [
+        "Exigir investigação da relação entre os agentes públicos denunciados e a estrutura da milícia.",
+        "Cobrar mecanismos de controle interno e proteção a quem denuncia a atuação desses grupos."
+      ],
+      "perguntas": [
+        "Que elementos da denúncia devem ser submetidos ao contraditório?",
+        "Onde falharam os controles sobre os agentes públicos denunciados?",
+        "Como proteger moradores e servidores que denunciam a atuação de milícias?"
+      ],
+      "fontes": [
+        {
+          "name": "Metrópoles",
+          "url": "https://www.metropoles.com/colunas/mirelle-pinheiro/elo-com-milicia-vereador-preso-e-o-mais-votado-da-historia-de-nova-iguacu"
+        },
+        {
+          "name": "Agência Brasil",
+          "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/rj-vereador-e-policiais-sao-presos-por-envolvimento-com-milicia"
+        }
+      ],
+      "atencao": "A participação na milícia é uma acusação do Ministério Público, sujeita à apuração judicial."
     }
   ],
   "excluidos": [
