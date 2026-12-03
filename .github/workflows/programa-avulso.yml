@@ -88,6 +88,22 @@ jobs:
             done
             test "$ok" = 1
           fi
+      - name: Confirmar os itens publicados
+        if: steps.ia.outputs.confirmacoes != '' && steps.ia.outputs.confirmacoes != '[]'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          CONFIRMACOES: ${{ steps.ia.outputs.confirmacoes }}
+        run: |
+          PYTHONPATH=tools python3 - <<'PYTHON'
+          import json
+          import os
+          import ia_comum
+
+          for item in json.loads(os.environ["CONFIRMACOES"]):
+              dia = item["dia"]
+              link = f"https://rogeriotpires-spec.github.io/instagram-dashboard/pautas-nova.html#programa/{dia}"
+              ia_comum.fechar_issue(item["issue"], f"Item na pauta de {dia}: {link}")
+          PYTHON
       - name: Gerar o PDF
         if: success() && steps.ia.outputs.changed == '1'
         env:

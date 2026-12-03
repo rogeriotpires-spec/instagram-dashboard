@@ -319,7 +319,7 @@ function pendGet(){try{const o=JSON.parse(localStorage.getItem(PEND)||"{}"),t=Da
 function pendSet(k,d){try{const o=pendGet();o[k]={d,t:Date.now()};localStorage.setItem(PEND,JSON.stringify(o))}catch(e){}}
 function progMatch(it){
   const k=progKey(it);
-  const ex=PITENS.find(p=>p.pedido.includes(k));if(ex)return{k:"in",d:ex.d};
+  const ex=PITENS.find(p=>p.d===progDay()&&((it.segment!=="x"&&p.origem===it.id)||p.pedido.includes(k)));if(ex)return{k:"in",d:ex.d};
   const f=PFILA.find(p=>p.pedido.includes(k));if(f)return{k:"fila",d:f.d};
   const pd=pendGet()[k];if(pd)return{k:"fila",d:pd.d};
   const a=ptoks(it.title),u=ptoks(it.summary);let best=null;
@@ -340,7 +340,7 @@ function progBtn(it,m,link){const d=progDay();
 /* Carrega as pautas recentes e os pedidos ainda na fila (issues abertas) */
 async function loadProg(){
   const ix=await fetch("programa/index.json?"+Date.now()).then(r=>r.json()).catch(()=>({days:[]}));
-  const P=[];await Promise.all((ix.days||[]).sort().slice(-PDIAS).map(d=>fetch(`programa/${d}.json?`+Date.now()).then(r=>r.json()).then(p=>(p.itens||[]).forEach(x=>P.push({d,titulo:x.titulo||"",pedido:String(x.pedido||""),tk:ptoks([x.titulo,x.subtitulo,x.resumo,x.pedido].join(" "))}))).catch(()=>{})));
+  const P=[];await Promise.all((ix.days||[]).sort().slice(-PDIAS).map(d=>fetch(`programa/${d}.json?`+Date.now()).then(r=>r.json()).then(p=>(p.itens||[]).forEach(x=>P.push({d,titulo:x.titulo||"",pedido:String(x.pedido||""),origem:x.noticia_origem?.id,tk:ptoks([x.titulo,x.subtitulo,x.resumo,x.pedido].join(" "))}))).catch(()=>{})));
   PITENS=P;
   const iss=await fetch(`https://api.github.com/repos/${REPO}/issues?state=open&per_page=50`,{cache:"no-store"}).then(r=>r.ok?r.json():[]).catch(()=>[]);
   PFILA=(Array.isArray(iss)?iss:[]).filter(i=>String(i.title).startsWith("[Pauta avulsa]")).map(i=>{const b=String(i.body||""),d=(b.match(/Data da pauta: (\d{4}-\d{2}-\d{2})/)||[])[1]||progDay(),pe=(b.match(/Pedido: ([\s\S]*?)\nObserva/)||[])[1]||"";return{d,pedido:pe}});
@@ -369,6 +369,7 @@ async function loadArts(){
   if(ED){renderX();render()}
 }
 document.addEventListener("visibilitychange",()=>{if(document.visibilityState==="visible")loadArts()});
+const progOrigem=it=>it.segment==="x"?"":'\nEdição de origem: '+ED.id+'\nNotícia de origem: '+String(it.id).replace(/[\r\n]/g,"");
 const progPedido=it=>((it.segment==="x"?"Assunto em alta no X: "+it.title+". "+(it.summary||""):it.title)+" "+(((it.outlets||[])[0]||{}).url||"")).trim().slice(0,1400);
 const NV_JAN=9; /* compara com as 9 edições anteriores (3 dias) */
 const label=id=>{const [y,m,d,h]=id.split("-");return`${d}/${m} ${h}`};
@@ -382,12 +383,13 @@ function card(it,rank){
   const body=`Pedido gerado pelo painel de Notícias.\n\nEdição: ${ED.id}\nItem: ${it.id}\nTítulo: ${it.title}\nBloco: ${segL}\n\nResumo:\n${it.summary}\n\nFontes:\n${(it.outlets||[]).map(o=>`- ${o.name}: ${o.url}`).join("\n")}\n\nFormato desejado (opcional, apague o que não quiser): imagem, reel, carrossel, stories\nObservação (opcional):\n`;
   BODIES[it.id]=body;
   const issue=`https://github.com/${REPO}/issues/new?title=${encodeURIComponent("[Virar pauta] "+it.title)}&body=${encodeURIComponent(body)}`;
-  const pb=`Pedido de item avulso para a pauta do programa.\n\nData da pauta: ${progDay()}\nPedido: ${progPedido(it)}\nObservação: Veio da página de Notícias.\n`;
+  const pb=`Pedido de item avulso para a pauta do programa.\n\nData da pauta: ${progDay()}\nPedido: ${progPedido(it)}\nObservação: Veio da página de Notícias.${progOrigem(it)}\n`;
   const progIssue=`https://github.com/${REPO}/issues/new?title=${encodeURIComponent("[Pauta avulsa] "+progPedido(it).slice(0,90))}&body=${encodeURIComponent(pb)}`;
   const pm=progMatch(it);
   return`<article class="news" id="n-${esc(it.id)}">
     <div class="news-h"><span class="rank">${rank}</span><div style="flex:1;min-width:0"><div class="pills">${seal(esc(segL),"neutral")}${(ED.x_trends||[]).some(x=>x.item_id===it.id)?`<a class="pill info" href="#xtr" style="text-decoration:none" title="Assunto em alta no X agora">Em alta no X</a>`:""}${it.asymmetry?.flag?seal("Assimetria de cobertura","bad"):""}${progPill(pm)}${done?`<a class="pill good" href="pautas-nova.html#sob-demanda" style="text-decoration:none">No Instagram ✓</a>`:""}</div><h3>${novPill(it)}${esc(it.title)}</h3></div><div class="score" style="color:${scoreColor(it.score)}">${(it.score??0).toFixed(1).replace(".",",")}<small>nota</small></div></div>
     <p class="sum">${esc(it.summary)}</p>
+    ${it.latest_source_at?`<p class="small-n">Fonte mais recente: ${esc(new Date(it.latest_source_at).toLocaleString("pt-BR",{timeZone:"America/Sao_Paulo",dateStyle:"short",timeStyle:"short"}))} (Brasília)</p>`:""}
     ${progNote(pm)}
     ${it.asymmetry?.flag?`<div class="note"><b>Assimetria:</b> ${esc(it.asymmetry.note||"")}</div>`:""}
     <div class="outs"><span class="small-n">${(it.outlets||[]).length} portais:</span>${outs}</div>
@@ -425,11 +427,12 @@ function afterFilter(){const fb=$("#fbar");if(fb.classList.contains("stuck")){co
 }
 function render(){
   const items=ED.items||[];
+  const destaques=[...new Set(ED.top||[])].map(id=>items.find(it=>it.id===id)).filter(Boolean);
   const segs=[{key:"top",label:"Destaques"},...CFG.segments];
   const SHORT={"Política nacional":"Política","Internacional":"Internac.","Segurança pública":"Segurança","Rio de Janeiro":"Rio","Ciência e tecnologia":"Ciência"};
-  $("#segbar").innerHTML=segs.map(s=>{const n=s.key==="top"?(ED.top||[]).length:items.filter(i=>i.segment===s.key).length;return`<button class="${SEG===s.key?"on":""}" data-s="${s.key}" title="${esc(s.label)}"><span class="ln">${esc(s.label)}</span><span class="sh">${esc(SHORT[s.label]||s.label)}</span> <small>${n}</small></button>`}).join("");
+  $("#segbar").innerHTML=segs.map(s=>{const n=s.key==="top"?destaques.length:items.filter(i=>i.segment===s.key).length;return`<button class="${SEG===s.key?"on":""}" data-s="${s.key}" title="${esc(s.label)}"><span class="ln">${esc(s.label)}</span><span class="sh">${esc(SHORT[s.label]||s.label)}</span> <small>${n}</small></button>`}).join("");
   document.querySelectorAll("#segbar button").forEach(b=>b.onclick=()=>{SEG=b.dataset.s;render();afterFilter()});
-  const L0=SEG==="top"?(ED.top||[]).map(id=>items.find(i=>i.id===id)).filter(Boolean):items.filter(i=>i.segment===SEG).sort((a,b)=>b.score-a.score);
+  const L0=SEG==="top"?destaques:items.filter(i=>i.segment===SEG).sort((a,b)=>b.score-a.score);
   const isRep=it=>!!NV[it.id]?.rep,nN=L0.filter(it=>!isRep(it)).length,nR=L0.length-nN;
   const ready=Object.keys(NV).length>0;
   $("#novbar").innerHTML=!ready?`<span class="lbl">Conferindo o que é novo desde as edições anteriores…</span>`:`<span class="lbl">Mostrar:</span>`+[["all","Todas",L0.length],["new","Novas",nN],["rep","Repetidas",nR]].map(([k,t,n])=>`<button class="${NF===k?"on":""}" data-nf="${k}">${t} <small>${n}</small></button>`).join("");
@@ -440,18 +443,21 @@ function render(){
 function method(){
   const W=CFG.criteria.reduce((s,c)=>s+c.weight,0);
   $("#method").innerHTML=`<div class="sec-h"><h2>Método</h2><p>Parâmetros em noticias/config.json</p></div><div class="card">
-  <p class="def" style="margin-top:0">Nota final = média ponderada dos 4 critérios (0 a 10). Resumo de ${CFG.summary_lines} linhas, até ${CFG.items_per_segment} notícias por bloco, mínimo de ${CFG.min_outlets} portais por notícia.</p>
+  <p class="def" style="margin-top:0">Nota final = média ponderada dos 4 critérios (0 a 10). Resumo factual de até três frases, até ${CFG.items_per_segment} notícias por bloco, mínimo de ${CFG.min_outlets} portais por notícia.</p>
   ${CFG.criteria.map(c=>`<div class="ag"><b>Peso ${c.weight}</b><span><b>${esc(c.label)}</b> (${Math.round(c.weight/W*100)}% da nota). ${esc(c.how)}</span></div>`).join("")}
   <div class="ag"><b>Selo</b><span><b>Assimetria de cobertura.</b> ${esc(CFG.asymmetry.rule)}</span></div>
   <p class="def">Portais monitorados (${CFG.outlets.length}): ${CFG.outlets.map(o=>`${esc(o.name)} <span class="small-n">(${esc(CAMP[o.camp]?.[0]||o.camp)})</span>`).join(", ")}. ${CFG.outlets.filter(o=>o.fetch===false).map(o=>esc(o.name)+" bloqueia leitura automática: entra só quando aparece na busca ou é citado por outro portal, e a ausência dele não pesa na nota nem na assimetria").join(". ")}${CFG.outlets.some(o=>o.fetch===false)?". ":""}A classificação por campo editorial segue a percepção corrente e pode ser ajustada no arquivo de configuração.</p></div>`;
 }
 async function load(id){
   CUR=id;$("#ed").value=id;const i=EDS.indexOf(id);$("#prev").disabled=i<=0;$("#next").disabled=i>=EDS.length-1;
-  try{ED=await fetch(`noticias/${id}.json`).then(r=>r.json());ED.id=id;
+  try{const doc=await fetch(`noticias/${id}.json`,{cache:"no-store"}).then(r=>{if(!r.ok)throw Error(r.status);return r.json()});if(CUR!==id)return;ED=doc;ED.id=id;
     const g=new Date(ED.generated);$("#ed-title").textContent=`Edição das ${id.slice(-3)} · ${label(id).slice(0,5)}`;
     const modo=ED.gerador==="ia"?" · com IA":ED.gerador==="regras"?" · por regras":"";
     $("#ed-sub").textContent=`Gerada em ${g.toLocaleDateString("pt-BR",{timeZone:"America/Sao_Paulo"})} às ${g.toLocaleTimeString("pt-BR",{timeZone:"America/Sao_Paulo",hour:"2-digit",minute:"2-digit"})} (Brasília) · ${(ED.items||[]).length} notícias${modo}`;
-    $("#updated").textContent=$("#ed-sub").textContent;
+    const coleta=new Date(ED.collected_at||ED.generated);
+    const idade=(Date.now()-coleta.getTime())/36e5;
+    if(ED.collected_at)$("#ed-sub").textContent+=` · Coleta às ${coleta.toLocaleTimeString("pt-BR",{timeZone:"America/Sao_Paulo",hour:"2-digit",minute:"2-digit"})}`;
+    $("#updated").textContent=$("#ed-sub").textContent+(id!==EDS.at(-1)?" · Arquivo":idade>12?" · Edição defasada":"");
     $("#headline").innerHTML=`<p style="font-size:16px;font-weight:600;margin:0;line-height:1.45">${esc(ED.headline||"")}</p>`;
     NV={};renderX();render();await novidade();if(CUR===id)render();history.replaceState(null,"","#"+id)}
   catch(e){$("#list").innerHTML=`<div class="empty">Não foi possível carregar a edição ${esc(id)}.</div>`}
@@ -484,7 +490,7 @@ document.addEventListener("click",async e=>{
   const it=getItem(b.dataset.prog);if(!it)return;
   const st=b.parentElement.querySelector(".pst"),say=t=>{if(st)st.textContent=" "+t};const d=progDay();
   b.disabled=true;say("Enviando…");
-  try{await Painel.call("/avulso",{pedido:progPedido(it),data:d,obs:"Veio da página de Notícias."});
+  try{await Painel.call("/avulso",{pedido:progPedido(it),data:d,obs:"Veio da página de Notícias."+progOrigem(it)});
     b.textContent="Enviado para o programa ✓";pendSet(progKey(it),d);
     say(`Entra no início da pauta do programa de ${dBR(d)} em 3 a 10 minutos (se a pauta estiver sendo gerada, espera ela terminar).`);
   }catch(err){say(err.message);b.disabled=false}

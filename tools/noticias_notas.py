@@ -179,6 +179,53 @@ def limpa_texto_fonte(s):
     return t
 
 
+MAX_FRASES_RESUMO = 3
+
+
+def frases_resumo(texto):
+    """Divide texto sem quebrar valores decimais, percentuais ou siglas com ponto."""
+    return [p.strip() for p in re.split(r"(?<=[.!?])\s+(?=[A-ZÀ-Ý0-9“])", texto or "")
+            if p.strip()]
+
+
+def limpar_frase_resumo(frase):
+    frase = limpa_texto_fonte(frase).strip(" .")
+    if not 24 <= len(frase) <= 265 or frase_lixo(frase):
+        return ""
+    texto = norm(frase)
+    if re.search(r"\b(?:o post|apareceu primeiro em|quem e|leia tambem|veja tambem)\b", texto):
+        return ""
+    palavras = re.findall(r"\w+", texto)
+    if any(a == b for a, b in zip(palavras, palavras[1:]) if len(a) > 2):
+        return ""
+    sequencias = list(zip(*(palavras[i:] for i in range(5))))
+    if len(sequencias) != len(set(sequencias)):
+        return ""
+    return frase
+
+
+def frases_distintas(frases, titulo="", limite=MAX_FRASES_RESUMO):
+    """Preserva só detalhes com conteúdo distinto, na ordem de origem."""
+    anteriores = [tokens(titulo)] if titulo else []
+    aceitas = []
+    for texto in frases:
+        frase = limpar_frase_resumo(texto)
+        if not frase:
+            continue
+        termos = tokens(frase)
+        if not termos:
+            continue
+        if any(len(termos & prev) / len(termos) >= 0.8 for prev in anteriores):
+            continue
+        if anteriores and len(termos - anteriores[0]) <= 1:
+            continue
+        anteriores.append(termos)
+        aceitas.append(frase if frase.endswith(("!", "?")) else frase + ".")
+        if len(aceitas) >= limite:
+            break
+    return aceitas
+
+
 def texto_apoio(titulo, descricao=""):
     """Título e descrição/lead da fonte, já limpos, para IA e QA usarem o mesmo material."""
     return " ".join(x for x in (limpa_texto_fonte(titulo), limpa_texto_fonte(descricao)) if x)
@@ -678,8 +725,6 @@ def persistencia(desdobramento, viu_edicao_anterior, atravessa_dia):
         return 10
     if viu_edicao_anterior and desdobramento:
         return 7
-    if viu_edicao_anterior:
-        return 7
     return 4
 
 
@@ -705,6 +750,18 @@ def assimetria(outlets, disponiveis):
         nomes = ", ".join(o["name"] for o in e[:6])
         return True, f"Teve destaque na esquerda e no centro-esquerda ({nomes}) e não apareceu nos portais de direita da coleta."
     return False, ""
+
+
+def id_edicao_da_coleta(coleta, agora):
+    from datetime import datetime
+
+    try:
+        publicado = datetime.fromisoformat(str(coleta.get("coletado") or "").replace("Z", "+00:00"))
+        if publicado.tzinfo is not None:
+            agora = publicado.astimezone(agora.tzinfo)
+    except ValueError:
+        pass
+    return id_edicao(agora)
 
 
 def id_edicao(agora):

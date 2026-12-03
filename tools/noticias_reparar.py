@@ -268,8 +268,8 @@ def _limpar_resumo(item):
     return False
 
 
-def resumo_curto(item, minimo_frases=5, minimo_chars=None):
-    """Verdadeiro quando o resumo não tem as 5 frases pedidas na edição."""
+def resumo_curto(item, minimo_frases=1, minimo_chars=None):
+    """Verdadeiro quando o resumo não alcança o mínimo de frases solicitado."""
     s = (item.get("summary") or "").strip()
     if not s:
         return True
@@ -321,7 +321,7 @@ def _mesmo_item(a, b):
         return True
     texto_a = (a.get("title") or "") + " " + (a.get("summary") or "")
     texto_b = (b.get("title") or "") + " " + (b.get("summary") or "")
-    if notas.mesmo_assunto(texto_a, texto_b):
+    if len((ta & tb) - notas.UBIQUOS) >= 2 and notas.mesmo_assunto(texto_a, texto_b):
         return True
     # mesma pessoa + mesma internação (Bolsonaro no hospital com títulos diferentes)
     if (ta & _SAUDE) and (tb & _SAUDE) and (ta & tb & _PESSOAS):
@@ -342,10 +342,13 @@ def fundir_itens(itens):
             if o.get("name") not in nomes and o.get("url"):
                 alvo["outlets"].append(o)
                 nomes.add(o.get("name"))
-        # fica o título mais informativo e o resumo mais longo
+        # Mantém o título mais informativo e prefere o resumo com mais detalhes limpos.
         if len(it.get("title") or "") > len(alvo.get("title") or "") and not titulo_opiniao(it.get("title") or ""):
             alvo["title"] = it["title"]
-        if len(it.get("summary") or "") > len(alvo.get("summary") or ""):
+        titulo = alvo["title"]
+        anteriores = notas.frases_distintas(notas.frases_resumo(alvo.get("summary")), titulo)
+        novas = notas.frases_distintas(notas.frases_resumo(it.get("summary")), titulo)
+        if len(novas) > len(anteriores):
             alvo["summary"] = it["summary"]
         if it.get("score", 0) > alvo.get("score", 0):
             alvo["scores"] = it.get("scores") or alvo.get("scores")
@@ -652,11 +655,11 @@ def _self_test():
     graves = [e for e in conferir_graves(out, cfg) if not e.startswith("só ")]
     assert graves == [], graves
 
-    # 1. resumo com 2 frases é curto
+    # 1. resumo curto e correção de editoria
     it_tiete = {"title": "Bombeiros suspendem buscas por caminhoneiro desaparecido no Rio Tietê",
                 "summary": "As buscas no Rio Tietê foram suspensas.", "segment": "rio"}
     assert _ajustar_bloco(it_tiete) and it_tiete["segment"] != "rio"
-    assert resumo_curto({"summary": "O IBGE prorrogou as inscrições. A Bahia oferece mais vagas."})
+    assert not resumo_curto({"summary": "O IBGE prorrogou as inscrições. A Bahia oferece mais vagas."})
     assert not resumo_curto({"summary": (
         "O IBGE prorrogou as inscrições para recenseadores. "
         "A Bahia é o estado com mais vagas. "

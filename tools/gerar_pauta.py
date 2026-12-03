@@ -21,6 +21,7 @@ from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import ia_comum as C
 import modelos_ia
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -412,11 +413,13 @@ def _cards_analise(analysis):
     return out[:6]
 
 
-def carregar_insumos(dia):
+def carregar_insumos(dia, agora=None):
     analysis = _ler_json(ROOT / "analysis.json") if (ROOT / "analysis.json").exists() else {}
     sob = _ler_json(ROOT / "pautas" / "sob-demanda.json") if (ROOT / "pautas" / "sob-demanda.json").exists() else {}
     quentes = _ler_json(ROOT / "pautas" / "quentes.json") if (ROOT / "pautas" / "quentes.json").exists() else {}
     ed_nome, edicao = _edicao_recente()
+    if not C.edicao_atual(edicao, agora):
+        ed_nome, edicao = None, None
     noticias, x_trends, pulados = _resumo_noticias(edicao)
     recentes = [_resumo_pauta(p) for p in _pautas_recentes(dia)]
     excluidos = _excluidos_anteriores(dia, sob, quentes)
@@ -811,7 +814,7 @@ def gerar(dia=None, agora=None):
     agora = agora_sp(agora)
     dia = dia or data_da_pauta(agora)
     gerado = agora.replace(microsecond=0).isoformat()
-    insumos = carregar_insumos(dia)
+    insumos = carregar_insumos(dia, agora)
     permitidas = _urls_permitidas(
         insumos["noticias"], insumos["x_trends"], insumos.get("trends_x"),
         insumos["pautas_recentes"], insumos["sob"], insumos["quentes"],

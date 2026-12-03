@@ -7,6 +7,8 @@ on:
         description: "Deixe em nao no botão Run workflow (roda a qualquer hora). O agendador manda sim e só gera a edição das 06h."
         required: false
         default: "nao"
+  schedule:
+    - cron: "5 15,22 * * *"
   push:
     branches: [main]
     paths:
@@ -95,6 +97,22 @@ jobs:
           if-no-files-found: warn
           retention-days: 7
 
+      - name: Fixar a janela pela hora da coleta
+        id: janela
+        run: |
+          PYTHONPATH=tools python3 - <<'PYTHON'
+          import json
+          import os
+          from datetime import datetime
+          from noticias_notas import id_edicao_da_coleta
+
+          with open("coleta-noticias.json", encoding="utf-8") as arquivo:
+              coleta = json.load(arquivo)
+          edicao = id_edicao_da_coleta(coleta, datetime.now().astimezone())
+          with open(os.environ["GITHUB_OUTPUT"], "a", encoding="utf-8") as output:
+              print(f"arquivo=noticias/{edicao}.json", file=output)
+          PYTHON
+
       - name: Gerar edição com IA
         id: ia
         continue-on-error: true
@@ -103,21 +121,25 @@ jobs:
           OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY || secrets.OPENAI_API_AKEY }}
         run: python3 tools/editar_com_ia.py coleta-noticias.json
 
-      - name: Gerar edição por regras
-        id: regras
-        if: steps.ia.outcome == 'failure'
-        run: python3 tools/gerar_edicao.py coleta-noticias.json
+      - name: Conferir edição com IA
+        id: qa_ia
+        if: steps.ia.outcome == 'success'
+        continue-on-error: true
+        env:
+          ED: ${{ steps.janela.outputs.arquivo }}
+        run: python3 tools/qa_edicao.py "$ED" coleta-noticias.json
 
-      - name: Conferir a edição
-        id: qa
-        if: steps.ia.outcome == 'success' || steps.regras.outcome == 'success'
+      - name: Gerar e conferir edição por regras
+        id: regras
+        if: steps.ia.outcome == 'failure' || steps.qa_ia.outcome == 'failure'
+        env:
+          ED: ${{ steps.janela.outputs.arquivo }}
         run: |
-          ED=$(python3 -c "
-          from datetime import datetime, timedelta, timezone
-          now = datetime.now(timezone(timedelta(hours=-3)))
-          h = '06h' if now.hour < 9 else '12h' if now.hour < 16 else '19h'
-          print(f'noticias/{now:%Y-%m-%d}-{h}.json')
-          ")
+          git restore -- noticias/
+          if ! git ls-files --error-unmatch "$ED" >/dev/null 2>&1; then
+            rm -f -- "$ED"
+          fi
+          python3 tools/gerar_edicao.py coleta-noticias.json
           python3 tools/qa_edicao.py "$ED" coleta-noticias.json
 
       - name: Salvar edição gerada
@@ -131,21 +153,11 @@ jobs:
           if-no-files-found: warn
           retention-days: 7
 
-      - name: Manter a edição vigente se o QA reprovar
-        if: always() && steps.qa.outcome == 'failure'
-        run: |
-          git checkout -- noticias/ || true
-          echo "QA reprovou: nada foi publicado; a edição anterior permanece no ar."
-
       - name: Publicar edição
-        if: (steps.ia.outcome == 'success' || steps.regras.outcome == 'success') && steps.qa.outcome == 'success'
+        if: steps.qa_ia.outcome == 'success' || steps.regras.outcome == 'success'
+        env:
+          ED: ${{ steps.janela.outputs.arquivo }}
         run: |
-          ED=$(python3 -c "
-          from datetime import datetime, timedelta, timezone
-          now = datetime.now(timezone(timedelta(hours=-3)))
-          h = '06h' if now.hour < 9 else '12h' if now.hour < 16 else '19h'
-          print(f'noticias/{now:%Y-%m-%d}-{h}.json')
-          ")
           if ! python3 - << PY
           import json, subprocess, sys
           from collections import Counter
@@ -176,7 +188,7 @@ jobs:
           g=json.load(open(sys.argv[1],encoding='utf-8')).get('gerador')
           print('Notícias: edição com IA' if g=='ia' else 'Notícias: edição automática por regras')
           " "$ED")
-          git add noticias/index.json noticias/20*.json
+          git add noticias/index.json "$ED"
           if ! git diff --cached --quiet; then
             git commit -m "$MSG"
             ok=0

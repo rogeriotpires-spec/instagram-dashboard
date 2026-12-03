@@ -24,7 +24,7 @@ def _campo(corpo, nome):
 
 
 def _bloco(corpo, nome):
-    nomes = ("Data da pauta", "Data", "Pedido", "Observação", "Observacao", "URL")
+    nomes = ("Data da pauta", "Data", "Pedido", "Observação", "Observacao", "URL", "Edição de origem", "Notícia de origem")
     nxt = "|".join(re.escape(n) for n in nomes if n.lower() != nome.lower())
     m = re.search(rf"^{re.escape(nome)}\s*:\s*(.*?)(?=^(?:{nxt})\s*:|\Z)", corpo or "", re.I | re.M | re.S)
     return (m.group(1).strip() if m else "")
@@ -42,9 +42,13 @@ def parse_issue(issue):
             except ValueError:
                 continue
     pedido = _bloco(corpo, "Pedido") or (issue.get("title") or "").replace(PREFIXO, "").strip()
-    urls = re.findall(r"https?://\S+", corpo or "")
+    evidencia = f"{pedido or ''}\n{_campo(corpo, 'URL')}"
+    urls = re.findall(r"https?://\S+", evidencia)
     urls = [u.rstrip(").,]") for u in urls]
+    edicao = _campo(corpo, "Edição de origem")
+    noticia = _campo(corpo, "Notícia de origem")
     return {
+        "origem": {"edicao": edicao, "id": noticia} if noticia and re.fullmatch(r"\d{4}-\d{2}-\d{2}-(?:06h|12h|19h)", edicao) else None,
         "number": issue.get("number"),
         "created_at": issue.get("created_at"),
         "dia": dia,
@@ -62,6 +66,7 @@ def sobrepor_pedido(ped, texto):
         return ped
     novo = dict(ped)
     novo["pedido"] = texto
+    novo["origem"] = None
     urls = [u.rstrip(").,]") for u in re.findall(r"https?://\S+", texto)]
     if urls:
         novo["urls"] = urls
@@ -129,6 +134,20 @@ def paginas_do_pedido(ped):
                 vistos.add(u)
                 paginas.append(pag)
 
+    origem = ped.get("origem")
+    if origem:
+        edicao = C.ler_json(ROOT / "noticias" / f"{origem['edicao']}.json") or {}
+        noticia = next((it for it in edicao.get("items", []) if it.get("id") == origem["id"]), None)
+        if noticia is None:
+            raise ValueError("notícia de origem não encontrada; reabra a edição e envie novamente")
+        juntar([
+            {"url": fonte["url"], "name": fonte.get("name", ""),
+             "title": noticia.get("title", ""), "text": noticia.get("summary", ""),
+             "tipo_evidencia": "resumo da edição; texto da fonte não relido"}
+            for fonte in noticia.get("outlets", []) if fonte.get("url")
+        ])
+        return paginas[:8]
+
     urls = ped.get("urls") or []
     for url in urls:
         pag = None if C.eh_link_x(url) else C.ler_pagina(url)
@@ -150,6 +169,11 @@ def processar(ped, cfg, agora):
     path = ROOT / "programa" / f"{dia.isoformat()}.json"
     atual = C.ler_json(path)
     paginas = paginas_do_pedido(ped)
+    if ped.get("origem"):
+        noticia = dict(paginas[0], outlets=paginas) if paginas else {}
+        existentes = (atual or {}).get("itens") or []
+        if any(gerar_programa._mesmo_item_pauta(noticia, it) for it in existentes):
+            return dia, path, atual, None, None, None
     permitidas = C.urls_de(paginas)
     if not permitidas and not ped.get("pedido"):
         raise ValueError("pedido sem assunto nem url")
@@ -187,6 +211,16 @@ def processar(ped, cfg, agora):
                 timeout=150,
             )
             item = _montar_item(bruto, cfg, permitidas, ped["pedido"], complementar)
+            if ped.get("number"):
+                item["issue"] = ped["number"]
+            if ped.get("origem"):
+                item["noticia_origem"] = ped["origem"]
+                item["fontes_da_edicao"] = [
+                    {"name": p["name"], "url": p["url"]} for p in paginas
+                ]
+                item["fontes"] = C.filtrar_fontes(
+                    item["fontes"] + item["fontes_da_edicao"], permitidas, maximo=4
+                )
             titulo = C.sem_travessao((bruto.get("titulo_pauta") or bruto.get("titulo") or (atual or {}).get("titulo") or item["titulo"]).strip())
             abertura = C.sem_travessao((bruto.get("abertura") or (atual or {}).get("abertura") or item["resumo"]).strip())
             if not titulo or not abertura:
@@ -229,6 +263,11 @@ def aplicar(path, atual, item, titulo, abertura, dia, cfg, agora):
             "itens": [item],
         }
         C.atualizar_index(ROOT / "programa", dia)
+    doc["itens"] = [
+        outro for outro in doc["itens"]
+        if outro.get("avulsa") or outro.get("pedido") or outro.get("desdobramento")
+        or not gerar_programa._mesmo_item_pauta(item, outro)
+    ]
     C.gravar_json(path, doc)
     cortar_regulares_repetidos(path)
     return C.ler_json(path) or doc
@@ -295,6 +334,7 @@ def gerar(agora=None, fechar=True):
         return False
     mudou = False
     datas = []
+    confirmacoes = []
     sobre = (os.environ.get("AVULSO_PEDIDO") or "").strip() if numero else ""
     for issue in issues[:MAX_POR_VEZ]:
         ped = parse_issue(issue)
@@ -302,12 +342,22 @@ def gerar(agora=None, fechar=True):
             print(f"issue #{ped['number']}: pedido trocado por AVULSO_PEDIDO")
             ped = sobrepor_pedido(ped, sobre)
         try:
-            dia, path, atual, item, titulo, abertura = processar(ped, cfg, agora)
-            aplicar(path, atual, item, titulo, abertura, dia, cfg, agora)
-            mudou = True
-            datas.append(dia)
-            if fechar:
-                C.fechar_issue(ped["number"], f"Item incluído na pauta de {dia.day:02d}/{dia.month:02d}: https://rogeriotpires-spec.github.io/instagram-dashboard/pautas-nova.html#programa/{dia.isoformat()}")
+            dia = ped["dia"] or gerar_programa.data_da_pauta(cfg, agora)
+            atual = C.ler_json(ROOT / "programa" / f"{dia.isoformat()}.json") or {}
+            origem = ped.get("origem") or {}
+            existentes = atual.get("itens") or []
+            ja_incluido = any(
+                it.get("issue") == ped["number"]
+                or (origem and (it.get("noticia_origem") or {}).get("id") == origem["id"])
+                for it in existentes
+            )
+            if not ja_incluido:
+                dia, path, atual, item, titulo, abertura = processar(ped, cfg, agora)
+                if item is not None:
+                    aplicar(path, atual, item, titulo, abertura, dia, cfg, agora)
+                    mudou = True
+                    datas.append(dia)
+            confirmacoes.append({"issue": ped["number"], "dia": dia.isoformat()})
         except Exception as e:
             print(f"falha na issue #{ped['number']}: {e}", file=sys.stderr)
             if fechar:
@@ -315,11 +365,12 @@ def gerar(agora=None, fechar=True):
                     C.fechar_issue(ped["number"], "Não foi possível incluir este item: " + str(e)[:800])
                 except Exception as e2:
                     print(f"aviso: não fechei a issue #{ped['number']}: {e2}", file=sys.stderr)
-    C.escrever_output(changed="1" if mudou else "0", data=(datas[-1].isoformat() if datas else ""))
-    if not mudou:
+    C.escrever_output(changed="1" if mudou else "0", data=(datas[-1].isoformat() if datas else ""),
+                     confirmacoes=json.dumps(confirmacoes, separators=(",", ":")))
+    if not confirmacoes:
         raise SystemExit("nenhum item avulso foi incluído")
-    print("pauta(s) avulsa(s) gravada(s)")
-    return True
+    print("pedidos verificados; publicação e confirmação a cargo do workflow")
+    return mudou
 
 
 def _self_test():
@@ -372,6 +423,23 @@ def _self_test():
     ]}
     doc2 = aplicar(tmp_prog / "2026-12-02.json", atual2, par_av, "T2", "A2", ped["dia"], cfg, datetime(2026, 12, 2, 10, 0))
     assert [x["id"] for x in doc2["itens"]] == ["paraguai-av", "pib"], [x["id"] for x in doc2["itens"]]
+    # Reproduz a entrada de uma notícia da edição, com todos os links usados pelo gerador.
+    origem = parse_issue(dict(issue, body=issue["body"] + "\nEdição de origem: 2026-12-02-06h\nNotícia de origem: pib"))
+    assert origem["origem"] == {"edicao": "2026-12-02-06h", "id": "pib"}
+    original = C.ler_json
+    try:
+        C.ler_json = lambda path: {"items": [{"id": "pib", "title": "PIB recua", "summary": "Dado divulgado pelo IBGE.", "outlets": [
+            {"name": "Fonte A", "url": "https://a.example/pib"},
+            {"name": "Fonte B", "url": "https://b.example/pib"},
+        ]}]}
+        paginas = paginas_do_pedido(origem)
+        assert len(paginas) == 2 and all(p.get("tipo_evidencia") for p in paginas)
+        assert gerar_programa._mesmo_item_pauta(
+            dict(paginas[0], outlets=paginas),
+            {"titulo": "Atividade econômica perde força", "fontes": [paginas[1]]},
+        )
+    finally:
+        C.ler_json = original
     # Link do G1 e do X não derrubam o pedido: viram busca (rede simulada)
     orig = (C.ler_pagina, C.paginas_de_reserva)
     try:

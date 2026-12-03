@@ -334,7 +334,7 @@ def peso_editorial(item):
     blob = _texto_norm(item)
     bonus = 0.0
     if any(tem(blob, s) for s in SINAIS_PRIORIDADE_OPOSICAO):
-        bonus += 4.0
+        bonus += 2.0
     if any(tem(blob, s) for s in (
         "teto", "ajuste fiscal", "irregularidades fiscais",
         "cartao de credito", "rotativo", "endividamento",
@@ -347,7 +347,7 @@ def peso_editorial(item):
         bonus += 2.0
     if item_vitrine_governista(item):
         bonus -= 3.0  # tema de vitrine só como reserva, e só com ângulo crítico
-    return float(item.get("score") or 0) + bonus
+    return float(item.get("score") or 0) + min(bonus, 3.0)
 
 
 def priorizar_noticias(itens, excluir_rejeitados=True):
@@ -359,7 +359,7 @@ def priorizar_noticias(itens, excluir_rejeitados=True):
             evitados.append(it)
             continue
         vivos.append(it)
-    vivos.sort(key=lambda x: peso_editorial(x), reverse=True)
+    vivos.sort(key=lambda x: (peso_editorial(x), x.get("latest_source_at") or ""), reverse=True)
     return vivos, evitados
 
 
@@ -372,13 +372,24 @@ def _mesmo_item_pauta(a, b):
 
 
 def _mesmo_noticia(a, b):
-    if a.get("id") and a.get("id") == b.get("id"):
+    def identidade(item):
+        return (item.get("noticia_origem") or {}).get("id") or item.get("id")
+
+    if identidade(a) and identidade(a) == identidade(b):
+        return True
+    def fontes(item):
+        return {s["url"] for chave in ("outlets", "fontes", "fontes_da_edicao")
+                for s in item.get(chave) or [] if isinstance(s, dict) and s.get("url")}
+
+    if (a.get("noticia_origem") or b.get("noticia_origem") or a.get("outlets") or b.get("outlets")) and fontes(a) & fontes(b):
         return True
     try:
         import noticias_notas as notas
         ta = (a.get("title") or a.get("titulo") or "") + " " + (a.get("summary") or a.get("resumo") or "")
         tb = (b.get("title") or b.get("titulo") or "") + " " + (b.get("summary") or b.get("resumo") or "")
-        return notas.mesmo_assunto(ta, tb)
+        titulo_a = a.get("title") or a.get("titulo") or ""
+        titulo_b = b.get("title") or b.get("titulo") or ""
+        return notas.mesmo_fato(notas.tokens(titulo_a), notas.tokens(titulo_b), titulo_a, titulo_b) or notas.mesmo_assunto(ta, tb)
     except Exception:
         ta = (a.get("title") or a.get("titulo") or "").strip().lower()
         tb = (b.get("title") or b.get("titulo") or "").strip().lower()
@@ -909,7 +920,7 @@ def gerar(dia=None, agora=None):
     excluidos = _excluidos(dia, atual)
     ed_nome, edicao = C.edicao_recente()
     nomes, noticias, evitados, x_trends, headline_dia = noticias_do_dia(dia)
-    if not noticias and not evitados and edicao:
+    if not noticias and not evitados and C.edicao_atual(edicao, agora):
         noticias, x_trends = C.resumir_noticias(edicao)
         noticias, evitados = priorizar_noticias(noticias)
         nomes = [ed_nome] if ed_nome else []

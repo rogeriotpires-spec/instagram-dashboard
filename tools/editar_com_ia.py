@@ -1,7 +1,7 @@
 """Redige a edição com um modelo (GitHub Models ou OpenAI) a partir da coleta.
 
 Uma ou mais chamadas agrupam o mesmo fato em fatias de manchetes; uma chamada
-une os grupos; outra escreve seção, resumo de 5 frases e peso editorial.
+une os grupos; outra escreve seção, resumo factual conciso e peso editorial.
 Link, portal e campo vêm sempre do id da manchete, nunca do texto do modelo.
 Se o modelo falhar ou a edição não passar na validação, o processo sai com
 código 1 e o workflow cai no tools/gerar_edicao.py.
@@ -91,7 +91,7 @@ def carregar_manchetes(coleta, cfg):
     vistos, lista = set(), []
     n = 0
 
-    def add(titulo, nome, link, quando, dica, descricao=""):
+    def add(titulo, nome, link, quando, dica, descricao="", publicado_em=None):
         nonlocal n
         o = por_nome.get(nome)
         if not o or not titulo or not link:
@@ -113,6 +113,7 @@ def carregar_manchetes(coleta, cfg):
             "tier": o.get("tier") or 3,
             "titulo": notas.limpa_manchete(titulo) or titulo.strip(),
             "quando": quando or "",
+            "published_at": publicado_em,
             "link": link,
             "dica": dica or "",
             "descricao": notas.limpa_texto_fonte(desc)[:500],
@@ -120,10 +121,10 @@ def carregar_manchetes(coleta, cfg):
 
     for p in coleta.get("portais") or []:
         for m in p.get("manchetes") or []:
-            add(m.get("titulo"), p.get("nome"), m.get("link"), m.get("quando"), "", m.get("descricao"))
+            add(m.get("titulo"), p.get("nome"), m.get("link"), m.get("quando"), "", m.get("descricao"), m.get("publicado_em"))
     for tema, itens in (coleta.get("temas") or {}).items():
         for m in itens:
-            add(m.get("titulo"), m.get("fonte"), m.get("link"), m.get("quando"), tema, m.get("descricao"))
+            add(m.get("titulo"), m.get("fonte"), m.get("link"), m.get("quando"), tema, m.get("descricao"), m.get("publicado_em"))
     return lista
 
 
@@ -346,7 +347,9 @@ def _prompt_redacao(grupos, por_id, recentes_txt, cfg):
         "fato passado no Brasil NUNCA é internacional: alerta do Inmet, tempestade, chuva e Defesa Civil no Brasil "
         "são rio quando no estado do Rio e ciencia (meteorologia) quando nacional; "
         "o resto de governo, Congresso, STF e eleição é politica. "
-        "resumo tem exatamente 5 frases. Cada frase é um fato que já está na manchete ou na descrição/lead. "
+        "O resumo tem uma a três frases curtas que acrescentam fatos verificados ao título. "
+        "Cada frase precisa estar na manchete ou no lead de uma fonte do mesmo fato. "
+        "Evite repetir o título, colar sequências de chamadas, créditos de portais e assuntos citados de passagem. "
         "Se o texto da fonte não sustenta a frase, não escreva a frase. Não invente contexto, repercussão nem número. "
         "Proibido 'Leia mais', 'Notícias relacionadas', data de rodapé e completar lacuna: repercussão, "
         "'autoridades destacam', 'o caso evidencia', 'agora aguarda', 'a decisão reforça'. "
@@ -431,39 +434,15 @@ def montar_itens(brutos, grupos, por_id, cfg, disponiveis, recentes_lista, dia):
             titulos.append(por_id[i]["titulo"])
             if por_id[i].get("descricao"):
                 titulos.append(por_id[i]["descricao"])
-        frases = []
-        for f in _frases(resumo):
-            f = notas.limpa_texto_fonte(f)
-            if not f or notas.frase_lixo(f):
-                continue
-            if re.search(r"repercute|autoridades destacam|o caso evidencia|agora aguarda|a decisao reforca", notas.norm(f)):
-                continue
-            if not _frase_apoiada(f, titulos) or not _numeros_ok(f, titulos) or not _aspas_ok(f, titulos):
-                continue
-            frases.append(f)
-        if len(frases) < 5:
-            candidatos = []
-            for raw in titulos:
-                partes = _frases(raw) or ([raw] if raw.strip() else [])
-                candidatos.extend(partes)
-            for f in candidatos:
-                f = notas.limpa_texto_fonte(f)
-                if len(f) < 40 or notas.frase_lixo(f):
-                    continue
-                if f in frases or not _frase_apoiada(f, titulos):
-                    continue
-                if not _numeros_ok(f, titulos):
-                    continue
-                frases.append(f)
-                if len(frases) >= 5:
-                    break
-        frases = frases[:5]
-        if len(frases) < 5:
+        frases = [
+            f for f in notas.frases_distintas(notas.frases_resumo(resumo), titulo)
+            if _frase_apoiada(f, titulos) and _numeros_ok(f, titulos) and _aspas_ok(f, titulos)
+        ]
+        if not frases:
+            # O QA pode reconstruir um lead com as fontes da coleta. Evita perder
+            # o fato antes de conferir essas fontes e os mínimos por editoria.
             motivos["sem_frase"] += 1
-            continue
-        resumo = ". ".join(frases)
-        if not resumo.endswith((".", "!", "?")):
-            resumo += "."
+        resumo = " ".join(frases) or titulo.rstrip(".") + "."
         outlets, vistos = [], set()
         for i in ids:
             h = por_id[i]
@@ -480,13 +459,8 @@ def montar_itens(brutos, grupos, por_id, cfg, disponiveis, recentes_lista, dia):
         desd = (bruto.get("desdobramento") or "").strip() or None
         viu, atravessa, reuse_auto = _historico(titulo, recentes_lista, dia)
         if atravessa and not desd:
-            nova = notas.limpa_manchete(por_id[ids[0]]["titulo"])
-            desd = nova if len(nova) >= 20 else "Há manchete nova nas últimas 12 horas."
             motivos["outro_dia"] += 1
-        reuse = (bruto.get("reuse_id") or "").strip()
-        ids_validos = {r["id"] for r in recentes_lista}
-        if reuse not in ids_validos:
-            reuse = reuse_auto if (viu and reuse_auto in ids_validos) else None
+        reuse = reuse_auto if viu else None
         scores = {
             "cobertura": notas.cobertura(len(outlets)),
             "destaque": notas.destaque(outlets, tiers),
@@ -504,6 +478,7 @@ def montar_itens(brutos, grupos, por_id, cfg, disponiveis, recentes_lista, dia):
             "score": notas.nota_final(scores, pesos),
             "outlets": outlets,
             "asymmetry": {"flag": flag, "note": note if flag else ""},
+            "latest_source_at": max((por_id[i].get("published_at") or "" for i in ids), default="") or None,
             "_ids": ids,
         }
         if desd:
@@ -1275,7 +1250,7 @@ def selecionar_fatos(fatos, por_id):
 
 def montar_edicao(coleta, cfg, trends, completar):
     agora = datetime.now(BRT)
-    edition = notas.id_edicao(agora)
+    edition = notas.id_edicao_da_coleta(coleta, agora)
     manchetes = carregar_manchetes(coleta, cfg)
     if len(manchetes) < 25:
         raise SystemExit(f"coleta curta para a IA ({len(manchetes)} manchetes úteis)")
@@ -1359,6 +1334,7 @@ def montar_edicao(coleta, cfg, trends, completar):
     top = [i["id"] for i in itens[:cfg.get("top_overall", 5)]]
     modelo = ", ".join(modelos_ia.modelos_usados()) or None
     return edition, {
+        "collected_at": coleta.get("coletado"),
         "generated": agora.replace(microsecond=0).isoformat(),
         "gerador": "ia",
         "modelo": modelo,
@@ -1431,7 +1407,7 @@ def _self_test():
     assert mora["asymmetry"]["flag"] is True
     assert {o["name"] for o in mora["outlets"]} == {"Gazeta do Povo", "Revista Oeste", "Jovem Pan"}
     assert all(o["url"].startswith("https://") and "inventar" not in o["url"] for o in mora["outlets"])
-    assert len(_frases(mora["summary"])) == 5
+    assert 1 <= len(notas.frases_resumo(mora["summary"])) <= notas.MAX_FRASES_RESUMO
     fla = next(i for i in itens if "Flamengo" in i["title"])
     assert fla["segment"] == "esportes"
     ruim = dict(brutos[0], resumo="Moraes negou a visita. Eram 999 senadores. Fim. Fim de novo. Última.")

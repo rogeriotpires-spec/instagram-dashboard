@@ -212,7 +212,7 @@ def main():
     data = json.loads(src.read_text(encoding="utf-8"))
     cfg = json.loads(CONFIG.read_text(encoding="utf-8"))
     agora = datetime.now(BRT)
-    edition = notas.id_edicao(agora)
+    edition = notas.id_edicao_da_coleta(data, agora)
     entries = []
     for p in data.get("portais", []):
         for m in p.get("manchetes", []):
@@ -334,6 +334,7 @@ def main():
     selected.sort(key=lambda it: (-it["score"], ordem.get(it["segment"], 99)))
     top = selected[:cfg["top_overall"]]
     result = {
+        "collected_at": data.get("coletado"),
         "generated": agora.replace(microsecond=0).isoformat(),
         "gerador": "regras",
         "modelo": None,
@@ -353,7 +354,7 @@ def main():
         print(fix.stdout.strip())
         final = json.loads(dest.read_text(encoding="utf-8"))
         if len(final.get("items") or []) < 12:
-            raise SystemExit("edição por regras ficou com menos de 12 notícias depois do reparo")
+            raise ValueError("edição por regras ficou com menos de 12 notícias depois do reparo")
         final["gerador"] = "regras"
         final["modelo"] = None
         dest.write_text(json.dumps(final, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")

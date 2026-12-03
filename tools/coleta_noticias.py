@@ -252,7 +252,7 @@ def ler_feeds(o, corte, BRT, agora, pausa=None):
     except Exception as e:
         erros.append(f"{type(e).__name__}: {str(e)[:80]}")
     for m in itens:
-        m.pop("_epoch", None)
+        m["publicado_em"] = datetime.fromtimestamp(m.pop("_epoch"), BRT).isoformat() if "_epoch" in m else None
     if itens:
         return {
             "nome": o["name"], "camp": o.get("camp"), "tier": o.get("tier"),
@@ -276,7 +276,7 @@ def reserva_google(portal, o, corte, BRT, agora, ritmo):
                 erros.append(erro_xml)
             else:
                 for m in brutos:
-                    m.pop("_epoch", None)
+                    m["publicado_em"] = datetime.fromtimestamp(m.pop("_epoch"), BRT).isoformat() if "_epoch" in m else None
                     m.pop("fonte", None)
                     m.pop("fonte_bruta", None)
                 portal["manchetes"] = brutos
@@ -312,7 +312,7 @@ def temas(corte, BRT, agora, horas, ritmo, mapa, drops, descartados):
                 if chave in vistos:
                     continue
                 vistos.add(chave)
-                m.pop("_epoch", None)
+                m["publicado_em"] = datetime.fromtimestamp(m.pop("_epoch"), BRT).isoformat() if "_epoch" in m else None
                 m.pop("fonte_bruta", None)
                 lista.append(m)
                 if len(lista) >= 60:

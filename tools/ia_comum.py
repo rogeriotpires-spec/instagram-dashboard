@@ -204,6 +204,20 @@ def edicao_recente(atras=0):
     return nome, ler_json(path)
 
 
+def edicao_atual(edicao, agora=None, max_horas=24):
+    """Aceita apenas uma edição recente com data de geração interpretável."""
+    try:
+        edicao = edicao or {}
+        carimbo = edicao.get("collected_at") or edicao.get("generated") or ""
+        gerada = datetime.fromisoformat(str(carimbo).replace("Z", "+00:00"))
+        if gerada.tzinfo is None:
+            return False
+        idade = (agora_sp(agora) - gerada).total_seconds() / 3600
+        return 0 <= idade <= max_horas
+    except ValueError:
+        return False
+
+
 def resumir_noticias(edicao, limite=24):
     if not edicao:
         return [], []
@@ -221,6 +235,7 @@ def resumir_noticias(edicao, limite=24):
             seg = corrigido
         itens.append({
             "id": it.get("id"),
+            "latest_source_at": it.get("latest_source_at"),
             "segment": seg,
             "score": it.get("score") if it.get("score") is not None else it.get("nota"),
             "title": it.get("title") or "",

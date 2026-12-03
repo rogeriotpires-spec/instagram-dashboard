@@ -8,6 +8,8 @@ Uso: python3 tools/qa_edicao.py noticias/AAAA-MM-DD-HHh.json coleta-noticias.jso
 Sai com código 1 se houver erro grave. O relatório vai para a saída padrão.
 """
 import json
+from collections import Counter
+from urllib.parse import urlsplit
 import re
 import sys
 from pathlib import Path
@@ -27,7 +29,7 @@ _FINAIS_FRACAS = {
 
 
 def _frases(texto):
-    return [p.strip() for p in re.split(r"[.!?]+", texto or "") if p.strip()]
+    return [p.rstrip(".!?") for p in notas.frases_resumo(texto)]
 
 
 def resumo_cortado(texto):
@@ -128,7 +130,7 @@ def erros_bloqueantes(erros):
             "frase sem manchete de apoio" in el
             or "frase sem apoio" in el
             or el.startswith("resumo cortado")
-            or el.startswith("resumo curto")
+            or el.startswith(("resumo curto", "resumo repetitivo", "editoria abaixo do mínimo", "destaque sem item"))
             or "assuntos misturados" in el
             or el.startswith("só ")
         ):
@@ -144,7 +146,7 @@ def _manchetes(coleta):
                 desc = notas.limpa_texto_fonte(m.get("descricao") or "")
                 linhas.append({
                     "titulo": m["titulo"], "descricao": desc, "nome": p.get("nome"), "link": m["link"],
-                    "tokens": notas.tokens(notas.texto_apoio(m["titulo"], desc)),
+                    "tokens": notas.tokens(notas.texto_apoio(m["titulo"], desc)), "publicado_em": m.get("publicado_em"),
                 })
     for tema, itens in (coleta.get("temas") or {}).items():
         for m in itens:
@@ -152,19 +154,20 @@ def _manchetes(coleta):
                 desc = notas.limpa_texto_fonte(m.get("descricao") or "")
                 linhas.append({
                     "titulo": m["titulo"], "descricao": desc, "nome": m["fonte"], "link": m["link"],
-                    "tokens": notas.tokens(notas.texto_apoio(m["titulo"], desc)), "tema": tema,
+                    "tokens": notas.tokens(notas.texto_apoio(m["titulo"], desc)), "publicado_em": m.get("publicado_em"), "tema": tema,
                 })
     return linhas
 
 
 def _apoio(item, manchetes):
     nomes = {o.get("name") for o in item.get("outlets") or []}
+    links = {o.get("url") for o in item.get("outlets") or []}
     titulo = notas.tokens(item.get("title") or "")
     apoio = []
     for m in manchetes:
         if m["nome"] not in nomes:
             continue
-        if any(o.get("url") == m["link"] for o in item.get("outlets") or []):
+        if m["link"] in links:
             apoio.append(m)
             continue
         if notas.mesmo_fato(titulo, m["tokens"], item.get("title") or "", m["titulo"]):
@@ -184,13 +187,23 @@ def _frase_apoiada(frase, apoio):
     return False
 
 
-def conferir(edicao, coleta):
+def conferir(edicao, coleta, cfg=None):
+    cfg = cfg or {}
+    por_secao = Counter(it.get("segment") for it in edicao.get("items") or [])
+    minimos = {s["key"]: s.get("min_items", 0) for s in cfg.get("segments", [])}
+    minimos_insuficientes = [
+        f"editoria abaixo do mínimo: {seg} tem {por_secao[seg]}/{minimo}"
+        for seg, minimo in minimos.items() if por_secao[seg] < minimo
+    ]
     manchetes = _manchetes(coleta)
     por_link = {(m["nome"], m["link"]) for m in manchetes}
-    erros, avisos = [], []
+    erros, avisos = minimos_insuficientes, []
     itens = edicao.get("items") or []
     if len(itens) < 8:
         erros.append(f"só {len(itens)} notícias")
+    ids = {it.get("id") for it in itens}
+    if any(ident not in ids for ident in edicao.get("top") or []):
+        erros.append("destaque sem item correspondente")
     vistos = []
     for it in itens:
         titulo = it.get("title") or ""
@@ -223,6 +236,9 @@ def conferir(edicao, coleta):
         if not apoio:
             erros.append(f"nenhuma manchete da coleta apoia: {titulo}")
         frases = _frases(it.get("summary") or "")
+        if cfg and (len(frases) > notas.MAX_FRASES_RESUMO or
+                    len(notas.frases_distintas(frases, titulo)) != len(frases)):
+            erros.append(f"resumo repetitivo ou com conteúdo indevido: {titulo}")
         if not frases:
             erros.append(f"sem resumo: {titulo}")
         for fr in frases:
@@ -287,34 +303,32 @@ def _outlets_do_nucleo(item, apoio):
     return novos, [m for m in apoio if (m.get("nome"), m.get("link")) not in estranhas]
 
 
-def _frases_das_fontes(apoio, n=5):
-    """Monta até n frases ancoradas só no material das fontes, sem invenção."""
-    cands, vistos = [], []
+def _resumo_ancorado(item, apoio):
+    """Prefere o texto escrito e completa com trechos limpos dos leads da coleta."""
+    titulo = item.get("title") or ""
+    frases = _frases(item.get("summary") or "")
+    if any(not notas.limpar_frase_resumo(frase) for frase in frases):
+        frases = []
+    # Mantém título e lead separados. Uni-los criava frases com a chamada duplicada.
     for m in apoio:
-        txt = _texto_manchete(m)
-        partes = _frases(txt) or ([txt] if len(txt) >= 40 else [])
-        for fr in partes:
-            fr = notas.limpa_texto_fonte(fr)
-            if len(fr) < 40 or notas.frase_lixo(fr) or resumo_cortado(fr if fr.endswith(".") else fr + "."):
-                continue
-            if not _frase_apoiada(fr, apoio):
-                continue
-            tk = notas.tokens(fr)
-            if any(len(tk & notas.tokens(v)) / max(1, len(tk)) >= 0.8 for v in vistos):
-                continue
-            cands.append(fr if fr.endswith((".", "!", "?")) else fr + ".")
-            vistos.append(fr)
-            if len(cands) >= n:
-                return cands
-    return cands
+        if not m.get("descricao") or "news.google.com" in m["link"]:
+            continue
+        if "/entrevistas/" in m["link"] or notas.norm(m["titulo"]).startswith("quem e "):
+            continue
+        frases.extend(_frases(m["descricao"]))
+    candidatas = []
+    for frase in frases:
+        if not notas.limpar_frase_resumo(frase):
+            continue
+        if resumo_cortado(frase.rstrip(".!?") + "."):
+            continue
+        if not _frase_apoiada(frase, apoio):
+            continue
+        candidatas.append(frase)
+    return " ".join(notas.frases_distintas(candidatas, titulo))
 
 
 def reparar_itens_reprovados(edicao, coleta):
-    """Regenera ou descarta só o item que o QA reprovaria, antes de barrar a edição.
-
-    Não afrouxa mistura, truncamento nem frase sem apoio: tenta um resumo de
-    5 frases ancoradas nas fontes do núcleo e joga fora o item irreparável.
-    """
     manchetes = _manchetes(coleta)
     restantes, descartados = [], []
     for it in list(edicao.get("items") or []):
@@ -325,79 +339,108 @@ def reparar_itens_reprovados(edicao, coleta):
             descartados.append({"titulo": titulo, "motivo": "sem fonte do mesmo fato"})
             continue
         it["outlets"] = outlets
+        resumo = _resumo_ancorado(it, apoio)
+        if not resumo or assuntos_misturados(it, apoio):
+            descartados.append({"titulo": titulo, "motivo": "sem detalhe verificável e distinto da manchete"})
+            continue
+        it["summary"] = resumo
         urls = " ".join(o.get("url") or "" for o in outlets)
-        seg = notas.ajustar_segmento(titulo, it.get("segment") or "", "", urls, it.get("summary") or "")
+        seg = notas.ajustar_segmento(titulo, it.get("segment") or "", "", urls, resumo)
         if seg:
             it["segment"] = seg
-        frases = []
-        for fr in _frases(it.get("summary") or ""):
-            fr = notas.limpa_texto_fonte(fr)
-            if not fr or notas.frase_lixo(fr):
-                continue
-            if not _frase_apoiada(fr, apoio):
-                continue
-            frases.append(fr if fr.endswith((".", "!", "?")) else fr + ".")
-        if frases and resumo_cortado(" ".join(frases)):
-            frases = frases[:-1]
-        def _grave(frases_agora):
-            txt = " ".join(frases_agora).strip()
-            if not txt:
-                return True
-            if resumo_cortado(txt if txt.endswith((".", "!", "?")) else txt + "."):
-                return True
-            if assuntos_misturados(it, apoio):
-                return True
-            return any(notas.frase_lixo(fr) or not _frase_apoiada(fr, apoio) for fr in frases_agora)
-
-        if _grave(frases) or len(frases) != 5:
-            novas = _frases_das_fontes(apoio, 5)
-            if len(novas) == 5:
-                frases = novas
-            elif _grave(frases) and not _grave(novas) and len(novas) == 5:
-                frases = novas
-            elif not _grave(novas) and len(novas) == 5:
-                frases = novas
-            elif len(frases) != 5:
-                descartados.append({"titulo": titulo, "motivo": "item irreparável (mistura, corte ou frase sem apoio)"})
-                continue
-        resumo = " ".join(frases).strip()
-        if not resumo.endswith((".", "!", "?")):
-            resumo += "."
-        it["summary"] = resumo
-        # Recheca com o mesmo apoio do conferir, para não deixar frase sem suporte.
-        apoio_final = _apoio(it, manchetes)
-        frases_finais = _frases(it.get("summary") or "")
-        if (
-            len(frases_finais) != 5
-            or _grave(frases_finais)
-            or any(not _frase_apoiada(fr, apoio_final) for fr in frases_finais)
-        ):
-            novas = _frases_das_fontes(apoio_final or apoio, 5)
-            if len(novas) == 5 and not any(not _frase_apoiada(fr, apoio_final or apoio) for fr in novas):
-                resumo = " ".join(novas).strip()
-                if not resumo.endswith((".", "!", "?")):
-                    resumo += "."
-                it["summary"] = resumo
-            else:
-                descartados.append({"titulo": titulo, "motivo": "ainda reprovado após reparo"})
-                continue
-        if reparar.resumo_curto(it):
-            novas = _frases_das_fontes(apoio, 5)
-            if novas:
-                resumo = " ".join(novas).strip()
-                if not resumo.endswith((".", "!", "?")):
-                    resumo += "."
-                it["summary"] = resumo
-            if reparar.resumo_curto(it) or _grave(_frases(it.get("summary") or "")):
-                descartados.append({"titulo": titulo, "motivo": "resumo curto irreparável"})
-                continue
         restantes.append(it)
     edicao["items"] = restantes
-    # trends só com item ainda presente e nome amarrado ao texto
-    if edicao.get("x_trends") is not None:
-        import noticias_reparar as _rep
-        edicao["x_trends"] = _rep.limpar_trends(edicao.get("x_trends") or [], restantes)
     return edicao, {"descartados": descartados, "restantes": len(restantes)}
+
+
+def completar_editorias(edicao, coleta, cfg):
+    """Repõe itens descartados com fatos e leads da coleta, sem repetir o mesmo assunto."""
+    manchetes = _manchetes(coleta)
+    por_nome = {o["name"]: o for o in cfg.get("outlets", [])}
+    tiers = {nome: fonte.get("tier") or 3 for nome, fonte in por_nome.items()}
+    itens = reparar.aplicar_tetos(edicao["items"], cfg)
+    contagens = Counter(it["segment"] for it in itens)
+    publicados = [(it["title"], notas.tokens(it["title"])) for it in itens]
+    id_usados = {it.get("id") for it in itens}
+
+    candidatos = {}
+    for m in manchetes:
+        url = urlsplit(m["link"])
+        if url.scheme not in ("http", "https") or url.hostname == "news.google.com":
+            continue
+        if not m["descricao"] or m["nome"] not in por_nome:
+            continue
+        t = m["titulo"]
+        if reparar.titulo_opiniao(t) or not reparar.link_combina_fato(m["link"], t, m["descricao"]):
+            continue
+        seg = notas.ajustar_segmento(t, "", m.get("tema", ""), m["link"], m["descricao"])
+        if seg:
+            candidatos.setdefault(seg, []).append(m)
+
+    for secao in cfg.get("segments", []):
+        seg = secao["key"]
+        if not secao.get("min_items"):
+            continue
+        alvo = min(cfg.get("items_per_segment", 5), max(secao["min_items"], 3))
+        minimo_fontes = secao.get("min_outlets", cfg.get("min_outlets", 2))
+        grupo = sorted(candidatos.get(seg, []), key=lambda m: (
+            -notas.peso_voce_codigo(m["titulo"], m["descricao"], seg),
+            tiers[m["nome"]], -len(m["descricao"]),
+        ))
+        for m in grupo:
+            if contagens[seg] >= alvo:
+                break
+            titulo = m["titulo"]
+            tokens = notas.tokens(titulo)
+            if any(notas.mesmo_fato(tokens, prev, titulo, t) for t, prev in publicados):
+                continue
+            apoio = [m]
+            nomes = {m["nome"]}
+            if minimo_fontes > 1:
+                for outra in grupo:
+                    outro_titulo = outra["titulo"]
+                    if outra["nome"] in nomes or not notas.mesmo_fato(
+                        tokens, notas.tokens(outro_titulo), titulo, outro_titulo,
+                    ):
+                        continue
+                    apoio.append(outra)
+                    nomes.add(outra["nome"])
+                    if len(apoio) >= minimo_fontes:
+                        break
+            if len(apoio) < minimo_fontes:
+                continue
+            it = {"title": titulo, "segment": seg, "summary": "", "outlets": [
+                {"name": f["nome"], "url": f["link"], "camp": por_nome[f["nome"]].get("camp") or "",
+                 "position": "editoria"} for f in apoio
+            ]}
+            if assuntos_misturados(it, apoio):
+                continue
+            it["summary"] = _resumo_ancorado(it, apoio)
+            if not it["summary"] or notas.ajustar_segmento(titulo, seg, "", m["link"], it["summary"]) != seg:
+                continue
+            ident = "reserva-" + "-".join(sorted(tokens)[:7])
+            base = ident
+            seq = 2
+            while ident in id_usados:
+                ident = f"{base}-{seq}"
+                seq += 1
+            it["id"] = ident
+            it["latest_source_at"] = max((f.get("publicado_em") or "" for f in apoio), default="") or None
+            reparar.recontar(it, cfg, tiers)
+            itens.append(it)
+            publicados.append((titulo, tokens))
+            id_usados.add(ident)
+            contagens[seg] += 1
+
+    itens = reparar.aplicar_tetos(itens, cfg)
+    edicao["items"] = itens
+    ids_finais = {it["id"] for it in itens}
+    top = [ident for ident in dict.fromkeys(edicao.get("top") or []) if ident in ids_finais]
+    top.extend(it["id"] for it in itens if it["id"] not in top)
+    edicao["top"] = top[:cfg.get("top_overall", 5)]
+    edicao["headline"] = "; ".join(it["title"] for it in itens[:3])
+    edicao["x_trends"] = reparar.limpar_trends(edicao.get("x_trends") or [], itens)
+    return edicao
 
 
 def main():
@@ -421,13 +464,14 @@ def main():
     coleta = json.loads(col_path.read_text(encoding="utf-8")) if col_path.exists() else {"portais": []}
     edicao, rel = reparar.reparar(edicao, cfg, google=True)
     edicao, rel_itens = reparar_itens_reprovados(edicao, coleta)
+    completar_editorias(edicao, coleta, cfg)
     ed_path.write_text(json.dumps(edicao, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     print("reparo " + json.dumps(rel, ensure_ascii=False))
     print("reparo_itens " + json.dumps(rel_itens, ensure_ascii=False))
     for d in rel_itens.get("descartados") or []:
         print(f"item descartado: {d.get('titulo')} ({d.get('motivo')})")
     graves = list(reparar.conferir_graves(edicao, cfg))
-    erros, avisos, metricas = conferir(edicao, coleta) if coleta.get("portais") is not None else ([], [], {})
+    erros, avisos, metricas = conferir(edicao, coleta, cfg) if coleta.get("portais") is not None else ([], [], {})
     # link fora da coleta e número ausente da manchete continuam aviso:
     # depois do reparo o endereço já é o do portal, não o do Google da coleta.
     bloqueantes = erros_bloqueantes(erros)
@@ -705,7 +749,7 @@ def _self_test():
     erros_m, _, _ = conferir({"items": [item_manaus] + extras}, _coleta_de_itens(item_manaus, *extras))
     assert any("assuntos misturados" in e and "Manaus" in e for e in erros_m), erros_m
 
-    # Reparo descarta o veículo misturado e reconstitui 5 frases ancoradas; a edição segue.
+    # Reparo descarta o veículo misturado e reconstitui um resumo ancorado.
     fontes5 = []
     descricoes = [
         "O governo brasileiro criticou a decisão dos Estados Unidos de propor novas tarifas de importação sobre produtos brasileiros.",
@@ -738,7 +782,7 @@ def _self_test():
     consertado = next(i for i in ed_rep["items"] if i["id"] == "tarifas-reparo")
     assert "Manaus" not in (consertado.get("summary") or "")
     assert "Leia mais" not in (consertado.get("summary") or "")
-    assert len(_frases(consertado["summary"])) == 5
+    assert 1 <= len(_frases(consertado["summary"])) <= notas.MAX_FRASES_RESUMO
     erros_r, _, _ = conferir(ed_rep, _coleta_de_itens(*ed_rep["items"]))
     assert not any("assuntos misturados" in e and "tarifas-reparo" in e or (consertado["title"] in e and "assuntos misturados" in e) for e in erros_r), erros_r
     assert not any("frase sem manchete de apoio" in e and consertado["title"] in e for e in erros_r), erros_r
@@ -784,7 +828,7 @@ def _self_test():
     erros_bh, _, _ = conferir({"items": [item_bh] + extras}, _coleta_de_itens(item_bh, *extras))
     assert not any("assuntos misturados" in e and "28 anos" in e for e in erros_bh), erros_bh
 
-    # 1. resumo de 2 frases é erro bloqueante; o reparo descarta se não dá para completar 5
+    # Uma frase sem apoio é bloqueada; um único detalhe verificável salva o item.
     curto_ibge = {
         "id": "ibge-curto",
         "segment": "educacao",
@@ -798,9 +842,9 @@ def _self_test():
         }],
     }
     erros_ib, _, _ = conferir({"items": [curto_ibge] + extras}, _coleta_de_itens(curto_ibge, *extras))
-    assert any(e.startswith("resumo curto:") and "IBGE" in e for e in erros_bloqueantes(erros_ib)), erros_ib
+    assert any(e.startswith("frase sem manchete de apoio:") and "Bahia" in e for e in erros_bloqueantes(erros_ib)), erros_ib
     ed_ib, rel_ib = reparar_itens_reprovados({"items": [curto_ibge] + extras}, _coleta_de_itens(curto_ibge, *extras))
-    assert all(i["id"] != "ibge-curto" for i in ed_ib["items"])
+    assert next(i["summary"] for i in ed_ib["items"] if i["id"] == "ibge-curto") == "A Bahia oferece mais vagas."
 
     # 2. lixo de YouTube no resumo é bloqueante; título perde hashtag no reparo de notas
     assert "JR24H" not in notas.limpa_manchete("Temporais no PR atingem 50 cidades. #JR24H #Shorts")
@@ -870,6 +914,28 @@ def _self_test():
         assert not reparar.resumo_curto(ft)
     else:
         assert rel_ft["descartados"]
+
+    cabecalho = "Padre Julio Lancellotti é atingido por spray de pimenta"
+    repetida = f"{cabecalho} {cabecalho} Pleno."
+    assert not notas.limpar_frase_resumo(repetida)
+    maioridade = {
+        "title": "Relator apresenta parecer pela redução da maioridade penal para 16 anos",
+        "segment": "politica",
+        "summary": repetida + " Uma entrevista mencionou Julio Lancellotti e a Guarda Civil.",
+    }
+    padre = {
+        "title": cabecalho, "segment": "seguranca",
+        "summary": repetida + " A Guarda Civil usou spray de pimenta perto da paróquia.",
+    }
+    assert not reparar._mesmo_item(maioridade, padre)
+    assert not notas.frases_distintas([cabecalho + "."], cabecalho)
+    detail = "A ação ocorreu perto da paróquia durante a distribuição de alimentos."
+    assert len(notas.frases_distintas([repetida, detail, detail], cabecalho)) == 1
+    conf = {"segments": [{"key": "educacao", "min_items": 2}, {"key": "ciencia", "min_items": 2}]}
+    falhas = erros_bloqueantes(conferir({"items": [], "top": ["sumiu"]}, {}, conf)[0])
+    assert any("educacao tem 0/2" in f for f in falhas)
+    assert any("ciencia tem 0/2" in f for f in falhas)
+    assert "destaque sem item correspondente" in falhas
 
     print("qa_edicao: ok")
 
