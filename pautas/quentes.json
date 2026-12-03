@@ -1,6 +1,76 @@
 {
   "alerts": [
     {
+      "time": "2026-12-03T11:55:36-03:00",
+      "published": "2026-12-03T09:30:02-03:00",
+      "title": "Congresso promulga PEC da Segurança Pública com Lula e Alckmin",
+      "fact": "O Congresso marcou para esta quinta-feira a promulgação da PEC da Segurança Pública. O texto inclui o Sistema Único de Segurança Pública na Constituição e amplia a atuação conjunta contra o crime organizado. Lula e Alckmin participaram da cerimônia no plenário do Senado.",
+      "sources": [
+        {
+          "name": "CBN",
+          "url": "https://cbn.globo.com/politica/noticia/2026/12/03/lula-e-alckmin-participam-de-promulgacao-da-pec-da-seguranca-publica-no-congresso-nesta-quinta-3.ghtml"
+        },
+        {
+          "name": "UOL",
+          "url": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/03/alckmin-ministerio-seguranca-publica-policiais-civis-militares-e-federais.ghtm"
+        }
+      ],
+      "suggestion": "Roteiro para teleprompter, 12h30, formato direto e firme",
+      "hook": "PEC da Segurança Pública é promulgada com presença de Lula e Alckmin; entenda o que muda",
+      "script": "O Congresso promulgou hoje a PEC da Segurança Pública, que inclui o Sistema Único de Segurança Pública na Constituição e fortalece a ação contra o crime organizado. Lula e Alckmin participaram da cerimônia. Essa medida é fundamental para dar mais respaldo legal e estrutura para as forças de segurança. Como você avalia essa iniciativa para o combate à criminalidade?",
+      "timeline": {
+        "rende": "alto",
+        "angle": "Enquadramento conservador valorizando a segurança pública e a atuação do governo na área"
+      },
+      "image_prompt": "Crie uma ilustração editorial vertical 4:5 (1080x1350), estilo charge política em HQ / graphic novel, traço de nanquim marcado, hachuras e sombreamento chapado, paleta quente e dessaturada. Aparecem Lula (presidente) e Geraldo Alckmin (ministro da Segurança Pública) lado a lado, em pose de assinatura ou entrega de documento, expressões firmes e confiantes. Fundo com o plenário do Senado ao fundo, com elementos simbólicos do Congresso Nacional. Texto no alto: \"PEC da Segurança Pública promulgada\" em branco, caixa condensada. Em destaque amarelo: \"Sistema Único na Constituição\". No rodapé, centralizado, em letras pequenas e discretas: \"Siga\" + ícone do Instagram + \"@rogerrio\" + ícone do X + \"@rogerrioX\". Se não puder retratar essas pessoas, use silhuetas reconhecíveis pelo contexto e mantenha o resto da composição."
+    },
+    {
+      "time": "2026-12-03T11:55:36-03:00",
+      "published": "2026-12-03T09:28:17-03:00",
+      "title": "Senado aprova projeto que proíbe alterações no texto da Bíblia",
+      "fact": "O Senado aprovou projeto que restringe alterações no texto da Bíblia, mantendo a liberdade de tradução a partir de manuscritos reconhecidos pelas igrejas cristãs. O projeto segue para sanção presidencial, garantindo proteção à integridade das escrituras.",
+      "sources": [
+        {
+          "name": "InfoMoney",
+          "url": "https://www.infomoney.com.br/politica/senado-aprova-projeto-que-proibe-alteracoes-na-biblia-veja-o-que-sera-permitido/"
+        },
+        {
+          "name": "Gazeta do Povo",
+          "url": "https://www.gazetadopovo.com.br/vida-e-cidadania/senado-aprova-projeto-que-proibe-alteracoes-na-biblia/"
+        }
+      ],
+      "suggestion": "Texto para redes sociais e teleprompter, 13h, tom firme e respeitoso",
+      "hook": "Senado protege texto da Bíblia e limita alterações; projeto segue para sanção",
+      "script": "O Senado aprovou projeto que proíbe alterações no texto da Bíblia, preservando sua integridade e respeitando as traduções reconhecidas pelas igrejas. Essa medida reforça o respeito às tradições cristãs e protege um dos pilares da nossa cultura. Você concorda que a Bíblia deve ter seu texto preservado contra alterações indevidas?",
+      "timeline": {
+        "rende": "médio",
+        "angle": "Enquadramento conservador valorizando a proteção dos valores cristãos e da tradição religiosa"
+      }
+    },
+    {
+      "time": "2026-12-03T11:55:36-03:00",
+      "published": "2026-12-03T11:41:16-03:00",
+      "title": "PGR pede fim do inquérito sobre suposta interferência de Bolsonaro na PF",
+      "fact": "A Procuradoria-Geral da República pediu o arquivamento do inquérito que investigava suposta interferência do ex-presidente Bolsonaro na Polícia Federal. O inquérito foi aberto após acusações feitas por Moro, ex-ministro da Justiça, mas a PGR concluiu que não há elementos suficientes para prosseguir.",
+      "sources": [
+        {
+          "name": "Diário do Poder",
+          "url": "https://diariodopoder.com.br/brasil-e-regioes/e07-brasil/pgr-decreta-fim-do-inquerito-que-investiga-suposta-interferencia-de-bolsonaro-na-pf"
+        },
+        {
+          "name": "Gazeta do Povo",
+          "url": "https://www.gazetadopovo.com.br/republica/pgr-defende-fim-de-inquerito-sobre-suposta-interferencia-de-bolsonaro-na-pf/"
+        }
+      ],
+      "suggestion": "Roteiro para teleprompter e texto para redes sociais, 14h, tom direto e de defesa",
+      "hook": "PGR pede arquivamento de inquérito que investigava Bolsonaro por suposta interferência na PF",
+      "script": "A Procuradoria-Geral da República pediu o fim do inquérito que investigava uma suposta interferência de Bolsonaro na Polícia Federal. A investigação, aberta após acusações do ex-ministro Moro, não encontrou provas suficientes para continuar. Essa decisão reforça a necessidade de respeitar a presunção de inocência e evitar perseguições políticas. O que você acha dessa decisão da PGR?",
+      "timeline": {
+        "rende": "alto",
+        "angle": "Enquadramento favorável a Bolsonaro, destacando a defesa da legalidade e o combate a investigações sem provas"
+      }
+    },
+    {
       "time": "2026-12-02T06:30:10-03:00",
       "published": "2026-12-02T03:37:47-03:00",
       "title": "Inmet emite alerta laranja de tempestade para o Centro-Sul do país",
