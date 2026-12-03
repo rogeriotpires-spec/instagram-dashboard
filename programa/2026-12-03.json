@@ -2,8 +2,8 @@
   "date": "2026-12-03",
   "generated": "2026-12-03T10:21:03-03:00",
   "programa": "Conversa Timeline",
-  "titulo": "PSD oficializa indicações para Agricultura e Cidades; Senado protege Bíblia e PIB recua",
-  "abertura": "O PSD oficializou a indicação de Domingos Neto para o Ministério da Agricultura e negocia Kassab para o Ministério das Cidades, com decisão final aguardada em reunião com Lula. O Senado aprovou projeto que protege o texto original da Bíblia, reforçando valores cristãos. O PIB brasileiro voltou a recuar no terceiro trimestre, com queda no consumo e investimentos. Na Amazônia, facções criminosas ampliam sua presença em centenas de municípios.",
+  "titulo": "PIB brasileiro recua 0,4% no terceiro trimestre; Trabuco enfrenta batalha fiscal; recorde de incêndios na Amazônia",
+  "abertura": "O PIB brasileiro teve sua primeira queda trimestral em cinco anos, com retração de 0,4% no terceiro trimestre, reflexo da alta dos juros e do endividamento das famílias. Enquanto isso, Trabuco, o banqueiro de confiança de Lula, segue no centro da batalha para conter as despesas obrigatórias do governo. Também destacamos o recorde de focos de incêndio na Amazônia em novembro, o maior em 22 anos, que reforça a urgência de proteger nossa floresta.",
   "agenda": [
     {
       "time": "11:00",
@@ -143,6 +143,117 @@
           "url": "https://www.cnnbrasil.com.br/politica/psd-deve-assumir-cidades-e-agricultura-com-kassab-e-domingos-neto/"
         }
       ]
+    },
+    {
+      "id": "13",
+      "bloco": "Meio ambiente",
+      "titulo": "Amazônia brasileira registra recorde de focos de incêndio em novembro",
+      "subtitulo": "Le Monde destaca maior número de focos para o mês em 22 anos",
+      "resumo": "A Amazônia brasileira teve mais de 21,5 mil focos de incêndio em novembro, segundo monitoramento por satélite. Foi o maior número registrado para esse mês em 22 anos. O aumento dos incêndios preocupa pela ameaça à floresta e à biodiversidade. O dado reforça a necessidade de políticas eficazes de proteção ambiental. O registro é um alerta para o combate ao desmatamento ilegal e às queimadas na região.",
+      "contexto": [
+        "Monitoramento por satélite indica aumento dos focos de fogo na Amazônia.",
+        "O número de incêndios em novembro é o maior desde 2004.",
+        "A preservação da floresta é fundamental para o equilíbrio ambiental e climático.",
+        "O combate a queimadas e desmatamento é prioridade para a segurança nacional."
+      ],
+      "angulo": [
+        "O recorde de incêndios mostra a urgência de ações firmes contra o desmatamento.",
+        "A Amazônia é patrimônio nacional e estratégico para o Brasil e o mundo.",
+        "A proteção ambiental deve ser alinhada com o desenvolvimento sustentável e a segurança.",
+        "O aumento dos focos de fogo exige reforço na fiscalização e políticas públicas."
+      ],
+      "perguntas": [
+        "Quais são as principais causas do aumento dos incêndios na Amazônia em novembro?",
+        "Como o governo pode intensificar a proteção da floresta contra queimadas?",
+        "Quais os impactos ambientais e sociais do recorde de focos de incêndio?",
+        "Que medidas a sociedade civil pode apoiar para preservar a Amazônia?"
+      ],
+      "fontes": [
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/planete/article/2026/12/02/l-amazonie-bresilienne-a-subi-un-nombre-record-d-incendies-pour-un-mois-de-novembre-en-vingt-deux-ans_6817487_3244.html"
+        }
+      ],
+      "avulsa": true,
+      "destaque": true,
+      "pedido": "Le Monde relata recorde de focos de incêndio em novembro na Amazônia brasileira https://www.lemonde.fr/planete/article/2026/12/02/l-amazonie-bresilienne-a-subi-un-nombre-record-d-incendies-pour-un-mois-de-novembre-en-vingt-deux-ans_6817487_3244.html",
+      "atencao": "Complementa o item 8 (Le Monde destaca recorde de focos de fogo na Amazônia em novembro)",
+      "issue": 227
+    },
+    {
+      "id": "14",
+      "bloco": "Economia",
+      "titulo": "Trabuco, banqueiro de confiança de Lula, enfrenta desafio fiscal no Brasil",
+      "subtitulo": "Banco liderado por Trabuco atua em meio a batalha para conter despesas obrigatórias do governo",
+      "resumo": "Trabuco, banqueiro em quem Lula confia, está no centro da batalha fiscal brasileira. O governo enfrenta dificuldades para conter despesas obrigatórias que pressionam as contas públicas. A atuação do banco de Trabuco é estratégica para o ajuste fiscal. A gestão fiscal é crucial para a estabilidade econômica do país. O cenário exige medidas firmes para equilibrar receitas e despesas.",
+      "contexto": [
+        "Pressão crescente sobre as contas públicas brasileiras",
+        "Necessidade de ajuste fiscal para conter despesas obrigatórias",
+        "Banco de Trabuco tem papel relevante na estratégia econômica do governo"
+      ],
+      "angulo": [
+        "Trabuco é peça-chave na estratégia fiscal do governo Lula",
+        "A batalha fiscal exige liderança e experiência do setor financeiro",
+        "A estabilidade econômica depende do sucesso do ajuste fiscal"
+      ],
+      "perguntas": [
+        "Qual o impacto da atuação de Trabuco na política fiscal do governo?",
+        "Como o banco de Trabuco contribui para o ajuste das contas públicas?",
+        "Quais os desafios enfrentados na contenção das despesas obrigatórias?"
+      ],
+      "fontes": [
+        {
+          "name": "Bloomberg",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-03/trabuco-the-banker-lula-trusts-faces-brazil-s-fiscal-battle"
+        }
+      ],
+      "avulsa": true,
+      "destaque": true,
+      "pedido": "Trabuco, o banqueiro em quem Lula confia, enfrenta batalha fiscal do Brasil https://www.bloomberg.com/news/articles/2026-12-03/trabuco-the-banker-lula-trusts-faces-brazil-s-fiscal-battle",
+      "issue": 226
+    },
+    {
+      "id": "15",
+      "bloco": "Economia",
+      "titulo": "PIB brasileiro recua 0,4% no terceiro trimestre, primeira queda em cinco anos",
+      "subtitulo": "Alta dos juros e endividamento freiam consumo e investimento, gerando risco de recessão",
+      "resumo": "O Produto Interno Bruto (PIB) do Brasil caiu 0,4% no terceiro trimestre em relação ao trimestre anterior, segundo dados do IBGE. Essa é a primeira retração trimestral desde o segundo trimestre de 2021. A alta da taxa de juros, atualmente em 13,75%, tem impactado negativamente o consumo das famílias e os investimentos empresariais. O endividamento das famílias e do Estado está em níveis elevados, pressionando a economia. O governo reconhece a dificuldade de atingir a meta de crescimento anual de 1,9% e prepara medidas econômicas para reverter o cenário.",
+      "contexto": [
+        "Primeira queda trimestral do PIB desde 2021, período de pandemia",
+        "Taxa de juros em 13,75%, uma das mais altas do mundo",
+        "Endividamento elevado de famílias e do setor público",
+        "Consumo e investimento em retração",
+        "Governo revisou para baixo a previsão de crescimento para 2027"
+      ],
+      "angulo": [
+        "Alta dos juros freia a atividade econômica e gera risco de recessão",
+        "Endividamento recorde limita capacidade de consumo das famílias",
+        "Governo admite cenário difícil e prepara pacote de medidas econômicas",
+        "Indicativo de que política econômica atual precisa ajustes para retomar crescimento"
+      ],
+      "perguntas": [
+        "Quais medidas o governo pode adotar para estimular o crescimento econômico?",
+        "Como o alto endividamento das famílias afeta a recuperação do consumo?",
+        "Qual o impacto da alta taxa de juros sobre os investimentos no país?"
+      ],
+      "fontes": [
+        {
+          "name": "El País",
+          "url": "https://elpais.com/america/2026-12-02/la-economia-de-brasil-pierde-fuerza-y-cae-por-primera-vez-en-cinco-anos.html"
+        },
+        {
+          "name": "Clarín",
+          "url": "https://www.clarin.com/mundo/economia-brasil-contrajo-04-tercer-trimestre-sufrio-primera-caida-anos_0_Sa9fYXKuDk.html"
+        },
+        {
+          "name": "La Nación",
+          "url": "https://www.lanacion.com.ar/el-mundo/brasil-sufrio-su-primera-contraccion-economica-en-cinco-anos-mientras-sigue-la-preocupacion-por-el-nid02122026/"
+        }
+      ],
+      "avulsa": true,
+      "destaque": true,
+      "pedido": "El País destaca primeira queda trimestral do PIB brasileiro em cinco anos https://elpais.com/america/2026-12-02/la-economia-de-brasil-pierde-fuerza-y-cae-por-primera-vez-en-cinco-anos.html https://www.clarin.com/mundo/economia-brasil-contrajo-04-tercer-trimestre-sufrio-primera-caida-anos_0_Sa9fYXKuDk.html https://www.bloomberg.com/news/articles/2026-12-02/brazil-s-economy-contracts-under-ultra-tight-monetary-policy https://www.lanacion.com.ar/el-mundo/brasil-sufrio-su-primera-contraccion-economica-en-cinco-anos-mientras-sigue-la-preocupacion-por-el-nid02122026/",
+      "issue": 225
     },
     {
       "id": "pib-terceiro-trimestre",
@@ -499,5 +610,5 @@
       "titulo": "Curto-circuito provoca incêndio e paralisação de trens na região do Brás"
     }
   ],
-  "atualizado": "2026-12-03T11:55:36-03:00"
+  "atualizado": "2026-12-03T11:56:53-03:00"
 }
