@@ -1,47 +1,47 @@
 {
-  "generated": "2026-12-02T03:05:02-03:00",
+  "generated": "2026-12-03T05:40:32-03:00",
   "dias": 30,
   "period": {
-    "start": "2026-11-02",
-    "end": "2026-12-01"
+    "start": "2026-11-03",
+    "end": "2026-12-02"
   },
-  "compare": "2026-10-03 a 2026-11-01",
-  "headline": "Em 30 dias, 5.707.926 views (-76,0%) e 18.264 comentários (-50,0%) em 27 posts, com queda de 78,0% em novos seguidores.",
+  "compare": "2026-10-04 a 2026-11-02",
+  "headline": "No período de 03/11 a 02/12/2026, o perfil teve 5.318.503 views, 141.230 shares e 16.835 comentários, com queda de até 81,3% em alcance médio e 78,8% em novos seguidores.",
   "kpis": [
     {
       "label": "Views recebidas pela conta",
-      "value": "5,71 mi",
-      "delta": "−76%",
-      "dir": "down"
-    },
-    {
-      "label": "Novos seguidores",
-      "value": "7.512",
+      "value": "5,32 mi",
       "delta": "−78%",
       "dir": "down"
     },
     {
+      "label": "Novos seguidores",
+      "value": "7.275",
+      "delta": "−78,8%",
+      "dir": "down"
+    },
+    {
       "label": "Deixaram de seguir",
-      "value": "1.433",
-      "delta": "−1,2%",
+      "value": "1.397",
+      "delta": "−7,7%",
       "dir": "up"
     },
     {
       "label": "Compartilhamentos recebidos",
-      "value": "168 mil",
-      "delta": "−61,8%",
+      "value": "141 mil",
+      "delta": "−69,9%",
       "dir": "down"
     },
     {
       "label": "Comentários recebidos",
-      "value": "18.264",
-      "delta": "−50%",
+      "value": "16.835",
+      "delta": "−56,2%",
       "dir": "down"
     },
     {
       "label": "Alcance médio por dia",
-      "value": "49.575",
-      "delta": "−81,2%",
+      "value": "48.921",
+      "delta": "−81,3%",
       "dir": "down"
     }
   ],
@@ -50,57 +50,57 @@
       "title": "O que funcionou",
       "status": "warn",
       "status_label": "Ajustar",
-      "diagnosis": "Posts de opinião como 'Agora sim, ninguém invade minha internet!' geraram 32 seguidores e bom alcance, mostrando potencial em temas pessoais e opinativos.",
+      "diagnosis": "Posts como 'Engraçadinhos?' (Df-_XyhsPuG) alcançaram 523.804 views e 12.283 compartilhamentos, mostrando força em vídeos curtos políticos.",
       "actions": [
-        "Aumente a frequência de posts de opinião.",
-        "Explore formatos variados para esses temas.",
-        "Engaje seguidores com chamadas para ação."
+        "Focar em reels com temas políticos fortes.",
+        "Aumentar a produção de vídeos curtos e dinâmicos.",
+        "Aproveitar temas que geram alto compartilhamento."
       ],
       "posts": [
-        "DgFjjHAt7c_"
+        "Df-_XyhsPuG"
       ]
     },
     {
       "title": "O que não funcionou",
       "status": "bad",
       "status_label": "Atenção",
-      "diagnosis": "Queda acentuada em views (-76%) e novos seguidores (-78%) indica perda de alcance e atração. Postagens recentes como 'A picanha virou abóbora...' tiveram baixo desempenho.",
+      "diagnosis": "Queda de 75,7% em saves e 78% em views, além de redução de 78,8% em novos seguidores, indicando perda de engajamento e crescimento.",
       "actions": [
-        "Revise estratégia de conteúdo para ampliar alcance.",
-        "Invista em reels com maior potencial viral.",
-        "Reforce promoção cruzada em outras redes."
+        "Revisar calendário editorial para temas mais atraentes.",
+        "Incrementar chamadas para salvar e compartilhar.",
+        "Analisar concorrentes para identificar oportunidades."
       ],
       "posts": [
+        "Dgdr3BhNhzx",
         "DgaLqCPth7L"
       ]
     },
     {
-      "title": "Maior aumento: seguidores em post de opinião",
-      "status": "good",
-      "status_label": "Repetir",
-      "diagnosis": "Posts de opinião como 'Agora sim, ninguém invade minha internet!' e 'O brasileiro já entrou na escala 6 por 1.' atraíram seguidores consistentemente.",
+      "title": "Maior queda em alcance médio",
+      "status": "bad",
+      "status_label": "Atenção",
+      "diagnosis": "Alcance médio diário caiu 81,3%, afetando visibilidade e engajamento geral.",
       "actions": [
-        "Produza mais conteúdo opinativo.",
-        "Use imagens e textos que provoquem reflexão.",
-        "Estimule compartilhamentos para ampliar alcance."
+        "Testar novos horários e formatos de postagem.",
+        "Investir em parcerias para ampliar alcance.",
+        "Criar conteúdos virais para recuperação rápida."
       ],
       "posts": [
-        "DgFjjHAt7c_",
-        "Df8HkZuNtxs"
+        "Dgdr3BhNhzx"
       ]
     },
     {
-      "title": "Maior queda: engajamento geral",
-      "status": "bad",
-      "status_label": "Atenção",
-      "diagnosis": "Engajamento geral caiu, com menos shares e saves, e posts com baixo desempenho como 'Zumbi resistiu.' com 5.401 views e 9 comentários.",
+      "title": "Posts com mais seguidores ganhos",
+      "status": "good",
+      "status_label": "Repetir",
+      "diagnosis": "Post 'Agora sim, ninguém invade minha internet!' (DgFjjHAt7c_) gerou 32 novos seguidores, mostrando potencial em opinião com engajamento.",
       "actions": [
-        "Ajuste temas para maior relevância.",
-        "Teste novos formatos e horários.",
-        "Incentive interações com perguntas e enquetes."
+        "Produzir mais posts de opinião com apelo pessoal.",
+        "Estimular seguidores a compartilhar e seguir.",
+        "Monitorar temas que atraem seguidores."
       ],
       "posts": [
-        "Df96zRdtevy"
+        "DgFjjHAt7c_"
       ]
     }
   ]

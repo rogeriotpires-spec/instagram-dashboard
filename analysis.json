@@ -1,105 +1,105 @@
 {
-  "generated": "2026-12-02T03:05:02-03:00",
+  "generated": "2026-12-03T05:40:32-03:00",
   "period": {
-    "start": "2026-11-25",
-    "end": "2026-12-01"
+    "start": "2026-11-26",
+    "end": "2026-12-02"
   },
   "compare": {
-    "start": "2026-11-18",
-    "end": "2026-11-24"
+    "start": "2026-11-19",
+    "end": "2026-11-25"
   },
-  "headline": "Em 7 dias, 1.370.321 views (-9,7%) e 8.151 comentários (+92,4%) em 5 posts, com queda de 60,8% em novos seguidores.",
+  "headline": "Na semana de 26/11 a 02/12/2026, foram 1.248.518 views, 17.478 shares e 6.505 comentários, com queda de até 74% em alcance médio e 65,8% em novos seguidores.",
   "kpis": [
     {
       "label": "Views recebidas pela conta",
-      "value": "1,37 mi",
-      "delta": "−9,7%",
+      "value": "1,25 mi",
+      "delta": "−26,7%",
       "dir": "down"
     },
     {
       "label": "Novos seguidores",
-      "value": "693",
-      "delta": "−60,8%",
+      "value": "614",
+      "delta": "−65,8%",
       "dir": "down"
     },
     {
       "label": "Deixaram de seguir",
-      "value": "280",
-      "delta": "−26,7%",
+      "value": "268",
+      "delta": "−29,7%",
       "dir": "up"
     },
     {
       "label": "Compartilhamentos recebidos",
-      "value": "20.533",
-      "delta": "−34,5%",
+      "value": "17.478",
+      "delta": "−46,7%",
       "dir": "down"
     },
     {
       "label": "Comentários recebidos",
-      "value": "8.151",
-      "delta": "+92,4%",
+      "value": "6.505",
+      "delta": "+5,1%",
       "dir": "up"
     },
     {
       "label": "Alcance médio por dia",
-      "value": "19.373",
-      "delta": "−72,6%",
+      "value": "18.340",
+      "delta": "−74%",
       "dir": "down"
     }
   ],
   "cards": [
     {
       "title": "O que funcionou",
-      "status": "good",
-      "status_label": "Repetir",
-      "diagnosis": "Comentários cresceram 92,4%, com destaque para o post 'Senhoras e senhores, vossa alteza real: Elisabeth!!' que teve 132 comentários e 13 seguidores ganhos.",
+      "status": "warn",
+      "status_label": "Ajustar",
+      "diagnosis": "Posts como o reel 'Hoje a Espanha conta voto no papel.' (DgVx38JtMGm) alcançaram 68.981 views e 3.724 compartilhamentos, mostrando potencial em temas políticos atuais.",
       "actions": [
-        "Estimule debates nos posts para manter alta interação.",
-        "Produza mais conteúdo opinativo que gera comentários.",
-        "Use carrosséis para aprofundar temas e engajar."
+        "Priorizar temas políticos relevantes e atuais.",
+        "Explorar formatos de reels que geram mais compartilhamentos.",
+        "Incentivar comentários para aumentar engajamento."
       ],
       "posts": [
-        "DgOeEGTDF8W"
+        "DgVx38JtMGm"
       ]
     },
     {
       "title": "O que não funcionou",
       "status": "bad",
       "status_label": "Atenção",
-      "diagnosis": "Views caíram 9,7% e shares tiveram queda de 34,5%, além da perda de 60,8% em novos seguidores, indicando necessidade de ajustes na atração e retenção.",
+      "diagnosis": "Queda de 46,7% em compartilhamentos e 74% em alcance médio, além de redução de 65,8% em novos seguidores, sinalizando perda de tração.",
       "actions": [
-        "Avalie temas que atraem seguidores e ajuste o calendário editorial.",
-        "Invista em reels com maior potencial de compartilhamento.",
-        "Reforce chamadas para ação para seguir o perfil."
+        "Reavaliar temas e formatos para reconquistar seguidores.",
+        "Aumentar frequência de posts para manter presença.",
+        "Investir em interações para recuperar alcance."
       ],
       "posts": [
+        "Dgdr3BhNhzx",
         "DgaLqCPth7L"
       ]
     },
     {
-      "title": "Maior aumento: comentários",
+      "title": "Maior aumento em comentários",
       "status": "good",
       "status_label": "Repetir",
-      "diagnosis": "Comentários quase dobraram, impulsionados por posts como 'Senhoras e senhores, vossa alteza real: Elisabeth!!' e 'Hoje a Espanha conta voto no papel.'",
+      "diagnosis": "Comentários cresceram 5,1%, impulsionados por posts como 'Senhoras e senhores, vossa alteza real: Elisabeth!!' (DgOeEGTDF8W) com 132 comentários.",
       "actions": [
-        "Continue a promover temas que geram debate.",
-        "Responda comentários para aumentar engajamento.",
-        "Use perguntas e enquetes para estimular participação."
+        "Estimular debates em posts de opinião.",
+        "Criar conteúdos que provoquem respostas e discussões.",
+        "Responder comentários para manter engajamento."
       ],
       "posts": [
-        "DgOeEGTDF8W",
-        "DgVx38JtMGm"
+        "DgOeEGTDF8W"
       ]
     },
     {
-      "title": "Maior queda: novos seguidores",
+      "title": "Queda expressiva em novos seguidores",
       "status": "bad",
       "status_label": "Atenção",
-      "diagnosis": "Novos seguidores caíram 60,8%, mesmo com aumento nos comentários, sugerindo que o conteúdo não está convertendo visitantes em seguidores.",
+      "diagnosis": "Novos seguidores caíram 65,8%, com perda também de 29,7% em seguidores perdidos, indicando menor crescimento líquido.",
       "actions": [
-        "Inclua chamadas claras para seguir o perfil.",
-        "Ofereça conteúdo exclusivo para seguidores.",
-        "Analise a jornada do usuário para identificar barreiras."
+        "Promover conteúdos que incentivem seguir o perfil.",
+        "Utilizar chamadas para ação claras para seguir.",
+        "Analisar perfil do público para ajustar conteúdo."
       ],
       "posts": [
         "DgOeEGTDF8W"

@@ -1,18 +1,18 @@
 {
-  "generated": "2026-12-02T03:05:02-03:00",
+  "generated": "2026-12-03T05:40:32-03:00",
   "dias": 1,
   "period": {
-    "start": "2026-12-01",
-    "end": "2026-12-01"
+    "start": "2026-12-02",
+    "end": "2026-12-02"
   },
   "compare": "média dos 7 dias anteriores",
-  "headline": "Em 1 dia, 303.854 views (+55,7%) e 1.602 comentários (+37,1%) em 1 reel.",
+  "headline": "No dia 02/12/2026, o post teve 116.212 views, 828 shares e 538 comentários, queda de até 82,1% em alcance médio comparado à média da semana anterior.",
   "kpis": [
     {
       "label": "Views recebidas pela conta",
-      "value": "304 mil",
-      "delta": "+55,7%",
-      "dir": "up"
+      "value": "116 mil",
+      "delta": "−41%",
+      "dir": "down"
     },
     {
       "label": "Novos seguidores",
@@ -28,77 +28,78 @@
     },
     {
       "label": "Compartilhamentos recebidos",
-      "value": "2.603",
-      "delta": "−31,6%",
+      "value": "828",
+      "delta": "−71,8%",
       "dir": "down"
     },
     {
       "label": "Comentários recebidos",
-      "value": "1.602",
-      "delta": "+37,1%",
-      "dir": "up"
+      "value": "538",
+      "delta": "−53,8%",
+      "dir": "down"
     },
     {
       "label": "Alcance médio por dia",
-      "value": "9.106",
-      "delta": "−61,9%",
+      "value": "3.471",
+      "delta": "−82,1%",
       "dir": "down"
     }
   ],
   "cards": [
     {
       "title": "O que funcionou",
-      "status": "good",
-      "status_label": "Repetir",
-      "diagnosis": "O único post do dia foi o reel 'A picanha virou abóbora, ovo e agora vai virar inseto.' com 2.881 views e 8 comentários, superando a média da semana anterior em views e comentários.",
+      "status": "warn",
+      "status_label": "Ajustar",
+      "diagnosis": "O único post do dia, um reel sobre empregos em outubro (Dgdr3BhNhzx), teve 381 views e 3 compartilhamentos, números baixos para o padrão recente.",
       "actions": [
-        "Produza mais reels curtos com temas políticos atuais.",
-        "Mantenha o formato de vídeo dinâmico e direto.",
-        "Explore temas que gerem comentários para aumentar o engajamento."
+        "Aumentar frequência de posts para testar engajamento.",
+        "Investir em temas mais atrativos e formatos que gerem mais alcance.",
+        "Analisar horários de publicação para otimizar alcance."
       ],
       "posts": [
-        "DgaLqCPth7L"
+        "Dgdr3BhNhzx"
       ]
     },
     {
       "title": "O que não funcionou",
-      "status": "warn",
-      "status_label": "Ajustar",
-      "diagnosis": "Apesar do aumento em views e comentários, os shares caíram 31,6% e o alcance médio diário caiu 61,9%, indicando menor distribuição do conteúdo.",
-      "actions": [
-        "Incentive o compartilhamento com chamadas claras.",
-        "Teste horários diferentes para publicação.",
-        "Avalie o uso de legendas para ampliar o alcance."
-      ],
-      "posts": [
-        "DgaLqCPth7L"
-      ]
-    },
-    {
-      "title": "Maior aumento: views",
-      "status": "good",
-      "status_label": "Repetir",
-      "diagnosis": "Views subiram 55,7% em relação à média dos 7 dias anteriores, impulsionadas pelo reel do dia 1.",
-      "actions": [
-        "Continue investindo em reels com temas políticos.",
-        "Monitore o desempenho para identificar padrões de sucesso."
-      ],
-      "posts": [
-        "DgaLqCPth7L"
-      ]
-    },
-    {
-      "title": "Maior queda: alcance médio diário",
       "status": "bad",
       "status_label": "Atenção",
-      "diagnosis": "O alcance médio diário caiu 61,9%, o que pode limitar o crescimento da audiência e engajamento futuro.",
+      "diagnosis": "Queda acentuada em todos os indicadores: -41% views, -71,8% shares, -53,8% comentários e -82,1% alcance médio em relação à semana anterior.",
       "actions": [
-        "Revise estratégias de distribuição e hashtags.",
-        "Considere parcerias para ampliar alcance.",
-        "Analise se o conteúdo está alinhado com o público-alvo."
+        "Rever estratégia de conteúdo para evitar quedas bruscas.",
+        "Monitorar concorrência e tendências para ajustar temas.",
+        "Reforçar divulgação cruzada em outras redes."
       ],
       "posts": [
-        "DgaLqCPth7L"
+        "Dgdr3BhNhzx"
+      ]
+    },
+    {
+      "title": "Maior queda em alcance médio",
+      "status": "bad",
+      "status_label": "Atenção",
+      "diagnosis": "Alcance médio diário caiu 82,1%, impactando visibilidade geral do perfil.",
+      "actions": [
+        "Testar formatos diferentes para ampliar alcance.",
+        "Ajustar horários de postagem para maior exposição.",
+        "Promover interações para aumentar contas alcançadas."
+      ],
+      "posts": [
+        "Dgdr3BhNhzx"
+      ]
+    },
+    {
+      "title": "Redução em compartilhamentos",
+      "status": "bad",
+      "status_label": "Atenção",
+      "diagnosis": "Compartilhamentos caíram 71,8%, indicando menor viralização do conteúdo recente.",
+      "actions": [
+        "Criar chamadas mais fortes para compartilhamento.",
+        "Incluir temas que gerem debates e engajamento.",
+        "Utilizar recursos visuais para atrair mais atenção."
+      ],
+      "posts": [
+        "Dgdr3BhNhzx"
       ]
     }
   ]
