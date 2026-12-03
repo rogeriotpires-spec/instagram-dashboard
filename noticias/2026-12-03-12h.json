@@ -3,7 +3,7 @@
   "generated": "2026-12-03T09:53:20-03:00",
   "gerador": "ia",
   "modelo": "gpt-4.1-mini",
-  "headline": "Congresso promulga PEC da Segurança Pública com presença de Lula e Alckmin; Produção industrial no Brasil cai 0,2% em outubro, diz IBGE; Botafogo e Internacional são rebaixados para a Série B do Brasileirão em 2027",
+  "headline": "Congresso marcou para esta quinta a promulgação da PEC da Segurança Pública; Produção industrial no Brasil cai 0,2% em outubro, diz IBGE; Botafogo e Internacional são rebaixados para a Série B do Brasileirão em 2027",
   "top": [
     "alckmin-ministro-geraldo-seguranca-publica-oficializa-lula",
     "outubro-producao-cai-industrial-ibge",
@@ -15,8 +15,8 @@
     {
       "id": "alckmin-ministro-geraldo-seguranca-publica-oficializa-lula",
       "segment": "politica",
-      "title": "Congresso promulga PEC da Segurança Pública com presença de Lula e Alckmin",
-      "summary": "O texto amplia a integração entre as forças de segurança e estabelece medidas de combate ao crime organizado. A promulgação abre caminho para a recriação do Ministério da Segurança Pública, que será comandado pelo vice-presidente Geraldo Alckmin. Emenda constitucional será promulgada em sessão no Senado; nova pasta será comandada pelo vice-presidente Geraldo Alckmin.",
+      "title": "Congresso marcou para esta quinta a promulgação da PEC da Segurança Pública",
+      "summary": "A sessão foi convocada para as 10h no plenário do Senado. O texto inclui o Sistema Único de Segurança Pública na Constituição e amplia a atuação conjunta contra o crime organizado.",
       "scores": {
         "cobertura": 10,
         "destaque": 8,
@@ -85,15 +85,21 @@
         "note": ""
       },
       "latest_source_at": "2026-12-03T09:31:53-03:00",
-      "desdobramento": "Atualização com manchete nova nas últimas 12 horas. Já tinha saído em 2026-12-02-06h."
+      "desdobramento": "Atualização com manchete nova nas últimas 12 horas. Já tinha saído em 2026-12-02-06h.",
+      "fontes_resumo": [
+        {
+          "name": "Agência Senado",
+          "url": "https://www12.senado.leg.br/noticias/materias/2026/12/01/congresso-nacional-vai-promulgar-pec-da-seguranca-publica-nesta-quinta-feira"
+        }
+      ]
     },
     {
       "id": "outubro-producao-cai-industrial-ibge",
       "segment": "economia",
       "title": "Produção industrial no Brasil cai 0,2% em outubro, diz IBGE",
-      "summary": "O setor acumula perda de 4,5% desde maio e mantém uma trajetória predominantemente negativa. Desde maio não houve avanço no setor industrial, tendo sido cinco baixas e um resultado neutro (0,0%) em julho. A produção da indústria brasileira caiu 0,2% em outubro, ante setembro, segundo a Pesquisa Industrial Mensal , Produção Física (PIM-PF), divulgada nesta quinta-feira (3) pelo Instituto Brasileiro de Geografia e Estatística (IBGE).",
+      "summary": "A produção industrial caiu 0,2% em outubro ante setembro, segundo a Pesquisa Industrial Mensal do IBGE. Desde maio, o setor acumula perda de 4,5%, com um único mês de estabilidade, em julho.",
       "scores": {
-        "cobertura": 8.0,
+        "cobertura": 8,
         "destaque": 8,
         "persistencia": 4,
         "peso_voce": 10
@@ -240,9 +246,9 @@
       "id": "ministerio-realiza-paises-justica-operacao-pirataria-digital",
       "segment": "seguranca",
       "title": "Ministério da Justiça realiza operação contra pirataria digital em 11 países",
-      "summary": "A ação ocorre em 14 estados brasileiros e outros países. São 90 mandados de busca e apreensão cumpridos. São cumpridos 19 mandados de busca e apreensão nos municípios do Rio de Janeiro, Niterói, Itaguaí e Campos dos Goytacazes.",
+      "summary": "A operação abrange 14 estados brasileiros. Dos 90 mandados de busca e apreensão, 19 são no Rio de Janeiro, em Niterói, Itaguaí e Campos dos Goytacazes.",
       "scores": {
-        "cobertura": 6.0,
+        "cobertura": 6,
         "destaque": 6,
         "persistencia": 4,
         "peso_voce": 10
@@ -287,7 +293,7 @@
       "title": "Torcedor morre em confronto entre santistas e botafoguenses em São Paulo",
       "summary": "Um homem de 23 anos morreu e outros três ficaram feridos em briga na Rodovia dos Imigrantes. A briga aconteceu horas depois da partida entre as equipes pela última rodada do Campeonato Brasileiro, disputada na Vila Belmiro. Segundo informações da Secretaria de Segurança Pública de São Paulo (SSP), os ônibus da caravana de botafoguenses acabaram surpreendidos por uma emboscada de santistas.",
       "scores": {
-        "cobertura": 6.0,
+        "cobertura": 6,
         "destaque": 6,
         "persistencia": 4,
         "peso_voce": 10
@@ -329,10 +335,10 @@
     {
       "id": "biblia-permitido-projeto-aprova-sera-alteracoes-senado-proib",
       "segment": "politica",
-      "title": "Senado aprova projeto que proíbe alterações na Bíblia; veja o que será permitido",
-      "summary": "Sessão plenária no Senado Federal. Projeto de lei que proíbe qualquer alteração na Bíblia Sagrada segue para sanção presidencial. Texto mantém a liberdade de tradução das escrituras, desde que baseada em manuscritos reconhecidos pelas igrejas cristãs.",
+      "title": "Senado aprova projeto que restringe alterações no texto da Bíblia",
+      "summary": "O projeto segue para sanção presidencial. O texto mantém a liberdade de tradução das escrituras a partir de manuscritos reconhecidos pelas igrejas cristãs.",
       "scores": {
-        "cobertura": 6.0,
+        "cobertura": 6,
         "destaque": 5,
         "persistencia": 4,
         "peso_voce": 10
@@ -373,10 +379,10 @@
     {
       "id": "quinta-moretti-pec-ajuste-fechar-fiscal-expectativa-nesta",
       "segment": "politica",
-      "title": "Moretti: expectativa do governo é fechar PEC sobre de ajuste fiscal nesta quinta",
-      "summary": "O ministro do Planejamento e Orçamento do Brasil, Bruno Moretti, fala durante entrevista à Reuters em Brasília, Brasil, 2 de julho de 2026. O presidente Luiz Inácio Lula da Silva está reunido na manhã desta quinta-feira com os presidentes da Câmara, Hugo Motta (Republicanos-PB), e do Senado, Davi Alcolumbre (União-AP), no Palácio da Alvorada. O encontro ocorre em meio às articulações do governo para apresentar ao Congresso uma nova proposta de ajuste fiscal, com foco na contenção de gastos obrigatórios.",
+      "title": "Moretti diz que governo espera fechar PEC de ajuste fiscal nesta quinta",
+      "summary": "Lula se reuniu com Hugo Motta e Davi Alcolumbre no Palácio da Alvorada. O governo articula o envio de uma PEC ao Congresso para conter gastos obrigatórios.",
       "scores": {
-        "cobertura": 6.0,
+        "cobertura": 6,
         "destaque": 5,
         "persistencia": 4,
         "peso_voce": 10
@@ -421,7 +427,7 @@
       "title": "Quem tem direito ao décimo terceiro salário",
       "summary": "O décimo terceiro salário é um direito assegurado aos trabalhadores urbanos, rurais e domésticos. A gratificação pode ser de um salário integral ou proporcional ao tempo de serviço ao longo do ano. Aquele que foi contratado ao longo do ano recebe o valor proporcional aos meses trabalhados.",
       "scores": {
-        "cobertura": 6.0,
+        "cobertura": 6,
         "destaque": 5,
         "persistencia": 4,
         "peso_voce": 10
@@ -465,7 +471,7 @@
       "title": "PGR pede fim de inquérito sobre suposta interferência de Bolsonaro na PF",
       "summary": "Inquérito foi aberto após Moro deixar o Ministério da Justiça e acusar Bolsonaro de tentar interferir na Polícia Federal.",
       "scores": {
-        "cobertura": 5.0,
+        "cobertura": 5,
         "destaque": 6,
         "persistencia": 4,
         "peso_voce": 10
@@ -500,10 +506,10 @@
     {
       "id": "amazonia-cidades-estao-carlos-faccoes-metade-madeiro-interio",
       "segment": "seguranca",
-      "title": "Carlos Madeiro: Facções interiorizam e já estão em mais da metade das cidades da Amazônia",
-      "summary": "O Comando Vermelho (CV) e o Primeiro Comando da Capital (PCC) já estão presentes em mais da metade das cidades da Amazônia Legal (390). Ao todo, 423 dos 773 municípios da região (54,7%) são impactados pelo crime organizado, com atividades que vão do tráfico de cocaína ao garimpo. Essas são as conclusões da 5.ª edição do estudo Cartografias da Violência na Amazônia, divulgado nesta quinta-feira, 3, pelo Fórum Brasileiro de Segurança Pública (FBSP) em parceria com o Instituto Mãe Crioula.",
+      "title": "Facções estão presentes em mais da metade dos municípios da Amazônia Legal",
+      "summary": "O Fórum Brasileiro de Segurança Pública e o Instituto Mãe Crioula identificaram 423 dos 773 municípios afetados pelo crime organizado. O estudo inclui atividades como tráfico de drogas e garimpo.",
       "scores": {
-        "cobertura": 5.0,
+        "cobertura": 5,
         "destaque": 6,
         "persistencia": 4,
         "peso_voce": 10
@@ -539,9 +545,9 @@
       "id": "policiais-pcc-delatados-empresarios-envolvimento-gritzbach-c",
       "segment": "seguranca",
       "title": "Caso Gritzbach: Justiça condena policiais, empresários e advogado delatados por envolvimento com PCC",
-      "summary": "Delação de Gritzbach: ‘Se tivesse que caguetar, eu sabia de muito mais coisa’, disse policial preso por elo com o PCC A sentença foi proferida nesta quarta-feira (2) pelo juiz Paulo Fernando. A sentença não é definitiva e a defesa dos réus deve recorrer da decisão.",
+      "summary": "O juiz Paulo Fernando proferiu a sentença na quarta-feira (2). A decisão ainda admite recurso.",
       "scores": {
-        "cobertura": 5.0,
+        "cobertura": 5,
         "destaque": 6,
         "persistencia": 4,
         "peso_voce": 10
@@ -579,7 +585,7 @@
       "title": "PSD deve assumir Cidades e Agricultura com Kassab e Domingos Neto",
       "summary": "Reunião com Lula na semana que vem deve selar acordo com líderes da sigla. O PSD oficializou a indicação do deputado federal Domingos Neto (CE) para o Ministério da Agricultura. O atual ministro, André de Paula (PE), já foi comunicado do movimento e aguarda a palavra final do presidente Luiz Inácio Lula da Silva.",
       "scores": {
-        "cobertura": 5.0,
+        "cobertura": 5,
         "destaque": 5,
         "persistencia": 4,
         "peso_voce": 10
@@ -617,7 +623,7 @@
       "title": "Brasil terá Semana Nacional de Educação Cidadã a partir de 2027",
       "summary": "A Semana Nacional de Educação Cidadã passa a integrar o calendário oficial do governo federal. A programação ocorrerá anualmente na segunda semana de agosto. A lei foi publicada no Diário Oficial da União.",
       "scores": {
-        "cobertura": 5.0,
+        "cobertura": 5,
         "destaque": 5,
         "persistencia": 4,
         "peso_voce": 10
@@ -654,9 +660,9 @@
       "id": "ataque-embaixador-convoca-russo-perto-alemanha-kiev-embaixad",
       "segment": "internacional",
       "title": "Alemanha convoca embaixador russo após ataque perto da embaixada em Kiev",
-      "summary": "Ataque com drone russo danificou prédio da embaixada alemã em Kiev. O ministro das Relações Exteriores alemão convocou o embaixador da Rússia para protestar. Ofensiva com drone russo também danificou o prédio da Ópera Nacional da Ucrânia, matou um integrante da orquestra e deixou vários outros feridos.",
+      "summary": "O bombardeio danificou o prédio da representação alemã. A ofensiva também atingiu a Ópera Nacional da Ucrânia, onde um integrante da orquestra morreu e outros ficaram feridos.",
       "scores": {
-        "cobertura": 6.0,
+        "cobertura": 6,
         "destaque": 6,
         "persistencia": 4,
         "peso_voce": 6
@@ -698,7 +704,7 @@
       "id": "economistas-alertam-risco-recessao-tecnica",
       "segment": "economia",
       "title": "Economistas alertam para risco de recessão técnica no Brasil",
-      "summary": "O PIB do terceiro trimestre registrou recuo de 0,4%. Recessão técnica ocorre com dois trimestres consecutivos de queda do PIB. Se o último trimestre também apresentar queda, estaremos em recessão técnica.",
+      "summary": "O PIB caiu 0,4% no terceiro trimestre. Uma nova contração no último trimestre configuraria recessão técnica, definida como dois trimestres consecutivos de queda.",
       "scores": {
         "cobertura": 3.5,
         "destaque": 5,
@@ -730,9 +736,9 @@
       "id": "minas-alerta-inmet-intensas-sao-perigo-paulo-gerais",
       "segment": "rio",
       "title": "Inmet emite alerta laranja para tempestades no Sudeste",
-      "summary": "A atuação de uma frente fria deverá manter o tempo instável em áreas do Centro-Oeste e Sudeste nos próximos dias, com previsão de chuvas frequentes e, pontualmente, intensas. Inmet aponta risco de grandes acumulados no litoral de São Paulo, Rio de Janeiro e sudeste mineiro nesta quinta-feira (3), com queda nas temperaturas. O Instituto Nacional de Meteorologia (Inmet) emitiu um alerta laranja, de perigo, para tempestades em áreas do Sudeste nesta quinta-feira (3).",
+      "summary": "Uma frente fria deve manter o tempo instável no Sudeste. O Inmet aponta risco de chuva intensa no litoral de São Paulo, no Rio de Janeiro e no sudeste de Minas Gerais.",
       "scores": {
-        "cobertura": 6.0,
+        "cobertura": 6,
         "destaque": 5,
         "persistencia": 4,
         "peso_voce": 6
@@ -775,9 +781,9 @@
       "id": "deve-preve-super-nino-ate-persistir-marco-onu",
       "segment": "internacional",
       "title": "ONU alerta que El Niño mais intenso desde 1950 deve durar até maio de 2027",
-      "summary": "Fenômeno deve atingir pico entre dezembro de 2026 e janeiro de 2027. El Niño atual é o mais intenso já registrado. Probabilidade de 80% de prosseguir até maio do próximo ano.",
+      "summary": "A projeção indica pico entre dezembro e janeiro e probabilidade de 80% de que o fenômeno persista até maio de 2027.",
       "scores": {
-        "cobertura": 7.0,
+        "cobertura": 7,
         "destaque": 6,
         "persistencia": 4,
         "peso_voce": 3
@@ -826,9 +832,9 @@
       "id": "flamengo-leonardo-deixa-jardim-comando-fim",
       "segment": "esportes",
       "title": "Leonardo Jardim deixa o comando do Flamengo após fim do Brasileiro",
-      "summary": "Leonardo Jardim anunciou que não permanecerá no Flamengo para 2027. A saída foi uma decisão do treinador e do diretor José Boto, que também deixou o clube. Jardim encerrou sua passagem com quatro derrotas, igualando número de Jorge Jesus.",
+      "summary": "A saída foi uma decisão do treinador e do diretor José Boto, que também deixou o clube. Jardim encerrou a passagem com quatro derrotas.",
       "scores": {
-        "cobertura": 7.0,
+        "cobertura": 7,
         "destaque": 6,
         "persistencia": 4,
         "peso_voce": 3
@@ -873,42 +879,10 @@
       "latest_source_at": "2026-12-03T07:49:31-03:00"
     },
     {
-      "id": "desafiam-protecao-inteligencia-cibercrime-empresas-artificia",
-      "segment": "economia",
-      "title": "Cibercrime e inteligência artificial desafiam proteção das empresas",
-      "summary": "O maior desafio da inteligência artificial nas empresas não é tecnológico.",
-      "scores": {
-        "cobertura": 3.5,
-        "destaque": 4,
-        "persistencia": 4,
-        "peso_voce": 10
-      },
-      "score": 5.2,
-      "outlets": [
-        {
-          "name": "Gazeta de Alagoas",
-          "url": "https://www.gazetadealagoas.com.br/opiniao/953138/o-maior-desafio-da-inteligencia-artificial-nas-empresas-nao-e-tecnologico?_=amp",
-          "camp": "regional",
-          "position": "editoria"
-        },
-        {
-          "name": "InfoMoney",
-          "url": "https://www.infomoney.com.br/colunistas/tiago-guimaraes/cibercrime-e-inteligencia-artificial-como-proteger-as-empresas-dos-novos-ataques/amp/",
-          "camp": "centro",
-          "position": "editoria"
-        }
-      ],
-      "asymmetry": {
-        "flag": false,
-        "note": ""
-      },
-      "latest_source_at": "2026-12-03T08:00:00-03:00"
-    },
-    {
       "id": "atingidos-rio-municipios-monitora-defesa-temporal-civil",
       "segment": "rio",
       "title": "Defesa Civil do Rio monitora municípios atingidos por temporal",
-      "summary": "Secretaria de Defesa Civil do Rio e Cemaden-RJ acompanham situação dos municípios afetados por fortes chuvas. Foram enviados alertas de chuvas intensas para a população. As mensagens, encaminhadas pela Defesa Civil informam a possib.",
+      "summary": "A Defesa Civil estadual e o Cemaden-RJ acompanham a situação nos municípios atingidos. A população recebeu alertas de chuvas intensas.",
       "scores": {
         "cobertura": 3.5,
         "destaque": 4,
@@ -972,14 +946,14 @@
       "id": "rio-sesi-disputar-alunos-vao-robotica-firjan-escolas",
       "segment": "educacao",
       "title": "Alunos de três escolas Firjan Sesi no Rio vão disputar Torneio Brasil de Robótica",
-      "summary": "Cinco equipes das escolas Firjan Sesi foram premiadas na etapa regional do Torneio Brasil de Robótica. Três equipes do Rio de Janeiro se classificaram para a etapa nacional em Curitiba. O Torneio Brasil de Robótica se destaca pela abrangência de idades , reúne jovens de 3 a 19 anos , e por exigir dos participantes o desenvolvimento.",
+      "summary": "Cinco equipes foram premiadas na etapa regional. Três avançaram à fase nacional, que será disputada em Curitiba.",
       "scores": {
-        "cobertura": 2.0,
+        "cobertura": 2,
         "destaque": 5,
         "persistencia": 4,
         "peso_voce": 10
       },
-      "score": 5.0,
+      "score": 5,
       "outlets": [
         {
           "name": "O Globo",
@@ -1000,12 +974,12 @@
       "title": "Aumento da criminalidade preocupa moradores do Horto Florestal",
       "summary": "Um assalto registrado por câmeras de segurança na noite desta semana gerou preocupação entre moradores do Horto Florestal, bairro de Salvador. O crime aconteceu por volta das 19h37, na Rua das Rosas, em frente ao número 39. As imagens mostram duas mulheres conversando na via quando foram abordadas por suspeitos em uma motocicleta.",
       "scores": {
-        "cobertura": 2.0,
+        "cobertura": 2,
         "destaque": 5,
         "persistencia": 4,
         "peso_voce": 10
       },
-      "score": 5.0,
+      "score": 5,
       "outlets": [
         {
           "name": "R7",
@@ -1021,38 +995,12 @@
       "latest_source_at": "2026-12-03T09:17:48-03:00"
     },
     {
-      "id": "homem-preso-facao-dedos-decepar-mulher",
-      "segment": "rio",
-      "title": "Homem é preso por decepar dedos de mulher com facão no RJ",
-      "summary": "Um homem foi preso no Rio de Janeiro por decepar dedos de uma mulher com um facão.",
-      "scores": {
-        "cobertura": 2.0,
-        "destaque": 5,
-        "persistencia": 4,
-        "peso_voce": 10
-      },
-      "score": 5.0,
-      "outlets": [
-        {
-          "name": "Metrópoles",
-          "url": "https://www.metropoles.com/colunas/mirelle-pinheiro/homem-e-preso-por-decepar-dedos-de-mulher-com-facao-no-rj",
-          "camp": "centro",
-          "position": "editoria"
-        }
-      ],
-      "asymmetry": {
-        "flag": false,
-        "note": ""
-      },
-      "latest_source_at": "2026-12-03T06:45:00-03:00"
-    },
-    {
       "id": "atinge-deixa-russo-mortos-bombardeio-kiev-shopping-quatro",
       "segment": "internacional",
       "title": "Bombardeio russo atinge shopping em Kiev e deixa quatro mortos",
       "summary": "No total, onda de ataques causou pelo menos 24 mortes em território ucraniano. Bombardeios massivos à capital já haviam provocado destruição na embaixada da Alemanha e na Ópera Nacional; Ucrânia respondeu atacando 20 regiões russas.",
       "scores": {
-        "cobertura": 6.0,
+        "cobertura": 6,
         "destaque": 5,
         "persistencia": 4,
         "peso_voce": 3
@@ -1094,10 +1042,10 @@
     {
       "id": "nobel-comite-inedita-paz-presidente-decisao-destitui-noruega",
       "segment": "internacional",
-      "title": "Noruega destitui presidente do Comitê Nobel da Paz em decisão inédita",
-      "summary": "O Partido Trabalhista da Noruega decidiu não renovar o mandato do presidente do Comitê Nobel da Paz. É a primeira vez em 125 anos que o mandato do presidente não é renovado. O chefe do comitê do Prêmio Nobel da Paz foi destituído do cargo em uma decisão sem precedentes tomada pelo Partido Trabalhista, que governa a Noruega.",
+      "title": "Partido Trabalhista norueguês decide não renovar mandato do presidente do Comitê Nobel da Paz",
+      "summary": "É a primeira vez em 125 anos que o mandato do presidente do comitê deixa de ser renovado, segundo a cobertura.",
       "scores": {
-        "cobertura": 5.0,
+        "cobertura": 5,
         "destaque": 5,
         "persistencia": 4,
         "peso_voce": 3
@@ -1145,7 +1093,7 @@
       "id": "reserva-ajuda-bebidas-destiladas-procedencia-tecnologia-verificar",
       "latest_source_at": "2026-12-03T09:46:33-03:00",
       "scores": {
-        "cobertura": 2.0,
+        "cobertura": 2,
         "destaque": 5,
         "persistencia": 4,
         "peso_voce": 6
@@ -1167,7 +1115,7 @@
       "id": "reserva-ampliado-deve-hpv-publico-quem-tem-tomar",
       "latest_source_at": "2026-12-03T09:14:57-03:00",
       "scores": {
-        "cobertura": 2.0,
+        "cobertura": 2,
         "destaque": 5,
         "persistencia": 4,
         "peso_voce": 6
@@ -1189,34 +1137,12 @@
       "id": "reserva-assinatura-claro-encerrar-satelite-servico-vai-via",
       "latest_source_at": "2026-12-03T07:00:00-03:00",
       "scores": {
-        "cobertura": 2.0,
+        "cobertura": 2,
         "destaque": 5,
         "persistencia": 4,
         "peso_voce": 6
       },
       "score": 4.1
-    },
-    {
-      "title": "Rebaixamento de Botafogo e Internacional rende memes e provocações nas redes sociais; veja",
-      "segment": "esportes",
-      "summary": "O rebaixamento de Botafogo e Internacional à Série B do Campeonato Brasileiro de 2027 provocou uma onda de memes e provocações nas redes sociais. Confirmadas nesta quarta-feira (2), as quedas dos dois clubes movimentaram torcedores rivais, que aproveitaram os resultados da última rodada para ironizar as campanhas das equipes.",
-      "outlets": [
-        {
-          "name": "O Globo",
-          "url": "https://oglobo.globo.com/esportes/noticia/2026/12/03/rebaixamento-de-botafogo-e-internacional-rende-memes-e-provocacoes-nas-redes-sociais-veja.ghtml",
-          "camp": "centro",
-          "position": "editoria"
-        }
-      ],
-      "id": "reserva-botafogo-internacional-memes-provocacoes-rebaixamento-redes-rende",
-      "latest_source_at": "2026-12-03T09:46:13-03:00",
-      "scores": {
-        "cobertura": 2.0,
-        "destaque": 5,
-        "persistencia": 4,
-        "peso_voce": 3
-      },
-      "score": 3.4
     }
   ],
   "x_trends": [
