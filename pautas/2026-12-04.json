@@ -1,0 +1,149 @@
+{
+  "date": "2026-12-04",
+  "weekday": "Sex",
+  "generated": "2026-12-03T19:40:34-03:00",
+  "summary": "O Congresso promulgou a PEC da Segurança Pública, fortalecendo o combate ao crime organizado; a produção industrial brasileira caiu 0,2% em outubro; e Botafogo e Internacional foram rebaixados para a Série B do Brasileirão em 2027.",
+  "agenda": [
+    {
+      "time": "8h",
+      "text": "Resumo semanal dos principais fatos políticos, econômicos e esportivos",
+      "source": {
+        "name": "Análise interna",
+        "url": ""
+      }
+    },
+    {
+      "time": "19h",
+      "text": "Polêmica do dia: análise da promulgação da PEC da Segurança Pública e seus impactos",
+      "source": {
+        "name": "CBN",
+        "url": "https://cbn.globo.com/politica/noticia/2026/12/03/lula-e-alckmin-participam-de-promulgacao-da-pec-da-seguranca-publica-no-congresso-nesta-quinta-3.ghtml"
+      }
+    }
+  ],
+  "slots": [
+    {
+      "time": "8h",
+      "type": "r",
+      "kind": "Resumo semanal",
+      "options": [
+        {
+          "title": "Congresso promulga PEC da Segurança Pública com Lula e Alckmin",
+          "tone": "contundente",
+          "fact": "O Congresso promulgou a PEC da Segurança Pública, incluindo o Sistema Único de Segurança Pública na Constituição e ampliando a atuação contra o crime organizado.",
+          "sources": [
+            {
+              "name": "CBN",
+              "url": "https://cbn.globo.com/politica/noticia/2026/12/03/lula-e-alckmin-participam-de-promulgacao-da-pec-da-seguranca-publica-no-congresso-nesta-quinta-3.ghtml"
+            }
+          ],
+          "caption": "PEC da Segurança Pública avança para fortalecer o combate ao crime organizado. Você apoia essa medida?",
+          "risk": "baixo",
+          "risk_note": "Fato confirmado e oficial, sem controvérsias.",
+          "timeline": {
+            "rende": true,
+            "angle": "Análise da importância da PEC para a segurança pública e crítica ao governo Lula pela demora."
+          },
+          "duration": "30",
+          "hooks": [
+            "PEC da Segurança Pública: avanço ou atraso?",
+            "Como a direita pode aproveitar essa vitória?"
+          ],
+          "script": "A promulgação da PEC da Segurança Pública é um passo decisivo para o Brasil. O sistema unificado na Constituição amplia o combate às facções criminosas. Lula e Alckmin participaram, mas a demora do governo só reforça a necessidade de uma direita forte para mudar o rumo. Você concorda com essa visão?",
+          "screen_text": [
+            "PEC da Segurança Pública\nPromulgada pelo Congresso\nLula e Alckmin presentes"
+          ]
+        },
+        {
+          "title": "Produção industrial no Brasil cai 0,2% em outubro, diz IBGE",
+          "tone": "contundente",
+          "fact": "A produção industrial brasileira caiu 0,2% em outubro, acumulando perda de 4,5% desde maio, segundo o IBGE.",
+          "sources": [
+            {
+              "name": "Revista Oeste",
+              "url": "https://revistaoeste.com/economia/producao-industrial-tem-nova-queda-em-outubro-e-fica-abaixo-do-esperado/"
+            }
+          ],
+          "caption": "Produção industrial em queda mostra fracasso da política econômica do governo Lula. Como reverter esse cenário?",
+          "risk": "baixo",
+          "risk_note": "Dados oficiais do IBGE confirmados.",
+          "timeline": {
+            "rende": true,
+            "angle": "Crítica à política econômica do governo e impacto no emprego e crescimento."
+          },
+          "duration": "30",
+          "hooks": [
+            "Produção industrial em queda: culpa de quem?",
+            "O que a direita propõe para a economia?"
+          ],
+          "script": "A queda de 0,2% na produção industrial em outubro confirma o fracasso da política econômica do governo Lula. Desde maio, o setor acumula perdas significativas. A direita precisa apresentar alternativas reais para retomar o crescimento. Você acha que o governo atual tem solução para isso?",
+          "screen_text": [
+            "Produção industrial cai 0,2%\nAcúmulo de 4,5% de queda\nGoverno Lula sob pressão"
+          ]
+        }
+      ]
+    },
+    {
+      "time": "19h",
+      "type": "r",
+      "kind": "Polêmica do dia",
+      "options": [
+        {
+          "title": "Congresso promulgou a PEC da Segurança Pública com Lula e Alckmin",
+          "tone": "contundente",
+          "fact": "A promulgação da PEC da Segurança Pública fortalece o combate ao crime organizado, mas o governo Lula e Alckmin enfrentam críticas da direita pela demora e falta de execução efetiva.",
+          "sources": [
+            {
+              "name": "Poder360",
+              "url": "https://www.poder360.com.br/poder-congresso/ao-vivo-com-lula-congresso-promulga-pec-da-seguranca-publica/"
+            }
+          ],
+          "caption": "PEC da Segurança Pública é promulgada, mas será que o governo Lula vai agir de verdade? Qual sua opinião?",
+          "risk": "baixo",
+          "risk_note": "Fato oficial, sem controvérsias.",
+          "timeline": {
+            "rende": true,
+            "angle": "Análise crítica da demora do governo e da necessidade de pressão da direita para resultados."
+          },
+          "duration": "45",
+          "hooks": [
+            "PEC da Segurança Pública: avanço real ou só discurso?",
+            "Como a direita pode pressionar por segurança?"
+          ],
+          "script": "O Congresso finalmente promulgou a PEC da Segurança Pública, um avanço constitucional importante para o combate ao crime organizado. Lula e Alckmin participaram da cerimônia, mas a demora e a falta de ações concretas deixam a população desconfiada. A direita conservadora deve cobrar resultados e mostrar que segurança é prioridade. Você acha que esse governo vai cumprir o prometido?",
+          "screen_text": [
+            "PEC da Segurança Pública\nPromulgada com Lula e Alckmin\nCríticas à demora do governo"
+          ]
+        },
+        {
+          "title": "Botafogo e Internacional são rebaixados para a Série B do Brasileirão em 2027",
+          "tone": "contundente",
+          "fact": "Botafogo e Internacional foram rebaixados para a Série B do Brasileirão em 2027, refletindo a crise nos clubes e a falta de gestão eficiente.",
+          "sources": [
+            {
+              "name": "Diário de Pernambuco",
+              "url": "https://www.diariodepernambuco.com.br/amp/esportes-dp/nacional/2026/12/11730590-botafogo-e-internacional-perdem-e-sao-rebaixados-para-a-serie-b-do-brasileiro.html"
+            }
+          ],
+          "caption": "Rebaixamento de Botafogo e Internacional mostra crise na gestão dos clubes. O que isso diz sobre a falta de liderança no esporte?",
+          "risk": "baixo",
+          "risk_note": "Fato confirmado pelas federações e clubes.",
+          "timeline": {
+            "rende": false,
+            "motivo": "Tema esportivo com menor profundidade política."
+          },
+          "duration": "30",
+          "hooks": [
+            "O que falta para o futebol brasileiro?",
+            "Gestão ou paixão: o que manda?"
+          ],
+          "script": "Botafogo e Internacional caem para a Série B, um reflexo claro da má gestão e da falta de liderança nos clubes. Enquanto isso, o futebol brasileiro sofre com crises internas. A direita defende que gestão eficiente e responsabilidade são o caminho para o esporte. Você concorda?",
+          "screen_text": [
+            "Botafogo e Internacional\nRebaixados para Série B\nCrise na gestão esportiva"
+          ]
+        }
+      ]
+    }
+  ],
+  "excluidos": []
+}
