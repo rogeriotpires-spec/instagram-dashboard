@@ -395,7 +395,7 @@ function card(it,rank){
   return`<article class="news" id="n-${esc(it.id)}">
     <div class="news-h"><span class="rank">${rank}</span><div style="flex:1;min-width:0"><div class="pills">${seal(esc(segL),"neutral")}${(ED.x_trends||[]).some(x=>x.item_id===it.id)?`<a class="pill info" href="#xtr" style="text-decoration:none" title="Assunto em alta no X agora">Em alta no X</a>`:""}${it.asymmetry?.flag?seal("Assimetria de cobertura","bad"):""}${progPill(pm)}${done?`<a class="pill good" href="pautas-nova.html#sob-demanda" style="text-decoration:none">No Instagram ✓</a>`:""}</div><h3>${novPill(it)}${esc(it.title)}</h3></div><div class="score" style="color:${scoreColor(it.score)}">${(it.score??0).toFixed(1).replace(".",",")}<small>nota</small></div></div>
     ${it.summary?`<p class="sum">${esc(it.summary)}</p>`:""}
-    ${it.pergunta_pauta?`<p class="small-n"><b>Pergunta para a pauta</b> · ${esc(it.pergunta_pauta)}</p>`:""}
+    ${(it.fontes_resumo||[]).filter(f=>/^https:\/\//i.test(f.url||"")&&!(it.outlets||[]).some(o=>o.url===f.url)).map(f=>`<p class="small-n">Contexto: <a href="${esc(f.url)}" target="_blank" rel="noopener">${esc(f.name)} ↗</a></p>`).join("")}
     ${it.latest_source_at?`<p class="small-n">Fonte mais recente: ${esc(dataDaFonte(it.latest_source_at))} (Brasília)</p>`:""}
     ${progNote(pm)}
     ${it.asymmetry?.flag?`<div class="note"><b>Assimetria:</b> ${esc(it.asymmetry.note||"")}</div>`:""}
