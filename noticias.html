@@ -305,7 +305,9 @@ const esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&g
 const REPO="rogeriotpires-spec/instagram-dashboard";
 const CAMP={direita:["Direita","var(--s1)"],"centro-direita":["Centro-direita","var(--s1)"],centro:["Centro","var(--muted)"],"centro-esquerda":["Centro-esquerda","var(--s2)"],esquerda:["Esquerda","var(--s2)"],estatal:["Estatal","var(--s4)"],internacional:["Internacional","var(--s3)"],rio:["Rio","var(--s5)"],regional:["Regional","var(--s5)"]};
 const POS={manchete:"manchete",topo:"topo",secundario:"secundário","secundário":"secundário",editoria:"editoria"};
-let CFG,EDS=[],CUR,ED,SEG="top",DONE={},BODIES={},NV={},NF="all";
+const EDITORIA_EXTERIOR={key:"brasil-no-exterior",label:"Brasil na imprensa internacional"};
+const primeiraEditoria=new URLSearchParams(location.search).get("editoria");
+let CFG,EDS=[],CUR,ED,SEG=primeiraEditoria===EDITORIA_EXTERIOR.key?primeiraEditoria:"top",DONE={},BODIES={},NV={},NF="all",RADAR={};
 /* O que já está, ou está entrando, na pauta do programa (para não enviar duas vezes) */
 let PITENS=[],PFILA=[];
 const PDIAS=7; /* confere as pautas dos últimos 7 dias */
@@ -369,16 +371,20 @@ async function loadArts(){
   if(ED){renderX();render()}
 }
 document.addEventListener("visibilitychange",()=>{if(document.visibilityState==="visible")loadArts()});
-const progOrigem=it=>it.segment==="x"?"":'\nEdição de origem: '+ED.id+'\nNotícia de origem: '+String(it.id).replace(/[\r\n]/g,"");
-const progPedido=it=>((it.segment==="x"?"Assunto em alta no X: "+it.title+". "+(it.summary||""):it.title)+" "+(((it.outlets||[])[0]||{}).url||"")).trim().slice(0,1400);
+const progOrigem=it=>it.segment==="x"||it.segment===EDITORIA_EXTERIOR.key?"":'\nEdição de origem: '+ED.id+'\nNotícia de origem: '+String(it.id).replace(/[\r\n]/g,"");
+const progPedido=it=>{
+  const titulo=it.segment==="x"?"Assunto em alta no X: "+it.title+". "+(it.summary||""):it.title;
+  const fontes=(it.outlets||[]).slice(0,it.segment===EDITORIA_EXTERIOR.key?4:1).map(o=>o.url).filter(Boolean);
+  return [titulo,...fontes].join(" ").trim().slice(0,1400);
+};
 const NV_JAN=9; /* compara com as 9 edições anteriores (3 dias) */
 const label=id=>{const [y,m,d,h]=id.split("-");return`${d}/${m} ${h}`};
 function seal(text,cls){return`<span class="pill ${cls}">${text}</span>`}
 function scoreColor(v){return v>=8?"var(--good)":v>=6?"var(--warn)":"var(--muted)"}
 function card(it,rank){
-  const segL=(CFG.segments.find(s=>s.key===it.segment)||{}).label||it.segment;
+  const segL=(editorias().find(s=>s.key===it.segment)||{}).label||it.segment;
   const crit=CFG.criteria.map(c=>{const v=it.scores?.[c.key];return`<div class="crit" title="${esc(c.how)}"><span>${esc(c.label)} <small>peso ${c.weight}</small></span><div class="cbar"><i style="width:${(v??0)*10}%"></i></div><b>${v??"–"}</b></div>`}).join("");
-  const outs=(it.outlets||[]).map(o=>{const c=CAMP[o.camp]||[o.camp,"var(--muted)"];return`<a class="out" href="${esc(o.url)}" target="_blank" rel="noopener" title="${esc(c[0])}${o.position?" · "+esc(POS[o.position]||o.position):""}"><i style="background:${c[1]}"></i>${esc(o.name)}${o.position==="manchete"?" ★":""}</a>`}).join("");
+  const outs=(it.outlets||[]).map(o=>{const c=CAMP[o.camp]||[o.camp,"var(--muted)"];return`<a class="out" href="${esc(o.url)}" target="_blank" rel="noopener" title="${esc(o.pais||c[0])}${o.position?" · "+esc(POS[o.position]||o.position):""}"><i style="background:${c[1]}"></i>${esc(o.name)}${o.position==="manchete"?" ★":""}</a>`}).join("");
   const done=DONE[it.title]||DONE[it.id];
   const body=`Pedido gerado pelo painel de Notícias.\n\nEdição: ${ED.id}\nItem: ${it.id}\nTítulo: ${it.title}\nBloco: ${segL}\n\nResumo:\n${it.summary}\n\nFontes:\n${(it.outlets||[]).map(o=>`- ${o.name}: ${o.url}`).join("\n")}\n\nFormato desejado (opcional, apague o que não quiser): imagem, reel, carrossel, stories\nObservação (opcional):\n`;
   BODIES[it.id]=body;
@@ -388,8 +394,9 @@ function card(it,rank){
   const pm=progMatch(it);
   return`<article class="news" id="n-${esc(it.id)}">
     <div class="news-h"><span class="rank">${rank}</span><div style="flex:1;min-width:0"><div class="pills">${seal(esc(segL),"neutral")}${(ED.x_trends||[]).some(x=>x.item_id===it.id)?`<a class="pill info" href="#xtr" style="text-decoration:none" title="Assunto em alta no X agora">Em alta no X</a>`:""}${it.asymmetry?.flag?seal("Assimetria de cobertura","bad"):""}${progPill(pm)}${done?`<a class="pill good" href="pautas-nova.html#sob-demanda" style="text-decoration:none">No Instagram ✓</a>`:""}</div><h3>${novPill(it)}${esc(it.title)}</h3></div><div class="score" style="color:${scoreColor(it.score)}">${(it.score??0).toFixed(1).replace(".",",")}<small>nota</small></div></div>
-    <p class="sum">${esc(it.summary)}</p>
-    ${it.latest_source_at?`<p class="small-n">Fonte mais recente: ${esc(new Date(it.latest_source_at).toLocaleString("pt-BR",{timeZone:"America/Sao_Paulo",dateStyle:"short",timeStyle:"short"}))} (Brasília)</p>`:""}
+    ${it.summary?`<p class="sum">${esc(it.summary)}</p>`:""}
+    ${it.pergunta_pauta?`<p class="small-n"><b>Pergunta para a pauta</b> · ${esc(it.pergunta_pauta)}</p>`:""}
+    ${it.latest_source_at?`<p class="small-n">Fonte mais recente: ${esc(dataDaFonte(it.latest_source_at))} (Brasília)</p>`:""}
     ${progNote(pm)}
     ${it.asymmetry?.flag?`<div class="note"><b>Assimetria:</b> ${esc(it.asymmetry.note||"")}</div>`:""}
     <div class="outs"><span class="small-n">${(it.outlets||[]).length} portais:</span>${outs}</div>
@@ -403,14 +410,14 @@ function novPill(it){const n=NV[it.id];if(!n)return"";
     :`<span class="pill good nov" title="Primeira vez no painel">Nova</span>`}
 async function novidade(){
   NV={};const i=EDS.indexOf(ED.id),prev=EDS.slice(Math.max(0,i-NV_JAN),i).filter(e=>e.slice(0,10)===ED.id.slice(0,10)); /* repetida = só no mesmo dia */
-  const old=await Promise.all(prev.map(e=>fetch(`noticias/${e}.json`).then(r=>r.json()).then(j=>({e,items:(j.items||[]).map(x=>({id:x.id,t:NOV.norm(x.title),s:NOV.norm(x.title+" "+String(x.summary||"").slice(0,300))}))})).catch(()=>({e,items:[]}))));
-  (ED.items||[]).forEach(it=>{const t=NOV.norm(it.title),s=NOV.norm(it.title+" "+String(it.summary||"").slice(0,300));
-    const eds=old.filter(o=>o.items.some(x=>x.id===it.id||NOV.sim(t,x.t)>=.5||NOV.sim(s,x.s)>=.5)).map(o=>o.e);
+  const old=await Promise.all(prev.map(e=>fetch(`noticias/${e}.json`).then(r=>r.json()).then(j=>({e,items:[...(j.items||[]),...itensDoRadar(e)].map(x=>({id:x.id,segment:x.segment,t:NOV.norm(x.title),s:NOV.norm(x.title+" "+String(x.summary||"").slice(0,300))}))})).catch(()=>({e,items:[]}))));
+  itensDaEdicao().forEach(it=>{const t=NOV.norm(it.title),s=NOV.norm(it.title+" "+String(it.summary||"").slice(0,300));
+    const eds=old.filter(o=>o.items.some(x=>(it.segment===EDITORIA_EXTERIOR.key)===(x.segment===EDITORIA_EXTERIOR.key)&&(x.id===it.id||NOV.sim(t,x.t)>=.5||NOV.sim(s,x.s)>=.5))).map(o=>o.e);
     NV[it.id]={rep:!it.desdobramento&&eds.length>0,eds,jan:prev.length,desd:it.desdobramento||null}});
 }
 const LEIT={"a favor da direita":"good","ataque à direita":"bad","neutro":"neutral"};
 function xItem(x,i){return{id:"x:"+i,title:x.nome,summary:(x.sobre||"")+(x.uso?" Como usar: "+x.uso:""),outlets:[{name:"X (em alta)",url:x.url}],segment:"x"}}
-function getItem(id){return (ED.items||[]).find(i=>i.id===id)||(ED.x_trends||[]).map(xItem).find(i=>i.id===id)}
+function getItem(id){return itensDaEdicao().find(i=>i.id===id)||(ED.x_trends||[]).map(xItem).find(i=>i.id===id)}
 function renderX(){
   const L=ED.x_trends||[],LB=ED.x_trends_lista||[],el=$("#xtr");if(!L.length&&!LB.length){el.hidden=true;return}el.hidden=false;
   const lista=LB.length?`<details class="xt-lista"><summary class="small-n">Lista completa em alta no X na hora da edição (${LB.length})</summary><p class="small-n">${LB.map(t=>`<a href="${esc(t.url||("https://x.com/search?q="+encodeURIComponent(t.nome)))}" target="_blank" rel="noopener"${t.politico?' style="font-weight:700"':""}>${esc(t.nome)}</a>${t.volume?` <span>(${Number(t.volume).toLocaleString("pt-BR")})</span>`:""}`).join(" · ")}</p></details>`:"";
@@ -425,41 +432,32 @@ function fbarSetup(){const nav=document.querySelector("nav"),fb=$("#fbar");const
   addEventListener("scroll",()=>{const top=fb.getBoundingClientRect().top,nh=nav?nav.offsetHeight:0;fb.classList.toggle("stuck",top<=nh+1&&scrollY>40)},{passive:true})}
 function afterFilter(){const fb=$("#fbar");if(fb.classList.contains("stuck")){const nh=document.querySelector("nav")?.offsetHeight||0;scrollTo({top:$("#list").getBoundingClientRect().top+scrollY-nh-fb.offsetHeight-6})}
 }
-let IMPRENSA_ESTRANGEIRA=[];
-fetch("noticias/brasil-no-exterior.json",{cache:"no-store"})
-  .then(r=>r.ok?r.json():{})
-  .then(d=>{IMPRENSA_ESTRANGEIRA=Array.isArray(d.items)?d.items:[];if(ED&&SEG==="internacional")render()})
-  .catch(()=>{});
-
-function imprensaEstrangeira(){
-  if(SEG!=="internacional"||ED.id!==EDS.at(-1))return "";
-  const itens=IMPRENSA_ESTRANGEIRA.filter(x=>{
-    const idade=Date.now()-Date.parse(x.publicado_em);
-    return idade>=-15*60000&&idade<=48*36e5&&/^https:\/\//i.test(x.url||"");
+function editorias(){
+  const pos=CFG.segments.findIndex(s=>s.key==="internacional")+1;
+  return [...CFG.segments.slice(0,pos),EDITORIA_EXTERIOR,...CFG.segments.slice(pos)];
+}
+function itensDoRadar(id){
+  const atual=id===EDS.at(-1);
+  const itens=atual?(RADAR.cards||[]):(RADAR.edicoes?.[id]||[]);
+  return itens.filter(x=>{
+    if(!atual)return true;
+    const horas=(Date.now()-Date.parse(x.latest_source_at))/36e5;
+    return horas>=-.25&&horas<=48;
   });
-  if(!itens.length)return "";
-  return `<section class="card" aria-labelledby="imprensa-estrangeira" style="margin-bottom:16px">
-    <div class="sec-h"><h2 id="imprensa-estrangeira">Brasil na imprensa internacional</h2><p>Últimas 48 horas</p></div>
-    ${itens.map(x=>{
-      const dia=x.publicado_em.slice(0,10).split("-").reverse().join("/");
-      return `<article class="news" style="margin-bottom:9px">
-        <div class="pills">${seal(esc(x.pais),"neutral")}${seal(esc(x.tema),"info")}</div>
-        <h3>${esc(x.titulo||x.titulo_original)}</h3>
-        ${x.resumo?`<p class="sum">${esc(x.resumo)}</p>`:""}
-        <p class="small-n"><b>Pergunta para a pauta</b> · ${esc(x.pergunta)}</p>
-        <a class="out" href="${esc(x.url)}" target="_blank" rel="noopener">Ler em ${esc(x.veiculo)} ↗</a>
-        <span class="small-n"> ${esc(dia)}</span>
-        ${(x.outras_fontes||[]).filter(f=>/^https:\/\//i.test(f.url||"")).map(f=>` <a class="out" href="${esc(f.url)}" target="_blank" rel="noopener">${esc(f.veiculo)} ↗</a>`).join("")}
-      </article>`;
-    }).join("")}
-  </section>`;
+}
+function itensDaEdicao(){
+  return [...(ED.items||[]),...itensDoRadar(ED.id)];
+}
+function dataDaFonte(valor){
+  if(/^\d{4}-\d{2}-\d{2}$/.test(valor))return valor.split("-").reverse().join("/");
+  return new Date(valor).toLocaleString("pt-BR",{timeZone:"America/Sao_Paulo",dateStyle:"short",timeStyle:"short"});
 }
 
 function render(){
-  const items=ED.items||[];
+  const items=itensDaEdicao();
   const destaques=[...new Set(ED.top||[])].map(id=>items.find(it=>it.id===id)).filter(Boolean);
-  const segs=[{key:"top",label:"Destaques"},...CFG.segments];
-  const SHORT={"Política nacional":"Política","Internacional":"Internac.","Segurança pública":"Segurança","Rio de Janeiro":"Rio","Ciência e tecnologia":"Ciência"};
+  const segs=[{key:"top",label:"Destaques"},...editorias()];
+  const SHORT={"Política nacional":"Política","Internacional":"Internac.","Brasil na imprensa internacional":"Brasil fora","Segurança pública":"Segurança","Rio de Janeiro":"Rio","Ciência e tecnologia":"Ciência"};
   $("#segbar").innerHTML=segs.map(s=>{const n=s.key==="top"?destaques.length:items.filter(i=>i.segment===s.key).length;return`<button class="${SEG===s.key?"on":""}" data-s="${s.key}" title="${esc(s.label)}"><span class="ln">${esc(s.label)}</span><span class="sh">${esc(SHORT[s.label]||s.label)}</span> <small>${n}</small></button>`}).join("");
   document.querySelectorAll("#segbar button").forEach(b=>b.onclick=()=>{SEG=b.dataset.s;render();afterFilter()});
   const L0=SEG==="top"?destaques:items.filter(i=>i.segment===SEG).sort((a,b)=>b.score-a.score);
@@ -468,12 +466,12 @@ function render(){
   $("#novbar").innerHTML=!ready?`<span class="lbl">Conferindo o que é novo desde as edições anteriores…</span>`:`<span class="lbl">Mostrar:</span>`+[["all","Todas",L0.length],["new","Novas",nN],["rep","Repetidas",nR]].map(([k,t,n])=>`<button class="${NF===k?"on":""}" data-nf="${k}">${t} <small>${n}</small></button>`).join("");
   document.querySelectorAll("#novbar button").forEach(b=>b.onclick=()=>{NF=b.dataset.nf;render();afterFilter()});
   const L=L0.filter(it=>!ready||NF==="all"||(NF==="rep")===isRep(it));
-  $("#list").innerHTML=imprensaEstrangeira()+(L.length?L.map(it=>card(it,L0.indexOf(it)+1)).join(""):`<div class="empty">${L0.length?(NF==="new"?"Nenhuma notícia nova neste bloco nesta edição.":"Nenhuma notícia repetida neste bloco nesta edição."):"Nenhuma notícia neste bloco nesta edição."}</div>`);
+  $("#list").innerHTML=(L.length?L.map(it=>card(it,L0.indexOf(it)+1)).join(""):`<div class="empty">${L0.length?(NF==="new"?"Nenhuma notícia nova neste bloco nesta edição.":"Nenhuma notícia repetida neste bloco nesta edição."):"Nenhuma notícia neste bloco nesta edição."}</div>`);
 }
 function method(){
   const W=CFG.criteria.reduce((s,c)=>s+c.weight,0);
   $("#method").innerHTML=`<div class="sec-h"><h2>Método</h2><p>Parâmetros em noticias/config.json</p></div><div class="card">
-  <p class="def" style="margin-top:0">Nota final = média ponderada dos 4 critérios (0 a 10). Resumo factual de até três frases, até ${CFG.items_per_segment} notícias por bloco, mínimo de ${CFG.min_outlets} portais por notícia.</p>
+  <p class="def" style="margin-top:0">Nota final = média ponderada dos 4 critérios (0 a 10). Resumo factual de até três frases, até ${CFG.items_per_segment} notícias por bloco, mínimo de ${CFG.min_outlets} portais na cobertura geral. Brasil na imprensa internacional também inclui apurações exclusivas com fonte identificada.</p>
   ${CFG.criteria.map(c=>`<div class="ag"><b>Peso ${c.weight}</b><span><b>${esc(c.label)}</b> (${Math.round(c.weight/W*100)}% da nota). ${esc(c.how)}</span></div>`).join("")}
   <div class="ag"><b>Selo</b><span><b>Assimetria de cobertura.</b> ${esc(CFG.asymmetry.rule)}</span></div>
   <p class="def">Portais monitorados (${CFG.outlets.length}): ${CFG.outlets.map(o=>`${esc(o.name)} <span class="small-n">(${esc(CAMP[o.camp]?.[0]||o.camp)})</span>`).join(", ")}. ${CFG.outlets.filter(o=>o.fetch===false).map(o=>esc(o.name)+" bloqueia leitura automática: entra só quando aparece na busca ou é citado por outro portal, e a ausência dele não pesa na nota nem na assimetria").join(". ")}${CFG.outlets.some(o=>o.fetch===false)?". ":""}A classificação por campo editorial segue a percepção corrente e pode ser ajustada no arquivo de configuração.</p></div>`;
@@ -483,7 +481,7 @@ async function load(id){
   try{const doc=await fetch(`noticias/${id}.json`,{cache:"no-store"}).then(r=>{if(!r.ok)throw Error(r.status);return r.json()});if(CUR!==id)return;ED=doc;ED.id=id;
     const g=new Date(ED.generated);$("#ed-title").textContent=`Edição das ${id.slice(-3)} · ${label(id).slice(0,5)}`;
     const modo=ED.gerador==="ia"?" · com IA":ED.gerador==="regras"?" · por regras":"";
-    $("#ed-sub").textContent=`Gerada em ${g.toLocaleDateString("pt-BR",{timeZone:"America/Sao_Paulo"})} às ${g.toLocaleTimeString("pt-BR",{timeZone:"America/Sao_Paulo",hour:"2-digit",minute:"2-digit"})} (Brasília) · ${(ED.items||[]).length} notícias${modo}`;
+    $("#ed-sub").textContent=`Gerada em ${g.toLocaleDateString("pt-BR",{timeZone:"America/Sao_Paulo"})} às ${g.toLocaleTimeString("pt-BR",{timeZone:"America/Sao_Paulo",hour:"2-digit",minute:"2-digit"})} (Brasília) · ${itensDaEdicao().length} notícias${modo}`;
     const coleta=new Date(ED.collected_at||ED.generated);
     const idade=(Date.now()-coleta.getTime())/36e5;
     if(ED.collected_at)$("#ed-sub").textContent+=` · Coleta às ${coleta.toLocaleTimeString("pt-BR",{timeZone:"America/Sao_Paulo",hour:"2-digit",minute:"2-digit"})}`;
@@ -492,8 +490,8 @@ async function load(id){
     NV={};renderX();render();await novidade();if(CUR===id)render();history.replaceState(null,"","#"+id)}
   catch(e){$("#list").innerHTML=`<div class="empty">Não foi possível carregar a edição ${esc(id)}.</div>`}
 }
-Promise.all([fetch("noticias/config.json").then(r=>r.json()),fetch("noticias/index.json").then(r=>r.ok?r.json():{editions:[]}).catch(()=>({editions:[]})),fetch("pautas/sob-demanda.json?"+Date.now()).then(r=>r.ok?r.json():{items:[]}).catch(()=>({items:[]}))]).then(([c,ix,sd])=>{
-  CFG=c;method();fbarSetup();(sd.items||[]).forEach(x=>{if(x.source){DONE[x.source.title]=1;DONE[x.source.item_id]=1}});
+Promise.all([fetch("noticias/config.json").then(r=>r.json()),fetch("noticias/index.json").then(r=>r.ok?r.json():{editions:[]}).catch(()=>({editions:[]})),fetch("pautas/sob-demanda.json?"+Date.now()).then(r=>r.ok?r.json():{items:[]}).catch(()=>({items:[]})),fetch("noticias/brasil-no-exterior.json",{cache:"no-store"}).then(r=>r.ok?r.json():{}).catch(()=>({}))]).then(([c,ix,sd,radar])=>{
+  CFG=c;RADAR=radar;method();fbarSetup();(sd.items||[]).forEach(x=>{if(x.source){DONE[x.source.title]=1;DONE[x.source.item_id]=1}});
   setTimeout(()=>{loadProg();loadArts()},1);
   EDS=(ix.editions||[]).sort();
   if(!EDS.length){$("#updated").textContent="A próxima edição automática sai por volta das 6h (Brasília). Fora desse horário, use Gerar edição agora.";$("#list").innerHTML=`<div class="empty">Nenhuma edição publicada ainda.</div>`;return}

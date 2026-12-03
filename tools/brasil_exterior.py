@@ -1,4 +1,5 @@
 """Radar de cobertura estrangeira sobre decisões federais e seus efeitos no Brasil."""
+import hashlib
 import json
 import re
 import sys
@@ -204,6 +205,46 @@ def agrupar(itens):
     return sorted(grupos, key=lambda x: x["publicado_em"], reverse=True)[:8]
 
 
+EDITORIA = "brasil-no-exterior"
+
+def gerar_cards(itens, cfg):
+    pesos = {c["key"]: c["weight"] for c in cfg["criteria"]}
+    cards = []
+    for item in itens:
+        titulo = item.get("titulo") or item["titulo_original"]
+        resumo = item.get("resumo") or ""
+        fontes = [item, *item.get("outras_fontes", [])]
+        outlets = [
+            {"name": x["veiculo"], "url": x["url"], "camp": "internacional", "pais": x["pais"]}
+            for x in fontes
+        ]
+        scores = {
+            "cobertura": notas.cobertura(len(outlets)),
+            "destaque": notas.destaque(outlets, {x["name"]: 1 for x in outlets}),
+            "persistencia": notas.persistencia(False, False, False),
+            "peso_voce": notas.peso_voce_codigo(titulo, resumo, "internacional"),
+        }
+        ident = hashlib.sha256(chave_url(item["url"]).encode()).hexdigest()[:16]
+        cards.append({
+            "id": EDITORIA + "-" + ident, "segment": EDITORIA, "title": titulo, "summary": resumo,
+            "scores": scores, "score": notas.nota_final(scores, pesos), "outlets": outlets,
+            "latest_source_at": max(x["publicado_em"] for x in fontes),
+            "pergunta_pauta": item.get("pergunta") or "",
+        })
+    return sorted(cards, key=lambda x: (x["score"], x["latest_source_at"]), reverse=True)
+
+
+def montar_documento(arquivo, agora, itens, anterior):
+    cfg = json.loads(arquivo.with_name("config.json").read_text(encoding="utf-8"))
+    indice = json.loads(arquivo.with_name("index.json").read_text(encoding="utf-8"))
+    edicoes = indice.get("editions") or []
+    cards = gerar_cards(itens, cfg)
+    historico = {k: v for k, v in (anterior.get("edicoes") or {}).items() if k in edicoes}
+    if edicoes:
+        historico[edicoes[-1]] = cards
+    return {"atualizado": agora.isoformat(), "items": itens, "cards": cards, "edicoes": historico}
+
+
 def self_test():
     agora = datetime(2026, 12, 3, 7, tzinfo=timezone.utc)
     def item(titulo, fonte="https://elpais.com", data="Wed, 02 Dec 2026 16:00:00 GMT"):
@@ -218,6 +259,10 @@ def self_test():
     assert not trata_do_brasil("Brasileira volta ao Parlamento para defender mais segurança nas escolas de Portugal")
     assert trata_do_brasil("Le président Lula nomme un ministre")
     assert trata_do_brasil("L’économie brésilienne se contracte")
+    cfg = {"criteria": [{"key": k, "weight": 1} for k in ("cobertura", "destaque", "persistencia", "peso_voce")]}
+    cards = gerar_cards(itens, cfg)
+    assert len(cards) == 1 and cards[0]["segment"] == EDITORIA and cards[0]["outlets"][0]["pais"] == "Espanha"
+    assert 0 < cards[0]["score"] <= 10 and cards[0]["id"] == gerar_cards(itens, cfg)[0]["id"]
     print("brasil_exterior: ok")
 
 
@@ -228,14 +273,11 @@ def main():
     arquivo = Path(sys.argv[1])
     agora = datetime.now(timezone.utc)
     novos = coletar(agora)
-    if not novos:
-        # A interface expira cada chamada mesmo se o provedor estiver indisponível.
-        print("Radar: nenhum link original elegível; preservando a última coleta")
-        return
     try:
-        anteriores = json.loads(arquivo.read_text(encoding="utf-8")).get("items", [])
+        anterior = json.loads(arquivo.read_text(encoding="utf-8"))
     except (OSError, ValueError):
-        anteriores = []
+        anterior = {}
+    anteriores = anterior.get("items") or []
     vigentes = []
     for x in anteriores:
         for fonte in [x, *x.get("outras_fontes", [])]:
@@ -248,8 +290,9 @@ def main():
             if agora - JANELA <= data <= agora + timedelta(minutes=15):
                 vigentes.append({k: v for k, v in fonte.items() if k != "outras_fontes"})
     itens = agrupar(novos + vigentes)
-    arquivo.write_text(json.dumps({"atualizado": agora.isoformat(), "items": itens}, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
-    print(f"Radar: {len(novos)} chamadas internacionais verificadas no domínio de origem")
+    doc = montar_documento(arquivo, agora, itens, anterior)
+    arquivo.write_text(json.dumps(doc, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+    print(f"Radar: {len(novos)} chamadas verificadas, {len(doc['cards'])} fatos na editoria")
 
 
 if __name__ == "__main__":
