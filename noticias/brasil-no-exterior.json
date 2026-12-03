@@ -1,6 +1,26 @@
 {
-  "atualizado": "2026-12-03T06:49:32.450645+00:00",
+  "atualizado": "2026-12-03T12:38:21.187958+00:00",
   "items": [
+    {
+      "titulo_original": "With Lula reelected, Brazil is ready to end diplomatic standoff with U.S.",
+      "veiculo": "The Washington Post",
+      "pais": "Estados Unidos",
+      "tema": "Relações exteriores",
+      "publicado_em": "2026-12-03T12:35:01+00:00",
+      "pergunta": "Que compromissos o governo federal assumiu e quais efeitos podem ser verificados?",
+      "url": "https://www.washingtonpost.com/world/2026/12/03/with-lula-reelected-brazil-is-ready-end-diplomatic-standoff-with-us/",
+      "titulo": "Com Lula reeleito, Brasil está pronto para encerrar impasse diplomático com os EUA"
+    },
+    {
+      "titulo_original": "Trabuco, the Banker Lula Trusts, Faces Brazil’s Fiscal Battle",
+      "veiculo": "Bloomberg",
+      "pais": "Estados Unidos",
+      "tema": "Contas públicas e economia",
+      "publicado_em": "2026-12-03T10:30:00+00:00",
+      "pergunta": "Quais medidas federais têm prazo e efeito mensurável sobre o indicador citado?",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-03/trabuco-the-banker-lula-trusts-faces-brazil-s-fiscal-battle",
+      "titulo": "Trabuco, o banqueiro em quem Lula confia, enfrenta batalha fiscal do Brasil"
+    },
     {
       "titulo_original": "Brasil desafía las reglas del Mercosur: amenaza con negociar solo con Canadá y reforzar el control aduanero en la frontera",
       "veiculo": "La Nación",
@@ -41,6 +61,16 @@
           "pergunta": "Quais medidas federais têm prazo e efeito mensurável sobre o indicador citado?",
           "url": "https://www.bloomberg.com/news/articles/2026-12-02/brazil-s-economy-contracts-under-ultra-tight-monetary-policy",
           "titulo": "Economia do Brasil contrai pela primeira vez desde 2021 devido a altas taxas"
+        },
+        {
+          "titulo_original": "Brasil sufrió su primera contracción económica en cinco años mientras sigue la preocupación por el rumbo fiscal de Lula",
+          "veiculo": "La Nación",
+          "pais": "Argentina",
+          "tema": "Contas públicas e economia",
+          "publicado_em": "2026-12-02T15:17:00+00:00",
+          "pergunta": "Quais medidas federais têm prazo e efeito mensurável sobre o indicador citado?",
+          "url": "https://www.lanacion.com.ar/el-mundo/brasil-sufrio-su-primera-contraccion-economica-en-cinco-anos-mientras-sigue-la-preocupacion-por-el-nid02122026/",
+          "titulo": "Brasil sofreu sua primeira contração econômica em cinco anos enquanto persiste preocupação com o rumo fiscal de Lula"
         },
         {
           "titulo_original": "L'économie du Brésil s'est contractée de 0,4% au troisième trimestre",
@@ -95,12 +125,12 @@
       "title": "El País destaca primeira queda trimestral do PIB brasileiro em cinco anos",
       "summary": "A reportagem cita recuo de 0,4% no terceiro trimestre, na comparação com o trimestre anterior, e revisão da projeção de crescimento do governo para 2027.",
       "scores": {
-        "cobertura": 6.0,
+        "cobertura": 7.0,
         "destaque": 8,
         "persistencia": 4,
         "peso_voce": 6
       },
-      "score": 6.1,
+      "score": 6.5,
       "outlets": [
         {
           "name": "El País",
@@ -119,6 +149,12 @@
           "url": "https://www.bloomberg.com/news/articles/2026-12-02/brazil-s-economy-contracts-under-ultra-tight-monetary-policy",
           "camp": "internacional",
           "pais": "Estados Unidos"
+        },
+        {
+          "name": "La Nación",
+          "url": "https://www.lanacion.com.ar/el-mundo/brasil-sufrio-su-primera-contraccion-economica-en-cinco-anos-mientras-sigue-la-preocupacion-por-el-nid02122026/",
+          "camp": "internacional",
+          "pais": "Argentina"
         },
         {
           "name": "Le Figaro",
@@ -158,6 +194,52 @@
       ],
       "latest_source_at": "2026-12-02T17:11:43+00:00",
       "pergunta_pauta": "Que documentos e decisões permitem avaliar a atuação do governo federal?"
+    },
+    {
+      "id": "brasil-no-exterior-cf4623c2be38ef80",
+      "segment": "brasil-no-exterior",
+      "title": "Com Lula reeleito, Brasil está pronto para encerrar impasse diplomático com os EUA",
+      "summary": "",
+      "scores": {
+        "cobertura": 2.0,
+        "destaque": 5,
+        "persistencia": 4,
+        "peso_voce": 10
+      },
+      "score": 5.0,
+      "outlets": [
+        {
+          "name": "The Washington Post",
+          "url": "https://www.washingtonpost.com/world/2026/12/03/with-lula-reelected-brazil-is-ready-end-diplomatic-standoff-with-us/",
+          "camp": "internacional",
+          "pais": "Estados Unidos"
+        }
+      ],
+      "latest_source_at": "2026-12-03T12:35:01+00:00",
+      "pergunta_pauta": "Que compromissos o governo federal assumiu e quais efeitos podem ser verificados?"
+    },
+    {
+      "id": "brasil-no-exterior-cdc90b63633ce6f1",
+      "segment": "brasil-no-exterior",
+      "title": "Trabuco, o banqueiro em quem Lula confia, enfrenta batalha fiscal do Brasil",
+      "summary": "",
+      "scores": {
+        "cobertura": 2.0,
+        "destaque": 5,
+        "persistencia": 4,
+        "peso_voce": 10
+      },
+      "score": 5.0,
+      "outlets": [
+        {
+          "name": "Bloomberg",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-03/trabuco-the-banker-lula-trusts-faces-brazil-s-fiscal-battle",
+          "camp": "internacional",
+          "pais": "Estados Unidos"
+        }
+      ],
+      "latest_source_at": "2026-12-03T10:30:00+00:00",
+      "pergunta_pauta": "Quais medidas federais têm prazo e efeito mensurável sobre o indicador citado?"
     },
     {
       "id": "brasil-no-exterior-d125503292511715",
@@ -214,12 +296,12 @@
         "title": "El País destaca primeira queda trimestral do PIB brasileiro em cinco anos",
         "summary": "A reportagem cita recuo de 0,4% no terceiro trimestre, na comparação com o trimestre anterior, e revisão da projeção de crescimento do governo para 2027.",
         "scores": {
-          "cobertura": 6.0,
+          "cobertura": 7.0,
           "destaque": 8,
           "persistencia": 4,
           "peso_voce": 6
         },
-        "score": 6.1,
+        "score": 6.5,
         "outlets": [
           {
             "name": "El País",
@@ -238,6 +320,12 @@
             "url": "https://www.bloomberg.com/news/articles/2026-12-02/brazil-s-economy-contracts-under-ultra-tight-monetary-policy",
             "camp": "internacional",
             "pais": "Estados Unidos"
+          },
+          {
+            "name": "La Nación",
+            "url": "https://www.lanacion.com.ar/el-mundo/brasil-sufrio-su-primera-contraccion-economica-en-cinco-anos-mientras-sigue-la-preocupacion-por-el-nid02122026/",
+            "camp": "internacional",
+            "pais": "Argentina"
           },
           {
             "name": "Le Figaro",
@@ -277,6 +365,52 @@
         ],
         "latest_source_at": "2026-12-02T17:11:43+00:00",
         "pergunta_pauta": "Que documentos e decisões permitem avaliar a atuação do governo federal?"
+      },
+      {
+        "id": "brasil-no-exterior-cf4623c2be38ef80",
+        "segment": "brasil-no-exterior",
+        "title": "Com Lula reeleito, Brasil está pronto para encerrar impasse diplomático com os EUA",
+        "summary": "",
+        "scores": {
+          "cobertura": 2.0,
+          "destaque": 5,
+          "persistencia": 4,
+          "peso_voce": 10
+        },
+        "score": 5.0,
+        "outlets": [
+          {
+            "name": "The Washington Post",
+            "url": "https://www.washingtonpost.com/world/2026/12/03/with-lula-reelected-brazil-is-ready-end-diplomatic-standoff-with-us/",
+            "camp": "internacional",
+            "pais": "Estados Unidos"
+          }
+        ],
+        "latest_source_at": "2026-12-03T12:35:01+00:00",
+        "pergunta_pauta": "Que compromissos o governo federal assumiu e quais efeitos podem ser verificados?"
+      },
+      {
+        "id": "brasil-no-exterior-cdc90b63633ce6f1",
+        "segment": "brasil-no-exterior",
+        "title": "Trabuco, o banqueiro em quem Lula confia, enfrenta batalha fiscal do Brasil",
+        "summary": "",
+        "scores": {
+          "cobertura": 2.0,
+          "destaque": 5,
+          "persistencia": 4,
+          "peso_voce": 10
+        },
+        "score": 5.0,
+        "outlets": [
+          {
+            "name": "Bloomberg",
+            "url": "https://www.bloomberg.com/news/articles/2026-12-03/trabuco-the-banker-lula-trusts-faces-brazil-s-fiscal-battle",
+            "camp": "internacional",
+            "pais": "Estados Unidos"
+          }
+        ],
+        "latest_source_at": "2026-12-03T10:30:00+00:00",
+        "pergunta_pauta": "Quais medidas federais têm prazo e efeito mensurável sobre o indicador citado?"
       },
       {
         "id": "brasil-no-exterior-d125503292511715",
