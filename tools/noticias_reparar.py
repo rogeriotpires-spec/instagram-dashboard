@@ -358,59 +358,41 @@ def fundir_itens(itens):
 
 
 def limpar_trends(trends, itens):
-    vistos = set()
-    ids = {it.get("id") for it in itens}
     por_id = {it.get("id"): it for it in itens}
-    saida = []
-    for t in trends or []:
-        nome = (t.get("nome") or "").strip()
-        chave = notas.norm(nome)
-        if not nome or chave in vistos:
-            continue
-        if notas.trend_nome_ambiguo(nome, t):
+    vistos, saida = set(), []
+    for t in notas.preparar_trends(trends):
+        nome = t["nome"]
+        chave = notas.norm(t.get("hashtag") or nome).lstrip("#")
+        if chave in vistos or notas.trend_nome_ambiguo(nome, t):
             continue
         uso = notas.norm(t.get("uso") or "")
         if "evitar foco" in uso or "evitar o foco" in uso:
             continue
-        sobre = (t.get("sobre") or "").strip()
-        chaves = {w for w in notas.tokens(nome) if len(w) >= 5}
-        if chaves and sobre:
-            if not (chaves & notas.tokens(sobre)) and notas.norm(sobre) != chave:
-                # descrição de outro assunto (ex.: Russell descrito como Mendonça)
-                if not chaves <= notas.tokens(sobre):
-                    t = dict(t)
-                    t["sobre"] = nome
-                    t["item_id"] = None
-                    sobre = nome
-        item_id = t.get("item_id") or None
-        if item_id and item_id not in ids:
-            item_id = None
-        if item_id and not notas.trend_casa_no_item(nome, por_id[item_id]):
-            item_id = None
-        if item_id is None:
-            for it in itens:
-                if notas.trend_casa_no_item(nome, it):
-                    item_id = it.get("id")
-                    break
-        if item_id is None and not notas.trend_livre(t):
-            # sem matéria correspondente, só trend político ou de volume alto entra
+        ligado = por_id.get(t.get("item_id"))
+        if not ligado or not notas.trend_casa_no_item(nome, ligado, t):
+            ligado = next((it for it in itens if notas.trend_casa_no_item(nome, it, t)), None)
+        referencia = t.get("apoio_trend") or {}
+        if not referencia.get("fonte", {}).get("url") or not notas.trend_casa_no_item(nome, referencia, t):
+            referencia = None
+        if not ligado and not referencia and not notas.trend_livre(t):
             continue
-        if notas.eh_entretenimento(nome, "", sobre):
+        apoio = ligado or referencia
+        if notas.eh_entretenimento(nome, "", (apoio or {}).get("title") or ""):
             continue
-        ligado = por_id.get(item_id) or {}
-        if item_id:
-            sobre = notas.sem_travessao((ligado.get("title") or sobre or nome).strip())
-        else:
-            sobre = notas.sem_travessao((sobre or nome).strip())
-            ligado = {"title": nome, "summary": sobre}
-        uso = notas.uso_coerente(t.get("uso") or "", ligado)
+        assunto, sobre = notas.texto_trend(t, apoio)
+        if not sobre:
+            continue
+        fonte = referencia["fonte"] if referencia and not ligado else ((ligado or {}).get("outlets") or [None])[0]
         vistos.add(chave)
         saida.append({
             **t,
-            "nome": nome,
+            "assunto": assunto,
             "sobre": sobre,
-            "uso": uso,
-            "item_id": item_id,
+            "uso": notas.uso_coerente(t.get("uso") or "", apoio) if apoio else "",
+            "item_id": ligado.get("id") if ligado else None,
+            "sem_materia": not fonte,
+            "fonte": fonte,
+            "apoio_trend": referencia if not ligado else None,
         })
         if len(saida) >= 8:
             break
@@ -714,6 +696,8 @@ def _self_test():
     atl = next(x for x in tr if x["nome"] == "Atlético Mineiro")
     assert "eleicoes" not in notas.norm(atl["uso"]) and "julgamento" not in notas.norm(atl["uso"])
     assert atl["item_id"] == "cor"
+    assert "Belo Horizonte" in atl["sobre"] and atl["sobre"] != atl["assunto"], atl
+    assert "não foi confirmada" in limpar_trends([{"nome": "Bitcoin", "volume": 100000, "sobre": "Bitcoin"}], [])[0]["sobre"]
 
     # Fazenda (reality) não cola no Ministério da Fazenda; uso não repete o título.
     itens_faz = [{"id": "fazenda-trabuco-ministerio-sondou-lula-luiz",

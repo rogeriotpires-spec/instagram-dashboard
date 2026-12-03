@@ -597,6 +597,68 @@ SINAIS_TREND_EDITORIAL = (
 )
 
 
+def nome_legivel_trend(nome):
+    nome = (nome or "").strip()
+    if not nome.startswith("#"):
+        return nome
+    texto = nome[1:].replace("_", " ")
+    texto = re.sub(r"(?<=[a-zà-ú\d])(?=[A-ZÀ-Ü])|(?<=[A-ZÀ-Ü])(?=[A-ZÀ-Ü][a-zà-ú])", " ", texto)
+    return " ".join(texto.split())
+
+
+def preparar_trends(trends):
+    """Associa só hashtags observadas com a mesma grafia, ignorando espaços e acentos."""
+    def chave(nome):
+        return re.sub(r"[^a-z0-9]", "", norm(nome))
+
+    tags = {}
+    for t in trends or []:
+        nome = (t.get("nome") or "").strip()
+        if re.fullmatch(r"#[^\W#]+", nome):
+            tags.setdefault(chave(nome), nome)
+
+    saida = []
+    for t in trends or []:
+        nome = (t.get("nome") or "").strip()
+        if not nome:
+            continue
+        hashtag = t.get("hashtag") or tags.get(chave(nome)) or ""
+        if not re.fullmatch(r"#[^\W#]+", hashtag):
+            hashtag = ""
+        saida.append({**t, "assunto": (t.get("assunto") or nome_legivel_trend(nome)).strip(), "hashtag": hashtag})
+    return saida
+
+
+def frase_trend_apoiada(frase, apoio):
+    textos = [apoio.get("title") or "", apoio.get("summary") or ""]
+    fonte = " ".join(textos)
+    if not _numeros(frase) <= _numeros(fonte):
+        return False
+    termos = tokens(frase)
+    return bool(termos) and (norm(frase) in norm(fonte) or len(termos & tokens(fonte)) / len(termos) >= 0.65)
+
+
+def texto_trend(t, apoio=None):
+    """Usa fatos ancorados e reserva o termo original para o link e o volume."""
+    base = nome_legivel_trend(t.get("nome"))
+    assunto = (t.get("assunto") or "").strip() or base
+    if not apoio:
+        return assunto, "O termo apareceu entre os assuntos em alta na coleta do X. A origem do movimento não foi confirmada."
+    if norm(assunto) == norm(base) or not frase_trend_apoiada(assunto, apoio):
+        assunto = (apoio.get("title") or base).rstrip(".")
+    proposto = [f for f in frases_resumo(t.get("sobre")) if frase_trend_apoiada(f, apoio)]
+    contexto = frases_resumo(apoio.get("summary"))
+    frases = frases_distintas([*proposto, *contexto], assunto, limite=2)
+    if not frases:
+        frases = frases_distintas(contexto or [apoio.get("title") or ""], base, limite=2)
+    if not frases:
+        fato = limpar_frase_resumo(apoio.get("title") or "")
+        if fato:
+            assunto, frases = base, [fato + "."]
+    sobre = " ".join(frases)
+    return sem_travessao(assunto), sem_travessao(sobre)
+
+
 def _texto_do_trend(nome, trend=None):
     """Só o que veio do X (nome e metadados). Nunca o título da matéria ligada."""
     partes = [nome or ""]
@@ -614,7 +676,7 @@ def trend_nome_ambiguo(nome, trend=None):
     if not bruto:
         return True
     n = norm(bruto)
-    compacto = n.replace("#", " ").strip()
+    compacto = norm(nome_legivel_trend(bruto)).strip()
     # "Ministério da Fazenda" contém a substring "a fazenda"; isso não é o reality.
     if any(d in compacto for d in (
         "ministerio da fazenda", "ministro da fazenda", "fazenda publica",
@@ -665,12 +727,12 @@ def trend_casa_no_item(nome, item, trend=None):
     """
     if trend_nome_ambiguo(nome, trend):
         return False
-    nome_n = norm(nome or "").replace("#", " ").strip()
+    nome_n = norm(nome_legivel_trend(nome)).strip()
     if not nome_n:
         return False
     titulo = item.get("title") or ""
     texto = titulo + " " + (item.get("summary") or "")
-    toks = re.findall(r"[a-z0-9]{3,}", nome_n)
+    toks = re.findall(r"[a-z0-9]+", nome_n)
     if not toks:
         return False
     if len(toks) == 1:
@@ -681,7 +743,7 @@ def trend_casa_no_item(nome, item, trend=None):
     if all(contem_termo(texto, w) for w in toks):
         return True
     longo = max(toks, key=len)
-    return len(longo) >= 6 and contem_termo(titulo, longo)
+    return all(len(w) >= 3 for w in toks) and len(longo) >= 6 and contem_termo(titulo, longo)
 
 
 def _uso_robotico(uso, titulo):
@@ -989,6 +1051,10 @@ def _self_test():
     assert peso_voce_codigo("Ingressos para a Copa do Mundo Feminina esgotam", "", "esportes") == 3
     assert peso_voce_codigo("El Salvador inicia julgamento de gangue", "", "internacional") == 3
     assert peso_voce_codigo("Trump impõe tarifa ao Brasil", "", "internacional") == 10
+    associados = preparar_trends([{"nome": "Série B"}, {"nome": "#SerieB"}, {"nome": "#PLDoSTF"}])
+    assert associados[0]["hashtag"] == "#SerieB" and associados[2]["assunto"] == "PL Do STF"
+    assert not preparar_trends([{"nome": "Série B"}, {"nome": "#Brasileirao"}])[0]["hashtag"]
+    assert not trend_casa_no_item("Série B", {"title": "Nova série estreia na televisão"})
     assert trend_livre({"nome": "#ForaLula"}) and trend_livre({"nome": "Moraes"})
     assert trend_livre({"nome": "O PIB"})
     assert trend_livre({"nome": "Padre Júlio Lancellotti", "volume": 80000})

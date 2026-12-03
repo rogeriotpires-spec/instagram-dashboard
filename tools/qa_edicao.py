@@ -259,11 +259,10 @@ def conferir(edicao, coleta, cfg=None):
         for x in edicao.get("x_trends") or []:
             if x.get("item_id") == it.get("id"):
                 sobre = x.get("sobre") or ""
-                if sobre and not _frase_apoiada(sobre, apoio or [{"titulo": titulo, "tokens": notas.tokens(titulo)}]):
-                    erros.append(f"trend «{x.get('nome')}» com sobre sem apoio na notícia")
-                chaves = {w for w in notas.tokens(x.get("nome") or "") if len(w) >= 4}
-                if chaves and not chaves <= notas.tokens(titulo):
-                    erros.append(f"trend «{x.get('nome')}» não está no título da notícia ligada")
+                if any(not notas.frase_trend_apoiada(f, it) for f in notas.frases_resumo(sobre)):
+                    erros.append(f"trend «{x.get('nome')}» com resumo sem apoio na notícia")
+                if not notas.trend_casa_no_item(x.get("nome"), it, x):
+                    erros.append(f"trend «{x.get('nome')}» sem relação com a notícia ligada")
     nouts = [len(i.get("outlets") or []) for i in itens] or [0]
     media = round(sum(nouts) / len(nouts), 2)
     secoes = {}

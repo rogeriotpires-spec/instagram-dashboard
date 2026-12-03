@@ -157,53 +157,23 @@ def segmento_grupo(items):
     return None
 
 
-def montar_trends(selected):
-    path = ROOT / "noticias/trends.json"
-    if not path.exists():
-        return []
+def ler_trends():
     try:
-        trends = json.loads(path.read_text(encoding="utf-8")).get("trends") or []
+        return json.loads((ROOT / "noticias/trends.json").read_text(encoding="utf-8")).get("trends") or []
     except (OSError, ValueError):
         return []
-    ordem = {"politica": 0, "economia": 1, "seguranca": 2, "rio": 3, "educacao": 4, "internacional": 5, "ciencia": 6, "esportes": 7}
-    achados = []
-    for t in trends:
-        nome = (t.get("nome") or "").strip()
-        if not nome or notas.eh_entretenimento(nome):
-            continue
-        nt = notas.tokens(nome)
-        if not nt:
-            continue
-        melhor, score = None, 0
-        for it in selected:
-            if it.get("segment") == "esportes":
-                continue
-            base = notas.tokens(it["title"])
-            chaves = {w for w in nt if len(w) >= 4}
-            # O nome inteiro do trend precisa estar no título. "Daniel" sozinho não pode
-            # ligar Daniel Craig a Daniel Silveira.
-            if not chaves or not chaves <= base:
-                continue
-            sc = len(chaves) / len(chaves)
-            if sc > score:
-                melhor, score = it, sc
-        if melhor:
-            achados.append((ordem.get(melhor["segment"], 9), -score, nome, t, melhor))
-    saida = []
-    for _, _, nome, t, it in sorted(achados)[:8]:
-        fonte = {"name": it["outlets"][0]["name"], "url": it["outlets"][0]["url"]} if it.get("outlets") else None
-        saida.append({
-            "nome": nome,
-            "volume": t.get("volume"),
-            "url": t.get("url"),
-            "sobre": it["title"].rstrip(".") + ".",
-            "leitura": "neutro",
-            "uso": "Explicar o fato com o que as fontes da edição já publicaram, sem acrescentar dado que não esteja nelas.",
-            "item_id": it["id"],
-            "fonte": fonte,
-        })
-    return saida
 
+
+def montar_trends(selected, trends):
+    from noticias_reparar import limpar_trends
+
+    candidatos = []
+    for t in notas.preparar_trends(trends):
+        ligado = next((it for it in selected if it.get("segment") != "esportes"
+                       and notas.trend_casa_no_item(t["nome"], it, t)), None)
+        if ligado:
+            candidatos.append({**t, "item_id": ligado["id"], "leitura": "neutro"})
+    return limpar_trends(candidatos, selected)
 
 def main():
     src = Path(sys.argv[1] if len(sys.argv) > 1 else "coleta-noticias.json")
@@ -333,6 +303,7 @@ def main():
     ordem = {s["key"]: i for i, s in enumerate(cfg["segments"])}
     selected.sort(key=lambda it: (-it["score"], ordem.get(it["segment"], 99)))
     top = selected[:cfg["top_overall"]]
+    trends = ler_trends()
     result = {
         "collected_at": data.get("coletado"),
         "generated": agora.replace(microsecond=0).isoformat(),
@@ -341,7 +312,11 @@ def main():
         "headline": "; ".join(i["title"] for i in top[:3]),
         "top": [x["id"] for x in top],
         "items": selected,
-        "x_trends": montar_trends(selected),
+        "x_trends": montar_trends(selected, trends),
+        "x_trends_lista": [
+            {k: t.get(k) for k in ("nome", "volume", "url", "politico")}
+            for t in trends[:30] if t.get("nome")
+        ],
     }
     dest = ROOT / "noticias" / (edition + ".json")
     anterior = dest.read_text(encoding="utf-8") if dest.exists() else None
