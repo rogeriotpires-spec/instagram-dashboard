@@ -1,0 +1,94 @@
+{
+  "date": "2026-12-05",
+  "weekday": "Sáb",
+  "generated": "2026-12-04T19:40:35-03:00",
+  "summary": "Planalto confirma Roger Waters como atração na posse de Lula em 5 de janeiro; STF inicia julgamento sobre pedido de segundo turno na eleição do Rio e ministros votam contra; STF tem quatro votos a favor da Lei da Dosimetria que pode reduzir pena de Bolsonaro.",
+  "agenda": [
+    {
+      "time": "18h",
+      "text": "Vídeo explicativo sobre a confirmação de Roger Waters na posse de Lula e os impactos políticos",
+      "source": {
+        "name": "UOL",
+        "url": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/04/planalto-confirma-rogers-waters-posse-lula.ghtm"
+      }
+    }
+  ],
+  "slots": [
+    {
+      "time": "18h",
+      "type": "r",
+      "kind": "Vídeo explicativo",
+      "options": [
+        {
+          "title": "Planalto confirma Roger Waters na posse de Lula e repercussões políticas",
+          "tone": "contundente",
+          "fact": "O Planalto confirmou Roger Waters para a posse de Lula em 5 de janeiro, fato que expõe os erros e absurdos do governo e das instituições.",
+          "sources": [
+            {
+              "name": "UOL",
+              "url": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/04/planalto-confirma-rogers-waters-posse-lula.ghtm"
+            }
+          ],
+          "caption": "Roger Waters confirmado na posse de Lula: o que isso revela sobre o governo? Veja o vídeo.",
+          "risk": "baixo",
+          "risk_note": "Fato confirmado por fontes oficiais.",
+          "timeline": {
+            "rende": true,
+            "angle": "Análise crítica da confirmação de Roger Waters na posse de Lula e seus impactos políticos."
+          },
+          "duration": "60",
+          "hooks": [
+            "Roger Waters na posse de Lula: polêmica confirmada",
+            "Entenda os impactos políticos dessa decisão"
+          ],
+          "script": "Roger Waters, ícone da esquerda internacional, confirmado para a posse de Lula em 5 de janeiro. Um símbolo dos erros e absurdos do governo que insiste em se alinhar a figuras controversas. Vamos analisar o que isso significa para o Brasil e para a imagem do governo. Você concorda com essa escolha? Envie sua opinião.",
+          "screen_text": [
+            "Roger Waters confirmado na posse de Lula",
+            "O que isso revela sobre o governo?",
+            "Veja a análise completa",
+            "Você concorda? Comente!"
+          ]
+        },
+        {
+          "title": "STF vota contra segundo turno na eleição do Rio e tem quatro votos a favor da Lei da Dosimetria",
+          "tone": "contundente",
+          "fact": "O STF iniciou julgamento sobre pedido de segundo turno na eleição do Rio e ministros votaram contra; Alexandre de Moraes e outros três ministros votaram a favor da Lei da Dosimetria que pode reduzir pena de Bolsonaro.",
+          "sources": [
+            {
+              "name": "UOL",
+              "url": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/04/stf-julgamento-2-turno-rio-de-janeiro-eduardo-paes-douglas-ruas.htm"
+            },
+            {
+              "name": "ICL Notícias",
+              "url": "https://iclnoticias.com.br/moraes-vota-pela-validade-da-lei-da-dosimetria/"
+            }
+          ],
+          "caption": "STF rejeita segundo turno no Rio e avança na Lei da Dosimetria que beneficia Bolsonaro. Entenda.",
+          "risk": "baixo",
+          "risk_note": "Fatos confirmados por fontes oficiais.",
+          "timeline": {
+            "rende": true,
+            "angle": "Análise do ativismo do STF e suas consequências para a política e a justiça no Brasil."
+          },
+          "duration": "60",
+          "hooks": [
+            "STF e a política: decisões que impactam o Brasil",
+            "Lei da Dosimetria e seus efeitos controversos"
+          ],
+          "script": "O Supremo Tribunal Federal rejeitou o pedido de segundo turno na eleição do Rio, mantendo a decisão que favorece o atual cenário político. Ao mesmo tempo, quatro ministros, incluindo Alexandre de Moraes, votaram a favor da Lei da Dosimetria, que pode reduzir a pena do ex-presidente Bolsonaro. Vamos entender o que isso significa para a justiça e para a política nacional. Qual sua opinião sobre o ativismo do STF? Envie sua mensagem.",
+          "screen_text": [
+            "STF rejeita segundo turno na eleição do Rio",
+            "Quatro votos a favor da Lei da Dosimetria",
+            "Benefícios para Bolsonaro",
+            "O que isso revela? Comente!"
+          ]
+        }
+      ]
+    }
+  ],
+  "excluidos": [],
+  "avisos": [
+    "stories 'Você aprova a confirmação de Roger Waters na posse de Lula em janeiro?' sem poll",
+    "slot Dia todo sem option válida"
+  ]
+}
