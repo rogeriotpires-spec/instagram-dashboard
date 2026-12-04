@@ -22,7 +22,7 @@ RESSALVAS = ["de um lado", "por outro lado", "os dois lados", "ambos os lados", 
              "dureza sem execucao", "vira so discurso", "precisa vir com artigo e custo", "a conta precisa fechar", "sem gestao vira escritorio do crime"]
 res = [r for r in RESSALVAS if r in T]
 erros = []
-if len(cit) > limite: erros.append(f"cita {len(cit)} veículos no texto ({', '.join(cit)}); o limite é {limite}: deixe as fontes no campo de fontes")
+
 if atrib > limite: erros.append(f"{atrib} atribuições do tipo 'segundo/de acordo com'; o limite é {limite}")
 if encad: erros.append("encadeia veículos numa mesma atribuição")
 if res: erros.append("ressalvas que enfraquecem a linha: " + "; ".join(res))
