@@ -1,47 +1,47 @@
 {
-  "generated": "2026-12-03T05:40:32-03:00",
+  "generated": "2026-12-04T05:40:31-03:00",
   "dias": 30,
   "period": {
-    "start": "2026-11-03",
-    "end": "2026-12-02"
+    "start": "2026-11-04",
+    "end": "2026-12-03"
   },
-  "compare": "2026-10-04 a 2026-11-02",
-  "headline": "No período de 03/11 a 02/12/2026, o perfil teve 5.318.503 views, 141.230 shares e 16.835 comentários, com queda de até 81,3% em alcance médio e 78,8% em novos seguidores.",
+  "compare": "2026-10-05 a 2026-11-03",
+  "headline": "Nos últimos 30 dias, você teve 5.067.354 views, 134.678 shares e 17.639 comentários, com queda expressiva de 78,7% nas views e 70,3% nos shares, além de 79,1% menos novos seguidores em relação ao mês anterior.",
   "kpis": [
     {
       "label": "Views recebidas pela conta",
-      "value": "5,32 mi",
-      "delta": "−78%",
+      "value": "5,07 mi",
+      "delta": "−78,7%",
       "dir": "down"
     },
     {
       "label": "Novos seguidores",
-      "value": "7.275",
-      "delta": "−78,8%",
+      "value": "7.156",
+      "delta": "−79,1%",
       "dir": "down"
     },
     {
       "label": "Deixaram de seguir",
-      "value": "1.397",
-      "delta": "−7,7%",
+      "value": "1.376",
+      "delta": "−11,8%",
       "dir": "up"
     },
     {
       "label": "Compartilhamentos recebidos",
-      "value": "141 mil",
-      "delta": "−69,9%",
+      "value": "135 mil",
+      "delta": "−70,3%",
       "dir": "down"
     },
     {
       "label": "Comentários recebidos",
-      "value": "16.835",
-      "delta": "−56,2%",
+      "value": "17.639",
+      "delta": "−54,5%",
       "dir": "down"
     },
     {
       "label": "Alcance médio por dia",
-      "value": "48.921",
-      "delta": "−81,3%",
+      "value": "48.593",
+      "delta": "−80,1%",
       "dir": "down"
     }
   ],
@@ -50,11 +50,12 @@
       "title": "O que funcionou",
       "status": "warn",
       "status_label": "Ajustar",
-      "diagnosis": "Posts como 'Engraçadinhos?' (Df-_XyhsPuG) alcançaram 523.804 views e 12.283 compartilhamentos, mostrando força em vídeos curtos políticos.",
+      "diagnosis": "Posts como 'Engraçadinhos?' (Df-_XyhsPuG) com 523.872 views e 12.283 shares ainda geram muito engajamento, mas são exceções no período.",
       "actions": [
-        "Focar em reels com temas políticos fortes.",
-        "Aumentar a produção de vídeos curtos e dinâmicos.",
-        "Aproveitar temas que geram alto compartilhamento."
+        "Reforce produção de posts similares aos mais vistos.",
+        "Analise o que diferencia esses vídeos.",
+        "Invista em temas políticos com apelo popular.",
+        "Aposte em reels com duração curta."
       ],
       "posts": [
         "Df-_XyhsPuG"
@@ -64,44 +65,44 @@
       "title": "O que não funcionou",
       "status": "bad",
       "status_label": "Atenção",
-      "diagnosis": "Queda de 75,7% em saves e 78% em views, além de redução de 78,8% em novos seguidores, indicando perda de engajamento e crescimento.",
+      "diagnosis": "Queda forte no alcance médio diário (-80,1%) e contas de interação (-73,9%) indicam perda de engajamento geral, com posts recentes como 'A economia encolheu.' com 161 views.",
       "actions": [
-        "Revisar calendário editorial para temas mais atraentes.",
-        "Incrementar chamadas para salvar e compartilhar.",
-        "Analisar concorrentes para identificar oportunidades."
+        "Revise a estratégia de conteúdo e frequência.",
+        "Teste novos formatos e temas.",
+        "Aposte em maior interação com seguidores.",
+        "Use anúncios para ampliar alcance."
       ],
       "posts": [
-        "Dgdr3BhNhzx",
-        "DgaLqCPth7L"
+        "Dggo7kkNk7Z"
       ]
     },
     {
-      "title": "Maior queda em alcance médio",
-      "status": "bad",
-      "status_label": "Atenção",
-      "diagnosis": "Alcance médio diário caiu 81,3%, afetando visibilidade e engajamento geral.",
+      "title": "Maior aumento: posts de opinião",
+      "status": "warn",
+      "status_label": "Ajustar",
+      "diagnosis": "Posts de opinião tiveram mediana de views de 39.957, maior que a mediana geral, como 'Agora sim, ninguém invade minha internet!' com 65.969 views.",
       "actions": [
-        "Testar novos horários e formatos de postagem.",
-        "Investir em parcerias para ampliar alcance.",
-        "Criar conteúdos virais para recuperação rápida."
-      ],
-      "posts": [
-        "Dgdr3BhNhzx"
-      ]
-    },
-    {
-      "title": "Posts com mais seguidores ganhos",
-      "status": "good",
-      "status_label": "Repetir",
-      "diagnosis": "Post 'Agora sim, ninguém invade minha internet!' (DgFjjHAt7c_) gerou 32 novos seguidores, mostrando potencial em opinião com engajamento.",
-      "actions": [
-        "Produzir mais posts de opinião com apelo pessoal.",
-        "Estimular seguidores a compartilhar e seguir.",
-        "Monitorar temas que atraem seguidores."
+        "Invista mais em posts de opinião.",
+        "Explore temas atuais e polêmicos.",
+        "Use imagens e carrosséis para variar o formato.",
+        "Estimule comentários e compartilhamentos."
       ],
       "posts": [
         "DgFjjHAt7c_"
       ]
+    },
+    {
+      "title": "Maior queda: novos seguidores",
+      "status": "bad",
+      "status_label": "Atenção",
+      "diagnosis": "Você perdeu 79,1% de novos seguidores, com apenas 7.156 no período, o que pode impactar o crescimento do perfil.",
+      "actions": [
+        "Crie conteúdo que atraia novos seguidores.",
+        "Use chamadas para seguir o perfil.",
+        "Promova sorteios e interações.",
+        "Aposte em colaborações para ampliar audiência."
+      ],
+      "posts": []
     }
   ]
 }

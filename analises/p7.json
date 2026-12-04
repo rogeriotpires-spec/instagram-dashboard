@@ -1,60 +1,61 @@
 {
-  "generated": "2026-12-03T05:40:32-03:00",
+  "generated": "2026-12-04T05:40:31-03:00",
   "dias": 7,
   "period": {
-    "start": "2026-11-26",
-    "end": "2026-12-02"
+    "start": "2026-11-27",
+    "end": "2026-12-03"
   },
-  "compare": "2026-11-19 a 2026-11-25",
-  "headline": "Na semana de 26/11 a 02/12/2026, foram 1.248.518 views, 17.478 shares e 6.505 comentários, com queda de até 74% em alcance médio e 65,8% em novos seguidores.",
+  "compare": "2026-11-20 a 2026-11-26",
+  "headline": "Nos últimos 7 dias, você somou 1.313.083 views, 17.806 shares e 7.490 comentários, com queda de 25% nas views e 45,4% nos shares, mas aumento de 17,6% nos comentários em comparação à semana anterior.",
   "kpis": [
     {
       "label": "Views recebidas pela conta",
-      "value": "1,25 mi",
-      "delta": "−26,7%",
+      "value": "1,31 mi",
+      "delta": "−25%",
       "dir": "down"
     },
     {
       "label": "Novos seguidores",
-      "value": "614",
-      "delta": "−65,8%",
+      "value": "562",
+      "delta": "−68,6%",
       "dir": "down"
     },
     {
       "label": "Deixaram de seguir",
-      "value": "268",
-      "delta": "−29,7%",
+      "value": "243",
+      "delta": "−36,1%",
       "dir": "up"
     },
     {
       "label": "Compartilhamentos recebidos",
-      "value": "17.478",
-      "delta": "−46,7%",
+      "value": "17.806",
+      "delta": "−45,4%",
       "dir": "down"
     },
     {
       "label": "Comentários recebidos",
-      "value": "6.505",
-      "delta": "+5,1%",
+      "value": "7.490",
+      "delta": "+17,6%",
       "dir": "up"
     },
     {
       "label": "Alcance médio por dia",
-      "value": "18.340",
-      "delta": "−74%",
+      "value": "16.480",
+      "delta": "−76,7%",
       "dir": "down"
     }
   ],
   "cards": [
     {
       "title": "O que funcionou",
-      "status": "warn",
-      "status_label": "Ajustar",
-      "diagnosis": "Posts como o reel 'Hoje a Espanha conta voto no papel.' (DgVx38JtMGm) alcançaram 68.981 views e 3.724 compartilhamentos, mostrando potencial em temas políticos atuais.",
+      "status": "good",
+      "status_label": "Repetir",
+      "diagnosis": "O post 'Hoje a Espanha conta voto no papel.' (DgVx38JtMGm) teve 69.399 views, 3.744 shares e 67 comentários, mostrando forte engajamento e compartilhamento.",
       "actions": [
-        "Priorizar temas políticos relevantes e atuais.",
-        "Explorar formatos de reels que geram mais compartilhamentos.",
-        "Incentivar comentários para aumentar engajamento."
+        "Continue produzindo reels com temas políticos relevantes.",
+        "Aposte em vídeos com duração média de 40 segundos.",
+        "Estimule compartilhamentos com chamadas diretas.",
+        "Publique em horários de pico, como 18h."
       ],
       "posts": [
         "DgVx38JtMGm"
@@ -64,43 +65,47 @@
       "title": "O que não funcionou",
       "status": "bad",
       "status_label": "Atenção",
-      "diagnosis": "Queda de 46,7% em compartilhamentos e 74% em alcance médio, além de redução de 65,8% em novos seguidores, sinalizando perda de tração.",
+      "diagnosis": "O post 'A economia encolheu.' (Dggo7kkNk7Z) teve apenas 161 views e 1 share, sendo o pior desempenho da semana, contribuindo para a queda geral nos shares.",
       "actions": [
-        "Reavaliar temas e formatos para reconquistar seguidores.",
-        "Aumentar frequência de posts para manter presença.",
-        "Investir em interações para recuperar alcance."
+        "Evite temas pouco atrativos ou repetitivos.",
+        "Teste novos formatos para melhorar alcance.",
+        "Revise o conteúdo para maior relevância.",
+        "Considere repostar com ajustes."
       ],
       "posts": [
-        "Dgdr3BhNhzx",
+        "Dggo7kkNk7Z"
+      ]
+    },
+    {
+      "title": "Maior aumento: comentários",
+      "status": "good",
+      "status_label": "Repetir",
+      "diagnosis": "Os comentários cresceram 17,6%, impulsionados por posts como 'Hoje a Espanha conta voto no papel.' com 67 comentários e 'A picanha virou abóbora...' com 9 comentários.",
+      "actions": [
+        "Incentive debates nos posts.",
+        "Use perguntas para estimular comentários.",
+        "Responda rapidamente para manter a conversa.",
+        "Explore temas polêmicos com cuidado."
+      ],
+      "posts": [
+        "DgVx38JtMGm",
         "DgaLqCPth7L"
       ]
     },
     {
-      "title": "Maior aumento em comentários",
-      "status": "good",
-      "status_label": "Repetir",
-      "diagnosis": "Comentários cresceram 5,1%, impulsionados por posts como 'Senhoras e senhores, vossa alteza real: Elisabeth!!' (DgOeEGTDF8W) com 132 comentários.",
-      "actions": [
-        "Estimular debates em posts de opinião.",
-        "Criar conteúdos que provoquem respostas e discussões.",
-        "Responder comentários para manter engajamento."
-      ],
-      "posts": [
-        "DgOeEGTDF8W"
-      ]
-    },
-    {
-      "title": "Queda expressiva em novos seguidores",
+      "title": "Maior queda: shares",
       "status": "bad",
       "status_label": "Atenção",
-      "diagnosis": "Novos seguidores caíram 65,8%, com perda também de 29,7% em seguidores perdidos, indicando menor crescimento líquido.",
+      "diagnosis": "Os shares caíram 45,4%, impactados por posts com baixo compartilhamento como 'A economia encolheu.' e 'O mercado esperava mais de 70 mil empregos em outubro.'",
       "actions": [
-        "Promover conteúdos que incentivem seguir o perfil.",
-        "Utilizar chamadas para ação claras para seguir.",
-        "Analisar perfil do público para ajustar conteúdo."
+        "Crie conteúdo mais compartilhável.",
+        "Use chamadas para ação para compartilhar.",
+        "Analise o público para ajustar temas.",
+        "Invista em formatos visuais atrativos."
       ],
       "posts": [
-        "DgOeEGTDF8W"
+        "Dggo7kkNk7Z",
+        "Dgdr3BhNhzx"
       ]
     }
   ]
