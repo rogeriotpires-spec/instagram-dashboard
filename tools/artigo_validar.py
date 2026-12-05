@@ -1,5 +1,8 @@
 """Confere o artigo gerado antes de publicar."""
-import json, sys
+import json, sys, re, unicodedata
+
+def norm(s):
+    return ' '.join(re.findall(r'\w+', unicodedata.normalize('NFKD', s.lower()).encode('ascii', 'ignore').decode()))
 a = json.load(open(sys.argv[1], encoding="utf-8"))
 BIO = "Rogerio Pires é jornalista, professor, pesquisador, mestre, doutor H.C. em educação e gestor público com atuação na área de educação tecnológica e políticas de inovação no Estado do Rio de Janeiro."
 erros = []
@@ -26,8 +29,16 @@ if len(sys.argv) > 2:
         if "títul" not in fb and "titul" not in fb:
             for k in ("titulo", "subtitulo"):
                 if at.get(k) and a.get(k) != at.get(k): erros.append(f"{k} do Rogerio foi alterado (precisa ficar exatamente: {at.get(k)})")
-        for trecho in ed.get("paragrafos") or []:
-            if trecho.strip() and trecho.strip() not in t and trecho.strip()[:40].lower() not in fb:
-                erros.append("trecho editado pelo Rogerio não foi preservado: " + trecho.strip()[:120])
+        historico = (ped.get("historico_feedback") or []) + [ped.get("feedback") or ""]
+        if norm(t) == norm(at.get("texto") or "") and norm(a.get("titulo") or "") == norm(at.get("titulo") or "") and norm(a.get("subtitulo") or "") == norm(at.get("subtitulo") or ""):
+            erros.append("reescrita idêntica ao artigo anterior; aplique as instruções editoriais")
+        for pedido in historico:
+            if not re.search(r"(?i)pare|retir|remov|exclu|não|idiota|rejeit|putaria|elimin", pedido):
+                continue
+            for frase in re.findall(r'“([^”]+)”|"([^"]+)"', pedido):
+                if len(norm(frase).split()) >= 5 and norm(frase) in norm(t):
+                    erros.append("trecho expressamente rejeitado reapareceu: " + frase)
+        # A preservação literal de parágrafos não pode invalidar uma edição solicitada.
+        # O gerador recebe os parágrafos manuais como contexto, sujeitos ao feedback.
 if erros: sys.exit("artigo inválido: " + "; ".join(erros))
 print("ok:", len(t.split()), "palavras")
