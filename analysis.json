@@ -1,113 +1,115 @@
 {
-  "generated": "2026-12-04T05:40:31-03:00",
+  "generated": "2026-12-05T05:40:31-03:00",
   "period": {
-    "start": "2026-11-27",
-    "end": "2026-12-03"
+    "start": "2026-11-28",
+    "end": "2026-12-04"
   },
   "compare": {
-    "start": "2026-11-20",
-    "end": "2026-11-26"
+    "start": "2026-11-21",
+    "end": "2026-11-27"
   },
-  "headline": "Nos últimos 7 dias, você somou 1.313.083 views, 17.806 shares e 7.490 comentários, com queda de 25% nas views e 45,4% nos shares, mas aumento de 17,6% nos comentários em comparação à semana anterior.",
+  "headline": "Na última semana, 1.174.607 views com queda de 36,3% e 517 novos seguidores (-70,1%).",
   "kpis": [
     {
       "label": "Views recebidas pela conta",
-      "value": "1,31 mi",
-      "delta": "−25%",
+      "value": "1,17 mi",
+      "delta": "−36,3%",
       "dir": "down"
     },
     {
       "label": "Novos seguidores",
-      "value": "562",
-      "delta": "−68,6%",
+      "value": "517",
+      "delta": "−70,1%",
       "dir": "down"
     },
     {
       "label": "Deixaram de seguir",
-      "value": "243",
-      "delta": "−36,1%",
+      "value": "241",
+      "delta": "−26,7%",
       "dir": "up"
     },
     {
       "label": "Compartilhamentos recebidos",
-      "value": "17.806",
-      "delta": "−45,4%",
+      "value": "16.049",
+      "delta": "−49,1%",
       "dir": "down"
     },
     {
       "label": "Comentários recebidos",
-      "value": "7.490",
-      "delta": "+17,6%",
+      "value": "6.959",
+      "delta": "+2,9%",
       "dir": "up"
     },
     {
       "label": "Alcance médio por dia",
-      "value": "16.480",
-      "delta": "−76,7%",
+      "value": "15.003",
+      "delta": "−77,4%",
       "dir": "down"
     }
   ],
   "cards": [
     {
       "title": "O que funcionou",
-      "status": "good",
-      "status_label": "Repetir",
-      "diagnosis": "O post 'Hoje a Espanha conta voto no papel.' (DgVx38JtMGm) teve 69.399 views, 3.744 shares e 67 comentários, mostrando forte engajamento e compartilhamento.",
+      "status": "warn",
+      "status_label": "Ajustar",
+      "diagnosis": "Os 7 reels postados tiveram mediana de 3.331 views, com destaque para o post DgVx38JtMGm com 69.666 views e 3.749 compartilhamentos, mostrando potencial de engajamento.",
       "actions": [
-        "Continue produzindo reels com temas políticos relevantes.",
-        "Aposte em vídeos com duração média de 40 segundos.",
-        "Estimule compartilhamentos com chamadas diretas.",
-        "Publique em horários de pico, como 18h."
+        "Continue focando em reels de política que geram mais views.",
+        "Aposte em temas atuais e relevantes para manter o interesse.",
+        "Incentive o compartilhamento para ampliar o alcance.",
+        "Analise horários com maior mediana de views, como 09h e 18h."
       ],
       "posts": [
-        "DgVx38JtMGm"
+        "DgVx38JtMGm",
+        "DgSNKuwt-Pq",
+        "DgaLqCPth7L"
       ]
     },
     {
       "title": "O que não funcionou",
       "status": "bad",
       "status_label": "Atenção",
-      "diagnosis": "O post 'A economia encolheu.' (Dggo7kkNk7Z) teve apenas 161 views e 1 share, sendo o pior desempenho da semana, contribuindo para a queda geral nos shares.",
+      "diagnosis": "Houve queda significativa em shares (-49,1%) e saves (-37,7%), além de alcance médio diário caindo 77,4%. Novos seguidores também caíram 70,1%, indicando perda de atração.",
       "actions": [
-        "Evite temas pouco atrativos ou repetitivos.",
-        "Teste novos formatos para melhorar alcance.",
-        "Revise o conteúdo para maior relevância.",
-        "Considere repostar com ajustes."
+        "Revise o conteúdo para torná-lo mais compartilhável e relevante.",
+        "Aumente a frequência de posts para recuperar o alcance.",
+        "Use chamadas para ação para salvar e seguir a conta.",
+        "Explore formatos e temas variados para atrair novos seguidores."
       ],
       "posts": [
+        "Dgi1eGONPR9",
+        "Dgdr3BhNhzx",
         "Dggo7kkNk7Z"
       ]
     },
     {
-      "title": "Maior aumento: comentários",
-      "status": "good",
-      "status_label": "Repetir",
-      "diagnosis": "Os comentários cresceram 17,6%, impulsionados por posts como 'Hoje a Espanha conta voto no papel.' com 67 comentários e 'A picanha virou abóbora...' com 9 comentários.",
+      "title": "Maior queda: alcance médio diário",
+      "status": "bad",
+      "status_label": "Atenção",
+      "diagnosis": "O alcance médio diário caiu 77,4%, impactando diretamente as visualizações e interações. Posts recentes como Dgi1eGONPR9 tiveram alcance de 1.466, abaixo da mediana da semana.",
       "actions": [
-        "Incentive debates nos posts.",
-        "Use perguntas para estimular comentários.",
-        "Responda rapidamente para manter a conversa.",
-        "Explore temas polêmicos com cuidado."
+        "Aposte em conteúdo que gere mais engajamento para aumentar o alcance.",
+        "Invista em parcerias para ampliar a visibilidade.",
+        "Teste horários alternativos para postagem.",
+        "Monitore o desempenho para ajustes rápidos."
       ],
       "posts": [
-        "DgVx38JtMGm",
-        "DgaLqCPth7L"
+        "Dgi1eGONPR9"
       ]
     },
     {
-      "title": "Maior queda: shares",
-      "status": "bad",
-      "status_label": "Atenção",
-      "diagnosis": "Os shares caíram 45,4%, impactados por posts com baixo compartilhamento como 'A economia encolheu.' e 'O mercado esperava mais de 70 mil empregos em outubro.'",
+      "title": "Maior aumento: comentários (+2,9%)",
+      "status": "good",
+      "status_label": "Repetir",
+      "diagnosis": "Apesar das quedas em outras métricas, os comentários aumentaram 2,9%, com destaque para o post DgVx38JtMGm que teve 67 comentários, mostrando engajamento qualitativo.",
       "actions": [
-        "Crie conteúdo mais compartilhável.",
-        "Use chamadas para ação para compartilhar.",
-        "Analise o público para ajustar temas.",
-        "Invista em formatos visuais atrativos."
+        "Estimule debates e perguntas nos posts para aumentar comentários.",
+        "Responda aos comentários para manter a interação.",
+        "Use temas polêmicos para gerar mais discussões.",
+        "Mantenha o foco em política, tema que gera mais comentários."
       ],
       "posts": [
-        "Dggo7kkNk7Z",
-        "Dgdr3BhNhzx"
+        "DgVx38JtMGm"
       ]
     }
   ],

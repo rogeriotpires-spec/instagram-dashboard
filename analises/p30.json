@@ -1,47 +1,47 @@
 {
-  "generated": "2026-12-04T05:40:31-03:00",
+  "generated": "2026-12-05T05:40:31-03:00",
   "dias": 30,
   "period": {
-    "start": "2026-11-04",
-    "end": "2026-12-03"
+    "start": "2026-11-05",
+    "end": "2026-12-04"
   },
-  "compare": "2026-10-05 a 2026-11-03",
-  "headline": "Nos últimos 30 dias, você teve 5.067.354 views, 134.678 shares e 17.639 comentários, com queda expressiva de 78,7% nas views e 70,3% nos shares, além de 79,1% menos novos seguidores em relação ao mês anterior.",
+  "compare": "2026-10-06 a 2026-11-04",
+  "headline": "Nos últimos 30 dias, 4.974.097 views com queda de 76,3% e 7.139 novos seguidores (-77,9%).",
   "kpis": [
     {
       "label": "Views recebidas pela conta",
-      "value": "5,07 mi",
-      "delta": "−78,7%",
+      "value": "4,97 mi",
+      "delta": "−76,3%",
       "dir": "down"
     },
     {
       "label": "Novos seguidores",
-      "value": "7.156",
-      "delta": "−79,1%",
+      "value": "7.139",
+      "delta": "−77,9%",
       "dir": "down"
     },
     {
       "label": "Deixaram de seguir",
-      "value": "1.376",
-      "delta": "−11,8%",
+      "value": "1.363",
+      "delta": "−14,7%",
       "dir": "up"
     },
     {
       "label": "Compartilhamentos recebidos",
-      "value": "135 mil",
-      "delta": "−70,3%",
+      "value": "134 mil",
+      "delta": "−63,8%",
       "dir": "down"
     },
     {
       "label": "Comentários recebidos",
-      "value": "17.639",
-      "delta": "−54,5%",
+      "value": "17.755",
+      "delta": "−45,7%",
       "dir": "down"
     },
     {
       "label": "Alcance médio por dia",
-      "value": "48.593",
-      "delta": "−80,1%",
+      "value": "48.541",
+      "delta": "−78,3%",
       "dir": "down"
     }
   ],
@@ -50,59 +50,67 @@
       "title": "O que funcionou",
       "status": "warn",
       "status_label": "Ajustar",
-      "diagnosis": "Posts como 'Engraçadinhos?' (Df-_XyhsPuG) com 523.872 views e 12.283 shares ainda geram muito engajamento, mas são exceções no período.",
+      "diagnosis": "Foram 31 posts, principalmente reels (26), com mediana de 13.533 views. Destaque para o post Df-_XyhsPuG com 523.918 views e 12.283 compartilhamentos, mostrando potencial para viralizar.",
       "actions": [
-        "Reforce produção de posts similares aos mais vistos.",
-        "Analise o que diferencia esses vídeos.",
-        "Invista em temas políticos com apelo popular.",
-        "Aposte em reels com duração curta."
+        "Continue investindo em reels com temas políticos fortes.",
+        "Aposte em formatos que gerem muitos compartilhamentos e salvamentos.",
+        "Analise conteúdos que geram mais seguidores para replicar.",
+        "Teste horários com maior mediana de views, como 21h e 07h."
       ],
       "posts": [
-        "Df-_XyhsPuG"
+        "Df-_XyhsPuG",
+        "DfZXNLStwXv",
+        "DfcDUOTNtPd"
       ]
     },
     {
       "title": "O que não funcionou",
       "status": "bad",
       "status_label": "Atenção",
-      "diagnosis": "Queda forte no alcance médio diário (-80,1%) e contas de interação (-73,9%) indicam perda de engajamento geral, com posts recentes como 'A economia encolheu.' com 161 views.",
+      "diagnosis": "Quedas fortes em shares (-63,8%), saves (-72,6%) e alcance médio diário (-78,3%) indicam perda de engajamento e exposição. Novos seguidores caíram 77,9%, sinalizando desafio para atrair público.",
       "actions": [
-        "Revise a estratégia de conteúdo e frequência.",
-        "Teste novos formatos e temas.",
-        "Aposte em maior interação com seguidores.",
-        "Use anúncios para ampliar alcance."
+        "Revise a estratégia para aumentar compartilhamentos e salvamentos.",
+        "Aumente a frequência e diversidade de posts para recuperar alcance.",
+        "Use chamadas para ação claras para seguir e salvar.",
+        "Explore temas de opinião que geram mais seguidores."
       ],
       "posts": [
+        "Dgdr3BhNhzx",
+        "Dgi1eGONPR9",
         "Dggo7kkNk7Z"
       ]
     },
     {
-      "title": "Maior aumento: posts de opinião",
-      "status": "warn",
-      "status_label": "Ajustar",
-      "diagnosis": "Posts de opinião tiveram mediana de views de 39.957, maior que a mediana geral, como 'Agora sim, ninguém invade minha internet!' com 65.969 views.",
+      "title": "Maior queda: novos seguidores (-77,9%)",
+      "status": "bad",
+      "status_label": "Atenção",
+      "diagnosis": "O número de novos seguidores caiu drasticamente, afetando o crescimento do perfil. Posts de opinião como DgFjjHAt7c_ geraram mais seguidores, indicando caminho a seguir.",
       "actions": [
-        "Invista mais em posts de opinião.",
-        "Explore temas atuais e polêmicos.",
-        "Use imagens e carrosséis para variar o formato.",
-        "Estimule comentários e compartilhamentos."
+        "Foque em conteúdos de opinião para atrair seguidores.",
+        "Promova interações para aumentar o interesse em seguir.",
+        "Use stories e lives para engajar e captar seguidores.",
+        "Analise o perfil do público para ajustar temas."
       ],
       "posts": [
-        "DgFjjHAt7c_"
+        "DgFjjHAt7c_",
+        "Df8HkZuNtxs",
+        "DgOeEGTDF8W"
       ]
     },
     {
-      "title": "Maior queda: novos seguidores",
-      "status": "bad",
-      "status_label": "Atenção",
-      "diagnosis": "Você perdeu 79,1% de novos seguidores, com apenas 7.156 no período, o que pode impactar o crescimento do perfil.",
+      "title": "Maior aumento: comentários em posts de política",
+      "status": "warn",
+      "status_label": "Ajustar",
+      "diagnosis": "Apesar da queda geral, alguns posts políticos como Df-_XyhsPuG tiveram alto número de comentários (735), mostrando que o público ainda interage quando o conteúdo é forte.",
       "actions": [
-        "Crie conteúdo que atraia novos seguidores.",
-        "Use chamadas para seguir o perfil.",
-        "Promova sorteios e interações.",
-        "Aposte em colaborações para ampliar audiência."
+        "Estimule debates nos posts para aumentar comentários.",
+        "Responda aos comentários para manter o engajamento.",
+        "Aposte em temas polêmicos e atuais.",
+        "Use formatos que facilitem a interação."
       ],
-      "posts": []
+      "posts": [
+        "Df-_XyhsPuG"
+      ]
     }
   ]
 }

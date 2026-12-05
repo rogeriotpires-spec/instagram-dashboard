@@ -1,18 +1,18 @@
 {
-  "generated": "2026-12-04T05:40:31-03:00",
+  "generated": "2026-12-05T05:40:31-03:00",
   "dias": 1,
   "period": {
-    "start": "2026-12-03",
-    "end": "2026-12-03"
+    "start": "2026-12-04",
+    "end": "2026-12-04"
   },
   "compare": "média dos 7 dias anteriores",
-  "headline": "Em 1 dia, você teve 236.407 views, 1.871 shares e 1.546 comentários, com aumento de 32,4% nas views e 66,3% nos comentários em relação à média da semana anterior.",
+  "headline": "Em 1 dia, 71.997 views com queda de 61,7% em relação à média da semana anterior.",
   "kpis": [
     {
       "label": "Views recebidas pela conta",
-      "value": "236 mil",
-      "delta": "+32,4%",
-      "dir": "up"
+      "value": "71.997",
+      "delta": "−61,7%",
+      "dir": "down"
     },
     {
       "label": "Novos seguidores",
@@ -28,82 +28,85 @@
     },
     {
       "label": "Compartilhamentos recebidos",
-      "value": "1.871",
-      "delta": "−25,1%",
+      "value": "717",
+      "delta": "−71,8%",
       "dir": "down"
     },
     {
       "label": "Comentários recebidos",
-      "value": "1.546",
-      "delta": "+66,3%",
-      "dir": "up"
+      "value": "314",
+      "delta": "−70,7%",
+      "dir": "down"
     },
     {
-      "label": "Alcance médio por dia",
-      "value": "2.328",
-      "delta": "−87,3%",
+      "label": "Salvamentos recebidos",
+      "value": "103",
+      "delta": "−74,4%",
       "dir": "down"
     }
   ],
   "cards": [
     {
       "title": "O que funcionou",
-      "status": "good",
-      "status_label": "Repetir",
-      "diagnosis": "O post 'A economia encolheu.' (código Dggo7kkNk7Z) teve 161 views e 2 salvos em 6 horas, com 12 segundos assistidos e pulo de 56%, mostrando engajamento inicial positivo.",
+      "status": "warn",
+      "status_label": "Ajustar",
+      "diagnosis": "Os dois reels postados tiveram mediana de 2.632,5 views, com destaque para o post Dghy_qqtB3a com 3.331 views e 3 compartilhamentos. Apesar da queda geral, os reels ainda geram engajamento relevante.",
       "actions": [
-        "Continue postando reels com temas políticos atuais.",
-        "Mantenha vídeos curtos para reduzir o pulo.",
-        "Incentive mais salvos para aumentar retenção.",
-        "Use horários noturnos para publicar."
+        "Mantenha a produção de reels focados em política.",
+        "Experimente horários próximos às 10h, que teve maior mediana de views.",
+        "Incentive mais comentários e salvamentos para aumentar o alcance.",
+        "Analise o conteúdo dos reels para entender o que mantém o público interessado."
       ],
       "posts": [
-        "Dggo7kkNk7Z"
+        "Dghy_qqtB3a",
+        "Dgi1eGONPR9"
       ]
     },
     {
       "title": "O que não funcionou",
-      "status": "warn",
-      "status_label": "Ajustar",
-      "diagnosis": "Apesar do aumento nas views e comentários, o alcance médio diário caiu 87,3%, e os shares caíram 25,1%, indicando menor distribuição do conteúdo.",
-      "actions": [
-        "Explore formatos além do reel para ampliar alcance.",
-        "Teste novos temas para aumentar compartilhamentos.",
-        "Use chamadas para ação para incentivar shares.",
-        "Analise horários alternativos para postagem."
-      ],
-      "posts": [
-        "Dggo7kkNk7Z"
-      ]
-    },
-    {
-      "title": "Maior aumento: comentários",
-      "status": "good",
-      "status_label": "Repetir",
-      "diagnosis": "Os comentários subiram 66,3% no dia, impulsionados pelo post 'A economia encolheu.' que gerou 0 comentários ainda, mas o aumento geral indica maior interação.",
-      "actions": [
-        "Estimule perguntas e debates nos posts.",
-        "Responda comentários para aumentar engajamento.",
-        "Inclua enquetes e stickers interativos.",
-        "Monitore temas que geram mais comentários."
-      ],
-      "posts": [
-        "Dggo7kkNk7Z"
-      ]
-    },
-    {
-      "title": "Maior queda: alcance médio diário",
       "status": "bad",
       "status_label": "Atenção",
-      "diagnosis": "O alcance médio diário caiu 87,3% em relação à semana anterior, o que pode limitar o crescimento do perfil se não for revertido.",
+      "diagnosis": "Houve queda expressiva em todas as métricas: shares (-71,8%), comments (-70,7%), saves (-74,4%) e alcance médio (-65,6%). O post Dgi1eGONPR9 teve apenas 1.934 views, indicando menor interesse recente.",
       "actions": [
-        "Invista em parcerias para ampliar alcance.",
-        "Use hashtags relevantes para aumentar visibilidade.",
-        "Promova posts com melhor desempenho.",
-        "Avalie o conteúdo para evitar saturação."
+        "Revise o conteúdo para torná-lo mais atrativo e compartilhável.",
+        "Aumente a frequência de posts para recuperar o alcance.",
+        "Promova interações diretas com seguidores para estimular comentários.",
+        "Avalie formatos alternativos para diversificar o conteúdo."
       ],
       "posts": [
-        "Dggo7kkNk7Z"
+        "Dgi1eGONPR9"
+      ]
+    },
+    {
+      "title": "Maior queda: shares",
+      "status": "bad",
+      "status_label": "Atenção",
+      "diagnosis": "Os compartilhamentos caíram 71,8% no dia, impactando o alcance e engajamento geral. Mesmo os reels com melhor desempenho tiveram shares medianos baixos (3 e 4).",
+      "actions": [
+        "Crie chamadas para ação específicas para compartilhamento.",
+        "Explore temas mais virais ou polêmicos para aumentar o interesse.",
+        "Use legendas que incentivem a partilha do conteúdo.",
+        "Teste formatos interativos para aumentar o engajamento."
+      ],
+      "posts": [
+        "Dghy_qqtB3a",
+        "Dgi1eGONPR9"
+      ]
+    },
+    {
+      "title": "Maior queda: alcance médio",
+      "status": "bad",
+      "status_label": "Atenção",
+      "diagnosis": "O alcance médio diário caiu 65,6%, reduzindo a exposição do conteúdo. Isso reflete diretamente na diminuição das views e interações.",
+      "actions": [
+        "Invista em parcerias para ampliar o alcance.",
+        "Aposte em conteúdo que gere mais salvamentos e comentários.",
+        "Ajuste os horários de postagem para quando o público está mais ativo.",
+        "Monitore os algoritmos para adaptar estratégias rapidamente."
+      ],
+      "posts": [
+        "Dghy_qqtB3a",
+        "Dgi1eGONPR9"
       ]
     }
   ]
