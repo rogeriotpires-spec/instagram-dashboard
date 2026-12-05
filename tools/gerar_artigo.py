@@ -78,7 +78,7 @@ Se houver pessoa real, a primeira linha é "ANEXE ANTES DE ENVIAR: uma foto nít
         return base + f"""
 MODO: reescrita. Devolva {{"titulos": [5 pares {{titulo, subtitulo}}], "texto_corpo": "parágrafos separados por linha em branco, SEM a linha RIO DE JANEIRO e SEM a apresentação final", "palavras_chave": "5 ou mais, separadas por vírgula", "fontes": [{{name,url}} só urls fornecidas], "prompt_imagem": "...", "aprendizados_novos": [0 a 3 {{regra, comentario}}] ou []}}.
 
-EDIÇÕES DO ROGERIO SÃO INTOCÁVEIS: título e subtítulo do "atual" ficam iguais, salvo se o feedback pedir para mudá-los. Cada trecho de editado.paragrafos entra no novo texto exatamente como está. O que o feedback não citar, preserve.
+PRIORIDADE EDITORIAL: cumpra o feedback atual e as solicitações anteriores ainda pertinentes, acima da preservação do rascunho e dos aprendizados genéricos. Elimine frases rejeitadas e suas paráfrases equivalentes, não apenas troque palavras. Preserve edições manuais somente quando não conflitarem com o feedback. Não invente fatos ou citações. Quando o feedback rejeitar uma formulação, reescreva a ideia de outro ângulo ou elimine-a.
 
 O primeiro par de titulos é o título e o subtítulo do atual (preservados), salvo pedido expresso de mudança. texto_corpo: 600 a 900 palavras no artigo completo (incluindo abertura e apresentação, cerca de 40 palavras). Primeira pessoa. Sem intertítulos, negrito ou listas. No máximo duas atribuições a veículos. Storytelling a partir de fatos verificáveis, nunca personagem inventado.
 
@@ -301,8 +301,13 @@ def gerar(pedido_path=None, agora=None):
             "origem": (existente or {}).get("origem"),
             "fontes": (existente or {}).get("fontes"),
             "status": (existente or {}).get("status"),
+            "revisoes_anteriores": (existente or {}).get("revisoes", [])[-10:],
         },
     }
+    if modo == "reescrever" and existente:
+        ped["historico_feedback"] = [r.get("feedback", "") for r in (existente.get("revisoes") or [])[-10:]]
+        payload["pedido"]["historico_feedback"] = ped["historico_feedback"]
+        C.gravar_json(ped_path, ped)
     aviso = None
     ultimo = None
     path = ROOT / "artigos" / f"{ped['id']}.json"
