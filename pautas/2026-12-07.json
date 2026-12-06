@@ -1,0 +1,165 @@
+{
+  "date": "2026-12-07",
+  "weekday": "Seg",
+  "generated": "2026-12-06T19:40:34-03:00",
+  "summary": "STF forma maioria para validar Lei da Dosimetria que pode reduzir pena de Bolsonaro; Gilmar Mendes propõe mudança no regimento do STF que pode levar caso Master ao plenário; Lula diz estar livre de câncer de pele após retirar cinco manchas.",
+  "agenda": [
+    {
+      "time": "7h30",
+      "text": "Opinião política sobre STF e Lei da Dosimetria",
+      "source": {
+        "name": "R7",
+        "url": "https://noticias.r7.com/brasilia/dosimetria-stf-forma-maioria-para-validar-lei-que-pode-diminuir-pena-de-bolsonaro-06122026/"
+      }
+    },
+    {
+      "time": "18h",
+      "text": "Reação ao STF validar Lei da Dosimetria e proposta de Gilmar Mendes",
+      "source": {
+        "name": "O Antagonista",
+        "url": "https://oantagonista.com.br/brasil/gilmar-propoe-regra-que-pode-tirar-caso-master-da-segunda-turma-do-stf/"
+      }
+    },
+    {
+      "time": "20h",
+      "text": "Retrospectiva do dia com foco em política, saúde e Justiça",
+      "source": {
+        "name": "Estadão",
+        "url": "https://www.estadao.com.br/politica/bolsonaristas-ainda-querem-anistia-e-pt-ve-retrocesso-em-maioria-no-stf-para-validar-dosimetria/"
+      }
+    },
+    {
+      "time": "21h",
+      "text": "Análise econômica sobre discurso de Lula e cenário fiscal",
+      "source": {
+        "name": "Valor Econômico",
+        "url": "https://valor.globo.com/politica/noticia/2026/12/06/lula-nao-havera-corte-na-saude-ou-na-educacao-ou-em-beneficios.ghtml"
+      }
+    }
+  ],
+  "slots": [
+    {
+      "time": "21h",
+      "type": "r",
+      "kind": "Política atual",
+      "options": [
+        {
+          "title": "STF forma maioria para validar Lei da Dosimetria que pode reduzir pena de Bolsonaro",
+          "tone": "contundente",
+          "fact": "O STF formou maioria para validar a Lei da Dosimetria, beneficiando condenados pelos atos golpistas, incluindo Bolsonaro; o partido dele classificou a decisão como retrocesso.",
+          "sources": [
+            {
+              "name": "R7",
+              "url": "https://noticias.r7.com/brasilia/dosimetria-stf-forma-maioria-para-validar-lei-que-pode-diminuir-pena-de-bolsonaro-06122026/"
+            }
+          ],
+          "caption": "STF dá maioria para reduzir pena de Bolsonaro. Isso é justiça ou impunidade?",
+          "risk": "baixo",
+          "risk_note": "Decisão pública do STF confirmada.",
+          "timeline": {
+            "rende": false,
+            "motivo": "Reação rápida e contundente, sem análise longa."
+          },
+          "duration": "30",
+          "script": "O Supremo formou maioria para validar a Lei da Dosimetria, que pode reduzir a pena do ex-presidente Jair Bolsonaro pelos atos golpistas de 8 de janeiro. Essa decisão é um retrocesso para a Justiça brasileira e uma afronta à memória dos que lutam pela democracia. O partido de Bolsonaro já se posicionou contra a medida. O que você acha dessa decisão do STF? Envie sua opinião.",
+          "screen_text": [
+            "STF valida Lei da Dosimetria",
+            "Pena de Bolsonaro pode ser reduzida",
+            "Retrocesso para a Justiça?"
+          ]
+        },
+        {
+          "title": "Gilmar Mendes propõe mudança no regimento do STF que pode levar caso Master ao plenário",
+          "tone": "contundente",
+          "fact": "Gilmar Mendes apresentou proposta para que casos com dois ou mais ministros impedidos sejam julgados pelo plenário, o que pode tirar o caso Banco Master da Segunda Turma do STF.",
+          "sources": [
+            {
+              "name": "O Antagonista",
+              "url": "https://oantagonista.com.br/brasil/gilmar-propoe-regra-que-pode-tirar-caso-master-da-segunda-turma-do-stf/"
+            }
+          ],
+          "caption": "Gilmar Mendes quer mudar regras para proteger casos no STF. Isso é justiça ou manobra?",
+          "risk": "baixo",
+          "risk_note": "Proposta formal sem decisão final.",
+          "timeline": {
+            "rende": false,
+            "motivo": "Comentário rápido sobre proposta do ministro."
+          },
+          "duration": "30",
+          "script": "O ministro Gilmar Mendes propôs uma mudança no regimento interno do STF para que casos com dois ou mais ministros impedidos sejam julgados pelo plenário. Essa manobra pode tirar o caso Banco Master da Segunda Turma, protegendo investigados. É mais um exemplo do ativismo do STF para controlar processos. O que você pensa sobre essa proposta? Envie sua opinião.",
+          "screen_text": [
+            "Gilmar Mendes propõe mudança",
+            "Caso Master pode ir ao plenário",
+            "Manobra ou justiça?"
+          ]
+        }
+      ]
+    },
+    {
+      "time": "20h",
+      "type": "r",
+      "kind": "Análise econômica",
+      "options": [
+        {
+          "title": "Lula afirma que não haverá cortes na Saúde, Educação e benefícios sociais",
+          "tone": "contundente",
+          "fact": "O presidente Lula declarou que não haverá cortes orçamentários na saúde, educação e benefícios sociais durante seu governo, apesar do ajuste fiscal anunciado.",
+          "sources": [
+            {
+              "name": "Valor Econômico",
+              "url": "https://valor.globo.com/politica/noticia/2026/12/06/lula-nao-havera-corte-na-saude-ou-na-educacao-ou-em-beneficios.ghtml"
+            }
+          ],
+          "caption": "Lula promete manter gastos sociais mesmo com ajuste fiscal. Será que o governo cumpre?",
+          "risk": "baixo",
+          "risk_note": "Declaração oficial do presidente confirmada.",
+          "timeline": {
+            "rende": true,
+            "angle": "Análise do discurso de Lula e impacto fiscal para o país."
+          },
+          "duration": "60",
+          "script": "O presidente Lula afirmou que não haverá cortes na saúde, educação e benefícios sociais durante seu governo, mesmo diante do ajuste fiscal anunciado. Essa promessa busca tranquilizar a população, mas levanta dúvidas sobre a capacidade do governo em equilibrar as contas públicas. Vamos analisar o discurso e o cenário econômico para entender o que está por trás dessa afirmação. Você acredita que o governo conseguirá manter os gastos sociais sem prejudicar a economia? Envie sua opinião.",
+          "screen_text": [
+            "Lula garante: sem cortes em saúde e educação",
+            "Ajuste fiscal em debate",
+            "O que isso significa para o Brasil?"
+          ]
+        },
+        {
+          "title": "Demanda interna cresce em menor ritmo, mas não deve aliviar inflação",
+          "tone": "contundente",
+          "fact": "A demanda interna cresceu em ritmo menor, com retração no consumo, investimentos e gastos do governo, mas isso não deve aliviar a inflação, segundo economistas.",
+          "sources": [
+            {
+              "name": "BandNews",
+              "url": "https://www.band.com.br/economia/demanda-interna-cresce-em-menor-ritmo-mas-nao-deve-aliviar-inflacao"
+            }
+          ],
+          "caption": "Crescimento lento da demanda não deve frear inflação. O que isso significa para o bolso do brasileiro?",
+          "risk": "baixo",
+          "risk_note": "Análise econômica baseada em dados oficiais.",
+          "timeline": {
+            "rende": true,
+            "angle": "Análise econômica do cenário inflacionário e consumo."
+          },
+          "duration": "60",
+          "script": "A demanda interna no Brasil cresceu em ritmo menor, com retração no consumo das famílias, investimentos e gastos do governo. Apesar disso, economistas alertam que essa desaceleração não deve aliviar a inflação, que continua pressionando o bolso do brasileiro. Vamos analisar os dados e entender os desafios para a economia nacional. Você sente os efeitos da inflação no seu dia a dia? Compartilhe sua experiência.",
+          "screen_text": [
+            "Demanda interna desacelera",
+            "Inflação segue alta",
+            "Impacto no bolso do brasileiro"
+          ]
+        }
+      ]
+    }
+  ],
+  "excluidos": [],
+  "avisos": [
+    "reel 'STF forma maioria para validar Lei da Dosimetria que pode reduzir pena de Bolsonaro' sem script",
+    "reel 'Gilmar Mendes propõe mudança no regimento do STF que pode levar caso Master ao plenário' sem script",
+    "slot 18h sem option válida",
+    "imagem 'Retrospectiva do dia: STF, Lula e política econômica' sem prompt ou art_text",
+    "imagem 'Retrospectiva do dia: política, saúde e Justiça' sem prompt ou art_text",
+    "slot 7h30 sem option válida"
+  ]
+}
