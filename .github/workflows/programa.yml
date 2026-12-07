@@ -1,6 +1,10 @@
 name: Gerar pauta do programa
 
 on:
+  # Permite ao painel e aos agentes autorizados disparar a pauta preservando os itens atuais.
+  push:
+    paths:
+      - ".github/run-programa"
   # O horário da pauta agora é gerido na página agenda.html do painel (Worker da Cloudflare, pontual).
   workflow_dispatch:
     inputs:
