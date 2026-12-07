@@ -189,7 +189,7 @@
       "title": "Trump volta a pedir corte 'gigante' nos juros dos EUA às vésperas de decisão do Fed",
       "summary": "O presidente dos Estados Unidos, Donald Trump , voltou a pressionar o Federal Reserve (Fed) por uma redução mais agressiva das taxas de juros no país. Em publicação na rede social Truth Social, neste domingo, Trump afirmou que os juros americanos estão “altos demais” e defendeu um corte de grande magnitude, alegando que não há inflação real na economia, mas deflação. O presidente dos Estados Unidos, Donald Trump, voltou a pressionar o Federal Reserve (Fed), o Banco Central norte-americano.",
       "scores": {
-        "cobertura": 7.0,
+        "cobertura": 7,
         "destaque": 8,
         "persistencia": 4,
         "peso_voce": 10
@@ -232,42 +232,18 @@
       "id": "shows-festa-feridos-sao-tiroteio-mortos-deixa-seis",
       "segment": "seguranca",
       "title": "Tiroteio em festa na Bahia deixa dois mortos e seis feridos; shows são cancelados",
-      "summary": "Um tiroteio durante a tradicional Festa de Dezembro, no município de Antas, no nordeste da Bahia, terminou com duas pessoas mortas e deixou outras feridas neste domingo, 6. As vítimas fatais foram identificadas como Marcos Iure Santana Oliveira, de 20 anos, e Douglas Alves de Santana Matos, de 43. Comando Sul admite bombardeio sem apresentar provas de envolvimento com o narcotráfico; ofensiva da operação Lança do Sul já ultrapassa 250 vítimas em mais de 82 ataques.",
+      "summary": "Um tiroteio durante a tradicional Festa de Dezembro, em Antas, no nordeste da Bahia, deixou dois mortos e seis feridos no domingo, 6. As vítimas fatais foram identificadas como Marcos Iure Santana Oliveira, de 20 anos, e Douglas Alves de Santana Matos, de 43. A prefeitura cancelou os shows previstos para a noite após o ataque.",
       "scores": {
-        "cobertura": 8.0,
+        "cobertura": 3,
         "destaque": 6,
         "persistencia": 4,
         "peso_voce": 10
       },
-      "score": 7.2,
+      "score": 5.6,
       "outlets": [
-        {
-          "name": "UOL",
-          "url": "https://noticias.uol.com.br/ultimas-noticias/afp/2026/12/06/ataque-dos-eua-a-embarcacao-no-caribe-deixa-dois-mortos.amp.htm",
-          "camp": "centro-esquerda",
-          "position": "editoria"
-        },
-        {
-          "name": "Brasil 247",
-          "url": "https://www.brasil247.com/america-latina/novo-ataque-dos-eua-a-embarcacao-no-caribe-deixa-pelo-menos-dois-mortos/",
-          "camp": "esquerda",
-          "position": "editoria"
-        },
         {
           "name": "A Tarde",
           "url": "https://atarde.com.br/bahia/tiroteio-em-festa-na-bahia-deixa-dois-mortos-e-seis-feridos-shows-sao-cancelados-1411867",
-          "camp": "regional",
-          "position": "editoria"
-        },
-        {
-          "name": "Zero Hora (GZH)",
-          "url": "https://gauchazh.clicrbs.com.br/mundo/noticia/2026/12/ataque-dos-eua-a-embarcacao-no-caribe-deixa-dois-mortos-cmxcflonl02aj017qtcbvdndb.html",
-          "camp": "regional",
-          "position": "editoria"
-        },
-        {
-          "name": "O Povo",
-          "url": "https://www.opovo.com.br/noticias/mundo/2026/12/06/ataque-dos-eua-a-embarcacao-no-caribe-deixa-dois-mortos.html",
           "camp": "regional",
           "position": "editoria"
         },
@@ -279,8 +255,8 @@
         }
       ],
       "asymmetry": {
-        "flag": true,
-        "note": "Teve destaque na esquerda e no centro-esquerda (UOL, Brasil 247) e não apareceu nos portais de direita da coleta."
+        "flag": false,
+        "note": ""
       },
       "latest_source_at": "2026-12-07T04:27:23-03:00"
     },
@@ -290,7 +266,7 @@
       "title": "Polícia Federal prende uruguaio procurado internacionalmente, em Búzios, na Região dos Lagos do Rio",
       "summary": "Um cidadão uruguaio, procurado internacionalmente por crime cometido em seu país, foi preso pela Polícia Federal, na madrugada deste domingo. A prisão ocorreu em Armação dos Búzios, na Região dos Lagos do Rio. Estrangeiro estava foragido havia cerca de quatro meses e foi localizado na Região dos Lagos; Supremo Tribunal Federal expediu mandado de prisão.",
       "scores": {
-        "cobertura": 7.0,
+        "cobertura": 7,
         "destaque": 6,
         "persistencia": 4,
         "peso_voce": 10
@@ -733,7 +709,7 @@
       "title": "Presidente da Argentina Javier Milei volta a criticar Lula nas redes sociais",
       "summary": "Milei publicou mensagens nas redes sociais com críticas ao presidente Lula. Ele acusou Lula de manter proximidade com pessoas ligadas a atentados terroristas. O líder argentino também afirmou que Lula pretende impor política protecionista que prejudica o Mercosul.",
       "scores": {
-        "cobertura": 7.0,
+        "cobertura": 7,
         "destaque": 5,
         "persistencia": 4,
         "peso_voce": 10
@@ -784,7 +760,7 @@
       "title": "Sete municípios realizam eleições suplementares para prefeitos",
       "summary": "Eleições suplementares ocorreram em cidades de São Paulo, Minas Gerais, Maranhão e Rio Grande do Norte. Foram convocadas após cassação de chapas e anulação de resultados. Quatorze chapas disputaram os cargos de prefeito e vice-prefeito.",
       "scores": {
-        "cobertura": 6.0,
+        "cobertura": 6,
         "destaque": 6,
         "persistencia": 4,
         "peso_voce": 10
@@ -829,7 +805,7 @@
       "title": "LG suspende temporariamente produção de baterias no mundo após ataque hacker",
       "summary": "A LG Energy Solution interrompeu a produção em todas as suas fábricas globais após detectar um ataque cibernético. A empresa desconectou preventivamente seus sistemas para evitar danos adicionais. Uma das maiores fabricantes mundiais de baterias para veículos elétricos, a LGES está entre as empresas mais valiosas da Coreia do Sul em valor de mercado.",
       "scores": {
-        "cobertura": 5.0,
+        "cobertura": 5,
         "destaque": 6,
         "persistencia": 4,
         "peso_voce": 10
@@ -961,7 +937,7 @@
       "title": "Indústria precisará qualificar 20,3 milhões de trabalhadores até 2030, diz Senai",
       "summary": "Desses, 17,3 milhões já estão empregados e necessitarão de treinamento para aprimorar suas competências. Logística, construção e operação industrial são as áreas com maior demanda por qualificação. o indústria brasileira vai precisar qualificar 20,3 milhões de trabalhadores entre 2027 e 2030.",
       "scores": {
-        "cobertura": 5.0,
+        "cobertura": 5,
         "destaque": 5,
         "persistencia": 4,
         "peso_voce": 10
@@ -999,7 +975,7 @@
       "title": "Fuvest 2027: 2ª fase registra 6,5% de abstenção",
       "summary": "Os temas de redação abordaram Clarice Lispector e a mortalidade do ser humano.",
       "scores": {
-        "cobertura": 5.0,
+        "cobertura": 5,
         "destaque": 5,
         "persistencia": 4,
         "peso_voce": 10
@@ -1039,7 +1015,7 @@
       "title": "Verstappen passa Piastri na penúltima volta e vence GP de Abu Dhabi; Bortoleto abandona e Câmara é 15º",
       "summary": "Piloto escalou posições e garantiu a 76ª vitória da carreira, dedicando o tento ao tio e a Lambiase; Red Bull termina em 3º no Mundial de Construtores. Max Verstappen, da Red Bull, largou apenas na quarta colocação no GP de Abu Dhabi neste domingo, mas quebrou um tabu de 11 anos e venceu a última etapa da temporada do Mundial de Fórmula 1.",
       "scores": {
-        "cobertura": 5.0,
+        "cobertura": 5,
         "destaque": 5,
         "persistencia": 4,
         "peso_voce": 10
@@ -1204,7 +1180,7 @@
       "title": "\"É insuportável\", moradores relatam a vida em meio à Amazônia em chamas",
       "summary": "Santarém, uma cidade de 360 mil habitantes, é uma das mais afetadas pelos incêndios na Amazônia, castigada pelo El Niño.",
       "scores": {
-        "cobertura": 5.0,
+        "cobertura": 5,
         "destaque": 6,
         "persistencia": 4,
         "peso_voce": 6
@@ -1242,7 +1218,7 @@
       "title": "Árvore de Natal de Botafogo é inaugurada com show de Gilberto Gil",
       "summary": "A estrutura tem 80 metros e 2,3 milhões de luzes de LED. De vermelho, Gilberto Gil embala o público ao lado do filho e dos netos na Praia de Botafogo, onde, foi acesa a árvore de Natal da enseada. A chuva deu uma trégua, e o entardecer de tempo firme animou famílias inteiras.",
       "scores": {
-        "cobertura": 7.0,
+        "cobertura": 7,
         "destaque": 6,
         "persistencia": 4,
         "peso_voce": 3
@@ -1389,12 +1365,12 @@
       "title": "OCDE prepara avaliação inédita para medir qualidade do ensino técnico",
       "summary": "A OCDE prepara a primeira avaliação internacional dedicada a medir o que estudantes do ensino técnico e profissionalizante aprendem e como aplicam esse conhecimento em situações de trabalho.",
       "scores": {
-        "cobertura": 2.0,
+        "cobertura": 2,
         "destaque": 5,
         "persistencia": 4,
         "peso_voce": 10
       },
-      "score": 5.0,
+      "score": 5,
       "outlets": [
         {
           "name": "Folha de S.Paulo",
@@ -1415,12 +1391,12 @@
       "title": "USP, Unesp e Unicamp ultrapassam os limites do ensino superior",
       "summary": "Universidades públicas paulistas mantêm papel de destaque na inovação, desenvolvimento tecnológico e formação de recursos humanos qualificados.",
       "scores": {
-        "cobertura": 2.0,
+        "cobertura": 2,
         "destaque": 5,
         "persistencia": 4,
         "peso_voce": 10
       },
-      "score": 5.0,
+      "score": 5,
       "outlets": [
         {
           "name": "Folha de S.Paulo",
@@ -1450,12 +1426,12 @@
       "id": "reserva-contrato-cultural-justica-manda-preservacao-projeto-restabelecer",
       "latest_source_at": "2026-12-06T23:00:00-03:00",
       "scores": {
-        "cobertura": 2.0,
+        "cobertura": 2,
         "destaque": 5,
         "persistencia": 4,
         "peso_voce": 10
       },
-      "score": 5.0
+      "score": 5
     },
     {
       "title": "Local para acolher mulheres vítimas de violência no RJ reabre nesta segunda",
@@ -1472,12 +1448,12 @@
       "id": "reserva-acolher-local-mulheres-nesta-reabre-segunda-violencia",
       "latest_source_at": "2026-12-07T03:34:33-03:00",
       "scores": {
-        "cobertura": 2.0,
+        "cobertura": 2,
         "destaque": 5,
         "persistencia": 4,
         "peso_voce": 10
       },
-      "score": 5.0
+      "score": 5
     },
     {
       "title": "Ganhadores do Nobel de Medicina apontam que IA pode ser 'novo começo' para a ciência",
@@ -1494,7 +1470,7 @@
       "id": "reserva-apontam-ciencia-comeco-ganhadores-medicina-nobel-pode",
       "latest_source_at": "2026-12-07T04:00:00-03:00",
       "scores": {
-        "cobertura": 2.0,
+        "cobertura": 2,
         "destaque": 5,
         "persistencia": 4,
         "peso_voce": 6
@@ -1516,7 +1492,7 @@
       "id": "reserva-bahia-cidade-descoberta-extensao-floresta-maior-marinha",
       "latest_source_at": "2026-12-07T03:30:00-03:00",
       "scores": {
-        "cobertura": 2.0,
+        "cobertura": 2,
         "destaque": 5,
         "persistencia": 4,
         "peso_voce": 6
