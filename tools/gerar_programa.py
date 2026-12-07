@@ -509,7 +509,9 @@ SAÍDA:
 - abertura: 3 a 4 frases ligando os temas, começando pelos avulsos.
 - agenda: só compromissos do DIA da pauta com hora marcada. Campo time é relógio (10h, 14h30), nunca data (11/11, 8/11). Pode ser vazia.
 - {vagas_txt}A pauta deve ser majoritariamente de Política (incluindo STF e instituições) e Economia, sempre na linha de oposição e denúncia do governo Lula, com alcance nacional. Não há teto de itens nesses blocos prioritários. Nos demais blocos, no máximo 2 itens; o excedente é realocado para Política ou Economia, ou deixado de fora, sem derrubar a pauta. Blocos: {blocos}.
-- Cada item: id (curto, sem espaços), bloco, titulo (manchete direta, sujeito e verbo, até ~90 caracteres, ângulo da oposição, sem metáfora e sem tom de release do governo), subtitulo, resumo com EXATAMENTE {frases} frases na leitura conservadora, contexto (3 a 5 tópicos), angulo (2 a 4 tópicos assertivos, sem 'Análise do programa:'), perguntas ({perguntas} perguntas abertas), atencao (opcional), fontes (2 a 4 objetos {{name, url}} só com urls fornecidas).
+- Cada item: id (curto, sem espaços), bloco, titulo (manchete direta, sujeito e verbo, até ~90 caracteres, ângulo da oposição, sem metáfora e sem tom de release do governo), subtitulo, resumo com EXATAMENTE {frases} frases, contexto (3 a 5 tópicos), angulo (2 a 4 tópicos assertivos, sem 'Análise do programa:'), perguntas ({perguntas} perguntas abertas), atencao (opcional), fontes (2 a 4 objetos {{name, url}} só com urls fornecidas).
+- RESUMO e CONTEXTO são estritamente factuais. Não inclua juízo editorial, conclusão política, acusação genérica, reação inventada da oposição nem expressões como "manobra do regime", "governo falha", "expõe fragilidade" ou "preserva privilégios" sem atribuição explícita e fonte. Coloque a leitura conservadora e a crítica política somente em ANGULO e PERGUNTAS.
+- Toda opinião no RESUMO deve ser atribuída a uma pessoa, partido, documento ou fonte identificável. Se não houver atribuição nas fontes fornecidas, retire.
 - metafora: só em no máximo 25% dos itens, 1 a 2 frases, quando realmente esclarece; nos demais, omita o campo.
 - Não repita tema das 3 pautas anteriores, dos avulsos, nem dos excluídos. Desdobramento novo de verdade: preencha "desdobramento".
 - Um item por assunto. Português do Brasil. Nunca travessão (— ou –). Nunca afirme crime sem condenação.
@@ -1538,6 +1540,8 @@ def _self_test():
     assert "relevância NACIONAL" in texto_prompt
     assert "NÃO reescreva" in texto_prompt
     assert "SELEÇÃO E ENQUADRAMENTO" in texto_prompt
+    assert "RESUMO e CONTEXTO são estritamente factuais" in texto_prompt
+    assert "crítica política somente em ANGULO e PERGUNTAS" in texto_prompt
     assert "vitrine ou agenda positiva do Planalto" in texto_prompt
     assert "seletividade da acusação" in texto_prompt
 
