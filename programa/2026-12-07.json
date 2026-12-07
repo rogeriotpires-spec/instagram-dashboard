@@ -2,8 +2,8 @@
   "date": "2026-12-07",
   "generated": "2026-12-07T09:44:16-03:00",
   "programa": "Conversa Timeline",
-  "titulo": "Miriam Leitão é demitida da Globo; Milei renova críticas a Lula; Amazônia em chamas afeta moradores",
-  "abertura": "Começamos a pauta com a demissão de Miriam Leitão da Globo após 31 anos, reflexo da reestruturação e do ambiente hostil à liberdade de expressão na grande mídia. O presidente argentino Javier Milei voltou a criticar duramente Lula, destacando os prejuízos ao Mercosul e questionando sua reunião com o Irã. Enquanto isso, moradores da Amazônia vivem uma situação insuportável com o aumento recorde de incêndios, que expõe a negligência do governo Lula com a maior floresta do planeta.",
+  "titulo": "Musk acusa USAID de ‘fundo de caixa dois’ de Gates; Miriam Leitão é demitida; Milei critica Lula",
+  "abertura": "Começamos a pauta com a denúncia de Elon Musk sobre a USAID funcionar como ‘fundo de caixa dois’ de Bill Gates, após levantamento revelar US$ 173,7 bilhões em recursos para entidades ligadas à fundação. Seguimos com a demissão de Miriam Leitão da Globo, reflexo da reestruturação da emissora. E o presidente argentino Javier Milei renova críticas a Lula, destacando prejuízos ao Mercosul e questionando sua reunião com o Irã.",
   "agenda": [],
   "itens": [
     {
@@ -137,6 +137,41 @@
           "url": "https://jovempan.com.br/brasil/e-insuportavel-moradores-relatam-a-vida-em-meio-a-amazonia-em-chamas/"
         }
       ]
+    },
+    {
+      "id": "14",
+      "bloco": "Internacional",
+      "titulo": "Elon Musk acusa USAID de ser ‘fundo de caixa dois’ de Bill Gates após levantamento",
+      "subtitulo": "Musk repercute dados que mostram US$ 173,7 bilhões da USAID para entidades ligadas à Fundação Gates",
+      "resumo": "Elon Musk afirmou no X que a USAID funciona como um ‘fundo de caixa dois’ de Bill Gates. A declaração se baseia em levantamento que aponta US$ 173,7 bilhões da USAID entre 2000 e 2026 para 621 organizações que também recebem da Fundação Gates. O valor não representa repasses diretos à Fundação Gates, mas mostra grande sobreposição de recursos. A denúncia levanta questionamentos sobre transparência e possíveis conflitos de interesse. A análise destaca a necessidade de clareza sobre critérios e resultados desses financiamentos.",
+      "contexto": [
+        "Levantamento de Mike Benz detalha repasses da USAID a entidades que também recebem da Fundação Gates.",
+        "A USAID é agência pública americana responsável por ajuda internacional.",
+        "A Fundação Gates mantém ampla rede de parcerias e subvenções globais.",
+        "Elon Musk usou sua rede social para denunciar a sobreposição financeira.",
+        "A acusação não implica que Bill Gates recebeu diretamente os recursos."
+      ],
+      "angulo": [
+        "Expor a grande interligação financeira entre agência pública e fundação privada.",
+        "Cobrar transparência sobre critérios, projetos e resultados dos repasses.",
+        "Questionar possíveis conflitos de interesse na cooperação entre USAID e Fundação Gates.",
+        "Diferenciar financiamento direto da fundação e repasses a parceiros comuns."
+      ],
+      "perguntas": [
+        "Qual o impacto dessa sobreposição financeira na política de ajuda internacional dos EUA?",
+        "Como garantir transparência e evitar conflitos de interesse entre agências públicas e fundações privadas?",
+        "Que medidas podem ser adotadas para fiscalizar melhor esses repasses e parcerias?"
+      ],
+      "fontes": [
+        {
+          "name": "ForeignAssistance.gov",
+          "url": "https://foreignassistance.gov/data"
+        }
+      ],
+      "avulsa": true,
+      "destaque": true,
+      "pedido": "Elon Musk afirmou no X que a USAID era um “fundo de caixa dois” de Bill Gates, ao repercutir levantamento de Mike Benz segundo o qual US$ 173.704.380.773,42 em recursos da USAID, entre 2000 e 2026, chegaram de forma direta ou por subvenções repassadas a 621 organizações que também são beneficiárias ou parceiras da Fundação Gates.\n\nVerificação editorial:\n- É verdadeiro que Musk publicou a frase e que Benz divulgou a planilha com o total de US$ 173,7 bilhões.\n- O número NÃO representa repasses diretos à Fundação Gates.\n- A soma reúne verbas da USAID destinadas a 621 entidades que, em algum momento, também receberam recursos ou mantiveram parceria com a Fundação Gates. São organizações como organismos multilaterais, entidades de saúde e grandes implementadores de ajuda internacional.\n- Portanto, a expressão “fundo de caixa dois” é uma acusação/opinião de Musk, não uma conclusão demonstrada pelos dados.\n- O ângulo jornalístico deve explorar a enorme sobreposição financeira e institucional entre a agência pública americana e o ecossistema de parceiros da fundação, cobrando transparência sobre projetos, critérios, resultados e eventuais conflitos de interesse, sem afirmar que Bill Gates recebeu pessoalmente US$ 173,7 bilhões.\n\nTítulo sugerido: Musk acusa USAID de funcionar como “fundo de caixa dois” de Bill Gates após levantamento apontar US$ 173,7 bilhões no ecossistema de parceiros\n\nFontes:\n1. Postagem de Elon Musk no X reproduzida na imagem enviada pelo Rogerio.\n2. Levantamento e planilhas divulgados por Mike Benz no X.\n3. Base oficial ForeignAssistance.gov: https://foreignassistance.gov/data\n4. API oficial ForeignAssistance.gov: https://foreignassistance.gov/api-docs\n5. Base de subvenções da Gates Foundation: https://www.gatesfoundation.org/about/committed-grants",
+      "issue": 232
     },
     {
       "id": "ajuste-fiscal-sem-cortes",
@@ -493,5 +528,6 @@
       "titulo": "Presidente da Argentina Javier Milei volta a criticar Lula nas redes sociais",
       "em": "2026-12-07T09:32:04-03:00"
     }
-  ]
+  ],
+  "atualizado": "2026-12-07T12:32:43-03:00"
 }
