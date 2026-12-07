@@ -1,17 +1,17 @@
 {
-  "generated": "2026-12-06T05:40:34-03:00",
+  "generated": "2026-12-07T05:40:32-03:00",
   "dias": 1,
   "period": {
-    "start": "2026-12-05",
-    "end": "2026-12-05"
+    "start": "2026-12-06",
+    "end": "2026-12-06"
   },
   "compare": "média dos 7 dias anteriores",
-  "headline": "Em 1 dia, 44.091 views e 1.024 shares, queda de 73,7% e 55,3% em relação à média da semana anterior.",
+  "headline": "Em 1 dia, 74.916 views com queda de 51,8% em relação à média da semana anterior.",
   "kpis": [
     {
       "label": "Views recebidas pela conta",
-      "value": "44.091",
-      "delta": "−73,7%",
+      "value": "74.916",
+      "delta": "−51,8%",
       "dir": "down"
     },
     {
@@ -28,78 +28,84 @@
     },
     {
       "label": "Compartilhamentos recebidos",
-      "value": "1.024",
-      "delta": "−55,3%",
+      "value": "994",
+      "delta": "−53,3%",
       "dir": "down"
     },
     {
       "label": "Comentários recebidos",
-      "value": "103",
-      "delta": "−89,6%",
+      "value": "227",
+      "delta": "−76,5%",
       "dir": "down"
     },
     {
       "label": "Contas com interação por dia",
-      "value": "1.867",
-      "delta": "−82,7%",
+      "value": "4.848",
+      "delta": "−51,3%",
       "dir": "down"
     }
   ],
   "cards": [
     {
       "title": "O que funcionou",
-      "status": "warn",
-      "status_label": "Ajustar",
-      "diagnosis": "Os dois reels postados tiveram mediana de 1.240 views e 16 shares, com destaque para o post 'Dívida de R$ 11,3 tri.' com 1.543 views e 32 compartilhamentos.",
+      "status": "good",
+      "status_label": "Repetir",
+      "diagnosis": "O post 'Bolsonaro saiu do hospital, mas continua preso.' alcançou 15.304 views, 50 compartilhamentos e 33 comentários, mostrando forte engajamento. O formato reel teve mediana de views em 8.662,5, indicando boa aceitação.",
       "actions": [
-        "Manter a frequência de reels, focando em temas políticos que geram engajamento.",
-        "Analisar o conteúdo do post com melhor desempenho para replicar o formato.",
-        "Testar horários próximos às 21h para publicação.",
-        "Incentivar mais compartilhamentos com chamadas diretas."
+        "Continue produzindo reels com temas políticos atuais.",
+        "Explore mais o formato de vídeos curtos para engajamento.",
+        "Estimule compartilhamentos com chamadas claras.",
+        "Monitore o desempenho dos reels para replicar sucesso."
       ],
       "posts": [
-        "Dglh3VSt3sd",
-        "DglrXhRN7o9"
+        "DgnE65wNuR2"
       ]
     },
     {
       "title": "O que não funcionou",
       "status": "bad",
-      "status_label": "Atenção",
-      "diagnosis": "Queda forte em todas as métricas: -73,7% views, -55,3% shares, -89,6% comentários e -78,1% saves. O alcance médio diário caiu 56,8% e as contas com interação caíram 82,7%.",
+      "status_label": "Ajustar",
+      "diagnosis": "O segundo post do dia, 'Retrospectiva | 06/12', teve apenas 2.021 views e 1 compartilhamento, com alto índice de abandono (72% pulo). O engajamento geral caiu em shares (-53,3%) e comentários (-76,5%).",
       "actions": [
-        "Revisar os temas abordados para garantir relevância atual.",
-        "Aumentar a frequência de postagens para melhorar o alcance.",
-        "Investir em formatos que geram mais engajamento, como vídeos curtos e interativos.",
-        "Monitorar a reação do público para ajustes rápidos."
+        "Revise o conteúdo e formato das retrospectivas para torná-las mais atraentes.",
+        "Teste horários diferentes para publicação.",
+        "Inclua chamadas para ação para aumentar compartilhamentos.",
+        "Avalie se o conteúdo está alinhado com o interesse do público."
       ],
-      "posts": []
+      "posts": [
+        "Dgn4LKEtzHh"
+      ]
     },
     {
-      "title": "Maior queda: Alcance médio diário",
-      "status": "bad",
-      "status_label": "Atenção",
-      "diagnosis": "O alcance médio diário caiu 56,8% em 1 dia, impactando diretamente as visualizações e interações.",
+      "title": "Maior aumento: Alcance médio diário",
+      "status": "good",
+      "status_label": "Repetir",
+      "diagnosis": "O alcance médio diário subiu 25,2% no dia, chegando a 15.615, o que indica que o conteúdo alcançou mais pessoas apesar da queda nas interações.",
       "actions": [
-        "Investir em conteúdo que estimule o compartilhamento para ampliar o alcance.",
-        "Analisar horários de pico para publicar.",
-        "Utilizar chamadas para ação claras.",
-        "Avaliar a possibilidade de impulsionamento pago."
+        "Continue investindo em temas que ampliam o alcance.",
+        "Use hashtags e parcerias para aumentar visibilidade.",
+        "Analise o perfil do público alcançado para ajustar conteúdo.",
+        "Aposte em formatos que favoreçam o alcance."
       ],
-      "posts": []
+      "posts": [
+        "DgnE65wNuR2"
+      ]
     },
     {
-      "title": "Maior queda: Contas com interação média diária",
+      "title": "Maior queda: Comentários",
       "status": "bad",
-      "status_label": "Atenção",
-      "diagnosis": "As contas com interação média diária caíram 82,7%, indicando menor engajamento dos seguidores.",
+      "status_label": "Ajustar",
+      "diagnosis": "Os comentários caíram 76,5% em relação à média da semana anterior, refletindo menor engajamento qualitativo. O post com mais comentários teve 33, mas o segundo ficou zerado.",
       "actions": [
-        "Criar conteúdos que incentivem comentários e salvamentos.",
-        "Fazer perguntas e enquetes para aumentar a interação.",
-        "Responder comentários para estimular conversas.",
-        "Avaliar formatos que geram mais engajamento, como reels com temas polêmicos."
+        "Estimule perguntas e debates nos posts.",
+        "Responda comentários para aumentar interação.",
+        "Faça enquetes e chamadas para ação.",
+        "Avalie temas que geram mais debate."
       ],
-      "posts": []
+      "posts": [
+        "DgnE65wNuR2",
+        "Dgn4LKEtzHh"
+      ]
     }
   ]
 }

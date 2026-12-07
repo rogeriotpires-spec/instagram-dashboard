@@ -1,47 +1,47 @@
 {
-  "generated": "2026-12-06T05:40:34-03:00",
+  "generated": "2026-12-07T05:40:32-03:00",
   "dias": 60,
   "period": {
-    "start": "2026-10-07",
-    "end": "2026-12-05"
+    "start": "2026-10-08",
+    "end": "2026-12-06"
   },
-  "compare": "2026-08-08 a 2026-10-06",
-  "headline": "Em 60 dias, 25.342.194 views e 497.381 shares, aumento de 3% e 49,8% em relação ao bimestre anterior.",
+  "compare": "2026-08-09 a 2026-10-07",
+  "headline": "Nos últimos 60 dias, 24.856.773 views com estabilidade em views e crescimento em interações e seguidores.",
   "kpis": [
     {
       "label": "Views recebidas pela conta",
-      "value": "25,34 mi",
-      "delta": "+3%",
-      "dir": "up"
+      "value": "24,86 mi",
+      "delta": "−0,2%",
+      "dir": "down"
     },
     {
       "label": "Novos seguidores",
-      "value": "39.096",
-      "delta": "+227,9%",
+      "value": "38.714",
+      "delta": "+213,3%",
       "dir": "up"
     },
     {
       "label": "Deixaram de seguir",
-      "value": "2.987",
-      "delta": "+656,2%",
+      "value": "3.021",
+      "delta": "+624,5%",
       "dir": "down"
     },
     {
       "label": "Compartilhamentos recebidos",
-      "value": "497 mil",
-      "delta": "+49,8%",
+      "value": "487 mil",
+      "delta": "+42,1%",
       "dir": "up"
     },
     {
       "label": "Comentários recebidos",
-      "value": "49.885",
-      "delta": "+145,8%",
+      "value": "49.353",
+      "delta": "+134,4%",
       "dir": "up"
     },
     {
       "label": "Salvamentos recebidos",
-      "value": "70.261",
-      "delta": "+121,6%",
+      "value": "69.077",
+      "delta": "+108,9%",
       "dir": "up"
     }
   ],
@@ -50,57 +50,61 @@
       "title": "O que funcionou",
       "status": "good",
       "status_label": "Repetir",
-      "diagnosis": "Posts de opinião em imagem, como 'Como dizia o TAXAD, quem foge do debate é bundão?' com 926.477 views e 1.175 seguidores ganhos, tiveram excelente desempenho.",
+      "diagnosis": "Comentários cresceram 134,4% e salvamentos 108,9%, com reels medianos em 27.054 views. Posts como 'Fiz a conta do primeiro para o segundo turno e ela não...' alcançaram 983.356 views e 19.590 compartilhamentos.",
       "actions": [
-        "Manter foco em posts de opinião em imagem.",
-        "Investir em vídeos longos e reels com temas políticos.",
-        "Publicar em horários de pico como 06h e 08h.",
-        "Estimular compartilhamentos e seguidores."
+        "Mantenha foco em reels explicativos e políticos.",
+        "Estimule comentários e salvamentos com chamadas claras.",
+        "Continue produzindo vídeos com duração média de 100s.",
+        "Explore temas que geram debates intensos."
       ],
       "posts": [
-        "DeVAkiqtPwL"
+        "De8Q_S9MAJt"
       ]
     },
     {
       "title": "O que não funcionou",
       "status": "warn",
       "status_label": "Ajustar",
-      "diagnosis": "Posts recentes como 'O mercado esperava mais de 70 mil empregos em outubro.' tiveram baixo desempenho com 682 views e 3 shares.",
+      "diagnosis": "Apesar do crescimento em interações, o alcance médio caiu 7,7% e houve aumento expressivo em seguidores perdidos (+624,5%), o que pode indicar desgaste em parte do público.",
       "actions": [
-        "Revisar temas e formatos de posts recentes.",
-        "Testar conteúdos mais dinâmicos e interativos.",
-        "Aumentar frequência de publicações.",
-        "Monitorar engajamento para ajustes rápidos."
+        "Analise motivos da perda de seguidores.",
+        "Diversifique temas para evitar saturação.",
+        "Ajuste frequência para não cansar o público.",
+        "Monitore feedbacks e comentários negativos."
       ],
       "posts": [
         "Dgdr3BhNhzx"
       ]
     },
     {
-      "title": "Maior aumento: Shares",
+      "title": "Maior aumento: Compartilhamentos (+42,1%)",
       "status": "good",
       "status_label": "Repetir",
-      "diagnosis": "Os compartilhamentos aumentaram 49,8%, refletindo maior engajamento do público.",
+      "diagnosis": "Os compartilhamentos cresceram 42,1%, impulsionados por posts com alto engajamento, como 'Fiz a conta do primeiro para o segundo turno e ela não...'.",
       "actions": [
-        "Incentivar compartilhamentos com chamadas diretas.",
-        "Criar conteúdo que provoque reações e debates.",
-        "Aproveitar temas políticos para gerar engajamento.",
-        "Monitorar posts com maior share para replicar."
+        "Continue criando conteúdo compartilhável.",
+        "Use chamadas para ação para compartilhar.",
+        "Explore temas atuais e polêmicos.",
+        "Aposte em formatos visuais atrativos."
       ],
-      "posts": []
+      "posts": [
+        "De8Q_S9MAJt"
+      ]
     },
     {
-      "title": "Maior aumento: Comentários",
-      "status": "good",
-      "status_label": "Repetir",
-      "diagnosis": "Os comentários aumentaram 145,8%, mostrando maior interação dos seguidores.",
+      "title": "Maior queda: Posts com poucas views recentes",
+      "status": "warn",
+      "status_label": "Ajustar",
+      "diagnosis": "Posts recentes como 'O mercado esperava mais de 70 mil empregos em outubro.' tiveram apenas 698 views, indicando necessidade de revisão do conteúdo recente.",
       "actions": [
-        "Estimular perguntas e enquetes nos posts.",
-        "Responder comentários para aumentar a conversa.",
-        "Criar conteúdo que provoque opiniões.",
-        "Aproveitar o engajamento para fidelizar seguidores."
+        "Avalie temas e formatos dos posts recentes.",
+        "Teste horários diferentes para publicação.",
+        "Use feedback para ajustar conteúdo.",
+        "Invista em conteúdo mais dinâmico e atraente."
       ],
-      "posts": []
+      "posts": [
+        "Dgdr3BhNhzx"
+      ]
     }
   ]
 }

@@ -1,104 +1,112 @@
 {
-  "generated": "2026-12-06T05:40:34-03:00",
+  "generated": "2026-12-07T05:40:32-03:00",
   "dias": 30,
   "period": {
-    "start": "2026-11-06",
-    "end": "2026-12-05"
+    "start": "2026-11-07",
+    "end": "2026-12-06"
   },
-  "compare": "2026-10-07 a 2026-11-05",
-  "headline": "Em 30 dias, 4.938.109 views e 134.438 shares, queda de 75,8% e 63% em relação ao mês anterior.",
+  "compare": "2026-10-08 a 2026-11-06",
+  "headline": "No último mês, 4.751.440 views com queda de 76,4% e 6.291 novos seguidores (-80,6%).",
   "kpis": [
     {
       "label": "Views recebidas pela conta",
-      "value": "4,94 mi",
-      "delta": "−75,8%",
+      "value": "4,75 mi",
+      "delta": "−76,4%",
       "dir": "down"
     },
     {
       "label": "Novos seguidores",
-      "value": "7.106",
-      "delta": "−77,8%",
+      "value": "6.291",
+      "delta": "−80,6%",
       "dir": "down"
     },
     {
       "label": "Deixaram de seguir",
-      "value": "1.361",
-      "delta": "−16,3%",
+      "value": "1.383",
+      "delta": "−15,6%",
       "dir": "up"
     },
     {
       "label": "Compartilhamentos recebidos",
-      "value": "134 mil",
-      "delta": "−63%",
+      "value": "104 mil",
+      "delta": "−72,8%",
       "dir": "down"
     },
     {
       "label": "Comentários recebidos",
-      "value": "17.757",
-      "delta": "−44,7%",
+      "value": "17.418",
+      "delta": "−45,5%",
       "dir": "down"
     },
     {
       "label": "Alcance médio por dia",
-      "value": "48.551",
-      "delta": "−77,5%",
+      "value": "43.869",
+      "delta": "−79,4%",
       "dir": "down"
     }
   ],
   "cards": [
     {
       "title": "O que funcionou",
-      "status": "warn",
-      "status_label": "Ajustar",
-      "diagnosis": "Posts de opinião em imagem, como 'Agora sim, ninguém invade minha internet!' com 66.240 views e 32 seguidores ganhos, tiveram bom desempenho.",
+      "status": "good",
+      "status_label": "Repetir",
+      "diagnosis": "Posts de opinião e reels políticos continuam fortes, como 'Engraçadinhos?' com 523.959 views e 12.283 compartilhamentos, e 'O TSE diz que ninguém na sua cidade votou no Flávio.' com 329.279 views.",
       "actions": [
-        "Investir mais em posts de opinião em formato imagem.",
-        "Aumentar a frequência de posts que geram seguidores.",
-        "Aproveitar temas atuais para opinião.",
-        "Focar em formatos que geram mais seguidores."
+        "Continue investindo em conteúdo opinativo e reels políticos.",
+        "Explore temas que geram muitos compartilhamentos.",
+        "Use formatos que geram salvamentos, como vídeos explicativos.",
+        "Mantenha frequência consistente de publicações."
+      ],
+      "posts": [
+        "Df-_XyhsPuG",
+        "DfcDUOTNtPd"
+      ]
+    },
+    {
+      "title": "O que não funcionou",
+      "status": "bad",
+      "status_label": "Ajustar",
+      "diagnosis": "Queda forte em shares (-72,8%) e saves (-77,6%), além de redução no alcance médio (-79,4%). Posts recentes de retrospectiva tiveram baixo desempenho.",
+      "actions": [
+        "Revise formatos para aumentar compartilhamentos e salvamentos.",
+        "Incentive o público a salvar posts importantes.",
+        "Teste novos formatos para ampliar alcance.",
+        "Analise conteúdos que perderam engajamento."
+      ],
+      "posts": [
+        "Dgdr3BhNhzx",
+        "Dgn4LKEtzHh"
+      ]
+    },
+    {
+      "title": "Maior aumento: Posts de imagem com seguidores ganhos",
+      "status": "good",
+      "status_label": "Repetir",
+      "diagnosis": "Posts de imagem como 'Agora sim, ninguém invade minha internet!' geraram 32 seguidores, mostrando potencial para engajamento qualitativo.",
+      "actions": [
+        "Produza mais posts de imagem com temas de opinião.",
+        "Inclua chamadas para ação para seguir o perfil.",
+        "Use imagens atrativas e textos impactantes.",
+        "Combine imagem com reels para diversificar conteúdo."
       ],
       "posts": [
         "DgFjjHAt7c_"
       ]
     },
     {
-      "title": "O que não funcionou",
+      "title": "Maior queda: Novos seguidores (-80,6%)",
       "status": "bad",
-      "status_label": "Atenção",
-      "diagnosis": "Queda acentuada em todas as métricas principais: -75,8% views, -63% shares, -72,1% saves e -77,8% novos seguidores. O alcance médio diário caiu 77,5%.",
+      "status_label": "Ajustar",
+      "diagnosis": "O crescimento de seguidores caiu drasticamente, com apenas 6.291 em 30 dias, uma queda de 80,6%. Isso pode indicar necessidade de renovação na estratégia de atração.",
       "actions": [
-        "Revisar a estratégia de conteúdo para recuperar o alcance.",
-        "Aumentar a frequência de publicações.",
-        "Testar novos formatos e temas para reengajar o público.",
-        "Investir em engajamento direto com seguidores."
+        "Crie campanhas para atrair novos seguidores.",
+        "Use conteúdos virais e parcerias para ampliar alcance.",
+        "Incentive seguidores atuais a indicar o perfil.",
+        "Avalie o perfil do público para ajustar conteúdo."
       ],
-      "posts": []
-    },
-    {
-      "title": "Maior queda: Alcance médio diário",
-      "status": "bad",
-      "status_label": "Atenção",
-      "diagnosis": "O alcance médio diário caiu 77,5%, impactando diretamente o desempenho das publicações.",
-      "actions": [
-        "Publicar nos horários de maior audiência, como 07h e 21h.",
-        "Criar conteúdo mais relevante e compartilhável.",
-        "Usar chamadas para ação para aumentar o alcance.",
-        "Monitorar e ajustar rapidamente."
-      ],
-      "posts": []
-    },
-    {
-      "title": "Maior queda: Novos seguidores",
-      "status": "bad",
-      "status_label": "Atenção",
-      "diagnosis": "Novos seguidores caíram 77,8%, mostrando dificuldade em atrair público novo.",
-      "actions": [
-        "Promover conteúdos que incentivem seguir o perfil.",
-        "Realizar parcerias para ampliar o alcance.",
-        "Usar stories e interações para captar seguidores.",
-        "Analisar perfil do público para ajustar temas."
-      ],
-      "posts": []
+      "posts": [
+        "DgFjjHAt7c_"
+      ]
     }
   ]
 }
