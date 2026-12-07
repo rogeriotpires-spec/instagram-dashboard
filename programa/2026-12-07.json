@@ -2,8 +2,8 @@
   "date": "2026-12-07",
   "generated": "2026-12-07T09:18:07-03:00",
   "programa": "Conversa Timeline",
-  "titulo": "Milei critica Lula por Mercosul e Irã; Miriam Leitão é demitida; Governo mantém privilégios fiscais",
-  "abertura": "Começamos com as duras críticas do presidente argentino Javier Milei ao governo Lula, que segundo ele prejudica o Mercosul e se aproxima de regimes controversos como o do Irã. Na mídia, Miriam Leitão é demitida da Globo após 31 anos, sinalizando mudanças na grande imprensa alinhada ao governo. O governo Lula anuncia novo pacote fiscal, mas mantém privilégios que pressionam as contas públicas. Esses fatos revelam tensões políticas e econômicas que impactam o Brasil e a região.",
+  "titulo": "Moradores relatam vida insuportável na Amazônia em chamas; Milei critica Lula; Miriam Leitão é demitida",
+  "abertura": "Começamos com o drama dos moradores de Santarém, cidade da Amazônia que enfrenta incêndios intensos agravados pelo El Niño, tornando a vida insuportável. Seguimos com as críticas do presidente argentino Javier Milei ao governo Lula, que prejudica o Mercosul e se aproxima de regimes controversos. Na mídia, Miriam Leitão é demitida da Globo após 31 anos, refletindo mudanças na imprensa alinhada ao governo. Esses fatos revelam tensões políticas, ambientais e econômicas que impactam o Brasil e a região.",
   "agenda": [],
   "itens": [
     {
@@ -78,6 +78,65 @@
       "destaque": true,
       "pedido": "Milei renovou suas críticas a Lula: disse que prejudica o Mercosul e questionou sua reunião com o presidente do Irã https://www.lanacion.com.ar/politica/milei-renovo-sus-criticas-a-lula-dijo-que-perjudica-al-mercosur-y-cuestiono-su-reunion-con-el-nid06122026/ https://www.eluniversal.com.mx/mundo/mercosur-al-borde-de-la-ruptura-por-lula-y-milei/",
       "issue": 230
+    },
+    {
+      "id": "13",
+      "bloco": "Internacional",
+      "titulo": "Moradores relatam vida insuportável em Santarém, cidade da Amazônia em chamas",
+      "subtitulo": "Santarém, com 360 mil habitantes, sofre com incêndios agravados pelo El Niño",
+      "resumo": "Santarém, no Pará, é uma das cidades mais afetadas pelos incêndios na Amazônia. Moradores descrevem a situação como insuportável devido à fumaça e destruição. O fenômeno climático El Niño intensifica as queimadas na região. O impacto ambiental e social é severo para a população local. A crise na Amazônia ganha destaque internacional por sua gravidade.",
+      "contexto": [
+        "Santarém é uma cidade com 360 mil habitantes no Pará.",
+        "A Amazônia enfrenta incêndios intensos neste período.",
+        "O fenômeno El Niño agrava as condições climáticas, aumentando as queimadas.",
+        "A fumaça e os danos ambientais afetam diretamente a qualidade de vida dos moradores."
+      ],
+      "angulo": [
+        "A crise ambiental na Amazônia atinge diretamente a população local.",
+        "O fenômeno El Niño potencializa os incêndios, mostrando a vulnerabilidade climática.",
+        "A situação em Santarém é um alerta para políticas públicas de proteção ambiental e social."
+      ],
+      "perguntas": [
+        "Como o governo pode agir para conter os incêndios na Amazônia?",
+        "Quais são os impactos sociais e econômicos para os moradores de Santarém?",
+        "De que forma o fenômeno El Niño influencia as queimadas na região?"
+      ],
+      "fontes": [
+        {
+          "name": "O Povo",
+          "url": "https://www.opovo.com.br/noticias/mundo/2026/12/06/e-insuportavel-moradores-relatam-a-vida-em-meio-a-amazonia-em-chamas.html"
+        },
+        {
+          "name": "Jovem Pan",
+          "url": "https://jovempan.com.br/brasil/e-insuportavel-moradores-relatam-a-vida-em-meio-a-amazonia-em-chamas/"
+        },
+        {
+          "name": "UOL",
+          "url": "https://noticias.uol.com.br/ultimas-noticias/afp/2026/12/06/e-insuportavel-moradores-relatam-a-vida-em-meio-a-amazonia-em-chamas.amp.htm"
+        }
+      ],
+      "avulsa": true,
+      "destaque": true,
+      "pedido": "\"É insuportável\", moradores relatam a vida em meio à Amazônia em chamas https://www.opovo.com.br/noticias/mundo/2026/12/06/e-insuportavel-moradores-relatam-a-vida-em-meio-a-amazonia-em-chamas.html",
+      "issue": 231,
+      "noticia_origem": {
+        "edicao": "2026-12-07-06h",
+        "id": "meio-moradores-insuportavel-chamas-relatam-vida-amazonia"
+      },
+      "fontes_da_edicao": [
+        {
+          "name": "O Povo",
+          "url": "https://www.opovo.com.br/noticias/mundo/2026/12/06/e-insuportavel-moradores-relatam-a-vida-em-meio-a-amazonia-em-chamas.html"
+        },
+        {
+          "name": "UOL",
+          "url": "https://noticias.uol.com.br/ultimas-noticias/afp/2026/12/06/e-insuportavel-moradores-relatam-a-vida-em-meio-a-amazonia-em-chamas.amp.htm"
+        },
+        {
+          "name": "Jovem Pan",
+          "url": "https://jovempan.com.br/brasil/e-insuportavel-moradores-relatam-a-vida-em-meio-a-amazonia-em-chamas/"
+        }
+      ]
     },
     {
       "id": "ajuste-fiscal-sem-cortes",
@@ -422,5 +481,5 @@
       "titulo": "Curto-circuito provoca incêndio e paralisação de trens na região do Brás"
     }
   ],
-  "atualizado": "2026-12-07T09:25:03-03:00"
+  "atualizado": "2026-12-07T09:27:17-03:00"
 }
