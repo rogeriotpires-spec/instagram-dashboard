@@ -1,0 +1,169 @@
+{
+  "date": "2026-12-08",
+  "weekday": "Ter",
+  "generated": "2026-12-07T19:40:33-03:00",
+  "summary": "Paulo Dantas renuncia ao governo de Alagoas a um mês do fim do mandato; Governo Lula mantém promessa e evita cortes em saúde e educação no ajuste fiscal; Trump pressiona Fed por corte 'gigante' nos juros dos EUA; Polícia Federal prende uruguaio procurado internacionalmente em Búzios; Palmeiras vence Copa do Brasil e Leila Pereira cobra título mundial.",
+  "agenda": [
+    {
+      "time": "8h",
+      "text": "Opinião política sobre compromisso do governo Lula com saúde e educação",
+      "source": {
+        "name": "O Globo",
+        "url": "https://oglobo.globo.com/economia/noticia/2026/12/07/novo-ajuste-fiscal-leva-governo-a-rever-prioridades-e-deve-empurrar-tarifa-zero-bets-e-inteligencia-artificial-para-2027.ghtml"
+      }
+    },
+    {
+      "time": "18h",
+      "text": "Reação sobre renúncia de Paulo Dantas e crise política em Alagoas",
+      "source": {
+        "name": "Folha de S.Paulo",
+        "url": "https://www1.folha.uol.com.br/poder/2026/12/paulo-dantas-renuncia-ao-governo-de-alagoas-para-assumir-vaga-no-tce.shtml"
+      }
+    },
+    {
+      "time": "20h",
+      "text": "Resumo do dia com foco em ajuste fiscal e decisões internacionais",
+      "source": {
+        "name": "SBT News",
+        "url": "https://sbtnews.sbt.com.br/noticia/economia/trump-pede-corte-gigante-de-juros-mas-mercado-espera-alta-do-fed"
+      }
+    },
+    {
+      "time": "21h",
+      "text": "Debate político sobre Lei da Dosimetria e STF",
+      "source": {
+        "name": "Estadão",
+        "url": "https://www.estadao.com.br/opiniao/ajuste-fiscal-so-para-os-outros/"
+      }
+    }
+  ],
+  "slots": [
+    {
+      "time": "21h",
+      "type": "r",
+      "kind": "Política atual",
+      "options": [
+        {
+          "title": "Renúncia de Paulo Dantas expõe crise e manobra política em Alagoas",
+          "tone": "contundente",
+          "fact": "Paulo Dantas renunciou ao governo de Alagoas a um mês do fim do mandato, comunicando a Assembleia Legislativa, que terá o presidente Marcelo Victor assumindo o governo; Dantas é cotado para vaga no Tribunal de Contas do Estado.",
+          "sources": [
+            {
+              "name": "Folha de S.Paulo",
+              "url": "https://www1.folha.uol.com.br/poder/2026/12/paulo-dantas-renuncia-ao-governo-de-alagoas-para-assumir-vaga-no-tce.shtml"
+            }
+          ],
+          "caption": "Renúncia de Paulo Dantas revela jogo político em Alagoas. Qual o impacto para a região?",
+          "risk": "baixo",
+          "risk_note": "Fato confirmado oficialmente, sem acusações judiciais.",
+          "timeline": {
+            "rende": false,
+            "motivo": "Notícia para comentário e reação, não artigo longo."
+          },
+          "duration": "",
+          "script": "Paulo Dantas deixa o governo de Alagoas faltando um mês para o fim do mandato. A manobra política é clara: ele mira uma vaga no Tribunal de Contas do Estado, enquanto o presidente da Assembleia assume o governo. Essa troca expõe a crise e o jogo de interesses que dominam a política local. O que isso significa para o futuro de Alagoas e para a credibilidade dos políticos? Envie sua opinião.",
+          "screen_text": [
+            "Renúncia de Paulo Dantas",
+            "Crise e manobra política em Alagoas",
+            "Quem ganha e quem perde?",
+            "Envie sua opinião"
+          ]
+        },
+        {
+          "title": "Governo Lula mantém promessa e evita cortes em saúde e educação no ajuste fiscal",
+          "tone": "contundente",
+          "fact": "O governo Lula anunciou que a segunda etapa do pacote de ajuste fiscal não incluirá cortes nos orçamentos de saúde e educação, mantendo benefícios sociais essenciais.",
+          "sources": [
+            {
+              "name": "O Globo",
+              "url": "https://oglobo.globo.com/economia/noticia/2026/12/07/novo-ajuste-fiscal-leva-governo-a-rever-prioridades-e-deve-empurrar-tarifa-zero-bets-e-inteligencia-artificial-para-2027.ghtml"
+            }
+          ],
+          "caption": "Lula evita cortes em áreas sensíveis no ajuste fiscal. Será que o ajuste é real?",
+          "risk": "baixo",
+          "risk_note": "Anúncio oficial do governo, sem controvérsias jurídicas.",
+          "timeline": {
+            "rende": false,
+            "motivo": "Notícia para análise rápida e reação, não artigo longo."
+          },
+          "duration": "",
+          "script": "O governo Lula reafirma compromisso com saúde, educação e benefícios sociais, evitando cortes no ajuste fiscal. Uma promessa que contrasta com o discurso de austeridade. Será que essa estratégia vai garantir equilíbrio fiscal ou apenas adiar o problema? Vamos analisar os impactos e as consequências para o país. O que você pensa sobre isso? Envie sua opinião.",
+          "screen_text": [
+            "Ajuste fiscal sem cortes em saúde e educação",
+            "Promessa do governo Lula",
+            "Equilíbrio ou ilusão?",
+            "Participe"
+          ]
+        }
+      ]
+    },
+    {
+      "time": "20h",
+      "type": "r",
+      "kind": "Debate político",
+      "options": [
+        {
+          "title": "STF forma maioria para validar Lei da Dosimetria que pode reduzir pena de Bolsonaro",
+          "tone": "contundente",
+          "fact": "O Supremo Tribunal Federal formou maioria para validar a Lei da Dosimetria, beneficiando condenados pelos atos golpistas, incluindo o ex-presidente Bolsonaro; o PL classificou a decisão como retrocesso.",
+          "sources": [
+            {
+              "name": "Estadão",
+              "url": "https://www.estadao.com.br/opiniao/ajuste-fiscal-so-para-os-outros/"
+            }
+          ],
+          "caption": "STF favorece Bolsonaro com Lei da Dosimetria. Justiça ou política? Qual sua opinião?",
+          "risk": "baixo",
+          "risk_note": "Decisão judicial em andamento, sem condenação definitiva.",
+          "timeline": {
+            "rende": true,
+            "angle": "Análise crítica do ativismo judicial e seus impactos políticos."
+          },
+          "duration": "",
+          "script": "O STF formou maioria para validar a Lei da Dosimetria, que pode reduzir penas de condenados por atos golpistas, beneficiando diretamente Bolsonaro. O partido dele considera a decisão um retrocesso, enquanto a sociedade debate os limites da Justiça e do ativismo judicial. Vamos destrinchar os efeitos dessa decisão para o país e para a democracia. Você concorda com essa decisão? Envie sua opinião.",
+          "screen_text": [
+            "STF valida Lei da Dosimetria",
+            "Benefício para Bolsonaro",
+            "Justiça ou política?",
+            "Participe do debate"
+          ]
+        },
+        {
+          "title": "Gilmar Mendes propõe mudança no regimento do STF para levar caso Master ao plenário",
+          "tone": "contundente",
+          "fact": "O ministro Gilmar Mendes apresentou proposta para que casos com dois ou mais ministros impedidos sejam julgados pelo plenário do STF, o que pode tirar o caso Banco Master da Segunda Turma.",
+          "sources": [
+            {
+              "name": "Estadão",
+              "url": "https://www.estadao.com.br/opiniao/ajuste-fiscal-so-para-os-outros/"
+            }
+          ],
+          "caption": "Gilmar Mendes quer mudança no STF para influenciar julgamento do caso Master. O que isso significa?",
+          "risk": "baixo",
+          "risk_note": "Proposta formal no STF, sem decisão ainda.",
+          "timeline": {
+            "rende": true,
+            "angle": "Discussão sobre poder e influência no STF e suas consequências políticas."
+          },
+          "duration": "",
+          "script": "Gilmar Mendes propõe alterar o regimento do STF para que casos com impedimentos de ministros sejam julgados pelo plenário, estratégia que pode mudar o rumo do julgamento do caso Banco Master. Essa movimentação revela o jogo de poder dentro do Supremo e suas implicações para a política nacional. Vamos analisar o que está em jogo e os riscos para a Justiça. Qual sua avaliação? Envie sua opinião.",
+          "screen_text": [
+            "Mudança no regimento do STF",
+            "Caso Banco Master em foco",
+            "Poder e influência",
+            "Envie sua opinião"
+          ]
+        }
+      ]
+    }
+  ],
+  "excluidos": [],
+  "avisos": [
+    "reel 'Lula reafirma compromisso de não cortar saúde, educação e benefícios sociais' sem script",
+    "reel 'Polícia Federal prende uruguaio procurado internacionalmente em Búzios' sem script",
+    "slot 18h sem option válida",
+    "imagem 'Trump pressiona Fed por corte 'gigante' nos juros dos EUA às vésperas da decisão' sem prompt ou art_text",
+    "imagem 'Polícia Federal prende uruguaio procurado internacionalmente em Búzios' sem prompt ou art_text",
+    "slot 8h sem option válida"
+  ]
+}
