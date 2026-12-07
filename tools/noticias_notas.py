@@ -73,7 +73,8 @@ sob durante segundo apos video ao vivo""".split())
 UBIQUOS = set("""lula bolsonaro moraes alexandre stf governo ministro presidente federal brasil
 rio paulo flavio congresso senado camara trump putin pt stj tse pf receita banco central
 nacional publico estado cidade hoje ontem agora novo nova pais mundo pessoa pessoas caso
-diz disse afirma segundo anos ano dia dias mil reais dolar""".split())
+diz disse afirma segundo anos ano dia dias mil reais dolar
+deixa deixou mortos morto feridos ferido ataque ataques tiroteio vitimas vitima""".split())
 RESULTADO = {"vence", "vencem", "vencer", "vitoria", "empata", "empatam", "empate", "perde", "perdem", "derrota", "goleia", "goleado", "classifica", "elimina"}
 
 
@@ -910,6 +911,10 @@ def _self_test():
     assert mesmo_fato(a, b, "Moraes nega visita de Marinho e Tereza Cristina a Bolsonaro", "Alexandre de Moraes barra visita de Rogerio Marinho e Tereza Cristina a Bolsonaro")
     assert not mesmo_fato(a, c, "Moraes nega visita de Marinho", "Moraes abre inquerito contra jornalista")
     assert not mesmo_fato(tokens("Flamengo vence o Vasco por 2 a 0"), tokens("Flamengo vence o Vasco por 1 a 0"), "Flamengo vence o Vasco por 2 a 0", "Flamengo vence o Vasco por 1 a 0")
+    # Expressões genéricas de ocorrência não podem fundir fatos sem entidade ou local em comum.
+    bahia = "Tiroteio em festa na Bahia deixa dois mortos e seis feridos; shows são cancelados"
+    caribe = "Ataque dos EUA a embarcação no Caribe deixa dois mortos"
+    assert not mesmo_fato(tokens(bahia), tokens(caribe), bahia, caribe)
     assert conflito_numeros("Brasil goleia Singapura por 7 a 0", "Brasil Sub-20 faz 9 a 0 no Peru")
     assert not conflito_numeros("Brasil goleia Singapura por 7 a 0", "Vini marca 3 no 7 a 0 sobre Singapura")
     assert segmento_por_titulo("Alemanha faz 5 na Holanda e vai às quartas de final da Liga das Nações da Uefa") == "esportes"
