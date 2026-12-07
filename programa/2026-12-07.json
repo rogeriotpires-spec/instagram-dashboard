@@ -1,9 +1,9 @@
 {
   "date": "2026-12-07",
-  "generated": "2026-12-04T19:07:48-03:00",
+  "generated": "2026-12-07T09:18:07-03:00",
   "programa": "Conversa Timeline",
-  "titulo": "Miriam Leitão deixa TV Globo em reestruturação; governo enfrenta críticas e STF mantém decisões",
-  "abertura": "Começamos o programa destacando a demissão de Miriam Leitão da TV Globo após 31 anos, um reflexo da crise financeira que atinge a grande mídia. Seguimos analisando as recentes críticas ao governo e as decisões firmes do STF, que mantêm a ordem institucional. Esses temas mostram como o Brasil vive um momento de mudanças intensas na política e na comunicação.",
+  "titulo": "Miriam Leitão é demitida da Globo; Governo Lula mantém privilégios no novo pacote fiscal; Paulo Dantas renuncia em Alagoas",
+  "abertura": "Começamos com a demissão de Miriam Leitão da Globo após 31 anos, um movimento que reflete mudanças na grande mídia alinhada ao governo. O governo Lula anuncia novo pacote fiscal, mas mantém privilégios nos gastos com saúde e educação, deixando a conta para o contribuinte. Em Alagoas, o governador Paulo Dantas renuncia a um mês do fim do mandato, sinalizando instabilidade política. Esses fatos mostram a fragilidade do regime e o impacto direto no bolso do brasileiro.",
   "agenda": [],
   "itens": [
     {
@@ -40,6 +40,348 @@
       "destaque": true,
       "pedido": "https://veja.abril.com.br/brasil/apos-31-anos-miriam-leitao-e-demitida-pela-globo/",
       "issue": 229
+    },
+    {
+      "id": "ajuste-fiscal-sem-cortes",
+      "bloco": "Economia",
+      "titulo": "Governo Lula apresenta novo pacote fiscal sem cortes em saúde e educação",
+      "subtitulo": "Ajuste fiscal mantém privilégios nos pisos obrigatórios e adia medidas impopulares",
+      "resumo": "O governo confirmou o anúncio de uma nova etapa do ajuste fiscal para esta segunda-feira, sem cortes nos pisos de saúde e educação. A decisão preserva privilégios que pressionam as contas públicas e dificultam o equilíbrio fiscal. A medida revela a dificuldade do Executivo em enfrentar os gastos obrigatórios. A participação do futuro ministro da Fazenda, Luiz Carlos Trabuco, indica continuidade na estratégia fiscal. A oposição destaca o risco de aumento do endividamento e impacto no bolso do cidadão.",
+      "contexto": [
+        "Pacote anunciado em coletiva às 15h no Ministério do Planejamento",
+        "Cortes em saúde e educação foram descartados para evitar desgaste político",
+        "Gastos obrigatórios continuam pressionando as contas públicas",
+        "Equipe técnica tenta ajustar despesas sem mexer em direitos sociais",
+        "Oposição critica falta de medidas efetivas para conter despesas"
+      ],
+      "angulo": [
+        "Manutenção de privilégios compromete responsabilidade fiscal",
+        "Governo evita enfrentar bases eleitorais que dependem de gastos sociais",
+        "A conta do ajuste será paga pelo contribuinte comum",
+        "Falta de coragem para reformas estruturais mantém desequilíbrio"
+      ],
+      "perguntas": [
+        "Como a manutenção dos pisos de saúde e educação afeta o ajuste fiscal?",
+        "Quais os riscos para a economia se os gastos obrigatórios não forem contidos?",
+        "De que forma o novo pacote fiscal impacta o cidadão no seu dia a dia?"
+      ],
+      "fontes": [
+        {
+          "name": "O Globo",
+          "url": "https://oglobo.globo.com/economia/noticia/2026/12/07/governo-confirma-anuncio-de-novo-pacote-fiscal-nesta-segunda-feira-com-participacao-de-trabuco.ghtml"
+        },
+        {
+          "name": "Estadão",
+          "url": "https://www.estadao.com.br/opiniao/ajuste-fiscal-so-para-os-outros/"
+        }
+      ]
+    },
+    {
+      "id": "renuncia-paulo-dantas",
+      "bloco": "Política nacional",
+      "titulo": "Paulo Dantas renuncia ao governo de Alagoas a um mês do fim do mandato",
+      "subtitulo": "Presidente da Assembleia Legislativa assume governo em meio a articulações políticas",
+      "resumo": "O governador Paulo Dantas formalizou sua renúncia e comunicou a Assembleia Legislativa de Alagoas. O presidente da Assembleia, Marcelo Victor, assumirá o governo até o final do mandato. Dantas é cotado para assumir vaga no Tribunal de Contas do Estado. A movimentação abre espaço para negociações políticas locais e pode influenciar o cenário estadual. A oposição observa o movimento como parte das manobras do regime para manter controle regional.",
+      "contexto": [
+        "Renúncia ocorre a um mês do término do mandato",
+        "Marcelo Victor, presidente da Assembleia, assume interinamente",
+        "Dantas é cotado para vaga no Tribunal de Contas do Estado",
+        "Movimentação pode alterar equilíbrio político em Alagoas",
+        "Oposição acompanha desdobramentos com atenção"
+      ],
+      "angulo": [
+        "Renúncia estratégica para garantir vaga em órgão de controle",
+        "Mudança reforça influência do Legislativo sobre o Executivo local",
+        "Manobras políticas refletem fragilidade das instituições estaduais"
+      ],
+      "perguntas": [
+        "Quais as consequências políticas da renúncia de Paulo Dantas?",
+        "Como a oposição pode aproveitar essa mudança no governo de Alagoas?",
+        "Que impacto essa transição terá na administração estadual?"
+      ],
+      "fontes": [
+        {
+          "name": "Folha de S.Paulo",
+          "url": "https://www1.folha.uol.com.br/poder/2026/12/paulo-dantas-renuncia-ao-governo-de-alagoas-para-assumir-vaga-no-tce.shtml"
+        },
+        {
+          "name": "Correio Braziliense",
+          "url": "https://www.correiobraziliense.com.br/brasil/2026/12/7550077-paulo-dantas-renuncia-ao-governo-de-alagoas-para-assumir-vaga-no-tce.html"
+        }
+      ]
+    },
+    {
+      "id": "gilmar-regra-stf",
+      "bloco": "Política nacional",
+      "titulo": "Gilmar Mendes propõe regra que pode levar caso Master ao plenário do STF",
+      "subtitulo": "Ministro sugere que suspeita de dois membros leve julgamento para plenário completo",
+      "resumo": "O ministro Gilmar Mendes propôs uma regra para que casos criminais sejam levados ao plenário do STF quando dois ministros de uma turma se declararem suspeitos. A medida pode impactar o julgamento do caso Master, que envolve ministros da corte. A proposta levanta debates sobre seletividade e politização do Judiciário. A oposição alerta para o risco de decisões parciais e pressão sobre o tribunal. O tema reforça a necessidade de transparência e respeito ao Estado de Direito.",
+      "contexto": [
+        "Proposta apresentada por Gilmar Mendes no STF",
+        "Regra visa casos com suspeição de dois ministros em turma",
+        "Caso Master está entre os processos afetados",
+        "Discussão envolve independência e imparcialidade do Judiciário",
+        "Oposição critica seletividade e politização das decisões"
+      ],
+      "angulo": [
+        "Medida pode aumentar controle político sobre julgamentos",
+        "Risco de uso da suspeição como instrumento de pressão",
+        "Exige vigilância para garantir equilíbrio institucional"
+      ],
+      "perguntas": [
+        "Quais os impactos da proposta de Gilmar Mendes para o STF?",
+        "Como a regra pode influenciar o julgamento do caso Master?",
+        "Que riscos a oposição identifica nessa mudança processual?"
+      ],
+      "fontes": [
+        {
+          "name": "Valor Econômico",
+          "url": "https://valor.globo.com/politica/noticia/2026/12/07/gilmar-propoe-regra-que-pode-levar-master-ao-plenario.ghtml"
+        }
+      ]
+    },
+    {
+      "id": "eleicoes-suplementares",
+      "bloco": "Política nacional",
+      "titulo": "Sete municípios realizam eleições suplementares para prefeitos",
+      "subtitulo": "Processo ocorre após cassação de chapas e anulação de resultados eleitorais",
+      "resumo": "Neste domingo, sete municípios em São Paulo, Minas Gerais, Maranhão e Rio Grande do Norte realizaram eleições suplementares para prefeitos e vices. As eleições foram convocadas após cassação de chapas e anulação de resultados anteriores. Quatorze chapas disputaram os cargos, em um processo que evidencia fragilidades no sistema eleitoral local. A oposição acompanha os resultados para avaliar o impacto político regional. O episódio reforça a importância da transparência e da fiscalização nas eleições.",
+      "contexto": [
+        "Eleições suplementares em sete municípios de quatro estados",
+        "Convocação após cassação e anulação de resultados anteriores",
+        "Disputa envolve quatorze chapas concorrentes",
+        "Processo destaca desafios da justiça eleitoral local",
+        "Oposição monitora para identificar oportunidades políticas"
+      ],
+      "angulo": [
+        "Fragilidade institucional nas eleições municipais",
+        "Necessidade de maior rigor na fiscalização eleitoral",
+        "Oportunidade para renovação e combate a fraudes"
+      ],
+      "perguntas": [
+        "Quais as causas das eleições suplementares nos municípios?",
+        "Como a oposição pode se beneficiar dessas disputas locais?",
+        "Que lições o país deve tirar para fortalecer o sistema eleitoral?"
+      ],
+      "fontes": [
+        {
+          "name": "Revista Oeste",
+          "url": "https://revistaoeste.com/politica/7-municipios-elegem-prefeitos-em-eleicoes-suplementares/"
+        },
+        {
+          "name": "UOL",
+          "url": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/06/resultado-eleicoes-suplementares-municipios-6-de-dezembro-2026.ghtm"
+        }
+      ]
+    },
+    {
+      "id": "ataque-tiroteio-bahia",
+      "bloco": "Segurança pública",
+      "titulo": "Tiroteio em festa na Bahia deixa dois mortos e seis feridos; shows são cancelados",
+      "subtitulo": "Violência interrompe tradicional evento e preocupa pela segurança pública",
+      "resumo": "Um tiroteio durante a Festa de Dezembro em Antas, Bahia, resultou em duas mortes e seis feridos. As vítimas fatais foram identificadas e o evento teve shows cancelados. O episódio evidencia a persistência da violência e da insegurança em eventos públicos. A oposição cobra medidas efetivas do governo para combater o crime organizado. A situação reforça a urgência de políticas de segurança pública que protejam a população.",
+      "contexto": [
+        "Ataque ocorreu em festa tradicional no nordeste da Bahia",
+        "Duas pessoas morreram e seis ficaram feridas",
+        "Shows foram cancelados após o tiroteio",
+        "Criminalidade continua afetando eventos culturais",
+        "Oposição critica falta de ação do governo federal"
+      ],
+      "angulo": [
+        "Insegurança afeta a vida dos cidadãos e a cultura local",
+        "Governo Lula falha em garantir segurança em eventos públicos",
+        "Necessidade de combate firme ao crime organizado"
+      ],
+      "perguntas": [
+        "Quais as causas da violência em eventos públicos na Bahia?",
+        "Como o governo federal pode melhorar a segurança nesses casos?",
+        "Que impacto a insegurança tem na vida dos cidadãos e na economia local?"
+      ],
+      "fontes": [
+        {
+          "name": "A Tarde",
+          "url": "https://atarde.com.br/bahia/tiroteio-em-festa-na-bahia-deixa-dois-mortos-e-seis-feridos-shows-sao-cancelados-1411867"
+        },
+        {
+          "name": "Brasil 247",
+          "url": "https://www.brasil247.com/america-latina/novo-ataque-dos-eua-a-embarcacao-no-caribe-deixa-pelo-menos-dois-mortos/"
+        }
+      ]
+    },
+    {
+      "id": "prisao-uruguaio-buzios",
+      "bloco": "Segurança pública",
+      "titulo": "Polícia Federal prende uruguaio procurado internacionalmente em Búzios",
+      "subtitulo": "Operação reforça atuação da PF no combate a criminosos foragidos",
+      "resumo": "A Polícia Federal prendeu um cidadão uruguaio procurado internacionalmente por crime cometido em seu país. A prisão ocorreu em Armação dos Búzios, Região dos Lagos do Rio de Janeiro. O estrangeiro estava foragido há cerca de quatro meses e teve mandado de prisão expedido pelo STF. A ação demonstra a capacidade das forças de segurança em capturar criminosos foragidos. A oposição destaca a importância do Estado de Direito e da cooperação internacional.",
+      "contexto": [
+        "Prisão realizada pela Polícia Federal na Região dos Lagos",
+        "Suspeito procurado internacionalmente por crime no Uruguai",
+        "Mandado de prisão expedido pelo Supremo Tribunal Federal",
+        "Forças de segurança atuam na captura de foragidos",
+        "Oposição valoriza cumprimento da lei e combate à impunidade"
+      ],
+      "angulo": [
+        "Reforço na segurança e cooperação internacional",
+        "Importância do respeito ao Estado de Direito",
+        "Combate à impunidade e à criminalidade transnacional"
+      ],
+      "perguntas": [
+        "Como a prisão do uruguaio impacta a segurança regional?",
+        "Qual o papel da cooperação internacional no combate ao crime?",
+        "Que desafios a PF enfrenta para capturar foragidos internacionais?"
+      ],
+      "fontes": [
+        {
+          "name": "O Globo",
+          "url": "https://oglobo.globo.com/rio/noticia/2026/12/06/uruguaio-procurado-internacionalmente-e-preso-pela-policia-federal-em-buzios-na-regiao-dos-lagos-do-rio.ghtml"
+        }
+      ]
+    },
+    {
+      "id": "criticas-milei-lula",
+      "bloco": "Política nacional",
+      "titulo": "Presidente da Argentina Javier Milei volta a criticar Lula nas redes sociais",
+      "subtitulo": "Ataques reforçam oposição regional ao governo brasileiro",
+      "resumo": "Javier Milei, presidente da Argentina, publicou mensagens nas redes sociais criticando o presidente Lula. Ele acusou Lula de manter proximidade com pessoas ligadas a atentados terroristas e de pretender impor políticas protecionistas que prejudicam o Mercosul. As críticas refletem tensões políticas na América Latina. A oposição brasileira utiliza os ataques para reforçar a narrativa contra o governo Lula. O debate evidencia divergências sobre o futuro econômico e político da região.",
+      "contexto": [
+        "Mensagens publicadas por Javier Milei nas redes sociais",
+        "Acusações contra Lula relacionadas a terrorismo e protecionismo",
+        "Tensões políticas entre Brasil e Argentina",
+        "Oposição brasileira aproveita críticas para reforçar discurso",
+        "Discussão sobre políticas econômicas no Mercosul"
+      ],
+      "angulo": [
+        "Críticas evidenciam isolamento do governo Lula na região",
+        "Protecionismo ameaça integração econômica do Mercosul",
+        "Oposição reforça alerta sobre riscos do atual regime"
+      ],
+      "perguntas": [
+        "Quais os principais pontos das críticas de Milei a Lula?",
+        "Como essas tensões afetam o Mercosul e a economia regional?",
+        "De que forma a oposição brasileira pode se beneficiar desse cenário?"
+      ],
+      "fontes": [
+        {
+          "name": "O Povo",
+          "url": "https://www.opovo.com.br/noticias/mundo/2026/12/06/milei-volta-a-criticar-lula-em-suas-redes-sociais.html"
+        }
+      ]
+    },
+    {
+      "id": "lg-ataque-hacker",
+      "bloco": "Economia",
+      "titulo": "LG suspende temporariamente produção global de baterias após ataque hacker",
+      "subtitulo": "Interrupção preventiva visa evitar danos maiores à empresa sul-coreana",
+      "resumo": "A LG Energy Solution interrompeu a produção em todas as suas fábricas no mundo após detectar um ataque cibernético. A empresa desconectou preventivamente seus sistemas para evitar danos adicionais. A LGES é uma das maiores fabricantes de baterias para veículos elétricos e tem grande valor de mercado na Coreia do Sul. O ataque evidencia a vulnerabilidade das grandes empresas a ameaças digitais. A oposição alerta para a necessidade de políticas eficazes de segurança cibernética no Brasil e no mundo.",
+      "contexto": [
+        "Ataque hacker detectado pela LG Energy Solution",
+        "Suspensão preventiva da produção global de baterias",
+        "Empresa é referência no mercado de veículos elétricos",
+        "Vulnerabilidade crescente das indústrias a ataques cibernéticos",
+        "Debate sobre segurança digital ganha importância"
+      ],
+      "angulo": [
+        "Ameaças cibernéticas impactam economia global",
+        "Necessidade de políticas robustas de defesa digital",
+        "Risco para cadeia produtiva e inovação tecnológica"
+      ],
+      "perguntas": [
+        "Quais os impactos do ataque hacker na produção da LG?",
+        "Como o Brasil pode se preparar para ameaças digitais semelhantes?",
+        "Que medidas o governo deve adotar para proteger empresas estratégicas?"
+      ],
+      "fontes": [
+        {
+          "name": "Folha de S.Paulo",
+          "url": "https://www1.folha.uol.com.br/mercado/2026/12/lg-suspende-producao-de-baterias-no-mundo-apos-ataque-hacker.shtml"
+        }
+      ]
+    },
+    {
+      "id": "zelensky-lula-putin",
+      "bloco": "Política nacional",
+      "titulo": "Zelensky diz que pode se encontrar com Putin se Lula organizar reunião",
+      "subtitulo": "Presidente ucraniano reconhece influência do Brasil na América Latina e no mundo",
+      "resumo": "Em entrevista, o presidente da Ucrânia, Volodymyr Zelensky, afirmou que estaria disposto a se encontrar com Vladimir Putin caso Lula organize uma reunião entre os dois. Zelensky destacou que o Brasil tem uma voz forte na América Latina e grande influência global. A declaração reforça o papel do Brasil como mediador em conflitos internacionais. A oposição observa a posição com cautela, questionando a real capacidade do governo Lula em exercer essa influência. O tema traz à tona o protagonismo diplomático do país em meio a crises globais.",
+      "contexto": [
+        "Declaração de Zelensky em entrevista à TV Globo",
+        "Reconhecimento da influência do Brasil na América Latina",
+        "Possibilidade de mediação brasileira no conflito Rússia-Ucrânia",
+        "Repercussão política interna sobre o papel do Brasil",
+        "Debate sobre diplomacia e interesses nacionais"
+      ],
+      "angulo": [
+        "Brasil tenta se posicionar como mediador internacional",
+        "Oposição questiona eficácia e interesses do governo Lula",
+        "Diplomacia pode ser usada para melhorar imagem do regime"
+      ],
+      "perguntas": [
+        "Qual a importância da declaração de Zelensky para o Brasil?",
+        "Como a oposição avalia o papel do governo Lula na mediação internacional?",
+        "Que riscos e oportunidades essa postura diplomática representa?"
+      ],
+      "fontes": [
+        {
+          "name": "Gazeta do Povo",
+          "url": "https://www.gazetadopovo.com.br/mundo/zelensky-diz-pode-encontrar-putin-lula-organizar-reuniao/"
+        }
+      ]
+    },
+    {
+      "id": "industria-qualificacao-trabalhadores",
+      "bloco": "Economia",
+      "titulo": "Indústria brasileira precisará qualificar 20,3 milhões de trabalhadores até 2030, alerta Senai",
+      "subtitulo": "Demanda por qualificação atinge 17,3 milhões já empregados; logística e construção lideram necessidade",
+      "resumo": "O Senai projeta que a indústria brasileira terá de qualificar 20,3 milhões de trabalhadores até 2030, sendo 17,3 milhões já empregados que precisam aprimorar suas competências. As áreas de logística, construção e operação industrial concentram a maior demanda por treinamento. Essa necessidade revela o desafio do governo Lula em preparar a mão de obra para o mercado, diante da estagnação econômica. A falta de políticas eficazes para qualificação pode agravar o desemprego e a baixa produtividade. O cenário expõe a fragilidade do atual modelo econômico e a urgência de reformas estruturais.",
+      "contexto": [
+        "Senai identifica necessidade de qualificação massiva na indústria até 2030",
+        "Maior demanda em setores estratégicos como logística e construção",
+        "Desafio para o governo Lula diante da crise econômica e desemprego",
+        "Importância da qualificação para aumento da produtividade e competitividade",
+        "Pressão sobre políticas públicas para educação técnica e profissionalizante"
+      ],
+      "angulo": [
+        "Governo Lula não apresenta soluções eficazes para qualificação da mão de obra",
+        "Demanda reprimida pode ampliar desemprego e prejudicar crescimento econômico",
+        "Falta de investimento público e privado em educação técnica agrava cenário",
+        "Necessidade urgente de reformas estruturais para recuperar indústria nacional"
+      ],
+      "perguntas": [
+        "Como o governo Lula pretende enfrentar o desafio da qualificação massiva na indústria?",
+        "Quais os impactos da falta de mão de obra qualificada no crescimento econômico do país?",
+        "Que medidas a oposição pode propor para melhorar a educação técnica e profissionalizante?"
+      ],
+      "fontes": [
+        {
+          "name": "Valor Econômico",
+          "url": "https://valor.globo.com/brasil/noticia/2026/12/07/industria-precisa-qualificar-203-milhoes-de-trabalhadores-ate-2030-aponta-senai.ghtml"
+        },
+        {
+          "name": "Poder360",
+          "url": "https://www.poder360.com.br/poder-economia/industria-precisara-qualificar-203-milhoes-ate-2030-diz-senai/"
+        }
+      ]
+    }
+  ],
+  "excluidos": [
+    {
+      "titulo": "MP denuncia ex-boxeador por espancar homem até a morte em SC"
+    },
+    {
+      "titulo": "Xi defende integração econômica e cooperação entre países da Ásia-Pacífico"
+    },
+    {
+      "titulo": "EUA e Venezuela assinam acordo de cooperação militar em Caracas"
+    },
+    {
+      "titulo": "Niterói registra menor índice de roubos de rua desde 2003"
+    },
+    {
+      "titulo": "Milton Leite passa mal na prisão, é hospitalizado e retorna ao presídio"
+    },
+    {
+      "titulo": "Curto-circuito provoca incêndio e paralisação de trens na região do Brás"
     }
   ]
 }
