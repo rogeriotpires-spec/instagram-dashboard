@@ -2,8 +2,8 @@
   "date": "2026-12-07",
   "generated": "2026-12-07T09:18:07-03:00",
   "programa": "Conversa Timeline",
-  "titulo": "Miriam Leitão é demitida da Globo; Governo Lula mantém privilégios no novo pacote fiscal; Paulo Dantas renuncia em Alagoas",
-  "abertura": "Começamos com a demissão de Miriam Leitão da Globo após 31 anos, um movimento que reflete mudanças na grande mídia alinhada ao governo. O governo Lula anuncia novo pacote fiscal, mas mantém privilégios nos gastos com saúde e educação, deixando a conta para o contribuinte. Em Alagoas, o governador Paulo Dantas renuncia a um mês do fim do mandato, sinalizando instabilidade política. Esses fatos mostram a fragilidade do regime e o impacto direto no bolso do brasileiro.",
+  "titulo": "Milei critica Lula por Mercosul e Irã; Miriam Leitão é demitida; Governo mantém privilégios fiscais",
+  "abertura": "Começamos com as duras críticas do presidente argentino Javier Milei ao governo Lula, que segundo ele prejudica o Mercosul e se aproxima de regimes controversos como o do Irã. Na mídia, Miriam Leitão é demitida da Globo após 31 anos, sinalizando mudanças na grande imprensa alinhada ao governo. O governo Lula anuncia novo pacote fiscal, mas mantém privilégios que pressionam as contas públicas. Esses fatos revelam tensões políticas e econômicas que impactam o Brasil e a região.",
   "agenda": [],
   "itens": [
     {
@@ -40,6 +40,44 @@
       "destaque": true,
       "pedido": "https://veja.abril.com.br/brasil/apos-31-anos-miriam-leitao-e-demitida-pela-globo/",
       "issue": 229
+    },
+    {
+      "id": "12",
+      "bloco": "Internacional",
+      "titulo": "Milei renova críticas a Lula por Mercosul e reunião com Irã",
+      "subtitulo": "Presidente argentino acusa Lula de prejudicar bloco e questiona alinhamento internacional",
+      "resumo": "Javier Milei renovou suas críticas ao presidente Lula, afirmando que ele prejudica o Mercosul ao tentar impor políticas protecionistas. Milei também questionou a reunião de Lula com o presidente do Irã, associando-o a grupos que atentaram contra a Argentina. O presidente brasileiro é acusado de cruzar uma linha vermelha ao buscar acordos comerciais individuais no Mercosul. A tensão entre Brasil e Argentina ameaça a estabilidade do bloco sul-americano. Milei reforça sua postura contrária às políticas do governo Lula, alinhando-se a uma agenda liberal e crítica ao protecionismo.",
+      "contexto": [
+        "Mercosul enfrenta tensões internas com políticas protecionistas do Brasil.",
+        "Lula busca acordos comerciais individuais que desagradam parceiros do bloco.",
+        "Milei mantém discurso liberal e crítico ao governo brasileiro.",
+        "Reunião de Lula com presidente do Irã gera controvérsia na Argentina."
+      ],
+      "angulo": [
+        "Milei expõe contradições do governo Lula no Mercosul.",
+        "Protecionismo brasileiro ameaça integração regional.",
+        "Críticas reforçam alinhamento liberal de Milei contra políticas de esquerda.",
+        "Questão internacional do Irã agrava desconfiança entre países vizinhos."
+      ],
+      "perguntas": [
+        "Como as críticas de Milei podem influenciar a relação Brasil-Argentina no Mercosul?",
+        "Quais os impactos do protecionismo brasileiro para o comércio regional?",
+        "De que forma a reunião de Lula com o presidente do Irã afeta a política externa brasileira?"
+      ],
+      "fontes": [
+        {
+          "name": "LA NACION",
+          "url": "https://www.lanacion.com.ar/politica/milei-renovo-sus-criticas-a-lula-dijo-que-perjudica-al-mercosur-y-cuestiono-su-reunion-con-el-nid06122026/"
+        },
+        {
+          "name": "El Universal",
+          "url": "https://www.eluniversal.com.mx/mundo/mercosur-al-borde-de-la-ruptura-por-lula-y-milei/"
+        }
+      ],
+      "avulsa": true,
+      "destaque": true,
+      "pedido": "Milei renovou suas críticas a Lula: disse que prejudica o Mercosul e questionou sua reunião com o presidente do Irã https://www.lanacion.com.ar/politica/milei-renovo-sus-criticas-a-lula-dijo-que-perjudica-al-mercosur-y-cuestiono-su-reunion-con-el-nid06122026/ https://www.eluniversal.com.mx/mundo/mercosur-al-borde-de-la-ruptura-por-lula-y-milei/",
+      "issue": 230
     },
     {
       "id": "ajuste-fiscal-sem-cortes",
@@ -383,5 +421,6 @@
     {
       "titulo": "Curto-circuito provoca incêndio e paralisação de trens na região do Brás"
     }
-  ]
+  ],
+  "atualizado": "2026-12-07T09:25:03-03:00"
 }
