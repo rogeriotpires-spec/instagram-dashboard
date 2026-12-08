@@ -1,0 +1,143 @@
+{
+  "date": "2026-12-09",
+  "weekday": "Qua",
+  "generated": "2026-12-08T19:40:33-03:00",
+  "summary": "Valdemar Costa Neto afirma que Jair Bolsonaro não deixará o PL, inviabilizando partido próprio do clã Bolsonaro; governo Lula anuncia pacote fiscal com cortes e aumento de impostos para ajuste; Gilmar Mendes diverge de Cristiano Zanin e defende análise de ação sobre segundo turno no Rio; análise dos dados da semana mostra queda significativa no alcance e engajamento.",
+  "agenda": [
+    {
+      "time": "7h30",
+      "text": "Opinião política sobre os planos do clã Bolsonaro e o futuro do PL",
+      "source": {
+        "name": "NSC Total",
+        "url": "https://www.nsctotal.com.br/politica/em-meio-a-crise-no-pl-valdemar-costa-neto-deve-se-reunir-com-eduardo-bolsonaro-nos-estados-unidos"
+      }
+    },
+    {
+      "time": "18h",
+      "text": "Reação ao pacote fiscal do governo Lula com cortes e aumento de impostos",
+      "source": {
+        "name": "CBN",
+        "url": "https://cbn.globo.com/podcasts/dia-a-dia-da-economia-miriam-leitao/analise/2026/12/07/pacote-fiscal-surpreendeu-e-e-maior-do-que-se-imaginava-avalia-miriam-leitao.ghtml"
+      }
+    },
+    {
+      "time": "20h",
+      "text": "Retrospectiva do dia com foco no STF e no ajuste fiscal do governo Lula",
+      "source": {
+        "name": "CBN",
+        "url": "https://cbn.globo.com/politica/noticia/2026/12/07/gilmar-mendes-diverge-de-zanin-e-vota-a-favor-de-pedido-para-segundo-turno-no-rj.ghtml"
+      }
+    },
+    {
+      "time": "21h",
+      "text": "Análise dos dados da semana com queda no alcance e engajamento nas redes",
+      "source": {
+        "name": "Interno",
+        "url": ""
+      }
+    }
+  ],
+  "slots": [
+    {
+      "time": "21h",
+      "type": "r",
+      "kind": "Política atual",
+      "options": [
+        {
+          "title": "Governo Lula apresenta pacote fiscal com cortes e aumento de impostos para ajuste das contas públicas",
+          "tone": "contundente",
+          "fact": "O governo Lula anunciou um pacote fiscal maior do que o esperado, com cortes e aumento de impostos para ajustar as contas públicas durante todo o quarto mandato, surpreendendo o mercado.",
+          "sources": [
+            {
+              "name": "CBN",
+              "url": "https://cbn.globo.com/podcasts/dia-a-dia-da-economia-miriam-leitao/analise/2026/12/07/pacote-fiscal-surpreendeu-e-e-maior-do-que-se-imaginava-avalia-miriam-leitao.ghtml"
+            }
+          ],
+          "caption": "Pacote fiscal do governo Lula surpreende com mais cortes e impostos. Como isso impacta o brasileiro? Veja a análise.",
+          "risk": "baixo",
+          "risk_note": "Fato confirmado por veículos de economia, sem especulações.",
+          "timeline": {
+            "rende": true,
+            "angle": "Análise crítica do ajuste fiscal do governo Lula e seus efeitos para a população e a economia"
+          },
+          "duration": "60",
+          "script": "O governo Lula acaba de anunciar um pacote fiscal que vai muito além do esperado. Cortes e aumento de impostos vão ajustar as contas públicas durante todo o quarto mandato, mostrando que a promessa de não cortar saúde e educação enfrenta a dura realidade do orçamento. O mercado foi surpreendido, e o brasileiro precisa entender o que isso significa no bolso. Você acha que esse ajuste é inevitável ou resultado da má gestão do PT? Envie sua opinião.",
+          "screen_text": [
+            "Governo Lula apresenta",
+            "pacote fiscal surpreendente",
+            "Cortes e aumento de impostos",
+            "Impactos no seu bolso"
+          ]
+        },
+        {
+          "title": "Ministro Gilmar Mendes diverge e defende análise de ação sobre segundo turno no Rio",
+          "tone": "contundente",
+          "fact": "Gilmar Mendes divergiu do relator Cristiano Zanin e votou para que o STF analise o mérito da ação do PSD que tenta anular a vitória de Ruas e levar a disputa para o segundo turno no Rio de Janeiro.",
+          "sources": [
+            {
+              "name": "CBN",
+              "url": "https://cbn.globo.com/politica/noticia/2026/12/07/gilmar-mendes-diverge-de-zanin-e-vota-a-favor-de-pedido-para-segundo-turno-no-rj.ghtml"
+            }
+          ],
+          "caption": "Gilmar Mendes defende análise do STF sobre segundo turno no Rio. STF deve decidir? Veja o que isso significa.",
+          "risk": "baixo",
+          "risk_note": "Decisão judicial em curso, com votos divergentes no STF.",
+          "timeline": {
+            "rende": false,
+            "motivo": "Notícia para comentário rápido e atualização"
+          },
+          "duration": "30",
+          "script": "No STF, o ministro Gilmar Mendes divergiu do relator Cristiano Zanin e defendeu que a ação do PSD sobre o segundo turno no Rio seja analisada no mérito. Essa disputa eleitoral tem reflexos que vão além do Rio e exigem interpretação constitucional. O que você acha dessa intervenção do STF na eleição estadual? Comente e compartilhe.",
+          "screen_text": [
+            "Gilmar Mendes diverge",
+            "e defende análise do STF",
+            "sobre segundo turno no Rio"
+          ]
+        }
+      ]
+    },
+    {
+      "time": "20h",
+      "type": "r",
+      "kind": "Análise de dados",
+      "options": [
+        {
+          "title": "Renúncia de Paulo Dantas expõe crise política em Alagoas e manobra para Tribunal de Contas",
+          "tone": "contundente",
+          "fact": "Paulo Dantas renunciou ao governo de Alagoas a um mês do fim do mandato e foi aprovado para vaga no Tribunal de Contas do Estado, em manobra articulada pela Assembleia Legislativa.",
+          "sources": [
+            {
+              "name": "Valor Econômico",
+              "url": "https://valor.globo.com/politica/noticia/2026/12/07/aps-renunciar-ao-governo-de-alagoas-paulo-dantas-indicado-ao-tribunal-de-contas-do-estado.ghtml"
+            }
+          ],
+          "caption": "Renúncia de Paulo Dantas revela manobra política em Alagoas. O que isso significa para a gestão pública? Veja a análise.",
+          "risk": "baixo",
+          "risk_note": "Fato confirmado por veículos confiáveis.",
+          "timeline": {
+            "rende": false,
+            "motivo": "Comentário sobre política estadual"
+          },
+          "duration": "30",
+          "script": "Paulo Dantas renunciou ao governo de Alagoas às vésperas do fim do mandato e foi aprovado para o Tribunal de Contas do Estado, numa manobra política da Assembleia Legislativa. Essa troca levanta dúvidas sobre a gestão pública e os interesses por trás das nomeações. É mais um exemplo da política feita para interesses próprios, longe do povo. O que você pensa sobre isso? Comente e compartilhe.",
+          "screen_text": [
+            "Renúncia de Paulo Dantas",
+            "Manobra política em Alagoas",
+            "Crise na gestão pública",
+            "Sua opinião importa"
+          ]
+        }
+      ]
+    }
+  ],
+  "excluidos": [],
+  "avisos": [
+    "reel 'Valdemar Costa Neto descarta saída de Jair Bolsonaro do PL e inviabiliza partido do clã Bolsonaro' sem script",
+    "reel 'Botafogo anuncia saída do técnico Tite após aproveitamento ruim na Série B' sem script",
+    "slot 18h sem option válida",
+    "imagem 'Retrospectiva do dia: STF, ajuste fiscal e crise no PL' sem prompt ou art_text",
+    "option 'Análise dos dados da semana: queda no alcance e engajamento nas redes' ficou sem fonte válida (url precisa ter vindo dos insumos)",
+    "slot 7h30 sem option válida",
+    "option 'Análise dos dados da semana revela queda no alcance e engajamento das redes' ficou sem fonte válida (url precisa ter vindo dos insumos)"
+  ]
+}
