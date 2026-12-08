@@ -1,111 +1,110 @@
 {
-  "generated": "2026-12-07T05:40:32-03:00",
+  "generated": "2026-12-08T05:40:31-03:00",
   "dias": 30,
   "period": {
-    "start": "2026-11-07",
-    "end": "2026-12-06"
+    "start": "2026-11-08",
+    "end": "2026-12-07"
   },
-  "compare": "2026-10-08 a 2026-11-06",
-  "headline": "No último mês, 4.751.440 views com queda de 76,4% e 6.291 novos seguidores (-80,6%).",
+  "compare": "2026-10-09 a 2026-11-07",
+  "headline": "No período de 08/11 a 07/12, você acumulou 4.854.423 views e 90.694 shares, queda de até 81% no alcance médio diário em comparação ao mês anterior.",
   "kpis": [
     {
       "label": "Views recebidas pela conta",
-      "value": "4,75 mi",
-      "delta": "−76,4%",
+      "value": "4,85 mi",
+      "delta": "−75,4%",
       "dir": "down"
     },
     {
       "label": "Novos seguidores",
-      "value": "6.291",
-      "delta": "−80,6%",
+      "value": "4.838",
+      "delta": "−85,5%",
       "dir": "down"
     },
     {
       "label": "Deixaram de seguir",
-      "value": "1.383",
-      "delta": "−15,6%",
+      "value": "1.378",
+      "delta": "−17,6%",
       "dir": "up"
     },
     {
       "label": "Compartilhamentos recebidos",
-      "value": "104 mil",
-      "delta": "−72,8%",
+      "value": "90.694",
+      "delta": "−76,4%",
       "dir": "down"
     },
     {
       "label": "Comentários recebidos",
-      "value": "17.418",
-      "delta": "−45,5%",
+      "value": "18.830",
+      "delta": "−41,1%",
       "dir": "down"
     },
     {
       "label": "Alcance médio por dia",
-      "value": "43.869",
-      "delta": "−79,4%",
+      "value": "38.933",
+      "delta": "−81,1%",
       "dir": "down"
     }
   ],
   "cards": [
     {
       "title": "O que funcionou",
-      "status": "good",
-      "status_label": "Repetir",
-      "diagnosis": "Posts de opinião e reels políticos continuam fortes, como 'Engraçadinhos?' com 523.959 views e 12.283 compartilhamentos, e 'O TSE diz que ninguém na sua cidade votou no Flávio.' com 329.279 views.",
+      "status": "warn",
+      "status_label": "Ajustar",
+      "diagnosis": "O post 'Engraçadinhos?' (Df-_XyhsPuG) teve 523.983 views e 12.283 compartilhamentos, sendo o destaque do mês em engajamento e alcance.",
       "actions": [
-        "Continue investindo em conteúdo opinativo e reels políticos.",
-        "Explore temas que geram muitos compartilhamentos.",
-        "Use formatos que geram salvamentos, como vídeos explicativos.",
-        "Mantenha frequência consistente de publicações."
+        "Publique mais reels curtos e impactantes.",
+        "Explore temas políticos com humor e crítica.",
+        "Estimule compartilhamentos com chamadas diretas.",
+        "Aposte em vídeos com menos de 30 segundos."
       ],
       "posts": [
-        "Df-_XyhsPuG",
-        "DfcDUOTNtPd"
+        "Df-_XyhsPuG"
       ]
     },
     {
       "title": "O que não funcionou",
       "status": "bad",
       "status_label": "Ajustar",
-      "diagnosis": "Queda forte em shares (-72,8%) e saves (-77,6%), além de redução no alcance médio (-79,4%). Posts recentes de retrospectiva tiveram baixo desempenho.",
+      "diagnosis": "Posts como 'Retrospectiva | 07/12' (Dgqc7_Wttpl) e 'O mercado esperava mais de 70 mil empregos em outubro.' (Dgdr3BhNhzx) tiveram desempenho muito baixo, com menos de 1.000 views e quase nenhum engajamento.",
       "actions": [
-        "Revise formatos para aumentar compartilhamentos e salvamentos.",
-        "Incentive o público a salvar posts importantes.",
-        "Teste novos formatos para ampliar alcance.",
-        "Analise conteúdos que perderam engajamento."
+        "Evite retrospectivas em horários ruins.",
+        "Teste formatos mais dinâmicos para notícias econômicas.",
+        "Reforce chamadas para ação e engajamento.",
+        "Ajuste o horário de publicação para conteúdos menos performáticos."
       ],
       "posts": [
-        "Dgdr3BhNhzx",
-        "Dgn4LKEtzHh"
+        "Dgqc7_Wttpl",
+        "Dgdr3BhNhzx"
       ]
     },
     {
-      "title": "Maior aumento: Posts de imagem com seguidores ganhos",
-      "status": "good",
-      "status_label": "Repetir",
-      "diagnosis": "Posts de imagem como 'Agora sim, ninguém invade minha internet!' geraram 32 seguidores, mostrando potencial para engajamento qualitativo.",
-      "actions": [
-        "Produza mais posts de imagem com temas de opinião.",
-        "Inclua chamadas para ação para seguir o perfil.",
-        "Use imagens atrativas e textos impactantes.",
-        "Combine imagem com reels para diversificar conteúdo."
-      ],
-      "posts": [
-        "DgFjjHAt7c_"
-      ]
-    },
-    {
-      "title": "Maior queda: Novos seguidores (-80,6%)",
+      "title": "Maior queda: salvamentos",
       "status": "bad",
       "status_label": "Ajustar",
-      "diagnosis": "O crescimento de seguidores caiu drasticamente, com apenas 6.291 em 30 dias, uma queda de 80,6%. Isso pode indicar necessidade de renovação na estratégia de atração.",
+      "diagnosis": "Os salvamentos caíram 79,9%, de cerca de 56.800 para 11.428 no período, impactando o engajamento de longo prazo.",
       "actions": [
-        "Crie campanhas para atrair novos seguidores.",
-        "Use conteúdos virais e parcerias para ampliar alcance.",
-        "Incentive seguidores atuais a indicar o perfil.",
-        "Avalie o perfil do público para ajustar conteúdo."
+        "Crie conteúdos que incentivem salvar para consulta futura.",
+        "Use temas educativos e análises aprofundadas.",
+        "Inclua chamadas para salvar o post.",
+        "Aposte em carrosséis e imagens informativas."
       ],
       "posts": [
-        "DgFjjHAt7c_"
+        "Df-_XyhsPuG"
+      ]
+    },
+    {
+      "title": "Maior queda: alcance médio diário",
+      "status": "bad",
+      "status_label": "Ajustar",
+      "diagnosis": "O alcance médio diário caiu 81,1%, de cerca de 208.000 para 38.933, indicando menor visibilidade geral.",
+      "actions": [
+        "Aumente a frequência de posts em horários de pico.",
+        "Invista em conteúdos virais e compartilháveis.",
+        "Use hashtags e parcerias para ampliar alcance.",
+        "Monitore e ajuste estratégias conforme o desempenho."
+      ],
+      "posts": [
+        "Df-_XyhsPuG"
       ]
     }
   ]

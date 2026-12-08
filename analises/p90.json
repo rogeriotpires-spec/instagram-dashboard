@@ -1,47 +1,47 @@
 {
-  "generated": "2026-12-07T05:40:32-03:00",
+  "generated": "2026-12-08T05:40:31-03:00",
   "dias": 90,
   "period": {
-    "start": "2026-09-08",
-    "end": "2026-12-06"
+    "start": "2026-09-09",
+    "end": "2026-12-07"
   },
-  "compare": "2026-06-10 a 2026-09-07",
-  "headline": "Em 90 dias, 41.481.777 views com crescimento expressivo em interações e seguidores.",
+  "compare": "2026-06-11 a 2026-09-08",
+  "headline": "No trimestre até 07/12, seu Instagram teve 41.514.027 views e 825.395 shares, com aumento de até 17.372% em novos seguidores e 8.620% em comentários.",
   "kpis": [
     {
       "label": "Views recebidas pela conta",
-      "value": "41,48 mi",
-      "delta": "+163,8%",
+      "value": "41,51 mi",
+      "delta": "+158,2%",
       "dir": "up"
     },
     {
       "label": "Novos seguidores",
-      "value": "50.876",
-      "delta": "+26124,7%",
+      "value": "50.846",
+      "delta": "+17372,9%",
       "dir": "up"
     },
     {
       "label": "Deixaram de seguir",
-      "value": "3.429",
-      "delta": "+38000%",
+      "value": "3.477",
+      "delta": "+26646,2%",
       "dir": "down"
     },
     {
       "label": "Compartilhamentos recebidos",
-      "value": "826 mil",
-      "delta": "+17206,9%",
+      "value": "825 mil",
+      "delta": "+10683,8%",
       "dir": "up"
     },
     {
       "label": "Comentários recebidos",
-      "value": "69.864",
-      "delta": "+12790%",
+      "value": "71.510",
+      "delta": "+8620,7%",
       "dir": "up"
     },
     {
       "label": "Salvamentos recebidos",
       "value": "102 mil",
-      "delta": "+15986,7%",
+      "delta": "+9837%",
       "dir": "up"
     }
   ],
@@ -50,12 +50,12 @@
       "title": "O que funcionou",
       "status": "good",
       "status_label": "Repetir",
-      "diagnosis": "Posts de opinião como 'Fica a reflexão.' alcançaram 1.237.969 views e 39.599 compartilhamentos. Crescimento de 163,8% em views e 26.124,7% em novos seguidores mostra força do conteúdo.",
+      "diagnosis": "O post 'Fica a reflexão.' (Dd8pQedtGZL) teve 1.237.976 views, 39.599 compartilhamentos e 1.188 seguidores ganhos, sendo o maior destaque do trimestre.",
       "actions": [
-        "Continue investindo em posts de opinião e reels políticos.",
-        "Explore temas que geram alto compartilhamento.",
-        "Mantenha frequência alta de publicações.",
-        "Estimule engajamento com chamadas para ação."
+        "Mantenha a produção de posts de opinião impactantes.",
+        "Use imagens e reels para ampliar alcance.",
+        "Estimule compartilhamentos com chamadas diretas.",
+        "Publique em horários de pico para maximizar alcance."
       ],
       "posts": [
         "Dd8pQedtGZL"
@@ -63,47 +63,48 @@
     },
     {
       "title": "O que não funcionou",
-      "status": "warn",
+      "status": "bad",
       "status_label": "Ajustar",
-      "diagnosis": "Posts com baixo desempenho, como 'Se liga!!!' com 864 views, indicam necessidade de revisão de conteúdo menos engajador.",
+      "diagnosis": "Posts como 'Retrospectiva | 07/12' (Dgqc7_Wttpl) e 'O mercado esperava mais de 70 mil empregos em outubro.' (Dgdr3BhNhzx) tiveram desempenho muito baixo, com menos de 1.000 views e quase nenhum engajamento.",
       "actions": [
-        "Revise temas e formatos que geram baixa audiência.",
-        "Teste novos formatos e horários.",
-        "Aposte em conteúdos mais relevantes e atuais.",
-        "Analise feedbacks para melhorar conteúdo."
+        "Evite retrospectivas em horários de baixa audiência.",
+        "Teste formatos mais dinâmicos para notícias econômicas.",
+        "Reforce chamadas para ação e engajamento.",
+        "Ajuste o horário para conteúdos com baixa performance."
       ],
       "posts": [
-        "De6lr9Ft3I5"
+        "Dgqc7_Wttpl",
+        "Dgdr3BhNhzx"
       ]
     },
     {
-      "title": "Maior aumento: Compartilhamentos (+17206,9%)",
+      "title": "Maior aumento: compartilhamentos",
       "status": "good",
       "status_label": "Repetir",
-      "diagnosis": "Compartilhamentos cresceram muito, impulsionados por posts virais e de opinião, aumentando a exposição do perfil.",
+      "diagnosis": "Os compartilhamentos aumentaram 10.683%, chegando a 825.395, impulsionados por posts virais como 'Fica a reflexão.' (Dd8pQedtGZL).",
       "actions": [
-        "Continue criando conteúdo viral e compartilhável.",
-        "Use chamadas para ação para compartilhar.",
-        "Explore temas polêmicos e atuais.",
-        "Invista em formatos visuais impactantes."
+        "Continue criando conteúdos que incentivem compartilhamentos.",
+        "Use temas polêmicos e atuais.",
+        "Inclua chamadas para compartilhar.",
+        "Aposte em vídeos curtos e impactantes."
       ],
       "posts": [
         "Dd8pQedtGZL"
       ]
     },
     {
-      "title": "Maior queda: Posts com baixa performance isolada",
-      "status": "warn",
-      "status_label": "Ajustar",
-      "diagnosis": "Posts isolados com baixa performance, como 'O mercado esperava mais de 70 mil empregos em outubro.', indicam necessidade de ajustes pontuais.",
+      "title": "Maior aumento: salvamentos",
+      "status": "good",
+      "status_label": "Repetir",
+      "diagnosis": "Os salvamentos cresceram 9.837%, chegando a 101.755, com posts que geram valor e consulta futura.",
       "actions": [
-        "Analise causas de baixa performance.",
-        "Ajuste conteúdo e formato desses posts.",
-        "Teste novos formatos para esses temas.",
-        "Monitore desempenho para evitar repetições."
+        "Produza conteúdos educativos e análises detalhadas.",
+        "Incentive salvar posts para referência.",
+        "Use carrosséis e imagens informativas.",
+        "Aposte em temas que gerem reflexão e estudo."
       ],
       "posts": [
-        "Dgdr3BhNhzx"
+        "Dd8pQedtGZL"
       ]
     }
   ]
