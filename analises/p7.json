@@ -1,76 +1,78 @@
 {
-  "generated": "2026-12-08T05:40:31-03:00",
+  "generated": "2026-12-09T05:40:34-03:00",
   "dias": 7,
   "period": {
-    "start": "2026-12-01",
-    "end": "2026-12-07"
+    "start": "2026-12-02",
+    "end": "2026-12-08"
   },
-  "compare": "2026-11-24 a 2026-11-30",
-  "headline": "Na semana de 01 a 07/12, você teve 1.246.506 views e 10.795 shares, queda de até 65% no alcance médio diário em relação à semana anterior.",
+  "compare": "2026-11-25 a 2026-12-01",
+  "headline": "Entre 02/12 e 08/12/2026, você teve 1.266.116 views e 15.689 shares, com queda de 8,2% nas views e 23,7% nos shares em relação à semana anterior.",
   "kpis": [
     {
       "label": "Views recebidas pela conta",
-      "value": "1,25 mi",
-      "delta": "−8,8%",
+      "value": "1,27 mi",
+      "delta": "−8,2%",
       "dir": "down"
     },
     {
       "label": "Novos seguidores",
-      "value": "382",
-      "delta": "−62,7%",
+      "value": "353",
+      "delta": "−55%",
       "dir": "down"
     },
     {
       "label": "Deixaram de seguir",
-      "value": "262",
-      "delta": "−18,6%",
+      "value": "296",
+      "delta": "−3,9%",
       "dir": "up"
     },
     {
       "label": "Compartilhamentos recebidos",
-      "value": "10.795",
-      "delta": "−59,5%",
+      "value": "15.689",
+      "delta": "−23,7%",
       "dir": "down"
     },
     {
       "label": "Comentários recebidos",
-      "value": "6.263",
-      "delta": "−23,4%",
+      "value": "5.213",
+      "delta": "−36,1%",
       "dir": "down"
     },
     {
-      "label": "Alcance médio por dia",
-      "value": "8.337",
-      "delta": "−65,2%",
+      "label": "Contas com interação por dia",
+      "value": "10.587",
+      "delta": "−25,5%",
       "dir": "down"
     }
   ],
   "cards": [
     {
       "title": "O que funcionou",
-      "status": "warn",
-      "status_label": "Ajustar",
-      "diagnosis": "O post 'Bolsonaro saiu do hospital, mas continua preso.' (DgnE65wNuR2) teve 20.358 views, 168 compartilhamentos e 42 comentários, sendo o mais comentado da semana.",
+      "status": "good",
+      "status_label": "Repetir",
+      "diagnosis": "O post DgtByxsNrri (08/12, 19h) se destacou com 157.273 views e 5.223 compartilhamentos. Outros posts como DgnE65wNuR2 e DgpKiT2NQiN também tiveram bom desempenho em views e engajamento.",
       "actions": [
-        "Invista mais em temas políticos polêmicos.",
-        "Publique reels no horário da manhã para maior alcance.",
-        "Estimule debates para aumentar comentários.",
-        "Aposte em vídeos com duração entre 1 e 2 minutos."
+        "Mantenha a frequência de reels no horário das 19h",
+        "Explore temas políticos atuais",
+        "Incentive compartilhamentos e saves",
+        "Aposte em vídeos com duração entre 90 e 130 segundos"
       ],
       "posts": [
-        "DgnE65wNuR2"
+        "DgtByxsNrri",
+        "DgnE65wNuR2",
+        "DgpKiT2NQiN"
       ]
     },
     {
       "title": "O que não funcionou",
-      "status": "bad",
+      "status": "warn",
       "status_label": "Ajustar",
-      "diagnosis": "Posts como 'Retrospectiva | 07/12' (Dgqc7_Wttpl) e 'O mercado esperava mais de 70 mil empregos em outubro.' (Dgdr3BhNhzx) tiveram menos de 1.000 views e quase nenhum engajamento.",
+      "diagnosis": "Comentários caíram 36,1% e saves 22,7%. Alguns reels como Dgqc7_Wttpl e Dgdr3BhNhzx tiveram baixo desempenho, com menos de 1.000 views e quase nenhum engajamento.",
       "actions": [
-        "Evite publicar retrospectivas à noite.",
-        "Teste novos formatos para notícias econômicas.",
-        "Reforce chamadas para ação nos vídeos.",
-        "Ajuste o horário para conteúdos com menor performance."
+        "Aumente a variedade de temas para gerar mais comentários",
+        "Incentive saves com chamadas específicas",
+        "Revise conteúdo que não performa bem",
+        "Teste novos formatos e horários"
       ],
       "posts": [
         "Dgqc7_Wttpl",
@@ -78,33 +80,31 @@
       ]
     },
     {
-      "title": "Maior queda: compartilhamentos",
+      "title": "Maior queda: Novos seguidores",
       "status": "bad",
-      "status_label": "Ajustar",
-      "diagnosis": "Os compartilhamentos caíram 59,5%, de 26.700 para 10.795 na semana, impactando o alcance e engajamento geral.",
+      "status_label": "Atenção",
+      "diagnosis": "Novos seguidores caíram 55%, com apenas 353 no período, enquanto perdas foram 296. Isso indica necessidade de ações para atrair e reter seguidores.",
       "actions": [
-        "Crie conteúdos mais virais e compartilháveis.",
-        "Use chamadas claras para compartilhar.",
-        "Explore temas que gerem polêmica e debate.",
-        "Analise posts com alta taxa de compartilhamento para replicar."
+        "Crie conteúdos exclusivos para seguidores",
+        "Promova interações que incentivem seguir",
+        "Use chamadas para seguir no final dos posts",
+        "Analise perfil dos seguidores perdidos"
       ],
-      "posts": [
-        "DgnE65wNuR2"
-      ]
+      "posts": []
     },
     {
-      "title": "Maior queda: novos seguidores",
+      "title": "Maior queda: Comentários",
       "status": "bad",
-      "status_label": "Ajustar",
-      "diagnosis": "Novos seguidores caíram 62,7%, de média anterior para 382 na semana, indicando perda de atração para novos públicos.",
+      "status_label": "Atenção",
+      "diagnosis": "Comentários caíram 36,1%, com média diária de 745 comentários, abaixo da semana anterior. O post DgtByxsNrri teve 58 comentários, mas não compensou a queda geral.",
       "actions": [
-        "Invista em conteúdos que gerem seguidores, como opiniões fortes.",
-        "Faça parcerias para ampliar alcance.",
-        "Use chamadas para seguir o perfil.",
-        "Aposte em formatos que gerem identificação e engajamento."
+        "Estimule debates e perguntas nos posts",
+        "Responda comentários para aumentar engajamento",
+        "Use enquetes e caixas de perguntas nos stories",
+        "Avalie temas que gerem mais interação"
       ],
       "posts": [
-        "DgnE65wNuR2"
+        "DgtByxsNrri"
       ]
     }
   ]
