@@ -1,0 +1,307 @@
+{
+  "date": "2026-12-10",
+  "weekday": "Qui",
+  "generated": "2026-12-09T19:40:34-03:00",
+  "summary": "Comissão da Câmara aprova redução da maioridade penal para 16 anos; governo Lula recorre a novos aliados para ajuste fiscal; Câmara aprova urgência para pacote fiscal com taxação de big techs, bancos e produtores rurais; execução de contraventor Vinícius Drumond no Rio; deputado do PL desafia Lula a fazer teste de DNA para provar que não é sósia.",
+  "agenda": [
+    {
+      "time": "8h",
+      "text": "Opinião política sobre redução da maioridade penal e pacote fiscal",
+      "source": {
+        "name": "Pleno.News",
+        "url": "https://pleno.news/brasil/politica-nacional/comissao-aprova-reducao-da-maioridade-penal-para-16-anos.html"
+      }
+    },
+    {
+      "time": "18h",
+      "text": "Reação ao avanço da redução da maioridade penal na Câmara",
+      "source": {
+        "name": "Pleno.News",
+        "url": "https://pleno.news/brasil/politica-nacional/comissao-aprova-reducao-da-maioridade-penal-para-16-anos.html"
+      }
+    },
+    {
+      "time": "20h",
+      "text": "Resumo do dia com foco no pacote fiscal e segurança pública",
+      "source": {
+        "name": "ND Mais",
+        "url": "https://ndmais.com.br/economia/camara-aprova-urgencia-para-acelerar-votacao-do-segundo-pacote-fiscal-que-taxa-big-techs-bancos-e-alta-renda-no-agro/"
+      }
+    },
+    {
+      "time": "21h",
+      "text": "Entrevista política sobre desafios do PL e oposição ao governo Lula",
+      "source": {
+        "name": "Valor Econômico",
+        "url": "https://valor.globo.com/politica/noticia/2026/12/08/valdemar-diz-que-tentara-convencer-flavio-a-voltar-ao-brasil-e-espera-retorno-dele-em-breve.ghtml"
+      }
+    }
+  ],
+  "slots": [
+    {
+      "time": "18h",
+      "type": "r",
+      "kind": "Política atual",
+      "options": [
+        {
+          "title": "Comissão da Câmara aprova redução da maioridade penal para 16 anos",
+          "tone": "contundente",
+          "fact": "Com 22 votos a 7, comissão especial da Câmara aprovou PEC que reduz maioridade penal para 16 anos em todos os crimes; proposta segue para plenário na próxima semana.",
+          "sources": [
+            {
+              "name": "Pleno.News",
+              "url": "https://pleno.news/brasil/politica-nacional/comissao-aprova-reducao-da-maioridade-penal-para-16-anos.html"
+            }
+          ],
+          "caption": "Redução da maioridade penal avança na Câmara. Você apoia essa medida?",
+          "risk": "baixo",
+          "risk_note": "Medida constitucional em tramitação, sem controvérsia jurídica grave.",
+          "timeline": {
+            "rende": true,
+            "angle": "Análise da importância da redução da maioridade penal para a segurança pública e crítica ao ativismo do STF que impede medidas eficazes."
+          },
+          "duration": "60",
+          "hooks": [
+            "Redução da maioridade penal aprovada na comissão especial",
+            "STF trava segurança e protege criminosos juvenis"
+          ],
+          "script": "A comissão especial da Câmara aprovou a redução da maioridade penal para 16 anos, um passo fundamental para combater a impunidade e a criminalidade juvenil. Essa medida, que segue para votação no plenário, representa a resposta que a sociedade espera diante da insegurança crescente. O ativismo do STF que trava essa pauta só favorece os criminosos. E você, concorda com a redução da maioridade penal? Envie sua opinião.",
+          "screen_text": [
+            "Câmara aprova redução",
+            "da maioridade penal para 16 anos",
+            "Segurança pública em primeiro lugar",
+            "Você apoia essa medida?"
+          ]
+        },
+        {
+          "title": "Governo Lula recorre a novos aliados para aprovar ajuste fiscal",
+          "tone": "contundente",
+          "fact": "O governo Lula aposta em líderes do Centrão para garantir votos no ajuste fiscal; oposição articula ruralistas e dissidentes do Centrão para barrar medidas.",
+          "sources": [
+            {
+              "name": "Pleno.News",
+              "url": "https://pleno.news/economia/camara-pode-acelerar-projeto-de-lei-do-novo-ajuste-fiscal.html"
+            }
+          ],
+          "caption": "Lula busca aliados para aprovar ajuste fiscal impopular. O que isso significa para o país?",
+          "risk": "baixo",
+          "risk_note": "Informação política confirmada, sem acusações.",
+          "timeline": {
+            "rende": false,
+            "motivo": "Análise breve para comentário ao vivo."
+          },
+          "duration": "30",
+          "hooks": [
+            "Lula recorre ao Centrão para aprovar pacote fiscal",
+            "Oposição se articula com ruralistas e dissidentes"
+          ],
+          "script": "O governo Lula está recorrendo a novos aliados no Centrão para aprovar um ajuste fiscal que vai pesar no bolso do brasileiro. A oposição, por sua vez, tenta barrar essas medidas junto a ruralistas e dissidentes. Essa disputa revela o quanto o governo está fragilizado e precisa de apoio para manter seu projeto. E você, como vê essa articulação? Envie sua opinião.",
+          "screen_text": [
+            "Governo Lula busca aliados",
+            "para aprovar ajuste fiscal",
+            "Oposição tenta barrar medidas",
+            "Qual seu posicionamento?"
+          ]
+        }
+      ]
+    },
+    {
+      "time": "21h",
+      "type": "r",
+      "kind": "Entrevista política",
+      "options": [
+        {
+          "title": "Valdemar Costa Neto diz que tentará convencer Flávio Bolsonaro a retornar ao Brasil",
+          "tone": "contundente",
+          "fact": "Presidente do PL afirmou que vai tentar convencer Flávio Bolsonaro a voltar dos EUA para liderar oposição; destacou os 60 milhões de votos do ex-candidato à Presidência.",
+          "sources": [
+            {
+              "name": "Valor Econômico",
+              "url": "https://valor.globo.com/politica/noticia/2026/12/08/valdemar-diz-que-tentara-convencer-flavio-a-voltar-ao-brasil-e-espera-retorno-dele-em-breve.ghtml"
+            }
+          ],
+          "caption": "Valdemar aposta no retorno de Flávio Bolsonaro para liderar oposição. Você concorda?",
+          "risk": "baixo",
+          "risk_note": "Declaração pública de dirigente político.",
+          "timeline": {
+            "rende": true,
+            "angle": "Entrevista sobre a importância da liderança de Flávio Bolsonaro para a direita e o PL no cenário nacional."
+          },
+          "duration": "60",
+          "hooks": [
+            "Valdemar Costa Neto fala sobre retorno de Flávio Bolsonaro",
+            "PL reforça oposição contra governo Lula"
+          ],
+          "script": "Valdemar Costa Neto, presidente do PL, afirmou que vai tentar convencer Flávio Bolsonaro a retornar ao Brasil durante sua viagem aos Estados Unidos. Segundo Valdemar, Flávio é peça fundamental para a oposição e tem o apoio de 60 milhões de eleitores. Nesta entrevista exclusiva, vamos discutir o impacto desse retorno para a política nacional e o futuro da direita. Você acredita que Flávio Bolsonaro deve voltar agora? Envie sua opinião.",
+          "screen_text": [
+            "Valdemar quer Flávio Bolsonaro de volta",
+            "Liderança da oposição em jogo",
+            "PL aposta no retorno do senador",
+            "Você concorda com essa estratégia?"
+          ]
+        },
+        {
+          "title": "Deputado do PL desafia Lula a fazer teste de DNA para provar que não é sósia",
+          "tone": "irônico",
+          "fact": "Deputado Paulo Bilynskyj propõe que Lula faça exame de DNA para provar que não é um sósia, resposta a boatos que circulam desde 2022.",
+          "sources": [
+            {
+              "name": "Jovem Pan",
+              "url": "https://jovempan.com.br/politica/deputado-do-pl-pede-a-lula-exame-de-dna-para-provar-que-nao-e-sosia-ou-clone/"
+            }
+          ],
+          "caption": "Deputado do PL desafia Lula a provar que não é sósia. Você acha que ele deve aceitar?",
+          "risk": "baixo",
+          "risk_note": "Proposta política com tom de provocação.",
+          "timeline": {
+            "rende": false,
+            "motivo": "Comentário curto e irônico para repercussão."
+          },
+          "duration": "30",
+          "hooks": [
+            "Desafio do PL para Lula provar que não é sósia",
+            "Fake news e pressão política"
+          ],
+          "script": "O deputado Paulo Bilynskyj, do PL, lançou um desafio a Lula: que o presidente faça um exame de DNA para provar que não é um sósia ou clone. A provocação ironiza boatos que circulam desde 2022. Essa é mais uma forma de pressionar o governo e expor as fake news que tentam deslegitimar a direita. E você, acha que Lula deve aceitar esse desafio? Envie sua opinião.",
+          "screen_text": [
+            "Deputado do PL desafia Lula",
+            "a fazer teste de DNA",
+            "Provocação contra boatos",
+            "Você acha que ele deve aceitar?"
+          ]
+        }
+      ]
+    },
+    {
+      "time": "8h",
+      "type": "i",
+      "kind": "Opinião política",
+      "options": [
+        {
+          "title": "Redução da maioridade penal é medida urgente para combater a criminalidade",
+          "tone": "contundente",
+          "fact": "A aprovação da PEC que reduz a maioridade penal para 16 anos é um avanço necessário para enfrentar a violência crescente e a impunidade dos jovens infratores.",
+          "sources": [
+            {
+              "name": "Pleno.News",
+              "url": "https://pleno.news/brasil/politica-nacional/comissao-aprova-reducao-da-maioridade-penal-para-16-anos.html"
+            }
+          ],
+          "caption": "Você apoia a redução da maioridade penal para 16 anos?",
+          "risk": "baixo",
+          "risk_note": "Opinião alinhada à linha editorial conservadora.",
+          "timeline": {
+            "rende": true,
+            "angle": "Artigo opinativo defendendo a redução da maioridade penal e criticando o ativismo do STF que impede medidas de segurança."
+          },
+          "style": "ilustracao",
+          "art_text": [
+            "Redução da maioridade penal para 16 anos é urgente",
+            "Criminalidade juvenil precisa de resposta firme",
+            "Ativismo do STF trava segurança pública",
+            "É hora de proteger a sociedade",
+            "Siga @rogerrio (Instagram) @rogerrioX (X)"
+          ],
+          "faces": "Nenhum rosto, texto editorial",
+          "prompt": "Crie uma imagem editorial vertical 4:5 com texto forte sobre redução da maioridade penal, fundo escuro com textura, letras brancas e amarelas, estilo charge política em HQ, sem personagens, com assinatura no rodapé."
+        },
+        {
+          "title": "Pacote fiscal com taxação de big techs e produtores rurais ameaça economia",
+          "tone": "contundente",
+          "fact": "A aprovação da urgência para o pacote fiscal que prevê taxação de big techs, bancos e produtores rurais representa mais um ataque do governo Lula à economia e ao setor produtivo.",
+          "sources": [
+            {
+              "name": "ND Mais",
+              "url": "https://ndmais.com.br/economia/camara-aprova-urgencia-para-acelerar-votacao-do-segundo-pacote-fiscal-que-taxa-big-techs-bancos-e-alta-renda-no-agro/"
+            }
+          ],
+          "caption": "Você apoia a crítica ao pacote fiscal do governo Lula?",
+          "risk": "baixo",
+          "risk_note": "Análise econômica alinhada à direita conservadora.",
+          "timeline": {
+            "rende": true,
+            "angle": "Artigo opinativo sobre os impactos negativos do pacote fiscal e a necessidade de políticas que incentivem o setor produtivo."
+          },
+          "style": "ilustracao",
+          "art_text": [
+            "Pacote fiscal com taxação de big techs e agro",
+            "Governo Lula pressiona setor produtivo",
+            "Medidas prejudicam crescimento e emprego",
+            "É hora de defender a economia real",
+            "Siga @rogerrio (Instagram) @rogerrioX (X)"
+          ],
+          "faces": "Nenhum rosto, texto editorial",
+          "prompt": "Crie uma imagem editorial vertical 4:5 com texto forte sobre pacote fiscal, fundo escuro com textura, letras brancas e vermelhas, estilo charge política em HQ, sem personagens, com assinatura no rodapé."
+        }
+      ]
+    },
+    {
+      "time": "20h",
+      "type": "r",
+      "kind": "Resumo do dia",
+      "options": [
+        {
+          "title": "Câmara aprova urgência para pacote fiscal com taxação de big techs, bancos e produtores rurais",
+          "tone": "contundente",
+          "fact": "A Câmara aprovou urgência para o segundo pacote fiscal do governo, que mantém taxação sobre big techs, bancos e produtores rurais, avançando contra o setor produtivo.",
+          "sources": [
+            {
+              "name": "ND Mais",
+              "url": "https://ndmais.com.br/economia/camara-aprova-urgencia-para-acelerar-votacao-do-segundo-pacote-fiscal-que-taxa-big-techs-bancos-e-alta-renda-no-agro/"
+            }
+          ],
+          "caption": "Pacote fiscal avança na Câmara com taxação pesada. O que isso significa para você?",
+          "risk": "baixo",
+          "risk_note": "Resumo factual com análise crítica alinhada à direita.",
+          "timeline": {
+            "rende": false,
+            "motivo": "Resumo diário para telejornal."
+          },
+          "duration": "45",
+          "hooks": [
+            "Pacote fiscal avança na Câmara",
+            "Setor produtivo sob ataque do governo Lula"
+          ],
+          "script": "Hoje, a Câmara aprovou a urgência para o pacote fiscal que prevê taxação de big techs, bancos e produtores rurais. Essa medida representa mais um ataque do governo Lula ao setor produtivo e à economia brasileira. Vamos analisar o impacto dessas medidas e o que a direita conservadora propõe para defender o crescimento e o emprego. E você, como avalia esse pacote fiscal? Envie sua opinião.",
+          "screen_text": [
+            "Câmara aprova urgência para pacote fiscal",
+            "Taxação de big techs, bancos e agro",
+            "Governo Lula pressiona setor produtivo",
+            "Você concorda com essa medida?"
+          ]
+        },
+        {
+          "title": "Execução de contraventor Vinícius Drumond em shopping da Barra da Tijuca",
+          "tone": "contundente",
+          "fact": "Vinícius Drumond, herdeiro do jogo do bicho no Rio, foi executado a tiros no estacionamento do Shopping Vogue Square, na Barra da Tijuca, em mais um episódio de violência que assola a cidade.",
+          "sources": [
+            {
+              "name": "Gazeta do Povo",
+              "url": "https://www.gazetadopovo.com.br/brasil/herdeiro-do-jogo-do-bicho-no-rio-vinicius-drumond-e-morto-a-tiros-em-shopping/"
+            }
+          ],
+          "caption": "Violência no Rio atinge até contraventores. Como combater essa insegurança?",
+          "risk": "baixo",
+          "risk_note": "Fato confirmado, sem especulações.",
+          "timeline": {
+            "rende": false,
+            "motivo": "Notícia para boletim de segurança."
+          },
+          "duration": "30",
+          "hooks": [
+            "Violência no Rio cresce sem controle",
+            "Direita propõe medidas de segurança"
+          ],
+          "script": "A execução do contraventor Vinícius Drumond no estacionamento de um shopping na Barra da Tijuca mostra o nível de violência que assola o Rio de Janeiro. Essa insegurança crescente exige respostas firmes e políticas públicas eficazes. Vamos discutir o que a direita conservadora propõe para retomar a ordem e garantir a segurança da população. E você, o que acha que deve ser feito? Envie sua opinião.",
+          "screen_text": [
+            "Execução de contraventor no Rio",
+            "Violência atinge até o jogo do bicho",
+            "Segurança pública em foco",
+            "Qual a sua opinião?"
+          ]
+        }
+      ]
+    }
+  ],
+  "excluidos": []
+}
