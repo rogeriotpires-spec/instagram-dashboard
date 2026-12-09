@@ -2,8 +2,8 @@
   "date": "2026-12-09",
   "generated": "2026-12-09T09:17:58-03:00",
   "programa": "Conversa Timeline",
-  "titulo": "Policial militar morto em ataque na Barra Olímpica; Câmara aprova redução da maioridade penal; INSS divulga calendário de pagamentos para 2027",
-  "abertura": "Começamos o programa com a notícia da morte de um cabo da Polícia Militar em ataque a tiros na Barra Olímpica, um episódio que revela a escalada da violência contra agentes de segurança no Rio de Janeiro. Na política, a Câmara avança ao aprovar a redução da maioridade penal para 16 anos, fortalecendo a resposta à criminalidade. E na economia, o INSS divulga o calendário de pagamentos para 2027, informação fundamental para milhões de beneficiários em todo o país.",
+  "titulo": "Prefeito de Rio Bonito é assassinado; Policial militar morto na Barra Olímpica; Câmara aprova redução da maioridade penal",
+  "abertura": "Começamos o programa com o assassinato do prefeito de Rio Bonito, Marcos Abrahão, figura ligada à contravenção e alvo de processo de cassação. Seguimos com a notícia da morte de um cabo da Polícia Militar na Barra Olímpica, que evidencia o aumento da violência contra agentes de segurança no Rio. Na política, a Câmara avança ao aprovar a redução da maioridade penal para 16 anos, fortalecendo a resposta à criminalidade.",
   "agenda": [],
   "itens": [
     {
@@ -40,6 +40,41 @@
       "destaque": true,
       "pedido": "https://oglobo.globo.com/google/amp/rio/noticia/2026/12/09/policial-militar-e-morto-em-ataque-a-tiros-na-barra-olimpica.ghtml",
       "issue": 233
+    },
+    {
+      "id": "11",
+      "bloco": "Rio de Janeiro",
+      "titulo": "Prefeito de Rio Bonito Marcos Abrahão é assassinado no bairro Bela Vista",
+      "subtitulo": "Ex-deputado estadual e figura ligada à contravenção no Rio foi morto em atentado",
+      "resumo": "Marcos Abrahão, prefeito de Rio Bonito, foi assassinado na manhã desta quarta-feira no bairro Bela Vista. Ele era ex-deputado estadual e tinha passado por prisão na Operação Furna da Onça em 2018. A Câmara Municipal havia aprovado processo de cassação contra ele por atrasos no pagamento de servidores. Abrahão era apontado como integrante da nova cúpula da contravenção no Rio e estava sem escolta. Sobreviveu a um atentado há cerca de um ano e meio antes de ser morto.",
+      "contexto": [
+        "Marcos Abrahão iniciou carreira política em 2000 como vereador de Rio Bonito, sendo o mais votado.",
+        "Foi deputado estadual na Alerj por vários mandatos.",
+        "Foi preso em 2018 na Operação Furna da Onça, que investigava corrupção na Alerj.",
+        "Tinha processos por suposto desvio de recursos públicos e infrações político-administrativas.",
+        "Era apontado como herdeiro de Luizinho Drumond e ligado à contravenção no Rio."
+      ],
+      "angulo": [
+        "Assassinato de político ligado à contravenção reforça ambiente de violência e impunidade no Rio.",
+        "Falta de escolta a figuras públicas vulneráveis expõe falhas na segurança estadual.",
+        "Processos administrativos e criminais não impediram que Abrahão mantivesse influência política.",
+        "A violência política no interior do Rio preocupa e exige resposta firme das autoridades."
+      ],
+      "perguntas": [
+        "Quais as consequências políticas do assassinato de Marcos Abrahão para Rio Bonito?",
+        "Como o Estado pode melhorar a proteção de autoridades ameaçadas?",
+        "De que forma a ligação de políticos com contravenção impacta a segurança pública no Rio?"
+      ],
+      "fontes": [
+        {
+          "name": "InfoMoney",
+          "url": "https://www.infomoney.com.br/brasil/marcos-abrahao-prefeito-de-rio-bonito-e-assassinado-no-bairro-bela-vista/amp/"
+        }
+      ],
+      "avulsa": true,
+      "destaque": true,
+      "pedido": "https://www.infomoney.com.br/brasil/marcos-abrahao-prefeito-de-rio-bonito-e-assassinado-no-bairro-bela-vista/amp/",
+      "issue": 234
     },
     {
       "id": "ajuste-fiscal-novos-aliados-centrao",
@@ -412,5 +447,5 @@
       "titulo": "Presidente da Argentina Javier Milei volta a criticar Lula nas redes sociais"
     }
   ],
-  "atualizado": "2026-12-09T10:48:41-03:00"
+  "atualizado": "2026-12-09T10:50:10-03:00"
 }
