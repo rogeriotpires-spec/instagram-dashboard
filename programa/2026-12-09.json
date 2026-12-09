@@ -2,10 +2,45 @@
   "date": "2026-12-09",
   "generated": "2026-12-09T09:17:58-03:00",
   "programa": "Conversa Timeline",
-  "titulo": "Aliados de Nikolas Ferreira defendem deputado; Câmara aprova redução da maioridade penal; INSS divulga calendário de pagamentos para 2027",
-  "abertura": "O dia traz movimentações políticas importantes com aliados de Nikolas Ferreira defendendo o deputado diante de críticas de filhos de Bolsonaro, mostrando as tensões internas na direita. A Câmara avança na agenda de segurança pública ao aprovar a redução da maioridade penal para 16 anos, um passo que reforça o combate à criminalidade. Na economia, o INSS divulga o calendário de pagamentos para 2027, informação essencial para milhões de brasileiros que dependem do benefício.",
+  "titulo": "Policial militar morto em ataque na Barra Olímpica; Câmara aprova redução da maioridade penal; INSS divulga calendário de pagamentos para 2027",
+  "abertura": "Começamos o programa com a notícia da morte de um cabo da Polícia Militar em ataque a tiros na Barra Olímpica, um episódio que revela a escalada da violência contra agentes de segurança no Rio de Janeiro. Na política, a Câmara avança ao aprovar a redução da maioridade penal para 16 anos, fortalecendo a resposta à criminalidade. E na economia, o INSS divulga o calendário de pagamentos para 2027, informação fundamental para milhões de beneficiários em todo o país.",
   "agenda": [],
   "itens": [
+    {
+      "id": "10",
+      "bloco": "Segurança pública",
+      "titulo": "Policial militar é morto em ataque a tiros na Barra Olímpica",
+      "subtitulo": "Cabo da PM é assassinado após perseguição na Zona Sudoeste do Rio",
+      "resumo": "Um cabo da Polícia Militar foi assassinado na madrugada desta quarta-feira na Barra Olímpica, Zona Sudoeste do Rio. A vítima, de 41 anos, era lotada no Batalhão de Policiamento em Vias Expressas. Ele foi perseguido por criminosos, que dispararam mais de 50 tiros, e morreu após tentar fugir. O veículo em que estava foi atingido por pelo menos 17 disparos. A Delegacia de Homicídios da Capital investiga o caso, que é o segundo assassinato de policial militar no Rio nesta semana.",
+      "contexto": [
+        "O policial foi morto após perseguição que começou na Estrada Coronel Pedro Corrêa e terminou na Avenida Jaime Poggi.",
+        "Moradores foram acordados por intenso tiroteio por volta das 3h30.",
+        "O 18º BPM, onde a vítima estava lotada, tem sofrido retaliações de criminosos recentemente.",
+        "Outro policial militar foi morto no domingo em confronto na Zona Sudoeste.",
+        "A Polícia Militar não informou se o cabo estava em serviço no momento do crime."
+      ],
+      "angulo": [
+        "O assassinato expõe a crescente violência contra agentes de segurança no Rio de Janeiro.",
+        "A ação criminosa demonstra o desafio das forças policiais diante da escalada da criminalidade.",
+        "A morte do policial reforça a necessidade de políticas firmes de segurança pública.",
+        "O episódio evidencia o risco constante enfrentado pelos policiais na linha de frente."
+      ],
+      "perguntas": [
+        "Quais medidas o governo estadual pode adotar para proteger melhor os policiais militares?",
+        "Como a escalada da violência impacta a segurança da população na Zona Sudoeste do Rio?",
+        "Quais são os desafios para a investigação e punição dos responsáveis por ataques a policiais?"
+      ],
+      "fontes": [
+        {
+          "name": "O Globo",
+          "url": "https://oglobo.globo.com/google/amp/rio/noticia/2026/12/09/policial-militar-e-morto-em-ataque-a-tiros-na-barra-olimpica.ghtml"
+        }
+      ],
+      "avulsa": true,
+      "destaque": true,
+      "pedido": "https://oglobo.globo.com/google/amp/rio/noticia/2026/12/09/policial-militar-e-morto-em-ataque-a-tiros-na-barra-olimpica.ghtml",
+      "issue": 233
+    },
     {
       "id": "ajuste-fiscal-novos-aliados-centrao",
       "bloco": "Economia",
@@ -376,5 +411,6 @@
     {
       "titulo": "Presidente da Argentina Javier Milei volta a criticar Lula nas redes sociais"
     }
-  ]
+  ],
+  "atualizado": "2026-12-09T10:48:41-03:00"
 }
