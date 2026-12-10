@@ -1,0 +1,181 @@
+{
+  "date": "2026-12-11",
+  "weekday": "Sex",
+  "generated": "2026-12-10T19:40:33-03:00",
+  "summary": "Câmara aprova projeto do ajuste fiscal que tributa bancos, big techs e investimentos isentos; Polícia Federal encaminha ao STF relatórios que apontam indícios de crimes de ministros do Supremo; Senado aprova alíquota de 10,5% para a CBS na reforma tributária de 2027; Copom mantém Selic em 13,75% ao ano; execução do contraventor Vinícius Drumond no Rio; PEC da Segurança Pública dá instrumentos para ação federal contra a violência no Rio.",
+  "agenda": [
+    {
+      "time": "7h30",
+      "text": "Imagem editorial sobre aprovação do pacote fiscal na Câmara",
+      "source": {
+        "name": "Pleno.News",
+        "url": "https://pleno.news/brasil/politica-nacional/ajuste-fiscal-relator-quer-liberar-venda-de-cigarro-eletronico.html"
+      }
+    },
+    {
+      "time": "18h",
+      "text": "Reel sobre aprovação da redução da maioridade penal para 16 anos",
+      "source": {
+        "name": "Jovem Pan News",
+        "url": "https://pleno.news/brasil/politica-nacional/ajuste-fiscal-relator-quer-liberar-venda-de-cigarro-eletronico.html"
+      }
+    },
+    {
+      "time": "20h",
+      "text": "Reel com retrospectiva do dia: pacote fiscal, execução no Rio e Selic mantida",
+      "source": {
+        "name": "O Globo",
+        "url": "https://oglobo.globo.com/economia/noticia/2026/12/10/pacote-fiscal-governo-tenta-superar-impasse-no-senado-com-pec-que-preve-corte-de-gastos-camara-avanca-com-projeto-que-aumenta-receitas.ghtml"
+      }
+    },
+    {
+      "time": "21h",
+      "text": "Reel com análise econômica sobre manutenção da Selic e impacto no país",
+      "source": {
+        "name": "Valor Econômico",
+        "url": "https://valor.globo.com/financas/noticia/2026/12/09/bc-mantem-a-selic-em-1375percent-ao-ano-na-ultima-reuniao-de-2026.ghtml"
+      }
+    }
+  ],
+  "slots": [
+    {
+      "time": "21h",
+      "type": "r",
+      "kind": "Política atual",
+      "options": [
+        {
+          "title": "Comissão da Câmara aprova redução da maioridade penal para 16 anos",
+          "tone": "contundente",
+          "fact": "Com 22 votos a 7, comissão especial da Câmara aprovou PEC que reduz maioridade penal para 16 anos em todos os crimes; proposta segue para plenário na próxima semana.",
+          "sources": [
+            {
+              "name": "Pleno.News",
+              "url": "https://pleno.news/brasil/politica-nacional/ajuste-fiscal-relator-quer-liberar-venda-de-cigarro-eletronico.html"
+            }
+          ],
+          "caption": "Redução da maioridade penal aprovada em comissão. É o caminho para combater a criminalidade? Envie sua opinião.",
+          "risk": "baixo",
+          "risk_note": "Fato confirmado; tema de interesse público.",
+          "timeline": {
+            "rende": false,
+            "motivo": "Reel curto com notícia e chamada para debate."
+          },
+          "duration": "30",
+          "hooks": [
+            "Você apoia a redução da maioridade penal?",
+            "Medida urgente para combater a violência"
+          ],
+          "script": "A comissão especial da Câmara aprovou a redução da maioridade penal para 16 anos, uma medida urgente para enfrentar a criminalidade crescente. A proposta agora vai para o plenário. Você concorda com essa iniciativa? Envie sua opinião.",
+          "screen_text": [
+            "Comissão aprova redução",
+            "Maioridade penal para 16 anos",
+            "Medida urgente contra a criminalidade"
+          ]
+        },
+        {
+          "title": "Governo Lula recorre a novos aliados para aprovar ajuste fiscal",
+          "tone": "contundente",
+          "fact": "O governo Lula aposta em líderes do Centrão para garantir votos no ajuste fiscal; oposição articula ruralistas e dissidentes do Centrão para barrar medidas.",
+          "sources": [
+            {
+              "name": "Pleno.News",
+              "url": "https://pleno.news/brasil/politica-nacional/ajuste-fiscal-relator-quer-liberar-venda-de-cigarro-eletronico.html"
+            }
+          ],
+          "caption": "Lula busca apoio do Centrão para aprovar ajuste fiscal. Isso é traição ao povo? Comente.",
+          "risk": "baixo",
+          "risk_note": "Fato confirmado; análise política alinhada à direita conservadora.",
+          "timeline": {
+            "rende": false,
+            "motivo": "Reel curto com análise política e chamada para engajamento."
+          },
+          "duration": "30",
+          "hooks": [
+            "Centrão trai o povo?",
+            "Apoio a Lula no ajuste fiscal"
+          ],
+          "script": "O governo Lula está recorrendo a líderes do Centrão para garantir a aprovação do ajuste fiscal que penaliza o setor produtivo. A oposição tenta barrar essas medidas. Você acha que o Centrão está traindo o povo? Envie sua opinião.",
+          "screen_text": [
+            "Lula busca apoio do Centrão",
+            "Para aprovar ajuste fiscal",
+            "Oposição tenta barrar medidas"
+          ]
+        }
+      ]
+    },
+    {
+      "time": "20h",
+      "type": "r",
+      "kind": "Análise econômica",
+      "options": [
+        {
+          "title": "Copom mantém Selic em 13,75% ao ano na última reunião de 2026",
+          "tone": "contundente",
+          "fact": "O Comitê de Política Monetária do Banco Central manteve a taxa Selic em 13,75% ao ano pela segunda reunião consecutiva, apesar de críticas do setor produtivo e centrais sindicais que alertam para o impacto negativo na economia e no emprego.",
+          "sources": [
+            {
+              "name": "Valor Econômico",
+              "url": "https://valor.globo.com/financas/noticia/2026/12/09/bc-mantem-a-selic-em-1375percent-ao-ano-na-ultima-reuniao-de-2026.ghtml"
+            }
+          ],
+          "caption": "Selic mantida em patamar alto. Isso prejudica o Brasil? Envie sua opinião.",
+          "risk": "baixo",
+          "risk_note": "Fato confirmado; análise econômica alinhada à direita.",
+          "timeline": {
+            "rende": false,
+            "motivo": "Reel curto com análise econômica."
+          },
+          "duration": "30",
+          "hooks": [
+            "Selic alta prejudica o Brasil?",
+            "Compartilhe sua opinião"
+          ],
+          "script": "O Copom manteve a Selic em 13,75% ao ano, ignorando os apelos do setor produtivo e das centrais sindicais. Essa decisão encarece o crédito e dificulta investimentos. Você acha que o Banco Central erra ao manter os juros tão altos? Comente.",
+          "screen_text": [
+            "Selic mantida em 13,75%",
+            "Setor produtivo critica decisão",
+            "Impacto negativo na economia"
+          ]
+        },
+        {
+          "title": "Pacote fiscal confuso no Brasil e alta de juros nos EUA afastam cortes da Selic",
+          "tone": "contundente",
+          "fact": "O Banco Central mantém juros altos devido a pacote fiscal confuso do governo e alta de juros nos EUA, dificultando cortes da Selic no curto prazo e prejudicando a economia brasileira.",
+          "sources": [
+            {
+              "name": "Estadão",
+              "url": "https://www.estadao.com.br/economia/alvaro-gribel/pacote-fiscal-confuso-no-brasil-e-alta-de-juros-nos-eua-afastam-cortes-da-selic-pelo-banco-central/"
+            }
+          ],
+          "caption": "Pacote fiscal confuso e juros altos nos EUA mantêm Selic elevada. Como o Brasil sofre? Comente.",
+          "risk": "baixo",
+          "risk_note": "Fato confirmado; análise econômica alinhada à direita.",
+          "timeline": {
+            "rende": false,
+            "motivo": "Reel curto com análise econômica e contexto internacional."
+          },
+          "duration": "30",
+          "hooks": [
+            "Como o Brasil sofre com juros altos?",
+            "Participe do debate"
+          ],
+          "script": "O Banco Central mantém a Selic alta por causa do pacote fiscal confuso do governo e da alta dos juros nos EUA. Isso afasta qualquer perspectiva de corte e prejudica o crescimento. Você entende o impacto dessa decisão? Envie sua opinião.",
+          "screen_text": [
+            "Pacote fiscal confuso no Brasil",
+            "Alta de juros nos EUA",
+            "Selic permanece elevada"
+          ]
+        }
+      ]
+    }
+  ],
+  "excluidos": [],
+  "avisos": [
+    "reel 'Pacote fiscal aprovado na Câmara é ataque à economia e ao setor produtivo' sem script",
+    "reel 'Redução da maioridade penal para 16 anos é medida urgente contra a criminalidade' sem script",
+    "slot 18h sem option válida",
+    "imagem 'Câmara aprova urgência para pacote fiscal com taxação de big techs, bancos e produtores rurais' sem prompt ou art_text",
+    "imagem 'Execução de contraventor Vinícius Drumond em shopping da Barra da Tijuca' sem prompt ou art_text",
+    "slot 7h30 sem option válida"
+  ]
+}
