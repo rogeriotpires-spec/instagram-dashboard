@@ -1,22 +1,22 @@
 {
-  "collected_at": "2026-12-10T02:39:22-03:00",
-  "generated": "2026-12-10T02:44:01-03:00",
+  "collected_at": "2026-12-10T05:00:49-03:00",
+  "generated": "2026-12-10T05:05:26-03:00",
   "gerador": "ia",
   "modelo": "gpt-4.1-mini",
-  "headline": "Câmara do Rio aprova em primeira votação taxa de até R$ 20 por dia para turistas; PF entrega ao STF relatórios com indícios de crimes de Moraes, Toffoli e Nunes Marques; Câmara Legislativa do DF aprova projeto que autoriza federalização ou privatização do BRB",
+  "headline": "Câmara aprova projeto do ajuste fiscal que tributa bancos, big techs e investimentos isentos; PF encaminha ao STF relatórios que apontam indícios de crimes de ministros do Supremo; Senado aprova alíquota de 10,5% para a CBS na reforma tributária de 2027",
   "top": [
-    "ate-votacao-camara-dia-aprova-primeira-turistas-taxa",
-    "relatorios-stf-moraes-marques-crimes-nunes-indicios-toffoli",
-    "techs-fiscal-produtores-rurais-taxacao-big-aprova-bancos",
-    "ultima-ano-2026-reuniao-copom-selic-mantem",
-    "policia-marcos-investiga-prefeito-bonito-assassinato-abrahao"
+    "taxacao-camara-big-produtores-fiscal-aprova-projeto-urgencia",
+    "aprova-aliquota-reforma-2027-cbs-senado-tributaria",
+    "ultima-ano-mantem-reuniao-copom-2026-selic",
+    "tijuca-mostra-drumond-shopping-execucao-bicheiro-barra-vinic",
+    "ministros-relatorios-indicios-encaminha-apontam-crimes-supre"
   ],
   "items": [
     {
-      "id": "ate-votacao-camara-dia-aprova-primeira-turistas-taxa",
+      "id": "taxacao-camara-big-produtores-fiscal-aprova-projeto-urgencia",
       "segment": "politica",
-      "title": "Câmara do Rio aprova em primeira votação taxa de até R$ 20 por dia para turistas",
-      "summary": "Projeto de lei aprovado em primeiro turno prevê cobrança de taxa diária para turistas hospedados na cidade. A Câmara Municipal do Rio de Janeiro aprovou nesta quarta-feira (9), por 32 votos a 10, em primeiro turno, um projeto de lei que prevê a cobrança de uma taxa de até R$ 20 por dia de turistas que se hospedarem na capital fluminense. A proposta ainda precisa passar por uma segunda votação antes de seguir para sanção ou veto do prefeito Eduardo Cavaliere (PSD).",
+      "title": "Câmara aprova projeto do ajuste fiscal que tributa bancos, big techs e investimentos isentos",
+      "summary": "Proposta prevê criação de contribuição de 5% sobre o faturamento das big techs e aumento da tributação sobre bancos. Texto-base foi aprovado por 361 votos a favor e 122 contra. Em sessões que se estenderam até a madrugada, o governo conseguiu avançar com parte do pacote fiscal que apresentou como forma de equilibrar as contas públicas no novo mandato de Luiz Inácio Lula da Silva.",
       "scores": {
         "cobertura": 10,
         "destaque": 8,
@@ -26,109 +26,192 @@
       "score": 8.3,
       "outlets": [
         {
+          "name": "Exame",
+          "url": "https://exame.com/brasil/camara-aprova-projeto-do-pacote-fiscal-que-taxa-big-techs-e-bancos/",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "CNN Brasil",
+          "url": "https://www.cnnbrasil.com.br/politica/ajuste-fiscal-senado-adia-votacao-de-pec-com-acoes-de-contencao-de-gastos/",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "Pleno.News",
+          "url": "https://pleno.news/brasil/politica-nacional/ajuste-fiscal-relator-quer-liberar-venda-de-cigarro-eletronico.html",
+          "camp": "direita",
+          "position": "editoria"
+        },
+        {
+          "name": "O Tempo",
+          "url": "https://www.otempo.com.br/politica/congresso/2026/12/9/camara-aprova-por-361-a-122-projeto-que-taxa-big-techs-e-bancos-e-libera-venda-de-vapes.amp",
+          "camp": "regional",
+          "position": "editoria"
+        },
+        {
+          "name": "Agência Brasil",
+          "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/camara-aprova-projeto-de-pacote-fiscal-do-governo",
+          "camp": "estatal",
+          "position": "editoria"
+        },
+        {
+          "name": "O Globo",
+          "url": "https://oglobo.globo.com/economia/noticia/2026/12/10/pacote-fiscal-governo-tenta-superar-impasse-no-senado-com-pec-que-preve-corte-de-gastos-camara-avanca-com-projeto-que-aumenta-receitas.ghtml",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "Valor Econômico",
+          "url": "https://valor.globo.com/politica/noticia/2026/12/10/alcolumbre-cancela-sessao-do-congresso-desta-quinta-para-dar-lugar-a-votacao-da-pec-do-ajuste-fiscal.ghtml",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "Folha de S.Paulo",
+          "url": "https://www1.folha.uol.com.br/mercado/2026/12/veja-como-votaram-os-deputados-no-projeto-de-ajuste-com-tributos-sobre-big-techs-lcis-e-lcas.shtml",
+          "camp": "centro-esquerda",
+          "position": "editoria"
+        },
+        {
+          "name": "Gazeta do Povo",
+          "url": "https://www.gazetadopovo.com.br/republica/como-votou-cada-deputado-no-novo-ajuste-fiscal-de-lula/",
+          "camp": "direita",
+          "position": "editoria"
+        },
+        {
+          "name": "Jovem Pan",
+          "url": "https://jovempan.com.br/politica/camara-e-senado-analisam-propostas-de-ajuste-fiscal/",
+          "camp": "direita",
+          "position": "editoria"
+        },
+        {
+          "name": "Revista Oeste",
+          "url": "https://revistaoeste.com/politica/camara-aprova-novo-pacote-fiscal-de-lula-texto-vai-ao-senado/",
+          "camp": "direita",
+          "position": "editoria"
+        },
+        {
+          "name": "Estadão",
+          "url": "https://www.estadao.com.br/economia/camara-aprova-texto-base-de-projeto-que-tributa-bancos-e-big-techs-e-cobra-ir-de-lci-e-lca/",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "Congresso em Foco",
+          "url": "https://www.congressoemfoco.com.br/noticia/132338/ajuste-fiscal-cajado-amplia-pacote-com-tributacao-de-lcis-e-lcas",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "O Povo",
+          "url": "https://www.opovo.com.br/noticias/mundo/2026/12/10/camara-aprova-imposto-sobre-big-techs.html",
+          "camp": "regional",
+          "position": "editoria"
+        },
+        {
+          "name": "Veja",
+          "url": "https://veja.abril.com.br/economia/camara-aprova-texto-base-de-projeto-do-pacote-fiscal-que-taxa-big-techs/",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
           "name": "Metrópoles",
-          "url": "https://www.metropoles.com/brasil/camara-do-rio-aprova-em-1a-discussao-taxa-de-ate-r-20-para-turistas",
+          "url": "https://www.metropoles.com/brasil/apos-impasse-congresso-tenta-concluir-votacao-do-ajuste-fiscal-nesta-5a",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "Gazeta de Alagoas",
+          "url": "https://www.gazetaweb.com/noticias/politica/camara-aprova-pl-que-taxa-big-techs-e-avanca-com-ajuste-fiscal-de-lula-954447",
+          "camp": "regional",
+          "position": "editoria"
+        },
+        {
+          "name": "ND Mais",
+          "url": "https://ndmais.com.br/politica/camara-aprova-texto-base-de-projeto-do-pacote-fiscal-que-taxa-big-techs-bancos-e-produtores-rurais/",
+          "camp": "regional",
+          "position": "editoria"
+        },
+        {
+          "name": "Brasil 247",
+          "url": "https://www.brasil247.com/brasil/senado-adia-votacao-da-pec-do-ajuste-fiscal-por-falta-de-acordo-entre-parlamentares/",
+          "camp": "esquerda",
+          "position": "editoria"
+        },
+        {
+          "name": "NSC Total",
+          "url": "https://www.nsctotal.com.br/economia/ajuste-fiscal-relator-recua-sobre-imposto-para-alta-renda-do-agronegocio-e-preve-legalizar-vapes-no-brasil-em-60-dias",
+          "camp": "regional",
+          "position": "editoria"
+        },
+        {
+          "name": "R7",
+          "url": "https://noticias.r7.com/brasilia/camara-aprova-ajuste-fiscal-que-taxa-big-techs-e-rejeita-liberacao-de-vapes-10122026/",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "Portal iG",
+          "url": "https://ultimosegundo.ig.com.br/brasil/2026-12-09/camara-aprova-ajuste-fiscal-com-taxacao-de-bancos-e-big-techs.html",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "JOTA",
+          "url": "https://www.jota.info/tributos/camara-conclui-votacao-do-pl-do-ajuste-fiscal-que-segue-ao-senado",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "CBN",
+          "url": "https://cbn.globo.com/economia/noticia/2026/12/09/relator-libera-vapes-em-proposta-de-ajuste-fiscal.ghtml",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "BandNews",
+          "url": "https://www.band.com.br/politica/camara-aprova-projeto-do-pacote-fiscal-que-taxa-big-techs-e-bancos",
           "camp": "centro",
           "position": "editoria"
         },
         {
           "name": "G1",
-          "url": "https://g1.globo.com/google/amp/rj/rio-de-janeiro/rj2/video/camara-do-rio-aprova-em-1a-discussao-projeto-que-cria-taxa-de-ate-r-20-por-dia-para-turistas-15321657.ghtml",
+          "url": "https://g1.globo.com/politica/noticia/2026/12/09/ajuste-fiscal-camara-projeto-que-taxa-big-techs-aumenta-imposto-sobre-bancos-e-legaliza-vapes-veja-pontos.ghtml",
           "camp": "centro",
           "position": "editoria"
         },
         {
-          "name": "InfoMoney",
-          "url": "https://www.infomoney.com.br/brasil/taxa-de-turismo-no-rio-camara-aprova-proposta-em-primeira-discussao/",
-          "camp": "centro",
+          "name": "Diário de Pernambuco",
+          "url": "https://www.diariodepernambuco.com.br/pernambuco/2026/12/11731123-amupe-critica-pec-do-ajuste-fiscal-e-busca-apoio-da-bancada-pernambucana.html",
+          "camp": "regional",
           "position": "editoria"
         },
         {
-          "name": "Diário do Rio",
-          "url": "https://diariodorio.com/rio-de-janeiro/2026/12/09/camara-do-rio-aprova-em-primeira-discussao-taxa-para-turistas-de-ate-rs-20-por-dia-de-hospedagem.html",
-          "camp": "rio",
-          "position": "editoria"
-        },
-        {
-          "name": "CNN Brasil",
-          "url": "https://www.cnnbrasil.com.br/politica/camara-do-rio-aprova-em-1a-discussao-taxa-de-ate-r-20-para-turistas/",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "UOL",
-          "url": "https://www.redetv.uol.com.br/camara-do-rio-aprova-em-primeira-discussao-projeto-que-cria-taxa-de-hospedagem-para-turistas/",
-          "camp": "centro-esquerda",
-          "position": "editoria"
-        },
-        {
-          "name": "Folha de S.Paulo",
-          "url": "https://www1.folha.uol.com.br/cotidiano/2026/12/camara-do-rio-aprova-em-1a-votacao-taxa-de-ate-r-20-por-dia-para-turistas.shtml",
-          "camp": "centro-esquerda",
-          "position": "editoria"
-        },
-        {
-          "name": "CBN",
-          "url": "https://cbn.globo.com/rio-de-janeiro/noticia/2026/12/09/camara-do-rio-aprova-em-primeira-votacao-taxa-diaria-para-turistas-na-cidade.ghtml",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "R7",
-          "url": "https://noticias.r7.com/rio-de-janeiro/proposta-de-taxa-para-turistas-e-aprovada-em-1-discussao-na-camara-do-rio-09122026/",
+          "name": "Terra",
+          "url": "https://www.terra.com.br/economia/relator-tira-uso-de-fundeb-para-transporte-e-merenda-e-votacao-da-pec-do-ajuste-fiscal-e-adiada,823a1b7076ff66ead72cc6f8e68113920uv60eok.html",
           "camp": "centro",
           "position": "editoria"
         },
         {
           "name": "Meia Hora",
-          "url": "https://www.meiahora.com.br/geral/2026/12/7330209-camara-aprova-taxa-de-ate-rs-20-por-dia-para-turistas-no-rio.html",
+          "url": "https://www.meiahora.com.br/geral/2026/12/7330198-taxa-de-turismo-no-rio-camara-aprova-proposta-em-primeira-discussao.html",
           "camp": "rio",
           "position": "editoria"
-        },
-        {
-          "name": "Veja",
-          "url": "https://veja.abril.com.br/brasil/camara-do-rio-aprova-taxa-diaria-para-turistas-em-primeira-votacao/",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "A Tarde",
-          "url": "https://atarde.com.br/politica/rio-de-janeiro-aprova-taxa-diaria-de-ate-r-20-para-turistas-hospedados-na-cidade-1412214",
-          "camp": "regional",
-          "position": "editoria"
-        },
-        {
-          "name": "Jovem Pan",
-          "url": "https://jovempan.com.br/brasil/camara-do-rio-aprova-em-1a-discussao-taxa-diaria-para-turistas/",
-          "camp": "direita",
-          "position": "editoria"
-        },
-        {
-          "name": "CartaCapital",
-          "url": "https://www.cartacapital.com.br/politica/camara-do-rio-aprova-em-1o-turno-projeto-que-preve-cobranca-de-taxa-a-turistas/",
-          "camp": "esquerda",
-          "position": "editoria",
-          "via": "coleta"
-        },
-        {
-          "name": "Exame",
-          "url": "https://exame.com/brasil/camara-aprova-projeto-do-pacote-fiscal-que-taxa-big-techs-e-bancos/",
-          "camp": "centro",
-          "position": "editoria",
-          "via": "coleta"
         }
       ],
       "asymmetry": {
         "flag": false,
         "note": ""
       },
-      "latest_source_at": "2026-12-09T22:38:00-03:00"
+      "latest_source_at": "2026-12-10T05:00:00-03:00",
+      "desdobramento": "Atualização com manchete nova nas últimas 12 horas. Já tinha saído em 2026-12-09-06h."
     },
     {
-      "id": "relatorios-stf-moraes-marques-crimes-nunes-indicios-toffoli",
+      "id": "ministros-relatorios-indicios-encaminha-apontam-crimes-supre",
       "segment": "politica",
-      "title": "PF entrega ao STF relatórios com indícios de crimes de Moraes, Toffoli e Nunes Marques",
-      "summary": "A Polícia Federal enviou ao presidente do STF, Edson Fachin, relatórios que apontam indícios de crimes dos ministros Alexandre de Moraes, Dias Toffoli e Kassio Nunes Marques. Os documentos se baseiam no conteúdo extraído do celular do dono do Banco Master, Daniel Vorcaro, e foram entregues nesta quarta-feira, 9. Os ministros não se manifestaram.",
+      "title": "PF encaminha ao STF relatórios que apontam indícios de crimes de ministros do Supremo",
+      "summary": "Delegados da Polícia Federal enviaram ao Supremo Tribunal Federal relatórios com indícios de crimes atribuídos aos ministros Alexandre de Moraes, Dias Toffoli e Kassio Nunes Marques. Os documentos se baseiam no conteúdo extraído do celular do dono do Banco Master, Daniel Vorcaro, e foram entregues nesta quarta-feira, 9. Os ministros não se manifestaram.",
       "scores": {
         "cobertura": 10,
         "destaque": 8,
@@ -144,38 +227,14 @@
           "position": "editoria"
         },
         {
-          "name": "UOL",
-          "url": "https://noticias.uol.com.br/colunas/cezar-feitoza/2026/12/09/pf-envia-relatorios-a-stf-e-ve-indicio-de-crime-de-moraes-toffoli-e-kassio.htm",
-          "camp": "centro-esquerda",
-          "position": "editoria"
-        },
-        {
-          "name": "Correio do Povo",
-          "url": "https://www.correiodopovo.com.br/not%C3%ADcias/pol%C3%ADtica/pf-ve-indicios-de-crimes-de-moraes-toffoli-e-marques-1.1771820",
-          "camp": "regional",
-          "position": "editoria"
-        },
-        {
-          "name": "ICL Notícias",
-          "url": "https://iclnoticias.com.br/pf-envia-ao-stf-relatorios-master/",
-          "camp": "esquerda",
-          "position": "editoria"
-        },
-        {
-          "name": "Diário do Poder",
-          "url": "https://diariodopoder.com.br/brasil-e-regioes/ttc-brasil/delegados-da-pf-que-investigaram-vorcaro-apontam-indicios-de-crime-de-moraes-toffoli-e-nunes-marques",
-          "camp": "direita",
+          "name": "SBT News",
+          "url": "https://sbtnews.sbt.com.br/noticia/politica/pf-ve-indicios-de-crimes-de-moraes-toffoli-e-nunes-marques",
+          "camp": "centro",
           "position": "editoria"
         },
         {
           "name": "NSC Total",
           "url": "https://www.nsctotal.com.br/justica/alexandre-de-moraes-dias-toffoli-e-kassio-nunes-marques-pf-aponta-indicios-de-crimes-no-caso-master",
-          "camp": "regional",
-          "position": "editoria"
-        },
-        {
-          "name": "O Tempo",
-          "url": "https://www.otempo.com.br/politica/judiciario/2026/12/9/pf-reafirma-indicios-de-crimes-de-moraes-toffoli-e-kassio-em-mencoes-de-vorcaro",
           "camp": "regional",
           "position": "editoria"
         },
@@ -186,15 +245,9 @@
           "position": "editoria"
         },
         {
-          "name": "Estadão",
-          "url": "https://www.estadao.com.br/politica/blog-do-fausto-macedo/pf-entrega-a-fachin-relatorios-com-indicios-de-crimes-de-moraes-dias-toffoli-e-nunes-marques/",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "Gazeta do Povo",
-          "url": "https://www.gazetadopovo.com.br/republica/delegados-encaminham-ao-stf-relatorios-com-indicios-de-crimes-de-moraes-toffoli-e-nunes-marques/",
-          "camp": "direita",
+          "name": "ICL Notícias",
+          "url": "https://iclnoticias.com.br/pf-envia-ao-stf-relatorios-master/",
+          "camp": "esquerda",
           "position": "editoria"
         },
         {
@@ -204,10 +257,36 @@
           "position": "editoria"
         },
         {
-          "name": "Portal iG",
-          "url": "https://ultimosegundo.ig.com.br/brasil/2026-12-09/pf-ve-indicios-de-crime-de-moraes--toffoli-e-kassio-no-master.html",
-          "camp": "centro",
+          "name": "Gazeta do Povo",
+          "url": "https://www.gazetadopovo.com.br/republica/delegados-da-pf-entregam-relatorios-com-indicios-de-crimes-de-ministros-ao-stf/",
+          "camp": "direita",
           "position": "editoria"
+        },
+        {
+          "name": "Correio do Povo",
+          "url": "https://www.correiodopovo.com.br/not%C3%ADcias/pol%C3%ADtica/pf-ve-indicios-de-crimes-de-moraes-toffoli-e-marques-1.1771820",
+          "camp": "regional",
+          "position": "editoria"
+        },
+        {
+          "name": "O Tempo",
+          "url": "https://www.otempo.com.br/politica/judiciario/2026/12/9/pf-reafirma-indicios-de-crimes-de-moraes-toffoli-e-kassio-em-mencoes-de-vorcaro",
+          "camp": "regional",
+          "position": "editoria"
+        },
+        {
+          "name": "Estadão",
+          "url": "https://www.estadao.com.br/politica/blog-do-fausto-macedo/pf-entrega-a-fachin-relatorios-com-indicios-de-crimes-de-moraes-dias-toffoli-e-nunes-marques/",
+          "camp": "centro",
+          "position": "editoria",
+          "via": "coleta"
+        },
+        {
+          "name": "Diário do Poder",
+          "url": "https://diariodopoder.com.br/brasil-e-regioes/ttc-brasil/delegados-da-pf-que-investigaram-vorcaro-apontam-indicios-de-crime-de-moraes-toffoli-e-nunes-marques",
+          "camp": "direita",
+          "position": "editoria",
+          "via": "coleta"
         }
       ],
       "asymmetry": {
@@ -217,10 +296,10 @@
       "latest_source_at": "2026-12-09T23:49:45-03:00"
     },
     {
-      "id": "autoriza-camara-projeto-federalizacao-aprova-privatizacao-le",
+      "id": "aprova-aliquota-reforma-2027-cbs-senado-tributaria",
       "segment": "politica",
-      "title": "Câmara Legislativa do DF aprova projeto que autoriza federalização ou privatização do BRB",
-      "summary": "A Câmara Legislativa do Distrito Federal aprovou, em primeiro turno, projeto que prepara o caixa do DF para federalização, privatização ou extinção do Banco de Brasília. A Câmara Legislativa do Distrito Federal aprovou nesta quarta-feira (9), em dois turnos, o projeto de lei que autoriza o governo local a transferir o controle acionário do BRB (Banco de Brasília) para outra instituição pública ou para a iniciativa privada. O projeto do governo do Distrito Federal foi antecipado pelo Estadão.",
+      "title": "Senado aprova alíquota de 10,5% para a CBS na reforma tributária de 2027",
+      "summary": "Alíquota de 10,5% para a Contribuição sobre Bens e Serviços foi aprovada em votação simbólica no Senado. Percentual é inferior ao recomendado pelo Tribunal de Contas da União. Míriam Leitão: Alíquota da CBS é razoável diante das incertezas, diz ex-diretor da Secretaria da Reforma Tributária Perdas: Adiar Reforma Tributária por um ano custaria R$ 65,5 bi à União, diz Receita A definição foi resultado.",
       "scores": {
         "cobertura": 10,
         "destaque": 8,
@@ -230,80 +309,77 @@
       "score": 8.3,
       "outlets": [
         {
-          "name": "Estadão",
-          "url": "https://www.estadao.com.br/economia/camara-legislativa-aprova-1-turno-de-projeto-que-autoriza-federalizacao-ou-privatizacao-do-brb/",
+          "name": "Folha de S.Paulo",
+          "url": "https://www1.folha.uol.com.br/mercado/2026/12/barreirinhas-deve-permanecer-na-receita-para-virada-de-chave-da-reforma-tributaria-em-2027.shtml",
+          "camp": "centro-esquerda",
+          "position": "editoria"
+        },
+        {
+          "name": "Exame",
+          "url": "https://exame.com/economia/reforma-tributaria-senado-aprova-aliquota-de-105-da-cbs/",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "SBT News",
+          "url": "https://sbtnews.sbt.com.br/noticia/economia/reforma-tributaria-senado-aprova-aliquota-de-10-5-para-o-cbs",
           "camp": "centro",
           "position": "editoria"
         },
         {
           "name": "CBN",
-          "url": "https://cbn.globo.com/rio-de-janeiro/noticia/2026/12/09/camara-do-rio-aprova-em-1a-discussao-projeto-que-cria-taxa-para-turistas.ghtml",
+          "url": "https://cbn.globo.com/economia/noticia/2026/12/09/comissao-do-senado-aprova-reduzir-aliquota-da-cbs-para-105percent-texto-vai-ao-plenario.ghtml",
           "camp": "centro",
           "position": "editoria"
         },
         {
-          "name": "NSC Total",
-          "url": "https://www.nsctotal.com.br/justica/camara-do-df-aprova-em-1-turno-texto-que-garante-brb-na-arrecadacao-e-deixa-regra-de-privatizacao-para-depois",
+          "name": "O Globo",
+          "url": "https://oglobo.globo.com/economia/noticia/2026/12/10/reforma-tributaria-senado-define-a-aliquota-da-cbs-a-menos-de-um-mes-da-cobranca-veja-o-impacto-nas-empresas.ghtml",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "O Tempo",
+          "url": "https://webstories.otempo.com.br/web-story/reforma-tributaria-o-que-muda-no-seu-bolso-a-partir-de-2027/",
           "camp": "regional",
           "position": "editoria"
         },
         {
-          "name": "Folha de S.Paulo",
-          "url": "https://c-level.folha.uol.com.br/negocios/2026/12/camara-legislativa-do-df-aprova-projeto-que-autoriza-federalizacao-ou-privatizacao-do-brb.shtml",
-          "camp": "centro-esquerda",
-          "position": "editoria"
-        },
-        {
-          "name": "CNN Brasil",
-          "url": "https://www.cnnbrasil.com.br/politica/camara-do-distrito-federal-aprova-federalizacao-do-brb/",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "CartaCapital",
-          "url": "https://www.cartacapital.com.br/politica/camara-do-rio-aprova-em-1o-turno-projeto-que-preve-cobranca-de-taxa-a-turistas/",
-          "camp": "esquerda",
-          "position": "editoria"
-        },
-        {
-          "name": "Diário do Rio",
-          "url": "https://diariodorio.com/politica/2026/12/09/camara-do-rio-aprova-projeto-para-combater-pontos-cegos-ma-iluminacao-e-vandalismo-em-espacos-publicos.html",
+          "name": "Meia Hora",
+          "url": "https://www.meiahora.com.br/geral/2026/12/7330238-reforma-tributaria-senado-aprova-cbs-de-105-para-2027.html",
           "camp": "rio",
           "position": "editoria"
         },
         {
-          "name": "Valor Econômico",
-          "url": "https://valor.globo.com/financas/noticia/2026/12/09/cmara-legislativa-do-df-aprova-em-1-turno-proposta-que-autoriza-a-transferncia-do-controle-acionrio-do-brb.ghtml",
+          "name": "JOTA",
+          "url": "https://www.jota.info/coberturas-especiais/pulso-da-reforma/senado-aprova-aliquota-de-105-para-a-cbs-em-2027",
           "camp": "centro",
-          "position": "editoria",
-          "via": "coleta"
+          "position": "editoria"
         },
         {
           "name": "Agência Brasil",
-          "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/camara-aprova-projeto-de-pacote-fiscal-do-governo",
+          "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/reforma-tributaria-senado-aprova-cbs-de-105-para-2027",
           "camp": "estatal",
-          "position": "editoria",
-          "via": "coleta"
+          "position": "editoria"
         },
         {
-          "name": "R7",
-          "url": "https://noticias.r7.com/brasilia/camara-do-df-aprova-projeto-que-permite-federalizacao-ou-privatizacao-do-brb-10122026/",
-          "camp": "centro",
-          "position": "editoria",
-          "via": "coleta"
+          "name": "CartaCapital",
+          "url": "https://www.cartacapital.com.br/politica/reforma-tributaria-senado-aprova-cbs-de-105-para-2027/",
+          "camp": "esquerda",
+          "position": "editoria"
         }
       ],
       "asymmetry": {
         "flag": true,
         "note": "Teve destaque na esquerda e no centro-esquerda (Folha de S.Paulo, CartaCapital) e não apareceu nos portais de direita da coleta."
       },
-      "latest_source_at": "2026-12-09T22:57:16-03:00"
+      "latest_source_at": "2026-12-10T04:00:01-03:00"
     },
     {
-      "id": "ultima-ano-2026-reuniao-copom-selic-mantem",
+      "id": "ultima-ano-mantem-reuniao-copom-2026-selic",
       "segment": "economia",
       "title": "Copom mantém Selic em 13,75% ao ano na última reunião de 2026",
-      "summary": "O Comitê de Política Monetária do Banco Central decidiu manter a taxa básica de juros em 13,75% ao ano pela segunda reunião consecutiva. A Selic termina o terceiro mandato do presidente Lula no mesmo patamar em que estava no início do governo, em janeiro de 2023. Copom mantém a Selic em 13,75% ao ano Foi a segunda reunião seguida em que o colegiado do BC deixa a taxa básica de juros; antes da decisão, Ibovespa encerrou em alta e dólar recuou Juros futuros recuam, mas Fed conservador limita o movimento.",
+      "summary": "O Comitê de Política Monetária do Banco Central manteve a taxa Selic em 13,75% ao ano pela segunda reunião consecutiva. Copom mantém a Selic em 13,75% ao ano Foi a segunda reunião seguida em que o colegiado do BC deixa a taxa básica de juros; antes da decisão, Ibovespa encerrou em alta e dólar recuou Juros futuros recuam, mas Fed conservador limita o movimento. Dólar à vista cede em dia de Fed e diante de ajuste no risco local.",
       "scores": {
         "cobertura": 10,
         "destaque": 8,
@@ -313,32 +389,20 @@
       "score": 8.3,
       "outlets": [
         {
-          "name": "UOL",
-          "url": "https://noticias.uol.com.br/ultimas-noticias/afp/2026/12/09/copom-mantem-selic-em-1375.amp.htm",
-          "camp": "centro-esquerda",
+          "name": "Gazeta de Alagoas",
+          "url": "https://www.gazetaweb.com/noticias/brasil/juros-banco-central-mantem-taxa-selic-em-1375-ao-ano-954420",
+          "camp": "regional",
           "position": "editoria"
         },
         {
-          "name": "Pleno.News",
-          "url": "https://pleno.news/economia/em-ultima-reuniao-do-ano-copom-mantem-selic-em-1375-ao-ano.html",
+          "name": "Diário do Poder",
+          "url": "https://diariodopoder.com.br/brasil-e-regioes/ttc-brasil/copom-ignora-queda-do-pib-e-erra-com-selic-em-1375-enquanto-deteriora-atividade-industrial-adverte-cni",
           "camp": "direita",
           "position": "editoria"
         },
         {
-          "name": "SBT News",
-          "url": "https://sbtnews.sbt.com.br/noticia/economia/banco-central-mantem-selic-em-13-75-ao-ano-1",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "Meia Hora",
-          "url": "https://www.meiahora.com.br/geral/2026/12/7330210-copom-mantem-selic-em-1375-ao-ano-pela-segunda-vez-seguida.html",
-          "camp": "rio",
-          "position": "editoria"
-        },
-        {
-          "name": "Exame",
-          "url": "https://exame.com/economia/banco-central-mantem-selic-em-1375-pela-segunda-reuniao-consecutiva/",
+          "name": "Valor Econômico",
+          "url": "https://valor.globo.com/financas/noticia/2026/12/09/bc-mantem-a-selic-em-1375percent-ao-ano-na-ultima-reuniao-de-2026.ghtml",
           "camp": "centro",
           "position": "editoria"
         },
@@ -349,15 +413,21 @@
           "position": "editoria"
         },
         {
-          "name": "R7",
-          "url": "https://noticias.r7.com/jr-na-tv/selic-banco-central-mantem-taxa-em-1375-ao-ano-e-economistas-descartam-queda-jr24h-shorts-10122026/",
+          "name": "Exame",
+          "url": "https://exame.com/economia/banco-central-mantem-selic-em-1375-pela-segunda-reuniao-consecutiva/",
           "camp": "centro",
           "position": "editoria"
         },
         {
-          "name": "Gazeta de Alagoas",
-          "url": "https://www.gazetaweb.com/noticias/brasil/juros-banco-central-mantem-taxa-selic-em-1375-ao-ano-954420",
+          "name": "NSC Total",
+          "url": "https://www.nsctotal.com.br/economia/em-decisao-unanime-copom-segura-selic-em-1375-e-acende-alerta-sobre-inflacao-no-brasil",
           "camp": "regional",
+          "position": "editoria"
+        },
+        {
+          "name": "Pleno.News",
+          "url": "https://pleno.news/economia/em-ultima-reuniao-do-ano-copom-mantem-selic-em-1375-ao-ano.html",
+          "camp": "direita",
           "position": "editoria"
         },
         {
@@ -367,26 +437,42 @@
           "position": "editoria"
         },
         {
-          "name": "Valor Econômico",
-          "url": "https://valor.globo.com/financas/noticia/2026/12/09/bc-mantem-a-selic-em-1375percent-ao-ano-na-ultima-reuniao-de-2026.ghtml",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "BandNews",
-          "url": "https://www.band.com.br/economia/bc-mantem-taxa-selic-em-1375-em-ultima-reuniao-do-ano",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "Diário do Poder",
-          "url": "https://diariodopoder.com.br/brasil-e-regioes/ttc-brasil/copom-ignora-queda-do-pib-e-erra-com-selic-em-1375-enquanto-deteriora-atividade-industrial-adverte-cni",
-          "camp": "direita",
+          "name": "UOL",
+          "url": "https://noticias.uol.com.br/ultimas-noticias/afp/2026/12/09/copom-mantem-selic-em-1375.htm",
+          "camp": "centro-esquerda",
           "position": "editoria"
         },
         {
           "name": "Extra",
           "url": "https://extra.globo.com/economia/noticia/2026/12/mesmo-com-pacote-fiscal-do-governo-banco-central-mantem-selic-em-1375percent.ghtml",
+          "camp": "rio",
+          "position": "editoria",
+          "via": "coleta"
+        },
+        {
+          "name": "R7",
+          "url": "https://noticias.r7.com/jr-na-tv/selic-banco-central-mantem-taxa-em-1375-ao-ano-e-economistas-descartam-queda-jr24h-shorts-10122026/",
+          "camp": "centro",
+          "position": "editoria",
+          "via": "coleta"
+        },
+        {
+          "name": "SBT News",
+          "url": "https://sbtnews.sbt.com.br/noticia/economia/banco-central-mantem-selic-em-13-75-ao-ano-1",
+          "camp": "centro",
+          "position": "editoria",
+          "via": "coleta"
+        },
+        {
+          "name": "BandNews",
+          "url": "https://www.band.com.br/economia/bc-mantem-taxa-selic-em-1375-em-ultima-reuniao-do-ano",
+          "camp": "centro",
+          "position": "editoria",
+          "via": "coleta"
+        },
+        {
+          "name": "Meia Hora",
+          "url": "https://www.meiahora.com.br/geral/2026/12/7330210-copom-mantem-selic-em-1375-ao-ano-pela-segunda-vez-seguida.html",
           "camp": "rio",
           "position": "editoria",
           "via": "coleta"
@@ -396,13 +482,13 @@
         "flag": false,
         "note": ""
       },
-      "latest_source_at": "2026-12-09T23:19:30-03:00"
+      "latest_source_at": "2026-12-09T22:01:13-03:00"
     },
     {
-      "id": "techs-fiscal-produtores-rurais-taxacao-big-aprova-bancos",
+      "id": "sindicais-taxa-manutencao-criticam-produtivo-setor-centrais-",
       "segment": "economia",
-      "title": "Congresso aprova pacote fiscal com taxação de big techs, bancos e produtores rurais",
-      "summary": "Relatório de Cláudio Cajado tributa títulos hoje isentos e cria regras sanitárias para vapes; segue para o Senado. O plenário da Câmara dos Deputados aprovou na noite desta quarta-feira (9) o projeto de lei que institui parte do novo pacote fiscal apresentado pelo governo federal. A proposta prevê medidas de arrecadação que incluem a tributação das grandes plataformas digitais, as chamadas big techs , e o aumento na contribuição sobre o lucro dos bancos.",
+      "title": "Setor produtivo e centrais sindicais criticam manutenção da Taxa Selic",
+      "summary": "Entidades do setor produtivo e centrais sindicais criticaram a decisão do Comitê de Política Monetária (Copom) do Banco Central de manter a taxa básica de juros (Selic) em 13,75% ao ano. Para representantes da indústria, da construção civil e do mercado imobiliário, a medida prolonga um cenário restritivo, encarece o crédito e compromete investimentos e geração de empregos. O País fica atrás apenas da Turquia e da Rússia, segundo monitoramento das consultorias MoneYou e Lev Intelligence.",
       "scores": {
         "cobertura": 10,
         "destaque": 8,
@@ -412,62 +498,166 @@
       "score": 8.3,
       "outlets": [
         {
-          "name": "Congresso em Foco",
-          "url": "https://www.congressoemfoco.com.br/noticia/132340/camara-aprova-projeto-de-lei-do-ajuste-fiscal-por-361-votos-a-122",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "Brasil 247",
-          "url": "https://www.brasil247.com/brasilia/camara-aprova-texto-base-do-ajuste-fiscal-com-taxacao-de-big-techs/",
-          "camp": "esquerda",
-          "position": "editoria"
-        },
-        {
-          "name": "G1",
-          "url": "https://g1.globo.com/politica/noticia/2026/12/09/ajuste-fiscal-camara-projeto-que-taxa-big-techs-aumenta-imposto-sobre-bancos-e-legaliza-vapes-veja-pontos.ghtml",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "CartaCapital",
-          "url": "https://www.cartacapital.com.br/politica/camara-aprova-pacote-fiscal-tributacao-de-big-techs-e-legaliza-vapes/",
-          "camp": "esquerda",
-          "position": "editoria"
-        },
-        {
-          "name": "BandNews",
-          "url": "https://www.band.com.br/politica/camara-aprova-projeto-do-pacote-fiscal-que-taxa-big-techs-e-bancos",
-          "camp": "centro",
+          "name": "Meia Hora",
+          "url": "https://www.meiahora.com.br/geral/2026/12/7330250-setor-produtivo-e-centrais-sindicais-criticam-manutencao-da-taxa-selic.html",
+          "camp": "rio",
           "position": "editoria"
         },
         {
           "name": "Agência Brasil",
-          "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/camara-aprova-projeto-de-pacote-fiscal-do-governo",
+          "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/setor-produtivo-e-centrais-sindicais-criticam-manutencao-da-taxa-selic",
           "camp": "estatal",
           "position": "editoria"
         },
         {
+          "name": "Pleno.News",
+          "url": "https://pleno.news/economia/selic-setor-produtivo-e-centrais-sindicais-criticam-manutencao.html",
+          "camp": "direita",
+          "position": "editoria"
+        },
+        {
           "name": "UOL",
-          "url": "https://noticias.uol.com.br/ao-vivo/2026/12/09/camara-discute-e-vota-pacote-de-ajuste-fiscal-do-governo-lula.htm",
+          "url": "https://noticias.uol.com.br/ultimas-noticias/afp/2026/12/09/copom-mantem-selic-em-1375.htm",
           "camp": "centro-esquerda",
-          "position": "editoria"
+          "position": "editoria",
+          "via": "coleta"
         },
         {
-          "name": "O Antagonista",
-          "url": "https://oantagonista.com.br/economia/camara-aprova-texto-que-taxa-big-techs-titulos-agricolas-e-libera-vapes/",
-          "camp": "centro-direita",
-          "position": "editoria"
+          "name": "CartaCapital",
+          "url": "https://www.cartacapital.com.br/economia/banco-central-mantem-selic-em-1375-deixando-o-brasil-com-a-3a-maior-taxa-real-de-juros-no-mundo/",
+          "camp": "esquerda",
+          "position": "editoria",
+          "via": "coleta"
         },
         {
-          "name": "Poder360",
-          "url": "https://www.poder360.com.br/poder-congresso/saiba-como-cada-deputado-votou-no-pl-do-pacote-fiscal/",
+          "name": "R7",
+          "url": "https://noticias.r7.com/jr-na-tv/selic-banco-central-mantem-taxa-em-1375-ao-ano-e-economistas-descartam-queda-jr24h-shorts-10122026/",
+          "camp": "centro",
+          "position": "editoria",
+          "via": "coleta"
+        },
+        {
+          "name": "BandNews",
+          "url": "https://www.band.com.br/economia/bc-mantem-taxa-selic-em-1375-em-ultima-reuniao-do-ano",
+          "camp": "centro",
+          "position": "editoria",
+          "via": "coleta"
+        },
+        {
+          "name": "O Tempo",
+          "url": "https://www.otempo.com.br/economia/2026/12/9/em-ultima-reuniao-do-ano-copom-mantem-taxa-selic-em-13-75.amp",
+          "camp": "regional",
+          "position": "editoria",
+          "via": "coleta"
+        },
+        {
+          "name": "Gazeta de Alagoas",
+          "url": "https://www.gazetaweb.com/noticias/brasil/juros-banco-central-mantem-taxa-selic-em-1375-ao-ano-954420",
+          "camp": "regional",
+          "position": "editoria",
+          "via": "coleta"
+        },
+        {
+          "name": "NSC Total",
+          "url": "https://www.nsctotal.com.br/economia/em-decisao-unanime-copom-segura-selic-em-1375-e-acende-alerta-sobre-inflacao-no-brasil",
+          "camp": "regional",
+          "position": "editoria",
+          "via": "coleta"
+        },
+        {
+          "name": "CBN",
+          "url": "https://cbn.globo.com/economia/noticia/2026/12/09/copom-mantem-selic-em-1375percent-ao-ano.ghtml",
+          "camp": "centro",
+          "position": "editoria",
+          "via": "coleta"
+        }
+      ],
+      "asymmetry": {
+        "flag": false,
+        "note": ""
+      },
+      "latest_source_at": "2026-12-09T22:47:00-03:00"
+    },
+    {
+      "id": "banco-central-fiscal-afastam-alta-pacote-cortes-confuso",
+      "segment": "internacional",
+      "title": "Pacote fiscal confuso no Brasil e alta de juros nos EUA afastam cortes da Selic pelo Banco Central",
+      "summary": "O Banco Central manteve os juros em 13,75 % pela segunda reunião seguida e não deu sinais de queda no horizonte próximo. Esta semana, o órgão recebeu duas más notícias que vão dificultar os cortes nas próximas reuniões. Primeiro, o governo apresentou um pacote fiscal que não trouxe confiança , com medidas confusas que podem até ter impacto sobre os preços.",
+      "scores": {
+        "cobertura": 10,
+        "destaque": 8,
+        "persistencia": 4,
+        "peso_voce": 10
+      },
+      "score": 8.3,
+      "outlets": [
+        {
+          "name": "Estadão",
+          "url": "https://www.estadao.com.br/economia/alvaro-gribel/pacote-fiscal-confuso-no-brasil-e-alta-de-juros-nos-eua-afastam-cortes-da-selic-pelo-banco-central/",
           "camp": "centro",
           "position": "editoria"
         },
         {
-          "name": "ND Mais",
-          "url": "https://ndmais.com.br/politica/camara-aprova-texto-base-de-projeto-do-pacote-fiscal-que-taxa-big-techs-bancos-e-produtores-rurais/",
+          "name": "Meia Hora",
+          "url": "https://www.meiahora.com.br/geral/2026/12/7330210-copom-mantem-selic-em-1375-ao-ano-pela-segunda-vez-seguida.html",
+          "camp": "rio",
+          "position": "editoria"
+        },
+        {
+          "name": "BandNews",
+          "url": "https://www.band.com.br/economia/bc-mantem-taxa-selic-em-1375-em-ultima-reuniao-do-ano",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "Extra",
+          "url": "https://extra.globo.com/economia/noticia/2026/12/mesmo-com-pacote-fiscal-do-governo-banco-central-mantem-selic-em-1375percent.ghtml",
+          "camp": "rio",
+          "position": "editoria"
+        },
+        {
+          "name": "Agência Brasil",
+          "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/relator-exclui-taxacao-de-alta-renda-do-agro-de-pacote-fiscal",
+          "camp": "estatal",
+          "position": "editoria"
+        },
+        {
+          "name": "Correio do Povo",
+          "url": "https://www.correiodopovo.com.br/not%C3%ADcias/pol%C3%ADtica/relator-exclui-taxacao-de-alta-renda-do-agro-de-pacote-fiscal-1.1771839",
+          "camp": "regional",
+          "position": "editoria"
+        },
+        {
+          "name": "UOL",
+          "url": "https://noticias.uol.com.br/ultimas-noticias/afp/2026/12/09/copom-mantem-selic-em-1375.htm",
+          "camp": "centro-esquerda",
+          "position": "editoria",
+          "via": "coleta"
+        },
+        {
+          "name": "Pleno.News",
+          "url": "https://pleno.news/economia/em-ultima-reuniao-do-ano-copom-mantem-selic-em-1375-ao-ano.html",
+          "camp": "direita",
+          "position": "editoria",
+          "via": "coleta"
+        },
+        {
+          "name": "Exame",
+          "url": "https://exame.com/economia/banco-central-mantem-selic-em-1375-pela-segunda-reuniao-consecutiva/",
+          "camp": "centro",
+          "position": "editoria",
+          "via": "coleta"
+        },
+        {
+          "name": "O Tempo",
+          "url": "https://www.otempo.com.br/economia/2026/12/9/em-ultima-reuniao-do-ano-copom-mantem-taxa-selic-em-13-75.amp",
+          "camp": "regional",
+          "position": "editoria",
+          "via": "coleta"
+        },
+        {
+          "name": "Gazeta de Alagoas",
+          "url": "https://www.gazetaweb.com/noticias/brasil/juros-banco-central-mantem-taxa-selic-em-1375-ao-ano-954420",
           "camp": "regional",
           "position": "editoria",
           "via": "coleta"
@@ -477,14 +667,14 @@
         "flag": false,
         "note": ""
       },
-      "latest_source_at": "2026-12-10T02:27:42-03:00",
-      "desdobramento": "Atualização com manchete nova nas últimas 12 horas. Já tinha saído em 2026-12-09-06h."
+      "latest_source_at": "2026-12-09T23:19:30-03:00",
+      "desdobramento": "Atualização com manchete nova nas últimas 12 horas. Já tinha saído em 2026-12-07-06h."
     },
     {
-      "id": "policia-marcos-investiga-prefeito-bonito-assassinato-abrahao",
+      "id": "tijuca-mostra-drumond-shopping-execucao-bicheiro-barra-vinic",
       "segment": "seguranca",
-      "title": "Polícia investiga assassinato do prefeito de Rio Bonito, Marcos Abrahão",
-      "summary": "Marcos Abrahão foi morto a tiros em uma ciclovia. O velório do prefeito segue até quinta-feira. Prefeito foi assassinado aos 64 anos; ex-governador Anthony Garotinho sugeriu nas redes sociais através de uma pergunta, que o possível mandante do crime mora em município vizinho a Rio Bonito.",
+      "title": "Polícia investiga execução do bicheiro Vinícius Drumond e assassinato de prefeito no RJ",
+      "summary": "Vinícius Drumond tinha escolta formada por policiais do Bope. Gaeco do MP e Polícia Civil discutem investigação conjunta sobre a execução do contraventor. Com a promulgação da Proposta de Emenda à Constituição (PEC) da Segurança Pública, integrantes do governo avaliam que as forças federais terão mais instrumentos para atuar de forma direta na crise de violência que assola o Rio de Janeiro.",
       "scores": {
         "cobertura": 9.3,
         "destaque": 8,
@@ -494,21 +684,9 @@
       "score": 8.1,
       "outlets": [
         {
-          "name": "R7",
-          "url": "https://noticias.r7.com/jr-24h/boletim-jr-24h/video/policia-investiga-motivacao-da-execucao-do-prefeito-de-rio-bonito-rj-09122026/",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "UOL",
-          "url": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/09/quem-era-marcos-abrahao-prefeito-de-rio-bonito-morto-a-tiros-no-rj.ghtm",
-          "camp": "centro-esquerda",
-          "position": "editoria"
-        },
-        {
-          "name": "G1",
-          "url": "https://g1.globo.com/rj/regiao-dos-lagos/noticia/2026/12/10/policia-tenta-identificar-autores-do-assassinato-de-prefeito-de-rio-bonito-velorio-segue-ate-quinta.ghtml",
-          "camp": "centro",
+          "name": "Meia Hora",
+          "url": "https://www.meiahora.com.br/geral/2026/12/7330202-filho-de-prefeito-morto-em-rio-bonito-e-detido-pela-policia.html",
+          "camp": "rio",
           "position": "editoria"
         },
         {
@@ -518,42 +696,54 @@
           "position": "editoria"
         },
         {
-          "name": "Estadão",
-          "url": "https://www.estadao.com.br/brasil/video-mostra-momento-em-que-marcos-abrahao-prefeito-de-rio-bonito-e-executado-em-ciclovia-npr/",
+          "name": "R7",
+          "url": "https://noticias.r7.com/jr-24h/boletim-jr-24h/video/policia-investiga-motivacao-da-execucao-do-prefeito-de-rio-bonito-rj-09122026/",
           "camp": "centro",
           "position": "editoria"
         },
         {
-          "name": "Folha de S.Paulo",
-          "url": "https://www1.folha.uol.com.br/cotidiano/2026/12/vice-prefeito-de-italva-rj-reage-a-homens-armados-e-troca-tiros-dois-suspeitos-sao-feridos.shtml",
-          "camp": "centro-esquerda",
+          "name": "BandNews",
+          "url": "https://www.band.com.br/nacional/brasil/policia-investiga-dispensa-de-escolta-na-execucao-de-vinicius-drumond-202612092003",
+          "camp": "centro",
           "position": "editoria"
         },
         {
-          "name": "Diário do Rio",
-          "url": "https://diariodorio.com/rio-de-janeiro/2026/12/09/vice-prefeito-de-italva-no-interior-do-rj-e-atacado-a-tiros-ao-sair-de-casa.html",
-          "camp": "rio",
+          "name": "NSC Total",
+          "url": "https://www.nsctotal.com.br/seguranca/filho-de-prefeito-morto-no-rj-e-ouvido-pela-policia-candidato-a-deputado-nas-ultimas-eleicoes-ele-nao-se-elegeu",
+          "camp": "regional",
           "position": "editoria"
         },
         {
-          "name": "O Dia",
-          "url": "https://odia.ig.com.br/rio-bonito/2026/12/7330244-velorio-de-marcos-abrahao-comeca-em-rio-bonito.html",
-          "camp": "rio",
-          "position": "editoria",
-          "via": "coleta"
+          "name": "G1",
+          "url": "https://g1.globo.com/rj/regiao-dos-lagos/noticia/2026/12/10/policia-tenta-identificar-autores-do-assassinato-de-prefeito-de-rio-bonito-velorio-segue-ate-quinta.ghtml",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "CBN",
+          "url": "https://cbn.globo.com/rio-de-janeiro/noticia/2026/12/09/gaeco-do-mp-do-rio-e-policia-civil-podem-investigar-em-conjunto-a-execucao-do-bicheiro-vinicius-drumond.ghtml",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "O Globo",
+          "url": "https://oglobo.globo.com/rio/noticia/2026/12/10/bicheiro-vinicius-drumond-tinha-escolta-formada-por-pms-que-trabalhavam-ha-mais-de-uma-decada-no-bope.ghtml",
+          "camp": "centro",
+          "position": "editoria"
         }
       ],
       "asymmetry": {
         "flag": false,
         "note": ""
       },
-      "latest_source_at": "2026-12-10T00:00:00-03:00"
+      "latest_source_at": "2026-12-10T04:30:00-03:00",
+      "desdobramento": "Atualização com manchete nova nas últimas 12 horas. Já tinha saído em 2026-12-09-06h."
     },
     {
-      "id": "honoris-titulo-universidade-paulo-gilberto-doutor-recebe-gil",
+      "id": "recebe-causa-gilberto-doutor-usp-titulo-honoris-gil",
       "segment": "educacao",
-      "title": "Gilberto Gil recebe título de doutor honoris causa pela Universidade de São Paulo",
-      "summary": "O título de doutor honoris causa não é novidade para o cantor e compositor Gilberto Gil. Na tarde desta quarta-feira (9), ele recebeu a honraria pela 15ª vez, agora pela Universidade de São Paulo, a USP. A cerimônia foi realizada no auditório do Centro de Difusão Internacional (CDI), localizado na Cidade Universitária.",
+      "title": "Gilberto Gil recebe da USP título de doutor honoris causa",
+      "summary": "O cantor, compositor e ex-ministro da Cultura Gilberto Gil recebeu da Universidade de São Paulo o título de doutor honoris causa. A concessão foi aprovada pelo Conselho Universitário e a cerimônia ocorreu no Centro de Difusão Internacional da USP. A cerimônia foi realizada no auditório do Centro de Difusão Internacional (CDI), localizado na Cidade Universitária.",
       "scores": {
         "cobertura": 8.7,
         "destaque": 6,
@@ -563,33 +753,21 @@
       "score": 7.4,
       "outlets": [
         {
+          "name": "G1",
+          "url": "https://g1.globo.com/google/amp/sp/sao-paulo/noticia/2026/12/09/gilberto-gil-recebe-na-usp-o-14o-titulo-de-doutor-honoris-causa-da-carreira.ghtml",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
           "name": "CartaCapital",
           "url": "https://www.cartacapital.com.br/sociedade/gilberto-gil-recebe-da-usp-titulo-de-doutor-honoris-causa/",
           "camp": "esquerda",
           "position": "editoria"
         },
         {
-          "name": "Correio Braziliense",
-          "url": "https://www.correiobraziliense.com.br/diversao-e-arte/2026/12/7551952-gilberto-gil-recebe-titulo-de-doutor-honoris-causa-da-usp.html",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "Meia Hora",
-          "url": "https://www.meiahora.com.br/geral/2026/12/7330223-gilberto-gil-recebe-da-usp-titulo-de-doutor-honoris-causa.html",
-          "camp": "rio",
-          "position": "editoria"
-        },
-        {
-          "name": "Folha de S.Paulo",
-          "url": "https://www1.folha.uol.com.br/ilustrada/2026/12/gilberto-gil-recebe-titulo-de-doutor-honoris-causa-pela-universidade-de-sao-paulo.shtml",
-          "camp": "centro-esquerda",
-          "position": "editoria"
-        },
-        {
-          "name": "G1",
-          "url": "https://g1.globo.com/google/amp/sp/sao-paulo/noticia/2026/12/09/gilberto-gil-recebe-na-usp-o-14o-titulo-de-doutor-honoris-causa-da-carreira.ghtml",
-          "camp": "centro",
+          "name": "Correio (Bahia)",
+          "url": "https://www.correio24horas.com.br/em-alta/aos-84-anos-gilberto-gil-recebe-titulo-de-doutor-honoris-causa-da-usp-e-faz-discurso-emocionante-1226",
+          "camp": "regional",
           "position": "editoria"
         },
         {
@@ -602,113 +780,20 @@
           "name": "SBT News",
           "url": "https://sbtnews.sbt.com.br/noticia/brasil/gilberto-gil-recebe-titulo-de-doutor-honoris-causa-da-usp",
           "camp": "centro",
-          "position": "editoria"
-        }
-      ],
-      "asymmetry": {
-        "flag": true,
-        "note": "Teve destaque na esquerda e no centro-esquerda (CartaCapital, Folha de S.Paulo) e não apareceu nos portais de direita da coleta."
-      },
-      "latest_source_at": "2026-12-09T21:09:00-03:00"
-    },
-    {
-      "id": "maioridade-reducao-camara-anos-comissao-penal-aprova",
-      "segment": "politica",
-      "title": "Comissão da Câmara aprova permissão para que jovens de 16 anos dirijam",
-      "summary": "Texto segue para análise do plenário da Câmara. Proposta promove alterações no Código de Trânsito e regras para mobilidade elétrica. A proposta ainda precisa ser votada pelo plenário da Câmara antes de retornar ao Senado.",
-      "scores": {
-        "cobertura": 8.0,
-        "destaque": 6,
-        "persistencia": 4,
-        "peso_voce": 10
-      },
-      "score": 7.2,
-      "outlets": [
+          "position": "editoria",
+          "via": "coleta"
+        },
         {
-          "name": "Exame",
-          "url": "https://exame.com/brasil/comissao-na-camara-aprova-projeto-que-permite-a-jovens-de-16-e-17-anos-dirigir-com-acompanhante/",
+          "name": "Correio Braziliense",
+          "url": "https://www.correiobraziliense.com.br/diversao-e-arte/2026/12/7551952-gilberto-gil-recebe-titulo-de-doutor-honoris-causa-da-usp.html",
           "camp": "centro",
-          "position": "editoria"
+          "position": "editoria",
+          "via": "coleta"
         },
         {
-          "name": "Portal iG",
-          "url": "https://ultimosegundo.ig.com.br/2026-12-09/comissao-da-camara-aprova-proposta-que-libera-cnh-aos-16-anos.html",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "O Tempo",
-          "url": "https://www.otempo.com.br/politica/congresso/2026/12/9/comissao-da-camara-aprova-direcao-aos-16-anos-e-aumenta-aulas-para-tirar-habilitacao.amp",
-          "camp": "regional",
-          "position": "editoria"
-        },
-        {
-          "name": "CartaCapital",
-          "url": "https://www.cartacapital.com.br/politica/comissao-da-camara-aprova-permissao-para-que-jovens-de-16-anos-dirijam/",
-          "camp": "esquerda",
-          "position": "editoria"
-        },
-        {
-          "name": "BandNews",
-          "url": "https://www.band.com.br/nacional/brasil/comissao-da-camara-aprova-permissao-para-jovens-de-16-anos-dirigirem",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "CNN Brasil",
-          "url": "https://www.cnnbrasil.com.br/politica/comissao-da-camara-aprova-permissao-para-que-maiores-de-16-anos-dirijam/",
-          "camp": "centro",
-          "position": "editoria"
-        }
-      ],
-      "asymmetry": {
-        "flag": false,
-        "note": ""
-      },
-      "latest_source_at": "2026-12-09T20:09:44-03:00",
-      "desdobramento": "Atualização com manchete nova nas últimas 12 horas. Já tinha saído em 2026-12-09-06h."
-    },
-    {
-      "id": "senado-imprescritiveis-proposta-estupro-aprova-feminicidio-t",
-      "segment": "politica",
-      "title": "Senado aprova proposta que torna feminicídio e estupro imprescritíveis",
-      "summary": "Projeto aprovado na CCJ do Senado acaba com prescrição para crimes de estupro e feminicídio. Caso não haja recurso para votação no plenário do Senado, o texto segue diretamente para a Câmara dos Deputados. Entenda o impacto da nova lei e o possível conflito jurídico com o STF.",
-      "scores": {
-        "cobertura": 7.0,
-        "destaque": 6,
-        "persistencia": 4,
-        "peso_voce": 10
-      },
-      "score": 6.8,
-      "outlets": [
-        {
-          "name": "Portal iG",
-          "url": "https://ultimosegundo.ig.com.br/brasil/2026-12-09/senado--ccj-aprova-fim-da-prescricao-para-estupro-e-feminicidio.html",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "CartaCapital",
-          "url": "https://www.cartacapital.com.br/politica/senado-aprova-proposta-que-torna-feminicidio-e-estupro-imprescritiveis/",
-          "camp": "esquerda",
-          "position": "editoria"
-        },
-        {
-          "name": "Gazeta do Povo",
-          "url": "https://www.gazetadopovo.com.br/republica/ccj-do-senado-aprova-fim-da-prescricao-para-estupro-e-feminicidio-e-entra-em-rota-de-colisao-com-stf/",
-          "camp": "direita",
-          "position": "editoria"
-        },
-        {
-          "name": "Diário de Pernambuco",
-          "url": "https://www.diariodepernambuco.com.br/amp/brasil/2026/12/11731144-senado-aprova-proposta-que-torna-feminicidio-e-estupro-imprescritiveis.html",
-          "camp": "regional",
-          "position": "editoria"
-        },
-        {
-          "name": "SBT News",
-          "url": "https://sbtnews.sbt.com.br/noticia/politica/comissao-do-senado-aprova-tornar-estupro-e-feminicidio-imprescritiveis",
-          "camp": "centro",
+          "name": "Meia Hora",
+          "url": "https://www.meiahora.com.br/geral/2026/12/7330223-gilberto-gil-recebe-da-usp-titulo-de-doutor-honoris-causa.html",
+          "camp": "rio",
           "position": "editoria",
           "via": "coleta"
         }
@@ -717,48 +802,30 @@
         "flag": false,
         "note": ""
       },
-      "latest_source_at": "2026-12-09T20:10:23-03:00"
+      "latest_source_at": "2026-12-09T23:00:00-03:00"
     },
     {
-      "id": "trabalhadores-energia-mata-seis-torre-minas-gerais-queda",
-      "segment": "seguranca",
-      "title": "Queda de torre de energia mata seis trabalhadores em Minas Gerais",
-      "summary": "Seis trabalhadores morreram após a queda de uma torre de transmissão de energia em Engenheiro Navarro, no Norte de Minas Gerais. As vítimas tinham entre 28 e 39 anos. O consórcio responsável pela obra lamentou as mortes.",
+      "id": "sera-evento-diplomado-seguranca-tse-lula-reforcada",
+      "segment": "politica",
+      "title": "Lula será diplomado em evento com segurança reforçada no TSE",
+      "summary": "O presidente reeleito Luiz Inácio Lula da Silva será diplomado nesta quinta-feira no Tribunal Superior Eleitoral. Presidente desmarcou compromissos públicos nesta semana para poupar voz. Solenidade que encerra oficialmente processo eleitoral será às 17h.",
       "scores": {
-        "cobertura": 7.0,
+        "cobertura": 6.0,
         "destaque": 6,
         "persistencia": 4,
         "peso_voce": 10
       },
-      "score": 6.8,
+      "score": 6.5,
       "outlets": [
         {
-          "name": "UOL",
-          "url": "https://noticias.uol.com.br/cotidiano/ultimas-noticias/2026/12/09/queda-torre-energia-mg.ghtm",
+          "name": "Folha de S.Paulo",
+          "url": "https://www1.folha.uol.com.br/poder/2026/12/lula-sera-diplomado-em-evento-com-seguranca-reforcada-acompanhado-de-janones-e-ministros-do-pt.shtml",
           "camp": "centro-esquerda",
           "position": "editoria"
         },
         {
-          "name": "O Tempo",
-          "url": "https://www.otempo.com.br/parceiros/webterra/2026/12/9/queda-de-torre-de-energia-deixa-pelo-menos-seis-mortos-na-zona-rural-de-engenheiro-navarro.amp",
-          "camp": "regional",
-          "position": "editoria"
-        },
-        {
-          "name": "BHAZ",
-          "url": "https://bhaz.com.br/noticias/seis-trabalhadores-morrem-queda-torre-energia-norte-mg/",
-          "camp": "regional",
-          "position": "editoria"
-        },
-        {
-          "name": "CBN",
-          "url": "https://cbn.globo.com/brasil/noticia/2026/12/09/seis-trabalhadores-morrem-apos-queda-de-torre-de-transmissao-em-fazenda-de-engenheiro-navarro-mg.ghtml",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "SBT News",
-          "url": "https://sbtnews.sbt.com.br/noticia/brasil/queda-de-torre-de-energia-mata-seis-pessoas-em-minas",
+          "name": "Metrópoles",
+          "url": "https://www.metropoles.com/brasil/lula-sera-diplomado-no-tse-nesta-quinta-para-mandato-que-comeca-em-2027",
           "camp": "centro",
           "position": "editoria"
         }
@@ -767,24 +834,130 @@
         "flag": false,
         "note": ""
       },
-      "latest_source_at": "2026-12-09T18:22:51-03:00"
+      "latest_source_at": "2026-12-10T04:00:00-03:00"
     },
     {
-      "id": "vagas-mil-professor-abrir-tecnico-mec-vai-federais",
-      "segment": "educacao",
-      "title": "MEC vai abrir 13,5 mil vagas para professor e técnico de federais",
-      "summary": "Oportunidades contemplam magistério superior, ensino básico, técnico e tecnológico (EBTT) e área técnico-administrativa para atender novas demandas.",
+      "id": "tentar-juros-fed-economia-elevar-trump-acusa-destruir",
+      "segment": "internacional",
+      "title": "Trump acusa Fed de tentar destruir a economia dos EUA ao elevar juros",
+      "summary": "O presidente dos Estados Unidos, Donald Trump, criticou o Federal Reserve após aumento das taxas de juros. “O Federal Reserve está fazendo todo o possível para destruir a que poderia ser a maior economia da história dos Estados Unidos”, disse Trump em uma postagem na rede Truth Social. Presidente defende redução das taxas, enquanto banco central americano tenta manter a inflação acima da meta de 2% e projeta novos aumentos em 2027.",
       "scores": {
-        "cobertura": 7.0,
+        "cobertura": 5.0,
+        "destaque": 5,
+        "persistencia": 4,
+        "peso_voce": 10
+      },
+      "score": 5.9,
+      "outlets": [
+        {
+          "name": "Valor Econômico",
+          "url": "https://valor.globo.com/financas/noticia/2026/12/09/fed-quer-destruir-economia-diz-trump-apos-bc-dos-eua-elevar-taxas-de-juros.ghtml",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "CartaCapital",
+          "url": "https://www.cartacapital.com.br/mundo/trump-acusa-fed-de-tentar-matar-economia-dos-eua-ao-elevar-juros/",
+          "camp": "esquerda",
+          "position": "editoria"
+        },
+        {
+          "name": "SBT News",
+          "url": "https://sbtnews.sbt.com.br/noticia/mundo/trump-critica-alta-dos-juros-e-acusa-fed-de-atacar-economia",
+          "camp": "centro",
+          "position": "editoria"
+        }
+      ],
+      "asymmetry": {
+        "flag": false,
+        "note": ""
+      },
+      "latest_source_at": "2026-12-09T23:07:33-03:00",
+      "desdobramento": "Atualização com manchete nova nas últimas 12 horas. Já tinha saído em 2026-12-07-06h."
+    },
+    {
+      "id": "machado-nesta-vai-juri-quinta-matar-popular-ator",
+      "segment": "seguranca",
+      "title": "Acusado de matar ator Jeff Machado vai a júri popular nesta quinta",
+      "summary": "Bruno de Souza Rodrigues é denunciado por estelionato, ocultação de cadáver, furto e maus-tratos a animais; artista foi morto em janeiro de 2023. O julgamento está marcado para começar as 11h, no 1º Tribunal do Júri, no centro do Rio de Janeiro.",
+      "scores": {
+        "cobertura": 5.0,
+        "destaque": 5,
+        "persistencia": 4,
+        "peso_voce": 10
+      },
+      "score": 5.9,
+      "outlets": [
+        {
+          "name": "O Dia",
+          "url": "https://odia.ig.com.br/rio-de-janeiro/2026/12/7330200-acusado-de-matar-ator-jeff-machado-vai-a-juri-popular-nesta-quinta.html",
+          "camp": "rio",
+          "position": "editoria"
+        },
+        {
+          "name": "R7",
+          "url": "https://noticias.r7.com/rio-de-janeiro/produtor-acusado-de-matar-o-ator-jeff-machado-vai-a-juri-popular-nesta-quinta-10-10122026/",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "Meia Hora",
+          "url": "https://www.meiahora.com.br/geral/2026/12/7330207-acusado-de-matar-ator-vai-a-juri-popular-nesta-quinta.html",
+          "camp": "rio",
+          "position": "editoria",
+          "via": "coleta"
+        }
+      ],
+      "asymmetry": {
+        "flag": false,
+        "note": ""
+      },
+      "latest_source_at": "2026-12-10T02:00:01-03:00"
+    },
+    {
+      "title": "Pacote fiscal: governo tenta superar impasse no Senado com PEC que prevê corte de gastos; Câmara avança com projeto que aumenta receitas",
+      "segment": "economia",
+      "summary": "Em sessões que se estenderam até a madrugada, o governo conseguiu avançar com parte do pacote fiscal que apresentou como forma de equilibrar as contas públicas no novo mandato de Luiz Inácio Lula da Silva. A Câmara aprovou nesta quarta-feira, por 361 a 122, projeto de lei que aumenta impostos e a receita em até R$ 17,5 bilhões, mas enfrentou resistências no Senado para passar a Proposta de Emenda à Constituição (PEC) que trata de cortes de despesas. A Câmara dos Deputados aprovou, nesta quarta-feira, 9, o texto-base do projeto de lei (PL) 6.155/2026, que integra o novo pacote fiscal do governo Lula.",
+      "outlets": [
+        {
+          "name": "O Globo",
+          "url": "https://oglobo.globo.com/economia/noticia/2026/12/10/pacote-fiscal-governo-tenta-superar-impasse-no-senado-com-pec-que-preve-corte-de-gastos-camara-avanca-com-projeto-que-aumenta-receitas.ghtml",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "Revista Oeste",
+          "url": "https://revistaoeste.com/politica/camara-aprova-novo-pacote-fiscal-de-lula-texto-vai-ao-senado/",
+          "camp": "direita",
+          "position": "editoria"
+        }
+      ],
+      "id": "reserva-aumenta-avanca-camara-corte-fiscal-gastos-impasse",
+      "latest_source_at": "2026-12-10T05:00:00-03:00",
+      "scores": {
+        "cobertura": 3.5,
         "destaque": 6,
         "persistencia": 4,
         "peso_voce": 10
       },
-      "score": 6.8,
+      "score": 5.7
+    },
+    {
+      "id": "vai-federais-tecnico-mec-abrir-professor-mil-vagas",
+      "segment": "educacao",
+      "title": "MEC vai abrir 13,5 mil vagas para professor e técnico de federais",
+      "summary": "As oportunidades contemplam magistério superior, ensino básico, técnico e tecnológico, além da área técnico-administrativa.",
+      "scores": {
+        "cobertura": 5.0,
+        "destaque": 4,
+        "persistencia": 4,
+        "peso_voce": 10
+      },
+      "score": 5.7,
       "outlets": [
         {
-          "name": "O Dia",
-          "url": "https://odia.ig.com.br/economia/empregos-e-negocios/2026/12/amp/7330182-mec-anuncia-mais-135-mil-vagas-para-professor-e-tecnico-de-federais.html",
+          "name": "Meia Hora",
+          "url": "https://www.meiahora.com.br/geral/empregos/2026/12/7330212-mec-vai-abrir-135-mil-vagas-para-professor-e-tecnico-de-federais.html",
           "camp": "rio",
           "position": "editoria"
         },
@@ -799,16 +972,36 @@
           "url": "https://ultimosegundo.ig.com.br/educacao/2026-12-09/universidades-federais-terao-mais-de-13-mil-vagas-profissionais.html",
           "camp": "centro",
           "position": "editoria"
-        },
+        }
+      ],
+      "asymmetry": {
+        "flag": false,
+        "note": ""
+      },
+      "latest_source_at": "2026-12-09T19:30:00-03:00"
+    },
+    {
+      "id": "tentar-homem-namorado-delegacia-preso-ficar-quebra",
+      "segment": "seguranca",
+      "title": "Homem quebra delegacia para tentar ficar preso com namorado no RJ",
+      "summary": "Homem foi à 4ª DP na Praça da República e pediu para ficar detido.",
+      "scores": {
+        "cobertura": 3.5,
+        "destaque": 5,
+        "persistencia": 4,
+        "peso_voce": 10
+      },
+      "score": 5.5,
+      "outlets": [
         {
-          "name": "Meia Hora",
-          "url": "https://www.meiahora.com.br/geral/empregos/2026/12/7330212-mec-vai-abrir-135-mil-vagas-para-professor-e-tecnico-de-federais.html",
+          "name": "O Dia",
+          "url": "https://odia.ig.com.br/rio-de-janeiro/2026/12/7330246-homem-quebra-delegacia-para-tentar-ficar-preso-com-namorado.html",
           "camp": "rio",
           "position": "editoria"
         },
         {
-          "name": "CNN Brasil",
-          "url": "https://www.cnnbrasil.com.br/educacao/mec-destina-mais-de-13-mil-vagas-para-universidades-federais/",
+          "name": "Metrópoles",
+          "url": "https://www.metropoles.com/colunas/mirelle-pinheiro/homem-quebra-delegacia-e-come-vidro-para-ficar-preso-com-o-namorado",
           "camp": "centro",
           "position": "editoria"
         }
@@ -817,48 +1010,30 @@
         "flag": false,
         "note": ""
       },
-      "latest_source_at": "2026-12-09T19:38:09-03:00"
+      "latest_source_at": "2026-12-09T21:58:00-03:00"
     },
     {
-      "id": "retorno-salario-reduz-nvidia-cargo-ceo",
-      "segment": "ciencia",
-      "title": "CEO da Nvidia reduz salário para US$ 1 após retorno ao cargo",
-      "summary": "Jensen Huang aceitou salário anual de US$ 1 e não receberá bônus em dinheiro ou ações até 2028. Huang havia renunciado ao cargo após caso extraconjugal. Huang “renunciou em 11 de novembro de 2026 devido a violações do Código de Conduta e da Política de Conflito de Interesses da Empresa” e, portanto, “abriu mão de todas as ações não adquiridas, avaliadas em aproxim.",
+      "id": "mortos-gerais-energia-cai-norte-deixa-torre-minas",
+      "segment": "seguranca",
+      "title": "Torre de energia cai e deixa seis mortos no norte de Minas Gerais",
+      "summary": "Seis trabalhadores morreram após o desabamento de uma torre de energia na zona rural de Bocaiúva, no Norte de Minas Gerais. As vítimas tinham entre 28 e 39 anos. O consórcio responsável pela obra lamentou as mortes.",
       "scores": {
-        "cobertura": 7.0,
-        "destaque": 6,
+        "cobertura": 3.5,
+        "destaque": 4,
         "persistencia": 4,
-        "peso_voce": 6
+        "peso_voce": 10
       },
-      "score": 5.9,
+      "score": 5.2,
       "outlets": [
         {
-          "name": "Poder360",
-          "url": "https://www.poder360.com.br/poder-tech/nvidia-reduz-salario-de-jensen-huang-a-us-1-apos-retorno-como-ceo/",
-          "camp": "centro",
+          "name": "BHAZ",
+          "url": "https://bhaz.com.br/noticias/consorcio-pronuncia-lamenta-morte-de-seis-trabalhadores-queda-torre-bocaiuva/",
+          "camp": "regional",
           "position": "editoria"
         },
         {
-          "name": "Exame",
-          "url": "https://exame.com/inteligencia-artificial/nvidia-ve-risco-de-multa-em-taiwan-e-reduz-salario-base-de-jensen-huang-a-us-1/",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "Estadão",
-          "url": "https://www.estadao.com.br/economia/ceo-nvidia-jensen-huang-aceita-salario-anual-us-1-npr/",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "Valor Econômico",
-          "url": "https://valor.globo.com/empresas/noticia/2026/12/09/ceo-da-nvidia-reduz-salrio-para-us-1-e-no-receber-aes-como-remunerao-aps-retorno-ao-cargo.ghtml",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "O Povo",
-          "url": "https://www.opovo.com.br/noticias/mundo/2026/12/09/ceo-da-nvidia-aceita-salario-de-uss-1-e-renuncia-a-milhoes-em-acoes.html",
+          "name": "Diário de Pernambuco",
+          "url": "https://www.diariodepernambuco.com.br/amp/brasil/2026/12/11731127-torre-de-energia-cai-e-deixa-seis-mortos-no-norte-de-minas-gerais.html",
           "camp": "regional",
           "position": "editoria"
         }
@@ -867,25 +1042,175 @@
         "flag": false,
         "note": ""
       },
-      "latest_source_at": "2026-12-09T23:49:38-03:00"
+      "latest_source_at": "2026-12-09T18:22:51-03:00"
     },
     {
-      "id": "morta-drone-pessoa-helicoptero-atentado-deixa-presidente-col",
-      "segment": "internacional",
-      "title": "Atentado com drone contra helicóptero do presidente da Colômbia deixa uma pessoa morta",
-      "summary": "O presidente da Colômbia, Abelardo de la Espriella, foi alvo de um ataque com drone carregado de explosivos em Pasto, no sudoeste do país. O presidente ordenou a militarização da cidade após o atentado. Segundo o presidente, o artefato não atingiu a aeronave, mas caiu em uma casa próxima ao local onde ela pousou, na capital do departamento de Nariño, a 85 quilômetros da fronteira com o Equador.",
+      "id": "rigidas-cursos-mec-cria-regras-especializacao",
+      "segment": "educacao",
+      "title": "MEC cria regras mais rígidas para cursos de especialização",
+      "summary": "Resolução exige vínculo formal de ao menos 50% dos professores.",
       "scores": {
-        "cobertura": 8.7,
-        "destaque": 6,
+        "cobertura": 2.0,
+        "destaque": 5,
         "persistencia": 4,
-        "peso_voce": 3
+        "peso_voce": 10
       },
-      "score": 5.8,
+      "score": 5.0,
+      "outlets": [
+        {
+          "name": "Poder360",
+          "url": "https://www.poder360.com.br/poder-educacao/mec-cria-regras-mais-rigidas-para-cursos-de-especializacao/",
+          "camp": "centro",
+          "position": "editoria"
+        }
+      ],
+      "asymmetry": {
+        "flag": false,
+        "note": ""
+      },
+      "latest_source_at": "2026-12-09T23:27:33-03:00"
+    },
+    {
+      "id": "educacao-assumir-favorito-fonteles-ministerio-fazenda-preter",
+      "segment": "educacao",
+      "title": "Rafael Fonteles é favorito para assumir Ministério da Educação após ser preterido para Fazenda",
+      "summary": "Rafael Fonteles é apontado como favorito para o cargo no Ministério da Educação.",
+      "scores": {
+        "cobertura": 2.0,
+        "destaque": 5,
+        "persistencia": 4,
+        "peso_voce": 10
+      },
+      "score": 5.0,
+      "outlets": [
+        {
+          "name": "Folha de S.Paulo",
+          "url": "https://www1.folha.uol.com.br/educacao/2026/12/rafael-fonteles-e-o-favorito-para-assumir-ministerio-da-educacao-apos-ser-preterido-para-fazenda.shtml",
+          "camp": "centro-esquerda",
+          "position": "editoria"
+        }
+      ],
+      "asymmetry": {
+        "flag": false,
+        "note": ""
+      },
+      "latest_source_at": "2026-12-09T20:48:00-03:00"
+    },
+    {
+      "title": "Ação federal no combate ao crime no Rio ganha urgência; Ministério da Segurança Pública terá instrumentos e amparo legal para atuar contra a violência no estado",
+      "segment": "rio",
+      "summary": "Com a promulgação da Proposta de Emenda à Constituição (PEC) da Segurança Pública, integrantes do governo avaliam que as forças federais terão mais instrumentos para atuar de forma direta na crise de violência que assola o Rio de Janeiro. O estado é considerado prioritário nos programas da gestão federal voltados a integrar as forças de segurança. Morto em emboscada: Marcos Abrahão, prefeito de Rio Bonito, é assassinado no bairro Bela Vista Veja: Vídeo mostra execução do bicheiro Vinícius Drumon.",
       "outlets": [
         {
           "name": "O Globo",
-          "url": "https://oglobo.globo.com/mundo/noticia/2026/12/09/presidente-da-colombia-ordena-militarizar-cidade-de-pasto-apos-atentado-com-drone-contra-seu-helicoptero-deixar-um-morto.ghtml",
+          "url": "https://oglobo.globo.com/rio/noticia/2026/12/10/acao-federal-no-combate-ao-crime-no-rio-ganha-urgencia-ministerio-da-seguranca-publica-tera-instrumentos-e-amparo-legal-para-atuar-contra-a-violencia-no-estado.ghtml",
           "camp": "centro",
+          "position": "editoria"
+        }
+      ],
+      "id": "reserva-acao-amparo-atuar-combate-crime-estado-federal",
+      "latest_source_at": "2026-12-10T04:30:00-03:00",
+      "scores": {
+        "cobertura": 2.0,
+        "destaque": 5,
+        "persistencia": 4,
+        "peso_voce": 10
+      },
+      "score": 5.0
+    },
+    {
+      "title": "Cidade do Encanto: festival gratuito leva Os Garotin, orquestra, festas e arte ao Centro do Rio",
+      "segment": "rio",
+      "summary": "A pé, de van ou de metrô, que tal um rolê no Centro. Sábado, todos os caminhos levam ao Cidade do Encanto, festival que ocupa a região com uma programação gratuita que vai da área externa do CCBB à Rua do Mercado, passando pelo Arco do Teles. A ideia é traduzir, na rua, a “energia carioca”, com shows, festas, exposição e circuito gastronômico.",
+      "outlets": [
+        {
+          "name": "O Globo",
+          "url": "https://oglobo.globo.com/rioshow/eventos/guia/cidade-do-encanto-festival-gratuito-leva-os-garotin-orquestra-festas-e-arte-ao-centro-do-rio.ghtml",
+          "camp": "centro",
+          "position": "editoria"
+        }
+      ],
+      "id": "reserva-arte-centro-cidade-encanto-festas-festival-garotin",
+      "latest_source_at": "2026-12-10T04:00:01-03:00",
+      "scores": {
+        "cobertura": 2.0,
+        "destaque": 5,
+        "persistencia": 4,
+        "peso_voce": 10
+      },
+      "score": 5.0
+    },
+    {
+      "title": "Kid Abelha, Jota Quest, Carol Biazin, Roberta Sá, Ponto de Equilíbrio e mais shows no Rio",
+      "segment": "rio",
+      "summary": "Jota Quest e Kid Abelha na Brava Arena Jockey; Carol Biazin na Fundição Progresso; Roberta Sá e Ponto de Equilíbrio no Circo Voador; Sandra Pêra no Teatro Ipanema Rubens Corrêa; Blitz no Morro da Urca e muito mais.",
+      "outlets": [
+        {
+          "name": "O Globo",
+          "url": "https://oglobo.globo.com/rioshow/shows-e-concertos/guia/kid-abelha-jota-quest-carol-biazin-roberta-sa-ponto-de-equilibrio-e-mais-shows-no-rio.ghtml",
+          "camp": "centro",
+          "position": "editoria"
+        }
+      ],
+      "id": "reserva-abelha-biazin-carol-equilibrio-jota-kid-ponto",
+      "latest_source_at": "2026-12-10T04:00:01-03:00",
+      "scores": {
+        "cobertura": 2.0,
+        "destaque": 5,
+        "persistencia": 4,
+        "peso_voce": 10
+      },
+      "score": 5.0
+    },
+    {
+      "id": "energia-openai-publica-detalhado-consumo-chatgpt-estudo-agua",
+      "segment": "ciencia",
+      "title": "OpenAI publica estudo detalhado sobre o consumo de água e energia do ChatGPT",
+      "summary": "OpenAI divulgou um estudo que detalha o consumo de água e energia do ChatGPT.",
+      "scores": {
+        "cobertura": 3.5,
+        "destaque": 5,
+        "persistencia": 4,
+        "peso_voce": 6
+      },
+      "score": 4.5,
+      "outlets": [
+        {
+          "name": "UOL",
+          "url": "https://noticias.uol.com.br/ultimas-noticias/afp/2026/12/09/openai-publica-estudo-detalhado-sobre-o-consumo-de-agua-e-energia-do-chatgpt.htm",
+          "camp": "centro-esquerda",
+          "position": "editoria"
+        },
+        {
+          "name": "O Povo",
+          "url": "https://www.opovo.com.br/noticias/mundo/2026/12/09/openai-publica-estudo-detalhado-sobre-o-consumo-de-agua-e-energia-do-chatgpt.html",
+          "camp": "regional",
+          "position": "editoria"
+        }
+      ],
+      "asymmetry": {
+        "flag": false,
+        "note": ""
+      },
+      "latest_source_at": "2026-12-09T22:12:34-03:00"
+    },
+    {
+      "id": "colombia-foi-helicoptero-seu-ataque-alvo-presidente-drone",
+      "segment": "internacional",
+      "title": "Presidente da Colômbia diz que seu helicóptero foi alvo de ataque com drone",
+      "summary": "Artefato caiu a poucos quarteirões do heliporto, matando uma mulher e deixando outro cidadão em estado crítico; governo atribui suspeita a dissidências das Farc. Abelardo de la Espriella afirmou que ataque com drone no departamento de Nariño tinha ele como alvo. \"Não me intimidam\", disse em recado a \"narcoterroristas\".",
+      "scores": {
+        "cobertura": 5.0,
+        "destaque": 5,
+        "persistencia": 4,
+        "peso_voce": 3
+      },
+      "score": 4.4,
+      "outlets": [
+        {
+          "name": "DW Brasil",
+          "url": "https://www.dw.com/pt-br/atentado-contra-helicóptero-de-presidente-da-colômbia-mata-uma-pessoa/a-80185705?maca=bra-rss-br-all-1030-xml-mrss",
+          "camp": "internacional",
           "position": "editoria"
         },
         {
@@ -899,250 +1224,31 @@
           "url": "https://exame.com/mundo/presidente-da-colombia-diz-que-seu-helicoptero-foi-alvo-de-ataque-com-drone/",
           "camp": "centro",
           "position": "editoria"
-        },
-        {
-          "name": "O Povo",
-          "url": "https://www.opovo.com.br/noticias/mundo/2026/12/09/presidente-da-colombia-ordena-militarizacao-de-cidade-na-fronteira-apos-atentado-contra-ele.html",
-          "camp": "regional",
-          "position": "editoria"
-        },
-        {
-          "name": "Folha de S.Paulo",
-          "url": "https://www1.folha.uol.com.br/mundo/2026/12/presidente-da-colombia-diz-ter-sido-alvo-de-ataque-a-helicoptero-e-decreta-intervencao-militar-em-cidade.shtml",
-          "camp": "centro-esquerda",
-          "position": "editoria"
-        },
-        {
-          "name": "DW Brasil",
-          "url": "https://www.dw.com/pt-br/atentado-contra-helicóptero-de-presidente-da-colômbia-mata-uma-pessoa/a-80185705?maca=bra-rss-br-all-1030-xml-mrss",
-          "camp": "internacional",
-          "position": "editoria"
-        },
-        {
-          "name": "Poder360",
-          "url": "https://www.poder360.com.br/poder-internacional/presidente-da-colombia-diz-que-seu-helicoptero-foi-alvo-de-atentado/",
-          "camp": "centro",
-          "position": "editoria"
         }
       ],
       "asymmetry": {
         "flag": false,
         "note": ""
       },
-      "latest_source_at": "2026-12-10T00:41:52-03:00"
-    },
-    {
-      "title": "Câmara retira jabuti que abria margem para liberar cigarros eletrônicos em projeto de ajuste fiscal",
-      "segment": "economia",
-      "summary": "A Câmara retirou de um projeto de ajuste fiscal idealizado pelo governo um trecho que abria margem para liberar, para exportação, o comércio de cigarros eletrônicos, conhecidos como vapes, no país. O trecho foi excluído do projeto por meio de votação de destaque. Projeto prevê tributação de bancos, big techs e investimentos atualmente isentos, além de incoporar a MP do chamado \"imposto do pecado\".",
-      "outlets": [
-        {
-          "name": "O Globo",
-          "url": "https://oglobo.globo.com/economia/noticia/2026/12/09/camara-retira-jabuti-que-abria-margem-para-liberar-cigarros-eletronicos-em-projeto-de-ajuste-fiscal.ghtml",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "CNN Brasil",
-          "url": "https://www.cnnbrasil.com.br/economia/entenda-o-projeto-do-ajuste-fiscal-e-o-impacto-das-medidas-na-arrecadacao/",
-          "camp": "centro",
-          "position": "editoria"
-        }
-      ],
-      "id": "reserva-abria-ajuste-camara-cigarros-eletronicos-fiscal-jabuti",
-      "latest_source_at": "2026-12-10T02:44:00-03:00",
-      "scores": {
-        "cobertura": 3.5,
-        "destaque": 6,
-        "persistencia": 4,
-        "peso_voce": 10
-      },
-      "score": 5.7
-    },
-    {
-      "id": "quebra-homem-namorado-ficar-come-preso-janeiro-vidro",
-      "segment": "seguranca",
-      "title": "Homem quebra delegacia e come vidro para ficar preso com namorado no Rio de Janeiro",
-      "summary": "Homem foi à 4ª DP na Praça da República e pediu para ficar detido.",
-      "scores": {
-        "cobertura": 3.5,
-        "destaque": 5,
-        "persistencia": 4,
-        "peso_voce": 10
-      },
-      "score": 5.5,
-      "outlets": [
-        {
-          "name": "Metrópoles",
-          "url": "https://www.metropoles.com/colunas/mirelle-pinheiro/homem-quebra-delegacia-e-come-vidro-para-ficar-preso-com-o-namorado",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "O Dia",
-          "url": "https://odia.ig.com.br/rio-de-janeiro/2026/12/7330246-homem-quebra-delegacia-para-tentar-ficar-preso-com-namorado.html",
-          "camp": "rio",
-          "position": "editoria"
-        }
-      ],
-      "asymmetry": {
-        "flag": false,
-        "note": ""
-      },
-      "latest_source_at": "2026-12-09T21:58:00-03:00"
-    },
-    {
-      "id": "governador-ministros-mec-anuncio-lula-prepara-convidado",
-      "segment": "educacao",
-      "title": "Lula prepara anúncio de ministros do PT com governador convidado para MEC",
-      "summary": "GazetaWeb.com O presidente Luiz Inácio Lula da Silva (PT) deve anunciar em breve a primeira leva de ministros do próprio partido. A expectativa é que os petistas sejam anunciados antes dos indicados pelo centrão.Nesta quarta-feira (9), Lula chamou integrantes da sigla para discutir a composição da equipe, segundo apurou a CNN. Até agora, o presidente confirmou apenas Luiz Carlos Trabuco para a Fazenda e Geraldo Alckmin para a Segurança Pública.Entre os convocados estão o senador Camilo Santana (.",
-      "scores": {
-        "cobertura": 3.5,
-        "destaque": 5,
-        "persistencia": 4,
-        "peso_voce": 10
-      },
-      "score": 5.5,
-      "outlets": [
-        {
-          "name": "O Globo",
-          "url": "https://oglobo.globo.com/politica/noticia/2026/12/09/lula-prepara-anuncio-de-leva-de-ministros-do-pt-em-live-no-sabado.ghtml",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "Gazeta de Alagoas",
-          "url": "https://www.gazetaweb.com/noticias/politica/lula-prepara-anuncio-de-ministros-do-pt-veja-nomes-954418",
-          "camp": "regional",
-          "position": "editoria",
-          "via": "coleta"
-        }
-      ],
-      "asymmetry": {
-        "flag": false,
-        "note": ""
-      },
-      "latest_source_at": "2026-12-09T19:36:32-03:00"
-    },
-    {
-      "id": "reforma-revoga-parte-central-israel-parlamento-judicial-neta",
-      "segment": "internacional",
-      "title": "Parlamento de Israel revoga parte central da reforma judicial de Netanyahu",
-      "summary": "O parlamento israelense revogou uma parte central da reforma judicial proposta pelo primeiro-ministro Benjamin Netanyahu. A reforma havia provocado intensos protestos no país. Sessão marcada para a manhã desta quinta-feira (10) determinará se o primeiro-ministro se mantém no poder ou será destituído pelo seu rival, Gadi Eisenkot.",
-      "scores": {
-        "cobertura": 6.0,
-        "destaque": 5,
-        "persistencia": 4,
-        "peso_voce": 6
-      },
-      "score": 5.4,
-      "outlets": [
-        {
-          "name": "DW Brasil",
-          "url": "https://www.dw.com/pt-br/parlamento-de-israel-derruba-reforma-judicial-de-netanyahu/a-80184483?maca=bra-rss-br-all-1030-xml-mrss",
-          "camp": "internacional",
-          "position": "editoria"
-        },
-        {
-          "name": "O Povo",
-          "url": "https://www.opovo.com.br/noticias/mundo/2026/12/10/parlamento-de-israel-derruba-reforma-judicial-de-netanyahu.html",
-          "camp": "regional",
-          "position": "editoria"
-        },
-        {
-          "name": "CNN Brasil",
-          "url": "https://www.cnnbrasil.com.br/internacional/parlamento-de-israel-realiza-votacao-que-vai-decidir-futuro-de-netanyahu/",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "CBN",
-          "url": "https://cbn.globo.com/mundo/noticia/2026/12/09/parlamento-de-israel-revoga-parte-central-da-reforma-judicial-de-netanyahu.ghtml",
-          "camp": "centro",
-          "position": "editoria"
-        }
-      ],
-      "asymmetry": {
-        "flag": false,
-        "note": ""
-      },
-      "latest_source_at": "2026-12-10T02:07:48-03:00"
-    },
-    {
-      "id": "estreia-palmeiras-intercontinental-copa-toluca",
-      "segment": "esportes",
-      "title": "Palmeiras vence Toluca e avança na Copa Intercontinental",
-      "summary": "O Palmeiras venceu o Toluca por 2 a 1 no Catar e avançou na Copa Intercontinental. Os gols foram marcados por Flaco López e Ramón Sosa. O Palmeiras está na semifinal da Copa Intercontinental de Clubes da Fifa.",
-      "scores": {
-        "cobertura": 8.0,
-        "destaque": 5,
-        "persistencia": 4,
-        "peso_voce": 3
-      },
-      "score": 5.3,
-      "outlets": [
-        {
-          "name": "O Popular",
-          "url": "https://opopular.com.br/esporte/palmeiras-supera-cansaco-vence-o-toluca-e-segue-em-busca-do-mundial-1.3489983",
-          "camp": "regional",
-          "position": "editoria"
-        },
-        {
-          "name": "SBT News",
-          "url": "https://sbtnews.sbt.com.br/noticia/brasil/palmeiras-vence-o-toluca-e-avanca-na-copa-intercontinental",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "Folha de Londrina",
-          "url": "https://www.folhadelondrina.com.br/esporte/palmeiras-vence-o-toluca-e-avanca-no-intercontinental-3330162e.html",
-          "camp": "regional",
-          "position": "editoria"
-        },
-        {
-          "name": "CBN",
-          "url": "https://cbn.globo.com/esporte/noticia/2026/12/09/palmeiras-vence-toluca-e-avanca-na-copa-intercontinental.ghtml",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "Diário do Poder",
-          "url": "https://diariodopoder.com.br/esporte/e10-esporte/palmeiras-supera-o-cansaco-e-vence-o-toluca-com-estrela-de-sosa-no-catar",
-          "camp": "direita",
-          "position": "editoria"
-        },
-        {
-          "name": "Reuters",
-          "url": "https://www.reuters.com/sports/soccer/ramon-sosa-gives-palmeiras-2-1-win-over-toluca-intercontinental-cup-2026-12-09/",
-          "camp": "internacional",
-          "position": "editoria",
-          "via": "coleta"
-        }
-      ],
-      "asymmetry": {
-        "flag": false,
-        "note": ""
-      },
-      "latest_source_at": "2026-12-09T18:54:37-03:00",
-      "desdobramento": "Atualização com manchete nova nas últimas 12 horas. Já tinha saído em 2026-12-09-06h."
+      "latest_source_at": "2026-12-10T00:12:17-03:00"
     },
     {
       "id": "2027-ingressos-feira-copa-terca-feminina-comeca-nesta",
       "segment": "esportes",
-      "title": "Fifa anuncia nova venda de ingressos para Copa do Mundo Feminina de 2027",
-      "summary": "A Fifa abrirá nova fase de venda de ingressos para a Copa do Mundo Feminina em 14 de junho. A pré-venda será exclusiva para portadores de cartões Visa e as entradas poderão ser adquiridas online. Será possível adquirir entrada para todos os 64 jogos da competição, inclusive da grande final.",
+      "title": "Ingressos para Copa do Mundo Feminina de 2027 serão vendidos online",
+      "summary": "As vendas serão exclusivamente online, pelo site Fifa e, segundo a federação, é recomendável fazer o cadastro e criar o ID com antecedência para não perder o lugar na fila da pré-venda.",
       "scores": {
-        "cobertura": 7.0,
-        "destaque": 6,
+        "cobertura": 5.0,
+        "destaque": 5,
         "persistencia": 4,
         "peso_voce": 3
       },
-      "score": 5.3,
+      "score": 4.4,
       "outlets": [
         {
-          "name": "CNN Brasil",
-          "url": "https://www.cnnbrasil.com.br/esportes/futebol/copa-do-mundo/fifa-anuncia-nova-venda-de-ingressos-para-copa-do-mundo-feminina/",
-          "camp": "centro",
+          "name": "Meia Hora",
+          "url": "https://www.meiahora.com.br/esportes/2026/12/7330232-veja-como-comprar-ingressos-da-copa-do-mundo-feminina-de-2027-em-nova-leva-da-fifa.html",
+          "camp": "rio",
           "position": "editoria"
         },
         {
@@ -1152,103 +1258,8 @@
           "position": "editoria"
         },
         {
-          "name": "Meia Hora",
-          "url": "https://www.meiahora.com.br/esportes/2026/12/7330232-veja-como-comprar-ingressos-da-copa-do-mundo-feminina-de-2027-em-nova-leva-da-fifa.html",
-          "camp": "rio",
-          "position": "editoria"
-        },
-        {
-          "name": "Zero Hora (GZH)",
-          "url": "https://gauchazh.clicrbs.com.br/esportes/futebol-feminino/noticia/2026/12/copa-do-mundo-feminina-venda-de-ingressos-entra-em-nova-fase-na-segunda-feira-cmxgxhgwb015l016iw1b5wqh8.html",
-          "camp": "regional",
-          "position": "editoria"
-        },
-        {
-          "name": "Estadão",
-          "url": "https://www.estadao.com.br/esportes/futebol/veja-como-comprar-ingressos-copa-do-mundo-feminina-2027-fifa-npres/",
-          "camp": "centro",
-          "position": "editoria"
-        }
-      ],
-      "asymmetry": {
-        "flag": false,
-        "note": ""
-      },
-      "latest_source_at": "2026-12-09T23:41:08-03:00",
-      "desdobramento": "Atualização com manchete nova nas últimas 12 horas. Já tinha saído em 2026-12-08-19h."
-    },
-    {
-      "title": "Sob alerta: Ciclone extratropical deve provocar vendavais em SP e RS e temporais no Rio e Minas nesta quinta; veja previsão",
-      "segment": "rio",
-      "summary": "A formação de um ciclone extratropical deve provocar ventos fortes e aumentar o risco de temporais em diferentes estados nesta quinta-feira. Em São Paulo e no Rio Grande do Sul, as rajadas podem se aproximar ou até ultrapassar os 90 km/h, inclusive nas capitais. O fenômeno também deve favorecer ventos de até 70 km/h no Paraná, enquanto áreas do Rio de Janeiro e de Minas Gerais ficam sob risco de pancadas de chuva intensas.",
-      "outlets": [
-        {
-          "name": "O Globo",
-          "url": "https://oglobo.globo.com/blogs/clima-extremo/noticia/2026/12/10/sob-alerta-ciclone-extratropical-deve-provocar-vendavais-em-sp-e-rs-e-temporais-no-rio-e-minas-nesta-quinta-veja-previsao.ghtml",
-          "camp": "centro",
-          "position": "editoria"
-        }
-      ],
-      "id": "reserva-alerta-ciclone-deve-extratropical-minas-nesta-previsao",
-      "latest_source_at": "2026-12-10T00:00:01-03:00",
-      "scores": {
-        "cobertura": 2.0,
-        "destaque": 5,
-        "persistencia": 4,
-        "peso_voce": 10
-      },
-      "score": 5.0
-    },
-    {
-      "title": "IBGE: mortes crescem mais que nascimentos no Rio de Janeiro em 2025",
-      "segment": "rio",
-      "summary": "Dados mostram que óbitos aumentaram 3% no estado, enquanto registros de nascimentos tiveram alta de 1,3% na comparação com 2024; pesquisa foi divulgada nesta quarta-feira (9).",
-      "outlets": [
-        {
-          "name": "CNN Brasil",
-          "url": "https://www.cnnbrasil.com.br/nacional/sudeste/rj/ibge-mortes-crescem-mais-que-nascimentos-no-rio-de-janeiro-em-2025/",
-          "camp": "centro",
-          "position": "editoria"
-        }
-      ],
-      "id": "reserva-2025-crescem-ibge-janeiro-mortes-nascimentos-rio",
-      "latest_source_at": "2026-12-09T22:22:17-03:00",
-      "scores": {
-        "cobertura": 2.0,
-        "destaque": 5,
-        "persistencia": 4,
-        "peso_voce": 10
-      },
-      "score": 5.0
-    },
-    {
-      "id": "conclui-treinador-danilo-cbf-flamengo-curso-zagueiro",
-      "segment": "esportes",
-      "title": "Danilo, zagueiro do Flamengo, conclui curso da CBF para treinador",
-      "summary": "Ele pode seguir caminho semelhante ao de Filipe Luís no clube.",
-      "scores": {
-        "cobertura": 5.0,
-        "destaque": 6,
-        "persistencia": 4,
-        "peso_voce": 3
-      },
-      "score": 4.6,
-      "outlets": [
-        {
-          "name": "Metrópoles",
-          "url": "https://www.metropoles.com/esportes/danilo-zagueiro-do-flamengo-conclui-curso-da-cbf-para-virar-treinador",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "UOL",
-          "url": "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/09/flamengo-danilo-conclui-curso-da-cbf-para-tirar-licenca-b-de-treinador.ghtm",
-          "camp": "centro-esquerda",
-          "position": "editoria"
-        },
-        {
-          "name": "O Tempo",
-          "url": "https://www.otempo.com.br/sports/futebol-nacional/flamengo/2026/12/9/danilo-conclui-curso-de-treinador-e-pode-seguir-caminho-de-filipe-luis-no-flamengo",
+          "name": "NSC Total",
+          "url": "https://www.nsctotal.com.br/esportes/com-kaka-e-jade-picon-copa-do-mundo-feminina-2027-tera-grupos-definidos-nesta-sexta-feira-veja-potes-do-sorteio",
           "camp": "regional",
           "position": "editoria"
         }
@@ -1257,83 +1268,8 @@
         "flag": false,
         "note": ""
       },
-      "latest_source_at": "2026-12-09T20:53:00-03:00"
-    },
-    {
-      "title": "Câmara do Rio aprova, em 1ª discussão, projeto que cria taxa para turistas",
-      "segment": "rio",
-      "summary": "Por 32 votos a 10, a Câmara Municipal do Rio aprovou, em primeira discussão, o projeto que cria uma taxa para turistas. O texto ainda precisa passar por uma segunda análise do plenário, prevista para esta quinta-feira. A proposta prevê cobrança diária de 20 reais por pessoa no caso de estrangeiros, e de 10 reais para turistas de outros estados do Brasil que se hospedem em hotéis, pousadas e imóveis alugados por temporada.",
-      "outlets": [
-        {
-          "name": "CBN",
-          "url": "https://cbn.globo.com/rio-de-janeiro/noticia/2026/12/09/camara-do-rio-aprova-em-1a-discussao-projeto-que-cria-taxa-para-turistas.ghtml",
-          "camp": "centro",
-          "position": "editoria"
-        }
-      ],
-      "id": "reserva-aprova-camara-cria-discussao-projeto-rio-taxa",
-      "latest_source_at": "2026-12-09T20:54:33-03:00",
-      "scores": {
-        "cobertura": 2.0,
-        "destaque": 3,
-        "persistencia": 4,
-        "peso_voce": 10
-      },
-      "score": 4.5
-    },
-    {
-      "id": "artificial-secretas-inteligencia-cia-china-informacoes-ameri",
-      "segment": "internacional",
-      "title": "CIA compartilha informações secretas da China com empresas americanas de inteligência artificial",
-      "summary": "Empresas investem em capacitação para ampliar o uso da inteligência artificial.",
-      "scores": {
-        "cobertura": 3.5,
-        "destaque": 6,
-        "persistencia": 4,
-        "peso_voce": 3
-      },
-      "score": 4.1,
-      "outlets": [
-        {
-          "name": "G1",
-          "url": "https://g1.globo.com/google/amp/mg/triangulo-mineiro/mg1-uberlandia/video/empresas-investem-em-capacitacao-para-ampliar-uso-da-inteligencia-artificial-15321585.ghtml",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "R7",
-          "url": "https://noticias.r7.com/jr-na-tv/video/cia-compartilha-informacoes-secretas-da-china-com-empresas-americanas-de-inteligencia-artificial-09122026/",
-          "camp": "centro",
-          "position": "editoria"
-        }
-      ],
-      "asymmetry": {
-        "flag": false,
-        "note": ""
-      },
-      "latest_source_at": "2026-12-09T20:44:27-03:00"
-    },
-    {
-      "title": "CEO da Nvidia aceita receber salário de um dólar por ano até 2028 e abre mão de milhões em ações",
-      "segment": "ciencia",
-      "summary": "O CEO da Nvidia, Jensen Huang, aceitou um salário-base anual de um dólar ao retornar ao cargo e perdeu US$ 189 milhões em ações outorgadas cujos direitos ainda não haviam sido consolidados quando ele renunciou no mês passado, informou a empresa nesta quarta-feira. Comum entre os megarricos: a estratégia de Jensen Huang para não pagar impostos cresceu com sua fortuna IA na cultura em 2026: como o cinema viu os bilionários da tecnologia No entanto, a drástica redução salarial terá pouco efeito sob.",
-      "outlets": [
-        {
-          "name": "O Globo",
-          "url": "https://oglobo.globo.com/economia/noticia/2026/12/09/jensen-huang-diretor-da-nvidia-aceita-receber-salario-de-um-dolar-por-ano-ate-2028-e-abre-mao-de-milhoes-em-acoes.ghtml",
-          "camp": "centro",
-          "position": "editoria"
-        }
-      ],
-      "id": "reserva-2028-abre-aceita-acoes-ano-ate-ceo",
-      "latest_source_at": "2026-12-09T23:42:18-03:00",
-      "scores": {
-        "cobertura": 2.0,
-        "destaque": 5,
-        "persistencia": 4,
-        "peso_voce": 6
-      },
-      "score": 4.1
+      "latest_source_at": "2026-12-09T22:06:30-03:00",
+      "desdobramento": "Atualização com manchete nova nas últimas 12 horas. Já tinha saído em 2026-12-09-06h."
     },
     {
       "title": "Finep volta a investir em empresas via fundos e vai aportar R$ 460 milhões",
@@ -1358,39 +1294,29 @@
       "score": 4.1
     },
     {
-      "id": "bate-york-diana-vestido-princesa-recorde-leilao",
-      "segment": "internacional",
-      "title": "Vestido da princesa Diana bate recorde em leilão em Nova York",
-      "summary": "Peça usada pela princesa na noite em que Charles admitiu infidelidade superou em até 48 vezes a estimativa; jaqueta de Michael Jackson foi vendida em Abu Dhabi.",
-      "scores": {
-        "cobertura": 3.5,
-        "destaque": 5,
-        "persistencia": 4,
-        "peso_voce": 3
-      },
-      "score": 3.9,
+      "title": "Práticas regenerativas apontam novos caminhos para o campo",
+      "segment": "ciencia",
+      "summary": "A agricultura regenerativa propõe um novo olhar sobre a produção rural: em vez de apenas explorar os recursos naturais, busca recuperar e revitalizar o solo, preservar a biodiversidade e fortalecer os sistemas produtivos. Esse foi o tema central do XIV Cineagro, que reuniu especialistas para discutir práticas e soluções capazes de conciliar produtividade, conservação ambiental e desenvolvimento econômico. Entre os assuntos debatidos estiveram a pecuári.",
       "outlets": [
         {
-          "name": "Exame",
-          "url": "https://exame.com/casual/vestido-da-vinganca-de-diana-e-arrematado-por-r-41-milhoes-em-nova-york/",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "R7",
-          "url": "https://noticias.r7.com/jr-na-tv/vestido-da-vinganca-da-princesa-diana-e-vendido-por-mais-de-r-30-milhoes-em-leilao-jr24h-shorts-10122026/",
-          "camp": "centro",
+          "name": "Revista Oeste",
+          "url": "https://revistaoeste.com/agronegocio/praticas-regenerativas-apontam-novos-caminhos-para-o-campo/",
+          "camp": "direita",
           "position": "editoria"
         }
       ],
-      "asymmetry": {
-        "flag": false,
-        "note": ""
+      "id": "reserva-apontam-caminhos-campo-novos-praticas-regenerativas",
+      "latest_source_at": "2026-12-09T22:00:00-03:00",
+      "scores": {
+        "cobertura": 2.0,
+        "destaque": 5,
+        "persistencia": 4,
+        "peso_voce": 6
       },
-      "latest_source_at": "2026-12-09T23:38:26-03:00"
+      "score": 4.1
     },
     {
-      "id": "obtem-rescindir-corinthians-contrato-liminar-andre",
+      "id": "andre-rescindir-corinthians-liminar-contrato-obtem",
       "segment": "esportes",
       "title": "André obtém liminar para rescindir contrato com Corinthians",
       "summary": "O Corinthians informou que ainda não foi notificado da decisão. A Justiça do Trabalho decidiu nesta quarta-feira, 9, conceder uma liminar em favor do meio-campista André , cessando seu vínculo com o Corinthians e autorizando que o atleta se transfira para outro clube.",
@@ -1403,15 +1329,15 @@
       "score": 3.9,
       "outlets": [
         {
-          "name": "Meia Hora",
-          "url": "https://www.meiahora.com.br/esportes/2026/12/7330252-andre-obtem-liminar-na-justica-para-rescindir-com-o-corinthians-e-pode-se-transferir-de-graca.html",
-          "camp": "rio",
-          "position": "editoria"
-        },
-        {
           "name": "Estadão",
           "url": "https://www.estadao.com.br/esportes/futebol/andre-obtem-liminar-na-justica-para-rescindir-com-o-corinthians-e-pode-se-transferir-de-graca/",
           "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "Meia Hora",
+          "url": "https://www.meiahora.com.br/esportes/2026/12/7330252-andre-obtem-liminar-na-justica-para-rescindir-com-o-corinthians-e-pode-se-transferir-de-graca.html",
+          "camp": "rio",
           "position": "editoria"
         }
       ],
@@ -1420,38 +1346,81 @@
         "note": ""
       },
       "latest_source_at": "2026-12-09T22:28:40-03:00"
+    },
+    {
+      "id": "estreia-palmeiras-intercontinental-copa-toluca",
+      "segment": "esportes",
+      "title": "Palmeiras vence Toluca e avança na Copa Intercontinental",
+      "summary": "O Palmeiras venceu o Toluca por 2 a 1 no Estádio Jassim Bin Hamad, no Catar, pela Copa Intercontinental. Os gols do time brasileiro foram marcados por Flaco López e Ramón Sosa. O Palmeiras venceu o primeiro desafio na Copa Intercontinental.",
+      "scores": {
+        "cobertura": 3.5,
+        "destaque": 4,
+        "persistencia": 4,
+        "peso_voce": 3
+      },
+      "score": 3.6,
+      "outlets": [
+        {
+          "name": "CBN",
+          "url": "https://cbn.globo.com/esporte/noticia/2026/12/09/palmeiras-vence-toluca-e-avanca-na-copa-intercontinental.ghtml",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "Diário do Poder",
+          "url": "https://diariodopoder.com.br/esporte/e10-esporte/palmeiras-supera-o-cansaco-e-vence-o-toluca-com-estrela-de-sosa-no-catar",
+          "camp": "direita",
+          "position": "editoria"
+        }
+      ],
+      "asymmetry": {
+        "flag": false,
+        "note": ""
+      },
+      "latest_source_at": "2026-12-09T18:54:37-03:00",
+      "desdobramento": "Atualização com manchete nova nas últimas 12 horas. Já tinha saído em 2026-12-09-06h."
     }
   ],
-  "x_trends": [],
+  "x_trends": [
+    {
+      "nome": "Nunes Marques",
+      "volume": null,
+      "posicao": 50,
+      "url": "https://x.com/search?q=Nunes%20Marques",
+      "politico": false,
+      "assunto": "PF envia relatórios com indícios de crimes contra ministros do STF",
+      "hashtag": "",
+      "sobre": "Delegados da Polícia Federal encaminharam ao Supremo Tribunal Federal documentos que apontam possíveis crimes cometidos pelos ministros Alexandre de Moraes, Dias Toffoli e Kassio Nunes Marques, enquanto não há evidências contra André Mendonça. Os documentos se baseiam no conteúdo extraído do celular do dono do Banco Master, Daniel Vorcaro, e foram entregues nesta quarta-feira, 9.",
+      "leitura": "neutro",
+      "uso": "Cobrar o que o fato revela sobre o alcance do Judiciário e das instituições, com o que está na matéria.",
+      "item_id": "ministros-relatorios-indicios-encaminha-apontam-crimes-supre",
+      "apoio_trend": null,
+      "sem_materia": false,
+      "fonte": {
+        "name": "A Tarde",
+        "url": "https://atarde.com.br/politica/pf-aponta-indicios-de-crimes-envolvendo-moraes-toffoli-e-nunes-marques-no-caso-master-1412195",
+        "camp": "regional",
+        "position": "editoria"
+      }
+    }
+  ],
   "x_trends_lista": [
     {
       "nome": "#PremioMultishow",
-      "volume": 27545,
+      "volume": 29659,
       "url": "https://x.com/search?q=%23PremioMultishow",
       "politico": false
     },
     {
-      "nome": "Anitta",
-      "volume": 64674,
-      "url": "https://x.com/search?q=Anitta",
-      "politico": false
-    },
-    {
       "nome": "Camilo Santana",
-      "volume": null,
+      "volume": 10358,
       "url": "https://x.com/search?q=Camilo%20Santana",
       "politico": false
     },
     {
-      "nome": "#ProvaDoFazendeiro",
-      "volume": null,
-      "url": "https://x.com/search?q=%23ProvaDoFazendeiro",
-      "politico": false
-    },
-    {
-      "nome": "Isabel Teixeira",
-      "volume": null,
-      "url": "https://x.com/search?q=Isabel%20Teixeira",
+      "nome": "Anitta",
+      "volume": 68343,
+      "url": "https://x.com/search?q=Anitta",
       "politico": false
     },
     {
@@ -1467,21 +1436,57 @@
       "politico": false
     },
     {
+      "nome": "Listing ID",
+      "volume": null,
+      "url": "https://x.com/search?q=Listing%20ID",
+      "politico": false
+    },
+    {
       "nome": "JYPE PROTECT LEE KNOW",
       "volume": null,
       "url": "https://x.com/search?q=JYPE%20PROTECT%20LEE%20KNOW",
       "politico": false
     },
     {
+      "nome": "#ProvaDoFazendeiro",
+      "volume": null,
+      "url": "https://x.com/search?q=%23ProvaDoFazendeiro",
+      "politico": false
+    },
+    {
+      "nome": "Isabel Teixeira",
+      "volume": null,
+      "url": "https://x.com/search?q=Isabel%20Teixeira",
+      "politico": false
+    },
+    {
+      "nome": "Pedro Sampaio",
+      "volume": null,
+      "url": "https://x.com/search?q=Pedro%20Sampaio",
+      "politico": false
+    },
+    {
+      "nome": "Under 100",
+      "volume": 10266,
+      "url": "https://x.com/search?q=Under%20100",
+      "politico": false
+    },
+    {
+      "nome": "two strangers",
+      "volume": null,
+      "url": "https://x.com/search?q=two%20strangers",
+      "politico": false
+    },
+    {
       "nome": "Melody",
-      "volume": 37967,
+      "volume": 38183,
       "url": "https://x.com/search?q=Melody",
       "politico": false
     },
     {
-      "nome": "Alceu Valença",
+      "nome": "Casa Civil",
       "volume": null,
-      "url": "https://x.com/search?q=Alceu%20Valen%C3%A7a",
+      "url": "https://x.com/search?q=Casa%20Civil",
       "politico": false
     },
     {
@@ -1491,21 +1496,9 @@
       "politico": false
     },
     {
-      "nome": "PEÃO TODO TATUADO",
-      "volume": null,
-      "url": "https://x.com/search?q=PE%C3%83O%20TODO%20TATUADO",
-      "politico": false
-    },
-    {
-      "nome": "Tadeu",
-      "volume": null,
-      "url": "https://x.com/search?q=Tadeu",
-      "politico": false
-    },
-    {
-      "nome": "Isma",
-      "volume": null,
-      "url": "https://x.com/search?q=Isma",
+      "nome": "mack",
+      "volume": 21763,
+      "url": "https://x.com/search?q=mack",
       "politico": false
     },
     {
@@ -1515,63 +1508,15 @@
       "politico": false
     },
     {
-      "nome": "Daniela Mercury",
+      "nome": "PEÃO TODO TATUADO",
       "volume": null,
-      "url": "https://x.com/search?q=Daniela%20Mercury",
+      "url": "https://x.com/search?q=PE%C3%83O%20TODO%20TATUADO",
       "politico": false
     },
     {
-      "nome": "Aurora",
-      "volume": 45568,
-      "url": "https://x.com/search?q=Aurora",
-      "politico": false
-    },
-    {
-      "nome": "Chico Chico",
-      "volume": 50312,
-      "url": "https://x.com/search?q=Chico%20Chico",
-      "politico": false
-    },
-    {
-      "nome": "Duquesa",
+      "nome": "isma",
       "volume": null,
-      "url": "https://x.com/search?q=Duquesa",
-      "politico": false
-    },
-    {
-      "nome": "Listing ID",
-      "volume": null,
-      "url": "https://x.com/search?q=Listing%20ID",
-      "politico": false
-    },
-    {
-      "nome": "Jetski",
-      "volume": null,
-      "url": "https://x.com/search?q=Jetski",
-      "politico": false
-    },
-    {
-      "nome": "Viviane Batidão",
-      "volume": null,
-      "url": "https://x.com/search?q=Viviane%20Batid%C3%A3o",
-      "politico": false
-    },
-    {
-      "nome": "O Jão",
-      "volume": 41830,
-      "url": "https://x.com/search?q=O%20J%C3%A3o",
-      "politico": false
-    },
-    {
-      "nome": "Só Pra Tu",
-      "volume": null,
-      "url": "https://x.com/search?q=S%C3%B3%20Pra%20Tu",
-      "politico": false
-    },
-    {
-      "nome": "Chitãozinho",
-      "volume": null,
-      "url": "https://x.com/search?q=Chit%C3%A3ozinho",
+      "url": "https://x.com/search?q=isma",
       "politico": false
     },
     {
@@ -1581,27 +1526,63 @@
       "politico": false
     },
     {
-      "nome": "Gospel",
-      "volume": 18137,
-      "url": "https://x.com/search?q=Gospel",
+      "nome": "$UBF",
+      "volume": null,
+      "url": "https://x.com/search?q=%24UBF",
       "politico": false
     },
     {
-      "nome": "Equilibrivm Tour",
+      "nome": "Bidon",
       "volume": null,
-      "url": "https://x.com/search?q=Equilibrivm%20Tour",
+      "url": "https://x.com/search?q=Bidon",
       "politico": false
     },
     {
-      "nome": "Under 100",
-      "volume": null,
-      "url": "https://x.com/search?q=Under%20100",
+      "nome": "Aurora",
+      "volume": 46420,
+      "url": "https://x.com/search?q=Aurora",
       "politico": false
     },
     {
-      "nome": "two strangers",
+      "nome": "Under 50",
       "volume": null,
-      "url": "https://x.com/search?q=two%20strangers",
+      "url": "https://x.com/search?q=Under%2050",
+      "politico": false
+    },
+    {
+      "nome": "Jetski",
+      "volume": null,
+      "url": "https://x.com/search?q=Jetski",
+      "politico": false
+    },
+    {
+      "nome": "Daniela Mercury",
+      "volume": null,
+      "url": "https://x.com/search?q=Daniela%20Mercury",
+      "politico": false
+    },
+    {
+      "nome": "Duquesa",
+      "volume": null,
+      "url": "https://x.com/search?q=Duquesa",
+      "politico": false
+    },
+    {
+      "nome": "marisa monte",
+      "volume": null,
+      "url": "https://x.com/search?q=marisa%20monte",
+      "politico": false
+    },
+    {
+      "nome": "EQUILIBRIVM",
+      "volume": null,
+      "url": "https://x.com/search?q=EQUILIBRIVM",
+      "politico": false
+    },
+    {
+      "nome": "Trabalhadores",
+      "volume": 10574,
+      "url": "https://x.com/search?q=Trabalhadores",
       "politico": false
     }
   ],
