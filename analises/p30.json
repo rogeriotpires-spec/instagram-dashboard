@@ -1,47 +1,47 @@
 {
-  "generated": "2026-12-09T05:40:34-03:00",
+  "generated": "2026-12-10T05:40:32-03:00",
   "dias": 30,
   "period": {
-    "start": "2026-11-09",
-    "end": "2026-12-08"
+    "start": "2026-11-10",
+    "end": "2026-12-09"
   },
-  "compare": "2026-10-10 a 2026-11-08",
-  "headline": "No período de 09/11 a 08/12/2026, você teve 4.945.440 views e 89.031 shares, com queda de 74,8% nas views e 77,1% nos shares em relação ao mês anterior.",
+  "compare": "2026-10-11 a 2026-11-09",
+  "headline": "Nos últimos 30 dias, 5.235.685 views, 91.573 shares e 19.178 comentários, com queda de 73,5% nas views e 76,7% nos shares.",
   "kpis": [
     {
       "label": "Views recebidas pela conta",
-      "value": "4,95 mi",
-      "delta": "−74,8%",
+      "value": "5,24 mi",
+      "delta": "−73,5%",
       "dir": "down"
     },
     {
       "label": "Novos seguidores",
-      "value": "4.147",
-      "delta": "−87,8%",
+      "value": "4.818",
+      "delta": "−85,9%",
       "dir": "down"
     },
     {
       "label": "Deixaram de seguir",
-      "value": "1.387",
-      "delta": "−18,8%",
+      "value": "1.380",
+      "delta": "−20,6%",
       "dir": "up"
     },
     {
       "label": "Compartilhamentos recebidos",
-      "value": "89.031",
-      "delta": "−77,1%",
+      "value": "91.573",
+      "delta": "−76,7%",
       "dir": "down"
     },
     {
       "label": "Comentários recebidos",
-      "value": "19.162",
-      "delta": "−40,1%",
+      "value": "19.178",
+      "delta": "−40,6%",
       "dir": "down"
     },
     {
-      "label": "Alcance médio por dia",
-      "value": "38.089",
-      "delta": "−81,5%",
+      "label": "Salvamentos recebidos",
+      "value": "11.601",
+      "delta": "−80%",
       "dir": "down"
     }
   ],
@@ -50,63 +50,62 @@
       "title": "O que funcionou",
       "status": "warn",
       "status_label": "Ajustar",
-      "diagnosis": "Posts como Df-_XyhsPuG (524.050 views) e DgtByxsNrri (157.273 views) tiveram bom desempenho, mas a mediana geral de views caiu para 10.221, indicando queda na consistência.",
+      "diagnosis": "O reel 'Engraçadinhos?' (Df-_XyhsPuG) teve 524.128 views e 12.315 shares, sendo destaque apesar da queda geral.",
       "actions": [
-        "Reforce a frequência de publicações",
-        "Invista em reels com temas políticos fortes",
-        "Aposte em formatos variados, incluindo imagens e carrosséis",
-        "Analise horários com maior mediana de views"
+        "Analise o que gerou sucesso neste post para replicar.",
+        "Reforce temas políticos com apelo emocional.",
+        "Aposte em reels curtos e impactantes.",
+        "Revise a frequência de publicações para evitar saturação."
       ],
       "posts": [
-        "Df-_XyhsPuG",
-        "DgtByxsNrri"
+        "Df-_XyhsPuG"
       ]
     },
     {
       "title": "O que não funcionou",
       "status": "bad",
       "status_label": "Atenção",
-      "diagnosis": "Saves caíram 80,3% e alcance médio diário 81,5%. Posts como Dgqc7_Wttpl tiveram apenas 341 views, mostrando queda em conteúdos de retrospectiva.",
+      "diagnosis": "As views caíram 73,5% e os shares 76,7%, indicando queda significativa no alcance e engajamento geral.",
       "actions": [
-        "Revise conteúdos que não geram engajamento",
-        "Inove no formato dos vídeos curtos",
-        "Estimule saves com chamadas específicas",
-        "Aumente a diversidade temática"
+        "Revise a estratégia de conteúdo e formatos.",
+        "Aumente a frequência de posts para recuperar alcance.",
+        "Invista em conteúdos que gerem mais compartilhamentos.",
+        "Considere campanhas para atrair seguidores."
       ],
       "posts": [
-        "Dgqc7_Wttpl"
+        "Dgqc7_Wttpl",
+        "Dgdr3BhNhzx",
+        "DgvtZksNn-N"
       ]
     },
     {
-      "title": "Maior queda: Alcance médio diário",
+      "title": "Maior mudança: Queda em novos seguidores",
       "status": "bad",
       "status_label": "Atenção",
-      "diagnosis": "Alcance médio diário caiu 81,5%, para 38.089 contas, refletindo menor exposição dos posts no período.",
+      "diagnosis": "Novos seguidores caíram 85,9%, com apenas 4.818 em 29 dias, sinalizando perda de atração.",
       "actions": [
-        "Otimize horários de postagem",
-        "Use hashtags relevantes e atuais",
-        "Promova interações para ampliar alcance",
-        "Avalie o uso de anúncios pagos"
+        "Crie conteúdos que incentivem o follow.",
+        "Use chamadas para ação claras para seguir.",
+        "Analise o perfil dos seguidores perdidos.",
+        "Promova interações para fidelizar seguidores."
       ],
       "posts": [
-        "Df-_XyhsPuG",
-        "DgtByxsNrri"
+        "DgFjjHAt7c_"
       ]
     },
     {
-      "title": "Maior queda: Novos seguidores",
+      "title": "Maior mudança: Queda no alcance médio diário",
       "status": "bad",
       "status_label": "Atenção",
-      "diagnosis": "Novos seguidores caíram 87,8%, com apenas 4.147 no mês, indicando perda de atração para novos públicos.",
+      "diagnosis": "O alcance médio diário caiu 78,8%, para 43.972 contas, reduzindo o público potencial.",
       "actions": [
-        "Crie campanhas para atrair seguidores",
-        "Use conteúdos exclusivos para seguidores",
-        "Incentive indicações e compartilhamentos",
-        "Analise perfil dos seguidores atuais"
+        "Publique em horários de maior audiência.",
+        "Use hashtags e parcerias para ampliar alcance.",
+        "Invista em conteúdos virais e compartilháveis.",
+        "Monitore o desempenho para ajustes rápidos."
       ],
       "posts": [
-        "DgFjjHAt7c_",
-        "Df8HkZuNtxs"
+        "Df-_XyhsPuG"
       ]
     }
   ]
