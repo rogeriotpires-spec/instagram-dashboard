@@ -1,22 +1,22 @@
 {
-  "collected_at": "2026-12-11T04:34:55-03:00",
-  "generated": "2026-12-11T04:37:21-03:00",
+  "collected_at": "2026-12-11T05:00:48-03:00",
+  "generated": "2026-12-11T05:04:16-03:00",
   "gerador": "ia",
-  "modelo": "gpt-4.1-mini, gpt-4.1",
-  "headline": "Câmara aprova em primeiro turno PEC do ajuste fiscal e projeto que taxa big techs e bancos; texto segue para sanção; Fachin devolve relatoria do caso Master para André Mendonça no STF; Lula convida Rafael Fonteles para Ministério da Educação no quarto mandato",
+  "modelo": "gpt-4.1-mini",
+  "headline": "Câmara aprova em primeiro turno PEC do ajuste fiscal que inclui corte de emendas e retoma doações de empresas a campanhas; Fachin devolve relatoria do caso Master para André Mendonça; Câmara aprova projeto que aumenta receitas com taxação de big techs, bancos e investimentos isentos",
   "top": [
+    "turno-pec-fiscal-corte-empresas-primeiro-aprova-ajuste",
+    "caso-relatoria-master-andre-fachin-mendonca-devolve",
     "taxacao-camara-big-produtores-fiscal-aprova-projeto-urgencia",
-    "stf-relatoria-fachin-caso-devolve-andre-mendonca-master",
-    "educacao-assumir-favorito-fonteles-ministerio-fazenda-preter",
-    "turistas-ate-camara-aprova-taxa-diaria-rio",
-    "mandato-diplomados-presidencial-tse-alckmin-sao-lula"
+    "ate-aprova-diaria-rio-turistas-taxa-camara",
+    "educacao-assumir-favorito-fonteles-ministerio-fazenda-preter"
   ],
   "items": [
     {
-      "id": "taxacao-camara-big-produtores-fiscal-aprova-projeto-urgencia",
+      "id": "turno-pec-fiscal-corte-empresas-primeiro-aprova-ajuste",
       "segment": "politica",
-      "title": "Câmara aprova em primeiro turno PEC do ajuste fiscal e projeto que taxa big techs e bancos; texto segue para sanção",
-      "summary": "A Câmara dos Deputados aprovou em primeiro turno a PEC do ajuste fiscal proposta pelo governo Lula. A Câmara dos Deputados e o Senado Federal aprovaram nesta quinta-feira o projeto de lei que reúne as medidas de aumento de arrecadação da segunda etapa do ajuste fiscal do governo Lula. O texto seguiu para sanção do presidente Luiz Inácio Lula da Silva.",
+      "title": "Câmara aprova em primeiro turno PEC do ajuste fiscal que inclui corte de emendas e retoma doações de empresas a campanhas",
+      "summary": "A Câmara dos Deputados aprovou em primeiro turno a PEC do ajuste fiscal proposta pelo governo Lula. O texto prevê corte de 10% nas emendas parlamentares e abre caminho para a retomada das doações de empresas a campanhas eleitorais. A Câmara vota nesta sexta-feira uma alteração ao texto-base da PEC do ajuste fiscal que libera a doação de empresas na campanha eleitoral e retira trava elaborada pelo Senado para essa modalidade de contribuição privada.",
       "scores": {
         "cobertura": 10,
         "destaque": 8,
@@ -26,9 +26,21 @@
       "score": 8.3,
       "outlets": [
         {
-          "name": "InfoMoney",
-          "url": "https://www.infomoney.com.br/politica/camara-aprova-pec-do-ajuste-fiscal-proposta-pelo-governo-lula/",
+          "name": "Revista Oeste",
+          "url": "https://revistaoeste.com/politica/camara-conclui-votacao-do-projeto-de-ajuste-fiscal-do-governo-lula/",
+          "camp": "direita",
+          "position": "editoria"
+        },
+        {
+          "name": "Valor Econômico",
+          "url": "https://valor.globo.com/politica/noticia/2026/12/11/cmara-aprova-pl-fiscal-e-rejeita-mudanas-do-senado-sobre-bancos-e-big-techs.ghtml",
           "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "Brasil 247",
+          "url": "https://www.brasil247.com/brasil/camara-retoma-hoje-votacao-da-pec-do-ajuste-fiscal/",
+          "camp": "esquerda",
           "position": "editoria"
         },
         {
@@ -39,50 +51,8 @@
         },
         {
           "name": "R7",
-          "url": "https://noticias.r7.com/brasilia/camara-conclui-votacao-de-ajuste-fiscal-que-taxa-big-techs-projeto-vai-a-sancao-11122026/",
+          "url": "https://noticias.r7.com/brasilia/camara-aprova-pec-do-ajuste-fiscal-11122026/",
           "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "Jovem Pan",
-          "url": "https://jovempan.com.br/politica/camara-valida-mudancas-feitas-pelo-senado-no-pl-do-ajuste-fiscal/",
-          "camp": "direita",
-          "position": "editoria"
-        },
-        {
-          "name": "Brasil 247",
-          "url": "https://www.brasil247.com/brasil/camara-retoma-hoje-votacao-da-pec-do-ajuste-fiscal/",
-          "camp": "esquerda",
-          "position": "editoria"
-        },
-        {
-          "name": "Gazeta do Povo",
-          "url": "https://www.gazetadopovo.com.br/economia/apos-mudancas-do-senado-camara-aprova-projeto-que-taxa-big-techs-e-titulos-do-agro/",
-          "camp": "direita",
-          "position": "editoria"
-        },
-        {
-          "name": "JOTA",
-          "url": "https://www.jota.info/legislativo/senado-aprova-pl-do-ajuste-fiscal-que-volta-a-camara-veja-o-que-mudou",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "Correio do Povo",
-          "url": "https://www.correiodopovo.com.br/not%C3%ADcias/pol%C3%ADtica/saiba-como-votaram-os-deputados-gaucho-na-pec-do-ajuste-fiscal-1.1772208",
-          "camp": "regional",
-          "position": "editoria"
-        },
-        {
-          "name": "NSC Total",
-          "url": "https://www.nsctotal.com.br/politica/ajuste-fiscal-senado-aprova-pacote-que-taxa-big-techs-eleva-imposto-dos-bancos-e-muda-regras-para-investidores",
-          "camp": "regional",
-          "position": "editoria"
-        },
-        {
-          "name": "CartaCapital",
-          "url": "https://www.cartacapital.com.br/politica/camara-aprova-projeto-do-ajuste-fiscal-que-taxa-big-techs-e-aumenta-tributo-de-bancos/",
-          "camp": "esquerda",
           "position": "editoria"
         },
         {
@@ -92,26 +62,62 @@
           "position": "editoria"
         },
         {
-          "name": "Terra",
-          "url": "https://www.terra.com.br/economia/camara-aprova-projeto-que-taxa-big-techs-bancos-e-titulos-hoje-isentos-texto-vai-a-sancao,efdfb0f6cd1fedfc1b5f2a11d54a664bmwavcjjy.html",
+          "name": "Jovem Pan",
+          "url": "https://jovempan.com.br/politica/camara-aprova-em-primeiro-turno-pec-de-ajuste-fiscal-do-governo-lula/",
+          "camp": "direita",
+          "position": "editoria"
+        },
+        {
+          "name": "Agência Brasil",
+          "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/camara-comeca-analisar-pec-do-ajuste-fiscal",
+          "camp": "estatal",
+          "position": "editoria"
+        },
+        {
+          "name": "CNN Brasil",
+          "url": "https://www.cnnbrasil.com.br/politica/camara-aprova-texto-do-ajuste-fiscal-que-taxa-big-techs-texto-vai-a-sancao/",
           "camp": "centro",
           "position": "editoria"
         },
         {
-          "name": "Veja",
-          "url": "https://veja.abril.com.br/economia/camara-aprova-pec-do-ajuste-fiscal/",
+          "name": "Folha de S.Paulo",
+          "url": "https://www1.folha.uol.com.br/poder/2026/12/entenda-como-pec-do-ajuste-fiscal-pode-restabelecer-doacoes-de-empresas-a-campanhas-eleitorais.shtml",
+          "camp": "centro-esquerda",
+          "position": "editoria"
+        },
+        {
+          "name": "CartaCapital",
+          "url": "https://www.cartacapital.com.br/politica/camara-aprova-projeto-do-ajuste-fiscal-que-taxa-big-techs-e-aumenta-tributo-de-bancos/",
+          "camp": "esquerda",
+          "position": "editoria"
+        },
+        {
+          "name": "Estadão",
+          "url": "https://www.estadao.com.br/economia/camara-aprova-em-1-turno-pec-que-corta-10-de-emendas-e-retoma-doacoes-de-empresas-a-campanhas/",
           "camp": "centro",
           "position": "editoria"
         },
         {
-          "name": "Extra",
-          "url": "https://extra.globo.com/economia/noticia/2026/12/pec-do-ajuste-fiscal-abre-brecha-para-governo-protelar-pagamento-de-precatorios-na-area-da-previdencia.ghtml",
-          "camp": "rio",
+          "name": "Poder360",
+          "url": "https://www.poder360.com.br/poder-congresso/saiba-como-cada-deputado-votou-no-texto-base-da-pec-do-ajuste-fiscal/",
+          "camp": "centro",
           "position": "editoria"
         },
         {
-          "name": "Congresso em Foco",
-          "url": "https://www.congressoemfoco.com.br/noticia/132382/ao-vivo-camara-inicia-discussao-da-pec-do-ajuste-fiscal",
+          "name": "Metrópoles",
+          "url": "https://www.metropoles.com/brasil/camara-analisa-pec-do-ajuste-fiscal-em-2-turno-nesta-sexta",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "Gazeta do Povo",
+          "url": "https://www.gazetadopovo.com.br/republica/senado-aprova-ajuste-fiscal-primeiro-turno-mudancas-camilo-santana/",
+          "camp": "direita",
+          "position": "editoria"
+        },
+        {
+          "name": "O Globo",
+          "url": "https://oglobo.globo.com/politica/noticia/2026/12/11/camara-vota-alteracao-na-pec-do-ajuste-fiscal-de-olho-na-liberacao-total-de-doacao-de-empresas-a-campanhas.ghtml",
           "camp": "centro",
           "position": "editoria"
         },
@@ -122,21 +128,15 @@
           "position": "editoria"
         },
         {
-          "name": "Metrópoles",
-          "url": "https://www.metropoles.com/brasil/ajuste-fiscal-entenda-o-que-diz-pl-que-taxa-big-techs-aprovado-na-camara",
+          "name": "Congresso em Foco",
+          "url": "https://www.congressoemfoco.com.br/noticia/132382/ao-vivo-camara-inicia-discussao-da-pec-do-ajuste-fiscal",
           "camp": "centro",
           "position": "editoria"
         },
         {
-          "name": "Agência Brasil",
-          "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/camara-comeca-analisar-pec-do-ajuste-fiscal",
-          "camp": "estatal",
-          "position": "editoria"
-        },
-        {
-          "name": "Folha de S.Paulo",
-          "url": "https://www1.folha.uol.com.br/poder/2026/12/ala-do-governo-lula-critica-conducao-de-camilo-na-pec-do-ajuste-fiscal-e-liga-alerta-sobre-casa-civil.shtml",
-          "camp": "centro-esquerda",
+          "name": "Correio do Povo",
+          "url": "https://www.correiodopovo.com.br/not%C3%ADcias/pol%C3%ADtica/senado-rejeita-dois-destaques-e-conclui-votacao-de-ajuste-fiscal-1.1772089",
+          "camp": "regional",
           "position": "editoria"
         },
         {
@@ -146,32 +146,14 @@
           "position": "editoria"
         },
         {
-          "name": "Poder360",
-          "url": "https://www.poder360.com.br/poder-congresso/camara-aprova-pl-do-ajuste-fiscal-e-mantem-tributacao-de-fiagro/",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "Revista Oeste",
-          "url": "https://revistaoeste.com/politica/camara-conclui-votacao-do-projeto-de-ajuste-fiscal-do-governo-lula/",
-          "camp": "direita",
+          "name": "Extra",
+          "url": "https://extra.globo.com/economia/noticia/2026/12/pec-do-ajuste-fiscal-abre-brecha-para-governo-protelar-pagamento-de-precatorios-na-area-da-previdencia.ghtml",
+          "camp": "rio",
           "position": "editoria"
         },
         {
           "name": "G1",
-          "url": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/10/mata-maravilha-camara-do-rio-aprova-em-segunda-discussao-projeto-que-preve-torres-de-80-andares-na-zona-portuaria.ghtml",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "O Antagonista",
-          "url": "https://oantagonista.com.br/brasil/camara-do-rio-aprova-taxa-diaria-para-turistas/",
-          "camp": "centro-direita",
-          "position": "editoria"
-        },
-        {
-          "name": "Estadão",
-          "url": "https://www.estadao.com.br/economia/camara-aprova-projeto-que-taxa-big-techs-bancos-e-titulos-hoje-isentos-texto-vai-a-sancao/",
+          "url": "https://g1.globo.com/politica/noticia/2026/12/11/apos-mudancas-no-senado-camara-aprova-texto-base-do-projeto-taxacao-das-big-techs-com-receita-de-r-18-bilhoes-para-o-governo.ghtml",
           "camp": "centro",
           "position": "editoria"
         },
@@ -182,54 +164,21 @@
           "position": "editoria"
         },
         {
-          "name": "Diário do Rio",
-          "url": "https://diariodorio.com/turismo-e-viagem/2026/12/11/camara-do-rio-aprova-a-taxa-via-sustentavel-para-turistas-hospedados-no-rio.html",
-          "camp": "rio",
-          "position": "editoria"
-        },
-        {
-          "name": "Exame",
-          "url": "https://exame.com/brasil/senado-aprova-projeto-taxacao-big-techs-bancos-lci-lca/",
+          "name": "JOTA",
+          "url": "https://www.jota.info/legislativo/camara-reverte-restricao-a-beneficio-para-bancos-no-pl-do-ajuste-fiscal-projeto-vai-a-sancao",
           "camp": "centro",
           "position": "editoria"
         },
         {
-          "name": "O Dia",
-          "url": "https://odia.ig.com.br/rio-de-janeiro/2026/12/amp/7330533-camara-do-rio-aprova-projeto-que-amplia-fiscalizacao-de-helicopteros.html",
-          "camp": "rio",
-          "position": "editoria"
-        },
-        {
-          "name": "O Globo",
-          "url": "https://oglobo.globo.com/rio/noticia/2026/12/10/camara-do-rio-aprova-em-definitivo-projeto-mata-maravilha-que-preve-torres-de-ate-80-andares-na-zona-portuaria.ghtml",
+          "name": "InfoMoney",
+          "url": "https://www.infomoney.com.br/politica/camara-aprova-pec-do-ajuste-fiscal-proposta-pelo-governo-lula/",
           "camp": "centro",
           "position": "editoria"
         },
         {
-          "name": "Pleno.News",
-          "url": "https://pleno.news/brasil/cidades/camara-do-rio-aprova-taxa-de-ate-r-20-por-diaria-para-turistas.html",
-          "camp": "direita",
-          "position": "editoria",
-          "via": "coleta"
-        },
-        {
-          "name": "Meia Hora",
-          "url": "https://www.meiahora.com.br/geral/2026/12/7330582-camara-do-rio-aprova-taxa-para-turistas-que-se-hospedarem-na-cidade.html",
-          "camp": "rio",
-          "position": "editoria",
-          "via": "coleta"
-        },
-        {
-          "name": "O Tempo",
-          "url": "https://www.otempo.com.br/brasil/2026/12/10/camara-do-rio-aprova-cobranca-de-taxa-de-turismo-saiba-valor",
-          "camp": "regional",
-          "position": "editoria",
-          "via": "coleta"
-        },
-        {
-          "name": "O Povo",
-          "url": "https://www.opovo.com.br/noticias/brasil/2026/12/10/camara-do-rio-aprova-taxa-para-turistas-que-se-hospedarem-na-cidade.html",
-          "camp": "regional",
+          "name": "Veja",
+          "url": "https://veja.abril.com.br/economia/camara-aprova-pec-do-ajuste-fiscal/",
+          "camp": "centro",
           "position": "editoria",
           "via": "coleta"
         }
@@ -238,14 +187,14 @@
         "flag": false,
         "note": ""
       },
-      "latest_source_at": "2026-12-11T04:17:26-03:00",
-      "desdobramento": "Atualização com manchete nova nas últimas 12 horas. Já tinha saído em 2026-12-10-06h."
+      "latest_source_at": "2026-12-11T05:00:01-03:00",
+      "desdobramento": "Câmara concluiu votação do projeto de ajuste fiscal e texto segue para sanção presidencial"
     },
     {
-      "id": "stf-relatoria-fachin-caso-devolve-andre-mendonca-master",
+      "id": "caso-relatoria-master-andre-fachin-mendonca-devolve",
       "segment": "politica",
-      "title": "Fachin devolve relatoria do caso Master para André Mendonça no STF",
-      "summary": "O presidente do Supremo Tribunal Federal, Edson Fachin, devolveu ao ministro André Mendonça a relatoria das investigações do caso Master. Mendonça retoma o comando das apurações relacionadas ao suposto esquema de fraude no banco de Daniel Vorcaro. Presidente do STF havia mantido investigação sob sua responsabilidade de forma provisória desde setembro.",
+      "title": "Fachin devolve relatoria do caso Master para André Mendonça",
+      "summary": "O presidente do STF, Edson Fachin, devolveu ao ministro André Mendonça a relatoria das investigações do caso Master. Fachin enviou à PGR novos relatórios da Polícia Federal relacionados ao caso. Presidente do STF havia mantido investigação sob sua responsabilidade de forma provisória desde setembro.",
       "scores": {
         "cobertura": 10,
         "destaque": 8,
@@ -255,38 +204,14 @@
       "score": 8.3,
       "outlets": [
         {
-          "name": "Congresso em Foco",
-          "url": "https://www.congressoemfoco.com.br/noticia/132383/fachin-devolve-relatoria-do-caso-master-a-andre-mendonca",
+          "name": "JOTA",
+          "url": "https://www.jota.info/stf/do-supremo/fachin-devolve-caso-master-para-mendonca-mas-deixa-caso-de-ministros-na-presidencia",
           "camp": "centro",
           "position": "editoria"
         },
         {
-          "name": "Valor Econômico",
-          "url": "https://valor.globo.com/politica/noticia/2026/12/10/stf-fachin-devolve-caso-master-a-andre-mendonca.ghtml",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "UOL",
-          "url": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/10/fachin-devolve-caso-master-para-andre-mendonca.ghtm",
-          "camp": "centro-esquerda",
-          "position": "editoria"
-        },
-        {
-          "name": "SBT News",
-          "url": "https://sbtnews.sbt.com.br/noticia/politica/fachin-devolve-caso-banco-master-a-andre-mendonca",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "Diário do Poder",
-          "url": "https://diariodopoder.com.br/brasil-e-regioes/ttc-brasil/vai-que-e-tua-mendonca-fachin-devolve-caso-master-ao-relator-unico-sem-rabo-preso-com-vorcaro",
-          "camp": "direita",
-          "position": "editoria"
-        },
-        {
-          "name": "Jovem Pan",
-          "url": "https://jovempan.com.br/politica/fachin-devolve-relatoria-do-caso-master-a-andre-mendonca/",
+          "name": "Revista Oeste",
+          "url": "https://revistaoeste.com/politica/andre-mendonca-recebe-de-volta-a-relatoria-do-master/",
           "camp": "direita",
           "position": "editoria"
         },
@@ -303,26 +228,26 @@
           "position": "editoria"
         },
         {
-          "name": "Portal iG",
-          "url": "https://ultimosegundo.ig.com.br/2026-12-10/fachin-devolve-relatoria-caso-banco-master-andre-mendonca.html",
+          "name": "ND Mais",
+          "url": "https://ndmais.com.br/justica/edson-fachin-devolve-relatoria-da-investigacao-sobre-o-banco-master-a-andre-mendonca/",
+          "camp": "regional",
+          "position": "editoria"
+        },
+        {
+          "name": "Gazeta do Povo",
+          "url": "https://www.gazetadopovo.com.br/republica/fachin-envia-a-pgr-novos-relatorios-da-pf-sobre-citacoes-a-ministros-no-caso-master/",
+          "camp": "direita",
+          "position": "editoria"
+        },
+        {
+          "name": "Congresso em Foco",
+          "url": "https://www.congressoemfoco.com.br/noticia/132383/fachin-devolve-relatoria-do-caso-master-a-andre-mendonca",
           "camp": "centro",
           "position": "editoria"
         },
         {
-          "name": "R7",
-          "url": "https://noticias.r7.com/jr-24h/boletim-jr-24h/video/relatoria-da-investigacao-do-caso-master-volta-para-andre-mendonca-no-stf-11122026/",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "Correio Braziliense",
-          "url": "https://www.correiobraziliense.com.br/politica/2026/12/7552737-fachin-devolve-relatoria-do-master-a-mendonca-mas-fica-com-processo-de-ministros.html",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "Gazeta de Alagoas",
-          "url": "https://www.gazetaweb.com/noticias/politica/fachin-devolve-a-andre-mendonca-relatoria-da-investigacao-do-banco-master-964635",
+          "name": "NSC Total",
+          "url": "https://www.nsctotal.com.br/justica/andre-mendonca-volta-a-ser-relator-do-caso-master-apos-decisao-de-fachin",
           "camp": "regional",
           "position": "editoria"
         },
@@ -330,24 +255,6 @@
           "name": "CBN",
           "url": "https://cbn.globo.com/politica/noticia/2026/12/10/caso-master-edson-fachin-devolve-investigacao-a-andre-mendonca.ghtml",
           "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "Revista Oeste",
-          "url": "https://revistaoeste.com/politica/andre-mendonca-recebe-de-volta-a-relatoria-do-master/",
-          "camp": "direita",
-          "position": "editoria"
-        },
-        {
-          "name": "Poder360",
-          "url": "https://www.poder360.com.br/poder-justica/fachin-devolve-caso-master-a-andre-mendonca/",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "ND Mais",
-          "url": "https://ndmais.com.br/justica/edson-fachin-devolve-relatoria-da-investigacao-sobre-o-banco-master-a-andre-mendonca/",
-          "camp": "regional",
           "position": "editoria"
         },
         {
@@ -363,14 +270,51 @@
           "position": "editoria"
         },
         {
-          "name": "Gazeta do Povo",
-          "url": "https://www.gazetadopovo.com.br/republica/fachin-devolve-caso-master-para-andre-mendonca/",
+          "name": "Valor Econômico",
+          "url": "https://valor.globo.com/politica/noticia/2026/12/10/stf-fachin-devolve-caso-master-a-andre-mendonca.ghtml",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "Jovem Pan",
+          "url": "https://jovempan.com.br/politica/fachin-devolve-relatoria-do-caso-master-a-andre-mendonca/",
           "camp": "direita",
           "position": "editoria"
         },
         {
-          "name": "JOTA",
-          "url": "https://www.jota.info/stf/do-supremo/fachin-devolve-caso-master-para-mendonca-mas-deixa-caso-de-ministros-na-presidencia",
+          "name": "Poder360",
+          "url": "https://www.poder360.com.br/poder-justica/fachin-devolve-caso-master-a-andre-mendonca/",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "Portal iG",
+          "url": "https://ultimosegundo.ig.com.br/2026-12-10/fachin-devolve-relatoria-caso-banco-master-andre-mendonca.html",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "UOL",
+          "url": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/10/fachin-devolve-caso-master-para-andre-mendonca.ghtm",
+          "camp": "centro-esquerda",
+          "position": "editoria"
+        },
+        {
+          "name": "Gazeta de Alagoas",
+          "url": "https://www.gazetaweb.com/noticias/politica/fachin-devolve-a-andre-mendonca-relatoria-da-investigacao-do-banco-master-964635",
+          "camp": "regional",
+          "position": "editoria"
+        },
+        {
+          "name": "R7",
+          "url": "https://noticias.r7.com/jr-24h/boletim-jr-24h/video/relatoria-da-investigacao-do-caso-master-volta-para-andre-mendonca-no-stf-11122026/",
+          "camp": "centro",
+          "position": "editoria",
+          "via": "coleta"
+        },
+        {
+          "name": "Correio Braziliense",
+          "url": "https://www.correiobraziliense.com.br/politica/2026/12/7552737-fachin-devolve-relatoria-do-master-a-mendonca-mas-fica-com-processo-de-ministros.html",
           "camp": "centro",
           "position": "editoria",
           "via": "coleta"
@@ -383,10 +327,127 @@
       "latest_source_at": "2026-12-11T01:04:51-03:00"
     },
     {
+      "id": "taxacao-camara-big-produtores-fiscal-aprova-projeto-urgencia",
+      "segment": "politica",
+      "title": "Câmara aprova projeto que aumenta receitas com taxação de big techs, bancos e investimentos isentos",
+      "summary": "O texto prevê arrecadação extra de R$ 18 bilhões para o governo em 2027. A Câmara dos Deputados e o Senado Federal aprovaram nesta quinta-feira o projeto de lei que reúne as medidas de aumento de arrecadação da segunda etapa do ajuste fiscal do governo Lula. O texto seguiu para sanção do presidente Luiz Inácio Lula da Silva.",
+      "scores": {
+        "cobertura": 10,
+        "destaque": 8,
+        "persistencia": 4,
+        "peso_voce": 10
+      },
+      "score": 8.3,
+      "outlets": [
+        {
+          "name": "Estadão",
+          "url": "https://www.estadao.com.br/economia/camara-aprova-projeto-que-taxa-big-techs-bancos-e-titulos-hoje-isentos-texto-vai-a-sancao/",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "Veja",
+          "url": "https://veja.abril.com.br/economia/camara-aprova-projeto-do-pacote-fiscal-que-taxa-big-techs-e-aumenta-imposto-a-bancos/",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "NSC Total",
+          "url": "https://www.nsctotal.com.br/politica/ajuste-fiscal-senado-aprova-pacote-que-taxa-big-techs-eleva-imposto-dos-bancos-e-muda-regras-para-investidores",
+          "camp": "regional",
+          "position": "editoria"
+        },
+        {
+          "name": "Congresso em Foco",
+          "url": "https://www.congressoemfoco.com.br/noticia/132375/ajuste-fiscal-taxa-big-techs-corta-emendas-e-aumenta-imposto-a-bancos",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "Portal iG",
+          "url": "https://ultimosegundo.ig.com.br/2026-12-11/congresso-aprova-taxacao-big-techs-aumento-impostos-ajuste-fiscal.html",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "A Tarde",
+          "url": "https://atarde.com.br/politica/big-techs-e-bancos-terao-impostos-maiores-apos-aprovacao-no-senado-1412310",
+          "camp": "regional",
+          "position": "editoria"
+        },
+        {
+          "name": "ICL Notícias",
+          "url": "https://iclnoticias.com.br/senado-aprova-projeto-de-aumento-de-receitas/",
+          "camp": "esquerda",
+          "position": "editoria"
+        },
+        {
+          "name": "O Globo",
+          "url": "https://oglobo.globo.com/economia/noticia/2026/12/11/taxa-sobre-big-techs-lci-e-lca-e-imposto-sobre-bancos-entenda-projeto-do-governo-que-eleva-receitas.ghtml",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "Folha de S.Paulo",
+          "url": "https://www1.folha.uol.com.br/mercado/2026/12/camara-comeca-a-discutir-projeto-de-aumento-de-receitas.shtml",
+          "camp": "centro-esquerda",
+          "position": "editoria"
+        },
+        {
+          "name": "CNN Brasil",
+          "url": "https://www.cnnbrasil.com.br/politica/camara-aprova-texto-do-ajuste-fiscal-que-taxa-big-techs-texto-vai-a-sancao/",
+          "camp": "centro",
+          "position": "editoria",
+          "via": "coleta"
+        },
+        {
+          "name": "Valor Econômico",
+          "url": "https://valor.globo.com/politica/noticia/2026/12/11/cmara-aprova-pl-fiscal-e-rejeita-mudanas-do-senado-sobre-bancos-e-big-techs.ghtml",
+          "camp": "centro",
+          "position": "editoria",
+          "via": "coleta"
+        },
+        {
+          "name": "CartaCapital",
+          "url": "https://www.cartacapital.com.br/politica/camara-aprova-projeto-do-ajuste-fiscal-que-taxa-big-techs-e-aumenta-tributo-de-bancos/",
+          "camp": "esquerda",
+          "position": "editoria",
+          "via": "coleta"
+        },
+        {
+          "name": "Gazeta do Povo",
+          "url": "https://www.gazetadopovo.com.br/republica/senado-aprova-pacote-lula-aumenta-impostos/",
+          "camp": "direita",
+          "position": "editoria",
+          "via": "coleta"
+        },
+        {
+          "name": "Terra",
+          "url": "https://www.terra.com.br/economia/camara-aprova-projeto-que-taxa-big-techs-bancos-e-titulos-hoje-isentos-texto-vai-a-sancao,efdfb0f6cd1fedfc1b5f2a11d54a664bmwavcjjy.html",
+          "camp": "centro",
+          "position": "editoria",
+          "via": "coleta"
+        },
+        {
+          "name": "SBT News",
+          "url": "https://sbtnews.sbt.com.br/noticia/politica/ajuste-fiscal-camara-aprova-projeto-que-taxa-big-techs-e-bancos",
+          "camp": "centro",
+          "position": "editoria",
+          "via": "coleta"
+        }
+      ],
+      "asymmetry": {
+        "flag": true,
+        "note": "Teve destaque na esquerda e no centro-esquerda (ICL Notícias, Folha de S.Paulo) e não apareceu nos portais de direita da coleta."
+      },
+      "latest_source_at": "2026-12-11T04:00:00-03:00",
+      "desdobramento": "Atualização com manchete nova nas últimas 12 horas. Já tinha saído em 2026-12-10-06h."
+    },
+    {
       "id": "educacao-assumir-favorito-fonteles-ministerio-fazenda-preter",
       "segment": "educacao",
-      "title": "Lula convida Rafael Fonteles para Ministério da Educação no quarto mandato",
-      "summary": "O presidente Luiz Inácio Lula da Silva convidou o governador do Piauí, Rafael Fonteles, para assumir o Ministério da Educação em seu quarto mandato. Governador do Piauí reivindicou diretamente a pasta após ficar fora da disputa pela Fazenda; resultados educacionais do estado e seu peso na campanha presidencial reforçam sua indicação. A montagem do próximo governo do presidente Luiz Inácio Lula da Silva (PT) começa a produzir efeitos que vão além da distribuição de cargos na Esplanada dos Ministérios.",
+      "title": "Lula escolhe Rafael Fonteles para o Ministério da Educação e abre disputa por sua sucessão no PT",
+      "summary": "Governador do Piauí reivindicou diretamente a pasta após ficar fora da disputa pela Fazenda; resultados educacionais do estado e seu peso na campanha presidencial reforçam sua indicação. A escolha do próximo ministro da Educação pode colocar mais um governador nordestino no centro das articulações do PT para o futuro político do partido. Reeleito no Piauí com mais de 70% dos votos, Rafael Fonteles foi convidado pelo presidente Luiz Inácio Lula da Silva (PT) para assumir a pasta no quarto mandato.",
       "scores": {
         "cobertura": 10,
         "destaque": 8,
@@ -402,33 +463,9 @@
           "position": "editoria"
         },
         {
-          "name": "Folha de S.Paulo",
-          "url": "https://www1.folha.uol.com.br/educacao/2026/12/rafael-fonteles-sera-ministro-da-educacao-no-quarto-mandato-de-lula-dizem-aliados.shtml",
-          "camp": "centro-esquerda",
-          "position": "editoria"
-        },
-        {
-          "name": "O Dia",
-          "url": "https://portalodia.com/noticias/politica/lula-escolhe-rafael-fonteles-para-o-mec-e-anuncio-deve-sair-nos-proximos-dias-diz-jornal-600003785.html",
-          "camp": "rio",
-          "position": "editoria"
-        },
-        {
-          "name": "A Tarde",
-          "url": "https://atarde.com.br/politica/lula-articula-convite-a-rafael-fonteles-para-o-ministerio-da-educacao-1412324",
-          "camp": "regional",
-          "position": "editoria"
-        },
-        {
-          "name": "Brasil 247",
-          "url": "https://www.brasil247.com/brasil/rafael-fonteles-deve-assumir-o-ministerio-da-educacao-no-quarto-mandato-de-lula/",
-          "camp": "esquerda",
-          "position": "editoria"
-        },
-        {
-          "name": "ND Mais",
-          "url": "https://ndmais.com.br/politica/lula-convida-rafael-fonteles-para-mec/",
-          "camp": "regional",
+          "name": "InfoMoney",
+          "url": "https://www.infomoney.com.br/politica/rafael-fonteles-e-convidado-para-o-mec-e-ganha-espaco-na-sucessao-de-lula/amp/",
+          "camp": "centro",
           "position": "editoria"
         },
         {
@@ -444,63 +481,66 @@
           "position": "editoria"
         },
         {
-          "name": "Pleno.News",
-          "url": "https://pleno.news/brasil/politica-nacional/lula-convida-rafael-fonteles-para-o-ministerio-da-educacao.html",
-          "camp": "direita",
-          "position": "editoria"
-        },
-        {
-          "name": "Metrópoles",
-          "url": "https://www.metropoles.com/brasil/lula-convida-rafael-fonteles-para-ministerio-da-educacao",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
           "name": "Estadão",
           "url": "https://www.estadao.com.br/politica/lula-escolhe-rafael-fonteles-para-mec-e-abre-disputa-por-sua-sucessao-no-pt/",
           "camp": "centro",
           "position": "editoria"
         },
         {
-          "name": "InfoMoney",
-          "url": "https://www.infomoney.com.br/politica/rafael-fonteles-e-convidado-para-o-mec-e-ganha-espaco-na-sucessao-de-lula/amp/",
-          "camp": "centro",
+          "name": "O Dia",
+          "url": "https://portalodia.com/noticias/politica/lula-escolhe-rafael-fonteles-para-o-mec-e-anuncio-deve-sair-nos-proximos-dias-diz-jornal-600003785.html",
+          "camp": "rio",
           "position": "editoria"
         },
         {
-          "name": "Diário de Pernambuco",
-          "url": "https://www.diariodepernambuco.com.br/brasil/2026/12/11731248-lula-e-diplomado-para-o-quarto-mandato.html",
+          "name": "ND Mais",
+          "url": "https://ndmais.com.br/politica/lula-convida-rafael-fonteles-para-mec/",
           "camp": "regional",
-          "position": "editoria",
-          "via": "coleta"
+          "position": "editoria"
         },
         {
           "name": "NSC Total",
           "url": "https://www.nsctotal.com.br/politica/lula-escolhe-rafael-fonteles-governador-eleito-do-piaui-para-o-mec-e-movimenta-disputa-por-sucessao-no-pt",
           "camp": "regional",
-          "position": "editoria",
-          "via": "coleta"
+          "position": "editoria"
         },
         {
-          "name": "Portal iG",
-          "url": "https://ultimosegundo.ig.com.br/brasil/2026-12-10/lula-e-diplomado-no-tse-para-quarto-mandato-presidencial.html",
-          "camp": "centro",
-          "position": "editoria",
-          "via": "coleta"
+          "name": "Pleno.News",
+          "url": "https://pleno.news/brasil/politica-nacional/lula-convida-rafael-fonteles-para-o-ministerio-da-educacao.html",
+          "camp": "direita",
+          "position": "editoria"
+        },
+        {
+          "name": "Diário de Pernambuco",
+          "url": "https://www.diariodepernambuco.com.br/brasil/2026/12/11731251-lula-escolhe-rafael-fonteles-para-a-educacao-e-abre-disputa-por-sua-sucessao-no-pt.html",
+          "camp": "regional",
+          "position": "editoria"
+        },
+        {
+          "name": "A Tarde",
+          "url": "https://atarde.com.br/politica/lula-articula-convite-a-rafael-fonteles-para-o-ministerio-da-educacao-1412324",
+          "camp": "regional",
+          "position": "editoria"
+        },
+        {
+          "name": "Brasil 247",
+          "url": "https://www.brasil247.com/brasil/rafael-fonteles-deve-assumir-o-ministerio-da-educacao-no-quarto-mandato-de-lula/",
+          "camp": "esquerda",
+          "position": "editoria"
         }
       ],
       "asymmetry": {
         "flag": false,
         "note": ""
       },
-      "latest_source_at": "2026-12-11T04:10:21-03:00",
+      "latest_source_at": "2026-12-11T01:15:00-03:00",
       "desdobramento": "Atualização com manchete nova nas últimas 12 horas. Já tinha saído em 2026-12-10-06h."
     },
     {
-      "id": "turistas-ate-camara-aprova-taxa-diaria-rio",
+      "id": "ate-aprova-diaria-rio-turistas-taxa-camara",
       "segment": "rio",
       "title": "Câmara do Rio aprova taxa de até R$ 20 por diária para turistas",
-      "summary": "Projeto de lei institui taxa de turismo para visitantes brasileiros e estrangeiros que se hospedarem na cidade. Cobrança será de R$ 20 por dia para estrangeiros, limitada a sete dias, e metade para turistas de outros estados. Conhecer as belezas do Rio vai ficar mais caro.",
+      "summary": "Projeto de lei aprovado prevê cobrança de R$ 20 por dia para turistas estrangeiros e R$ 10 para brasileiros de outros estados. A taxa terá limite de sete dias consecutivos e descontos progressivos a partir do quinto dia. Conhecer as belezas do Rio vai ficar mais caro.",
       "scores": {
         "cobertura": 10,
         "destaque": 8,
@@ -516,21 +556,9 @@
           "position": "editoria"
         },
         {
-          "name": "Meia Hora",
-          "url": "https://www.meiahora.com.br/geral/2026/12/7330582-camara-do-rio-aprova-taxa-para-turistas-que-se-hospedarem-na-cidade.html",
-          "camp": "rio",
-          "position": "editoria"
-        },
-        {
-          "name": "O Tempo",
-          "url": "https://www.otempo.com.br/brasil/2026/12/10/camara-do-rio-aprova-cobranca-de-taxa-de-turismo-saiba-valor",
-          "camp": "regional",
-          "position": "editoria"
-        },
-        {
-          "name": "O Povo",
-          "url": "https://www.opovo.com.br/noticias/brasil/2026/12/10/camara-do-rio-aprova-taxa-para-turistas-que-se-hospedarem-na-cidade.html",
-          "camp": "regional",
+          "name": "Poder360",
+          "url": "https://www.poder360.com.br/poder-brasil/camara-do-rio-aprova-taxa-de-r-20-por-dia-para-turistas/",
+          "camp": "centro",
           "position": "editoria"
         },
         {
@@ -540,9 +568,45 @@
           "position": "editoria"
         },
         {
+          "name": "O Antagonista",
+          "url": "https://oantagonista.com.br/brasil/camara-do-rio-aprova-taxa-diaria-para-turistas/",
+          "camp": "centro-direita",
+          "position": "editoria"
+        },
+        {
+          "name": "O Dia",
+          "url": "https://odia.ig.com.br/rio-de-janeiro/2026/12/7330498-camara-do-rio-aprova-em-definitivo-taxa-de-turismo.html",
+          "camp": "rio",
+          "position": "editoria"
+        },
+        {
+          "name": "Meia Hora",
+          "url": "https://www.meiahora.com.br/geral/2026/12/7330582-camara-do-rio-aprova-taxa-para-turistas-que-se-hospedarem-na-cidade.html",
+          "camp": "rio",
+          "position": "editoria"
+        },
+        {
+          "name": "UOL",
+          "url": "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/12/10/camara-municipal-do-rio-de-janeiro-aprova-taxa-de-ate-r-20-por-diaria-para-turistas.htm",
+          "camp": "centro-esquerda",
+          "position": "editoria"
+        },
+        {
           "name": "Agência Brasil",
           "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/camara-do-rio-aprova-taxa-para-turistas-que-se-hospedarem-na-cidade",
           "camp": "estatal",
+          "position": "editoria"
+        },
+        {
+          "name": "Pleno.News",
+          "url": "https://pleno.news/brasil/cidades/camara-do-rio-aprova-taxa-de-ate-r-20-por-diaria-para-turistas.html",
+          "camp": "direita",
+          "position": "editoria"
+        },
+        {
+          "name": "SBT News",
+          "url": "https://sbtnews.sbt.com.br/noticia/brasil/camara-do-rio-aprova-em-definitivo-taxa-de-hospedagem-para-turistas",
+          "camp": "centro",
           "position": "editoria"
         },
         {
@@ -552,8 +616,20 @@
           "position": "editoria"
         },
         {
-          "name": "SBT News",
-          "url": "https://sbtnews.sbt.com.br/noticia/brasil/camara-do-rio-aprova-em-definitivo-taxa-de-hospedagem-para-turistas",
+          "name": "O Povo",
+          "url": "https://www.opovo.com.br/noticias/brasil/2026/12/10/camara-do-rio-aprova-taxa-para-turistas-que-se-hospedarem-na-cidade.html",
+          "camp": "regional",
+          "position": "editoria"
+        },
+        {
+          "name": "CBN",
+          "url": "https://cbn.globo.com/rio-de-janeiro/noticia/2026/12/10/camara-do-rio-aprova-projeto-que-cria-taxa-de-turismo-na-cidade.ghtml",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "G1",
+          "url": "https://g1.globo.com/rj/rio-de-janeiro/rj2/video/vereadores-aprovam-taxa-para-turistas-no-rio-cobranca-pode-chegar-a-r-20-por-diaria-15325291.ghtml",
           "camp": "centro",
           "position": "editoria"
         },
@@ -564,22 +640,9 @@
           "position": "editoria"
         },
         {
-          "name": "Pleno.News",
-          "url": "https://pleno.news/brasil/cidades/camara-do-rio-aprova-taxa-de-ate-r-20-por-diaria-para-turistas.html",
-          "camp": "direita",
-          "position": "editoria"
-        },
-        {
-          "name": "Poder360",
-          "url": "https://www.poder360.com.br/poder-brasil/camara-do-rio-aprova-taxa-de-r-20-por-dia-para-turistas/",
-          "camp": "centro",
-          "position": "editoria",
-          "via": "coleta"
-        },
-        {
-          "name": "CBN",
-          "url": "https://cbn.globo.com/rio-de-janeiro/noticia/2026/12/10/camara-do-rio-aprova-projeto-que-cria-taxa-de-turismo-na-cidade.ghtml",
-          "camp": "centro",
+          "name": "O Tempo",
+          "url": "https://www.otempo.com.br/brasil/2026/12/10/camara-do-rio-aprova-cobranca-de-taxa-de-turismo-saiba-valor",
+          "camp": "regional",
           "position": "editoria",
           "via": "coleta"
         }
@@ -591,78 +654,69 @@
       "latest_source_at": "2026-12-11T04:30:00-03:00"
     },
     {
-      "id": "mandato-diplomados-presidencial-tse-alckmin-sao-lula",
-      "segment": "politica",
-      "title": "Lula e Alckmin são diplomados para novo mandato presidencial no TSE",
-      "summary": "O Tribunal Superior Eleitoral realizou a cerimônia de diplomação do presidente Luiz Inácio Lula da Silva e do vice Geraldo Alckmin para o mandato que começa em 2027. Solenidade ocorreu no plenário da Corte, em Brasília, sob a condução do presidente do tribunal, ministro Kassio Nunes Marques. Evento no plenário do Tribunal Superior Eleitoral, nesta quinta-feira (10), também marcou a diplomação do vice-presidente Geraldo Alckmin (PSB).",
+      "id": "fiscalizacao-vasco-maravilha-aprova-rio-helicopteros-projeto",
+      "segment": "esportes",
+      "title": "Câmara do Rio aprova projetos para Vasco, fiscalização de helicópteros e Mata Maravilha",
+      "summary": "Projeto permite venda do terreno do CT Moacyr Barbosa ao Vasco, sujeito à sanção do prefeito. A Câmara Municipal do Rio de Janeiro aprovou nesta quinta-feira (10), em segunda discussão, a lei que estabelece as condições urbanísticas para a implantação do projeto Mata Maravilha na região portuária da cidade. A proposta foi aprovada com mais de 30 emendas e agora segue para sanção do prefeito Eduardo Cavaliere (PSD).",
       "scores": {
-        "cobertura": 9.3,
-        "destaque": 6,
+        "cobertura": 8.7,
+        "destaque": 8,
         "persistencia": 4,
         "peso_voce": 10
       },
-      "score": 7.6,
+      "score": 7.9,
       "outlets": [
         {
-          "name": "Diário do Nordeste",
-          "url": "https://diariodonordeste.verdesmares.com.br/pontopoder/lula-e-geraldo-alckmin-sao-diplomados-pelo-tse-apos-reeleicao-1.3811100",
-          "camp": "regional",
-          "position": "editoria"
-        },
-        {
-          "name": "Correio do Povo",
-          "url": "https://www.correiodopovo.com.br/not%C3%ADcias/pol%C3%ADtica/ao-vivo-acompanhe-a-cerimonia-de-diplomacao-do-novo-mandato-de-lula-e-alckmin-1.1772076",
-          "camp": "regional",
-          "position": "editoria"
-        },
-        {
-          "name": "CBN",
-          "url": "https://cbn.globo.com/politica/noticia/2026/12/10/lula-e-alckmin-tem-chapa-diplomada-no-tse-para-mandato-de-2027.ghtml",
+          "name": "G1",
+          "url": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/10/mata-maravilha-camara-do-rio-aprova-em-segunda-discussao-projeto-que-preve-torres-de-80-andares-na-zona-portuaria.ghtml",
           "camp": "centro",
           "position": "editoria"
         },
         {
-          "name": "Congresso em Foco",
-          "url": "https://www.congressoemfoco.com.br/noticia/132376/tse-realiza-diplomacao-de-lula-e-alckmin-para-o-novo-mandato",
+          "name": "CNN Brasil",
+          "url": "https://www.cnnbrasil.com.br/nacional/sudeste/rj/camara-do-rio-aprova-projeto-para-reforcar-fiscalizacao-de-helicopteros/",
           "camp": "centro",
           "position": "editoria"
         },
         {
-          "name": "UOL",
-          "url": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/10/por-que-lula-esta-de-oculos-escuros-na-cerimonia-de-diplomacao-entenda.ghtm",
+          "name": "O Globo",
+          "url": "https://oglobo.globo.com/google/amp/rio/noticia/2026/12/10/camara-do-rio-aprova-em-definitivo-projeto-mata-maravilha-que-preve-torres-de-ate-80-andares-na-zona-portuaria.ghtml",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "O Dia",
+          "url": "https://odia.ig.com.br/rio-de-janeiro/2026/12/amp/7330533-camara-do-rio-aprova-projeto-que-amplia-fiscalizacao-de-helicopteros.html",
+          "camp": "rio",
+          "position": "editoria"
+        },
+        {
+          "name": "Extra",
+          "url": "https://extra.globo.com/esporte/vasco/noticia/2026/12/camara-aprova-e-vasco-da-passo-importante-para-comprar-e-desenvolver-o-ct-moacyr-barbosa.ghtml",
+          "camp": "rio",
+          "position": "editoria"
+        },
+        {
+          "name": "Folha de S.Paulo",
+          "url": "https://www1.folha.uol.com.br/cotidiano/2026/12/camara-do-rio-aprova-projeto-que-preve-torres-de-70-andares-na-zona-portuaria.shtml",
           "camp": "centro-esquerda",
           "position": "editoria"
         },
         {
-          "name": "NSC Total",
-          "url": "https://www.nsctotal.com.br/politica/lula-e-alckmin-sao-diplomados-pelo-tse-para-novo-mandato-acompanhe-ao-vivo",
-          "camp": "regional",
-          "position": "editoria",
-          "via": "coleta"
-        },
-        {
-          "name": "Folha de Londrina",
-          "url": "https://www.folhadelondrina.com.br/politica/lula-e-alckmin-sao-diplomados-para-novo-mandato-presidencial-3330228e.html",
-          "camp": "regional",
-          "position": "editoria",
-          "via": "coleta"
-        },
-        {
-          "name": "Portal iG",
-          "url": "https://ultimosegundo.ig.com.br/brasil/2026-12-10/lula-e-diplomado-no-tse-para-quarto-mandato-presidencial.html",
-          "camp": "centro",
-          "position": "editoria",
-          "via": "coleta"
+          "name": "Diário do Rio",
+          "url": "https://diariodorio.com/rio-de-janeiro/2026/12/10/camara-do-rio-aprova-projeto-que-permite-predios-de-ate-30-metros-de-altura-no-terreno-do-palacete-sao-cornelio-na-gloria.html",
+          "camp": "rio",
+          "position": "editoria"
         }
       ],
       "asymmetry": {
         "flag": false,
         "note": ""
       },
-      "latest_source_at": "2026-12-10T22:05:22-03:00"
+      "latest_source_at": "2026-12-11T04:24:00-03:00"
     },
     {
-      "id": "2027-mossoro-potiguar-fase-primeira-copa-cse-enfrenta",
+      "id": "2027-copa-cse-primeira-fase-enfrenta-mossoro-potiguar",
       "segment": "economia",
       "title": "CSE enfrenta Potiguar de Mossoró na primeira fase da Copa do Brasil 2027",
       "summary": "O Tricolorido vai enfrentar o Potiguar de Mossoró após sorteio eletrônico realizado pela Confederação Brasileira de Futebol (CBF), nesta quinta-feira (10).O confronto será disputado em jogo único, no Estádio Juca Sampaio, em Palmeira dos Índios, casa do CSE. Em caso de empate no tempo normal, os pênaltis irão decidir quem avançará para a segunda fase do torneio. Entidade adotará critérios de proximidade geográfica para definir confrontos e realizará sorteio eletrônico.",
@@ -675,38 +729,14 @@
       "score": 7.6,
       "outlets": [
         {
-          "name": "Gazeta de Alagoas",
-          "url": "https://www.gazetaweb.com/noticias/esportes/alagoano/cse-enfrenta-potiguar-de-mossoro-na-primeira-fase-da-copa-do-brasil-2027-964618",
-          "camp": "regional",
-          "position": "editoria"
-        },
-        {
           "name": "Diário de Pernambuco",
           "url": "https://www.diariodepernambuco.com.br/esportes-dp/interior/2026/12/amp/11731257-decisao-enfrentara-o-icasa-na-primeira-fase-da-copa-do-brasil-2027.html",
           "camp": "regional",
           "position": "editoria"
         },
         {
-          "name": "Meia Hora",
-          "url": "https://www.meiahora.com.br/esportes/2026/12/7330572-cbf-define-confrontos-da-primeira-fase-da-copa-do-brasil-2027.html",
-          "camp": "rio",
-          "position": "editoria"
-        },
-        {
-          "name": "BandNews",
-          "url": "https://www.band.com.br/esportes/futebol/copa-do-brasil/sorteio-da-cbf-define-jogos-da-1a-fase-da-copa-do-brasil-de-2027",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "O Dia",
-          "url": "https://odia.ig.com.br/esporte/2026/12/7330589-cbf-sorteia-primeira-fase-da-copa-do-brasil-2027-com-tres-cariocas.html",
-          "camp": "rio",
-          "position": "editoria"
-        },
-        {
-          "name": "A Tarde",
-          "url": "https://atarde.com.br/esportes/copa-do-brasil-cbf-confirma-sorteio-nesta-quinta-e-anuncia-mudancas-1412304",
+          "name": "Gazeta de Alagoas",
+          "url": "https://www.gazetaweb.com/noticias/esportes/alagoano/cse-enfrenta-potiguar-de-mossoro-na-primeira-fase-da-copa-do-brasil-2027-964618",
           "camp": "regional",
           "position": "editoria"
         },
@@ -714,12 +744,41 @@
           "name": "CartaCapital",
           "url": "https://www.cartacapital.com.br/esporte/cbf-anuncia-mudancas-na-copa-do-brasil-e-prepara-novidade-para-sorteio-da-primeira-fase/",
           "camp": "esquerda",
-          "position": "editoria"
+          "position": "editoria",
+          "via": "coleta"
         },
         {
           "name": "Jovem Pan",
           "url": "https://jovempan.com.br/esportes/copa-do-brasil-2027-cbf-define-confrontos-da-primeira-fase/",
           "camp": "direita",
+          "position": "editoria",
+          "via": "coleta"
+        },
+        {
+          "name": "O Dia",
+          "url": "https://odia.ig.com.br/esporte/2026/12/7330589-cbf-sorteia-primeira-fase-da-copa-do-brasil-2027-com-tres-cariocas.html",
+          "camp": "rio",
+          "position": "editoria",
+          "via": "coleta"
+        },
+        {
+          "name": "BandNews",
+          "url": "https://www.band.com.br/esportes/futebol/copa-do-brasil/sorteio-da-cbf-define-jogos-da-1a-fase-da-copa-do-brasil-de-2027",
+          "camp": "centro",
+          "position": "editoria",
+          "via": "coleta"
+        },
+        {
+          "name": "Meia Hora",
+          "url": "https://www.meiahora.com.br/esportes/2026/12/7330572-cbf-define-confrontos-da-primeira-fase-da-copa-do-brasil-2027.html",
+          "camp": "rio",
+          "position": "editoria",
+          "via": "coleta"
+        },
+        {
+          "name": "A Tarde",
+          "url": "https://atarde.com.br/esportes/copa-do-brasil-cbf-confirma-sorteio-nesta-quinta-e-anuncia-mudancas-1412304",
+          "camp": "regional",
           "position": "editoria",
           "via": "coleta"
         }
@@ -729,6 +788,224 @@
         "note": ""
       },
       "latest_source_at": "2026-12-10T20:50:58-03:00"
+    },
+    {
+      "id": "supersalarios-projeto-regular-anuncia-servidores-envio-congr",
+      "segment": "politica",
+      "title": "Governo anuncia envio de projeto ao Congresso para regular supersalários de servidores",
+      "summary": "O governo federal anunciou que enviará ao Congresso projeto para regular os supersalários de servidores públicos. A medida visa limitar remunerações que ultrapassam o teto constitucional, atualmente equivalente ao salário dos ministros do STF. O envio do projeto está previsto para esta semana.",
+      "scores": {
+        "cobertura": 8.7,
+        "destaque": 6,
+        "persistencia": 4,
+        "peso_voce": 10
+      },
+      "score": 7.4,
+      "outlets": [
+        {
+          "name": "Portal iG",
+          "url": "https://ultimosegundo.ig.com.br/2026-12-10/governo-prepara-projeto-para-regular-supersalarios-de-servidores.html",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "UOL",
+          "url": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/10/fim-dos-supersalarios-governo-enviara-projeto-ao-congresso-semana-que-vem.ghtm",
+          "camp": "centro-esquerda",
+          "position": "editoria"
+        },
+        {
+          "name": "SBT News",
+          "url": "https://sbtnews.sbt.com.br/noticia/politica/lula-diz-que-enviara-pl-dos-supersalarios-ao-congresso-nesta-semana",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "Meia Hora",
+          "url": "https://www.meiahora.com.br/geral/2026/12/7330571-lula-diz-que-enviara-projeto-para-regular-supersalarios-de-servidores.html",
+          "camp": "rio",
+          "position": "editoria"
+        },
+        {
+          "name": "CartaCapital",
+          "url": "https://www.cartacapital.com.br/politica/diplomado-lula-defende-reforma-politica-e-promete-enviar-projeto-contra-supersalarios-ao-congresso/",
+          "camp": "esquerda",
+          "position": "editoria"
+        },
+        {
+          "name": "Congresso em Foco",
+          "url": "https://www.congressoemfoco.com.br/noticia/132379/lula-anuncia-envio-de-projeto-contra-supersalarios-ainda-nesta-semana",
+          "camp": "centro",
+          "position": "editoria"
+        }
+      ],
+      "asymmetry": {
+        "flag": true,
+        "note": "Teve destaque na esquerda e no centro-esquerda (UOL, CartaCapital) e não apareceu nos portais de direita da coleta."
+      },
+      "latest_source_at": "2026-12-10T21:52:18-03:00"
+    },
+    {
+      "id": "matar-policia-civil-homem-acaba-preso-encontrado-mulher",
+      "segment": "seguranca",
+      "title": "Homem suspeito de matar mulher em MG é encontrado pela Polícia Civil no RJ e acaba preso",
+      "summary": "Daniel Rodrigues Souza foi localizado em Cabo Frio após investigações apontarem esquema de tráfico entre São Paulo e o estado fluminense.",
+      "scores": {
+        "cobertura": 8.0,
+        "destaque": 6,
+        "persistencia": 4,
+        "peso_voce": 10
+      },
+      "score": 7.2,
+      "outlets": [
+        {
+          "name": "Correio Braziliense",
+          "url": "https://www.correiobraziliense.com.br/brasil/2026/12/7552500-padre-desaparecido-e-encontrado-morto-suspeito-e-preso.html",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "O Tempo",
+          "url": "https://www.otempo.com.br/cidades/2026/12/10/homem-suspeito-de-matar-mulher-em-mg-e-encontrado-pela-policia-civil-no-rj-e-acaba-preso.amp",
+          "camp": "regional",
+          "position": "editoria"
+        },
+        {
+          "name": "O Popular",
+          "url": "https://daqui.opopular.com.br/geral/suspeito-de-atirar-e-matar-homem-apos-discuss-o-em-sinuca-e-preso-em-gurupi-1.3490570",
+          "camp": "regional",
+          "position": "editoria"
+        },
+        {
+          "name": "BHAZ",
+          "url": "https://bhaz.com.br/noticias/suspeito-de-matar-ex-companheira-em-itauna-e-preso-no-complexo-da-mare-no-rio/",
+          "camp": "regional",
+          "position": "editoria"
+        },
+        {
+          "name": "G1",
+          "url": "https://g1.globo.com/mg/centro-oeste/noticia/2026/12/10/suspeito-de-matar-companheira-em-mg-e-localizado-em-favela-do-rio-e-se-entrega-a-policia.ghtml",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "CNN Brasil",
+          "url": "https://www.cnnbrasil.com.br/nacional/sudeste/rj/suspeito-de-abastecer-faccao-criminosa-no-rj-gordao-e-preso-em-cabo-frio/",
+          "camp": "centro",
+          "position": "editoria"
+        }
+      ],
+      "asymmetry": {
+        "flag": false,
+        "note": ""
+      },
+      "latest_source_at": "2026-12-10T23:09:57-03:00"
+    },
+    {
+      "id": "fiscal-pec-governistas-votos-salva-contrarios-centrao-lula",
+      "segment": "politica",
+      "title": "Centrão salva PEC fiscal de Lula com votos contrários de governistas",
+      "summary": "A Câmara aprovou o texto-base da PEC que integra o pacote fiscal do governo após o Senado. A votação em segundo turno e a análise de destaques estão previstas para sexta-feira, 11 de dezembro. A Câmara dos Deputados aprovou, em primeiro turno, com 356 votos favoráveis e 116 contrários, o texto-base da PEC (proposta de emenda à Constituição) de ajuste fiscal do governo Lula (PT) na noite desta quinta-feira (10).",
+      "scores": {
+        "cobertura": 7.0,
+        "destaque": 6,
+        "persistencia": 4,
+        "peso_voce": 10
+      },
+      "score": 6.8,
+      "outlets": [
+        {
+          "name": "Poder360",
+          "url": "https://www.poder360.com.br/poder-congresso/com-votos-contrarios-de-governistas-centrao-salva-pec-fiscal-de-lula/",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "Folha de S.Paulo",
+          "url": "https://www1.folha.uol.com.br/mercado/2026/12/veja-como-votou-cada-deputado-no-texto-base-da-pec-de-ajuste-fiscal.shtml",
+          "camp": "centro-esquerda",
+          "position": "editoria",
+          "via": "coleta"
+        },
+        {
+          "name": "Extra",
+          "url": "https://extra.globo.com/economia/noticia/2026/12/pec-fiscal-e-aprovada-no-senado-entenda-ponto-a-ponto-do-texto.ghtml",
+          "camp": "rio",
+          "position": "editoria",
+          "via": "coleta"
+        },
+        {
+          "name": "BandNews",
+          "url": "https://www.band.com.br/politica/camara-dos-deputados-aprova-pec-do-ajuste-fiscal-do-governo-em-1o-turno",
+          "camp": "centro",
+          "position": "editoria",
+          "via": "coleta"
+        },
+        {
+          "name": "Veja",
+          "url": "https://veja.abril.com.br/economia/camara-pec-do-pacote-fiscal/",
+          "camp": "centro",
+          "position": "editoria",
+          "via": "coleta"
+        }
+      ],
+      "asymmetry": {
+        "flag": false,
+        "note": ""
+      },
+      "latest_source_at": "2026-12-10T23:54:06-03:00"
+    },
+    {
+      "id": "resultado-2479-milhoes-timemania-premio",
+      "segment": "economia",
+      "title": "Resultado da Timemania 2479 de hoje, 10/12; prêmio é de R$ 34,5 milhões",
+      "summary": "Veja as dezenas e o Time do Coração no concurso 2479 da Timemania, de quinta-feira (10/12), e quanto paga cada faixa.",
+      "scores": {
+        "cobertura": 7.0,
+        "destaque": 6,
+        "persistencia": 4,
+        "peso_voce": 10
+      },
+      "score": 6.8,
+      "outlets": [
+        {
+          "name": "Diário do Nordeste",
+          "url": "https://diariodonordeste.verdesmares.com.br/loterias/resultado-da-timemania-2479-de-hoje-1012-premio-e-de-r-345-milhoes-1.3811071",
+          "camp": "regional",
+          "position": "editoria"
+        },
+        {
+          "name": "ND Mais",
+          "url": "https://ndmais.com.br/loterias/confira-o-resultado-da-timemania-2479-de-hoje-quinta-feira-1012/",
+          "camp": "regional",
+          "position": "editoria"
+        },
+        {
+          "name": "Correio (Bahia)",
+          "url": "https://www.correio24horas.com.br/brasil/resultado-da-timemania-hoje-1012-confira-dezenas-sorteadas-no-concurso-2479-1226",
+          "camp": "regional",
+          "position": "editoria"
+        },
+        {
+          "name": "Jovem Pan",
+          "url": "https://jovempan.com.br/economia/resultado-da-timemania-2479/",
+          "camp": "direita",
+          "position": "editoria",
+          "via": "coleta"
+        },
+        {
+          "name": "Meia Hora",
+          "url": "https://www.meiahora.com.br/geral/2026/12/7330609-premio-da-mega-sena-acumula-para-rs-12-milhoes.html",
+          "camp": "rio",
+          "position": "editoria",
+          "via": "coleta"
+        }
+      ],
+      "asymmetry": {
+        "flag": false,
+        "note": ""
+      },
+      "latest_source_at": "2026-12-10T21:30:07-03:00"
     },
     {
       "id": "israel-anuncia-substituir-formacao-netanyahu-coalizao-gadi-e",
@@ -744,32 +1021,32 @@
       "score": 6.7,
       "outlets": [
         {
-          "name": "O Povo",
-          "url": "https://www.opovo.com.br/noticias/mundo/2026/12/11/eisenkot-toma-posse-em-israel-e-encerra-era-netanyahu.html",
+          "name": "Folha de Londrina",
+          "url": "https://www.folhadelondrina.com.br/mundo/gadi-eisenkot-toma-posse-e-se-torna-o-novo-primeiro-ministro-de-israel-3330221e.html",
           "camp": "regional",
           "position": "editoria"
         },
         {
-          "name": "Congresso em Foco",
-          "url": "https://www.congressoemfoco.com.br/noticia/132377/ex-militar-rival-de-netanyahu-gadi-eizenkot-e-eleito-premie-de-israel",
+          "name": "Metrópoles",
+          "url": "https://www.metropoles.com/mundo/trump-convida-o-novo-primeiro-ministro-de-israel-gadi-eisenkot-aos-eua",
           "camp": "centro",
           "position": "editoria"
         },
         {
-          "name": "Exame",
-          "url": "https://exame.com/mundo/gadi-eisenkot-vence-votacao-no-parlamento-e-vira-premie-de-israel-netanyahu-deixa-o-cargo/",
-          "camp": "centro",
+          "name": "NSC Total",
+          "url": "https://www.nsctotal.com.br/politica/gadi-eisenkot-ex-chefe-das-forcas-armadas-e-eleito-primeiro-ministro-e-encerra-19-anos-de-netanyahu-em-israel",
+          "camp": "regional",
           "position": "editoria"
         },
         {
-          "name": "DW Brasil",
-          "url": "https://www.dw.com/pt-br/eisenkot-toma-posse-em-israel-e-encerra-era-netanyahu/a-80195511?maca=bra-rss-br-all-1030-xml-mrss",
-          "camp": "internacional",
+          "name": "Diário do Poder",
+          "url": "https://diariodopoder.com.br/exteriores/e02-internacional/eisenkot-e-eleito-premie-de-israel-pelo-parlamento-e-poe-fim-ao-governo-de-netanyahu",
+          "camp": "direita",
           "position": "editoria"
         },
         {
-          "name": "O Tempo",
-          "url": "https://www.otempo.com.br/mundo/2026/12/10/gadi-eisenkot-rival-de-netanyahu-sera-o-primeiro-ministro-de-israel.amp",
+          "name": "O Povo",
+          "url": "https://www.opovo.com.br/noticias/mundo/2026/12/11/eisenkot-toma-posse-em-israel-e-encerra-era-netanyahu.html",
           "camp": "regional",
           "position": "editoria"
         },
@@ -780,20 +1057,44 @@
           "position": "editoria"
         },
         {
-          "name": "Diário do Poder",
-          "url": "https://diariodopoder.com.br/exteriores/e02-internacional/eisenkot-e-eleito-premie-de-israel-pelo-parlamento-e-poe-fim-ao-governo-de-netanyahu",
-          "camp": "direita",
+          "name": "O Tempo",
+          "url": "https://www.otempo.com.br/mundo/2026/12/10/gadi-eisenkot-rival-de-netanyahu-sera-o-primeiro-ministro-de-israel.amp",
+          "camp": "regional",
           "position": "editoria"
         },
         {
-          "name": "Metrópoles",
-          "url": "https://www.metropoles.com/mundo/trump-convida-o-novo-primeiro-ministro-de-israel-gadi-eisenkot-aos-eua",
+          "name": "Exame",
+          "url": "https://exame.com/mundo/gadi-eisenkot-vence-votacao-no-parlamento-e-vira-premie-de-israel-netanyahu-deixa-o-cargo/",
           "camp": "centro",
           "position": "editoria"
         },
         {
-          "name": "BandNews",
-          "url": "https://www.band.com.br/internacional/parlamento-de-israel-aprova-governo-de-eisenkot-e-encerra-era-netanyahu",
+          "name": "Correio do Povo",
+          "url": "https://www.correiodopovo.com.br/not%C3%ADcias/mundo/gadi-eisenkot-toma-posse-como-novo-primeiro-ministro-de-israel-1.1772098",
+          "camp": "regional",
+          "position": "editoria"
+        },
+        {
+          "name": "DW Brasil",
+          "url": "https://www.dw.com/pt-br/eisenkot-toma-posse-em-israel-e-encerra-era-netanyahu/a-80195511?maca=bra-rss-br-all-1030-xml-mrss",
+          "camp": "internacional",
+          "position": "editoria"
+        },
+        {
+          "name": "O Dia",
+          "url": "https://odia.ig.com.br/mundo-e-ciencia/2026/12/7330561-eisenkot-assume-como-premie-de-israel-e-poe-fim-ao-governo-netanyahu.html",
+          "camp": "rio",
+          "position": "editoria"
+        },
+        {
+          "name": "SBT News",
+          "url": "https://sbtnews.sbt.com.br/noticia/mundo/eisenkot-destitui-netanyahu-e-se-torna-novo-primeiro-ministro-de-israel",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "Congresso em Foco",
+          "url": "https://www.congressoemfoco.com.br/noticia/132377/ex-militar-rival-de-netanyahu-gadi-eizenkot-e-eleito-premie-de-israel",
           "camp": "centro",
           "position": "editoria"
         },
@@ -804,40 +1105,17 @@
           "position": "editoria"
         },
         {
-          "name": "Pleno.News",
-          "url": "https://pleno.news/mundo/politica-internacional/parlamento-confirma-eisenkot-como-novo-premie-de-israel.html",
-          "camp": "direita",
-          "position": "editoria"
-        },
-        {
-          "name": "NSC Total",
-          "url": "https://www.nsctotal.com.br/politica/gadi-eisenkot-ex-chefe-das-forcas-armadas-e-eleito-primeiro-ministro-e-encerra-19-anos-de-netanyahu-em-israel",
-          "camp": "regional",
-          "position": "editoria"
-        },
-        {
-          "name": "O Dia",
-          "url": "https://odia.ig.com.br/mundo-e-ciencia/2026/12/7330561-eisenkot-assume-como-premie-de-israel-e-poe-fim-ao-governo-netanyahu.html",
-          "camp": "rio",
-          "position": "editoria"
-        },
-        {
-          "name": "Folha de Londrina",
-          "url": "https://www.folhadelondrina.com.br/mundo/gadi-eisenkot-toma-posse-e-se-torna-o-novo-primeiro-ministro-de-israel-3330221e.html",
-          "camp": "regional",
-          "position": "editoria"
-        },
-        {
-          "name": "Correio do Povo",
-          "url": "https://www.correiodopovo.com.br/not%C3%ADcias/mundo/gadi-eisenkot-toma-posse-como-novo-primeiro-ministro-de-israel-1.1772098",
-          "camp": "regional",
-          "position": "editoria"
-        },
-        {
           "name": "CNN Brasil",
           "url": "https://www.cnnbrasil.com.br/internacional/trump-parabeniza-o-novo-primeiro-ministro-de-israel-gadi-eisenkot/",
           "camp": "centro",
           "position": "editoria"
+        },
+        {
+          "name": "BandNews",
+          "url": "https://www.band.com.br/internacional/parlamento-de-israel-aprova-governo-de-eisenkot-e-encerra-era-netanyahu",
+          "camp": "centro",
+          "position": "editoria",
+          "via": "coleta"
         }
       ],
       "asymmetry": {
@@ -848,10 +1126,10 @@
       "desdobramento": "Atualização com manchete nova nas últimas 12 horas. Já tinha saído em 2026-12-07-06h."
     },
     {
-      "id": "preso-faccao-suspeito-abastecer-criminosa-cabo-frio",
-      "segment": "seguranca",
-      "title": "Suspeito de abastecer facção criminosa no RJ é preso em Cabo Frio",
-      "summary": "Daniel Rodrigues Souza foi localizado em Cabo Frio após investigações apontarem esquema de tráfico entre São Paulo e o estado fluminense.",
+      "id": "turismo-vereadores-rio-aprovam-taxa",
+      "segment": "rio",
+      "title": "Vereadores aprovam taxa de turismo no Rio",
+      "summary": "Câmara do Rio aprovou cobrança de taxa de turismo para visitantes.",
       "scores": {
         "cobertura": 6.0,
         "destaque": 6,
@@ -861,86 +1139,35 @@
       "score": 6.5,
       "outlets": [
         {
-          "name": "O Dia",
-          "url": "https://odia.ig.com.br/rio-de-janeiro/2026/12/7330502-apontado-como-fornecedor-do-cv-e-preso-em-cabo-frio.html",
+          "name": "Folha de S.Paulo",
+          "url": "https://www1.folha.uol.com.br/cotidiano/2026/12/camara-do-rio-aprova-cobranca-de-taxa-de-turismo-valor-e-de-r-10-por-dia-para-visitantes-brasileiros.shtml",
+          "camp": "centro-esquerda",
+          "position": "editoria"
+        },
+        {
+          "name": "Meia Hora",
+          "url": "https://www.meiahora.com.br/geral/2026/12/7330588-vereadores-aprovam-taxa-de-turismo-no-rio.html",
           "camp": "rio",
           "position": "editoria"
         },
         {
-          "name": "CNN Brasil",
-          "url": "https://www.cnnbrasil.com.br/nacional/sudeste/rj/suspeito-de-abastecer-faccao-criminosa-no-rj-gordao-e-preso-em-cabo-frio/",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "G1",
-          "url": "https://g1.globo.com/mg/centro-oeste/noticia/2026/12/10/suspeito-de-matar-companheira-em-mg-e-localizado-em-favela-do-rio-e-se-entrega-a-policia.ghtml",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "BHAZ",
-          "url": "https://bhaz.com.br/noticias/suspeito-de-matar-ex-companheira-em-itauna-e-preso-no-complexo-da-mare-no-rio/",
-          "camp": "regional",
-          "position": "editoria"
-        }
-      ],
-      "asymmetry": {
-        "flag": false,
-        "note": ""
-      },
-      "latest_source_at": "2026-12-10T22:37:21-03:00"
-    },
-    {
-      "id": "cair-predio-anos-federal-crianca-12o-morre-distrito",
-      "segment": "seguranca",
-      "title": "Criança de 5 anos morre ao cair do 12º andar de prédio no Distrito Federal",
-      "summary": "Segundo a Polícia Civil, a criança teria pulado da janela do banheiro, única sem proteção. Uma menina de 5 anos morreu após cair do último andar de um edifício residencial em Águas Claras, no Distrito Federal, nesta quinta-feira, 10. A criança morava no 12º andar do imóvel, localizado na Rua 18 Sul.O Corpo de Bombeiros chegou a mobilizar um helicóptero para atender à ocorrência, mas a morte da vítima foi constatada no local por uma médica que reside no condomínio.",
-      "scores": {
-        "cobertura": 6.0,
-        "destaque": 5,
-        "persistencia": 4,
-        "peso_voce": 10
-      },
-      "score": 6.3,
-      "outlets": [
-        {
-          "name": "SBT News",
-          "url": "https://sbtnews.sbt.com.br/noticia/brasil/crianca-de-5-anos-morre-apos-cair-do-12-andar-de-predio-no-df",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "Jovem Pan",
-          "url": "https://jovempan.com.br/noticias/crianca-de-5-anos-cai-do-12o-andar-de-predio-em-aguas-claras-no-df/",
-          "camp": "direita",
-          "position": "editoria"
-        },
-        {
           "name": "O Tempo",
-          "url": "https://www.otempo.com.br/brasil/2026/12/10/menina-de-5-anos-morre-ao-cair-do-12-andar-de-predio-no-distrito-federal.amp",
+          "url": "https://www.otempo.com.br/brasil/2026/12/10/camara-do-rio-aprova-cobranca-de-taxa-de-turismo-saiba-valor",
           "camp": "regional",
           "position": "editoria"
-        },
-        {
-          "name": "A Tarde",
-          "url": "https://atarde.com.br/policia/crianca-de-5-anos-morre-apos-cair-do-12-andar-de-predio-em-aguas-claras-1412299",
-          "camp": "regional",
-          "position": "editoria",
-          "via": "coleta"
         }
       ],
       "asymmetry": {
         "flag": false,
         "note": ""
       },
-      "latest_source_at": "2026-12-10T21:16:41-03:00"
+      "latest_source_at": "2026-12-10T21:15:16-03:00"
     },
     {
-      "id": "ead-alunos-familia-ensino-superior-primeiros-sao-tecnologico",
+      "id": "sao-tecnologicos-curso-primeiros-alunos-enade-ead-familia",
       "segment": "educacao",
-      "title": "81% dos alunos de EAD e tecnológicos são os primeiros da família no ensino superior",
-      "summary": "No Brasil, 81% dos concluintes dos cursos tecnológicos e no ensino a distância em 2025 são os primeiros da família a chegar ao ensino superior. No ensino presencial, o índice é de 57%. Entre os estudantes das instituições públicas federais, esse percentual foi de 27,4%.",
+      "title": "81% dos alunos de EAD e tecnológicos são primeiros da família no curso, aponta Enade",
+      "summary": "No Brasil, 81% dos concluintes dos cursos tecnológicos e de ensino a distância em 2025 são os primeiros da família a chegar ao ensino superior. No ensino presencial, o índice é de 57%. Entre os estudantes das instituições públicas federais, esse percentual foi de 27,4%.",
       "scores": {
         "cobertura": 6.0,
         "destaque": 5,
@@ -981,124 +1208,148 @@
       "latest_source_at": "2026-12-10T21:12:24-03:00"
     },
     {
-      "id": "caixa-ativos-brb-exclusividade-estudar-confirma-acordo-nao",
-      "segment": "economia",
-      "title": "Caixa confirma acordo de não exclusividade para estudar ativos do BRB",
-      "summary": "A Caixa Econômica Federal confirmou ter assinado um acordo de confidencialidade com o Banco de Brasília (BRB), que permite o compartilhamento de informações para a avaliação de potenciais alternativas de negócio entre as instituições. O próprio BRB já tinha revelado esse acordo no último dia 30. A Câmara Legislativa do Distrito Federal aprovou ontem um projeto de lei que autoriza eventual federalização do banco.",
+      "id": "the-jogo-game-2026-awards-gta-premio-ano",
+      "segment": "ciencia",
+      "title": "GTA 6 domina The Game Awards 2026 com prêmio de Jogo do Ano",
+      "summary": "O sucesso \"Grand Theft Auto 6\" foi eleito o jogo do ano no Game Awards , em Los Angeles, nesta quinta-feira (10), na premiação considerada o equivalente ao Oscar da indústria. O The Game Awards (TGA) 2026 terminou na madrugada desta sexta-feira (11) sem grandes surpresas no quesito premiações. Como era de se esperar, GTA 6 foi o grande destaque levando oito prêmios , incluindo o de melhor Jogo do Ano.",
       "scores": {
-        "cobertura": 5.0,
-        "destaque": 5,
+        "cobertura": 7.0,
+        "destaque": 6,
         "persistencia": 4,
-        "peso_voce": 10
+        "peso_voce": 6
       },
       "score": 5.9,
       "outlets": [
         {
-          "name": "BandNews",
-          "url": "https://www.band.com.br/economia/caixa-nega-compromisso-de-compra-do-brb-mas-confirma-tratativas",
+          "name": "Veja",
+          "url": "https://veja.abril.com.br/tecnologia/com-anuncio-de-novo-jogo-e-remake-bioshock-ganha-destaque-no-the-game-awards-2026/",
           "camp": "centro",
           "position": "editoria"
         },
         {
-          "name": "Revista Oeste",
-          "url": "https://revistaoeste.com/economia/caixa-confirma-acordo-de-confidencialidade-com-o-brb/",
+          "name": "Estadão",
+          "url": "https://www.estadao.com.br/tecmundo/voxel/goty-gta-6-vence-o-premio-de-jogo-do-ano-no-the-game-awards-2026/",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "Folha de S.Paulo",
+          "url": "https://www1.folha.uol.com.br/ilustrada/2026/12/gta-6-vence-o-premio-de-jogo-do-ano-no-game-awards.shtml",
+          "camp": "centro-esquerda",
+          "position": "editoria",
+          "via": "coleta"
+        },
+        {
+          "name": "Diário de Pernambuco",
+          "url": "https://www.diariodepernambuco.com.br/viver/2026/12/11731252-ao-vivo-acompanhe-a-transmissao-do-the-game-awards-2026.html",
+          "camp": "regional",
+          "position": "editoria",
+          "via": "coleta"
+        },
+        {
+          "name": "NSC Total",
+          "url": "https://www.nsctotal.com.br/esportes/the-game-awards-2026-todos-os-vencedores-do-oscar-dos-jogos",
+          "camp": "regional",
+          "position": "editoria",
+          "via": "coleta"
+        }
+      ],
+      "asymmetry": {
+        "flag": false,
+        "note": ""
+      },
+      "latest_source_at": "2026-12-11T01:21:10-03:00"
+    },
+    {
+      "title": "Trump parabeniza o novo primeiro-ministro de Israel, Gadi Eisenkot",
+      "segment": "internacional",
+      "summary": "Em conversa realizada na quinta-feira (10), líderes falaram sobre a \"importância da aliança estratégica e da profunda amizade\" entre os países. Presidente norte-americano também parabenizou o novo premiê israelense pela conquista do cargo.",
+      "outlets": [
+        {
+          "name": "CNN Brasil",
+          "url": "https://www.cnnbrasil.com.br/internacional/trump-parabeniza-o-novo-primeiro-ministro-de-israel-gadi-eisenkot/",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "Metrópoles",
+          "url": "https://www.metropoles.com/mundo/trump-convida-o-novo-primeiro-ministro-de-israel-gadi-eisenkot-aos-eua",
+          "camp": "centro",
+          "position": "editoria"
+        }
+      ],
+      "id": "reserva-eisenkot-gadi-israel-ministro-parabeniza-primeiro-trump",
+      "latest_source_at": "2026-12-11T03:28:48-03:00",
+      "scores": {
+        "cobertura": 3.5,
+        "destaque": 6,
+        "persistencia": 4,
+        "peso_voce": 10
+      },
+      "score": 5.7
+    },
+    {
+      "id": "2027-copa-anuncia-cbf-confrontos-define-mudancas",
+      "segment": "esportes",
+      "title": "CBF define confrontos e anuncia mudanças na Copa do Brasil 2027",
+      "summary": "A Fifa divulgou nesta quinta-feira (10) os últimos confrontos da repescagem que vão definir as últimas vagas para a Copa do Mundo Feminina. Entidade adotará critérios de proximidade geográfica para definir confrontos e realizará sorteio eletrônico. Rodada tem como data-base o dia 6 de janeiro e contará com 40 equipes na disputa.",
+      "scores": {
+        "cobertura": 8.0,
+        "destaque": 6,
+        "persistencia": 4,
+        "peso_voce": 3
+      },
+      "score": 5.6,
+      "outlets": [
+        {
+          "name": "A Tarde",
+          "url": "https://atarde.com.br/esportes/copa-do-brasil-cbf-confirma-sorteio-nesta-quinta-e-anuncia-mudancas-1412304",
+          "camp": "regional",
+          "position": "editoria"
+        },
+        {
+          "name": "BandNews",
+          "url": "https://www.band.com.br/esportes/futebol/copa-do-brasil/sorteio-da-cbf-define-jogos-da-1a-fase-da-copa-do-brasil-de-2027",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "CartaCapital",
+          "url": "https://www.cartacapital.com.br/esporte/cbf-anuncia-mudancas-na-copa-do-brasil-e-prepara-novidade-para-sorteio-da-primeira-fase/",
+          "camp": "esquerda",
+          "position": "editoria"
+        },
+        {
+          "name": "Meia Hora",
+          "url": "https://www.meiahora.com.br/esportes/2026/12/7330572-cbf-define-confrontos-da-primeira-fase-da-copa-do-brasil-2027.html",
+          "camp": "rio",
+          "position": "editoria"
+        },
+        {
+          "name": "Jovem Pan",
+          "url": "https://jovempan.com.br/esportes/copa-do-brasil-2027-cbf-define-confrontos-da-primeira-fase/",
           "camp": "direita",
           "position": "editoria"
         },
         {
-          "name": "Valor Econômico",
-          "url": "https://valor.globo.com/financas/noticia/2026/12/10/caixa-confirma-acordo-de-nao-exclusividade-para-estudar-ativos-do-brb.ghtml",
-          "camp": "centro",
-          "position": "editoria"
-        }
-      ],
-      "asymmetry": {
-        "flag": false,
-        "note": ""
-      },
-      "latest_source_at": "2026-12-10T22:11:02-03:00"
-    },
-    {
-      "id": "ceo-chips-mudanca-venda-nvidia-evitar-desvio-china",
-      "segment": "internacional",
-      "title": "CEO da Nvidia anuncia mudança na venda de chips para evitar desvio para a China",
-      "summary": "A medida visa manter a propriedade de determinados chips de data centers. Em declarações preparadas para uma audiência sigilosa perante a Comissão de Inteligência da Câma.",
-      "scores": {
-        "cobertura": 5.0,
-        "destaque": 5,
-        "persistencia": 4,
-        "peso_voce": 10
-      },
-      "score": 5.9,
-      "outlets": [
-        {
-          "name": "Correio do Povo",
-          "url": "https://www.correiodopovo.com.br/not%C3%ADcias/mundo/ceo-da-nvidia-promete-reformular-venda-de-chips-1.1772117",
-          "camp": "regional",
-          "position": "editoria"
-        },
-        {
-          "name": "Valor Econômico",
-          "url": "https://valor.globo.com/empresas/noticia/2026/12/10/ceo-da-nvidia-promete-implementar-forma-de-impedir-desvios-de-chips-para-a-china.ghtml",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "O Globo",
-          "url": "https://oglobo.globo.com/economia/tecnologia/noticia/2026/12/10/ceo-da-nvidia-promete-reformular-venda-de-chips-para-impedir-desvio-para-a-china.ghtml",
-          "camp": "centro",
-          "position": "editoria"
-        }
-      ],
-      "asymmetry": {
-        "flag": false,
-        "note": ""
-      },
-      "latest_source_at": "2026-12-10T22:58:57-03:00"
-    },
-    {
-      "id": "preso-ferragens-bahia-onibus-fica-colisao-motorista",
-      "segment": "seguranca",
-      "title": "Motorista de ônibus fica preso em ferragens após colisão na Bahia",
-      "summary": "Acidente ocorreu na Avenida Jorge Amado, em Camaçari, Região Metropolitana de Salvador. Motorista precisou ser resgatado pelo Corpo de Bombeiros. A colisão envolveu um ônibus e um caminhão.",
-      "scores": {
-        "cobertura": 5.0,
-        "destaque": 4,
-        "persistencia": 4,
-        "peso_voce": 10
-      },
-      "score": 5.7,
-      "outlets": [
-        {
-          "name": "A Tarde",
-          "url": "https://atarde.com.br/bahia/motorista-fica-preso-as-ferragens-apos-onibus-bater-em-caminhao-na-bahia-1412306",
-          "camp": "regional",
-          "position": "editoria"
-        },
-        {
           "name": "Correio Braziliense",
-          "url": "https://www.correiobraziliense.com.br/cidades-df/2026/12/7552551-motorista-fica-preso-as-ferragens-apos-batida-entre-caminhao-e-carreta.html",
+          "url": "https://www.correiobraziliense.com.br/esportes/2026/12/7552549-cbf-adota-novo-criterio-para-confrontos-da-copa-do-brasil-de-2027.html",
           "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "Correio (Bahia)",
-          "url": "https://www.correio24horas.com.br/bahia/motorista-de-onibus-fica-preso-em-ferragens-apos-colidir-com-caminhao-na-bahia-1226",
-          "camp": "regional",
-          "position": "editoria"
+          "position": "editoria",
+          "via": "coleta"
         }
       ],
       "asymmetry": {
         "flag": false,
         "note": ""
       },
-      "latest_source_at": "2026-12-10T19:36:00-03:00"
+      "latest_source_at": "2026-12-10T22:11:54-03:00"
     },
     {
-      "id": "insatisfatorias-notas-tem-enade-direito-conceito-cursos",
+      "id": "notas-insatisfatorias-conceito-enade-tem-cursos-direito",
       "segment": "educacao",
       "title": "Mais de 30% dos cursos de Direito no Brasil têm notas insatisfatórias no Conceito Enade",
-      "summary": "Dados do Inep mostram que cerca de 19 mil alunos se formaram em instituições com avaliações ruins em 2025. As notas do Conceito Enade vão de um a cinco e consideram a performance dos formandos. Mais de 30% dos cursos de Direito no Brasil registraram nota insatisfatória no Conceito Enade de 2025.",
+      "summary": "Mais de 30% dos cursos de Direito registraram nota insatisfatória no Conceito Enade de 2025. Cerca de 19 mil alunos se formaram em instituições com avaliações ruins. As notas do Conceito Enade vão de um a cinco e consideram a performance dos formandos no Exame Nacional de Desempenho dos Estudantes, prova com questões de conhecimentos gerais e específicos da área.",
       "scores": {
         "cobertura": 3.5,
         "destaque": 5,
@@ -1127,10 +1378,10 @@
       "latest_source_at": "2026-12-10T23:46:37-03:00"
     },
     {
-      "id": "proximo-risco-fecha-aversao-sobe-dia-dolar",
+      "id": "inss-agora-pode-feita-locomocao-casa-dificuldade-segurados",
       "segment": "economia",
-      "title": "Dólar sobe 1,71% e fecha próximo de R$ 5,80 em dia de aversão ao risco",
-      "summary": "No exterior, as bolsas de Nova York registraram perdas superiores a 2%. O petróleo teve desempenho misto, com queda do barril do tipo WTI e alta do Brent.",
+      "title": "Perícia médica do INSS agora pode ser feita em casa ou no hospital para segurados com dificuldade de locomoção",
+      "summary": "Segurados do Instituto Nacional do Seguro Social (INSS) que têm dificuldade para chegar a uma agência da Previdência Social passam a poder ser avaliados em casa ou no hospital, mesmo sem estarem acamados ou internados. A mudança consta de uma portaria do Departamento de Perícia Médica Federal, publicada no Diário Oficial da União (DOU). Tecnologia: Meu INSS começa a testar uso de IA para orientar segurados sobre pedidos de benefícios Entenda: PEC do ajuste fiscal abre brecha para governo protela.",
       "scores": {
         "cobertura": 3.5,
         "destaque": 4,
@@ -1140,15 +1391,15 @@
       "score": 5.2,
       "outlets": [
         {
-          "name": "Meia Hora",
-          "url": "https://www.meiahora.com.br/geral/2026/12/7330580-dolar-sobe-171-e-fecha-proximo-de-rs-580-em-dia-de-aversao-ao-risco.html",
-          "camp": "rio",
+          "name": "Gazeta de Alagoas",
+          "url": "https://www.gazetaweb.com/noticias/brasil/pericia-medica-do-inss-agora-pode-ser-feita-em-casa-ou-no-hospital-para-segurados-com-dificuldade-de-locomocao-964628",
+          "camp": "regional",
           "position": "editoria"
         },
         {
-          "name": "Agência Brasil",
-          "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-sobe-171-e-fecha-proximo-de-r-580-em-dia-de-aversao-ao-risco",
-          "camp": "estatal",
+          "name": "Extra",
+          "url": "https://extra.globo.com/economia/noticia/2026/12/pericia-medica-do-inss-agora-pode-ser-feita-em-casa-ou-no-hospital-para-segurados-com-dificuldade-de-locomocao.ghtml",
+          "camp": "rio",
           "position": "editoria"
         }
       ],
@@ -1156,13 +1407,13 @@
         "flag": false,
         "note": ""
       },
-      "latest_source_at": "2026-12-10T20:15:00-03:00"
+      "latest_source_at": "2026-12-10T21:44:33-03:00"
     },
     {
-      "id": "jovens-tecnologia-vagas-oferece-mil-gratuitos-rio-cursos",
+      "id": "apreendido-sao-adolescente-dois-homens-caxias-presos-operaco",
       "segment": "seguranca",
-      "title": "Rio oferece 3,5 mil vagas em cursos gratuitos de tecnologia para jovens",
-      "summary": "Inscrições vão até 4 de janeiro pela plataforma Oportunidades Cariocas. As aulas começam em janeiro de 2027. Cursos são oferecidos nos Espaços da Juventude.",
+      "title": "Dois homens são presos e adolescente apreendido em operações em Caxias",
+      "summary": "Dois homens envolvidos na morte de torcedor do Botafogo foram presos. Ações conjuntas das delegacias de Campos Elíseos e Piabetá ocorreram em duas comunidades do município.",
       "scores": {
         "cobertura": 3.5,
         "destaque": 4,
@@ -1172,14 +1423,14 @@
       "score": 5.2,
       "outlets": [
         {
-          "name": "Diário do Rio",
-          "url": "https://diariodorio.com/educacao/2026/12/10/espacos-da-juventude-oferecem-35-mil-vagas-em-cursos-gratuitos.html",
-          "camp": "rio",
+          "name": "Agência Brasil",
+          "url": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/dois-homens-envolvidos-em-morte-de-torcedor-do-botafogo-sao-presos",
+          "camp": "estatal",
           "position": "editoria"
         },
         {
           "name": "O Dia",
-          "url": "https://odia.ig.com.br/economia/empregos-e-negocios/2026/12/7330581-rio-abre-35-mil-vagas-em-cursos-gratuitos-de-tecnologia-para-jovens.html",
+          "url": "https://odia.ig.com.br/duque-de-caxias/2026/12/7330563-dois-homens-sao-presos-e-adolescente-apreendido-em-operacoes-em-caxias.html",
           "camp": "rio",
           "position": "editoria"
         }
@@ -1188,7 +1439,35 @@
         "flag": false,
         "note": ""
       },
-      "latest_source_at": "2026-12-10T21:40:47-03:00"
+      "latest_source_at": "2026-12-10T20:09:15-03:00"
+    },
+    {
+      "title": "Polícia prende 10 suspeitos de aplicar golpes contra idosos no Paraná; ordens teriam partido de presídios do Rio",
+      "segment": "seguranca",
+      "summary": "A Polícia prendeu 10 pessoas durante uma operação contra uma organização criminosa interestadual que movimentou R$ 100 milhões com crimes de extorsão contra idosos. Ação aconteceu na manhã desta quinta-feira e contou com o apoio das polícias civis do Rio de Janeiro e de São Paulo. Crime de estupro: Polícia resgata mulher mantida em cárcere privado e prende foragido por crimes sexuais em Santa Catarina Na Bahia: Foragido suspeito de cometer cinco estupros é encontrado escondido dentro de poço Seg.",
+      "outlets": [
+        {
+          "name": "Extra",
+          "url": "https://extra.globo.com/blogs/radar-brasil/post/2026/12/policia-prende-10-suspeitos-de-aplicar-golpes-contra-idosos-no-parana-ordens-teriam-partido-de-presidios-do-rio.ghtml",
+          "camp": "rio",
+          "position": "editoria"
+        },
+        {
+          "name": "Folha de Londrina",
+          "url": "https://www.folhadelondrina.com.br/geral/policia-prende-10-suspeitos-de-extorquir-idosos-3330223e.html",
+          "camp": "regional",
+          "position": "editoria"
+        }
+      ],
+      "id": "reserva-aplicar-golpes-idosos-ordens-parana-partido-policia",
+      "latest_source_at": "2026-12-11T04:00:01-03:00",
+      "scores": {
+        "cobertura": 3.5,
+        "destaque": 4,
+        "persistencia": 4,
+        "peso_voce": 10
+      },
+      "score": 5.2
     },
     {
       "title": "'Polvinho do apocalipse': por que o menor polvo do Brasil troca conchas por garrafas de plástico no Rio de Janeiro?",
@@ -1204,28 +1483,6 @@
       ],
       "id": "reserva-apocalipse-conchas-garrafas-janeiro-menor-plastico-polvinho",
       "latest_source_at": "2026-12-11T04:00:01-03:00",
-      "scores": {
-        "cobertura": 2.0,
-        "destaque": 5,
-        "persistencia": 4,
-        "peso_voce": 10
-      },
-      "score": 5.0
-    },
-    {
-      "title": "Vinicius Drumond era dono de bet que conseguiu autorizações do governo do RJ e do Ministério da Fazenda para operar",
-      "segment": "rio",
-      "summary": "Conversas interceptadas pelo Grupo de Atuação Especializada de Combate ao Crime Organizado (Gaeco) revelam que Drumond monitorava, passo a passo, o processo de regularização da empresa junto aos órgãos públicos.",
-      "outlets": [
-        {
-          "name": "O Globo",
-          "url": "https://oglobo.globo.com/rio/noticia/2026/12/11/vinicius-drumond-era-dono-de-bet-que-conseguiu-autorizacoes-do-governo-do-rj-e-do-ministerio-da-fazenda-para-operar.ghtml",
-          "camp": "centro",
-          "position": "editoria"
-        }
-      ],
-      "id": "reserva-autorizacoes-bet-conseguiu-dono-drumond-era-fazenda",
-      "latest_source_at": "2026-12-11T04:30:00-03:00",
       "scores": {
         "cobertura": 2.0,
         "destaque": 5,
@@ -1279,146 +1536,34 @@
       "score": 4.5
     },
     {
-      "title": "Câmara aprova projeto que permite compra do CT Moacyr Barbosa pelo Vasco",
-      "segment": "esportes",
-      "summary": "A Câmara dos Vereadores do Rio de Janeiro aprovou, nesta quinta-feira, uma emenda aditiva que permite que a Prefeitura venda o terreno do CT Moacyr Barbosa ao Vasco. O aditivo, que depende de sanção do prefeito Eduardo Cavaliere, foi incluído pelo vereador Pedro Duarte (PSD) no projeto de lei complementar 86-A/2025, que envolve outras operações urbanísticas na cidade. Saiba mais: Palmeiras vence Toluca na estreia e enfrenta Mamelodi Sundowns na semifinal do Intercontinental Palmeiras tem Mundial.",
-      "outlets": [
-        {
-          "name": "Extra",
-          "url": "https://extra.globo.com/esporte/vasco/noticia/2026/12/camara-aprova-e-vasco-da-passo-importante-para-comprar-e-desenvolver-o-ct-moacyr-barbosa.ghtml",
-          "camp": "rio",
-          "position": "editoria"
-        }
-      ],
-      "id": "reserva-aprova-barbosa-camara-compra-moacyr-permite-projeto",
-      "latest_source_at": "2026-12-10T19:24:23-03:00",
+      "id": "reformular-promete-ceo-desvios-china-venda-nvidia-impedir",
+      "segment": "internacional",
+      "title": "CEO da Nvidia promete reformular venda de chips para impedir desvios para a China",
+      "summary": "Em declarações preparadas para uma audiência sigilosa perante a Comissão de Inteligência da Câma.",
       "scores": {
-        "cobertura": 2.0,
-        "destaque": 3,
-        "persistencia": 4,
-        "peso_voce": 10
-      },
-      "score": 4.5
-    },
-    {
-      "id": "dois-nino-ate-forte-pico-tera-deve-marco",
-      "segment": "ciencia",
-      "title": "El Niño terá pico em até dois meses e deve seguir forte até março",
-      "summary": "Segundo a NOAA, a chance de intensidade alta no início de 2027 supera 81%. O fenômeno já rivaliza com os mais intensos da história. O pico deve ocorrer em janeiro e manter forte intensidade até março.",
-      "scores": {
-        "cobertura": 3.5,
-        "destaque": 4,
-        "persistencia": 4,
-        "peso_voce": 6
-      },
-      "score": 4.3,
-      "outlets": [
-        {
-          "name": "Meia Hora",
-          "url": "https://www.meiahora.com.br/geral/2026/12/7330555-el-nino-deve-atingir-pico-em-janeiro-e-manter-forte-intensidade-ate-marco-diz-agencia-dos-eua.html",
-          "camp": "rio",
-          "position": "editoria"
-        },
-        {
-          "name": "Portal iG",
-          "url": "https://ultimosegundo.ig.com.br/2026-12-10/el-nino-tera-pico-em-ate-dois-meses-e-deve-seguir-forte-ate-marco.html",
-          "camp": "centro",
-          "position": "editoria"
-        }
-      ],
-      "asymmetry": {
-        "flag": false,
-        "note": ""
-      },
-      "latest_source_at": "2026-12-10T17:04:26-03:00"
-    },
-    {
-      "id": "news-record-palmeiras-paulistao-paulo-sao",
-      "segment": "esportes",
-      "title": "PAULISTÃO: PALMEIRAS E SÃO PAULO AO VIVO NA RECORD NEWS. 📲",
-      "summary": "Domingo é dia de semifinal no Paulistão. Neste domingo, Palmeiras e São Paulo entram em campo pelo jogo de volta das semifinais do Paulistão. Quem vai conquistar a vaga na grande decisão.",
-      "scores": {
-        "cobertura": 3.5,
+        "cobertura": 5.0,
         "destaque": 5,
         "persistencia": 4,
         "peso_voce": 3
       },
-      "score": 3.9,
+      "score": 4.4,
       "outlets": [
         {
-          "name": "R7",
-          "url": "https://noticias.r7.com/record-news/paulistao-palmeiras-e-sao-paulo-ao-vivo-na-record-news-recordnews-paulistaof2026-shorts-11122026/",
+          "name": "O Globo",
+          "url": "https://oglobo.globo.com/economia/tecnologia/noticia/2026/12/10/ceo-da-nvidia-promete-reformular-venda-de-chips-para-impedir-desvio-para-a-china.ghtml",
           "camp": "centro",
           "position": "editoria"
         },
         {
-          "name": "Meia Hora",
-          "url": "https://www.meiahora.com.br/esportes/2026/12/7330612-sao-paulo-abre-vantagem-sobre-o-palmeiras-na-semifinal-do-paulistao-f.html",
-          "camp": "rio",
-          "position": "editoria"
-        }
-      ],
-      "asymmetry": {
-        "flag": false,
-        "note": ""
-      },
-      "latest_source_at": "2026-12-11T00:00:36-03:00"
-    },
-    {
-      "id": "narcotrafico-anos-completa-guerra-mexico",
-      "segment": "internacional",
-      "title": "Guerra ao narcotráfico no México completa 20 anos",
-      "summary": "A ofensiva começou em 2006 após uma onda de violência. Envolveu militarização da segurança e mudanças na atuação dos cartéis.",
-      "scores": {
-        "cobertura": 3.5,
-        "destaque": 4,
-        "persistencia": 4,
-        "peso_voce": 3
-      },
-      "score": 3.6,
-      "outlets": [
-        {
-          "name": "DW Brasil",
-          "url": "https://www.dw.com/pt-br/a-guerra-ao-narcotráfico-no-méxico-20-anos-depois/a-80190875?maca=bra-rss-br-all-1030-xml-mrss",
-          "camp": "internacional",
-          "position": "editoria"
-        },
-        {
-          "name": "O Povo",
-          "url": "https://www.opovo.com.br/noticias/mundo/2026/12/11/a-guerra-ao-narcotrafico-no-mexico-20-anos-depois.html",
-          "camp": "regional",
-          "position": "editoria"
-        }
-      ],
-      "asymmetry": {
-        "flag": false,
-        "note": ""
-      },
-      "latest_source_at": "2026-12-11T00:07:27-03:00"
-    },
-    {
-      "id": "afd-publica-enfraquecer-age-midia-leste-alemanha",
-      "segment": "internacional",
-      "title": "AfD age para enfraquecer mídia pública no leste da Alemanha",
-      "summary": "Novo governo da Saxônia-Anhalt quer cancelar contrato com emissora de radiodifusão. Partido planeja exigir que artistas se comprometam a não desprezar a Alemanha e sua cultura para receber financiamento.",
-      "scores": {
-        "cobertura": 3.5,
-        "destaque": 4,
-        "persistencia": 4,
-        "peso_voce": 3
-      },
-      "score": 3.6,
-      "outlets": [
-        {
-          "name": "O Povo",
-          "url": "https://www.opovo.com.br/noticias/mundo/2026/12/11/afd-comeca-a-agir-para-enfraquecer-midia-publica-no-leste-da-alemanha.html",
+          "name": "Correio do Povo",
+          "url": "https://www.correiodopovo.com.br/not%C3%ADcias/mundo/ceo-da-nvidia-promete-reformular-venda-de-chips-1.1772117",
           "camp": "regional",
           "position": "editoria"
         },
         {
-          "name": "DW Brasil",
-          "url": "https://www.dw.com/pt-br/afd-começa-a-agir-para-enfraquecer-mídia-pública-no-leste-da-alemanha/a-80195225?maca=bra-rss-br-all-1030-xml-mrss",
-          "camp": "internacional",
+          "name": "Valor Econômico",
+          "url": "https://valor.globo.com/empresas/noticia/2026/12/10/ceo-da-nvidia-promete-implementar-forma-de-impedir-desvios-de-chips-para-a-china.ghtml",
+          "camp": "centro",
           "position": "editoria"
         }
       ],
@@ -1426,93 +1571,73 @@
         "flag": false,
         "note": ""
       },
-      "latest_source_at": "2026-12-11T00:07:27-03:00"
+      "latest_source_at": "2026-12-10T22:58:57-03:00"
     },
     {
-      "id": "misseis-dispara-balisticos-consecutivo-dia-coreia-norte",
-      "segment": "internacional",
-      "title": "Coreia do Norte dispara mísseis balísticos pelo segundo dia consecutivo",
-      "summary": "Washington e Seul tentam convencer Pyongyang a desistir do programa nuclear.",
+      "id": "saida-boto-flamengo-lino-explica-carrascal-samuel-jose",
+      "segment": "esportes",
+      "title": "José Boto explica saída do Flamengo e sondagens por Samuel Lino e Carrascal",
+      "summary": "Presidente do Rubro-Negro, Luiz Eduardo Baptista só pretende negociar o meia colombiano caso surja uma proposta vantajosa.",
       "scores": {
-        "cobertura": 3.5,
-        "destaque": 4,
+        "cobertura": 5.0,
+        "destaque": 5,
         "persistencia": 4,
         "peso_voce": 3
       },
-      "score": 3.6,
+      "score": 4.4,
       "outlets": [
         {
-          "name": "Zero Hora (GZH)",
-          "url": "https://gauchazh.clicrbs.com.br/mundo/noticia/2026/12/coreia-do-norte-dispara-misseis-balisticos-em-direcao-ao-mar-pelo-segundo-dia-consecutivo-cmxhyr2ev01f5016ihuk3i55l.html",
-          "camp": "regional",
+          "name": "UOL",
+          "url": "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/10/jose-boto-diz-que-nao-renovou-com-flamengo-por-cansaco-e-falta-de-100.ghtm",
+          "camp": "centro-esquerda",
+          "position": "editoria"
+        },
+        {
+          "name": "CartaCapital",
+          "url": "https://www.cartacapital.com.br/esporte/jose-boto-da-versao-sobre-saida-de-leonardo-jardim-do-flamengo/",
+          "camp": "esquerda",
           "position": "editoria"
         },
         {
           "name": "O Dia",
-          "url": "https://odia.ig.com.br/mundo-e-ciencia/2026/12/7330483-coreia-do-norte-dispara-misseis-balistico-pelo-segundo-dia-consecutivo.html",
+          "url": "https://odia.ig.com.br/esporte/flamengo/2026/12/7330510-flamengo-nao-deve-facilitar-saida-de-carrascal-apos-fala-de-agente.html",
           "camp": "rio",
-          "position": "editoria"
+          "position": "editoria",
+          "via": "coleta"
         }
       ],
       "asymmetry": {
-        "flag": false,
-        "note": ""
+        "flag": true,
+        "note": "Teve destaque na esquerda e no centro-esquerda (UOL, CartaCapital) e não apareceu nos portais de direita da coleta."
       },
-      "latest_source_at": "2026-12-10T21:02:06-03:00"
-    },
-    {
-      "title": "Brasil conhece nesta sexta-feira seus adversários na Copa do Mundo feminina 2027",
-      "segment": "esportes",
-      "summary": "Presente em todas as nove edições da Copa do Mundo feminina , disputadas desde 1991, a seleção brasileira conhecerá nesta sexta-feira (11) suas primeiras adversárias na edição de 2027, a primeira da história realizada na América do Sul , com o Brasil como país-sede.",
-      "outlets": [
-        {
-          "name": "Folha de S.Paulo",
-          "url": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/esporte/2026/12/brasil-conhece-nesta-sexta-feira-seus-adversarios-na-copa-do-mundo-feminina-2027.shtml",
-          "camp": "centro-esquerda",
-          "position": "editoria"
-        }
-      ],
-      "id": "reserva-2027-adversarios-conhece-copa-feira-feminina-mundo",
-      "latest_source_at": "2026-12-10T23:00:00-03:00",
-      "scores": {
-        "cobertura": 2.0,
-        "destaque": 5,
-        "persistencia": 4,
-        "peso_voce": 3
-      },
-      "score": 3.4
+      "latest_source_at": "2026-12-10T20:35:32-03:00"
     }
   ],
   "x_trends": [
     {
       "nome": "#TheGameAwards",
-      "volume": 424015,
+      "volume": 442478,
       "posicao": 1,
       "url": "https://x.com/search?q=%23TheGameAwards",
       "politico": false,
-      "assunto": "GTA 6 leva oito prêmios e Zelda somente um no TGA 2026; confira os maiores vencedores do evento",
+      "assunto": "GTA 6 domina The Game Awards 2026 com prêmio de Jogo do Ano",
       "hashtag": "#TheGameAwards",
-      "sobre": "O The Game Awards (TGA) 2026 terminou na madrugada desta sexta-feira (11) sem grandes surpresas no quesito premiações. Como era de se esperar, GTA 6 foi o grande destaque levando oito prêmios , incluindo o de melhor Jogo do Ano.",
+      "sobre": "O sucesso \"Grand Theft Auto 6\" foi eleito o jogo do ano no Game Awards , em Los Angeles, nesta quinta-feira (10), na premiação considerada o equivalente ao Oscar da indústria. O The Game Awards (TGA) 2026 terminou na madrugada desta sexta-feira (11) sem grandes surpresas no quesito premiações.",
       "leitura": "neutro",
       "uso": "Usar o fato da matéria ligada para abrir o comentário, com o enquadramento do programa, sem repetir o título.",
-      "item_id": null,
-      "apoio_trend": {
-        "title": "GTA 6 leva oito prêmios e Zelda somente um no TGA 2026; confira os maiores vencedores do evento",
-        "summary": "O The Game Awards (TGA) 2026 terminou na madrugada desta sexta-feira (11) sem grandes surpresas no quesito premiações. Como era de se esperar, GTA 6 foi o grande destaque levando oito prêmios , incluindo o de melhor Jogo do Ano. Apesar da vitória em praticamente todas as categorias em que esteve presente, o game da Rockstar não foi o único game premiado mais de uma vez. O TGA 2026 contou com outros games relevantes, como é o caso de Big Walk . O título indie foi premiado em duas categorais, incl",
-        "fonte": {
-          "name": "Estadão",
-          "url": "https://www.estadao.com.br/tecmundo/voxel/gta-6-leva-oito-premios-e-zelda-somente-um-no-tga-2026-confira-os-maiores-vencedores-do-evento/"
-        }
-      },
+      "item_id": "the-jogo-game-2026-awards-gta-premio-ano",
+      "apoio_trend": null,
       "sem_materia": false,
       "fonte": {
-        "name": "Estadão",
-        "url": "https://www.estadao.com.br/tecmundo/voxel/gta-6-leva-oito-premios-e-zelda-somente-um-no-tga-2026-confira-os-maiores-vencedores-do-evento/"
+        "name": "Veja",
+        "url": "https://veja.abril.com.br/tecnologia/com-anuncio-de-novo-jogo-e-remake-bioshock-ganha-destaque-no-the-game-awards-2026/",
+        "camp": "centro",
+        "position": "editoria"
       }
     },
     {
       "nome": "Resident Evil",
-      "volume": 140726,
+      "volume": 147110,
       "posicao": 2,
       "url": "https://x.com/search?q=Resident%20Evil",
       "politico": false,
@@ -1538,7 +1663,7 @@
     },
     {
       "nome": "Lady Gaga",
-      "volume": 111025,
+      "volume": 115452,
       "posicao": 3,
       "url": "https://x.com/search?q=Lady%20Gaga",
       "politico": false,
@@ -1563,35 +1688,9 @@
       }
     },
     {
-      "nome": "GOTY",
-      "volume": 65232,
-      "posicao": 4,
-      "url": "https://x.com/search?q=GOTY",
-      "politico": false,
-      "assunto": "It Takes Another Two: sequência do vencedor do GOTY de 2021 é anunciada",
-      "hashtag": "",
-      "sobre": "Durante o The Game Awards 2026, a Hazelight Studios anunciou It Takes Another Two, a sequência do aclamado It Take Two. O anúncio foi feito pelo próprio chefão do estúdio, Josef Fares, e promete trazer um dos grandes personagens do game original de volta.",
-      "leitura": "neutro",
-      "uso": "Usar o fato da matéria ligada para abrir o comentário, com o enquadramento do programa, sem repetir o título.",
-      "item_id": null,
-      "apoio_trend": {
-        "title": "It Takes Another Two: sequência do vencedor do GOTY de 2021 é anunciada",
-        "summary": "Durante o The Game Awards 2026, a Hazelight Studios anunciou It Takes Another Two, a sequência do aclamado It Take Two. O anúncio foi feito pelo próprio chefão do estúdio, Josef Fares, e promete trazer um dos grandes personagens do game original de volta. Dessa vez, a aventura trará Cody e Rose (a filha do casal) para o controle dos jogadores. Dessa vez, pai e filha sairão de casa e serão surpreendidos pela Fofinha (Cutie, no original). A elefanta na sala retorna após ser “morta” no primeiro tít",
-        "fonte": {
-          "name": "Estadão",
-          "url": "https://www.estadao.com.br/tecmundo/voxel/it-takes-another-two-sequencia-do-vencedor-do-goty-de-2021-e-anunciada/"
-        }
-      },
-      "sem_materia": false,
-      "fonte": {
-        "name": "Estadão",
-        "url": "https://www.estadao.com.br/tecmundo/voxel/it-takes-another-two-sequencia-do-vencedor-do-goty-de-2021-e-anunciada/"
-      }
-    },
-    {
       "nome": "Zelda",
-      "volume": 94539,
-      "posicao": 5,
+      "volume": 98011,
+      "posicao": 4,
       "url": "https://x.com/search?q=Zelda",
       "politico": false,
       "assunto": "GTA 6 leva oito prêmios e Zelda somente um no TGA 2026; confira os maiores vencedores do evento",
@@ -1615,14 +1714,66 @@
       }
     },
     {
+      "nome": "GOTY",
+      "volume": 68750,
+      "posicao": 5,
+      "url": "https://x.com/search?q=GOTY",
+      "politico": false,
+      "assunto": "It Takes Another Two: sequência do vencedor do GOTY de 2021 é anunciada",
+      "hashtag": "",
+      "sobre": "Durante o The Game Awards 2026, a Hazelight Studios anunciou It Takes Another Two, a sequência do aclamado It Take Two. O anúncio foi feito pelo próprio chefão do estúdio, Josef Fares, e promete trazer um dos grandes personagens do game original de volta.",
+      "leitura": "neutro",
+      "uso": "Usar o fato da matéria ligada para abrir o comentário, com o enquadramento do programa, sem repetir o título.",
+      "item_id": null,
+      "apoio_trend": {
+        "title": "It Takes Another Two: sequência do vencedor do GOTY de 2021 é anunciada",
+        "summary": "Durante o The Game Awards 2026, a Hazelight Studios anunciou It Takes Another Two, a sequência do aclamado It Take Two. O anúncio foi feito pelo próprio chefão do estúdio, Josef Fares, e promete trazer um dos grandes personagens do game original de volta. Dessa vez, a aventura trará Cody e Rose (a filha do casal) para o controle dos jogadores. Dessa vez, pai e filha sairão de casa e serão surpreendidos pela Fofinha (Cutie, no original). A elefanta na sala retorna após ser “morta” no primeiro tít",
+        "fonte": {
+          "name": "Estadão",
+          "url": "https://www.estadao.com.br/tecmundo/voxel/it-takes-another-two-sequencia-do-vencedor-do-goty-de-2021-e-anunciada/"
+        }
+      },
+      "sem_materia": false,
+      "fonte": {
+        "name": "Estadão",
+        "url": "https://www.estadao.com.br/tecmundo/voxel/it-takes-another-two-sequencia-do-vencedor-do-goty-de-2021-e-anunciada/"
+      }
+    },
+    {
+      "nome": "Microsoft",
+      "volume": 50948,
+      "posicao": 30,
+      "url": "https://x.com/search?q=Microsoft",
+      "politico": false,
+      "assunto": "Microsoft lança correção emergencial para falha crítica em servidores Windows",
+      "hashtag": "",
+      "sobre": "Microsoft lançou atualização de segurança emergencial para corrigir falha crítica em software de servidores Windows, que estava sendo explorada ativamente por hackers. A empresa afirmou que agiu antes do previ.",
+      "leitura": "neutro",
+      "uso": "Usar o fato da matéria ligada para abrir o comentário, com o enquadramento do programa, sem repetir o título.",
+      "item_id": null,
+      "apoio_trend": {
+        "title": "Microsoft lança correção de emergência para falha que está sendo alvo de ataques",
+        "summary": "A Microsoft geralmente lança correções de segurança na segunda terça-feira de cada mês, e atualizações de emergência fora desse ciclo são relativamente raras Simon Ray/Unsplash A Microsoft anunciou nesta quinta-feira (10/12) que está lançando uma atualização de segurança de emergência para corrigir uma falha crítica em um software responsável pela execução de sites e aplicativos web em servidores Windows e que está sendo ativamente explorada por hackers. A empresa afirmou que agiu antes do previ",
+        "fonte": {
+          "name": "Valor Econômico",
+          "url": "https://valor.globo.com/inovacao/noticia/2026/12/10/microsoft-lanca-correcao-de-emergencia-para-falha-que-esta-sendo-alvo-de-ataques.ghtml"
+        }
+      },
+      "sem_materia": false,
+      "fonte": {
+        "name": "Valor Econômico",
+        "url": "https://valor.globo.com/inovacao/noticia/2026/12/10/microsoft-lanca-correcao-de-emergencia-para-falha-que-esta-sendo-alvo-de-ataques.ghtml"
+      }
+    },
+    {
       "nome": "Xbox",
-      "volume": 252823,
-      "posicao": 18,
+      "volume": 266597,
+      "posicao": 17,
       "url": "https://x.com/search?q=Xbox",
       "politico": false,
-      "assunto": "Desenvolvedor pede boicote ao Xbox e apoio à Palestina no TGA 2026",
+      "assunto": "Desenvolvedor pede boicote ao Xbox e apoio à Palestina no The Game Awards",
       "hashtag": "",
-      "sobre": "Ele pediu “Free Palestine” (“Palestina Livre”) e orientou o público a cancelar assinaturas do Game Pass e boicotar jogos do Xbox. O discurso ocorreu após ele receber o prêmio na categoria Games for Impact, que reconhece jogos com mensagens sociais ou políticas.",
+      "sobre": "No The Game Awards 2026, Jake Strasser pediu ‘Free Palestine’ e orientou público a boicotar jogos do Xbox, gerando repercussão política no evento de jogos. O discurso ocorreu após ele receber o prêmio na categoria Games for Impact, que reconhece jogos com mensagens sociais ou políticas.",
       "leitura": "neutro",
       "uso": "Usar o fato da matéria ligada para abrir o comentário, com o enquadramento do programa, sem repetir o título.",
       "item_id": null,
@@ -1638,126 +1789,98 @@
       "fonte": {
         "name": "Estadão",
         "url": "https://www.estadao.com.br/tecmundo/voxel/desenvolvedor-pede-boicote-contra-o-xbox-e-palestina-livre-durante-o-tga-2026/"
-      }
-    },
-    {
-      "nome": "Free Palestine",
-      "volume": 239394,
-      "posicao": 24,
-      "url": "https://x.com/search?q=Free%20Palestine",
-      "politico": false,
-      "assunto": "Apelo por Palestina Livre e boicote ao Xbox no The Game Awards 2026",
-      "hashtag": "",
-      "sobre": "Durante o The Game Awards 2026, o designer Jake Strasser fez um apelo político pedindo apoio à Palestina Livre e boicote ao Xbox, após receber prêmio na categoria Games for Impact. Ele pediu “Free Palestine” (“Palestina Livre”) e orientou o público a cancelar assinaturas do Game Pass e boicotar jogos do Xbox.",
-      "leitura": "neutro",
-      "uso": "Usar o fato da matéria ligada para abrir o comentário, com o enquadramento do programa, sem repetir o título.",
-      "item_id": null,
-      "apoio_trend": {
-        "title": "Desenvolvedor pede boicote contra o Xbox e ‘Palestina Livre’ durante o TGA 2026",
-        "summary": "Jake Strasser, co-fundador e designer do estúdio australiano House House, usou o palco do The Game Awards 2026, nesta quinta-feira (10), para fazer um apelo político. Ele pediu “Free Palestine” (“Palestina Livre”) e orientou o público a cancelar assinaturas do Game Pass e boicotar jogos do Xbox. O discurso ocorreu após ele receber o prêmio na categoria Games for Impact, que reconhece jogos com mensagens sociais ou políticas. Strasser afirmou: “Não posso ficar aqui falando do impacto que temos un",
-        "fonte": {
-          "name": "Estadão",
-          "url": "https://www.estadao.com.br/tecmundo/voxel/desenvolvedor-pede-boicote-contra-o-xbox-e-palestina-livre-durante-o-tga-2026/"
-        }
-      },
-      "sem_materia": false,
-      "fonte": {
-        "name": "Estadão",
-        "url": "https://www.estadao.com.br/tecmundo/voxel/desenvolvedor-pede-boicote-contra-o-xbox-e-palestina-livre-durante-o-tga-2026/"
-      }
-    },
-    {
-      "nome": "Remake",
-      "volume": 186253,
-      "posicao": 40,
-      "url": "https://x.com/search?q=Remake",
-      "politico": false,
-      "assunto": "Remake de Star Wars: Knights of the Old Republic ganha trailer no Game Awards",
-      "hashtag": "",
-      "sobre": "O remake do clássico Star Wars: Knights of the Old Republic foi apresentado com trailer no The Game Awards 2026, confirmando elenco de vozes e plataformas de lançamento. Prévia confirma Jennifer Hale e Ben Starr no elenco de vozes e revela as plataformas do jogo.",
-      "leitura": "neutro",
-      "uso": "Usar o fato da matéria ligada para abrir o comentário, com o enquadramento do programa, sem repetir o título.",
-      "item_id": null,
-      "apoio_trend": {
-        "title": "Remake de ‘Star Wars: Knights of the Old Republic’ ganha trailer no Game Awards 2026",
-        "summary": "Prévia confirma Jennifer Hale e Ben Starr no elenco de vozes e revela as plataformas do jogo",
-        "fonte": {
-          "name": "Veja",
-          "url": "https://veja.abril.com.br/tecnologia/remake-de-star-wars-knights-of-the-old-republic-ganha-trailer-no-the-game-awards/"
-        }
-      },
-      "sem_materia": false,
-      "fonte": {
-        "name": "Veja",
-        "url": "https://veja.abril.com.br/tecnologia/remake-de-star-wars-knights-of-the-old-republic-ganha-trailer-no-the-game-awards/"
       }
     }
   ],
   "x_trends_lista": [
     {
       "nome": "#TheGameAwards",
-      "volume": 424015,
+      "volume": 442478,
       "url": "https://x.com/search?q=%23TheGameAwards",
       "politico": false
     },
     {
       "nome": "Resident Evil",
-      "volume": 140726,
+      "volume": 147110,
       "url": "https://x.com/search?q=Resident%20Evil",
       "politico": false
     },
     {
       "nome": "Lady Gaga",
-      "volume": 111025,
+      "volume": 115452,
       "url": "https://x.com/search?q=Lady%20Gaga",
       "politico": false
     },
     {
-      "nome": "GOTY",
-      "volume": 65232,
-      "url": "https://x.com/search?q=GOTY",
-      "politico": false
-    },
-    {
       "nome": "Zelda",
-      "volume": 94539,
+      "volume": 98011,
       "url": "https://x.com/search?q=Zelda",
       "politico": false
     },
     {
+      "nome": "GOTY",
+      "volume": 68750,
+      "url": "https://x.com/search?q=GOTY",
+      "politico": false
+    },
+    {
+      "nome": "GTA 6",
+      "volume": 327719,
+      "url": "https://x.com/search?q=GTA%206",
+      "politico": false
+    },
+    {
       "nome": "Injustice 3",
-      "volume": 61915,
+      "volume": 66245,
       "url": "https://x.com/search?q=Injustice%203",
       "politico": false
     },
     {
-      "nome": "Constantine",
-      "volume": 10250,
-      "url": "https://x.com/search?q=Constantine",
-      "politico": false
-    },
-    {
       "nome": "Ace Attorney",
-      "volume": 65154,
+      "volume": 72090,
       "url": "https://x.com/search?q=Ace%20Attorney",
       "politico": false
     },
     {
+      "nome": "Constantine",
+      "volume": 10786,
+      "url": "https://x.com/search?q=Constantine",
+      "politico": false
+    },
+    {
       "nome": "Leon",
-      "volume": 226467,
+      "volume": 218780,
       "url": "https://x.com/search?q=Leon",
       "politico": false
     },
     {
+      "nome": "Capcom",
+      "volume": 39236,
+      "url": "https://x.com/search?q=Capcom",
+      "politico": false
+    },
+    {
       "nome": "The Witcher",
-      "volume": 112175,
+      "volume": 116505,
       "url": "https://x.com/search?q=The%20Witcher",
       "politico": false
     },
     {
-      "nome": "Capcom",
-      "volume": 35949,
-      "url": "https://x.com/search?q=Capcom",
+      "nome": "Persona 6",
+      "volume": 84709,
+      "url": "https://x.com/search?q=Persona%206",
+      "politico": false
+    },
+    {
+      "nome": "Big Walk",
+      "volume": 158264,
+      "url": "https://x.com/search?q=Big%20Walk",
+      "politico": false
+    },
+    {
+      "nome": "Bioshock",
+      "volume": 117393,
+      "url": "https://x.com/search?q=Bioshock",
       "politico": false
     },
     {
@@ -1767,39 +1890,21 @@
       "politico": false
     },
     {
-      "nome": "Persona 6",
-      "volume": 82005,
-      "url": "https://x.com/search?q=Persona%206",
-      "politico": false
-    },
-    {
-      "nome": "Big Walk",
-      "volume": 149543,
-      "url": "https://x.com/search?q=Big%20Walk",
-      "politico": false
-    },
-    {
-      "nome": "Bioshock",
-      "volume": 112995,
-      "url": "https://x.com/search?q=Bioshock",
-      "politico": false
-    },
-    {
-      "nome": "Claire",
-      "volume": 76471,
-      "url": "https://x.com/search?q=Claire",
+      "nome": "Xbox",
+      "volume": 266597,
+      "url": "https://x.com/search?q=Xbox",
       "politico": false
     },
     {
       "nome": "Jill",
-      "volume": 39692,
+      "volume": 40463,
       "url": "https://x.com/search?q=Jill",
       "politico": false
     },
     {
-      "nome": "Xbox",
-      "volume": 252823,
-      "url": "https://x.com/search?q=Xbox",
+      "nome": "Claire",
+      "volume": 77990,
+      "url": "https://x.com/search?q=Claire",
       "politico": false
     },
     {
@@ -1810,68 +1915,62 @@
     },
     {
       "nome": "Tifa",
-      "volume": 88384,
+      "volume": 92911,
       "url": "https://x.com/search?q=Tifa",
       "politico": false
     },
     {
       "nome": "Geoff",
-      "volume": 179642,
+      "volume": 184797,
       "url": "https://x.com/search?q=Geoff",
       "politico": false
     },
     {
-      "nome": "Devil May Cry",
-      "volume": 15412,
-      "url": "https://x.com/search?q=Devil%20May%20Cry",
-      "politico": false
-    },
-    {
       "nome": "Armored Core",
-      "volume": 155075,
+      "volume": 163816,
       "url": "https://x.com/search?q=Armored%20Core",
       "politico": false
     },
     {
+      "nome": "Devil May Cry",
+      "volume": 16065,
+      "url": "https://x.com/search?q=Devil%20May%20Cry",
+      "politico": false
+    },
+    {
       "nome": "Free Palestine",
-      "volume": 239394,
+      "volume": 252283,
       "url": "https://x.com/search?q=Free%20Palestine",
       "politico": false
     },
     {
-      "nome": "Nets",
-      "volume": 20064,
-      "url": "https://x.com/search?q=Nets",
-      "politico": false
-    },
-    {
       "nome": "Cellbit",
-      "volume": 53471,
+      "volume": 54359,
       "url": "https://x.com/search?q=Cellbit",
       "politico": false
     },
     {
-      "nome": "Alfred",
-      "volume": 25129,
-      "url": "https://x.com/search?q=Alfred",
+      "nome": "Nets",
+      "volume": 21230,
+      "url": "https://x.com/search?q=Nets",
       "politico": false
     },
     {
       "nome": "NÃO A PEC 26",
-      "volume": 46409,
+      "volume": 46890,
       "url": "https://x.com/search?q=N%C3%83O%20A%20PEC%2026",
       "politico": false
     },
     {
-      "nome": "Microsoft",
-      "volume": 49504,
-      "url": "https://x.com/search?q=Microsoft",
+      "nome": "Alfred",
+      "volume": 25818,
+      "url": "https://x.com/search?q=Alfred",
       "politico": false
     },
     {
-      "nome": "Kojima",
-      "volume": 30916,
-      "url": "https://x.com/search?q=Kojima",
+      "nome": "Microsoft",
+      "volume": 50948,
+      "url": "https://x.com/search?q=Microsoft",
       "politico": false
     }
   ],
