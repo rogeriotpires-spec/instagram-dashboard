@@ -1,47 +1,47 @@
 {
-  "generated": "2026-12-10T05:40:32-03:00",
+  "generated": "2026-12-11T05:40:32-03:00",
   "dias": 90,
   "period": {
-    "start": "2026-09-11",
-    "end": "2026-12-09"
+    "start": "2026-09-12",
+    "end": "2026-12-10"
   },
-  "compare": "2026-06-13 a 2026-09-10",
-  "headline": "Nos últimos 90 dias, 41.441.943 views, 832.943 shares e 71.402 comentários, com aumento de 143,3% nas views e 4.630,7% nos shares.",
+  "compare": "2026-06-14 a 2026-09-11",
+  "headline": "Nos últimos 90 dias, o Instagram teve 41.133.493 views, aumento de 135,2% em relação ao trimestre anterior.",
   "kpis": [
     {
       "label": "Views recebidas pela conta",
-      "value": "41,44 mi",
-      "delta": "+143,3%",
+      "value": "41,13 mi",
+      "delta": "+135,2%",
       "dir": "up"
     },
     {
       "label": "Novos seguidores",
-      "value": "49.678",
-      "delta": "+1876,1%",
+      "value": "51.493",
+      "delta": "+1860,9%",
       "dir": "up"
     },
     {
       "label": "Deixaram de seguir",
-      "value": "3.558",
-      "delta": "+8795%",
+      "value": "3.585",
+      "delta": "+6538,9%",
       "dir": "down"
     },
     {
       "label": "Compartilhamentos recebidos",
-      "value": "833 mil",
-      "delta": "+4630,7%",
+      "value": "831 mil",
+      "delta": "+3797,1%",
       "dir": "up"
     },
     {
       "label": "Comentários recebidos",
-      "value": "71.402",
-      "delta": "+3622,7%",
+      "value": "71.143",
+      "delta": "+2922,2%",
       "dir": "up"
     },
     {
       "label": "Salvamentos recebidos",
       "value": "102 mil",
-      "delta": "+3753,5%",
+      "delta": "+2984,1%",
       "dir": "up"
     }
   ],
@@ -50,60 +50,61 @@
       "title": "O que funcionou",
       "status": "good",
       "status_label": "Repetir",
-      "diagnosis": "O post 'Fica a reflexão.' (Dd8pQedtGZL) teve 1.237.984 views e 39.599 shares, sendo o destaque da série com grande alcance e engajamento.",
+      "diagnosis": "Foram 156 posts, com destaque para imagens e reels que geraram alto alcance e engajamento, incluindo posts com mais de 1 milhão de views e milhares de compartilhamentos.",
       "actions": [
-        "Continue produzindo conteúdos opinativos fortes.",
-        "Aposte em formatos que gerem compartilhamentos massivos.",
-        "Publique em horários de pico para maximizar alcance.",
-        "Incentive seguidores a compartilhar e salvar."
+        "Manter diversidade de formatos, especialmente imagens e reels.",
+        "Apostar em temas de opinião e política.",
+        "Investir em conteúdo que gere seguidores e comentários."
       ],
       "posts": [
-        "Dd8pQedtGZL"
+        "Dd8pQedtGZL",
+        "De8Q_S9MAJt",
+        "Dd08gl4tibs"
       ]
     },
     {
       "title": "O que não funcionou",
       "status": "warn",
       "status_label": "Ajustar",
-      "diagnosis": "Posts com baixa performance, como 'Retrospectiva | 07/12' (Dgqc7_Wttpl) com 385 views, indicam necessidade de revisão.",
+      "diagnosis": "Apesar do crescimento expressivo, houve aumento de seguidores perdidos (+6538,9%), o que pode indicar necessidade de ajustes para retenção.",
       "actions": [
-        "Avalie temas e formatos menos eficazes.",
-        "Teste novos formatos e horários.",
-        "Incentive o engajamento com chamadas para ação.",
-        "Monitore desempenho para ajustes rápidos."
+        "Analisar motivos de perda de seguidores.",
+        "Ajustar frequência e tipo de conteúdo para retenção.",
+        "Monitorar feedbacks e comentários negativos."
       ],
       "posts": [
-        "Dgqc7_Wttpl"
+        "Dgqc7_Wttpl",
+        "Dgyk4CEs-lb"
       ]
     },
     {
-      "title": "Maior mudança: Crescimento em novos seguidores",
+      "title": "Maior aumento: compartilhamentos e saves",
       "status": "good",
       "status_label": "Repetir",
-      "diagnosis": "Novos seguidores cresceram 1.876,1%, chegando a 49.678 em 89 dias, indicando forte crescimento da base.",
+      "diagnosis": "Compartilhamentos cresceram 3797,1% e saves 2984,1%, refletindo alto interesse e valor do conteúdo para o público.",
       "actions": [
-        "Mantenha conteúdos que atraem seguidores.",
-        "Use chamadas para seguir o perfil.",
-        "Explore temas atuais e relevantes.",
-        "Monitore o perfil dos seguidores para ajustar conteúdo."
+        "Incentivar compartilhamentos com chamadas claras.",
+        "Criar conteúdo útil e informativo para salvar.",
+        "Aproveitar posts virais para ampliar alcance."
       ],
       "posts": [
-        "Dd8pQedtGZL"
-      ]
-    },
-    {
-      "title": "Maior mudança: Crescimento em comentários",
-      "status": "good",
-      "status_label": "Repetir",
-      "diagnosis": "Comentários aumentaram 3.622,7%, mostrando maior interação e debate no perfil.",
-      "actions": [
-        "Estimule discussões nos posts.",
-        "Responda aos comentários para fortalecer a comunidade.",
-        "Produza conteúdos que provoquem reflexão.",
-        "Monitore o feedback para ajustar temas."
-      ],
-      "posts": [
+        "Dd8pQedtGZL",
         "Df-_XyhsPuG"
+      ]
+    },
+    {
+      "title": "Maior aumento: contas com interação média diária",
+      "status": "good",
+      "status_label": "Repetir",
+      "diagnosis": "Contas com interação média diária subiram 87,7%, mostrando maior engajamento geral do público.",
+      "actions": [
+        "Manter conteúdo que gera interação.",
+        "Estimular comentários e debates.",
+        "Responder seguidores para fortalecer comunidade."
+      ],
+      "posts": [
+        "Df-_XyhsPuG",
+        "DfZXNLStwXv"
       ]
     }
   ]

@@ -1,18 +1,18 @@
 {
-  "generated": "2026-12-10T05:40:32-03:00",
+  "generated": "2026-12-11T05:40:32-03:00",
   "dias": 1,
   "period": {
-    "start": "2026-12-09",
-    "end": "2026-12-09"
+    "start": "2026-12-10",
+    "end": "2026-12-10"
   },
   "compare": "média dos 7 dias anteriores",
-  "headline": "Em 1 dia, 549.203 views, 9.985 shares e 430 comentários, com aumento de 202,1% nas views e 345,5% nos shares.",
+  "headline": "No dia 10/12/2026, o Instagram teve 141.889 views, queda de 41,8% em relação à média dos 7 dias anteriores.",
   "kpis": [
     {
       "label": "Views recebidas pela conta",
-      "value": "549 mil",
-      "delta": "+202,1%",
-      "dir": "up"
+      "value": "142 mil",
+      "delta": "−41,8%",
+      "dir": "down"
     },
     {
       "label": "Novos seguidores",
@@ -28,82 +28,78 @@
     },
     {
       "label": "Compartilhamentos recebidos",
-      "value": "9.985",
-      "delta": "+345,5%",
-      "dir": "up"
-    },
-    {
-      "label": "Comentários recebidos",
-      "value": "430",
-      "delta": "−42,3%",
+      "value": "2.275",
+      "delta": "−35,9%",
       "dir": "down"
     },
     {
-      "label": "Alcance médio por dia",
-      "value": "292 mil",
-      "delta": "+1077,6%",
-      "dir": "up"
+      "label": "Comentários recebidos",
+      "value": "177",
+      "delta": "−75,7%",
+      "dir": "down"
+    },
+    {
+      "label": "Contas com interação por dia",
+      "value": "7.596",
+      "delta": "−47,9%",
+      "dir": "down"
     }
   ],
   "cards": [
     {
       "title": "O que funcionou",
-      "status": "good",
-      "status_label": "Repetir",
-      "diagnosis": "O único post do dia, o reel 'O imposto “temporário” do petróleo pode virar…' (DgvtZksNn-N), teve 1.780 views e 181 shares, superando a média dos últimos 7 dias.",
+      "status": "warn",
+      "status_label": "Ajustar",
+      "diagnosis": "O único post do dia foi um reel sobre imposto do Lula com 752 views e 83 compartilhamentos, mostrando engajamento moderado para o formato.",
       "actions": [
-        "Continue postando reels com temas políticos atuais.",
-        "Aproveite o horário das 20h para publicar, pois teve boa performance.",
-        "Estimule o compartilhamento com chamadas diretas.",
-        "Monitore o engajamento para ajustar o conteúdo."
+        "Produzir reels com temas políticos atuais.",
+        "Ajustar horários para maior alcance.",
+        "Incluir chamadas para ação para aumentar comentários e saves."
       ],
       "posts": [
-        "DgvtZksNn-N"
+        "Dgyk4CEs-lb"
       ]
     },
     {
       "title": "O que não funcionou",
-      "status": "warn",
-      "status_label": "Ajustar",
-      "diagnosis": "Comentários caíram 42,3% em relação à média da semana anterior, indicando menor interação qualitativa no post do dia.",
+      "status": "bad",
+      "status_label": "Atenção",
+      "diagnosis": "Queda forte em todas as métricas: views (-41,8%), shares (-35,9%), comments (-75,7%) e saves (-35,3%). Alcance médio diário caiu 16,6%, indicando menor visibilidade.",
       "actions": [
-        "Inclua perguntas ou chamadas para comentários nos reels.",
-        "Teste formatos que incentivem debates.",
-        "Responda mais comentários para aumentar o engajamento.",
-        "Avalie o conteúdo para torná-lo mais provocativo."
+        "Analisar conteúdo e formato do post para entender baixa performance.",
+        "Evitar publicar apenas um post por dia.",
+        "Testar formatos variados para aumentar engajamento."
       ],
       "posts": [
-        "DgvtZksNn-N"
+        "Dgyk4CEs-lb"
       ]
     },
     {
-      "title": "Maior aumento: Alcance médio diário",
-      "status": "good",
-      "status_label": "Repetir",
-      "diagnosis": "O alcance médio diário subiu 1.077,6%, chegando a 291.713 contas, o que indica expansão do público atingido no dia.",
+      "title": "Maior queda: comentários",
+      "status": "bad",
+      "status_label": "Atenção",
+      "diagnosis": "Comentários caíram 75,7% no dia, com apenas 11 comentários no post do dia, indicando baixa interação qualitativa.",
       "actions": [
-        "Mantenha a frequência de posts em horários de pico.",
-        "Explore temas que ampliem o alcance.",
-        "Use hashtags relevantes para aumentar visibilidade.",
-        "Considere parcerias para ampliar o público."
+        "Estimular perguntas e debates nos posts.",
+        "Responder comentários para aumentar engajamento.",
+        "Criar conteúdo que provoque mais interação."
       ],
       "posts": [
-        "DgvtZksNn-N"
+        "Dgyk4CEs-lb"
       ]
     },
     {
-      "title": "Maior aumento: Shares",
-      "status": "good",
-      "status_label": "Repetir",
-      "diagnosis": "Os shares cresceram 345,5%, com 9.985 compartilhamentos no dia, mostrando que o conteúdo foi bastante difundido.",
+      "title": "Maior queda: contas com interação",
+      "status": "bad",
+      "status_label": "Atenção",
+      "diagnosis": "Contas com interação média diária caíram 47,9%, mostrando menor envolvimento do público.",
       "actions": [
-        "Estimule o compartilhamento com chamadas claras.",
-        "Crie conteúdos que gerem identificação e vontade de compartilhar.",
-        "Use recursos visuais atrativos nos reels.",
-        "Analise os temas que mais geram shares para replicar."
+        "Investir em conteúdo interativo.",
+        "Usar enquetes e quizzes nos stories.",
+        "Monitorar horários de maior atividade para postar."
       ],
       "posts": [
-        "DgvtZksNn-N"
+        "Dgyk4CEs-lb"
       ]
     }
   ]
