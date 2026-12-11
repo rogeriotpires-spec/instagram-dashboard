@@ -1,6 +1,78 @@
 {
   "alerts": [
     {
+      "time": "2026-12-11T11:55:35-03:00",
+      "published": "2026-12-11T11:52:54-03:00",
+      "title": "Fachin marca julgamento sobre escala 5x2 no STF para próxima semana",
+      "fact": "O ministro Fachin do STF marcou sessão extra para retomar o julgamento da escala 6x1, que estava parada desde novembro. O julgamento será no plenário virtual e deve se estender até terça-feira, 15 de dezembro, um dia antes da transição para a nova jornada de trabalho. A decisão é importante para a definição da jornada dos delegados da Polícia Federal.",
+      "sources": [
+        {
+          "name": "Diário do Poder",
+          "url": "https://diariodopoder.com.br/brasil-e-regioes/e07-brasil/fachin-marca-julgamento-de-debate-da-escala-5x2-para-a-proxima-semana"
+        },
+        {
+          "name": "Poder360",
+          "url": "https://www.poder360.com.br/poder-justica/fachin-marca-julgamento-do-fim-da-escala-6-x-1-para-2a-feira/"
+        }
+      ],
+      "suggestion": "teleprompter, 12h",
+      "hook": "STF retoma julgamento da escala 6x1 para delegados da PF na próxima semana",
+      "script": "O ministro Fachin marcou para a próxima semana o julgamento que pode acabar com a escala 6x1 para delegados da Polícia Federal. O tema estava parado desde novembro e será decidido em plenário virtual até terça-feira, dia 15. Essa decisão impacta diretamente a rotina dos agentes que atuam na segurança do país. Você acha que a mudança vai melhorar a eficiência da PF?",
+      "timeline": {
+        "rende": "alto",
+        "angle": "julgamento importante para a segurança pública e direitos dos delegados"
+      },
+      "image_prompt": "Crie uma ilustração editorial vertical 4:5 (1080x1350), estilo charge política em HQ / graphic novel, traço de nanquim marcado, hachuras e sombreamento chapado, paleta quente e dessaturada. Aparece o ministro Fachin em pose de decisão, expressão firme, fundo com o plenário do STF ao fundo. No alto, texto branco e pesado: \"STF retoma julgamento da escala 6x1\". Em quadro vermelho, data \"15 DEZ\". No rodapé, centralizado, em letras pequenas e discretas: \"Siga\" + ícone do Instagram + \"@rogerrio\" + ícone do X + \"@rogerrioX\". Se não puder retratar essas pessoas, use silhuetas reconhecíveis pelo contexto e mantenha o resto da composição."
+    },
+    {
+      "time": "2026-12-11T11:55:35-03:00",
+      "published": "2026-12-11T09:58:22-03:00",
+      "title": "Polícia Civil e MP realizam operação contra lavagem de dinheiro do Comando Vermelho em oito estados",
+      "fact": "A Polícia Civil do Rio e o Ministério Público deflagraram operação contra rede de lavagem de dinheiro do Comando Vermelho em oito estados. A investigação aponta uso de empresas, terceiros e plataformas de apostas no exterior para ocultar recursos. A Justiça Federal determinou bloqueio de até R$ 62,3 milhões em bens e valores ligados à organização criminosa.",
+      "sources": [
+        {
+          "name": "Veja",
+          "url": "https://veja.abril.com.br/brasil/pf-e-mpf-fazem-operacao-contra-lavagem-de-dinheiro-em-lojas-de-armas-e-clubes-de-tiro/"
+        },
+        {
+          "name": "G1",
+          "url": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/11/pf-faz-operacao-contra-lavagem-de-dinheiro-no-rj.ghtml"
+        }
+      ],
+      "suggestion": "teleprompter, 13h",
+      "hook": "Operação mira esquema milionário de lavagem do Comando Vermelho em oito estados",
+      "script": "A Polícia Civil do Rio e o Ministério Público deflagraram uma operação contra uma rede de lavagem de dinheiro do Comando Vermelho que atua em oito estados. A Justiça bloqueou até R$ 62,3 milhões em bens e valores ligados ao esquema. A investigação mostra como o crime organizado usa empresas e plataformas internacionais para ocultar recursos. A segurança pública precisa de ações firmes assim para combater o crime. Você apoia o endurecimento contra essas quadrilhas?",
+      "timeline": {
+        "rende": "alto",
+        "angle": "combate ao crime organizado e lavagem de dinheiro"
+      },
+      "image_prompt": "Crie uma ilustração editorial vertical 4:5 (1080x1350), estilo charge política em HQ / graphic novel, traço de nanquim marcado, hachuras e sombreamento chapado, paleta quente e dessaturada. Aparecem policiais civis em operação, com coletes e viaturas, e ao fundo símbolos do Comando Vermelho. No alto, texto branco e pesado: \"Operação contra lavagem do Comando Vermelho\". Em quadro amarelo, destaque \"R$ 62,3 milhões bloqueados\". No rodapé, centralizado, em letras pequenas e discretas: \"Siga\" + ícone do Instagram + \"@rogerrio\" + ícone do X + \"@rogerrioX\". Se não puder retratar essas pessoas, use silhuetas reconhecíveis pelo contexto e mantenha o resto da composição."
+    },
+    {
+      "time": "2026-12-11T11:55:35-03:00",
+      "published": "2026-12-11T09:42:32-03:00",
+      "title": "Homem é executado a tiros dentro de padaria em Copacabana, Rio",
+      "fact": "Um homem de 45 anos foi morto a tiros dentro de uma padaria em Copacabana, na Zona Sul do Rio. O crime ocorreu na madrugada e a vítima tinha antecedentes por tráfico de drogas e homicídio. Criminosos chegaram em uma moto e dispararam diversas vezes contra a vítima, fugindo em seguida.",
+      "sources": [
+        {
+          "name": "CBN",
+          "url": "https://cbn.globo.com/rio-de-janeiro/noticia/2026/12/11/homem-e-morto-a-tiros-dentro-de-padaria-em-copacabana-na-zona-sul-do-rio.ghtml"
+        },
+        {
+          "name": "UOL",
+          "url": "https://noticias.uol.com.br/cotidiano/ultimas-noticias/2026/12/11/morte-padaria-copacabana-rio.ghtm"
+        }
+      ],
+      "suggestion": "teleprompter, 14h",
+      "hook": "Execução a tiros dentro de padaria em Copacabana assusta moradores",
+      "script": "Um homem foi executado a tiros dentro de uma padaria em Copacabana, na Zona Sul do Rio, na madrugada desta sexta-feira. Os criminosos chegaram em uma moto e dispararam várias vezes contra a vítima, que tinha antecedentes criminais. A violência no Rio não pode continuar assim. O que você acha que o governo e as forças de segurança devem fazer para garantir a paz na cidade?",
+      "timeline": {
+        "rende": "alto",
+        "angle": "violência urbana e segurança pública no Rio"
+      },
+      "image_prompt": "Crie uma ilustração editorial vertical 4:5 (1080x1350), estilo charge política em HQ / graphic novel, traço de nanquim marcado, hachuras e sombreamento chapado, paleta quente e dessaturada. Cena mostra a padaria com policiais no local, fitas de isolamento e motos ao fundo. No alto, texto branco e pesado: \"Execução em Copacabana\". Em quadro vermelho, frase \"Violência na Zona Sul do Rio\". No rodapé, centralizado, em letras pequenas e discretas: \"Siga\" + ícone do Instagram + \"@rogerrio\" + ícone do X + \"@rogerrioX\". Se não puder retratar essas pessoas, use silhuetas reconhecíveis pelo contexto e mantenha o resto da composição."
+    },
+    {
       "time": "2026-12-03T11:55:36-03:00",
       "published": "2026-12-03T09:30:02-03:00",
       "title": "Congresso promulga PEC da Segurança Pública com Lula e Alckmin",
