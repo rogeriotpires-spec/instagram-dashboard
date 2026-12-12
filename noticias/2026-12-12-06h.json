@@ -1,21 +1,144 @@
 {
-  "collected_at": "2026-12-12T04:38:25-03:00",
-  "generated": "2026-12-12T04:40:46-03:00",
+  "collected_at": "2026-12-12T05:00:46-03:00",
+  "generated": "2026-12-12T05:04:10-03:00",
   "gerador": "ia",
   "modelo": "gpt-4.1-mini",
-  "headline": "PGR pede para adiar transição para o fim da escala 6×1, prevista para quarta-feira; Caso Jeff Machado: Produtor é condenado a mais de 44 anos de prisão; A aposta de ministros do STF sobre o que pode tirar de Mendonça a relatoria do caso Master",
+  "headline": "Congresso Nacional promulga emenda constitucional do ajuste fiscal; PGR defende adiamento do início da escala 5X2; A aposta de ministros do STF sobre o que pode tirar de Mendonça a relatoria do caso Master",
   "top": [
-    "ministros-tirar-master-caso-aposta-relatoria-stf-mendonca",
-    "5x2-escala-defende-inicio-adiamento-pgr",
-    "anos-produtor-machado-condenado-prisao-jeff-caso",
     "turno-pec-fiscal-corte-empresas-primeiro-aprova-ajuste",
-    "aprova-evitar-eua-congresso-paralisacao-orcamento"
+    "caso-relatoria-master-andre-fachin-mendonca-devolve",
+    "pgr-escala-inicio-5x2-defende-adiamento",
+    "preso-rio-bonito-prefeito-homem-matou-confessa",
+    "jeff-caso-produtor-prisao-machado-anos-condenado"
   ],
   "items": [
     {
-      "id": "5x2-escala-defende-inicio-adiamento-pgr",
+      "id": "turno-pec-fiscal-corte-empresas-primeiro-aprova-ajuste",
       "segment": "politica",
-      "title": "PGR pede para adiar transição para o fim da escala 6×1, prevista para quarta-feira",
+      "title": "Congresso Nacional promulga emenda constitucional do ajuste fiscal",
+      "summary": "O Congresso promulgou a Emenda Constitucional 143 de 2026 com medidas de ajuste fiscal. A economia prevista para 2027 caiu de R$ 78,4 bilhões para cerca de R$ 70 bilhões. A PEC inclui autorização para doações de pessoas jurídicas a campanhas eleitorais.",
+      "scores": {
+        "cobertura": 10,
+        "destaque": 8,
+        "persistencia": 4,
+        "peso_voce": 10
+      },
+      "score": 8.3,
+      "outlets": [
+        {
+          "name": "CBN",
+          "url": "https://cbn.globo.com/google/amp/economia/noticia/2026/12/11/congresso-promulga-pec-do-ajuste-fiscal.ghtml",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "O Povo",
+          "url": "https://www.opovo.com.br/noticias/mundo/2026/12/12/os-principais-pontos-da-pec-do-ajuste-fiscal-aprovada-no-congresso.html",
+          "camp": "regional",
+          "position": "editoria"
+        },
+        {
+          "name": "CartaCapital",
+          "url": "https://www.cartacapital.com.br/politica/deputada-do-psol-aciona-o-stf-contra-emenda-do-ajuste-fiscal/",
+          "camp": "esquerda",
+          "position": "editoria"
+        },
+        {
+          "name": "Portal iG",
+          "url": "https://ultimosegundo.ig.com.br/brasil/2026-12-11/congresso-promulga-pec-do-ajuste-fiscal-com-mudancas-no-texto.html",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "Tribuna do Norte",
+          "url": "https://tribunadonorte.com.br/politica/camara-aprova-pec-do-ajuste-fiscal-com-aval-para-doacao-de-empresas-a-campanhas-eleitorais/",
+          "camp": "regional",
+          "position": "editoria"
+        },
+        {
+          "name": "Valor Econômico",
+          "url": "https://valor.globo.com/politica/noticia/2026/12/11/congresso-nacional-promulga-emenda-constitucional-do-ajuste-fiscal.ghtml",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "R7",
+          "url": "https://noticias.r7.com/brasilia/ajuste-fiscal-pode-render-r-124-bilhoes-a-menos-em-2027-apos-mudancas-no-congresso-12122026/",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "Gazeta do Povo",
+          "url": "https://www.gazetadopovo.com.br/republica/camara-aprova-pec-ajuste-fiscal-segundo-turno-texto-segue-promulgacao/",
+          "camp": "direita",
+          "position": "editoria"
+        },
+        {
+          "name": "ICL Notícias",
+          "url": "https://iclnoticias.com.br/congresso-promulga-pec-ajuste-fiscal/",
+          "camp": "esquerda",
+          "position": "editoria"
+        },
+        {
+          "name": "Diário de Pernambuco",
+          "url": "https://www.diariodepernambuco.com.br/amp/brasil/2026/12/11731353-congresso-conclui-promulgacao-de-pec-do-ajuste-fiscal.html",
+          "camp": "regional",
+          "position": "editoria"
+        },
+        {
+          "name": "Agência Brasil",
+          "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/congresso-promulga-emenda-do-ajuste-fiscal-0",
+          "camp": "estatal",
+          "position": "editoria"
+        },
+        {
+          "name": "Pleno.News",
+          "url": "https://pleno.news/brasil/politica-nacional/congresso-conclui-promulgacao-da-pec-do-ajuste-fiscal.html",
+          "camp": "direita",
+          "position": "editoria"
+        },
+        {
+          "name": "Veja",
+          "url": "https://veja.abril.com.br/economia/congresso-promulga-pec-do-ajuste-fiscal-do-governo-lula/",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "Exame",
+          "url": "https://exame.com/brasil/congresso-promulga-pec-do-ajuste-fiscal-que-preve-economia-de-r-70-bi-ao-ano/",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "SBT News",
+          "url": "https://sbtnews.sbt.com.br/noticia/politica/congresso-promulga-pec-do-ajuste-com-financiamento-de-campanhas-sem-travas",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "Correio Braziliense",
+          "url": "https://www.correiobraziliense.com.br/politica/2026/12/7553364-congresso-promulga-pec-do-ajuste-fiscal-enviado-pelo-governo-lula.html",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "Meia Hora",
+          "url": "https://www.meiahora.com.br/geral/2026/12/amp/7330949-congresso-promulga-emenda-constitucional-do-ajuste-fiscal.html",
+          "camp": "rio",
+          "position": "editoria"
+        }
+      ],
+      "asymmetry": {
+        "flag": false,
+        "note": ""
+      },
+      "latest_source_at": "2026-12-12T02:00:01-03:00",
+      "desdobramento": "Atualização com manchete nova nas últimas 12 horas. Já tinha saído em 2026-12-11-06h."
+    },
+    {
+      "id": "pgr-escala-inicio-5x2-defende-adiamento",
+      "segment": "politica",
+      "title": "PGR defende adiamento do início da escala 5X2",
       "summary": "BRASÍLIA - O procurador-geral da República, Paulo Gonet , defendeu o adiamento do início da vigência da escala 5X2, aprovada pelo Congresso e que estava prevista para entrar em vigor a partir da próxima quarta-feira, 16. Em parecer enviado ao Supremo Tribunal Federal (STF), ele considerou o período de dois meses insuficiente para as empresas se adaptarem. A manifestação acata parcialmente os argumentos das confederações nacionais do comércio (CNC) e da indústria (CNI), que patrocinam ação direta.",
       "scores": {
         "cobertura": 10,
@@ -32,15 +155,39 @@
           "position": "editoria"
         },
         {
+          "name": "Valor Econômico",
+          "url": "https://valor.globo.com/brasil/noticia/2026/12/11/escala-5x2-pgr-defende-que-stf-adie-incio-da-reduo-da-jornada.ghtml",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
           "name": "Folha de Londrina",
           "url": "https://www.folhadelondrina.com.br/politica/pgr-pede-ao-stf-o-adiamento-da-primeira-etapa-da-escala-5x2-3330260e.html",
           "camp": "regional",
           "position": "editoria"
         },
         {
+          "name": "UOL",
+          "url": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/11/pgr-defende-mais-tempo-para-a-implementacao-da-escala-5x2.ghtm",
+          "camp": "centro-esquerda",
+          "position": "editoria"
+        },
+        {
           "name": "Estadão",
           "url": "https://www.estadao.com.br/politica/blog-do-fausto-macedo/pgr-defende-adiamento-do-inicio-da-escala-5x2/",
           "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "A Tarde",
+          "url": "https://atarde.com.br/politica/pgr-pede-adiamento-da-escala-5x2-entenda-o-que-pode-mudar-1412445",
+          "camp": "regional",
+          "position": "editoria"
+        },
+        {
+          "name": "Correio do Povo",
+          "url": "https://www.correiodopovo.com.br/not%C3%ADcias/pol%C3%ADtica/pgr-defende-ampliacao-do-prazo-para-implementacao-da-escala-5x2-1.1772509",
+          "camp": "regional",
           "position": "editoria"
         },
         {
@@ -56,46 +203,15 @@
           "position": "editoria"
         },
         {
+          "name": "Portal iG",
+          "url": "https://ultimosegundo.ig.com.br/brasil/2026-12-11/pgr-pede-ao-stf-adiamento-do-inicio-da-escala-5x2.html",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
           "name": "O Popular",
           "url": "https://opopular.com.br/economia/pgr-pede-para-adiar-transic-o-para-o-fim-da-escala-6x1-prevista-para-quarta-feira-1.3490962",
           "camp": "regional",
-          "position": "editoria",
-          "via": "coleta"
-        },
-        {
-          "name": "CartaCapital",
-          "url": "https://www.cartacapital.com.br/justica/pgr-defende-adiar-fim-da-escala-6x1-stf-marca-julgamento-para-proxima-semana/",
-          "camp": "esquerda",
-          "position": "editoria"
-        },
-        {
-          "name": "ICL Notícias",
-          "url": "https://iclnoticias.com.br/pgr-pede-para-adiar-transicao-para-o-fim-da-escala-6x1-prevista-para-quarta-feira/",
-          "camp": "esquerda",
-          "position": "editoria"
-        },
-        {
-          "name": "NSC Total",
-          "url": "https://www.nsctotal.com.br/justica/pgr-pede-ao-stf-adiamento-do-fim-da-escala-6x1-prazo-insuficiente",
-          "camp": "regional",
-          "position": "editoria"
-        },
-        {
-          "name": "Gazeta do Povo",
-          "url": "https://www.gazetadopovo.com.br/economia/pgr-recomenda-adiar-primeira-etapa-do-fim-da-escala-6x1/",
-          "camp": "direita",
-          "position": "editoria"
-        },
-        {
-          "name": "Revista Oeste",
-          "url": "https://revistaoeste.com/economia/pgr-pede-adiamento-do-fim-da-escala-6x1/",
-          "camp": "direita",
-          "position": "editoria"
-        },
-        {
-          "name": "Pleno.News",
-          "url": "https://pleno.news/brasil/politica-nacional/paulo-gonet-pede-ao-stf-que-adie-o-inicio-da-jornada-5x2-entenda.html",
-          "camp": "direita",
           "position": "editoria",
           "via": "coleta"
         }
@@ -104,13 +220,13 @@
         "flag": false,
         "note": ""
       },
-      "latest_source_at": "2026-12-11T22:53:40-03:00"
+      "latest_source_at": "2026-12-11T23:34:53-03:00"
     },
     {
-      "id": "anos-produtor-machado-condenado-prisao-jeff-caso",
-      "segment": "seguranca",
-      "title": "Caso Jeff Machado: Produtor é condenado a mais de 44 anos de prisão",
-      "summary": "O produtor de televisão Bruno de Souza Rodrigues foi condenado nesta sexta-feira (11) a 44 anos, oito meses e 25 dias de reclusão, em regime inicial fechado, pela morte do ator Jeff Machado e outros crimes. O artista foi encontrado morto em maio de 2023, aos 44 anos, após passar cerca de quatro meses desaparecido. Tribunal do Júri condena Bruno Rodrigues por homicídio quadruplamente qualificado e outros oito delitos; defesa anuncia recurso.",
+      "id": "caso-relatoria-master-andre-fachin-mendonca-devolve",
+      "segment": "politica",
+      "title": "A aposta de ministros do STF sobre o que pode tirar de Mendonça a relatoria do caso Master",
+      "summary": "Ministros do Supremo Tribunal Federal (STF) apostam que hoje o caminho para André Mendonça perder a relatoria do caso Banco Master seria tornar-se formalmente alvo de uma investigação e ter sua suspeição declarada pela Corte. Para ter acesso completo, acesse o link da matéria e faça o seu cadastro. Ministro defende sua atuação enquanto ala oposta da Corte questiona legitimidade da relatoria.",
       "scores": {
         "cobertura": 10,
         "destaque": 8,
@@ -120,83 +236,9 @@
       "score": 8.3,
       "outlets": [
         {
-          "name": "SBT News",
-          "url": "https://sbtnews.sbt.com.br/noticia/brasil/justica-condena-produtor-a-44-anos-de-prisao-por-matar-ator-jeff-machado",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "UOL",
-          "url": "https://noticias.uol.com.br/cotidiano/ultimas-noticias/2026/12/11/justica-rj-condenacao-caso-jeff-machado.ghtm",
-          "camp": "centro-esquerda",
-          "position": "editoria"
-        },
-        {
           "name": "NSC Total",
-          "url": "https://www.nsctotal.com.br/justica/produtor-que-matou-jeff-machado-e-condenado-a-mais-de-44-anos-de-prisao",
+          "url": "https://www.nsctotal.com.br/justica/dino-pede-que-stf-avalie-investigacao-contra-ministro-andre-mendonca-por-atuacao-no-instituto-iter",
           "camp": "regional",
-          "position": "editoria"
-        },
-        {
-          "name": "O Dia",
-          "url": "https://odia.ig.com.br/rio-de-janeiro/2026/12/7330951-homem-que-matou-jeff-machado-e-condenado-a-mais-de-44-anos-de-prisao.html",
-          "camp": "rio",
-          "position": "editoria"
-        },
-        {
-          "name": "Folha de S.Paulo",
-          "url": "https://f5.folha.uol.com.br/celebridades/2026/12/caso-jeff-machado-produtor-e-condenado-a-mais-de-44-anos-de-prisao.shtml",
-          "camp": "centro-esquerda",
-          "position": "editoria"
-        },
-        {
-          "name": "Brasil 247",
-          "url": "https://www.brasil247.com/sudeste/produtor-pega-44-anos-de-prisao-pelo-assassinato-do-ator-jeff-machado/",
-          "camp": "esquerda",
-          "position": "editoria"
-        },
-        {
-          "name": "ND Mais",
-          "url": "https://ndmais.com.br/justica/caso-jeff-machado-produtor-e-condenado-a-mais-de-44-anos-de-prisao-pela-morte-do-ator-catarinense/",
-          "camp": "regional",
-          "position": "editoria"
-        },
-        {
-          "name": "G1",
-          "url": "https://g1.globo.com/rj/rio-de-janeiro/rj2/video/caso-jeff-machado-produtor-e-condenado-a-44-anos-de-prisao-por-assassinato-e-outros-crimes-15328576.ghtml",
-          "camp": "centro",
-          "position": "editoria"
-        }
-      ],
-      "asymmetry": {
-        "flag": true,
-        "note": "Teve destaque na esquerda e no centro-esquerda (UOL, Folha de S.Paulo, Brasil 247) e não apareceu nos portais de direita da coleta."
-      },
-      "latest_source_at": "2026-12-11T22:49:21-03:00"
-    },
-    {
-      "id": "ministros-tirar-master-caso-aposta-relatoria-stf-mendonca",
-      "segment": "politica",
-      "title": "A aposta de ministros do STF sobre o que pode tirar de Mendonça a relatoria do caso Master",
-      "summary": "Ministros do Supremo Tribunal Federal (STF) apostam que hoje o caminho para André Mendonça perder a relatoria do caso Banco Master seria tornar-se formalmente alvo de uma investigação e ter sua suspeição declarada pela Corte. Para ter acesso completo, acesse o link da matéria e faça o seu cadastro. Ministro defende sua atuação enquanto ala oposta da Corte questiona legitimidade da relatoria.",
-      "scores": {
-        "cobertura": 9.3,
-        "destaque": 8,
-        "persistencia": 4,
-        "peso_voce": 10
-      },
-      "score": 8.1,
-      "outlets": [
-        {
-          "name": "Revista Oeste",
-          "url": "https://revistaoeste.com/politica/andre-mendonca-reclama-de-tentativa-de-intimidacao-de-dino/",
-          "camp": "direita",
-          "position": "editoria"
-        },
-        {
-          "name": "Pleno.News",
-          "url": "https://pleno.news/brasil/politica-nacional/andre-mendonca-diz-ser-alvo-de-nova-tentativa-de-intimidacao.html",
-          "camp": "direita",
           "position": "editoria"
         },
         {
@@ -206,22 +248,35 @@
           "position": "editoria"
         },
         {
+          "name": "Revista Oeste",
+          "url": "https://revistaoeste.com/politica/andre-mendonca-reclama-de-tentativa-de-intimidacao-de-dino/",
+          "camp": "direita",
+          "position": "editoria"
+        },
+        {
           "name": "Brasil 247",
           "url": "https://www.brasil247.com/brasil/caso-master-aliados-de-mendonca-reconhecem-que-relatoria-esta-vulneravel-apos-pedido-de-investigacao-de-instituto/",
           "camp": "esquerda",
           "position": "editoria"
         },
         {
-          "name": "NSC Total",
-          "url": "https://www.nsctotal.com.br/justica/dino-pede-que-stf-avalie-investigacao-contra-ministro-andre-mendonca-por-atuacao-no-instituto-iter",
-          "camp": "regional",
+          "name": "Pleno.News",
+          "url": "https://pleno.news/brasil/politica-nacional/andre-mendonca-diz-ser-alvo-de-nova-tentativa-de-intimidacao.html",
+          "camp": "direita",
+          "position": "editoria"
+        },
+        {
+          "name": "Diário do Poder",
+          "url": "https://diariodopoder.com.br/brasil-e-regioes/e12-brasil/andre-mendonca-reage-a-decisao-retaliadora-de-dino-e-denuncia-tentativa-de-intimidacao",
+          "camp": "direita",
           "position": "editoria"
         },
         {
           "name": "CNN Brasil",
           "url": "https://www.cnnbrasil.com.br/politica/retorno-de-andre-mendonca-ao-caso-master-volta-a-expor-divisao-do-stf/",
           "camp": "centro",
-          "position": "editoria"
+          "position": "editoria",
+          "via": "coleta"
         },
         {
           "name": "R7",
@@ -239,133 +294,161 @@
       "desdobramento": "Atualização com manchete nova nas últimas 12 horas. Já tinha saído em 2026-12-11-06h."
     },
     {
-      "id": "turno-pec-fiscal-corte-empresas-primeiro-aprova-ajuste",
-      "segment": "politica",
-      "title": "Congresso Nacional promulga emenda constitucional do ajuste fiscal",
-      "summary": "O Congresso promulgou a Emenda Constitucional 143 de 2026 com medidas de ajuste fiscal. A PEC inclui autorização para doações de pessoas jurídicas a campanhas eleitorais. O Congresso Nacional promulgou, nesta sexta-feira (11), a proposta de emenda à Constituição (PEC) que promove o novo ajuste fiscal do governo.",
+      "id": "preso-rio-bonito-prefeito-homem-matou-confessa",
+      "segment": "seguranca",
+      "title": "Homem preso confessa que matou prefeito de Rio Bonito",
+      "summary": "Brasil dentro de um carro, ao lado da esposa; veículo tinha roupas, alimentos e materiais de limpeza que seriam usados onde ele pretendia se esconder. Marcos Abrahão foi executado durante caminhada; captura ocorreu na Avenida Brasil após apuração conjunta das polícias Civil e Militar. Bruno de Souza Rodrigues recebeu pena por homicídio quadruplamente qualificado e outros crimes relacionados à morte do ator; ele continuará preso.",
       "scores": {
         "cobertura": 10,
-        "destaque": 6,
+        "destaque": 8,
         "persistencia": 4,
         "peso_voce": 10
       },
-      "score": 7.8,
+      "score": 8.3,
       "outlets": [
         {
-          "name": "CartaCapital",
-          "url": "https://www.cartacapital.com.br/politica/deputada-do-psol-aciona-o-stf-contra-emenda-do-ajuste-fiscal/",
-          "camp": "esquerda",
-          "position": "editoria"
-        },
-        {
-          "name": "Tribuna do Norte",
-          "url": "https://tribunadonorte.com.br/politica/camara-aprova-pec-do-ajuste-fiscal-com-aval-para-doacao-de-empresas-a-campanhas-eleitorais/",
-          "camp": "regional",
-          "position": "editoria"
-        },
-        {
-          "name": "ICL Notícias",
-          "url": "https://iclnoticias.com.br/congresso-promulga-pec-ajuste-fiscal/",
-          "camp": "esquerda",
-          "position": "editoria"
-        },
-        {
-          "name": "Agência Brasil",
-          "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/congresso-promulga-emenda-do-ajuste-fiscal-0",
-          "camp": "estatal",
-          "position": "editoria"
-        },
-        {
-          "name": "Veja",
-          "url": "https://veja.abril.com.br/economia/congresso-promulga-pec-do-ajuste-fiscal-do-governo-lula/",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "Diário de Pernambuco",
-          "url": "https://www.diariodepernambuco.com.br/amp/brasil/2026/12/11731353-congresso-conclui-promulgacao-de-pec-do-ajuste-fiscal.html",
-          "camp": "regional",
-          "position": "editoria"
-        },
-        {
-          "name": "Valor Econômico",
-          "url": "https://valor.globo.com/politica/noticia/2026/12/11/congresso-nacional-promulga-emenda-constitucional-do-ajuste-fiscal.ghtml",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "CBN",
-          "url": "https://cbn.globo.com/google/amp/economia/noticia/2026/12/11/congresso-promulga-pec-do-ajuste-fiscal.ghtml",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "Diário do Poder",
-          "url": "https://diariodopoder.com.br/brasil-e-regioes/e01-brasil/marinho-diz-que-lula-quer-que-o-povo-pague-a-conta-com-o-tal-ajuste-fiscal",
+          "name": "Revista Oeste",
+          "url": "https://revistaoeste.com/brasil/policia-prende-suspeito-de-assassinar-prefeito-de-rio-bonito-rj/",
           "camp": "direita",
-          "position": "editoria"
-        },
-        {
-          "name": "Exame",
-          "url": "https://exame.com/brasil/congresso-promulga-pec-do-ajuste-fiscal-que-preve-economia-de-r-70-bi-ao-ano/",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "Gazeta do Povo",
-          "url": "https://www.gazetadopovo.com.br/republica/como-cada-deputado-votou-na-pec-do-ajuste-fiscal-de-lula/",
-          "camp": "direita",
-          "position": "editoria"
-        },
-        {
-          "name": "Portal iG",
-          "url": "https://ultimosegundo.ig.com.br/brasil/2026-12-11/congresso-promulga-pec-do-ajuste-fiscal-com-mudancas-no-texto.html",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "Pleno.News",
-          "url": "https://pleno.news/brasil/politica-nacional/congresso-conclui-promulgacao-da-pec-do-ajuste-fiscal.html",
-          "camp": "direita",
-          "position": "editoria"
-        },
-        {
-          "name": "O Povo",
-          "url": "https://www.opovo.com.br/noticias/mundo/2026/12/12/os-principais-pontos-da-pec-do-ajuste-fiscal-aprovada-no-congresso.html",
-          "camp": "regional",
           "position": "editoria"
         },
         {
           "name": "SBT News",
-          "url": "https://sbtnews.sbt.com.br/noticia/politica/congresso-promulga-pec-do-ajuste-com-financiamento-de-campanhas-sem-travas",
+          "url": "https://sbtnews.sbt.com.br/noticia/brasil/policia-prende-suspeito-de-matar-prefeito-de-rio-bonito",
           "camp": "centro",
-          "position": "editoria",
-          "via": "coleta"
+          "position": "editoria"
         },
         {
-          "name": "Correio Braziliense",
-          "url": "https://www.correiobraziliense.com.br/politica/2026/12/7553364-congresso-promulga-pec-do-ajuste-fiscal-enviado-pelo-governo-lula.html",
+          "name": "O Globo",
+          "url": "https://oglobo.globo.com/rio/noticia/2026/12/11/execucao-do-prefeito-de-rio-bonito-policia-prende-suspeito-de-atirarcontra-marcos-abrahao.ghtml",
           "camp": "centro",
-          "position": "editoria",
-          "via": "coleta"
+          "position": "editoria"
         },
         {
-          "name": "Meia Hora",
-          "url": "https://www.meiahora.com.br/geral/2026/12/amp/7330949-congresso-promulga-emenda-constitucional-do-ajuste-fiscal.html",
+          "name": "CNN Brasil",
+          "url": "https://www.cnnbrasil.com.br/nacional/sudeste/rj/homem-preso-confessa-que-matou-prefeito-de-rio-bonito/",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "Veja",
+          "url": "https://veja.abril.com.br/brasil/policia-prende-primeiro-suspeito-pela-morte-do-prefeito-de-rio-bonito/",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "Brasil 247",
+          "url": "https://www.brasil247.com/sudeste/policia-prende-homem-suspeito-de-assassinar-prefeito-de-rio-bonito-a-tiros/",
+          "camp": "esquerda",
+          "position": "editoria"
+        },
+        {
+          "name": "Poder360",
+          "url": "https://www.poder360.com.br/poder-seguranca-publica/suspeito-de-matar-prefeito-de-rio-bonito-e-preso-em-flagrante/",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "O Dia",
+          "url": "https://odia.ig.com.br/rio-de-janeiro/2026/12/7330923-suspeito-de-matar-prefeito-de-rio-bonito-confessa-crime-a-policia.html",
           "camp": "rio",
-          "position": "editoria",
-          "via": "coleta"
+          "position": "editoria"
+        },
+        {
+          "name": "G1",
+          "url": "https://g1.globo.com/google/amp/rj/rio-de-janeiro/rj2/video/suspeito-de-atirar-e-matar-prefeito-de-rio-bonito-e-preso-na-avenida-brasil-15328549.ghtml",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "UOL",
+          "url": "https://www.redetv.uol.com.br/suspeito-de-assassinar-prefeito-de-rio-bonito-e-preso-no-rj/",
+          "camp": "centro-esquerda",
+          "position": "editoria"
+        },
+        {
+          "name": "Extra",
+          "url": "https://extra.globo.com/rio/casos-de-policia/noticia/2026/12/policia-prende-suspeito-de-matar-prefeito-de-rio-bonito-marcos-abrahao-durante-caminhada.ghtml",
+          "camp": "rio",
+          "position": "editoria"
         }
       ],
       "asymmetry": {
         "flag": false,
         "note": ""
       },
-      "latest_source_at": "2026-12-12T01:14:09-03:00",
-      "desdobramento": "Atualização com manchete nova nas últimas 12 horas. Já tinha saído em 2026-12-11-06h."
+      "latest_source_at": "2026-12-12T01:06:22-03:00"
     },
     {
-      "id": "aprova-evitar-eua-congresso-paralisacao-orcamento",
+      "id": "jeff-caso-produtor-prisao-machado-anos-condenado",
+      "segment": "seguranca",
+      "title": "Caso Jeff Machado: Produtor é condenado a mais de 44 anos de prisão",
+      "summary": "O produtor de televisão Bruno de Souza Rodrigues foi condenado nesta sexta-feira (11) a 44 anos, oito meses e 25 dias de reclusão, em regime inicial fechado, pela morte do ator Jeff Machado e outros crimes. O artista foi encontrado morto em maio de 2023, aos 44 anos, após passar cerca de quatro meses desaparecido. Tribunal do Júri condena Bruno Rodrigues por homicídio quadruplamente qualificado e outros oito delitos; defesa anuncia recurso.",
+      "scores": {
+        "cobertura": 10,
+        "destaque": 8,
+        "persistencia": 4,
+        "peso_voce": 10
+      },
+      "score": 8.3,
+      "outlets": [
+        {
+          "name": "NSC Total",
+          "url": "https://www.nsctotal.com.br/justica/produtor-que-matou-jeff-machado-e-condenado-a-mais-de-44-anos-de-prisao",
+          "camp": "regional",
+          "position": "editoria"
+        },
+        {
+          "name": "BandNews",
+          "url": "https://www.band.com.br/nacional/rj/produtor-e-condenado-a-mais-de-44-anos-pela-morte-do-ator-jeff-machado-no-rj",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "Folha de S.Paulo",
+          "url": "https://www1.folha.uol.com.br/cotidiano/2026/12/produtor-e-condenado-a-44-anos-de-prisao-pela-morte-do-ator-jeff-machado.shtml",
+          "camp": "centro-esquerda",
+          "position": "editoria"
+        },
+        {
+          "name": "O Dia",
+          "url": "https://odia.ig.com.br/rio-de-janeiro/2026/12/7330951-homem-que-matou-jeff-machado-e-condenado-a-mais-de-44-anos-de-prisao.html",
+          "camp": "rio",
+          "position": "editoria"
+        },
+        {
+          "name": "Brasil 247",
+          "url": "https://www.brasil247.com/sudeste/produtor-pega-44-anos-de-prisao-pelo-assassinato-do-ator-jeff-machado/",
+          "camp": "esquerda",
+          "position": "editoria"
+        },
+        {
+          "name": "UOL",
+          "url": "https://noticias.uol.com.br/cotidiano/ultimas-noticias/2026/12/11/justica-rj-condenacao-caso-jeff-machado.ghtm",
+          "camp": "centro-esquerda",
+          "position": "editoria"
+        },
+        {
+          "name": "ND Mais",
+          "url": "https://ndmais.com.br/justica/caso-jeff-machado-produtor-e-condenado-a-mais-de-44-anos-de-prisao-pela-morte-do-ator-catarinense/",
+          "camp": "regional",
+          "position": "editoria"
+        },
+        {
+          "name": "G1",
+          "url": "https://g1.globo.com/rj/rio-de-janeiro/rj2/video/caso-jeff-machado-produtor-e-condenado-a-44-anos-de-prisao-por-assassinato-e-outros-crimes-15328576.ghtml",
+          "camp": "centro",
+          "position": "editoria"
+        }
+      ],
+      "asymmetry": {
+        "flag": true,
+        "note": "Teve destaque na esquerda e no centro-esquerda (Folha de S.Paulo, Brasil 247, UOL) e não apareceu nos portais de direita da coleta."
+      },
+      "latest_source_at": "2026-12-11T22:49:21-03:00"
+    },
+    {
+      "id": "eua-orcamento-evitar-congresso-paralisacao-aprova",
       "segment": "politica",
       "title": "Congresso dos EUA aprova novo orçamento para evitar paralisação do governo",
       "summary": "O Senado americano aprovou na noite desta sexta-feira (11) uma lei de financiamento para evitar a paralisação do governo federal durante as festas de fim de ano, horas antes do fim do prazo. O texto, aprovado no começo da semana pela Câmara dos Representantes, financia a maior parte das agências federais até 19 de março. A iniciativa será enviada ao presidente Donald Trump para promulgação.",
@@ -378,8 +461,8 @@
       "score": 7.7,
       "outlets": [
         {
-          "name": "R7",
-          "url": "https://noticias.r7.com/jr-24h/boletim-jr-24h/video/senado-americano-aprova-medida-para-evitar-paralisacao-do-governo-12122026/",
+          "name": "Estadão",
+          "url": "https://www.estadao.com.br/internacional/senado-dos-eua-aprova-projeto-para-evitar-paralisacao-do-governo-federal/",
           "camp": "centro",
           "position": "editoria"
         },
@@ -390,14 +473,8 @@
           "position": "editoria"
         },
         {
-          "name": "Estadão",
-          "url": "https://www.estadao.com.br/internacional/senado-dos-eua-aprova-projeto-para-evitar-paralisacao-do-governo-federal/",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "CNN Brasil",
-          "url": "https://www.cnnbrasil.com.br/internacional/senado-dos-eua-aprova-projeto-de-lei-para-evitar-paralisacao-do-governo/",
+          "name": "O Globo",
+          "url": "https://oglobo.globo.com/mundo/noticia/2026/12/12/congresso-dos-eua-aprova-lei-de-financiamento-para-evitar-paralisacao-do-governo.ghtml",
           "camp": "centro",
           "position": "editoria"
         },
@@ -408,8 +485,14 @@
           "position": "editoria"
         },
         {
-          "name": "O Globo",
-          "url": "https://oglobo.globo.com/mundo/noticia/2026/12/12/congresso-dos-eua-aprova-lei-de-financiamento-para-evitar-paralisacao-do-governo.ghtml",
+          "name": "R7",
+          "url": "https://noticias.r7.com/jr-24h/boletim-jr-24h/video/senado-americano-aprova-medida-para-evitar-paralisacao-do-governo-12122026/",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "CNN Brasil",
+          "url": "https://www.cnnbrasil.com.br/internacional/senado-dos-eua-aprova-projeto-de-lei-para-evitar-paralisacao-do-governo/",
           "camp": "centro",
           "position": "editoria"
         }
@@ -423,28 +506,16 @@
     {
       "id": "aprova-tarifa-diferentes-horario-aneel-energia-precos",
       "segment": "economia",
-      "title": "Aneel aprova tarifa por horário para unidades com alto consumo",
-      "summary": "A Agência Nacional da Energia Elétrica (Aneel) aprovou nesta sexta-feira (11) a Tarifa Hora Certa, em que o valor da energia é calculado em razão do horário do dia. A nova tarifa será implantada a partir de 2028 para grandes consumidores atendidos na baixa tensão que consomem a partir de 500 quilowatt-hora/mês (kWh/mês), como comércios, bares, mercados, frigoríficos, entre outros. A medida será implementada de forma gradual, a partir de abril de 2028, e terá como público-alvo os consumidores de baixa tensão com maior consumo de energia.",
+      "title": "A tarifa de energia elétrica deve variar conforme o horário de consumo? NÃO",
+      "summary": "Não se essa mudança vier desacompanhada das condições necessárias para torná-la justa e eficaz. Quem já foi a uma feira livre no fim da manhã conhece a xepa. O feirante olha para os tomates maduros e reduz o preço em 70%.",
       "scores": {
-        "cobertura": 10,
-        "destaque": 5,
+        "cobertura": 8.7,
+        "destaque": 6,
         "persistencia": 4,
         "peso_voce": 10
       },
-      "score": 7.5,
+      "score": 7.4,
       "outlets": [
-        {
-          "name": "Correio do Povo",
-          "url": "https://www.correiodopovo.com.br/not%C3%ADcias/economia/aneel-aprova-tarifa-por-horario-para-unidades-com-alto-consumo-1.1772515",
-          "camp": "regional",
-          "position": "editoria"
-        },
-        {
-          "name": "Pleno.News",
-          "url": "https://pleno.news/economia/aneel-aprova-cobranca-da-conta-de-luz-que-varia-com-horario.html",
-          "camp": "direita",
-          "position": "editoria"
-        },
         {
           "name": "CartaCapital",
           "url": "https://www.cartacapital.com.br/economia/aneel-aprova-tarifa-de-energia-por-horario-para-grandes-consumidores/",
@@ -452,9 +523,21 @@
           "position": "editoria"
         },
         {
-          "name": "Meia Hora",
-          "url": "https://www.meiahora.com.br/geral/2026/12/amp/7330913-aneel-aprova-tarifa-por-horario-para-unidades-com-alto-consumo.html",
-          "camp": "rio",
+          "name": "Folha de S.Paulo",
+          "url": "https://www1.folha.uol.com.br/opiniao/2026/12/a-tarifa-de-energia-eletrica-deve-variar-conforme-o-horario-de-consumo-nao.shtml",
+          "camp": "centro-esquerda",
+          "position": "editoria"
+        },
+        {
+          "name": "Correio do Povo",
+          "url": "https://www.correiodopovo.com.br/not%C3%ADcias/economia/aneel-aprova-tarifa-por-horario-para-unidades-com-alto-consumo-1.1772515",
+          "camp": "regional",
+          "position": "editoria"
+        },
+        {
+          "name": "A Tarde",
+          "url": "https://atarde.com.br/economia/conta-de-luz-ficara-mais-cara-conforme-horario-entenda-como-vai-ser-a-nova-cobranca-1412446",
+          "camp": "regional",
           "position": "editoria"
         },
         {
@@ -467,133 +550,24 @@
           "name": "Valor Econômico",
           "url": "https://valor.globo.com/brasil/noticia/2026/12/11/aneel-aprova-tarifa-de-energia-por-horario-e-regras-mais-flexiveis-para-quem-gera-a-propria-energia.ghtml",
           "camp": "centro",
-          "position": "editoria",
-          "via": "coleta"
-        },
-        {
-          "name": "O Dia",
-          "url": "https://odia.ig.com.br/economia/2026/12/7330931-aneel-aprova-tarifa-por-horario-para-unidades-com-alto-consumo.html",
-          "camp": "rio",
-          "position": "editoria",
-          "via": "coleta"
+          "position": "editoria"
         },
         {
           "name": "Diário do Nordeste",
           "url": "https://diariodonordeste.verdesmares.com.br/opiniao/colunistas/mariana-lemos/aneel-aprova-tarifa-hora-certa-com-alivio-para-quem-produz-a-propria-energia-veja-o-que-muda-1.3811359",
           "camp": "regional",
-          "position": "editoria",
-          "via": "coleta"
+          "position": "editoria"
         }
       ],
       "asymmetry": {
         "flag": false,
         "note": ""
       },
-      "latest_source_at": "2026-12-11T21:30:31-03:00",
+      "latest_source_at": "2026-12-11T22:52:50-03:00",
       "desdobramento": "Atualização com manchete nova nas últimas 12 horas. Já tinha saído em 2026-12-11-19h."
     },
     {
-      "id": "matar-policia-civil-homem-acaba-preso-encontrado-mulher",
-      "segment": "internacional",
-      "title": "Polícia prende homem suspeito de assassinar prefeito de Rio Bonito a tiros",
-      "summary": "Marcos Abrahão foi executado durante caminhada; captura ocorreu na Avenida Brasil após apuração conjunta das polícias Civil e Militar. Brasil dentro de um carro, ao lado da esposa; veículo tinha roupas, alimentos e materiais de limpeza que seriam usados onde ele pretendia se esconder. Por Agência Brasil* O suspeito de ter matado o prefeito de Rio Bonito, Marcos Abrahão, foi preso nesta sexta-feira (11) em uma ação conjunta das polícias Civil e Militar do Rio de Janeiro.",
-      "scores": {
-        "cobertura": 10,
-        "destaque": 8,
-        "persistencia": 4,
-        "peso_voce": 6
-      },
-      "score": 7.4,
-      "outlets": [
-        {
-          "name": "Brasil 247",
-          "url": "https://www.brasil247.com/sudeste/policia-prende-homem-suspeito-de-assassinar-prefeito-de-rio-bonito-a-tiros/",
-          "camp": "esquerda",
-          "position": "editoria"
-        },
-        {
-          "name": "O Globo",
-          "url": "https://oglobo.globo.com/rio/noticia/2026/12/11/execucao-do-prefeito-de-rio-bonito-policia-prende-suspeito-de-atirarcontra-marcos-abrahao.ghtml",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "Poder360",
-          "url": "https://www.poder360.com.br/poder-seguranca-publica/suspeito-de-matar-prefeito-de-rio-bonito-e-preso-em-flagrante/",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "Revista Oeste",
-          "url": "https://revistaoeste.com/brasil/policia-prende-suspeito-de-assassinar-prefeito-de-rio-bonito-rj/",
-          "camp": "direita",
-          "position": "editoria"
-        },
-        {
-          "name": "UOL",
-          "url": "https://www.redetv.uol.com.br/suspeito-de-assassinar-prefeito-de-rio-bonito-e-preso-no-rj/",
-          "camp": "centro-esquerda",
-          "position": "editoria"
-        },
-        {
-          "name": "SBT News",
-          "url": "https://sbtnews.sbt.com.br/noticia/brasil/policia-prende-suspeito-de-matar-prefeito-de-rio-bonito",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "O Dia",
-          "url": "https://odia.ig.com.br/rio-de-janeiro/2026/12/7330923-suspeito-de-matar-prefeito-de-rio-bonito-confessa-crime-a-policia.html",
-          "camp": "rio",
-          "position": "editoria"
-        },
-        {
-          "name": "Extra",
-          "url": "https://extra.globo.com/rio/casos-de-policia/noticia/2026/12/policia-prende-suspeito-de-matar-prefeito-de-rio-bonito-marcos-abrahao-durante-caminhada.ghtml",
-          "camp": "rio",
-          "position": "editoria"
-        },
-        {
-          "name": "G1",
-          "url": "https://g1.globo.com/google/amp/rj/rio-de-janeiro/rj2/video/suspeito-de-atirar-e-matar-prefeito-de-rio-bonito-e-preso-na-avenida-brasil-15328549.ghtml",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "Metrópoles",
-          "url": "https://www.metropoles.com/colunas/mirelle-pinheiro/rj-quem-e-o-homem-preso-suspeito-de-matar-o-prefeito-de-rio-bonito",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "Veja",
-          "url": "https://veja.abril.com.br/brasil/policia-prende-primeiro-suspeito-pela-morte-do-prefeito-de-rio-bonito/",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "ICL Notícias",
-          "url": "https://iclnoticias.com.br/suspeito-executar-prefeito-de-rio-bonito-preso/",
-          "camp": "esquerda",
-          "position": "editoria"
-        },
-        {
-          "name": "CNN Brasil",
-          "url": "https://www.cnnbrasil.com.br/nacional/sudeste/rj/homem-preso-confessa-que-matou-prefeito-de-rio-bonito/",
-          "camp": "centro",
-          "position": "editoria",
-          "via": "coleta"
-        }
-      ],
-      "asymmetry": {
-        "flag": false,
-        "note": ""
-      },
-      "latest_source_at": "2026-12-12T01:06:22-03:00",
-      "desdobramento": "Atualização com manchete nova nas últimas 12 horas. Já tinha saído em 2026-12-11-06h."
-    },
-    {
-      "id": "eduardo-bolsonaro-pedem-eua-orgao-comando-flavio-encontram",
+      "id": "eua-comando-eduardo-valdemar-encontram-pedem-flavio-orgao",
       "segment": "internacional",
       "title": "Flávio e Eduardo Bolsonaro encontram Valdemar nos EUA e pedem comando de órgão do PL",
       "summary": "Em meio a uma escalada do racha entre alas do PL , o senador Flávio Bolsonaro ( PL -RJ) e seu irmão, o ex-deputado federal Eduardo Bolsonaro, se encontraram com o presidente da sigla, Valdemar Costa Neto , que viajou aos Estados Unidos para tentar estancar a crise. Encontro nos EUA tenta conter racha interno após atritos entre Eduardo Bolsonaro e Nikolas Ferreira, que divergem sobre rumos do partido. O encontro ocorreu em meio a uma crise interna na sigla, marcada por divergências entre a família Bolsonaro e a direção partidária.",
@@ -606,26 +580,14 @@
       "score": 7.4,
       "outlets": [
         {
-          "name": "Pleno.News",
-          "url": "https://pleno.news/brasil/politica-nacional/flavio-divulga-nota-e-posta-foto-com-valdemar-e-eduardo.html",
-          "camp": "direita",
-          "position": "editoria"
-        },
-        {
-          "name": "Diário do Poder",
-          "url": "https://diariodopoder.com.br/brasil-e-regioes/e01-brasil/flavio-e-eduardo-se-reunem-com-valdemar-e-discutem-mudancas-no-pl",
-          "camp": "direita",
+          "name": "Poder360",
+          "url": "https://www.poder360.com.br/poder-partidos-politicos/flavio-e-eduardo-pedem-a-valdemar-comando-de-fundacao-do-pl/",
+          "camp": "centro",
           "position": "editoria"
         },
         {
           "name": "Valor Econômico",
           "url": "https://valor.globo.com/politica/noticia/2026/12/11/flavio-se-reune-com-valdemar-nos-eua-e-cobra-mais-protagonismo-da-ala-bolsonarista-no-comando-do-pl.ghtml",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "SBT News",
-          "url": "https://sbtnews.sbt.com.br/noticia/politica/nos-eua-flavio-e-eduardo-pedem-para-comandar-fundacao-do-pl",
           "camp": "centro",
           "position": "editoria"
         },
@@ -636,15 +598,27 @@
           "position": "editoria"
         },
         {
-          "name": "Poder360",
-          "url": "https://www.poder360.com.br/poder-partidos-politicos/flavio-e-eduardo-pedem-a-valdemar-comando-de-fundacao-do-pl/",
+          "name": "Folha de S.Paulo",
+          "url": "https://www1.folha.uol.com.br/poder/2026/12/flavio-e-eduardo-bolsonaro-encontram-valdemar-nos-eua-e-pedem-comando-de-orgao-do-pl.shtml",
+          "camp": "centro-esquerda",
+          "position": "editoria"
+        },
+        {
+          "name": "Pleno.News",
+          "url": "https://pleno.news/brasil/politica-nacional/flavio-divulga-nota-e-posta-foto-com-valdemar-e-eduardo.html",
+          "camp": "direita",
+          "position": "editoria"
+        },
+        {
+          "name": "SBT News",
+          "url": "https://sbtnews.sbt.com.br/noticia/politica/nos-eua-flavio-e-eduardo-pedem-para-comandar-fundacao-do-pl",
           "camp": "centro",
           "position": "editoria"
         },
         {
-          "name": "Folha de S.Paulo",
-          "url": "https://www1.folha.uol.com.br/poder/2026/12/flavio-e-eduardo-bolsonaro-encontram-valdemar-nos-eua-e-pedem-comando-de-orgao-do-pl.shtml",
-          "camp": "centro-esquerda",
+          "name": "Diário do Poder",
+          "url": "https://diariodopoder.com.br/brasil-e-regioes/e01-brasil/flavio-e-eduardo-se-reunem-com-valdemar-e-discutem-mudancas-no-pl",
+          "camp": "direita",
           "position": "editoria"
         }
       ],
@@ -656,27 +630,27 @@
       "desdobramento": "Atualização com manchete nova nas últimas 12 horas. Já tinha saído em 2026-12-11-19h."
     },
     {
-      "id": "743-subir-2027-salario-minimo-deve",
+      "id": "subir-743-deve-salario-2027-minimo",
       "segment": "economia",
       "title": "Salário mínimo deve subir para R$ 1.743 em 2027",
-      "summary": "O aumento representa um reajuste de cerca de 7,52% em relação ao valor atual. O aumento será de R$ 122, o equivalente a reajuste de cerca de 7,5%. O valor deve ser atualizado a partir de 2027.",
+      "summary": "O aumento será de R$ 122, o equivalente a reajuste de cerca de 7,5%. O valor deve ser atualizado a partir de 2027. Para ter acesso completo, acesse o link da matéria e faça o seu cadastro.",
       "scores": {
-        "cobertura": 8.0,
+        "cobertura": 7.0,
         "destaque": 6,
         "persistencia": 4,
         "peso_voce": 10
       },
-      "score": 7.2,
+      "score": 6.8,
       "outlets": [
         {
-          "name": "O Globo",
-          "url": "https://oglobo.globo.com/economia/noticia/2026/12/12/de-beneficio-do-inss-ao-pispasep-veja-o-que-muda-com-o-salario-minimo-de-r-1743-em-2027.ghtml",
-          "camp": "centro",
+          "name": "Gazeta de Alagoas",
+          "url": "https://www.gazetaweb.com/noticias/economia/salario-minimo-deve-subir-para-r-1743-em-2027-veja-o-que-muda-no-inss-no-pispasep-e-no-mei-964871",
+          "camp": "regional",
           "position": "editoria"
         },
         {
-          "name": "R7",
-          "url": "https://noticias.r7.com/jr-na-tv/o-salario-minimo-no-ano-que-vem-deve-ser-de-r-1743-jr24h-shorts-12122026/",
+          "name": "CBN",
+          "url": "https://cbn.globo.com/economia/noticia/2026/12/11/salario-minimo-deve-subir-para-r-1743-em-2027.ghtml",
           "camp": "centro",
           "position": "editoria"
         },
@@ -687,23 +661,16 @@
           "position": "editoria"
         },
         {
-          "name": "CBN",
-          "url": "https://cbn.globo.com/economia/noticia/2026/12/11/salario-minimo-deve-subir-para-r-1743-em-2027.ghtml",
+          "name": "R7",
+          "url": "https://noticias.r7.com/jr-na-tv/o-salario-minimo-no-ano-que-vem-deve-ser-de-r-1743-jr24h-shorts-12122026/",
           "camp": "centro",
           "position": "editoria"
         },
         {
-          "name": "Gazeta de Alagoas",
-          "url": "https://www.gazetaweb.com/noticias/economia/salario-minimo-deve-subir-para-r-1743-em-2027-veja-o-que-muda-no-inss-no-pispasep-e-no-mei-964871",
-          "camp": "regional",
-          "position": "editoria"
-        },
-        {
-          "name": "Correio Braziliense",
-          "url": "https://1news.correiobraziliense.com.br/noticia/915865/noticias/este-e-o-novo-valor-do-salario-minimo-para-2027-apos-acrescimo-de-r-2-11122026",
+          "name": "O Globo",
+          "url": "https://oglobo.globo.com/economia/noticia/2026/12/12/de-beneficio-do-inss-ao-pispasep-veja-o-que-muda-com-o-salario-minimo-de-r-1743-em-2027.ghtml",
           "camp": "centro",
-          "position": "editoria",
-          "via": "coleta"
+          "position": "editoria"
         }
       ],
       "asymmetry": {
@@ -715,8 +682,8 @@
     {
       "id": "2027-ingressos-feira-copa-terca-feminina-comeca-nesta",
       "segment": "esportes",
-      "title": "Confira os grupos da Copa do Mundo Feminina de 2027",
-      "summary": "O sorteio dos grupos da Copa do Mundo Feminina de 2027 foi realizado nesta sexta-feira, no Museu de Arte Moderna (MAM), no Rio de Janeiro. O Brasil, país-sede da competição, está no Grupo A e terá como adversárias na primeira fase Nova Zelândia, Coreia do Norte e Áustria ou El Salvador, que disputam uma vaga na repescagem. O Mundial será realizado entre os dias 24 de junho e 25 de julho do ano que vem.",
+      "title": "Marcas entram em ação para a Copa Feminina de 2027",
+      "summary": "A bola já começou a rolar no jogo das marcas em busca de uma boa posição na Copa do Mundo Feminina de 2027, que será realizada entre junho e julho no Brasil. Com os grupos sorteados ontem, o Mundial começa a ganhar mais atenção e a abrir oportunidades para ações de marketing. A lista de táticas de grandes empresas vai do lançamento de produtos temáticos à contratação de jogadoras como embaixadoras das marcas, passando pelo estímulo ao turismo nas oito cidades-sede.",
       "scores": {
         "cobertura": 10,
         "destaque": 8,
@@ -726,21 +693,9 @@
       "score": 6.7,
       "outlets": [
         {
-          "name": "BandNews",
-          "url": "https://www.band.com.br/tudo-sobre/copa-do-mundo-feminina-2027",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "Correio (Bahia)",
-          "url": "https://www.correio24horas.com.br/em-alta/ludmilla-e-escolhida-para-cantar-musica-oficial-da-copa-do-mundo-feminina-de-2027-no-brasil-1226",
-          "camp": "regional",
-          "position": "editoria"
-        },
-        {
-          "name": "O Globo",
-          "url": "https://oglobo.globo.com/economia/negocios/noticia/2026/12/12/marcas-entram-em-acao-para-a-copa-feminina-de-2027.ghtml",
-          "camp": "centro",
+          "name": "Diário do Poder",
+          "url": "https://diariodopoder.com.br/brasil-e-regioes/distrito-federal/e01-distrito-federal/celina-participou-de-sorteio-da-copa-feminina-e-celebra-jogos-em-brasilia",
+          "camp": "direita",
           "position": "editoria"
         },
         {
@@ -750,8 +705,26 @@
           "position": "editoria"
         },
         {
-          "name": "Exame",
-          "url": "https://exame.com/esporte/quais-sao-as-sedes-da-copa-do-mundo-feminina-de-2027-no-brasil/",
+          "name": "Diário do Nordeste",
+          "url": "https://diariodonordeste.verdesmares.com.br/jogada/fortaleza-foi-cotada-pela-fifa-para-sediar-repescagem-da-copa-do-mundo-feminina-2027-1.3811412",
+          "camp": "regional",
+          "position": "editoria"
+        },
+        {
+          "name": "Terra",
+          "url": "https://www.terra.com.br/esportes/brasil/ludmilla-sera-a-cantora-da-musica-oficial-da-copa-do-mundo-feminina-no-brasil,29bb4e482d9f411d653f8d32c306472edtd3pd8z.html",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "Diário de Pernambuco",
+          "url": "https://www.diariodepernambuco.com.br/esportes-dp/feminino/2026/12/11731360-copa-do-mundo-feminina-2027-veja-os-jogos-que-serao-disputados-em-pernambuco.html",
+          "camp": "regional",
+          "position": "editoria"
+        },
+        {
+          "name": "G1",
+          "url": "https://g1.globo.com/google/amp/jornal-nacional/video/selecao-brasileira-conhece-as-adversarias-da-fase-de-grupos-da-copa-do-mundo-feminina-de-2027-15329109.ghtml",
           "camp": "centro",
           "position": "editoria"
         },
@@ -762,26 +735,8 @@
           "position": "editoria"
         },
         {
-          "name": "O Popular",
-          "url": "https://opopular.com.br/esporte/brasil-pega-nova-zelandia-coreia-do-norte-e-selec-o-da-repescagem-na-copa-do-mundo-feminina-2027-veja-os-grupos-1.3490754",
-          "camp": "regional",
-          "position": "editoria"
-        },
-        {
-          "name": "Folha de Londrina",
-          "url": "https://www.folhadelondrina.com.br/esporte/brasil-conhece-adversarias-na-copa-do-mundo-feminina-de-2027-3330230e.html",
-          "camp": "regional",
-          "position": "editoria"
-        },
-        {
-          "name": "Zero Hora (GZH)",
-          "url": "https://gauchazh.clicrbs.com.br/esportes/futebol-feminino/noticia/2026/12/homenagem-as-pioneiras-show-e-caminho-do-brasil-como-foi-o-sorteio-da-copa-do-mundo-feminina-cmxjjbxs501wy016ibq2pk06o.html",
-          "camp": "regional",
-          "position": "editoria"
-        },
-        {
           "name": "UOL",
-          "url": "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/11/coreia-do-norte-domina-copa-do-mundo-feminina-na-base-e-e-algoz-do-brasil.ghtm",
+          "url": "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/11/arthur-elias-diz-que-selecao-feminina-quer-jogar-no-maracana-antes-da-copa.ghtm",
           "camp": "centro-esquerda",
           "position": "editoria"
         },
@@ -792,39 +747,45 @@
           "position": "editoria"
         },
         {
-          "name": "Diário do Nordeste",
-          "url": "https://diariodonordeste.verdesmares.com.br/jogada/fifa-define-confrontos-da-repescagem-da-copa-do-mundo-feminina-1.3811312",
-          "camp": "regional",
-          "position": "editoria"
-        },
-        {
-          "name": "Diário de Pernambuco",
-          "url": "https://www.diariodepernambuco.com.br/esportes-dp/feminino/2026/12/11731360-copa-do-mundo-feminina-2027-veja-os-jogos-que-serao-disputados-em-pernambuco.html",
-          "camp": "regional",
-          "position": "editoria"
-        },
-        {
-          "name": "Folha de S.Paulo",
-          "url": "https://www1.folha.uol.com.br/esporte/2026/12/brasil-escapa-de-grandes-da-europa-e-copa-2027-fica-sem-grupo-da-morte-confira-as-chaves.shtml",
-          "camp": "centro-esquerda",
-          "position": "editoria"
-        },
-        {
-          "name": "G1",
-          "url": "https://g1.globo.com/google/amp/jornal-nacional/video/selecao-brasileira-conhece-as-adversarias-da-fase-de-grupos-da-copa-do-mundo-feminina-de-2027-15329109.ghtml",
+          "name": "Exame",
+          "url": "https://exame.com/esporte/o-que-esperar-do-grupo-do-brasil-na-copa-do-mundo-feminina-de-2027/",
           "camp": "centro",
           "position": "editoria"
         },
         {
-          "name": "Terra",
-          "url": "https://www.terra.com.br/esportes/futebol/futebol-feminino/copa-do-mundo-feminina-2027-conheca-o-grupo-b-apontado-como-o-grupo-da-morte-do-torneio,21075e496539e9466091be8b9110bad8jejtw19l.html",
+          "name": "Correio (Bahia)",
+          "url": "https://www.correio24horas.com.br/em-alta/ludmilla-e-escolhida-para-cantar-musica-oficial-da-copa-do-mundo-feminina-de-2027-no-brasil-1226",
+          "camp": "regional",
+          "position": "editoria"
+        },
+        {
+          "name": "O Popular",
+          "url": "https://opopular.com.br/esporte/brasil-pega-nova-zelandia-coreia-do-norte-e-selec-o-da-repescagem-na-copa-do-mundo-feminina-2027-veja-os-grupos-1.3490754",
+          "camp": "regional",
+          "position": "editoria"
+        },
+        {
+          "name": "Zero Hora (GZH)",
+          "url": "https://gauchazh.clicrbs.com.br/esportes/futebol-feminino/noticia/2026/12/homenagem-as-pioneiras-show-e-caminho-do-brasil-como-foi-o-sorteio-da-copa-do-mundo-feminina-cmxjjbxs501wy016ibq2pk06o.html",
+          "camp": "regional",
+          "position": "editoria"
+        },
+        {
+          "name": "O Globo",
+          "url": "https://oglobo.globo.com/economia/negocios/noticia/2026/12/12/marcas-entram-em-acao-para-a-copa-feminina-de-2027.ghtml",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "BandNews",
+          "url": "https://www.band.com.br/tudo-sobre/copa-do-mundo-feminina-2027",
           "camp": "centro",
           "position": "editoria"
         }
       ],
       "asymmetry": {
-        "flag": true,
-        "note": "Teve destaque na esquerda e no centro-esquerda (UOL, Folha de S.Paulo) e não apareceu nos portais de direita da coleta."
+        "flag": false,
+        "note": ""
       },
       "latest_source_at": "2026-12-12T04:00:00-03:00",
       "desdobramento": "Atualização com manchete nova nas últimas 12 horas. Já tinha saído em 2026-12-11-12h."
@@ -832,7 +793,7 @@
     {
       "id": "contratar-avanca-uruguaio-treinador-joaquin-flamengo-papa",
       "segment": "esportes",
-      "title": "PVC: Joaquín Papa é técnico ofensivo e pode dar certo no Flamengo",
+      "title": "Jornalista detona contratação de Joaquín Papa: “Aposta no Flamengo é praticamente dar errado”",
       "summary": "No \"Bate-Pronto\", da Jovem Pan, Felippe Facincani questionou o currículo do uruguaio e fez um alerta preocupante sobre o futuro rubro-negro na Gávea. Clube carioca define substituto de Leonardo Jardim com vínculo de dois anos e cria nova função diretiva no Ninho do Urubu. O Flamengo anunciou nesta sexta-feira, dia 11, as contratações de Joaquín Papa, conforme adiantou o colunista do EXTRA Gilmar Ferreira, e Eduardo Barroca.",
       "scores": {
         "cobertura": 10,
@@ -842,6 +803,24 @@
       },
       "score": 6.7,
       "outlets": [
+        {
+          "name": "Diário do Rio",
+          "url": "https://diariodorio.com/tags/joaquin-papa/",
+          "camp": "rio",
+          "position": "editoria"
+        },
+        {
+          "name": "CartaCapital",
+          "url": "https://www.cartacapital.com.br/esporte/jornalista-detona-contratacao-de-joaquin-papa-aposta-no-flamengo-e-praticamente-dar-errado/",
+          "camp": "esquerda",
+          "position": "editoria"
+        },
+        {
+          "name": "Diário do Poder",
+          "url": "https://diariodopoder.com.br/esporte/e02-esporte/papa-assina-por-dois-anos-e-vira-o-novo-treinador-do-flamengo",
+          "camp": "direita",
+          "position": "editoria"
+        },
         {
           "name": "G1",
           "url": "https://g1.globo.com/google/amp/jornal-nacional/video/flamengo-anuncia-contratacao-do-tecnico-joaquin-papa-15329094.ghtml",
@@ -855,33 +834,15 @@
           "position": "editoria"
         },
         {
-          "name": "Brasil 247",
-          "url": "https://www.brasil247.com/esporte/maluco-como-a-gente-flamengo-acerta-com-tecnico-joaquin-papa-e-coordenador-eduardo-barroca/",
-          "camp": "esquerda",
-          "position": "editoria"
-        },
-        {
-          "name": "Diário do Rio",
-          "url": "https://diariodorio.com/esporte/flamengo/2026/12/11/habemus-tecnico-joaquin-papa-chega-ao-flamengo-e-vira-alvo-de-brincadeiras-na-web.html",
-          "camp": "rio",
+          "name": "Exame",
+          "url": "https://exame.com/esporte/quem-e-joaquin-papa-conheca-o-novo-tecnico-do-flamengo-para-2027/",
+          "camp": "centro",
           "position": "editoria"
         },
         {
           "name": "UOL",
-          "url": "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/11/pvc-papa-e-tecnico-ofensivo-e-pode-dar-certo-no-flamengo.ghtm",
+          "url": "https://www.uol.com.br/esporte/ultimas-noticias/agencia/2026/12/11/quem-e-o-tecnico-joaquin-papa-e-como-o-flamengo-dele-deve-jogar-em-2027.htm",
           "camp": "centro-esquerda",
-          "position": "editoria"
-        },
-        {
-          "name": "CartaCapital",
-          "url": "https://www.cartacapital.com.br/esporte/jornalista-detona-contratacao-de-joaquin-papa-aposta-no-flamengo-e-praticamente-dar-errado/",
-          "camp": "esquerda",
-          "position": "editoria"
-        },
-        {
-          "name": "Folha de Londrina",
-          "url": "https://www.folhadelondrina.com.br/esporte/flamengo-anuncia-contratacao-do-tecnico-uruguaio-joaquin-papa-3330237e.html",
-          "camp": "regional",
           "position": "editoria"
         },
         {
@@ -891,85 +852,47 @@
           "position": "editoria"
         },
         {
-          "name": "Diário do Poder",
-          "url": "https://diariodopoder.com.br/esporte/e02-esporte/papa-assina-por-dois-anos-e-vira-o-novo-treinador-do-flamengo",
-          "camp": "direita",
-          "position": "editoria"
-        },
-        {
-          "name": "Folha de S.Paulo",
-          "url": "https://www1.folha.uol.com.br/esporte/2026/12/flamengo-anuncia-a-contratacao-do-tecnico-uruguaio-joaquin-papa.shtml",
-          "camp": "centro-esquerda",
+          "name": "Brasil 247",
+          "url": "https://www.brasil247.com/esporte/maluco-como-a-gente-flamengo-acerta-com-tecnico-joaquin-papa-e-coordenador-eduardo-barroca/",
+          "camp": "esquerda",
           "position": "editoria"
         },
         {
           "name": "MSN Notícias",
           "url": "https://www.msn.com/pt-br/esportes/geral/joaqu%C3%ADn-papa-%C3%A9-anunciado-como-novo-t%C3%A9cnico-do-flamengo/ar-AA2jmD5U",
           "camp": "centro",
-          "position": "editoria",
-          "via": "coleta"
+          "position": "editoria"
         },
         {
-          "name": "Exame",
-          "url": "https://exame.com/esporte/quem-e-joaquin-papa-conheca-o-novo-tecnico-do-flamengo-para-2027/",
-          "camp": "centro",
-          "position": "editoria",
-          "via": "coleta"
+          "name": "Folha de Londrina",
+          "url": "https://www.folhadelondrina.com.br/esporte/flamengo-anuncia-contratacao-do-tecnico-uruguaio-joaquin-papa-3330237e.html",
+          "camp": "regional",
+          "position": "editoria"
         }
       ],
       "asymmetry": {
         "flag": false,
         "note": ""
       },
-      "latest_source_at": "2026-12-11T22:38:35-03:00",
+      "latest_source_at": "2026-12-11T22:15:15-03:00",
       "desdobramento": "Atualização com manchete nova nas últimas 12 horas. Já tinha saído em 2026-12-11-12h."
     },
     {
       "id": "anuncia-outros-saida-cbf-dirigentes-caetano-2027-rodrigo",
       "segment": "esportes",
       "title": "CBF anuncia saídas de Rodrigo Caetano e Cícero Souza da seleção brasileira",
-      "summary": "Mudanças na diretoria fazem parte do processo de reestruturação da equipe nacional; ídolo do Flamengo, Juan pode estar em risco.",
+      "summary": "A CBF oficializou a saída de Rodrigo Caetano e Cícero Souza da entidade. Rodrigo Caetano não permanecerá na entidade. Mudanças na diretoria fazem parte do processo de reestruturação da equipe nacional; ídolo do Flamengo, Juan pode estar em risco.",
       "scores": {
-        "cobertura": 9.3,
+        "cobertura": 10,
         "destaque": 8,
         "persistencia": 4,
         "peso_voce": 3
       },
-      "score": 6.5,
+      "score": 6.7,
       "outlets": [
         {
-          "name": "Meia Hora",
-          "url": "https://www.meiahora.com.br/esportes/2026/12/amp/7330917-rodrigo-caetano-e-cicero-souza-tem-saidas-da-cbf-oficializadas-por-reforma-orcamentaria.html",
-          "camp": "rio",
-          "position": "editoria"
-        },
-        {
-          "name": "UOL",
-          "url": "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/11/cbf-anuncia-saida-de-rodrigo-caetano-do-cargo-de-coordenador-da-selecao.ghtm",
-          "camp": "centro-esquerda",
-          "position": "editoria"
-        },
-        {
-          "name": "Estadão",
-          "url": "https://www.estadao.com.br/esportes/futebol/cbf-saida-cicero-souza-e-rodrigo-caetano/",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "Zero Hora (GZH)",
-          "url": "https://gauchazh.clicrbs.com.br/esportes/noticia/2026/12/cbf-anuncia-saidas-de-dirigentes-da-selecao-brasileira-cmxjm0lge019o01h79yf58znu.html",
-          "camp": "regional",
-          "position": "editoria"
-        },
-        {
-          "name": "O Dia",
-          "url": "https://odia.ig.com.br/esporte/2026/12/7330920-cbf-anuncia-saidas-de-rodrigo-caetano-e-mais-um-executivo.html",
-          "camp": "rio",
-          "position": "editoria"
-        },
-        {
-          "name": "Terra",
-          "url": "https://www.terra.com.br/esportes/brasil/cbf-oficializa-saida-de-rodrigo-caetano-e-cicero-souza,3eb6af2bee64a7b33837f8cb552dc18ee2hv0ea1.html",
+          "name": "Metrópoles",
+          "url": "https://www.metropoles.com/esportes/cbf-confirma-que-rodrigo-caetano-nao-permanecera-na-entidade",
           "camp": "centro",
           "position": "editoria"
         },
@@ -980,10 +903,48 @@
           "position": "editoria"
         },
         {
+          "name": "Estadão",
+          "url": "https://www.estadao.com.br/esportes/futebol/cbf-saida-cicero-souza-e-rodrigo-caetano/",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
           "name": "CNN Brasil",
           "url": "https://www.cnnbrasil.com.br/esportes/futebol/selecao-brasileira/cbf-anuncia-saidas-de-rodrigo-caetano-e-cicero-souza/",
           "camp": "centro",
           "position": "editoria"
+        },
+        {
+          "name": "Zero Hora (GZH)",
+          "url": "https://gauchazh.clicrbs.com.br/esportes/noticia/2026/12/cbf-anuncia-saidas-de-dirigentes-da-selecao-brasileira-cmxjm0lge019o01h79yf58znu.html",
+          "camp": "regional",
+          "position": "editoria"
+        },
+        {
+          "name": "UOL",
+          "url": "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/11/cbf-anuncia-saida-de-rodrigo-caetano-do-cargo-de-coordenador-da-selecao.ghtm",
+          "camp": "centro-esquerda",
+          "position": "editoria"
+        },
+        {
+          "name": "Terra",
+          "url": "https://www.terra.com.br/esportes/brasil/cbf-oficializa-saida-de-rodrigo-caetano-e-cicero-souza,3eb6af2bee64a7b33837f8cb552dc18ee2hv0ea1.html",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "O Dia",
+          "url": "https://odia.ig.com.br/esporte/2026/12/7330920-cbf-anuncia-saidas-de-rodrigo-caetano-e-mais-um-executivo.html",
+          "camp": "rio",
+          "position": "editoria",
+          "via": "coleta"
+        },
+        {
+          "name": "Meia Hora",
+          "url": "https://www.meiahora.com.br/esportes/2026/12/amp/7330917-rodrigo-caetano-e-cicero-souza-tem-saidas-da-cbf-oficializadas-por-reforma-orcamentaria.html",
+          "camp": "rio",
+          "position": "editoria",
+          "via": "coleta"
         }
       ],
       "asymmetry": {
@@ -994,507 +955,22 @@
       "desdobramento": "Atualização com manchete nova nas últimas 12 horas. Já tinha saído em 2026-12-08-06h."
     },
     {
-      "id": "livros-literatura-premio-lancados-vencedores-sao-2026-sesc",
-      "segment": "rio",
-      "title": "Livros vencedores do Prêmio Sesc de Literatura 2026 são lançados no RJ",
-      "summary": "Edimilson de Almeida Pereira e Judite Canha Fernandes são os vencedores do Prêmio Oceanos 2026. O escritor brasileiro foi premiado em poesia por seu livro Porte Étoile , publicado pela Cobalto Livros, enquanto a portuguesa levou a categoria prosa pelo romance O Mel Sem Abelhas , publicado pela editora Gradiva, de Portugal. O anúncio foi feito em uma cerimônia no Itaú Cultural, em São Paulo, na noite desta sexta-feira, 11.",
-      "scores": {
-        "cobertura": 6.0,
-        "destaque": 5,
-        "persistencia": 4,
-        "peso_voce": 10
-      },
-      "score": 6.3,
-      "outlets": [
-        {
-          "name": "Estadão",
-          "url": "https://www.estadao.com.br/cultura/literatura/conheca-os-livros-vencedores-do-premio-oceanos-2026-brasileiro-e-portuguesa-levam-r-150-mil-cada/",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "Meia Hora",
-          "url": "https://www.meiahora.com.br/geral/2026/12/7330955-livros-vencedores-do-premio-sesc-de-literatura-2026-sao-lancados-no-rj.html",
-          "camp": "rio",
-          "position": "editoria"
-        },
-        {
-          "name": "O Povo",
-          "url": "https://www.opovo.com.br/noticias/brasil/2026/12/11/livros-vencedores-do-premio-sesc-de-literatura-2026-sao-lancados-no-rj.html",
-          "camp": "regional",
-          "position": "editoria"
-        },
-        {
-          "name": "Agência Brasil",
-          "url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/livros-vencedores-do-premio-sesc-de-literatura-2026-sao-lancados-no-rj",
-          "camp": "estatal",
-          "position": "editoria"
-        }
-      ],
-      "asymmetry": {
-        "flag": false,
-        "note": ""
-      },
-      "latest_source_at": "2026-12-11T21:36:52-03:00"
-    },
-    {
-      "id": "limite-cmn-municipios-eleva-credito-2026-estados",
-      "segment": "economia",
-      "title": "CMN eleva em R$ 1 bi limite de crédito para Estados e municípios em 2026",
-      "summary": "O Conselho Monetário Nacional (CMN) ampliou em R$ 1 bilhão o limite global anual para a contratação de operações de crédito por Estados, Distrito Federal e municípios, em 2026. Com a decisão do colegiado, aprovada em reunião extraordinária nesta sexta-feira (11), o teto passou de R$ 31,625 bilhões para R$ 32,625 bilhões. O aumento busca ampliar a capacidade dos governos locais de contratar operações de crédito com garantia da União, informou o Ministério da Fazenda.",
-      "scores": {
-        "cobertura": 5.0,
-        "destaque": 5,
-        "persistencia": 4,
-        "peso_voce": 10
-      },
-      "score": 5.9,
-      "outlets": [
-        {
-          "name": "CartaCapital",
-          "url": "https://www.cartacapital.com.br/economia/cmn-amplia-em-r-1-bilhao-limite-de-credito-para-estados-e-municipios/",
-          "camp": "esquerda",
-          "position": "editoria"
-        },
-        {
-          "name": "Agência Brasil",
-          "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/cmn-amplia-limite-de-credito-estados-e-municipios-em-r-1-bilhao",
-          "camp": "estatal",
-          "position": "editoria"
-        },
-        {
-          "name": "Valor Econômico",
-          "url": "https://valor.globo.com/brasil/noticia/2026/12/11/cmn-eleva-em-r-1-bi-limite-de-crdito-para-estados-e-municpios-em-2026.ghtml",
-          "camp": "centro",
-          "position": "editoria"
-        }
-      ],
-      "asymmetry": {
-        "flag": false,
-        "note": ""
-      },
-      "latest_source_at": "2026-12-11T22:24:26-03:00"
-    },
-    {
-      "id": "riscos-empresarial-apontam-especialistas-campanhas-corrupcao",
+      "id": "israel-anuncia-substituir-formacao-netanyahu-coalizao-gadi-e",
       "segment": "politica",
-      "title": "Especialistas apontam riscos de corrupção com doação empresarial a campanhas",
-      "summary": "Especialistas alertam para riscos de corrupção e concessão de benefícios privados. Em entrevista ao WW, advogado Márlon Reis defende modelo público e alerta que retorno de doações corporativas contraria fundamentos do STF.",
-      "scores": {
-        "cobertura": 3.5,
-        "destaque": 6,
-        "persistencia": 4,
-        "peso_voce": 10
-      },
-      "score": 5.7,
-      "outlets": [
-        {
-          "name": "Folha de S.Paulo",
-          "url": "https://www1.folha.uol.com.br/poder/2026/12/corrupcao-e-rebote-sobre-gasto-sao-riscos-de-doacao-empresarial-a-campanhas-dizem-especialistas.shtml",
-          "camp": "centro-esquerda",
-          "position": "editoria"
-        },
-        {
-          "name": "CNN Brasil",
-          "url": "https://www.cnnbrasil.com.br/politica/doacao-de-empresas-a-campanhas-e-nociva-diz-idealizador-da-ficha-limpa/",
-          "camp": "centro",
-          "position": "editoria"
-        }
-      ],
-      "asymmetry": {
-        "flag": false,
-        "note": ""
-      },
-      "latest_source_at": "2026-12-11T23:00:00-03:00"
-    },
-    {
-      "id": "oceanos-poesia-premio-categoria-2026-vence",
-      "segment": "educacao",
-      "title": "Brasileiro vence Prêmio Oceanos 2026 na categoria poesia",
-      "summary": "O brasileiro Edimilson de Almeida Pereira foi o vencedor da edição 2026 do Prêmio Oceanos na categoria poesia, com o livro Porte Étoile. Na categoria prosa, a vencedora é a escritora portuguesa Judite Canha Fernandes, com a publicação O Mel sem Abelhas. O lançamento teve o escritor Itamar Vieira Junior como mestre de cerimônia.",
-      "scores": {
-        "cobertura": 5.0,
-        "destaque": 4,
-        "persistencia": 4,
-        "peso_voce": 10
-      },
-      "score": 5.7,
-      "outlets": [
-        {
-          "name": "Agência Brasil",
-          "url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/brasileiro-vence-premio-oceanos-2026-na-categoria-poesia",
-          "camp": "estatal",
-          "position": "editoria"
-        },
-        {
-          "name": "O Povo",
-          "url": "https://www.opovo.com.br/noticias/brasil/2026/12/11/brasileiro-vence-premio-oceanos-2026-na-categoria-poesia.html",
-          "camp": "regional",
-          "position": "editoria"
-        },
-        {
-          "name": "Meia Hora",
-          "url": "https://www.meiahora.com.br/geral/2026/12/7330966-brasileiro-vence-premio-oceanos-2026-na-categoria-poesia.html",
-          "camp": "rio",
-          "position": "editoria"
-        }
-      ],
-      "asymmetry": {
-        "flag": false,
-        "note": ""
-      },
-      "latest_source_at": "2026-12-11T21:37:34-03:00"
-    },
-    {
-      "id": "reserva-eisenkot-gadi-israel-ministro-parabeniza-primeiro-trump",
-      "segment": "internacional",
-      "title": "Brasil parabeniza Eisenkot por posse em Israel e cobra medidas em Gaza",
-      "summary": "O governo brasileiro cumprimentou o novo primeiro-ministro de Israel, Gadi Eisenkot. O Itamaraty pediu retomada do diálogo e cooperação entre Brasil e Israel. Também cobrou medidas concretas para acabar com a violência em Gaza e na Cisjordânia.",
+      "title": "O que o governo brasileiro espera de Israel após queda de Netanyahu",
+      "summary": "O governo que pôs fim à era de Binyamin Netanyahu em Israel estabeleceu também um recorde na política do país. Mulheres assumiram 10 dos 23 cargos ministeriais desta gestão , número inédito em quase oito décadas de existência do Estado judeu. Celebrada mundo afora como o fim da era de Binyamin Netanyahu , a aprovação do 38º governo israelense com Gadi Eisenkot à frente merece uma análise mais cautelosa.",
       "scores": {
         "cobertura": 6.0,
         "destaque": 6,
         "persistencia": 4,
-        "peso_voce": 6
-      },
-      "score": 5.6,
-      "outlets": [
-        {
-          "name": "UOL",
-          "url": "https://noticias.uol.com.br/internacional/ultimas-noticias/2026/12/11/brasil-parabeniza-eisenkot-por-posse-em-israel-e-cobra-fim-da-violencia.ghtm",
-          "camp": "centro-esquerda",
-          "position": "editoria"
-        },
-        {
-          "name": "Valor Econômico",
-          "url": "https://valor.globo.com/brasil/noticia/2026/12/11/governo-lula-cumprimenta-futuro-primeiro-ministro-de-israel-e-diz-esperar-retomada-do-dialogo.ghtml",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "CNN Brasil",
-          "url": "https://www.cnnbrasil.com.br/politica/brasil-parabeniza-eisenkot-e-pede-retomada-do-dialogo-com-israel/",
-          "camp": "centro",
-          "position": "editoria"
-        }
-      ],
-      "asymmetry": {
-        "flag": false,
-        "note": ""
-      },
-      "latest_source_at": "2026-12-11T22:55:37-03:00",
-      "desdobramento": "Atualização com manchete nova nas últimas 12 horas. Já tinha saído em 2026-12-11-06h."
-    },
-    {
-      "id": "fluminense-oito-anuncia-meia-paulo-ganso-saida-henrique",
-      "segment": "esportes",
-      "title": "Fluminense anuncia saída do meia Paulo Henrique Ganso após oito temporadas",
-      "summary": "O contrato de Ganso termina no fim do ano e ele fica livre para definir o próximo passo da carreira. O Fluminense anunciou, nesta sexta-feira, a saída de Paulo Henrique Ganso. Com o contrato se encerrando no fim deste ano, o meia de 36 anos ficará livre para definir o próximo passo da carreira.",
-      "scores": {
-        "cobertura": 8.0,
-        "destaque": 6,
-        "persistencia": 4,
-        "peso_voce": 3
-      },
-      "score": 5.6,
-      "outlets": [
-        {
-          "name": "UOL",
-          "url": "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/11/fluminense-anuncia-saida-de-ganso-apos-oito-temporadas.ghtm",
-          "camp": "centro-esquerda",
-          "position": "editoria"
-        },
-        {
-          "name": "Extra",
-          "url": "https://extra.globo.com/esporte/fluminense/noticia/2026/12/fluminense-anuncia-a-saida-de-paulo-henrique-ganso.ghtml",
-          "camp": "rio",
-          "position": "editoria"
-        },
-        {
-          "name": "Diário do Rio",
-          "url": "https://diariodorio.com/esporte/fluminense/2026/12/11/fluminense-anuncia-despedida-de-paulo-henrique-ganso.html",
-          "camp": "rio",
-          "position": "editoria"
-        },
-        {
-          "name": "Diário do Poder",
-          "url": "https://diariodopoder.com.br/esporte/e10-esporte/ganso-deixa-o-fluminense-e-acena-para-reencontro-com-neymar-no-santos",
-          "camp": "direita",
-          "position": "editoria"
-        },
-        {
-          "name": "BandNews",
-          "url": "https://www.band.com.br/esportes/futebol/times/fluminense/fluminense-anuncia-saida-de-ganso-apos-oito-temporadas",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "CNN Brasil",
-          "url": "https://www.cnnbrasil.com.br/esportes/futebol/fluminense/perto-do-santos-fluminense-anuncia-saida-de-ganso-obrigado-maestro/",
-          "camp": "centro",
-          "position": "editoria"
-        }
-      ],
-      "asymmetry": {
-        "flag": false,
-        "note": ""
-      },
-      "latest_source_at": "2026-12-11T19:56:23-03:00",
-      "desdobramento": "Atualização com manchete nova nas últimas 12 horas. Já tinha saído em 2026-12-11-19h."
-    },
-    {
-      "id": "controle-anuncia-reforco-verao-rio-acesso-praias-seguranca",
-      "segment": "rio",
-      "title": "Rio de Janeiro terá controle de acesso e revista nas praias durante o verão; veja como vai funcionar",
-      "summary": "Fiscalização será concentrada em áreas de maior circulação, como Copacabana, Leme, Ipanema, Leblon, Arpoador, Flamengo, Botafogo e Urca.",
-      "scores": {
-        "cobertura": 3.5,
-        "destaque": 5,
-        "persistencia": 4,
         "peso_voce": 10
       },
-      "score": 5.5,
+      "score": 6.5,
       "outlets": [
         {
-          "name": "Exame",
-          "url": "https://exame.com/brasil/rio-de-janeiro-tera-controle-de-acesso-e-revista-nas-praias-durante-o-verao-veja-como-vai-funcionar/",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "Folha de S.Paulo",
-          "url": "https://www1.folha.uol.com.br/cotidiano/2026/12/rio-de-janeiro-tera-controle-de-acesso-as-praias-com-revista-de-banhistas-a-partir-deste-domingo.shtml",
-          "camp": "centro-esquerda",
-          "position": "editoria"
-        }
-      ],
-      "asymmetry": {
-        "flag": false,
-        "note": ""
-      },
-      "latest_source_at": "2026-12-11T21:25:00-03:00",
-      "desdobramento": "Atualização com manchete nova nas últimas 12 horas. Já tinha saído em 2026-12-11-19h."
-    },
-    {
-      "id": "baldeador-niteroi-residencial-viver-melhor-apartamentos-sort",
-      "segment": "rio",
-      "title": "Niterói sorteia 87 apartamentos do Residencial Viver Melhor no Baldeador",
-      "summary": "Com a chegada das festas de fim de ano, a cultura da compensação alimentar ganha força e nos convida a repensar a relação que construímos com o exercício físico, a alimentação e a própria qualidade de vida. Para ter acesso completo, acesse o link da matéria e faça o seu cadastro.",
-      "scores": {
-        "cobertura": 3.5,
-        "destaque": 5,
-        "persistencia": 4,
-        "peso_voce": 10
-      },
-      "score": 5.5,
-      "outlets": [
-        {
-          "name": "O Globo",
-          "url": "https://oglobo.globo.com/saude/chico-salgado/post/2026/12/se-treinamos-para-viver-melhor-por-que-nos-culpamos-por-viver.ghtml",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "O Dia",
-          "url": "https://odia.ig.com.br/niteroi/2026/12/7330880-niteroi-sorteia-87-apartamentos-do-residencial-viver-melhor-no-baldeador.html",
-          "camp": "rio",
-          "position": "editoria"
-        }
-      ],
-      "asymmetry": {
-        "flag": false,
-        "note": ""
-      },
-      "latest_source_at": "2026-12-12T04:30:00-03:00"
-    },
-    {
-      "id": "homicidios-onze-bahia-serrinha-operacao-sao-presas-pessoas",
-      "segment": "seguranca",
-      "title": "Onze pessoas são presas em operação contra tráfico e homicídios em Serrinha, Bahia",
-      "summary": "Onze pessoas foram presas durante a Operação Linha da Vida, deflagrada pela Polícia Civil da Bahia. Os suspeitos são investigados por envolvimento em homicídios, roubos, tráfico de drogas e participação em organização criminosa. Os mandados foram cumpridos entre quinta e sexta-feira em Serrinha.",
-      "scores": {
-        "cobertura": 3.5,
-        "destaque": 4,
-        "persistencia": 4,
-        "peso_voce": 10
-      },
-      "score": 5.2,
-      "outlets": [
-        {
-          "name": "A Tarde",
-          "url": "https://atarde.com.br/policia/onze-pessoas-sao-presas-durante-operacao-no-interior-da-bahia-1412426",
-          "camp": "regional",
-          "position": "editoria"
-        },
-        {
-          "name": "Correio (Bahia)",
-          "url": "https://www.correio24horas.com.br/minha-bahia/onze-pessoas-sao-presas-em-operacao-contra-trafico-e-homicidios-em-serrinha-1226",
-          "camp": "regional",
-          "position": "editoria"
-        }
-      ],
-      "asymmetry": {
-        "flag": false,
-        "note": ""
-      },
-      "latest_source_at": "2026-12-11T19:58:16-03:00"
-    },
-    {
-      "id": "maioria-chega-presenca-brancos-negros-pos-sao-graduacao",
-      "segment": "educacao",
-      "title": "Presença de negros na pós-graduação chega a 35%; brancos são maioria",
-      "summary": "O primeiro Censo da Pós-Graduação , divulgado nesta sexta-feira (11), aponta que a participação de pessoas pretas e pardas no mestrado e no doutorado brasileiro chegou a 35%, considerando alunos e professores. No entanto, seis em cada dez alunos e sete em cada dez professores são brancos. O levantamento foi realizado pela Coordenação de Aperfeiçoamento de Pessoal de Nível Superior (Capes), vinculada ao Ministério da Educação (MEC) e principal financiadora da pós-graduação brasileira.",
-      "scores": {
-        "cobertura": 3.5,
-        "destaque": 4,
-        "persistencia": 4,
-        "peso_voce": 10
-      },
-      "score": 5.2,
-      "outlets": [
-        {
-          "name": "Agência Brasil",
-          "url": "https://agenciabrasil.ebc.com.br/educacao/noticia/2026-12/presenca-de-negros-na-pos-graduacao-chega-35-brancos-sao-maioria",
-          "camp": "estatal",
-          "position": "editoria"
-        },
-        {
-          "name": "Meia Hora",
-          "url": "https://www.meiahora.com.br/geral/2026/12/7330929-presenca-de-negros-na-pos-graduacao-chega-a-35-brancos-sao-maioria.html",
-          "camp": "rio",
-          "position": "editoria"
-        }
-      ],
-      "asymmetry": {
-        "flag": false,
-        "note": ""
-      },
-      "latest_source_at": "2026-12-11T19:04:00-03:00"
-    },
-    {
-      "id": "aumenta-lideres-exilio-risco-sugerem-eua-cuba-pressionam",
-      "segment": "internacional",
-      "title": "EUA pressionam Cuba, sugerem exílio a líderes e risco de invasão aumenta",
-      "summary": "Imprensa americana afirmou que planos para possível operação aguardam aprovação de Donald Trump e Marco Rubio.",
-      "scores": {
-        "cobertura": 5.0,
-        "destaque": 5,
-        "persistencia": 4,
-        "peso_voce": 6
-      },
-      "score": 5.0,
-      "outlets": [
-        {
-          "name": "CNN Brasil",
-          "url": "https://www.cnnbrasil.com.br/internacional/eua-pressionam-cuba-sugerem-exilio-a-lideres-e-risco-de-invasao-aumenta/",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "SBT News",
-          "url": "https://sbtnews.sbt.com.br/noticia/mundo/eua-ameacam-invadir-cuba-se-lideres-nao-aceitarem-exilio-diz-jornal",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "O Povo",
-          "url": "https://www.opovo.com.br/noticias/mundo/2026/12/12/eua-pressionam-lideres-de-cuba-a-deixar-ilha-e-se-exilar-diz-jornal.html",
-          "camp": "regional",
-          "position": "editoria"
-        }
-      ],
-      "asymmetry": {
-        "flag": false,
-        "note": ""
-      },
-      "latest_source_at": "2026-12-12T00:07:39-03:00"
-    },
-    {
-      "id": "dois-dentro-estadual-parana-professor-sala-colegio-aula",
-      "segment": "educacao",
-      "title": "Professor agride dois estudantes dentro de sala de aula em colégio estadual do Paraná",
-      "summary": "O caso ocorreu em colégio estadual do Paraná.",
-      "scores": {
-        "cobertura": 2.0,
-        "destaque": 5,
-        "persistencia": 4,
-        "peso_voce": 10
-      },
-      "score": 5.0,
-      "outlets": [
-        {
-          "name": "G1",
-          "url": "https://g1.globo.com/google/amp/pr/campos-gerais-sul/noticia/2026/12/11/video-professor-agride-dois-estudantes-dentro-de-sala-de-aula-em-colegio-estadual-do-parana.ghtml",
-          "camp": "centro",
-          "position": "editoria"
-        }
-      ],
-      "asymmetry": {
-        "flag": false,
-        "note": ""
-      },
-      "latest_source_at": "2026-12-11T19:55:21-03:00"
-    },
-    {
-      "id": "conquista-atletico-sub-supercopa-vasco-vence",
-      "segment": "esportes",
-      "title": "Vasco vence Atlético-MG e conquista a Supercopa do Brasil Sub-20",
-      "summary": "O jogador é alvo do mercado europeu.",
-      "scores": {
-        "cobertura": 6.0,
-        "destaque": 6,
-        "persistencia": 4,
-        "peso_voce": 3
-      },
-      "score": 4.9,
-      "outlets": [
-        {
-          "name": "Terra",
-          "url": "https://www.terra.com.br/esportes/vasco/com-direito-a-hat-trick-vasco-bate-o-atletico-e-fatura-a-supercopa-do-brasil-sub-20,5776e9b77b700fc4e10b0a177a9d70ddbgg103nx.html",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "O Tempo",
-          "url": "https://www.otempo.com.br/sports/atletico/2026/12/11/veja-escalacao-do-atletico-para-enfrentar-o-vasco-na-supercopa-do-brasil-sub-20",
-          "camp": "regional",
-          "position": "editoria"
-        },
-        {
-          "name": "UOL",
-          "url": "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/11/final-da-supercopa-do-brasil-sub-20-vasco-x-atletico-mg.ghtm",
-          "camp": "centro-esquerda",
-          "position": "editoria"
-        },
-        {
-          "name": "O Dia",
-          "url": "https://odia.ig.com.br/esporte/vasco/2026/12/7330976-com-tres-gols-de-joia-vasco-bate-o-galo-e-ergue-a-supercopa-sub-20.html",
-          "camp": "rio",
-          "position": "editoria"
-        }
-      ],
-      "asymmetry": {
-        "flag": false,
-        "note": ""
-      },
-      "latest_source_at": "2026-12-11T23:01:01-03:00"
-    },
-    {
-      "id": "politico-netanyahu-encarar-justica-ter-israel-escudo-perde",
-      "segment": "internacional",
-      "title": "Netanyahu perde escudo político e pode ter que encarar a Justiça de Israel",
-      "summary": "Benjamin Netanyahu enfrenta três processos na Justiça de Israel e também é acusado de cometer crimes de guerra e contra a humanidade.",
-      "scores": {
-        "cobertura": 5.0,
-        "destaque": 6,
-        "persistencia": 4,
-        "peso_voce": 3
-      },
-      "score": 4.6,
-      "outlets": [
-        {
-          "name": "Folha de S.Paulo",
-          "url": "https://www1.folha.uol.com.br/mundo/2026/12/o-que-o-governo-brasileiro-espera-de-israel-apos-queda-de-netanyahu.shtml",
-          "camp": "centro-esquerda",
+          "name": "Brasil 247",
+          "url": "https://www.brasil247.com/mundo/eisenkot-mira-violencia-de-colonos-e-netanyahu-convoca-protesto-em-israel/",
+          "camp": "esquerda",
           "position": "editoria"
         },
         {
@@ -1508,36 +984,55 @@
           "url": "https://www.metropoles.com/mundo/netanyahu-perde-escudo-politico-e-pode-ter-que-encarar-a-justica-de-israel",
           "camp": "centro",
           "position": "editoria"
+        },
+        {
+          "name": "Folha de S.Paulo",
+          "url": "https://www1.folha.uol.com.br/mundo/2026/12/o-que-o-governo-brasileiro-espera-de-israel-apos-queda-de-netanyahu.shtml",
+          "camp": "centro-esquerda",
+          "position": "editoria"
         }
       ],
       "asymmetry": {
         "flag": false,
         "note": ""
       },
-      "latest_source_at": "2026-12-12T04:30:16-03:00"
+      "latest_source_at": "2026-12-12T04:30:16-03:00",
+      "desdobramento": "Atualização com manchete nova nas últimas 12 horas. Já tinha saído em 2026-12-11-06h."
     },
     {
-      "id": "astra-gpt-nativa-openai-lanca-compreensao-audio",
-      "segment": "ciencia",
-      "title": "OpenAI lança GPT-6.3 Astra, que analisa áudio e vídeo e pode trabalhar por horas",
-      "summary": "Novo modelo chega ao ChatGPT e ao Codex. Modo persistente permite dedicar mais tempo a tarefas complexas.",
+      "id": "classifica-casa-instituicao-cientifica-arcabouco-senado-fisc",
+      "segment": "economia",
+      "title": "Alcolumbre classifica Senado como instituição científica e retira gastos da Casa do arcabouço fiscal",
+      "summary": "BRASÍLIA , O presidente do Senado, Davi Alcolumbre (União-AP), assinou um ato classificando o Senado Federal como instituição científica, tecnológica e de inovação (ICT) e retirando determinadas despesas da Casa Legislativa do limite de gastos do arcabouço fiscal. Na prática, a decisão abre margem para mais gastos nos próximos anos.",
       "scores": {
-        "cobertura": 3.5,
-        "destaque": 5,
+        "cobertura": 6.0,
+        "destaque": 6,
         "persistencia": 4,
-        "peso_voce": 6
+        "peso_voce": 10
       },
-      "score": 4.5,
+      "score": 6.5,
       "outlets": [
         {
+          "name": "Correio do Povo",
+          "url": "https://correiodopovo-al.com.br/noticia/2026/12/12/senado-como-instituicao-cientifica-pode-liberar-gastos-fora-do-arcabouco",
+          "camp": "regional",
+          "position": "editoria"
+        },
+        {
+          "name": "Brasil 247",
+          "url": "https://www.brasil247.com/brasil/alcolumbre-enquadra-senado-como-entidade-cientifica-e-de-inovacao-para-driblar-teto-fiscal/",
+          "camp": "esquerda",
+          "position": "editoria"
+        },
+        {
           "name": "Estadão",
-          "url": "https://www.estadao.com.br/tecmundo/inteligencia-artificial/openai-lanca-gpt-63-astra-com-compreensao-nativa-de-audio-e-video/",
+          "url": "https://www.estadao.com.br/economia/alcolumbre-classifica-senado-como-instituicao-cientifica-e-retira-gastos-da-casa-do-arcabouco-fiscal/",
           "camp": "centro",
           "position": "editoria"
         },
         {
-          "name": "Exame",
-          "url": "https://exame.com/inteligencia-artificial/openai-lanca-gpt-6-3-astra-que-analisa-audio-e-video-e-pode-trabalhar-por-horas/",
+          "name": "O Globo",
+          "url": "https://oglobo.globo.com/economia/noticia/2026/12/11/alcolumbre-declara-o-senado-instituicao-cientifica-e-abre-caminho-para-gastos-fora-do-arcabouco-fiscal.ghtml",
           "camp": "centro",
           "position": "editoria"
         }
@@ -1546,7 +1041,470 @@
         "flag": false,
         "note": ""
       },
-      "latest_source_at": "2026-12-11T18:30:00-03:00",
+      "latest_source_at": "2026-12-12T04:02:04-03:00"
+    },
+    {
+      "id": "fechar-repasse-pode-senac-fiscal-alta-unidades-pacote",
+      "segment": "educacao",
+      "title": "Comércio diz que alta de repasse do Sistema S em pacote fiscal pode fechar 80 unidades de Sesc e Senac",
+      "summary": "Setor prevê redução de atendimentos de saúde, cursos gratuitos e distribuição de alimentos.",
+      "scores": {
+        "cobertura": 5.0,
+        "destaque": 5,
+        "persistencia": 4,
+        "peso_voce": 10
+      },
+      "score": 5.9,
+      "outlets": [
+        {
+          "name": "Congresso em Foco",
+          "url": "https://www.congressoemfoco.com.br/noticia/132408/ajuste-fiscal-ameaca-80-unidades-do-sesc-e-do-senac-diz-cnc",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "Folha de S.Paulo",
+          "url": "https://www1.folha.uol.com.br/mercado/2026/12/comercio-diz-que-alta-de-repasse-do-sistema-s-em-pacote-fiscal-pode-fechar-80-unidades-de-sesc-e-senac.shtml",
+          "camp": "centro-esquerda",
+          "position": "editoria"
+        },
+        {
+          "name": "Pleno.News",
+          "url": "https://pleno.news/brasil/politica-nacional/cnc-diz-que-ajuste-fiscal-pode-fazer-sesc-e-senac-fecharem.html",
+          "camp": "direita",
+          "position": "editoria"
+        }
+      ],
+      "asymmetry": {
+        "flag": false,
+        "note": ""
+      },
+      "latest_source_at": "2026-12-11T23:00:00-03:00"
+    },
+    {
+      "id": "vencedores-literatura-2026-rio-premio-sao-janeiro-livros",
+      "segment": "rio",
+      "title": "Livros vencedores do Prêmio Sesc de Literatura 2026 são lançados no Rio de Janeiro",
+      "summary": "As obras vencedoras do Prêmio Sesc de Literatura 2026 foram lançadas em evento no Sesc Copacabana. O escritor Itamar Vieira Junior foi mestre de cerimônia e integrou o júri. O prêmio contemplou as categorias Romance, Conto e Poesia.",
+      "scores": {
+        "cobertura": 5.0,
+        "destaque": 4,
+        "persistencia": 4,
+        "peso_voce": 10
+      },
+      "score": 5.7,
+      "outlets": [
+        {
+          "name": "Agência Brasil",
+          "url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/livros-vencedores-do-premio-sesc-de-literatura-2026-sao-lancados-no-rj",
+          "camp": "estatal",
+          "position": "editoria"
+        },
+        {
+          "name": "Meia Hora",
+          "url": "https://www.meiahora.com.br/geral/2026/12/7330955-livros-vencedores-do-premio-sesc-de-literatura-2026-sao-lancados-no-rj.html",
+          "camp": "rio",
+          "position": "editoria"
+        },
+        {
+          "name": "O Povo",
+          "url": "https://www.opovo.com.br/noticias/brasil/2026/12/11/livros-vencedores-do-premio-sesc-de-literatura-2026-sao-lancados-no-rj.html",
+          "camp": "regional",
+          "position": "editoria"
+        }
+      ],
+      "asymmetry": {
+        "flag": false,
+        "note": ""
+      },
+      "latest_source_at": "2026-12-11T21:07:34-03:00"
+    },
+    {
+      "id": "poder-quer-chegada-dialogo-retomar-israel-eisenkot",
+      "segment": "internacional",
+      "title": "Brasil quer 'retomar diálogo' com Israel, após chegada de Eisenkot ao poder",
+      "summary": "Governo brasileiro comentou a escolha do novo primeiro-ministro, que substituirá Benjamin Netanyahu; Itamaraty reforçou defesa do Estado Palestino e fez apelo para que chefe israelense tome \"medidas concretas\" para acabar com a violência em Gaza e na Cisjordânia. O governo do presidente Luiz Inácio Lula da Silva (PT) cumprimentou, nesta sexta-feira (10), o futuro primeiro-ministro de Israel, Gadi Eisenkot, e desejou êxito na sua gestão.",
+      "scores": {
+        "cobertura": 6.0,
+        "destaque": 6,
+        "persistencia": 4,
+        "peso_voce": 6
+      },
+      "score": 5.6,
+      "outlets": [
+        {
+          "name": "UOL",
+          "url": "https://noticias.uol.com.br/ultimas-noticias/afp/2026/12/11/brasil-quer-retomar-dialogo-com-israel-apos-chegada-de-eisenkot-ao-poder.htm",
+          "camp": "centro-esquerda",
+          "position": "editoria"
+        },
+        {
+          "name": "Valor Econômico",
+          "url": "https://valor.globo.com/brasil/noticia/2026/12/11/governo-lula-cumprimenta-futuro-primeiro-ministro-de-israel-e-diz-esperar-retomada-do-dialogo.ghtml",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "O Povo",
+          "url": "https://www.opovo.com.br/noticias/mundo/2026/12/11/brasil-quer-retomar-dialogo-com-israel-apos-chegada-de-eisenkot-ao-poder.html",
+          "camp": "regional",
+          "position": "editoria"
+        },
+        {
+          "name": "CNN Brasil",
+          "url": "https://www.cnnbrasil.com.br/politica/brasil-parabeniza-eisenkot-e-pede-retomada-do-dialogo-com-israel/",
+          "camp": "centro",
+          "position": "editoria"
+        }
+      ],
+      "asymmetry": {
+        "flag": false,
+        "note": ""
+      },
+      "latest_source_at": "2026-12-11T23:22:45-03:00"
+    },
+    {
+      "id": "melhores-tem-seis-mundo-bibliotecas",
+      "segment": "educacao",
+      "title": "Brasil tem seis bibliotecas entre as melhores do mundo",
+      "summary": "O ranking inclui a Biblioteca Central de Helsinque, que ficou em primeiro lugar.",
+      "scores": {
+        "cobertura": 3.5,
+        "destaque": 5,
+        "persistencia": 4,
+        "peso_voce": 10
+      },
+      "score": 5.5,
+      "outlets": [
+        {
+          "name": "Jovem Pan",
+          "url": "https://jovempan.com.br/brasil/brasil-tem-seis-bibliotecas-entre-as-melhores-do-mundo-saiba-quais/",
+          "camp": "direita",
+          "position": "editoria"
+        },
+        {
+          "name": "Meia Hora",
+          "url": "https://www.meiahora.com.br/geral/2026/12/7330936-ranking-das-melhores-bibliotecas-do-mundo-tem-seis-brasileiras-veja-quais-sao-e-o-top-10.html",
+          "camp": "rio",
+          "position": "editoria"
+        }
+      ],
+      "asymmetry": {
+        "flag": false,
+        "note": ""
+      },
+      "latest_source_at": "2026-12-11T21:01:00-03:00"
+    },
+    {
+      "id": "andre-rescindir-corinthians-liminar-contrato-obtem",
+      "segment": "esportes",
+      "title": "Justiça rescinde contrato de Yuri Alberto com Corinthians em liminar",
+      "summary": "O ex-presidente da Gaviões da Fiel, Douglas Deungaro, conhecido como Metaleiro, ameaçou Yuri Alberto, André e os familiares dos atletas. A Justiça concedeu ao atacante do Corinthians Yuri Alberto uma liminar que permite a rescisão de contrato do atleta com o clube.",
+      "scores": {
+        "cobertura": 7.0,
+        "destaque": 6,
+        "persistencia": 4,
+        "peso_voce": 3
+      },
+      "score": 5.3,
+      "outlets": [
+        {
+          "name": "CBN",
+          "url": "https://cbn.globo.com/google/amp/esporte/noticia/2026/12/11/yuri-alberto-consegue-liminar-para-rescindir-contrato-com-o-corinthians.ghtml",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "SBT News",
+          "url": "https://sbtnews.sbt.com.br/noticia/brasil/justica-rescinde-contrato-de-yuri-alberto-com-corinthians-em-liminar",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "Terra",
+          "url": "https://www.terra.com.br/esportes/futebol/mercado-da-bola/flamengo-avanca-por-yuri-alberto-apos-saida-do-corinthians,a058c1a4b807cbeba238fb2550e708d60vvcbc7q.html",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "Meia Hora",
+          "url": "https://www.meiahora.com.br/esportes/2026/12/amp/7330906-yuri-alberto-consegue-liminar-que-determina-rescisao-imediata-com-o-corinthians.html",
+          "camp": "rio",
+          "position": "editoria"
+        },
+        {
+          "name": "A Tarde",
+          "url": "https://atarde.com.br/esportes/justica-concede-liminar-para-yuri-alberto-para-rescindir-com-timao-1412411",
+          "camp": "regional",
+          "position": "editoria",
+          "via": "coleta"
+        }
+      ],
+      "asymmetry": {
+        "flag": false,
+        "note": ""
+      },
+      "latest_source_at": "2026-12-11T19:08:34-03:00",
+      "desdobramento": "Atualização com manchete nova nas últimas 12 horas. Já tinha saído em 2026-12-11-19h."
+    },
+    {
+      "id": "pessoas-homicidios-onze-operacao-serrinha-sao-presas-trafico",
+      "segment": "seguranca",
+      "title": "Onze pessoas são presas em operação contra tráfico e homicídios em Serrinha",
+      "summary": "Onze pessoas foram presas durante a Operação Linha da Vida, deflagrada pela Polícia Civil da Bahia. Os suspeitos são investigados por envolvimento em homicídios, roubos, tráfico de drogas e participação em organização criminosa. Os mandados foram cumpridos entre quinta, 10, e sexta-feira, 11, em Serrinha, na região sisaleira.Nesta sexta, um homem de 40 anos foi localizado no bairro Colina das Mangueiras.",
+      "scores": {
+        "cobertura": 3.5,
+        "destaque": 4,
+        "persistencia": 4,
+        "peso_voce": 10
+      },
+      "score": 5.2,
+      "outlets": [
+        {
+          "name": "Correio (Bahia)",
+          "url": "https://www.correio24horas.com.br/minha-bahia/onze-pessoas-sao-presas-em-operacao-contra-trafico-e-homicidios-em-serrinha-1226",
+          "camp": "regional",
+          "position": "editoria"
+        },
+        {
+          "name": "A Tarde",
+          "url": "https://atarde.com.br/policia/onze-pessoas-sao-presas-durante-operacao-no-interior-da-bahia-1412426",
+          "camp": "regional",
+          "position": "editoria"
+        }
+      ],
+      "asymmetry": {
+        "flag": false,
+        "note": ""
+      },
+      "latest_source_at": "2026-12-11T19:58:16-03:00"
+    },
+    {
+      "id": "eliminado-rio-janeiro-mundial-vela-quartas",
+      "segment": "rio",
+      "title": "Brasil é eliminado nas quartas do Mundial de Vela no Rio de Janeiro",
+      "summary": "A seleção brasileira de vela foi eliminada nas quartas de final da Copa do Mundo de Vela no Rio de Janeiro. Espanha e França avançaram para as semifinais. Os vencedores foram os espanhóis, seguidos pelos franceses , ambos avançaram de fase.",
+      "scores": {
+        "cobertura": 3.5,
+        "destaque": 4,
+        "persistencia": 4,
+        "peso_voce": 10
+      },
+      "score": 5.2,
+      "outlets": [
+        {
+          "name": "Meia Hora",
+          "url": "https://www.meiahora.com.br/geral/2026/12/amp/7330921-brasil-luta-mas-e-eliminado-nas-quartas-do-mundial-de-vela-no-rj.html",
+          "camp": "rio",
+          "position": "editoria"
+        },
+        {
+          "name": "Agência Brasil",
+          "url": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/brasil-luta-mas-e-eliminado-nas-quartas-do-mundial-de-vela-no-rj",
+          "camp": "estatal",
+          "position": "editoria"
+        }
+      ],
+      "asymmetry": {
+        "flag": false,
+        "note": ""
+      },
+      "latest_source_at": "2026-12-11T19:25:51-03:00"
+    },
+    {
+      "id": "eua-exilio-risco-aumenta-invasao-pressionam-cuba-sugerem",
+      "segment": "internacional",
+      "title": "EUA pressionam Cuba, sugerem exílio a líderes e risco de invasão aumenta",
+      "summary": "Imprensa americana afirmou que planos para possível operação aguardam aprovação de Donald Trump e Marco Rubio.",
+      "scores": {
+        "cobertura": 5.0,
+        "destaque": 5,
+        "persistencia": 4,
+        "peso_voce": 6
+      },
+      "score": 5.0,
+      "outlets": [
+        {
+          "name": "O Povo",
+          "url": "https://www.opovo.com.br/noticias/mundo/2026/12/12/eua-pressionam-lideres-de-cuba-a-deixar-ilha-e-se-exilar-diz-jornal.html",
+          "camp": "regional",
+          "position": "editoria"
+        },
+        {
+          "name": "CNN Brasil",
+          "url": "https://www.cnnbrasil.com.br/internacional/eua-pressionam-cuba-sugerem-exilio-a-lideres-e-risco-de-invasao-aumenta/",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "SBT News",
+          "url": "https://sbtnews.sbt.com.br/noticia/mundo/eua-ameacam-invadir-cuba-se-lideres-nao-aceitarem-exilio-diz-jornal",
+          "camp": "centro",
+          "position": "editoria"
+        }
+      ],
+      "asymmetry": {
+        "flag": false,
+        "note": ""
+      },
+      "latest_source_at": "2026-12-12T00:07:39-03:00"
+    },
+    {
+      "id": "justica-bradesco-pedido-cobranca-barrar-cartoes-nega",
+      "segment": "educacao",
+      "title": "Justiça nega pedido para barrar cobrança de cartões do Bradesco",
+      "summary": "Juíza do TJMG manteve ação de R$ 887 mil contra o banco e negou pedidos de sigilo e perícia nos valores cobrados.",
+      "scores": {
+        "cobertura": 2.0,
+        "destaque": 5,
+        "persistencia": 4,
+        "peso_voce": 10
+      },
+      "score": 5.0,
+      "outlets": [
+        {
+          "name": "Metrópoles",
+          "url": "https://www.metropoles.com/colunas/manoela-alcantara/justica-nega-pedido-de-vorcaro-para-barrar-cobranca-de-cartoes-do-bradesco",
+          "camp": "centro",
+          "position": "editoria"
+        }
+      ],
+      "asymmetry": {
+        "flag": false,
+        "note": ""
+      },
+      "latest_source_at": "2026-12-12T04:00:16-03:00"
+    },
+    {
+      "title": "Vila Isabel promove encontro literário com Itamar Vieira Junior sobre universo do livro 'Torto Arado', tema do desfile de 2027",
+      "segment": "rio",
+      "summary": "É o que promete Unidos de Vila Isabel neste sábado, quando realizará na sua quadra, um encontro literário que reunirá o escritor Itamar Vieira Junior, autor obra além dos carnavalescos Gabriel Haddad e Leonardo Bora e do enredista Vinicius Natal. A programação começa às 14h, com recepção ao público, exposição fotográfica, atividades interativas, venda de livros e ambientação musical. Carnaval 2027: escolas de samba do Grupo.",
+      "outlets": [
+        {
+          "name": "O Globo",
+          "url": "https://oglobo.globo.com/rio/carnaval/noticia/2026/12/12/vila-isabel-promove-encontro-literario-com-itamar-vieira-junior-sobre-universo-do-livro-torto-arado-tema-do-desfile-de-2027.ghtml",
+          "camp": "centro",
+          "position": "editoria"
+        }
+      ],
+      "id": "reserva-2027-arado-desfile-encontro-isabel-itamar-junior",
+      "latest_source_at": "2026-12-12T04:30:00-03:00",
+      "scores": {
+        "cobertura": 2.0,
+        "destaque": 5,
+        "persistencia": 4,
+        "peso_voce": 10
+      },
+      "score": 5.0
+    },
+    {
+      "id": "estao-alta-nivel-estados-alerta-covid-quatro",
+      "segment": "ciencia",
+      "title": "Quatro estados estão em nível de alerta para alta de covid-19",
+      "summary": "Por Agência Brasil Os casos de Síndrome Respiratória Aguda Grave (SRAG) por covid-19 mantêm sinal de crescimento no país nas últimas seis semanas. Alguns estados entraram recentemente no nível de alerta: Distrito Federal, Rio de Janeiro, Espírito Santo e Minas Gerais. A alta se concentra na região central e mais ao sul do país (Goiás, Mato […].",
+      "scores": {
+        "cobertura": 5.0,
+        "destaque": 5,
+        "persistencia": 4,
+        "peso_voce": 6
+      },
+      "score": 5.0,
+      "outlets": [
+        {
+          "name": "ICL Notícias",
+          "url": "https://iclnoticias.com.br/quatro-estados-nivel-alerta-alta-de-covid-19/",
+          "camp": "esquerda",
+          "position": "editoria"
+        },
+        {
+          "name": "SBT News",
+          "url": "https://sbtnews.sbt.com.br/noticia/saude/covid-19-tres-estados-e-df-estao-em-alerta-para-alta-de-casos-graves",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "Poder360",
+          "url": "https://www.poder360.com.br/poder-saude/df-e-mais-3-estados-entram-em-alerta-por-alta-em-casos-de-covid/",
+          "camp": "centro",
+          "position": "editoria",
+          "via": "coleta"
+        }
+      ],
+      "asymmetry": {
+        "flag": false,
+        "note": ""
+      },
+      "latest_source_at": "2026-12-12T05:00:00-03:00"
+    },
+    {
+      "id": "promessa-preco-alternancia-israel",
+      "segment": "internacional",
+      "title": "O preço e a promessa da alternância em Israel",
+      "summary": "A democracia israelense deu uma prova de vitalidade excepcional no Oriente Médio. Em meio a guerras e divisões intestinas, Israel substituiu pacificamente o mais longevo de seus primeiros-ministros. Após governar por mais de 19 anos, Benjamin Netanyahu tornou-se líder da oposição.",
+      "scores": {
+        "cobertura": 3.5,
+        "destaque": 6,
+        "persistencia": 4,
+        "peso_voce": 6
+      },
+      "score": 4.8,
+      "outlets": [
+        {
+          "name": "Folha de S.Paulo",
+          "url": "https://www1.folha.uol.com.br/opiniao/2026/12/novo-premie-e-promessa-fragil-de-mudanca-em-israel.shtml",
+          "camp": "centro-esquerda",
+          "position": "editoria"
+        },
+        {
+          "name": "Estadão",
+          "url": "https://www.estadao.com.br/opiniao/o-preco-e-a-promessa-da-alternancia-em-israel/",
+          "camp": "centro",
+          "position": "editoria"
+        }
+      ],
+      "asymmetry": {
+        "flag": false,
+        "note": ""
+      },
+      "latest_source_at": "2026-12-12T03:01:00-03:00"
+    },
+    {
+      "id": "feridos-mortos-tiros-deixa-eua-ataque-islamico-centro",
+      "segment": "internacional",
+      "title": "Atirador abre fogo em centro islâmico nos EUA e deixa um morto",
+      "summary": "Um homem armado abriu fogo em um centro islâmico em Milwaukee, nos Estados Unidos, durante o dia de orações semanais. O atirador, de 19 anos, matou uma pessoa e feriu outra antes de ser baleado por um segurança. O suspeito também morreu após ser baleado no local.",
+      "scores": {
+        "cobertura": 5.0,
+        "destaque": 6,
+        "persistencia": 4,
+        "peso_voce": 3
+      },
+      "score": 4.6,
+      "outlets": [
+        {
+          "name": "SBT News",
+          "url": "https://sbtnews.sbt.com.br/noticia/mundo/tiroteio-mobiliza-policia-em-centro-islamico-nos-eua",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "Estadão",
+          "url": "https://www.estadao.com.br/internacional/ataque-tiros-centro-islamico-eua-mortos-feridos-npr/",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "R7",
+          "url": "https://noticias.r7.com/jr-24h/boletim-jr-24h/video/tiroteio-em-centro-islamico-nos-eua-deixa-um-morto-12122026/",
+          "camp": "centro",
+          "position": "editoria"
+        }
+      ],
+      "asymmetry": {
+        "flag": false,
+        "note": ""
+      },
+      "latest_source_at": "2026-12-12T01:19:16-03:00",
       "desdobramento": "Atualização com manchete nova nas últimas 12 horas. Já tinha saído em 2026-12-11-19h."
     },
     {
@@ -1596,17 +1554,38 @@
   ],
   "x_trends": [
     {
-      "nome": "Paulo Gonet",
-      "volume": null,
-      "posicao": 15,
-      "url": "https://x.com/search?q=Paulo%20Gonet",
-      "politico": true,
-      "assunto": "PGR pede adiamento da escala 5X2 para adaptação das empresas",
+      "nome": "Mendonça",
+      "volume": 55373,
+      "posicao": 10,
+      "url": "https://x.com/search?q=Mendon%C3%A7a",
+      "politico": false,
+      "assunto": "Ministros do STF avaliam risco para Mendonça na relatoria do caso Master",
       "hashtag": "",
-      "sobre": "O procurador-geral da República, Paulo Gonet, defendeu ao STF o adiamento da vigência da escala 5X2, aprovada pelo Congresso, por considerar insuficiente o prazo de dois meses para as empresas se adaptarem. Em parecer enviado ao Supremo Tribunal Federal (STF), ele considerou o período de dois meses insuficiente para as empresas se adaptarem.",
+      "sobre": "Ministros do Supremo Tribunal Federal discutem que André Mendonça pode perder a relatoria do caso Banco Master se se tornar alvo de investigação formal e tiver sua suspeição declarada pela Corte. Para ter acesso completo, acesse o link da matéria e faça o seu cadastro.",
       "leitura": "neutro",
       "uso": "Cobrar o que o fato revela sobre o alcance do Judiciário e das instituições, com o que está na matéria.",
-      "item_id": "5x2-escala-defende-inicio-adiamento-pgr",
+      "item_id": "caso-relatoria-master-andre-fachin-mendonca-devolve",
+      "apoio_trend": null,
+      "sem_materia": false,
+      "fonte": {
+        "name": "NSC Total",
+        "url": "https://www.nsctotal.com.br/justica/dino-pede-que-stf-avalie-investigacao-contra-ministro-andre-mendonca-por-atuacao-no-instituto-iter",
+        "camp": "regional",
+        "position": "editoria"
+      }
+    },
+    {
+      "nome": "Paulo Gonet",
+      "volume": null,
+      "posicao": 48,
+      "url": "https://x.com/search?q=Paulo%20Gonet",
+      "politico": true,
+      "assunto": "PGR defende adiamento da vigência da escala 5X2 para empresas",
+      "hashtag": "",
+      "sobre": "O procurador-geral da República, Paulo Gonet, recomendou ao STF o adiamento do início da escala 5X2, aprovada pelo Congresso, por considerar o prazo de adaptação de dois meses insuficiente para o setor produtivo. Em parecer enviado ao Supremo Tribunal Federal (STF), ele considerou o período de dois meses insuficiente para as empresas se adaptarem.",
+      "leitura": "neutro",
+      "uso": "Cobrar o que o fato revela sobre o alcance do Judiciário e das instituições, com o que está na matéria.",
+      "item_id": "pgr-escala-inicio-5x2-defende-adiamento",
       "apoio_trend": null,
       "sem_materia": false,
       "fonte": {
@@ -1615,79 +1594,182 @@
         "camp": "centro",
         "position": "editoria"
       }
+    },
+    {
+      "nome": "Lady Gaga",
+      "volume": 123419,
+      "posicao": 1,
+      "url": "https://x.com/search?q=Lady%20Gaga",
+      "politico": false,
+      "assunto": "The Witcher 4: Tudo sobre a vilã de Lady Gaga, revelada no The Game Awards",
+      "hashtag": "",
+      "sobre": "The Witcher 4: Tudo sobre a vilã de Lady Gaga, revelada no The Game Awards Correio Braziliense.",
+      "leitura": "neutro",
+      "uso": "Usar o fato da matéria ligada para abrir o comentário, com o enquadramento do programa, sem repetir o título.",
+      "item_id": null,
+      "apoio_trend": {
+        "title": "The Witcher 4: Tudo sobre a vilã de Lady Gaga, revelada no The Game Awards",
+        "summary": "The Witcher 4: Tudo sobre a vilã de Lady Gaga, revelada no The Game Awards Correio Braziliense",
+        "fonte": {
+          "name": "Correio Braziliense",
+          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQZ09ZV08ySnNVaTUyVEhoZF9WM2dDcjVXU1I3Y1FuVjJBNHR4M1hpVk9FekNGNGlHOW9CTTVlam9BTWNwUkxDanpkMnZNSGpCNF9CRTF6S2QxQmhwZTlpS1hNVktOWHJxZE1mVThTT01oMWpnUGJJVHJoNUZncHkzNXdfZXU5ckVmajExZkRFVHh5VVhBamZLRkFNRlhGWVBFSmItMkNjaVJlSXZXSG9oeDFmRzV6SUozTHZmVkdiX01UUXhOdm5Bcm8yUXF2X1dVU0lkbkVIcUx4TWZkelNPdtIB5gFBVV95cUxQdG9vbFluS2hXTHEzWjE5MUpUZEd4M2Z1MmtnME9hT1V2NC1wZ3p4V1YyWWQ3Qzh1aHZ5eWJCU2NLZktoa2daUXRHT3htc2F2cHptTWV6dTZBVzZrczgzemVDN2JNOVUyRmk5TjB6aVA4NlNwZkpsSjJjRmNCa2Nhb0lGSEE3azVkdWtta3hIaWRnaENnbHdNdnU5Si1aY1R1X0stTWhVOVdOVEpETFhLY00yWUFMVkUwZm9aNG9McEloSlBuZlB0LWxJcTlmZ1Q2aVA4YjM4Xzg0UTBWY0NwbGNxaDd4QQ?oc=5"
+        }
+      },
+      "sem_materia": false,
+      "fonte": {
+        "name": "Correio Braziliense",
+        "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQZ09ZV08ySnNVaTUyVEhoZF9WM2dDcjVXU1I3Y1FuVjJBNHR4M1hpVk9FekNGNGlHOW9CTTVlam9BTWNwUkxDanpkMnZNSGpCNF9CRTF6S2QxQmhwZTlpS1hNVktOWHJxZE1mVThTT01oMWpnUGJJVHJoNUZncHkzNXdfZXU5ckVmajExZkRFVHh5VVhBamZLRkFNRlhGWVBFSmItMkNjaVJlSXZXSG9oeDFmRzV6SUozTHZmVkdiX01UUXhOdm5Bcm8yUXF2X1dVU0lkbkVIcUx4TWZkelNPdtIB5gFBVV95cUxQdG9vbFluS2hXTHEzWjE5MUpUZEd4M2Z1MmtnME9hT1V2NC1wZ3p4V1YyWWQ3Qzh1aHZ5eWJCU2NLZktoa2daUXRHT3htc2F2cHptTWV6dTZBVzZrczgzemVDN2JNOVUyRmk5TjB6aVA4NlNwZkpsSjJjRmNCa2Nhb0lGSEE3azVkdWtta3hIaWRnaENnbHdNdnU5Si1aY1R1X0stTWhVOVdOVEpETFhLY00yWUFMVkUwZm9aNG9McEloSlBuZlB0LWxJcTlmZ1Q2aVA4YjM4Xzg0UTBWY0NwbGNxaDd4QQ?oc=5"
+      }
+    },
+    {
+      "nome": "Papa",
+      "volume": 193683,
+      "posicao": 6,
+      "url": "https://x.com/search?q=Papa",
+      "politico": false,
+      "assunto": "Jornalista detona contratação de Joaquín Papa: “Aposta no Flamengo é praticamente dar errado”",
+      "hashtag": "",
+      "sobre": "No \"Bate-Pronto\", da Jovem Pan, Felippe Facincani questionou o currículo do uruguaio e fez um alerta preocupante sobre o futuro rubro-negro na Gávea. Clube carioca define substituto de Leonardo Jardim com vínculo de dois anos e cria nova função diretiva no Ninho do Urubu.",
+      "leitura": "neutro",
+      "uso": "Comentar o resultado esportivo a partir da matéria ligada, sem puxar outro assunto.",
+      "item_id": "contratar-avanca-uruguaio-treinador-joaquin-flamengo-papa",
+      "apoio_trend": null,
+      "sem_materia": false,
+      "fonte": {
+        "name": "Diário do Rio",
+        "url": "https://diariodorio.com/tags/joaquin-papa/",
+        "camp": "rio",
+        "position": "editoria"
+      }
+    },
+    {
+      "nome": "Punch",
+      "volume": 579533,
+      "posicao": 8,
+      "url": "https://x.com/search?q=Punch",
+      "politico": false,
+      "assunto": "Morre Punch, o macaco que conquistou o mundo com seu bicho de pelúcia",
+      "hashtag": "",
+      "sobre": "Morre Punch, o macaco que conquistou o mundo com seu bicho de pelúcia.",
+      "leitura": "neutro",
+      "uso": "Usar o fato da matéria ligada para abrir o comentário, com o enquadramento do programa, sem repetir o título.",
+      "item_id": null,
+      "apoio_trend": {
+        "title": "Morre Punch, o macaco que conquistou o mundo com seu bicho de pelúcia",
+        "summary": "",
+        "fonte": {
+          "name": "O Povo",
+          "url": "https://www.opovo.com.br/noticias/mundo/2026/12/12/morre-punch-o-macaco-que-conquistou-o-mundo-com-seu-bicho-de-pelucia.html"
+        }
+      },
+      "sem_materia": false,
+      "fonte": {
+        "name": "O Povo",
+        "url": "https://www.opovo.com.br/noticias/mundo/2026/12/12/morre-punch-o-macaco-que-conquistou-o-mundo-com-seu-bicho-de-pelucia.html"
+      }
+    },
+    {
+      "nome": "Astra",
+      "volume": 112735,
+      "posicao": 36,
+      "url": "https://x.com/search?q=Astra",
+      "politico": false,
+      "assunto": "OpenAI lança GPT-6.3 Astra com compreensão nativa de áudio e vídeo",
+      "hashtag": "",
+      "sobre": "OpenAI lança GPT-6.3 Astra com compreensão nativa de áudio e vídeo Estadão.",
+      "leitura": "neutro",
+      "uso": "Usar o fato da matéria ligada para abrir o comentário, com o enquadramento do programa, sem repetir o título.",
+      "item_id": null,
+      "apoio_trend": {
+        "title": "OpenAI lança GPT-6.3 Astra com compreensão nativa de áudio e vídeo",
+        "summary": "OpenAI lança GPT-6.3 Astra com compreensão nativa de áudio e vídeo Estadão",
+        "fonte": {
+          "name": "Estadão",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNaU0tcFQ0NXpSNjl1anpIcDZkcDhRb0ZKb1NQV1JSYUN3cHBPcm5GYk81Y0JEdDA3bVc2M0ZPal9iTXBmYkVmYWRCc2ZLeDFNMHZNbTdQNlVzZ3RjNTdJVV9vSHFmQ2RSSlVtNHJobUFId0o0NXp6NVZSYlhXaGh0clpQT0ZrRjZoWE8zNm9QS3dEWnl1VVBWdnpyRVNObEFyYi1MMGs1Z1IxN0pURXBMZ2htaHdQaFlnZ3o2aFo1LWJDcnlD0gHKAUFVX3lxTFB3bURxb0wxZTRmeXNRd1lfQ1FYeDFLSnBqNnhNOWlmbUFCVFdBODNGeGh2ZjByMzY3OHlzTFNfRTQzRW16SlhrYnZDcUlMOVVlcVhxYkxkSTlGdm5vU2k5RWFIbThiRXdhZlRIWkpHZzROazFnWmgxdXhNUi00UjF6OUpPZFVzdHZtamU3OHVRZFdTR0tfTVJZdGd3OGtSVzFteUZGeWJleEZQeGxmZHhiUmVmSFNYRld1b0ZlMXplUzFxa3FrWGtLc1E?oc=5"
+        }
+      },
+      "sem_materia": false,
+      "fonte": {
+        "name": "Estadão",
+        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNaU0tcFQ0NXpSNjl1anpIcDZkcDhRb0ZKb1NQV1JSYUN3cHBPcm5GYk81Y0JEdDA3bVc2M0ZPal9iTXBmYkVmYWRCc2ZLeDFNMHZNbTdQNlVzZ3RjNTdJVV9vSHFmQ2RSSlVtNHJobUFId0o0NXp6NVZSYlhXaGh0clpQT0ZrRjZoWE8zNm9QS3dEWnl1VVBWdnpyRVNObEFyYi1MMGs1Z1IxN0pURXBMZ2htaHdQaFlnZ3o2aFo1LWJDcnlD0gHKAUFVX3lxTFB3bURxb0wxZTRmeXNRd1lfQ1FYeDFLSnBqNnhNOWlmbUFCVFdBODNGeGh2ZjByMzY3OHlzTFNfRTQzRW16SlhrYnZDcUlMOVVlcVhxYkxkSTlGdm5vU2k5RWFIbThiRXdhZlRIWkpHZzROazFnWmgxdXhNUi00UjF6OUpPZFVzdHZtamU3OHVRZFdTR0tfTVJZdGd3OGtSVzFteUZGeWJleEZQeGxmZHhiUmVmSFNYRld1b0ZlMXplUzFxa3FrWGtLc1E?oc=5"
+      }
+    },
+    {
+      "nome": "Big Walk",
+      "volume": 138153,
+      "posicao": 50,
+      "url": "https://x.com/search?q=Big%20Walk",
+      "politico": false,
+      "assunto": "Big Walk",
+      "hashtag": "",
+      "sobre": "O termo apareceu entre os assuntos em alta na coleta do X. A origem do movimento não foi confirmada.",
+      "leitura": "neutro",
+      "uso": "",
+      "item_id": null,
+      "apoio_trend": null,
+      "sem_materia": true,
+      "fonte": null
     }
   ],
   "x_trends_lista": [
     {
-      "nome": "Paul George",
-      "volume": 13327,
-      "url": "https://x.com/search?q=Paul%20George",
+      "nome": "Lady Gaga",
+      "volume": 123419,
+      "url": "https://x.com/search?q=Lady%20Gaga",
       "politico": false
     },
     {
-      "nome": "Spurs",
-      "volume": 52353,
-      "url": "https://x.com/search?q=Spurs",
-      "politico": false
-    },
-    {
-      "nome": "Celtics",
-      "volume": 58891,
-      "url": "https://x.com/search?q=Celtics",
+      "nome": "#TheGameAwards",
+      "volume": 214145,
+      "url": "https://x.com/search?q=%23TheGameAwards",
       "politico": false
     },
     {
       "nome": "5x2 JÁ",
-      "volume": 21096,
+      "volume": 21514,
       "url": "https://x.com/search?q=5x2%20J%C3%81",
       "politico": false
     },
     {
-      "nome": "Demétrio",
-      "volume": null,
-      "url": "https://x.com/search?q=Dem%C3%A9trio",
-      "politico": false
-    },
-    {
-      "nome": "mady",
-      "volume": null,
-      "url": "https://x.com/search?q=mady",
-      "politico": false
-    },
-    {
-      "nome": "Tatum",
-      "volume": 38829,
-      "url": "https://x.com/search?q=Tatum",
-      "politico": false
-    },
-    {
-      "nome": "Wemby",
-      "volume": 31358,
-      "url": "https://x.com/search?q=Wemby",
-      "politico": false
-    },
-    {
-      "nome": "#SAMIVERSARIO",
-      "volume": null,
-      "url": "https://x.com/search?q=%23SAMIVERSARIO",
-      "politico": false
-    },
-    {
       "nome": "#REVOGUEMAPEC26",
-      "volume": 10038,
+      "volume": 10144,
       "url": "https://x.com/search?q=%23REVOGUEMAPEC26",
       "politico": false
     },
     {
-      "nome": "#FuryJoshua",
-      "volume": 111923,
-      "url": "https://x.com/search?q=%23FuryJoshua",
+      "nome": "The Witcher",
+      "volume": 111397,
+      "url": "https://x.com/search?q=The%20Witcher",
       "politico": false
     },
     {
-      "nome": "Em 2100",
+      "nome": "Papa",
+      "volume": 193683,
+      "url": "https://x.com/search?q=Papa",
+      "politico": false
+    },
+    {
+      "nome": "#RenewPercyJacksonS4",
       "volume": null,
-      "url": "https://x.com/search?q=Em%202100",
+      "url": "https://x.com/search?q=%23RenewPercyJacksonS4",
+      "politico": false
+    },
+    {
+      "nome": "Punch",
+      "volume": 579533,
+      "url": "https://x.com/search?q=Punch",
+      "politico": false
+    },
+    {
+      "nome": "Paul George",
+      "volume": 13988,
+      "url": "https://x.com/search?q=Paul%20George",
+      "politico": false
+    },
+    {
+      "nome": "Mendonça",
+      "volume": 55373,
+      "url": "https://x.com/search?q=Mendon%C3%A7a",
       "politico": false
     },
     {
@@ -1697,105 +1779,117 @@
       "politico": false
     },
     {
+      "nome": "Zelda",
+      "volume": 99302,
+      "url": "https://x.com/search?q=Zelda",
+      "politico": false
+    },
+    {
+      "nome": "GOTY",
+      "volume": 72751,
+      "url": "https://x.com/search?q=GOTY",
+      "politico": false
+    },
+    {
+      "nome": "Spurs",
+      "volume": 53189,
+      "url": "https://x.com/search?q=Spurs",
+      "politico": false
+    },
+    {
+      "nome": "#fungotwt",
+      "volume": 20957,
+      "url": "https://x.com/search?q=%23fungotwt",
+      "politico": false
+    },
+    {
+      "nome": "Tatum",
+      "volume": 40047,
+      "url": "https://x.com/search?q=Tatum",
+      "politico": false
+    },
+    {
       "nome": "Andrey Fernandes",
       "volume": null,
       "url": "https://x.com/search?q=Andrey%20Fernandes",
       "politico": false
     },
     {
-      "nome": "Paulo Gonet",
+      "nome": "Camilo Santana",
       "volume": null,
-      "url": "https://x.com/search?q=Paulo%20Gonet",
-      "politico": true
-    },
-    {
-      "nome": "#fungotwt",
-      "volume": 20734,
-      "url": "https://x.com/search?q=%23fungotwt",
+      "url": "https://x.com/search?q=Camilo%20Santana",
       "politico": false
     },
     {
-      "nome": "30% OFF",
-      "volume": 22157,
-      "url": "https://x.com/search?q=30%25%20OFF",
+      "nome": "mady",
+      "volume": null,
+      "url": "https://x.com/search?q=mady",
       "politico": false
     },
     {
-      "nome": "Astra",
-      "volume": 108840,
-      "url": "https://x.com/search?q=Astra",
+      "nome": "Celtics",
+      "volume": 60626,
+      "url": "https://x.com/search?q=Celtics",
       "politico": false
     },
     {
-      "nome": "Marcus",
-      "volume": 52703,
-      "url": "https://x.com/search?q=Marcus",
+      "nome": "Carlos Alberto de Nóbrega",
+      "volume": null,
+      "url": "https://x.com/search?q=Carlos%20Alberto%20de%20N%C3%B3brega",
+      "politico": false
+    },
+    {
+      "nome": "Demétrio",
+      "volume": null,
+      "url": "https://x.com/search?q=Dem%C3%A9trio",
+      "politico": false
+    },
+    {
+      "nome": "Ganso",
+      "volume": null,
+      "url": "https://x.com/search?q=Ganso",
+      "politico": false
+    },
+    {
+      "nome": "Leon",
+      "volume": 162672,
+      "url": "https://x.com/search?q=Leon",
+      "politico": false
+    },
+    {
+      "nome": "Injustice 3",
+      "volume": 56849,
+      "url": "https://x.com/search?q=Injustice%203",
+      "politico": false
+    },
+    {
+      "nome": "Espumante",
+      "volume": null,
+      "url": "https://x.com/search?q=Espumante",
+      "politico": false
+    },
+    {
+      "nome": "Bioshock",
+      "volume": 99010,
+      "url": "https://x.com/search?q=Bioshock",
+      "politico": false
+    },
+    {
+      "nome": "Resident Evil",
+      "volume": 105310,
+      "url": "https://x.com/search?q=Resident%20Evil",
+      "politico": false
+    },
+    {
+      "nome": "Dalila",
+      "volume": null,
+      "url": "https://x.com/search?q=Dalila",
       "politico": false
     },
     {
       "nome": "VOLTA MALIPE",
-      "volume": 10403,
+      "volume": 10406,
       "url": "https://x.com/search?q=VOLTA%20MALIPE",
-      "politico": false
-    },
-    {
-      "nome": "6x1 NUNCA MAIS",
-      "volume": null,
-      "url": "https://x.com/search?q=6x1%20NUNCA%20MAIS",
-      "politico": false
-    },
-    {
-      "nome": "SPIN OFF MALIPE",
-      "volume": 10051,
-      "url": "https://x.com/search?q=SPIN%20OFF%20MALIPE",
-      "politico": false
-    },
-    {
-      "nome": "Gotye",
-      "volume": 28739,
-      "url": "https://x.com/search?q=Gotye",
-      "politico": false
-    },
-    {
-      "nome": "Raul",
-      "volume": 68126,
-      "url": "https://x.com/search?q=Raul",
-      "politico": false
-    },
-    {
-      "nome": "Nico",
-      "volume": 166122,
-      "url": "https://x.com/search?q=Nico",
-      "politico": false
-    },
-    {
-      "nome": "Garantido",
-      "volume": null,
-      "url": "https://x.com/search?q=Garantido",
-      "politico": false
-    },
-    {
-      "nome": "Carlos Alberto",
-      "volume": 13972,
-      "url": "https://x.com/search?q=Carlos%20Alberto",
-      "politico": false
-    },
-    {
-      "nome": "marina lima",
-      "volume": null,
-      "url": "https://x.com/search?q=marina%20lima",
-      "politico": false
-    },
-    {
-      "nome": "Dumbledore",
-      "volume": null,
-      "url": "https://x.com/search?q=Dumbledore",
-      "politico": false
-    },
-    {
-      "nome": "Praça",
-      "volume": 12716,
-      "url": "https://x.com/search?q=Pra%C3%A7a",
       "politico": false
     }
   ],
