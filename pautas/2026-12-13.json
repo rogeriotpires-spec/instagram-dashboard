@@ -1,0 +1,138 @@
+{
+  "date": "2026-12-13",
+  "weekday": "Dom",
+  "generated": "2026-12-12T19:40:34-03:00",
+  "summary": "Congresso promulga emenda do ajuste fiscal com economia menor que prevista; PGR defende adiamento da escala 5X2; ministros do STF discutem relatoria de Mendonça no caso Master; Flávio e Eduardo Bolsonaro pedem comando no PL; produtor condenado por morte de Jeff Machado; homem confessa assassinato do prefeito de Rio Bonito.",
+  "agenda": [
+    {
+      "time": "10h",
+      "text": "Resumo semanal dos resultados e análises do canal",
+      "source": {
+        "name": "Dados internos",
+        "url": "https://cbn.globo.com/google/amp/economia/noticia/2026/12/11/congresso-promulga-pec-do-ajuste-fiscal.ghtml"
+      }
+    },
+    {
+      "time": "20h",
+      "text": "Análise política dos principais fatos da semana",
+      "source": {
+        "name": "Revista Oeste",
+        "url": "https://revistaoeste.com/politica/andre-mendonca-reclama-de-tentativa-de-intimidacao-de-dino/"
+      }
+    }
+  ],
+  "slots": [
+    {
+      "time": "10h",
+      "type": "r",
+      "kind": "Resumo semanal",
+      "options": [
+        {
+          "title": "Resumo da semana mostra crescimento forte em views e seguidores, mas queda nos comentários",
+          "tone": "contundente",
+          "fact": "Na semana de 05 a 11/12/2026, o canal somou 1.686.143 views, aumento de 43,5% em relação à semana anterior, e ganhou 3.411 novos seguidores, alta de 505,9%, mas os comentários caíram 49,4%, indicando menor engajamento.",
+          "sources": [
+            {
+              "name": "Dados internos",
+              "url": "https://cbn.globo.com/google/amp/economia/noticia/2026/12/11/congresso-promulga-pec-do-ajuste-fiscal.ghtml"
+            }
+          ],
+          "caption": "Semana de alta audiência e seguidores, mas queda no engajamento nos comentários. O que isso revela?",
+          "risk": "baixo",
+          "risk_note": "Dados de desempenho do canal, sem riscos.",
+          "timeline": {
+            "rende": false,
+            "motivo": "Resumo de dados quantitativos, sem análise aprofundada."
+          },
+          "duration": "30",
+          "script": "A semana foi de crescimento expressivo em views e seguidores, mas os comentários caíram quase pela metade. Isso mostra que o público está consumindo mais, porém debatendo menos. O que isso significa para nossa comunicação? Envie sua opinião.",
+          "screen_text": [
+            "Resumo semanal\n+43,5% views\n+505,9% seguidores\n-49,4% comentários"
+          ]
+        },
+        {
+          "title": "Semana de alta audiência e seguidores, mas queda no engajamento nos comentários",
+          "tone": "contundente",
+          "fact": "Os 10 reels publicados tiveram mediana de 6.924 views e 178,5 compartilhamentos, com destaque para o post de 08/12 que alcançou 639.411 views e 15.260 compartilhamentos, mas os comentários caíram 49,4%.",
+          "sources": [
+            {
+              "name": "Dados internos",
+              "url": "https://cbn.globo.com/google/amp/economia/noticia/2026/12/11/congresso-promulga-pec-do-ajuste-fiscal.ghtml"
+            }
+          ],
+          "caption": "Alcance e compartilhamentos em alta, mas comentários em queda. O que isso indica para nosso público?",
+          "risk": "baixo",
+          "risk_note": "Dados internos, sem riscos.",
+          "timeline": {
+            "rende": false,
+            "motivo": "Resumo de desempenho, sem análise longa."
+          },
+          "duration": "30",
+          "script": "Os reels da semana tiveram excelente desempenho, com um post chegando a mais de 600 mil views. No entanto, a queda nos comentários mostra que o engajamento para debates diminuiu. Vamos refletir sobre isso juntos. Envie sua mensagem.",
+          "screen_text": [
+            "Semana de sucesso\nPost de 08/12 com 639 mil views\nComentários caem quase 50%"
+          ]
+        }
+      ]
+    },
+    {
+      "time": "20h",
+      "type": "r",
+      "kind": "Análise política",
+      "options": [
+        {
+          "title": "Congresso promulga emenda constitucional do ajuste fiscal com economia menor que prevista",
+          "tone": "contundente",
+          "fact": "O Congresso promulgou a Emenda Constitucional 143 de 2026 com medidas de ajuste fiscal, mas a economia prevista para 2027 caiu de R$ 78,4 bilhões para cerca de R$ 70 bilhões. A PEC inclui autorização para doações de pessoas jurídicas a campanhas eleitorais.",
+          "sources": [
+            {
+              "name": "CBN",
+              "url": "https://cbn.globo.com/google/amp/economia/noticia/2026/12/11/congresso-promulga-pec-do-ajuste-fiscal.ghtml"
+            }
+          ],
+          "caption": "A economia do ajuste fiscal ficou abaixo do prometido. O que isso significa para o Brasil? Veja a análise.",
+          "risk": "baixo",
+          "risk_note": "Análise política baseada em fatos confirmados.",
+          "timeline": {
+            "rende": true,
+            "angle": "Análise crítica da efetividade do ajuste fiscal e suas consequências para o país."
+          },
+          "duration": "60",
+          "script": "O Congresso promulgou a Emenda Constitucional 143, mas a economia prevista para 2027 caiu para cerca de R$ 70 bilhões, menos que os R$ 78,4 bilhões anunciados inicialmente. Além disso, a PEC autoriza doações de pessoas jurídicas a campanhas eleitorais, o que levanta questionamentos sobre influência e transparência. Vamos analisar o que isso representa para o ajuste fiscal e para o futuro do Brasil. Você concorda com essas medidas? Envie sua opinião.",
+          "screen_text": [
+            "Ajuste fiscal promulgado\nEconomia prevista menor\nDoações de empresas liberadas"
+          ]
+        },
+        {
+          "title": "Ministros do STF discutem relatoria de Mendonça no caso Banco Master",
+          "tone": "contundente",
+          "fact": "Ministros do STF apostam que André Mendonça pode perder a relatoria do caso Banco Master se se tornar formalmente alvo de investigação e tiver sua suspeição declarada pela Corte. Mendonça defende sua atuação enquanto ala oposta questiona legitimidade da relatoria.",
+          "sources": [
+            {
+              "name": "Revista Oeste",
+              "url": "https://revistaoeste.com/politica/andre-mendonca-reclama-de-tentativa-de-intimidacao-de-dino/"
+            }
+          ],
+          "caption": "O futuro da relatoria de Mendonça no STF está em jogo. O que isso revela sobre o Judiciário? Confira a análise.",
+          "risk": "baixo",
+          "risk_note": "Análise política com base em fatos públicos e debate institucional.",
+          "timeline": {
+            "rende": true,
+            "angle": "Discussão sobre o alcance do Judiciário e a politização das relatorias no STF."
+          },
+          "duration": "60",
+          "script": "Ministros do Supremo Tribunal Federal discutem que André Mendonça pode perder a relatoria do caso Banco Master caso se torne formalmente investigado e tenha sua suspeição declarada. Essa situação expõe o ativismo judicial e o uso político das relatorias no STF. Mendonça defende sua atuação, mas a ala oposta questiona sua legitimidade. Vamos analisar o que isso significa para a independência do Judiciário e para o equilíbrio entre os poderes. O que você pensa sobre isso? Envie sua mensagem.",
+          "screen_text": [
+            "Caso Banco Master\nRelatoria de Mendonça em risco\nAtivismo judicial em debate"
+          ]
+        }
+      ]
+    }
+  ],
+  "excluidos": [],
+  "avisos": [
+    "stories 'Enquete sobre ajuste fiscal e impacto no bolso do brasileiro' sem poll",
+    "stories 'Enquete sobre adiamento da escala 5X2 e impacto nas empresas' sem poll",
+    "slot Dia todo sem option válida"
+  ]
+}
