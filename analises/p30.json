@@ -1,47 +1,47 @@
 {
-  "generated": "2026-12-11T05:40:32-03:00",
+  "generated": "2026-12-12T05:40:37-03:00",
   "dias": 30,
   "period": {
-    "start": "2026-11-11",
-    "end": "2026-12-10"
+    "start": "2026-11-12",
+    "end": "2026-12-11"
   },
-  "compare": "2026-10-12 a 2026-11-10",
-  "headline": "Nos últimos 30 dias, o Instagram teve 5.278.387 views, queda de 72,4% em relação ao mês anterior.",
+  "compare": "2026-10-13 a 2026-11-11",
+  "headline": "No período de 12/11 a 11/12/2026, você teve 5.358.645 views, queda de 71,3% em relação ao mês anterior.",
   "kpis": [
     {
       "label": "Views recebidas pela conta",
-      "value": "5,28 mi",
-      "delta": "−72,4%",
+      "value": "5,36 mi",
+      "delta": "−71,3%",
       "dir": "down"
     },
     {
       "label": "Novos seguidores",
-      "value": "6.577",
-      "delta": "−80,6%",
+      "value": "6.789",
+      "delta": "−79,7%",
       "dir": "down"
     },
     {
       "label": "Deixaram de seguir",
-      "value": "1.379",
-      "delta": "−21,5%",
+      "value": "1.378",
+      "delta": "−22,1%",
       "dir": "up"
     },
     {
       "label": "Compartilhamentos recebidos",
-      "value": "92.257",
-      "delta": "−75,9%",
+      "value": "93.425",
+      "delta": "−74,8%",
       "dir": "down"
     },
     {
       "label": "Comentários recebidos",
-      "value": "19.062",
-      "delta": "−39,3%",
+      "value": "19.000",
+      "delta": "−38,6%",
       "dir": "down"
     },
     {
       "label": "Salvamentos recebidos",
-      "value": "11.771",
-      "delta": "−79,2%",
+      "value": "11.946",
+      "delta": "−78,4%",
       "dir": "down"
     }
   ],
@@ -50,11 +50,12 @@
       "title": "O que funcionou",
       "status": "warn",
       "status_label": "Ajustar",
-      "diagnosis": "Foram 34 posts, principalmente reels, com mediana de 10.196 views. Destaque para o post de 08/12 com 554.656 views e 1.716 saves.",
+      "diagnosis": "Os 34 posts foram majoritariamente reels, com mediana de 9.342 views. O post de 08/12 teve destaque com 639.411 views e 1.914 salvos, mostrando potencial em temas políticos.",
       "actions": [
-        "Manter foco em reels com temas políticos.",
-        "Investir em conteúdo que gera saves e compartilhamentos.",
-        "Ajustar frequência para evitar queda brusca."
+        "Aposte em reels com temas políticos que geram engajamento.",
+        "Revise frequência para evitar queda de alcance.",
+        "Explore formatos imagem e carrossel para diversificar.",
+        "Analise conteúdo dos posts com melhor desempenho para replicar."
       ],
       "posts": [
         "DgtByxsNrri"
@@ -64,42 +65,45 @@
       "title": "O que não funcionou",
       "status": "bad",
       "status_label": "Atenção",
-      "diagnosis": "Quedas severas em shares (-75,9%), saves (-79,2%) e novos seguidores (-80,6%) indicam perda de engajamento e crescimento.",
+      "diagnosis": "Houve queda forte em todas as métricas: shares -74,8%, saves -78,4%, alcance médio diário -75,2%, e novos seguidores -79,7%, indicando perda de interesse e visibilidade.",
       "actions": [
-        "Revisar estratégia de conteúdo para engajamento.",
-        "Diversificar formatos e temas.",
-        "Incentivar mais interações e compartilhamentos."
-      ],
-      "posts": [
-        "Dgyk4CEs-lb"
-      ]
-    },
-    {
-      "title": "Maior queda: alcance médio diário",
-      "status": "bad",
-      "status_label": "Atenção",
-      "diagnosis": "Alcance médio diário caiu 77,2%, para 44.974 contas, reduzindo a visibilidade geral do perfil.",
-      "actions": [
-        "Ajustar horários de postagem para maior alcance.",
-        "Investir em conteúdo viral e relevante.",
-        "Analisar concorrência e tendências."
+        "Reavalie a estratégia de conteúdo para recuperar engajamento.",
+        "Teste novos formatos e temas para atrair público.",
+        "Aumente interatividade para melhorar retenção.",
+        "Monitore horários e dias de publicação para otimizar alcance."
       ],
       "posts": [
         "DgtByxsNrri"
       ]
     },
     {
-      "title": "Maior queda: contas com interação média diária",
+      "title": "Maior queda: alcance médio diário",
       "status": "bad",
       "status_label": "Atenção",
-      "diagnosis": "Contas com interação média diária caíram 72,3%, refletindo menor engajamento geral.",
+      "diagnosis": "O alcance médio diário caiu para 46.849 contas, redução de 75,2%, impactando diretamente todas as outras métricas.",
       "actions": [
-        "Criar conteúdo que estimule comentários e compartilhamentos.",
-        "Usar chamadas para ação claras.",
-        "Monitorar métricas para ajustes rápidos."
+        "Invista em conteúdos que ampliem o alcance, como reels com temas virais.",
+        "Use hashtags relevantes para aumentar visibilidade.",
+        "Considere parcerias para ampliar público.",
+        "Avalie a consistência das postagens."
       ],
       "posts": [
-        "Dgyk4CEs-lb"
+        "DgtByxsNrri"
+      ]
+    },
+    {
+      "title": "Maior aumento: views mediana por formato imagem",
+      "status": "warn",
+      "status_label": "Ajustar",
+      "diagnosis": "Posts em imagem tiveram mediana de 66.392 views, superior à mediana geral dos reels, indicando potencial para diversificação.",
+      "actions": [
+        "Inclua mais posts em imagem para aproveitar esse potencial.",
+        "Combine imagens com textos opinativos para engajamento.",
+        "Teste carrosséis para aprofundar temas.",
+        "Analise o desempenho de cada formato para ajustar mix."
+      ],
+      "posts": [
+        "DgFjjHAt7c_"
       ]
     }
   ]

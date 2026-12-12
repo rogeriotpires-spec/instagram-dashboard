@@ -1,49 +1,49 @@
 {
-  "generated": "2026-12-11T05:40:32-03:00",
+  "generated": "2026-12-12T05:40:37-03:00",
   "period": {
-    "start": "2026-12-04",
-    "end": "2026-12-10"
+    "start": "2026-12-05",
+    "end": "2026-12-11"
   },
   "compare": {
-    "start": "2026-11-27",
-    "end": "2026-12-03"
+    "start": "2026-11-28",
+    "end": "2026-12-04"
   },
-  "headline": "Na semana de 04 a 10/12/2026, o Instagram teve 1.610.503 views, aumento de 22,5% em relação à semana anterior.",
+  "headline": "Na semana de 05 a 11/12/2026, você somou 1.686.143 views, aumento de 43,5% em relação à semana anterior.",
   "kpis": [
     {
       "label": "Views recebidas pela conta",
-      "value": "1,61 mi",
-      "delta": "+22,5%",
+      "value": "1,69 mi",
+      "delta": "+43,5%",
       "dir": "up"
     },
     {
       "label": "Novos seguidores",
-      "value": "3.145",
-      "delta": "+393,7%",
+      "value": "3.411",
+      "delta": "+505,9%",
       "dir": "up"
     },
     {
       "label": "Deixaram de seguir",
-      "value": "299",
-      "delta": "+2,4%",
+      "value": "293",
+      "delta": "+3,5%",
       "dir": "down"
     },
     {
       "label": "Compartilhamentos recebidos",
-      "value": "25.250",
-      "delta": "+41,8%",
+      "value": "26.587",
+      "delta": "+65,7%",
       "dir": "up"
     },
     {
       "label": "Comentários recebidos",
-      "value": "3.735",
-      "delta": "−50,1%",
+      "value": "3.521",
+      "delta": "−49,4%",
       "dir": "down"
     },
     {
       "label": "Alcance médio por dia",
-      "value": "73.509",
-      "delta": "+346%",
+      "value": "85.558",
+      "delta": "+470%",
       "dir": "up"
     }
   ],
@@ -52,11 +52,12 @@
       "title": "O que funcionou",
       "status": "good",
       "status_label": "Repetir",
-      "diagnosis": "Foram 11 reels publicados, com mediana de 4.895 views e destaque para o post do dia 08/12 com 554.656 views e 14.220 compartilhamentos.",
+      "diagnosis": "Os 10 reels publicados tiveram mediana de 6.924 views e 178,5 compartilhamentos, com destaque para o post de 08/12 com 639.411 views e 15.260 compartilhamentos.",
       "actions": [
-        "Manter frequência diária de reels.",
-        "Focar em temas políticos atuais e polêmicos.",
-        "Aproveitar horários com maior mediana de views, como 07h e 20h."
+        "Continue focando em reels com temas políticos, que geram alto engajamento.",
+        "Aposte em vídeos com duração em torno de 2 minutos, que tiveram bom desempenho.",
+        "Estimule compartilhamentos com chamadas claras.",
+        "Aproveite horários de pico para publicar, como 19h e 20h."
       ],
       "posts": [
         "DgtByxsNrri",
@@ -68,43 +69,47 @@
       "title": "O que não funcionou",
       "status": "warn",
       "status_label": "Ajustar",
-      "diagnosis": "Apesar do aumento em views e shares, comentários caíram 50,1%, indicando menor debate nos posts.",
+      "diagnosis": "Comentários caíram 49,4% apesar do aumento de views e shares, indicando que o público está menos engajado em debater.",
       "actions": [
-        "Estimular mais comentários com perguntas nos reels.",
-        "Responder comentários para aumentar engajamento.",
-        "Testar formatos que provoquem discussão."
+        "Inclua perguntas e enquetes para aumentar comentários.",
+        "Responda aos comentários para estimular interação.",
+        "Teste temas que provoquem mais debate.",
+        "Avalie se o conteúdo está claro e instigante."
       ],
       "posts": [
         "DgtByxsNrri",
-        "DgvtZksNn-N"
+        "DgnE65wNuR2"
       ]
     },
     {
       "title": "Maior aumento: novos seguidores",
       "status": "good",
       "status_label": "Repetir",
-      "diagnosis": "Novos seguidores cresceram 393,7% na semana, com saldo positivo de 3145 seguidores em 6 dias.",
+      "diagnosis": "Você ganhou 3.411 novos seguidores em 6 dias, aumento de 505,9% em relação à semana anterior, mostrando crescimento forte da base.",
       "actions": [
-        "Continuar postando conteúdo que atrai seguidores.",
-        "Incluir chamadas para seguir o perfil.",
-        "Promover interações que fidelizem seguidores."
+        "Mantenha a frequência e qualidade dos reels para sustentar crescimento.",
+        "Use chamadas para seguir o perfil nos vídeos.",
+        "Explore temas atuais e polêmicos para atrair novos seguidores.",
+        "Analise o perfil dos novos seguidores para ajustar conteúdo."
       ],
       "posts": [
         "DgtByxsNrri"
       ]
     },
     {
-      "title": "Maior aumento: alcance médio diário",
-      "status": "good",
-      "status_label": "Repetir",
-      "diagnosis": "Alcance médio diário subiu 346%, chegando a 73.509 contas alcançadas por dia, ampliando a visibilidade do perfil.",
+      "title": "Maior queda: comentários",
+      "status": "bad",
+      "status_label": "Atenção",
+      "diagnosis": "Apesar do aumento geral, os comentários caíram quase pela metade, o que pode indicar menor profundidade na interação.",
       "actions": [
-        "Manter consistência nas postagens.",
-        "Aproveitar formatos e temas que ampliam alcance.",
-        "Monitorar horários de pico para postagens."
+        "Estimule debates e perguntas diretas nos reels.",
+        "Responda a comentários para criar comunidade.",
+        "Teste formatos que incentivem a participação ativa.",
+        "Avalie se o conteúdo está provocando reflexão."
       ],
       "posts": [
-        "DgtByxsNrri"
+        "DgtByxsNrri",
+        "DgnE65wNuR2"
       ]
     }
   ],

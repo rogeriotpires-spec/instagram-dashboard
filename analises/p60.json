@@ -1,47 +1,47 @@
 {
-  "generated": "2026-12-11T05:40:32-03:00",
+  "generated": "2026-12-12T05:40:37-03:00",
   "dias": 60,
   "period": {
-    "start": "2026-10-12",
-    "end": "2026-12-10"
+    "start": "2026-10-13",
+    "end": "2026-12-11"
   },
-  "compare": "2026-08-13 a 2026-10-11",
-  "headline": "Nos últimos 60 dias, o Instagram teve 24.408.709 views, queda leve de 5,7% em relação ao período anterior.",
+  "compare": "2026-08-14 a 2026-10-12",
+  "headline": "Nos últimos 60 dias até 11/12/2026, você acumulou 24.019.310 views, queda de 8,4% em relação ao período anterior.",
   "kpis": [
     {
       "label": "Views recebidas pela conta",
-      "value": "24,41 mi",
-      "delta": "−5,7%",
+      "value": "24,02 mi",
+      "delta": "−8,4%",
       "dir": "down"
     },
     {
       "label": "Novos seguidores",
-      "value": "40.485",
-      "delta": "+196,9%",
+      "value": "40.209",
+      "delta": "+182,7%",
       "dir": "up"
     },
     {
       "label": "Deixaram de seguir",
-      "value": "3.136",
-      "delta": "+523,5%",
+      "value": "3.146",
+      "delta": "+494,7%",
       "dir": "down"
     },
     {
       "label": "Compartilhamentos recebidos",
-      "value": "475 mil",
-      "delta": "+25,9%",
+      "value": "464 mil",
+      "delta": "+18,8%",
       "dir": "up"
     },
     {
       "label": "Comentários recebidos",
-      "value": "50.452",
-      "delta": "+118,9%",
+      "value": "49.950",
+      "delta": "+111,2%",
       "dir": "up"
     },
     {
       "label": "Salvamentos recebidos",
-      "value": "68.465",
-      "delta": "+86,5%",
+      "value": "67.374",
+      "delta": "+76,8%",
       "dir": "up"
     }
   ],
@@ -50,11 +50,12 @@
       "title": "O que funcionou",
       "status": "good",
       "status_label": "Repetir",
-      "diagnosis": "Publicações somaram 90 posts, com destaque para reels com mediana de 29.708 views e posts que geraram muitos compartilhamentos e saves.",
+      "diagnosis": "Os 86 posts, principalmente reels, tiveram mediana de 28.268 views e 212 compartilhamentos, com destaque para vídeos de outubro com quase 1 milhão de views e alto engajamento.",
       "actions": [
-        "Manter produção consistente de reels.",
-        "Apostar em vídeos com duração média de 70 a 130 segundos.",
-        "Focar em temas políticos relevantes e atuais."
+        "Continue investindo em reels com temas políticos e vídeos explicativos.",
+        "Mantenha frequência consistente de publicações.",
+        "Explore vídeos com duração entre 1 e 2 minutos.",
+        "Aposte em temas que gerem compartilhamentos."
       ],
       "posts": [
         "De8Q_S9MAJt",
@@ -66,44 +67,46 @@
       "title": "O que não funcionou",
       "status": "warn",
       "status_label": "Ajustar",
-      "diagnosis": "Apesar do aumento em shares (+25,9%) e comentários (+118,9%), alcance médio diário caiu 20,6%, indicando necessidade de ajustes para ampliar visibilidade.",
+      "diagnosis": "Alcance médio diário caiu 24,5% e houve aumento expressivo de seguidores perdidos (+494,7%), o que pode indicar desgaste na base.",
       "actions": [
-        "Testar novos horários para postagens.",
-        "Investir em formatos que ampliem alcance.",
-        "Analisar conteúdos com menor alcance para ajustes."
+        "Reforce a qualidade do conteúdo para reduzir perda de seguidores.",
+        "Faça pesquisas para entender preferências da audiência.",
+        "Evite temas que possam afastar seguidores.",
+        "Promova interações positivas para fidelizar público."
       ],
       "posts": [
-        "Dgqc7_Wttpl",
-        "Dgyk4CEs-lb"
+        "Dgqc7_Wttpl"
       ]
     },
     {
       "title": "Maior aumento: comentários e saves",
       "status": "good",
       "status_label": "Repetir",
-      "diagnosis": "Comentários cresceram 118,9% e saves 86,5%, mostrando maior envolvimento do público com os posts.",
+      "diagnosis": "Comentários subiram 111,2% e saves 76,8%, mostrando maior engajamento qualitativo nos conteúdos recentes.",
       "actions": [
-        "Estimular debates e perguntas nos posts.",
-        "Criar conteúdo que incentive salvar para referência futura.",
-        "Responder comentários para manter engajamento."
+        "Estimule o salvamento de posts com conteúdos relevantes.",
+        "Inclua chamadas para comentários e debates.",
+        "Crie séries de posts para manter interesse.",
+        "Aposte em conteúdos que agreguem valor ao público."
       ],
       "posts": [
         "De8Q_S9MAJt"
       ]
     },
     {
-      "title": "Maior aumento: novos seguidores",
-      "status": "good",
-      "status_label": "Repetir",
-      "diagnosis": "Novos seguidores cresceram 196,9%, com saldo positivo de 40.485 seguidores em 59 dias.",
+      "title": "Maior queda: posts com baixa performance",
+      "status": "bad",
+      "status_label": "Atenção",
+      "diagnosis": "Posts de retrospectiva tiveram views muito baixas (393, 735, 3.287), com alta taxa de pulo, indicando pouco interesse.",
       "actions": [
-        "Continuar postando conteúdo que atrai seguidores.",
-        "Incluir chamadas para seguir o perfil.",
-        "Fomentar interações que fidelizem seguidores."
+        "Evite formatos que não geram engajamento.",
+        "Teste novos formatos para retrospectivas.",
+        "Aposte em conteúdo mais dinâmico e interativo.",
+        "Analise feedbacks para ajustar temas."
       ],
       "posts": [
-        "DemP7GNt_P7",
-        "DfBOEyBsDWf"
+        "Dgqc7_Wttpl",
+        "Dgdr3BhNhzx"
       ]
     }
   ]
