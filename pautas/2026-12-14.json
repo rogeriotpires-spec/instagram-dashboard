@@ -1,0 +1,149 @@
+{
+  "date": "2026-12-14",
+  "weekday": "Seg",
+  "generated": "2026-12-13T19:40:34-03:00",
+  "summary": "Santarém registra segunda morte por intoxicação causada por queimadas; Michelle Bolsonaro rebate críticas de Flávio Bolsonaro sobre apoio a Rogério Marinho; Congresso promulga emenda constitucional do ajuste fiscal com economia menor que prevista; mercado da morte e impunidade no Rio; ajustes fiscais e política nacional em debate.",
+  "agenda": [
+    {
+      "time": "7h30",
+      "text": "Opinião política sobre ajuste fiscal e segurança pública",
+      "source": {
+        "name": "Revista Oeste",
+        "url": "https://revistaoeste.com/economia/andre-naves-ajuste-fiscal-nao-e-babaquice/"
+      }
+    },
+    {
+      "time": "18h",
+      "text": "Reel sobre segunda morte por intoxicação causada por queimadas em Santarém",
+      "source": {
+        "name": "Jovem Pan",
+        "url": "https://jovempan.com.br/brasil/santarem-tem-2a-morte-causada-por-intoxicacao-causada-por-queimadas/"
+      }
+    },
+    {
+      "time": "20h",
+      "text": "Retrospectiva do dia com foco na promulgação da emenda constitucional do ajuste fiscal",
+      "source": {
+        "name": "Revista Oeste",
+        "url": "https://revistaoeste.com/economia/andre-naves-ajuste-fiscal-nao-e-babaquice/"
+      }
+    },
+    {
+      "time": "21h",
+      "text": "Análise econômica sobre o ajuste fiscal e seus impactos",
+      "source": {
+        "name": "Revista Oeste",
+        "url": "https://revistaoeste.com/economia/andre-naves-ajuste-fiscal-nao-e-babaquice/"
+      }
+    }
+  ],
+  "slots": [
+    {
+      "time": "21h",
+      "type": "r",
+      "kind": "Política atual",
+      "options": [
+        {
+          "title": "Santarém registra segunda morte por intoxicação causada por queimadas",
+          "tone": "contundente",
+          "fact": "Santarém, no Pará, confirmou a segunda morte por complicações respiratórias causadas pela fumaça das queimadas, que levaram o município a decretar situação de emergência desde novembro.",
+          "sources": [
+            {
+              "name": "Jovem Pan",
+              "url": "https://jovempan.com.br/brasil/santarem-tem-2a-morte-causada-por-intoxicacao-causada-por-queimadas/"
+            }
+          ],
+          "caption": "Queimadas continuam matando no Pará, até quando vamos tolerar isso?",
+          "risk": "baixo",
+          "risk_note": "Notícia confirmada por autoridades locais.",
+          "timeline": {
+            "rende": false,
+            "motivo": "Reel curto com notícia direta."
+          },
+          "duration": "25",
+          "script": "Santarém registra segunda morte por intoxicação causada pelas queimadas. A fumaça tóxica continua ceifando vidas e o governo federal permanece omisso. Até quando vamos aceitar essa tragédia ambiental e humana? Envie sua opinião.",
+          "screen_text": []
+        },
+        {
+          "title": "Michelle Bolsonaro rebate críticas de Flávio Bolsonaro sobre apoio a Rogério Marinho",
+          "tone": "contundente",
+          "fact": "Michelle Bolsonaro reafirmou sua lealdade ao ex-presidente Jair Bolsonaro e rebateu a cobrança de Flávio Bolsonaro por não apoiar Rogério Marinho para presidente do Senado.",
+          "sources": [
+            {
+              "name": "Valor Econômico",
+              "url": "https://valor.globo.com/politica/noticia/2026/12/12/michelle-responde-a-cobrana-de-flvio-sobre-no-apoiar-rogrio-marinho-minha-aliana-com-meu-marido.ghtml"
+            }
+          ],
+          "caption": "Michelle deixa claro que sua aliança é com Bolsonaro, o que acha dessa postura?",
+          "risk": "baixo",
+          "risk_note": "Fato confirmado por declarações públicas.",
+          "timeline": {
+            "rende": false,
+            "motivo": "Reel com posicionamento político direto."
+          },
+          "duration": "30",
+          "script": "Michelle Bolsonaro responde a críticas de Flávio Bolsonaro sobre apoio a Rogério Marinho. Ela reafirma sua aliança com o ex-presidente Jair Bolsonaro, mostrando unidade na família. Essa postura fortalece a direita ou cria divisões? Comente.",
+          "screen_text": []
+        }
+      ]
+    },
+    {
+      "time": "20h",
+      "type": "r",
+      "kind": "Análise econômica",
+      "options": [
+        {
+          "title": "Ajuste fiscal é necessário para conter gastos e evitar crise econômica",
+          "tone": "contundente",
+          "fact": "O ajuste fiscal promulgado é fundamental para conter o crescimento das despesas públicas e evitar o colapso das finanças brasileiras, apesar da economia prevista ser menor que o esperado.",
+          "sources": [
+            {
+              "name": "Revista Oeste",
+              "url": "https://revistaoeste.com/economia/andre-naves-ajuste-fiscal-nao-e-babaquice/"
+            }
+          ],
+          "caption": "O ajuste fiscal é o caminho para a recuperação econômica, você concorda?",
+          "risk": "baixo",
+          "risk_note": "Análise baseada em dados oficiais e opinião conservadora.",
+          "timeline": {
+            "rende": true,
+            "angle": "análise econômica do ajuste fiscal e seus impactos"
+          },
+          "duration": "55",
+          "script": "O ajuste fiscal promulgado pelo Congresso é uma medida necessária para conter o crescimento descontrolado das despesas públicas. Embora a economia prevista tenha caído, o caminho para a estabilidade econômica passa por aqui. O governo Lula precisa entender que o Brasil não suporta mais gastos irresponsáveis. Você concorda que o ajuste é o único caminho? Envie sua opinião.",
+          "screen_text": []
+        },
+        {
+          "title": "Pacote fiscal do governo Lula mantém ataques ao setor produtivo e prejudica a economia",
+          "tone": "contundente",
+          "fact": "O pacote fiscal do governo Lula mantém a taxação sobre big techs, bancos e produtores rurais, representando mais um ataque ao setor produtivo e à geração de empregos.",
+          "sources": [
+            {
+              "name": "Revista Oeste",
+              "url": "https://revistaoeste.com/economia/andre-naves-ajuste-fiscal-nao-e-babaquice/"
+            }
+          ],
+          "caption": "O pacote fiscal do governo Lula ameaça o crescimento econômico, você concorda?",
+          "risk": "baixo",
+          "risk_note": "Análise crítica baseada em fatos do pacote fiscal.",
+          "timeline": {
+            "rende": true,
+            "angle": "análise crítica do pacote fiscal e seus efeitos na economia"
+          },
+          "duration": "50",
+          "script": "O governo Lula segue atacando o setor produtivo com o pacote fiscal que mantém a taxação sobre big techs, bancos e produtores rurais. Essa política só afasta investimentos e prejudica a geração de empregos. O Brasil precisa de um ambiente favorável ao crescimento, não de mais impostos. Você concorda que esse pacote é prejudicial? Participe.",
+          "screen_text": []
+        }
+      ]
+    }
+  ],
+  "excluidos": [],
+  "avisos": [
+    "reel 'Ajuste fiscal é medida essencial para conter gastos públicos e garantir futuro do Brasil' sem script",
+    "reel 'Mercado da morte no Rio expõe falência da segurança pública e impunidade' sem script",
+    "slot 18h sem option válida",
+    "imagem 'Congresso promulga emenda constitucional do ajuste fiscal com economia menor que prevista' sem prompt ou art_text",
+    "imagem 'Mercado da morte: corrupção e impunidade criam terreno fértil para matadores no Rio' sem prompt ou art_text",
+    "slot 7h30 sem option válida"
+  ]
+}
