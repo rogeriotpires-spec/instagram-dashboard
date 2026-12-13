@@ -1,47 +1,47 @@
 {
-  "generated": "2026-12-12T05:40:37-03:00",
+  "generated": "2026-12-13T05:40:33-03:00",
   "dias": 90,
   "period": {
-    "start": "2026-09-13",
-    "end": "2026-12-11"
+    "start": "2026-09-14",
+    "end": "2026-12-12"
   },
-  "compare": "2026-06-15 a 2026-09-12",
-  "headline": "No período de 13/09 a 11/12/2026, você teve 41.106.160 views, aumento de 132,7% em relação ao trimestre anterior.",
+  "compare": "2026-06-16 a 2026-09-13",
+  "headline": "De 14/09 a 12/12/2026, 41.017.134 views, aumento de 129,5%, shares subiram 2.903%, comentários 2.323%, novos seguidores 1.741%.",
   "kpis": [
     {
       "label": "Views recebidas pela conta",
-      "value": "41,11 mi",
-      "delta": "+132,7%",
+      "value": "41,02 mi",
+      "delta": "+129,5%",
       "dir": "up"
     },
     {
       "label": "Novos seguidores",
-      "value": "51.707",
-      "delta": "+1798,2%",
+      "value": "51.957",
+      "delta": "+1741,1%",
       "dir": "up"
     },
     {
       "label": "Deixaram de seguir",
-      "value": "3.611",
-      "delta": "+5542,2%",
+      "value": "3.617",
+      "delta": "+4311%",
       "dir": "down"
     },
     {
       "label": "Compartilhamentos recebidos",
-      "value": "830 mil",
-      "delta": "+3300,4%",
+      "value": "828 mil",
+      "delta": "+2903,7%",
       "dir": "up"
     },
     {
       "label": "Comentários recebidos",
-      "value": "71.004",
-      "delta": "+2638,3%",
+      "value": "70.753",
+      "delta": "+2323,9%",
       "dir": "up"
     },
     {
       "label": "Salvamentos recebidos",
       "value": "102 mil",
-      "delta": "+2717,6%",
+      "delta": "+2449,2%",
       "dir": "up"
     }
   ],
@@ -50,12 +50,12 @@
       "title": "O que funcionou",
       "status": "good",
       "status_label": "Repetir",
-      "diagnosis": "Você publicou 152 posts, com destaque para imagens e reels que geraram alto alcance e engajamento, como o post de opinião de 01/10 com 1.237.988 views e 1.188 seguidores ganhos.",
+      "diagnosis": "Crescimento expressivo em todas as métricas, com destaque para o post 'Fica a reflexão.' com 1.237.990 views e 39.599 shares.",
       "actions": [
-        "Mantenha a diversidade entre imagens e reels.",
-        "Continue explorando temas políticos e de opinião.",
-        "Aposte em conteúdos que gerem compartilhamentos e seguidores.",
-        "Use dados para ajustar horários e formatos."
+        "Manter consistência na produção de conteúdo",
+        "Investir em reels e imagens de opinião",
+        "Apostar em temas que geram muitos compartilhamentos",
+        "Estimular comentários e seguidores"
       ],
       "posts": [
         "Dd8pQedtGZL",
@@ -67,48 +67,49 @@
       "title": "O que não funcionou",
       "status": "warn",
       "status_label": "Ajustar",
-      "diagnosis": "Apesar do crescimento, houve aumento expressivo de seguidores perdidos (+5542,2%) e posts com baixa performance, como retrospectivas com poucas views.",
+      "diagnosis": "Apesar do crescimento, posts com baixo desempenho como 'Retrospectiva | 07/12' com 398 views indicam que alguns conteúdos não engajam.",
       "actions": [
-        "Trabalhe para reduzir a perda de seguidores.",
-        "Revise conteúdos que não performam bem.",
-        "Aposte em conteúdos mais relevantes e atuais.",
-        "Monitore a reação da audiência para ajustes rápidos."
-      ],
-      "posts": [
-        "Dgqc7_Wttpl"
-      ]
-    },
-    {
-      "title": "Maior aumento: shares e comentários",
-      "status": "good",
-      "status_label": "Repetir",
-      "diagnosis": "Compartilhamentos aumentaram 3300,4% e comentários 2638,3%, mostrando maior envolvimento da audiência.",
-      "actions": [
-        "Continue criando conteúdos que estimulem compartilhamentos.",
-        "Incentive debates e interações nos posts.",
-        "Use temas polêmicos para gerar discussão.",
-        "Responda aos comentários para manter engajamento."
-      ],
-      "posts": [
-        "Df-_XyhsPuG",
-        "DfZXNLStwXv"
-      ]
-    },
-    {
-      "title": "Maior queda: posts com baixa performance",
-      "status": "bad",
-      "status_label": "Atenção",
-      "diagnosis": "Posts com poucas views e alta taxa de pulo indicam necessidade de revisão, especialmente retrospectivas e conteúdos menos dinâmicos.",
-      "actions": [
-        "Evite formatos que não geram interesse.",
-        "Teste novos formatos e temas.",
-        "Aposte em vídeos mais curtos e objetivos.",
-        "Analise dados para identificar conteúdos a serem descontinuados."
+        "Evitar posts com baixo apelo",
+        "Analisar motivos de baixo desempenho",
+        "Focar em conteúdos que geram engajamento",
+        "Testar formatos e temas diferentes"
       ],
       "posts": [
         "Dgqc7_Wttpl",
         "Dgdr3BhNhzx",
         "De6lr9Ft3I5"
+      ]
+    },
+    {
+      "title": "Maior aumento: shares",
+      "status": "good",
+      "status_label": "Repetir",
+      "diagnosis": "Shares cresceram 2.903%, ampliando muito a viralização do conteúdo.",
+      "actions": [
+        "Continuar criando conteúdo compartilhável",
+        "Usar chamadas para compartilhar",
+        "Aproveitar temas polêmicos e atuais",
+        "Monitorar posts com maior compartilhamento"
+      ],
+      "posts": [
+        "Dd8pQedtGZL",
+        "De8Q_S9MAJt"
+      ]
+    },
+    {
+      "title": "Maior aumento: new followers",
+      "status": "good",
+      "status_label": "Repetir",
+      "diagnosis": "Novos seguidores subiram 1.741%, chegando a 51.957, mostrando forte crescimento da base.",
+      "actions": [
+        "Manter conteúdos que atraem seguidores",
+        "Fazer parcerias e promoções",
+        "Estimular seguidores a compartilhar o perfil",
+        "Investir em conteúdo de opinião"
+      ],
+      "posts": [
+        "Dd8pQedtGZL",
+        "DeVAkiqtPwL"
       ]
     }
   ]
