@@ -1,0 +1,145 @@
+{
+  "date": "2026-12-15",
+  "weekday": "Ter",
+  "generated": "2026-12-14T19:40:35-03:00",
+  "summary": "Lula desembarca em Miami para o G20 e encontros bilaterais; incêndio atinge prédio comercial na 25 de Março; buscas continuam por desaparecidos em naufrágio no RS; Brasil terá CEP Digital para endereços; Operação Verão no Rio com revistas nas praias; Câmara pode votar redução da maioridade penal.",
+  "agenda": [
+    {
+      "time": "7h30",
+      "text": "Opinião política sobre instabilidade global nas redes sociais e impacto na comunicação política",
+      "source": {
+        "name": "UOL",
+        "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNaGN5TlBEUXlJS0dDc3NsU0pGRzZnQThES3U5Sks1dDRhUVJJdTljaGs2Uk1LaEJvZi0tMnhOb1c0ODZWdzZUODBfUzczb3VlM3ZEdlo4SXhvMlMtRlE3cko0OEtFbldzMllvQmxKY1pVLWVJYk9ER2ZNQWprV3BHM0VnSl9id3owZVVMTHR6c3FjeVVxZXpyNGM5Tk9YcjlrMUhFbVM1SmRLNTFhbjJNLWZOUkZKUkdpOGZMVC1UTkJEUkRhM1Bia0pxeEZQLUd6X1E?oc=5"
+      }
+    },
+    {
+      "time": "20h",
+      "text": "Debate político sobre votação da redução da maioridade penal e criminalização da misoginia na Câmara",
+      "source": {
+        "name": "Gazeta do Povo",
+        "url": "https://www.gazetadopovo.com.br/republica/motta-pode-pautar-reducao-da-maioridade-penal-na-ultima-semana-de-votacoes-da-camara/"
+      }
+    }
+  ],
+  "slots": [
+    {
+      "time": "07h30",
+      "type": "r",
+      "kind": "Opinião política",
+      "options": [
+        {
+          "title": "Instabilidade global atinge Instagram, WhatsApp e Facebook e afeta comunicação política",
+          "tone": "contundente",
+          "fact": "Instagram, WhatsApp e Facebook passaram por instabilidade global, dificultando a comunicação e a mobilização política nas redes sociais.",
+          "sources": [
+            {
+              "name": "UOL",
+              "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNaGN5TlBEUXlJS0dDc3NsU0pGRzZnQThES3U5Sks1dDRhUVJJdTljaGs2Uk1LaEJvZi0tMnhOb1c0ODZWdzZUODBfUzczb3VlM3ZEdlo4SXhvMlMtRlE3cko0OEtFbldzMllvQmxKY1pVLWVJYk9ER2ZNQWprV3BHM0VnSl9id3owZVVMTHR6c3FjeVVxZXpyNGM5Tk9YcjlrMUhFbVM1SmRLNTFhbjJNLWZOUkZKUkdpOGZMVC1UTkJEUkRhM1Bia0pxeEZQLUd6X1E?oc=5"
+            }
+          ],
+          "caption": "Instabilidade nas redes sociais prejudica a comunicação política. Como reagir a essa ameaça?",
+          "risk": "baixo",
+          "risk_note": "Fato confirmado e de impacto na comunicação digital, sem controvérsia.",
+          "timeline": {
+            "rende": false,
+            "motivo": "Opinião curta para abertura do programa."
+          },
+          "duration": "30",
+          "script": "As redes sociais mais usadas no Brasil, Instagram, WhatsApp e Facebook, sofreram instabilidade global. Isso prejudica a comunicação política e a mobilização do nosso público conservador. Precisamos estar atentos e buscar alternativas para manter nossa voz ativa. Como você tem lidado com essas falhas? Envie sua opinião.",
+          "screen_text": [
+            "Instabilidade nas redes sociais",
+            "Instagram, WhatsApp e Facebook fora do ar",
+            "Impacto na comunicação política",
+            "Como reagir?"
+          ]
+        },
+        {
+          "title": "Buscas por desaparecidos no naufrágio no RS mobilizam Marinha e Força Aérea em área de 6 mil km²",
+          "tone": "sóbrio",
+          "fact": "Marinha e Força Aérea Brasileira continuam buscas por 15 pescadores desaparecidos após naufrágio do barco Alalunga V no litoral do Rio Grande do Sul, em área de 6 mil km².",
+          "sources": [
+            {
+              "name": "Revista Oeste",
+              "url": "https://revistaoeste.com/brasil/buscas-por-15-desaparecidos-em-naufragio-no-rs-cobrem-area-maior-que-o-df/"
+            }
+          ],
+          "caption": "Buscas seguem intensas por pescadores desaparecidos no RS. A operação vai continuar? Envie sua opinião.",
+          "risk": "baixo",
+          "risk_note": "Notícia factual confirmada, sem controvérsia.",
+          "timeline": {
+            "rende": false,
+            "motivo": "Comentário de abertura com foco em segurança pública."
+          },
+          "duration": "30",
+          "script": "No Rio Grande do Sul, Marinha e Força Aérea atuam em buscas por 15 pescadores desaparecidos após naufrágio do barco Alalunga V. A área coberta é maior que o Distrito Federal. É um alerta para a segurança da nossa costa e para a necessidade de políticas públicas eficazes. Você acha que o governo tem feito o suficiente para proteger nossos pescadores? Mande sua mensagem.",
+          "screen_text": [
+            "Naufrágio no RS",
+            "15 pescadores desaparecidos",
+            "Buscas em 6 mil km²",
+            "Segurança na costa brasileira"
+          ]
+        }
+      ]
+    },
+    {
+      "time": "20h",
+      "type": "r",
+      "kind": "Debate político",
+      "options": [
+        {
+          "title": "Câmara pode votar redução da maioridade penal e criminalização da misoginia nesta semana",
+          "tone": "contundente",
+          "fact": "A Câmara deve definir nesta terça-feira se pauta a PEC que reduz a maioridade penal para 16 anos e a proposta que criminaliza a misoginia, em importante avanço para a segurança pública e valores conservadores.",
+          "sources": [
+            {
+              "name": "Gazeta do Povo",
+              "url": "https://www.gazetadopovo.com.br/republica/motta-pode-pautar-reducao-da-maioridade-penal-na-ultima-semana-de-votacoes-da-camara/"
+            }
+          ],
+          "caption": "Redução da maioridade penal pode avançar na Câmara. Você apoia essa medida para combater a criminalidade?",
+          "risk": "baixo",
+          "risk_note": "Fato confirmado, pauta legislativa oficial.",
+          "timeline": {
+            "rende": true,
+            "angle": "Análise do impacto da redução da maioridade penal para a segurança pública e a moralidade na sociedade brasileira."
+          },
+          "duration": "60",
+          "script": "Hoje a Câmara pode votar a redução da maioridade penal para 16 anos, uma medida urgente para enfrentar a criminalidade crescente que assola o país. Também está em pauta a criminalização da misoginia, importante para proteger valores familiares e a dignidade da mulher. Essas propostas representam o compromisso da direita conservadora com a segurança e a moralidade. Você concorda que é hora de endurecer as leis para proteger a sociedade? Envie sua opinião.",
+          "screen_text": [
+            "Redução da maioridade penal",
+            "Criminalização da misoginia",
+            "Câmara pode votar hoje",
+            "Segurança e valores em debate"
+          ]
+        },
+        {
+          "title": "Lula desembarca em Miami para G20 e encontros com China, México e Canadá",
+          "tone": "irônico",
+          "fact": "Lula chegou a Miami para a cúpula do G20, hospedado no Ritz-Carlton, enquanto Trump convidou líderes para seu resort de golfe Trump National Doral Miami.",
+          "sources": [
+            {
+              "name": "Estadão",
+              "url": "https://www.estadao.com.br/internacional/pulso-do-g20-lula-chega-em-miami-para-cupula-e-reunioes-com-xi-carney-e-sheinbaum/"
+            }
+          ],
+          "caption": "Lula em Miami para o G20, longe do povo e da realidade. O que esperar dessa cúpula? Comente.",
+          "risk": "baixo",
+          "risk_note": "Notícia factual, sem acusações.",
+          "timeline": {
+            "rende": false,
+            "motivo": "Comentário irônico sobre a postura do governo Lula em eventos internacionais."
+          },
+          "duration": "45",
+          "script": "Lula desembarcou em Miami para o G20, hospedado no luxuoso Ritz-Carlton, enquanto Trump convida líderes para seu resort de golfe. Enquanto isso, o Brasil enfrenta crises internas e o povo sofre com a inflação e a insegurança. Esse tipo de espetáculo internacional não resolve os problemas reais do país. O que você acha dessa postura do governo? Envie sua mensagem.",
+          "screen_text": [
+            "Lula no G20 em Miami",
+            "Hospedagem no Ritz-Carlton",
+            "Enquanto o povo sofre",
+            "O que esperar dessa cúpula?"
+          ]
+        }
+      ]
+    }
+  ],
+  "excluidos": []
+}
