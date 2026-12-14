@@ -1,49 +1,49 @@
 {
-  "generated": "2026-12-13T05:40:33-03:00",
+  "generated": "2026-12-14T05:40:35-03:00",
   "period": {
-    "start": "2026-12-06",
-    "end": "2026-12-12"
+    "start": "2026-12-07",
+    "end": "2026-12-13"
   },
   "compare": {
-    "start": "2026-11-29",
-    "end": "2026-12-05"
+    "start": "2026-11-30",
+    "end": "2026-12-06"
   },
-  "headline": "Na semana de 06 a 12/12/2026, 1.757.019 views e 26.706 shares, aumento de 61,4% e 79,1%, mas comentários caíram 48,3%.",
+  "headline": "Na semana de 07 a 13/12/2026, o perfil teve 1.820.274 views, 27.925 shares e 3.867 comentários, com crescimento de 70,3% em views e 108,8% em compartilhamentos comparado à semana anterior.",
   "kpis": [
     {
       "label": "Views recebidas pela conta",
-      "value": "1,76 mi",
-      "delta": "+61,4%",
+      "value": "1,82 mi",
+      "delta": "+70,3%",
       "dir": "up"
     },
     {
       "label": "Novos seguidores",
-      "value": "3.709",
-      "delta": "+571,9%",
+      "value": "3.912",
+      "delta": "+636,7%",
       "dir": "up"
     },
     {
       "label": "Deixaram de seguir",
-      "value": "261",
-      "delta": "−10,9%",
+      "value": "247",
+      "delta": "−16,6%",
       "dir": "up"
     },
     {
       "label": "Compartilhamentos recebidos",
-      "value": "26.706",
-      "delta": "+79,1%",
+      "value": "27.925",
+      "delta": "+108,8%",
       "dir": "up"
     },
     {
       "label": "Comentários recebidos",
-      "value": "3.494",
-      "delta": "−48,3%",
+      "value": "3.867",
+      "delta": "−43,1%",
       "dir": "down"
     },
     {
       "label": "Alcance médio por dia",
-      "value": "95.402",
-      "delta": "+665,1%",
+      "value": "104 mil",
+      "delta": "+827,4%",
       "dir": "up"
     }
   ],
@@ -52,66 +52,57 @@
       "title": "O que funcionou",
       "status": "good",
       "status_label": "Repetir",
-      "diagnosis": "Os reels tiveram mediana de 10.004 views e destaque para o post 'A capa de Vossa Excelência é igual à minha.' com 711.903 views e 15.830 shares.",
+      "diagnosis": "O post DgtByxsNrri do dia 08/12 às 19h teve 743.342 views e 16.212 compartilhamentos, impulsionando o desempenho da semana. A mediana de views dos reels foi alta (12.160).",
       "actions": [
-        "Manter foco em reels com temas políticos fortes",
-        "Investir em conteúdos que geram muitos compartilhamentos",
-        "Postar em horários de maior alcance, como 19h e 20h",
-        "Aproveitar formatos que geram saves e seguidores"
+        "Publique reels no horário das 19h.",
+        "Aposte em temas políticos com forte apelo.",
+        "Reforce chamadas para compartilhamento."
       ],
       "posts": [
-        "DgtByxsNrri",
-        "DgvtZksNn-N",
-        "DgnE65wNuR2"
+        "DgtByxsNrri"
       ]
     },
     {
       "title": "O que não funcionou",
       "status": "warn",
       "status_label": "Ajustar",
-      "diagnosis": "Comentários caíram 48,3% apesar do aumento de views e shares, indicando necessidade de maior engajamento direto.",
+      "diagnosis": "Alguns reels como Dgqc7_Wttpl (411 views) e Dg56GXJyuFS (1.892 views) tiveram desempenho muito baixo, indicando que nem todo conteúdo está engajando.",
       "actions": [
-        "Incluir chamadas para comentários nos posts",
-        "Criar conteúdo que provoque debate e opinião",
-        "Responder mais comentários para estimular participação",
-        "Analisar posts com poucos comentários para ajustes"
+        "Revise temas e formatos dos reels com baixo desempenho.",
+        "Teste horários alternativos para esses conteúdos.",
+        "Avalie duração e edição dos vídeos."
       ],
       "posts": [
         "Dgqc7_Wttpl",
-        "Dgn4LKEtzHh",
-        "Dg2mXwdNS3U"
+        "Dg56GXJyuFS"
       ]
     },
     {
-      "title": "Maior aumento: new followers",
+      "title": "Maior aumento: Shares",
       "status": "good",
       "status_label": "Repetir",
-      "diagnosis": "Novos seguidores cresceram 571,9% em 7 dias, com 3.709 novos, mostrando boa atração de público.",
+      "diagnosis": "Compartilhamentos subiram 108,8%, com destaque para DgtByxsNrri com 16.212 shares, mostrando que o público está mais ativo em distribuir o conteúdo.",
       "actions": [
-        "Continuar postando conteúdos que atraem seguidores",
-        "Promover interações que convertam em seguidores",
-        "Utilizar reels com temas atuais e polêmicos",
-        "Monitorar quais posts geram mais seguidores"
+        "Continue criando conteúdo viral e compartilhável.",
+        "Use chamadas para ação claras.",
+        "Explore temas atuais e polêmicos."
       ],
       "posts": [
-        "DgtByxsNrri",
-        "Dgyk4CEs-lb"
+        "DgtByxsNrri"
       ]
     },
     {
-      "title": "Maior aumento: alcance médio",
-      "status": "good",
-      "status_label": "Repetir",
-      "diagnosis": "Alcance médio diário subiu 665,1%, chegando a 95.402 contas, ampliando visibilidade do perfil.",
+      "title": "Maior queda: Comentários",
+      "status": "bad",
+      "status_label": "Ajustar",
+      "diagnosis": "Comentários caíram 43,1%, mesmo com posts como Dg4uOr9tlym com 478 comentários, indicando que a queda foi geral e precisa ser revertida.",
       "actions": [
-        "Manter frequência e qualidade dos posts",
-        "Apostar em horários de pico para postagens",
-        "Usar temas que geram alto alcance, como política",
-        "Testar formatos que ampliem o alcance"
+        "Incentive perguntas e debates nos posts.",
+        "Responda comentários para estimular mais interação.",
+        "Crie conteúdos que provoquem opinião."
       ],
       "posts": [
-        "DgtByxsNrri",
-        "DgvtZksNn-N"
+        "Dg4uOr9tlym"
       ]
     }
   ],
@@ -121,23 +112,13 @@
       [
         [
           "r",
-          "18h",
+          "08h",
           "Política atual"
         ],
         [
           "r",
-          "21h",
-          "Análise econômica"
-        ],
-        [
-          "i",
-          "7h30",
-          "Opinião política"
-        ],
-        [
-          "r",
-          "20h",
-          "Retrospectiva do dia"
+          "19h",
+          "Análise política aprofundada"
         ]
       ]
     ],
@@ -146,23 +127,13 @@
       [
         [
           "r",
-          "18h",
-          "Política atual"
-        ],
-        [
-          "r",
-          "21h",
-          "Debate político"
-        ],
-        [
-          "i",
-          "8h",
+          "07h30",
           "Opinião política"
         ],
         [
           "r",
           "20h",
-          "Resumo do dia"
+          "Debate político"
         ]
       ]
     ],
@@ -171,23 +142,13 @@
       [
         [
           "r",
-          "18h",
-          "Política atual"
+          "08h",
+          "Atualização política"
         ],
         [
           "r",
-          "21h",
-          "Análise de dados"
-        ],
-        [
-          "i",
-          "7h30",
-          "Opinião política"
-        ],
-        [
-          "r",
-          "20h",
-          "Retrospectiva do dia"
+          "19h",
+          "Comentário sobre notícias"
         ]
       ]
     ],
@@ -196,23 +157,13 @@
       [
         [
           "r",
-          "18h",
-          "Política atual"
-        ],
-        [
-          "r",
-          "21h",
-          "Entrevista política"
-        ],
-        [
-          "i",
-          "8h",
-          "Opinião política"
+          "08h",
+          "Política e sociedade"
         ],
         [
           "r",
           "20h",
-          "Resumo do dia"
+          "Análise de conjuntura"
         ]
       ]
     ],
@@ -221,23 +172,13 @@
       [
         [
           "r",
-          "18h",
-          "Política atual"
+          "07h30",
+          "Resumo político semanal"
         ],
         [
           "r",
-          "21h",
-          "Análise econômica"
-        ],
-        [
-          "i",
-          "7h30",
-          "Opinião política"
-        ],
-        [
-          "r",
-          "20h",
-          "Retrospectiva do dia"
+          "19h",
+          "Discussão política"
         ]
       ]
     ],
@@ -246,18 +187,13 @@
       [
         [
           "r",
-          "10h",
-          "Resumo semanal"
-        ],
-        [
-          "s",
           "Dia todo",
-          "Interação com seguidores"
+          "Bastidores e opinião"
         ],
         [
           "r",
-          "20h",
-          "Análise política"
+          "Noite",
+          "Política e opinião"
         ]
       ]
     ],
@@ -266,18 +202,13 @@
       [
         [
           "r",
-          "10h",
+          "08h",
           "Resumo semanal"
         ],
         [
-          "s",
-          "Dia todo",
-          "Interação com seguidores"
-        ],
-        [
           "r",
-          "20h",
-          "Análise política"
+          "19h",
+          "Reflexão política"
         ]
       ]
     ]

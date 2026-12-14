@@ -1,47 +1,47 @@
 {
-  "generated": "2026-12-13T05:40:33-03:00",
+  "generated": "2026-12-14T05:40:35-03:00",
   "dias": 60,
   "period": {
-    "start": "2026-10-14",
-    "end": "2026-12-12"
+    "start": "2026-10-15",
+    "end": "2026-12-13"
   },
-  "compare": "2026-08-15 a 2026-10-13",
-  "headline": "Entre 14/10 e 12/12/2026, 23.799.182 views, leve queda de 9,2%, shares subiram 12,4%, comentários mais que dobraram (+106,5%).",
+  "compare": "2026-08-16 a 2026-10-14",
+  "headline": "Nos últimos 60 dias, o perfil teve 23.537.410 views, 450.047 shares e 49.756 comentários, com queda de 10,5% em views, mas aumento de 10,3% em compartilhamentos e 103% em comentários comparado ao período anterior.",
   "kpis": [
     {
       "label": "Views recebidas pela conta",
-      "value": "23,8 mi",
-      "delta": "−9,2%",
+      "value": "23,54 mi",
+      "delta": "−10,5%",
       "dir": "down"
     },
     {
       "label": "Novos seguidores",
-      "value": "40.102",
-      "delta": "+173,2%",
+      "value": "39.919",
+      "delta": "+163,8%",
       "dir": "up"
     },
     {
       "label": "Deixaram de seguir",
-      "value": "3.143",
-      "delta": "+465,3%",
+      "value": "3.160",
+      "delta": "+447,7%",
       "dir": "down"
     },
     {
       "label": "Compartilhamentos recebidos",
-      "value": "453 mil",
-      "delta": "+12,4%",
+      "value": "450 mil",
+      "delta": "+10,3%",
       "dir": "up"
     },
     {
       "label": "Comentários recebidos",
-      "value": "49.632",
-      "delta": "+106,5%",
+      "value": "49.756",
+      "delta": "+103%",
       "dir": "up"
     },
     {
       "label": "Salvamentos recebidos",
-      "value": "66.617",
-      "delta": "+70,4%",
+      "value": "66.387",
+      "delta": "+67,3%",
       "dir": "up"
     }
   ],
@@ -50,66 +50,53 @@
       "title": "O que funcionou",
       "status": "good",
       "status_label": "Repetir",
-      "diagnosis": "Comentários cresceram 106,5% e saves 70,4%, com destaque para reels como 'Fiz a conta do primeiro para o segundo turno e ela não…' com 983.416 views e 19.590 shares.",
+      "diagnosis": "Posts como De8Q_S9MAJt com 983.429 views e 19.590 compartilhamentos mantêm o engajamento alto. Comentários cresceram 103%, mostrando maior interação.",
       "actions": [
-        "Manter foco em reels políticos com alta interação",
-        "Estimular comentários e saves nos posts",
-        "Postar em horários de maior engajamento",
-        "Aproveitar temas que geram debates"
+        "Continue investindo em reels políticos detalhados.",
+        "Estimule comentários com perguntas e debates.",
+        "Mantenha frequência consistente de posts."
       ],
       "posts": [
-        "De8Q_S9MAJt",
-        "De8104Zt6iS",
-        "DgtByxsNrri"
+        "De8Q_S9MAJt"
       ]
     },
     {
       "title": "O que não funcionou",
       "status": "warn",
       "status_label": "Ajustar",
-      "diagnosis": "Alcance médio diário caiu 26%, apesar do aumento em interações, indicando necessidade de ampliar visibilidade.",
+      "diagnosis": "Apesar do aumento em shares e comentários, o alcance médio diário caiu 28,6%, indicando que o conteúdo não está atingindo tantas pessoas quanto antes.",
       "actions": [
-        "Investir em estratégias para aumentar alcance",
-        "Testar novos formatos e temas",
-        "Aumentar frequência de posts em horários estratégicos",
-        "Promover conteúdos virais"
+        "Explore novos formatos para ampliar alcance.",
+        "Aposte em parcerias e colaborações.",
+        "Otimize hashtags e descrições."
+      ],
+      "posts": []
+    },
+    {
+      "title": "Maior aumento: Comentários",
+      "status": "good",
+      "status_label": "Repetir",
+      "diagnosis": "Comentários mais que dobraram, com posts como De8Q_S9MAJt recebendo 210 comentários, mostrando que o público está mais engajado.",
+      "actions": [
+        "Estimule debates nos posts.",
+        "Responda comentários para aumentar interação.",
+        "Use temas atuais e polêmicos."
       ],
       "posts": [
-        "Dgqc7_Wttpl",
-        "Dgdr3BhNhzx"
+        "De8Q_S9MAJt"
       ]
     },
     {
-      "title": "Maior aumento: comentários",
-      "status": "good",
-      "status_label": "Repetir",
-      "diagnosis": "Comentários mais que dobraram, chegando a 49.632 no período, mostrando maior engajamento direto.",
+      "title": "Maior queda: Alcance médio diário",
+      "status": "warn",
+      "status_label": "Ajustar",
+      "diagnosis": "Alcance médio diário caiu 28,6%, para 113.736 contas, reduzindo a exposição do conteúdo.",
       "actions": [
-        "Continuar estimulando debates nos posts",
-        "Responder comentários para aumentar interação",
-        "Criar conteúdo que provoque opiniões",
-        "Fazer lives para engajamento"
+        "Invista em conteúdos virais e compartilháveis.",
+        "Use recursos de engajamento do Instagram.",
+        "Promova parcerias para ampliar alcance."
       ],
-      "posts": [
-        "De8Q_S9MAJt",
-        "DfZXNLStwXv"
-      ]
-    },
-    {
-      "title": "Maior aumento: new followers",
-      "status": "good",
-      "status_label": "Repetir",
-      "diagnosis": "Novos seguidores cresceram 173,2%, com 40.102 no período, indicando boa atração de público.",
-      "actions": [
-        "Manter conteúdos que atraem seguidores",
-        "Fazer parcerias para ampliar alcance",
-        "Usar chamadas para seguir o perfil",
-        "Apostar em temas atuais e polêmicos"
-      ],
-      "posts": [
-        "DemP7GNt_P7",
-        "DfBOEyBsDWf"
-      ]
+      "posts": []
     }
   ]
 }
