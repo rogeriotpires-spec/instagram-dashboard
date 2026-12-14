@@ -1,22 +1,22 @@
 {
-  "collected_at": "2026-12-14T02:36:01-03:00",
-  "generated": "2026-12-14T02:38:59-03:00",
+  "collected_at": "2026-12-14T05:00:46-03:00",
+  "generated": "2026-12-14T05:03:48-03:00",
   "gerador": "ia",
   "modelo": "gpt-4.1-mini",
-  "headline": "Fim da escala 6x1: secretário do Trabalho diz que voto de Dino respalda governo e afirma esperar unanimidade no STF; Lula chega a Miami para Cúpula do G20 e reuniões com líderes internacionais; Buscas por 15 pescadores desaparecidos após naufrágio no RS continuam",
+  "headline": "Lula desembarca em Miami para G20 e encontros com China, México e Canadá; Incêndio atinge prédio comercial na região da 25 de Março, em São Paulo; Ex-primeiro-ministro canadense Paul Martin morre aos 88 anos",
   "top": [
-    "internacionais-lideres-g20-miami-cupula-reunioes-lula-chega",
-    "propoe-dia-transicao-8h24-dino-antecipa-jornada-inicio",
-    "continuam-buscas-naufragio-pescadores-desaparecidos",
-    "morre-ministro-canadense-paul-primeiro-martin-anos",
-    "cantora-paulo-morre-sao-sertaneja-bianca-stephany-anos"
+    "cupula-lula-g20-reunioes-bilaterais-miami-chega",
+    "noel-ameacar-usa-situacao-ice-ilegal-imigrantes-papai",
+    "atinge-predio-regiao-incendio-marco-comercial-sao-paulo",
+    "martin-anos-paul-morre-ministro-primeiro-canadense",
+    "cobrem-km2-naufragio-mil-buscas-area-desaparecidos"
   ],
   "items": [
     {
-      "id": "propoe-dia-transicao-8h24-dino-antecipa-jornada-inicio",
+      "id": "cupula-lula-g20-reunioes-bilaterais-miami-chega",
       "segment": "politica",
-      "title": "Fim da escala 6x1: secretário do Trabalho diz que voto de Dino respalda governo e afirma esperar unanimidade no STF",
-      "summary": "BRASÍLIA , O ministro Flávio Dino , do Supremo Tribunal Federal (STF) , antecipou seu voto sobre as ações que questionam a escala de trabalho 5x2 e reafirmou o início da transição da redução da jornada de trabalho a partir de quarta-feira, 16. Dino votou no sentido de que as empresas possam distribuir de forma não uniforme as 42 horas semanais ao longo dos cinco dias de trabalho na semana. O relator das ações sobre a 5x2 no STF votou para que essa distribuição aconteça mediante negociação coleti.",
+      "title": "Lula desembarca em Miami para G20 e encontros com China, México e Canadá",
+      "summary": "O presidente Luiz Inácio Lula da Silva (PT) desembarcou em Miami neste domingo, 13, por volta das 16h, para participar da cúpula de líderes do G20. O presidente americano, Donald Trump, convidou os líderes para se hospedarem no Trump National Doral Miami, resort de golfe da sua empresa onde acontecerá a cúpula. A comitiva brasileira, que entre os ministros conta apenas com o chanceler Mauro Vieira, porém, está hospedada no Ritz-Carlton.",
       "scores": {
         "cobertura": 10,
         "destaque": 8,
@@ -25,157 +25,10 @@
       },
       "score": 8.3,
       "outlets": [
-        {
-          "name": "ICL Notícias",
-          "url": "https://iclnoticias.com.br/flavio-dino-antecipa-voto-inicio-da-escala-5x2/",
-          "camp": "esquerda",
-          "position": "editoria"
-        },
         {
           "name": "Estadão",
-          "url": "https://www.estadao.com.br/economia/dino-antecipa-voto-e-propoe-manter-inicio-da-5x2-no-dia-16-com-jornada-de-8h24-durante-transicao/",
+          "url": "https://www.estadao.com.br/internacional/pulso-do-g20-lula-chega-em-miami-para-cupula-e-reunioes-com-xi-carney-e-sheinbaum/",
           "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "Jovem Pan",
-          "url": "https://jovempan.com.br/politica/dino-contraria-pgr-e-vota-para-manter-inicio-da-escala-5x2-na-proxima-quarta-feira/",
-          "camp": "direita",
-          "position": "editoria"
-        },
-        {
-          "name": "Pleno.News",
-          "url": "https://pleno.news/brasil/politica-nacional/dino-antecipa-voto-para-escala-5x2-iniciar-em-16-de-dezembro.html",
-          "camp": "direita",
-          "position": "editoria"
-        },
-        {
-          "name": "UOL",
-          "url": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/13/dino-antecipa-voto-e-defende-fim-da-6x1-na-quarta-feira-16.ghtm",
-          "camp": "centro-esquerda",
-          "position": "editoria",
-          "via": "coleta"
-        },
-        {
-          "name": "Valor Econômico",
-          "url": "https://valor.globo.com/brasil/noticia/2026/12/13/dino-se-antecipa-a-julgamento-no-stf-e-vota-para-nao-adiar-o-fim-da-escala-6x1.ghtml",
-          "camp": "centro",
-          "position": "editoria",
-          "via": "coleta"
-        },
-        {
-          "name": "BandNews",
-          "url": "https://www.band.com.br/politica/dino-antecipa-voto-e-defende-manter-inicio-da-jornada-5x2-no-proximo-dia-16",
-          "camp": "centro",
-          "position": "editoria",
-          "via": "coleta"
-        },
-        {
-          "name": "Correio Braziliense",
-          "url": "https://www.correiobraziliense.com.br/economia/2026/12/7553764-dino-antecipa-voto-para-manter-escala-5x2-a-partir-de-quarta-feira-e-rejeita-adiamento.html",
-          "camp": "centro",
-          "position": "editoria",
-          "via": "coleta"
-        },
-        {
-          "name": "Veja",
-          "url": "https://veja.abril.com.br/brasil/dino-antecipa-voto-e-defende-manter-inicio-da-escala-5x2-na-proxima-quarta-feira/",
-          "camp": "centro",
-          "position": "editoria",
-          "via": "coleta"
-        },
-        {
-          "name": "O Tempo",
-          "url": "https://www.otempo.com.br/politica/judiciario/2026/12/13/dino-adianta-voto-e-mantem-transicao-da-6x1-para-5x2-para-esta-quarta-16-12.amp",
-          "camp": "regional",
-          "position": "editoria",
-          "via": "coleta"
-        },
-        {
-          "name": "Diário do Nordeste",
-          "url": "https://diariodonordeste.verdesmares.com.br/pontopoder/dino-antecipa-voto-para-manter-o-inicio-da-escala-5x2-a-partir-de-quarta-feira-16-1.3811668",
-          "camp": "regional",
-          "position": "editoria",
-          "via": "coleta"
-        },
-        {
-          "name": "A Tarde",
-          "url": "https://atarde.com.br/politica/flavio-dino-vota-para-manter-escala-5x2-a-partir-de-16-de-dezembro-1412539",
-          "camp": "regional",
-          "position": "editoria",
-          "via": "coleta"
-        },
-        {
-          "name": "Correio do Povo",
-          "url": "https://www.correiodopovo.com.br/not%C3%ADcias/pol%C3%ADtica/dino-antecipa-voto-e-defende-manter-inicio-da-5x2-no-dia-16-de-dezembro-1.1772753",
-          "camp": "regional",
-          "position": "editoria",
-          "via": "coleta"
-        },
-        {
-          "name": "Gazeta de Alagoas",
-          "url": "https://www.gazetaweb.com/noticias/brasil/dino-antecipa-voto-e-defende-inicio-da-escala-5x2-em-16-de-dezembro-965163",
-          "camp": "regional",
-          "position": "editoria",
-          "via": "coleta"
-        },
-        {
-          "name": "Diário de Pernambuco",
-          "url": "https://www.diariodepernambuco.com.br/brasil/2026/12/11731446-dino-antecipa-voto-sobre-a-5x2-e-reafirma-transicao-a-partir-de-16-12-julgamento-comeca-dia-14.html",
-          "camp": "regional",
-          "position": "editoria",
-          "via": "coleta"
-        },
-        {
-          "name": "Portal iG",
-          "url": "https://ultimosegundo.ig.com.br/politica/2026-12-13/flavio-dino-antecipa-voto-a-favor-do-inicio-da-escala-5x2.html",
-          "camp": "centro",
-          "position": "editoria",
-          "via": "coleta"
-        },
-        {
-          "name": "O Globo",
-          "url": "https://oglobo.globo.com/economia/noticia/2026/12/14/stf-retoma-nesta-segunda-julgamento-sobre-fim-da-escala-6x1-as-vesperas-do-inicio-da-reducao-da-jornada.ghtml",
-          "camp": "centro",
-          "position": "editoria",
-          "via": "coleta"
-        },
-        {
-          "name": "Brasil 247",
-          "url": "https://www.brasil247.com/poder/fim-da-escala-6x1-voto-de-dino-fortalece-posicao-do-governo-e-tera-amplo-apoio-no-stf-diz-secretario-de-trabalho/",
-          "camp": "esquerda",
-          "position": "editoria"
-        },
-        {
-          "name": "CartaCapital",
-          "url": "https://www.cartacapital.com.br/justica/leia-o-voto-de-dino-contra-pedido-para-adiar-o-fim-da-escala-6x1/",
-          "camp": "esquerda",
-          "position": "editoria"
-        }
-      ],
-      "asymmetry": {
-        "flag": false,
-        "note": ""
-      },
-      "latest_source_at": "2026-12-13T19:56:19-03:00"
-    },
-    {
-      "id": "internacionais-lideres-g20-miami-cupula-reunioes-lula-chega",
-      "segment": "politica",
-      "title": "Lula chega a Miami para Cúpula do G20 e reuniões com líderes internacionais",
-      "summary": "O presidente Luiz Inácio Lula da Silva desembarcou em Miami para participar da Cúpula do G20. O presidente Luiz Inácio Lula da Silva participará da cúpula do G20, marcada para segunda e terça-feira, em Miami, nos Estados Unidos. Durante a viagem, o petista terá uma reunião bilateral com o presidente chinês, Xi Jinping, e encontros com representantes de sindicatos americanos.",
-      "scores": {
-        "cobertura": 10,
-        "destaque": 8,
-        "persistencia": 4,
-        "peso_voce": 10
-      },
-      "score": 8.3,
-      "outlets": [
-        {
-          "name": "Diário de Pernambuco",
-          "url": "https://www.diariodepernambuco.com.br/amp/brasil/2026/12/11731450-lula-chega-a-miami-para-cupula-do-g20-e-reunioes-com-xi-carney-e-sheinbaum.html",
-          "camp": "regional",
           "position": "editoria"
         },
         {
@@ -197,9 +50,34 @@
           "position": "editoria"
         },
         {
-          "name": "Gazeta de Alagoas",
-          "url": "https://www.gazetaweb.com/noticias/mundo/lula-chega-a-miami-para-cupula-do-g20-e-preve-reunioes-com-rivais-de-trump-965162",
+          "name": "Brasil 247",
+          "url": "https://www.brasil247.com/mundo/claudia-sheinbaum-leva-defesa-dos-migrantes-e-plano-mexico-a-cupula-do-g20-em-miami/",
+          "camp": "esquerda",
+          "position": "editoria"
+        },
+        {
+          "name": "UOL",
+          "url": "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/12/13/lula-chega-a-miami-para-cupula-do-g20-e-reunioes-com-xi-carney-e-sheinbaum.htm",
+          "camp": "centro-esquerda",
+          "position": "editoria"
+        },
+        {
+          "name": "Diário de Pernambuco",
+          "url": "https://www.diariodepernambuco.com.br/amp/brasil/2026/12/11731450-lula-chega-a-miami-para-cupula-do-g20-e-reunioes-com-xi-carney-e-sheinbaum.html",
           "camp": "regional",
+          "position": "editoria"
+        },
+        {
+          "name": "R7",
+          "url": "https://noticias.r7.com/brasilia/lula-desembarca-em-miami-nos-eua-para-participar-do-g20-13122026/",
+          "camp": "centro",
+          "position": "editoria",
+          "via": "coleta"
+        },
+        {
+          "name": "Valor Econômico",
+          "url": "https://valor.globo.com/brasil/noticia/2026/12/13/lula-desembarca-em-miami-para-g20-e-encontros-com-china-mxico-e-canad.ghtml",
+          "camp": "centro",
           "position": "editoria"
         },
         {
@@ -207,156 +85,90 @@
           "url": "https://www.infomoney.com.br/politica/lula-viaja-para-reuniao-do-g20-e-preve-reunioes-com-lideres-da-china-canada-e-mexico/",
           "camp": "centro",
           "position": "editoria"
-        },
-        {
-          "name": "Jovem Pan",
-          "url": "https://jovempan.com.br/politica/lula-chega-a-miami-para-cupula-do-g20-e-reunioes-com-xi-carney-e-sheinbaum/",
-          "camp": "direita",
-          "position": "editoria"
-        },
-        {
-          "name": "Pleno.News",
-          "url": "https://pleno.news/brasil/politica-nacional/lula-chega-aos-eua-para-o-g20-e-reunioes-bilaterais-com-lideres.html",
-          "camp": "direita",
-          "position": "editoria"
-        },
-        {
-          "name": "Poder360",
-          "url": "https://www.poder360.com.br/poder-governo/lula-chega-aos-eua-para-cupula-do-g20/",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "CNN Brasil",
-          "url": "https://www.cnnbrasil.com.br/internacional/lula-chega-a-miami-para-cupula-do-g20-e-preve-reunioes-com-rivais-de-trump/",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "O Globo",
-          "url": "https://oglobo.globo.com/politica/noticia/2026/12/13/lula-viaja-para-os-eua-para-participar-de-encontro-do-g20-e-preve-reunioes-com-lideres-da-china-canada-e-mexico.ghtml",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "Estadão",
-          "url": "https://www.estadao.com.br/internacional/pulso-do-g20-lula-chega-em-miami-para-cupula-e-reunioes-com-xi-carney-e-sheinbaum/",
-          "camp": "centro",
-          "position": "editoria"
-        }
-      ],
-      "asymmetry": {
-        "flag": true,
-        "note": "Teve destaque na direita (Jovem Pan, Pleno.News) e não apareceu nos portais de esquerda e centro-esquerda da coleta."
-      },
-      "latest_source_at": "2026-12-13T21:36:00-03:00"
-    },
-    {
-      "id": "continuam-buscas-naufragio-pescadores-desaparecidos",
-      "segment": "seguranca",
-      "title": "Buscas por 15 pescadores desaparecidos após naufrágio no RS continuam",
-      "summary": "As buscas pelos 15 pescadores desaparecidos após o naufrágio da embarcação Alalunga V continuam no litoral norte do Rio Grande do Sul. A operação é coordenada pela Marinha do Brasil com apoio da Força Aérea Brasileira e abrange uma área de aproximadamente 6 mil quilômetros quadrados. Quatro pescadores foram resgatados e apresentam melhora, três já fazem fisioterapia.",
-      "scores": {
-        "cobertura": 10,
-        "destaque": 8,
-        "persistencia": 4,
-        "peso_voce": 10
-      },
-      "score": 8.3,
-      "outlets": [
-        {
-          "name": "Agência Brasil",
-          "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/naufragio-no-rs-buscas-por-15-pescadores-continuam-neste-domingo",
-          "camp": "estatal",
-          "position": "editoria"
-        },
-        {
-          "name": "CartaCapital",
-          "url": "https://www.cartacapital.com.br/sociedade/buscas-por-15-pescadores-desaparecidos-apos-naufragio-no-rs-continuam/",
-          "camp": "esquerda",
-          "position": "editoria"
-        },
-        {
-          "name": "Revista Oeste",
-          "url": "https://revistaoeste.com/brasil/buscas-por-15-desaparecidos-em-naufragio-no-rs-cobrem-area-maior-que-o-df/",
-          "camp": "direita",
-          "position": "editoria"
-        },
-        {
-          "name": "UOL",
-          "url": "https://noticias.uol.com.br/cotidiano/ultimas-noticias/2026/12/13/naufragio-no-rs-buscas-por-15-desaparecidos-cobrem-area-de-6-mil-km.ghtm",
-          "camp": "centro-esquerda",
-          "position": "editoria"
-        },
-        {
-          "name": "Diário do Nordeste",
-          "url": "https://diariodonordeste.verdesmares.com.br/ultima-hora/pais/pescador-cearense-esta-entre-os-15-desaparecidos-em-naufragio-no-rio-grande-do-sul-1.3811626",
-          "camp": "regional",
-          "position": "editoria"
-        },
-        {
-          "name": "Correio Braziliense",
-          "url": "https://1news.correiobraziliense.com.br/noticia/915970/noticias/estes-sao-os-15-pescadores-que-seguem-desaparecidos-apos-naufragio-no-rio-grande-do-sul-14122026",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "Pleno.News",
-          "url": "https://pleno.news/brasil/rs-buscas-por-desaparecidos-em-naufragio-seguem-neste-domingo.html",
-          "camp": "direita",
-          "position": "editoria"
-        },
-        {
-          "name": "ND Mais",
-          "url": "https://ndmais.com.br/saude/alalunga-v-quatro-pescadores-resgatados-de-naufragio-de-barco-de-sc-apresentam-melhora-tres-fazem-fisioterapia-ao-ar-livre-e-15-seguem-desaparecidos/",
-          "camp": "regional",
-          "position": "editoria"
-        },
-        {
-          "name": "O Povo",
-          "url": "https://www.opovo.com.br/noticias/brasil/2026/12/13/naufragio-no-rs-buscas-por-15-pescadores-continuam-neste-domingo.html",
-          "camp": "regional",
-          "position": "editoria",
-          "via": "coleta"
         }
       ],
       "asymmetry": {
         "flag": false,
         "note": ""
       },
-      "latest_source_at": "2026-12-14T00:24:00-03:00"
+      "latest_source_at": "2026-12-14T04:51:12-03:00"
     },
     {
-      "id": "morre-ministro-canadense-paul-primeiro-martin-anos",
-      "segment": "internacional",
-      "title": "Ex-primeiro-ministro canadense Paul Martin morre aos 88 anos",
-      "summary": "O ex-primeiro-ministro canadense Paul Martin, cujo mandato de dois anos terminou em 2006 após um escândalo herdado de seu antecessor, morreu neste domingo (13), informou o governo do Canadá. Martin comandou o país entre 2003 e 2006. Antes de chegar ao cargo, foi ministro das Finanças durante o governo de Jean Chrétien, que ocupou o posto de primeiro-ministro entre 1993 e 2003.",
+      "id": "atinge-predio-regiao-incendio-marco-comercial-sao-paulo",
+      "segment": "seguranca",
+      "title": "Incêndio atinge prédio comercial na região da 25 de Março, em São Paulo",
+      "summary": "Um incêndio de grandes proporções atingiu um prédio comercial de sete andares na madrugada desta segunda-feira. As chamas alcançaram três pavimentos do imóvel localizado na rua Comendador Afonso Kherlakian, nº 80. O Corpo de Bombeiros mobilizou 52 agentes e 17 viaturas para o combate ao fogo.",
       "scores": {
-        "cobertura": 8.7,
+        "cobertura": 9.3,
         "destaque": 8,
         "persistencia": 4,
         "peso_voce": 10
       },
-      "score": 7.9,
+      "score": 8.1,
       "outlets": [
         {
           "name": "Folha de S.Paulo",
-          "url": "https://www1.folha.uol.com.br/mundo/2026/12/ex-primeiro-ministro-canadense-paul-martin-morre-aos-88-anos.shtml",
+          "url": "https://www1.folha.uol.com.br/cotidiano/2026/12/incendio-atinge-predio-na-regiao-da-rua-25-de-marco-em-sao-paulo.shtml",
           "camp": "centro-esquerda",
           "position": "editoria"
         },
         {
-          "name": "UOL",
-          "url": "https://noticias.uol.com.br/ultimas-noticias/afp/2026/12/13/morreu-o-ex-premier-do-canada-paul-martin.amp.htm",
-          "camp": "centro-esquerda",
+          "name": "Estadão",
+          "url": "https://www.estadao.com.br/sao-paulo/incendio-atinge-predio-comercial-na-regiao-da-25-de-marco-em-sp-npr/",
+          "camp": "centro",
           "position": "editoria"
         },
         {
           "name": "CNN Brasil",
-          "url": "https://www.cnnbrasil.com.br/internacional/ex-premie-do-canada-paul-martin-morre-aos-88-anos/",
+          "url": "https://www.cnnbrasil.com.br/nacional/sudeste/sp/incendio-atinge-edificio-e-galerias-na-regiao-da-25-de-marco-em-sp/",
           "camp": "centro",
           "position": "editoria"
         },
+        {
+          "name": "Terra",
+          "url": "https://www.terra.com.br/noticias/brasil/cidades/incendio-atinge-predio-comercial-na-regiao-da-25-de-marco-em-sp,d1747025012f94f150d321ff9ac0bc44i4qvq8rv.html",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "R7",
+          "url": "https://noticias.r7.com/sao-paulo/incendio-atinge-imovel-comercial-na-regiao-da-25-de-marco-e-mobiliza-corpo-de-bombeiros-14122026/",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "UOL",
+          "url": "https://noticias.uol.com.br/cotidiano/ultimas-noticias/2026/12/14/incendio-atinge-predio-comercial-de-7-andares-no-centro-de-sp.ghtm",
+          "camp": "centro-esquerda",
+          "position": "editoria"
+        },
+        {
+          "name": "O Popular",
+          "url": "https://opopular.com.br/clima/previs-o-do-tempo-na-regi-o-sul-para-segunda-feira-14-1.3491344",
+          "camp": "regional",
+          "position": "editoria",
+          "via": "coleta"
+        }
+      ],
+      "asymmetry": {
+        "flag": true,
+        "note": "Teve destaque na esquerda e no centro-esquerda (Folha de S.Paulo, UOL) e não apareceu nos portais de direita da coleta."
+      },
+      "latest_source_at": "2026-12-14T03:35:16-03:00"
+    },
+    {
+      "id": "martin-anos-paul-morre-ministro-primeiro-canadense",
+      "segment": "internacional",
+      "title": "Ex-primeiro-ministro canadense Paul Martin morre aos 88 anos",
+      "summary": "O ex-primeiro-ministro canadense Paul Martin, cujo mandato de dois anos terminou em 2006 após um escândalo herdado de seu antecessor, morreu neste domingo (13), informou o governo do Canadá. Martin comandou o país entre 2003 e 2006. Antes de chegar ao cargo, foi ministro das Finanças durante o governo de Jean Chrétien, que ocupou o posto de primeiro-ministro entre 1993 e 2003.",
+      "scores": {
+        "cobertura": 8.0,
+        "destaque": 8,
+        "persistencia": 4,
+        "peso_voce": 10
+      },
+      "score": 7.7,
+      "outlets": [
         {
           "name": "Estadão",
           "url": "https://www.estadao.com.br/internacional/morre-paul-martin-ex-primeiro-ministro-do-canada-aos-88-anos-npr/",
@@ -364,14 +176,26 @@
           "position": "editoria"
         },
         {
-          "name": "Brasil 247",
-          "url": "https://www.brasil247.com/mundo/morre-paul-martin-ex-primeiro-ministro-do-canada-aos-88-anos/",
-          "camp": "esquerda",
+          "name": "Folha de S.Paulo",
+          "url": "https://www1.folha.uol.com.br/mundo/2026/12/ex-primeiro-ministro-canadense-paul-martin-morre-aos-88-anos.shtml",
+          "camp": "centro-esquerda",
           "position": "editoria"
         },
         {
           "name": "Valor Econômico",
           "url": "https://valor.globo.com/mundo/noticia/2026/12/13/paul-martin-ex-premi-canadense-que-ajudou-a-criar-o-g20-morre-aos-88-anos.ghtml",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "UOL",
+          "url": "https://noticias.uol.com.br/ultimas-noticias/afp/2026/12/13/morreu-o-ex-premier-do-canada-paul-martin.htm",
+          "camp": "centro-esquerda",
+          "position": "editoria"
+        },
+        {
+          "name": "CNN Brasil",
+          "url": "https://www.cnnbrasil.com.br/internacional/ex-premie-do-canada-paul-martin-morre-aos-88-anos/",
           "camp": "centro",
           "position": "editoria"
         },
@@ -385,62 +209,56 @@
       ],
       "asymmetry": {
         "flag": true,
-        "note": "Teve destaque na esquerda e no centro-esquerda (Folha de S.Paulo, UOL, Brasil 247) e não apareceu nos portais de direita da coleta."
+        "note": "Teve destaque na esquerda e no centro-esquerda (Folha de S.Paulo, UOL) e não apareceu nos portais de direita da coleta."
       },
       "latest_source_at": "2026-12-14T02:44:37-03:00"
     },
     {
-      "id": "cantora-paulo-morre-sao-sertaneja-bianca-stephany-anos",
+      "id": "cobrem-km2-naufragio-mil-buscas-area-desaparecidos",
       "segment": "seguranca",
-      "title": "Cantora sertaneja Bianca Stephany morre aos 25 anos em São Paulo",
-      "summary": "A cantora sertaneja Bianca Stephany Almeida Rodrigues foi encontrada inconsciente em sua residência em Lupércio, interior de São Paulo, e levada a hospital em Marília, onde não resistiu. A Polícia Civil investiga as circunstâncias da morte, registrada como suspeita. Ela chegou a ser socorrida e encaminhada para um hospital em Marília (SP), cidade vizinha, mas não resistiu.",
+      "title": "Naufrágio no RS: buscas por 15 desaparecidos cobrem área de 6 mil km²",
+      "summary": "Marinha e Força Aérea Brasileira atuam juntas nas buscas por desaparecidos no naufrágio da embarcação 'Alalunga V'; itens do barco foram localizados durante o fim de semana. As buscas pelos 15 pescadores desaparecidos depois do naufrágio do barco Alalunga V , no litoral do Rio Grande do Sul, continuam ininterruptamente. Os trabalhos ocorrem a cerca de 74 quilômetros da costa, nas proximidades de Tramandaí.",
       "scores": {
-        "cobertura": 8.7,
+        "cobertura": 8.0,
         "destaque": 6,
         "persistencia": 4,
         "peso_voce": 10
       },
-      "score": 7.4,
+      "score": 7.2,
       "outlets": [
         {
-          "name": "O Globo",
-          "url": "https://oglobo.globo.com/brasil/noticia/2026/12/13/cantora-sertaneja-de-25-anos-morre-no-interior-de-sp-apos-ser-encontrada-inconsciente-policia-civil-investiga-o-caso.ghtml",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
           "name": "Revista Oeste",
-          "url": "https://revistaoeste.com/brasil/cantora-sertaneja-bianca-stephany-morre-aos-25-anos-em-sp/",
+          "url": "https://revistaoeste.com/brasil/buscas-por-15-desaparecidos-em-naufragio-no-rs-cobrem-area-maior-que-o-df/",
           "camp": "direita",
           "position": "editoria"
         },
         {
-          "name": "Brasil 247",
-          "url": "https://www.brasil247.com/celebridades/policia-civil-apura-morte-da-cantora-sertaneja-bianca-stephany-no-interior-paulista/",
+          "name": "UOL",
+          "url": "https://noticias.uol.com.br/cotidiano/ultimas-noticias/2026/12/13/naufragio-no-rs-buscas-por-15-desaparecidos-cobrem-area-de-6-mil-km.ghtm",
+          "camp": "centro-esquerda",
+          "position": "editoria"
+        },
+        {
+          "name": "CartaCapital",
+          "url": "https://www.cartacapital.com.br/sociedade/buscas-por-15-pescadores-desaparecidos-apos-naufragio-no-rs-continuam/",
           "camp": "esquerda",
           "position": "editoria"
         },
         {
-          "name": "BandNews",
-          "url": "https://www.band.com.br/entretenimento/celebridades/morre-sertaneja-bianca-rodrigues-aos-25-anos-policia-investiga-o-caso",
+          "name": "ND Mais",
+          "url": "https://ndmais.com.br/saude/alalunga-v-quatro-pescadores-resgatados-de-naufragio-de-barco-de-sc-apresentam-melhora-tres-fazem-fisioterapia-ao-ar-livre-e-15-seguem-desaparecidos/",
+          "camp": "regional",
+          "position": "editoria"
+        },
+        {
+          "name": "CNN Brasil",
+          "url": "https://www.cnnbrasil.com.br/nacional/sul/rs/buscas-por-15-desaparecidos-em-naufragio-no-rs-entram-no-quinto-dia/",
           "camp": "centro",
           "position": "editoria"
         },
         {
           "name": "O Povo",
-          "url": "https://www.opovo.com.br/noticias/brasil/2026/12/13/cantora-sertaneja-morre-aos-25-anos-em-sao-paulo.html",
-          "camp": "regional",
-          "position": "editoria"
-        },
-        {
-          "name": "ND Mais",
-          "url": "https://ndmais.com.br/obituario/cantora-sertaneja-bianca-almeida-morre-apos-ser-encontrada-inconsciente-dentro-de-casa-em-sp/",
-          "camp": "regional",
-          "position": "editoria"
-        },
-        {
-          "name": "Correio (Bahia)",
-          "url": "https://www.correio24horas.com.br/brasil/cantora-sertaneja-de-25-anos-morre-apos-ser-encontrada-inconsciente-em-casa-1226",
+          "url": "https://www.opovo.com.br/noticias/brasil/2026/12/13/naufragio-no-rs-buscas-por-15-pescadores-continuam-neste-domingo.html",
           "camp": "regional",
           "position": "editoria"
         }
@@ -449,13 +267,13 @@
         "flag": false,
         "note": ""
       },
-      "latest_source_at": "2026-12-13T23:40:25-03:00"
+      "latest_source_at": "2026-12-14T03:31:32-03:00"
     },
     {
-      "id": "enderecos-cep-digital-identificar-tera-precisao",
+      "id": "digital-cep-enderecos-identificar-precisao-tera",
       "segment": "economia",
       "title": "Brasil terá CEP Digital para identificar endereços com mais precisão",
-      "summary": "O Ministério das Comunicações regulamentou o CEP Digital por meio de portaria. A iniciativa visa ampliar a precisão na localização de residências e estabelecimentos. O Brasil terá um novo sistema de identificação de endereços, chamado CEP Digital.",
+      "summary": "Nova ferramenta dos Correios integrará dados geográficos e sociais. O Brasil terá um novo sistema de identificação de endereços, chamado CEP Digital. A iniciativa foi regulamentada pelo Ministério das Comunicações por meio de uma portaria publicada na última quinta-feira (10).",
       "scores": {
         "cobertura": 8.7,
         "destaque": 5,
@@ -465,14 +283,20 @@
       "score": 7.1,
       "outlets": [
         {
-          "name": "Correio do Povo",
-          "url": "https://www.correiodopovo.com.br/not%C3%ADcias/economia/cep-digital-sera-lancado-para-dar-mais-precisao-na-localizacao-de-enderecos-1.1772749",
-          "camp": "regional",
+          "name": "O Dia",
+          "url": "https://odia.ig.com.br/brasil/2026/12/7331290-brasil-tera-cep-digital-para-identificar-enderecos-com-mais-precisao.html",
+          "camp": "rio",
           "position": "editoria"
         },
         {
-          "name": "O Dia",
-          "url": "https://odia.ig.com.br/brasil/2026/12/7331290-brasil-tera-cep-digital-para-identificar-enderecos-com-mais-precisao.html",
+          "name": "SBT News",
+          "url": "https://sbtnews.sbt.com.br/noticia/brasil/brasil-tera-cep-digital-para-identificar-enderecos-com-mais-precisao",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "Meia Hora",
+          "url": "https://www.meiahora.com.br/geral/2026/12/7331334-brasil-tera-cep-digital-para-identificar-enderecos-com-mais-precisao.html",
           "camp": "rio",
           "position": "editoria"
         },
@@ -483,27 +307,23 @@
           "position": "editoria"
         },
         {
-          "name": "Tribuna do Norte",
-          "url": "https://tribunadonorte.com.br/brasil/brasil-tera-cep-digital-para-identificar-enderecos-com-mais-precisao/",
+          "name": "Correio do Povo",
+          "url": "https://www.correiodopovo.com.br/not%C3%ADcias/economia/cep-digital-sera-lancado-para-dar-mais-precisao-na-localizacao-de-enderecos-1.1772749",
           "camp": "regional",
-          "position": "editoria"
-        },
-        {
-          "name": "Meia Hora",
-          "url": "https://www.meiahora.com.br/geral/2026/12/7331334-brasil-tera-cep-digital-para-identificar-enderecos-com-mais-precisao.html",
-          "camp": "rio",
-          "position": "editoria"
+          "position": "editoria",
+          "via": "coleta"
         },
         {
           "name": "Diário de Pernambuco",
           "url": "https://www.diariodepernambuco.com.br/amp/brasil/2026/12/11731448-brasil-tera-cep-digital-para-identificar-enderecos-com-mais-precisao.html",
           "camp": "regional",
-          "position": "editoria"
+          "position": "editoria",
+          "via": "coleta"
         },
         {
-          "name": "Agência Brasil",
-          "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/brasil-tera-cep-digital-para-identificar-enderecos-com-mais-precisao",
-          "camp": "estatal",
+          "name": "Tribuna do Norte",
+          "url": "https://tribunadonorte.com.br/brasil/brasil-tera-cep-digital-para-identificar-enderecos-com-mais-precisao/",
+          "camp": "regional",
           "position": "editoria",
           "via": "coleta"
         }
@@ -512,126 +332,13 @@
         "flag": false,
         "note": ""
       },
-      "latest_source_at": "2026-12-13T19:47:50-03:00"
+      "latest_source_at": "2026-12-13T18:41:10-03:00"
     },
     {
-      "id": "paulo-preso-homem-apontado-sao-paraguai-membro-foragido",
+      "id": "noel-ameacar-usa-situacao-ice-ilegal-imigrantes-papai",
       "segment": "internacional",
-      "title": "Homem foragido do Paraguai e apontado como membro do PCC é preso no litoral norte de São Paulo",
-      "summary": "Um homem foragido de um presídio no Paraguai e com ligação ao Primeiro Comando da Capital foi preso pela Polícia Militar Rodoviária em Caraguatatuba, litoral norte de São Paulo. Segundo informações da Secretaria de Segurança Pública do estado, ele era procurado internacionalmente por tráfico de drogas. Junto dele, foram apreendidos um carro, cinco celulares e um relógio.",
-      "scores": {
-        "cobertura": 8.7,
-        "destaque": 8,
-        "persistencia": 4,
-        "peso_voce": 6
-      },
-      "score": 7.0,
-      "outlets": [
-        {
-          "name": "Pleno.News",
-          "url": "https://pleno.news/brasil/suspeito-de-integrar-o-pcc-e-preso-apos-fugir-de-prisao-no-paraguai.html",
-          "camp": "direita",
-          "position": "editoria"
-        },
-        {
-          "name": "BandNews",
-          "url": "https://www.band.com.br/nacional/sp/suspeito-de-integrar-pcc-e-preso-em-sp-apos-fugir-de-prisao-no-paraguai",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "R7",
-          "url": "https://noticias.r7.com/cidades/homem-suspeito-de-integrar-pcc-e-preso-no-litoral-norte-de-sp-apos-fugir-de-prisao-no-paraguai-13122026/",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "CNN Brasil",
-          "url": "https://www.cnnbrasil.com.br/nacional/sudeste/sp/foragido-do-paraguai-suspeito-de-ligacao-com-o-pcc-e-preso-no-litoral-de-sp/",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "O Globo",
-          "url": "https://oglobo.globo.com/brasil/noticia/2026/12/13/homem-foragido-do-paraguai-e-apontado-como-membro-do-pcc-e-preso-no-litoral-norte-de-sao-paulo.ghtml",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "Estadão",
-          "url": "https://www.estadao.com.br/sao-paulo/homem-suspeito-de-integrar-o-pcc-e-preso-no-litoral-norte-de-sp-apos-fugir-de-prisao-no-paraguai-npr/",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "Revista Oeste",
-          "url": "https://revistaoeste.com/brasil/suspeito-de-integrar-o-pcc-e-preso-em-sp-depois-de-fugir-de-presidio-no-paraguai/",
-          "camp": "direita",
-          "position": "editoria"
-        }
-      ],
-      "asymmetry": {
-        "flag": true,
-        "note": "Teve destaque na direita (Pleno.News, Revista Oeste) e não apareceu nos portais de esquerda e centro-esquerda da coleta."
-      },
-      "latest_source_at": "2026-12-14T00:34:00-03:00"
-    },
-    {
-      "id": "matar-policia-civil-homem-acaba-preso-encontrado-mulher",
-      "segment": "seguranca",
-      "title": "Suspeito confessa assassinato do prefeito de Rio Bonito (RJ)",
-      "summary": "Valdemir Macedo, preso sob suspeita de matar o prefeito Marcos Abrahão, confessou o crime em depoimento ao Ministério Público do Rio de Janeiro. Marcos Abrahão (União Brasil) foi morto a tiros na manhã da última quarta-feira (9), no bairro Bela Vista, na região metropolitana do Rio; suspeito foi preso dois dias depois do crime.",
-      "scores": {
-        "cobertura": 7.0,
-        "destaque": 6,
-        "persistencia": 4,
-        "peso_voce": 10
-      },
-      "score": 6.8,
-      "outlets": [
-        {
-          "name": "O Dia",
-          "url": "https://odia.ig.com.br/rio-de-janeiro/2026/12/7331298-justica-mantem-preso-suspeito-de-matar-prefeito-de-rio-bonito.html",
-          "camp": "rio",
-          "position": "editoria"
-        },
-        {
-          "name": "UOL",
-          "url": "https://noticias.uol.com.br/cotidiano/ultimas-noticias/2026/12/13/rj-preso-diz-ter-matado-prefeito-de-rio-bonito-por-vinganca-e-desavenca.htm",
-          "camp": "centro-esquerda",
-          "position": "editoria"
-        },
-        {
-          "name": "ICL Notícias",
-          "url": "https://iclnoticias.com.br/homem-confessa-que-matou-prefeito-de-rio-bonito/",
-          "camp": "esquerda",
-          "position": "editoria"
-        },
-        {
-          "name": "CNN Brasil",
-          "url": "https://www.cnnbrasil.com.br/nacional/sudeste/rj/justica-converte-em-preventiva-prisao-de-suspeito-de-matar-prefeito-no-rj/",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "BandNews",
-          "url": "https://www.band.com.br/nacional/rj/suspeito-de-matar-prefeito-de-rio-bonito-confessa-crime-e-cita-desavencas",
-          "camp": "centro",
-          "position": "editoria"
-        }
-      ],
-      "asymmetry": {
-        "flag": true,
-        "note": "Teve destaque na esquerda e no centro-esquerda (UOL, ICL Notícias) e não apareceu nos portais de direita da coleta."
-      },
-      "latest_source_at": "2026-12-13T19:37:58-03:00",
-      "desdobramento": "Atualização com manchete nova nas últimas 12 horas. Já tinha saído em 2026-12-12-06h."
-    },
-    {
-      "id": "papai-imigrantes-pressionar-ice-noel-usa",
-      "segment": "internacional",
-      "title": "ICE usa Papai Noel de IA para pressionar imigrantes",
-      "summary": "O governo dos Estados Unidos usou a imagem de um Papai Noel com uniforme do ICE , a polícia de imigração , para pressionar imigrantes em situação irregular a deixar o país voluntariamente. O governo dos Estados Unidos aproveitou o clima natalino para pedir aos imigrantes ilegais no país, alvo declarado do presidente Donald Trump , que pratiquem a autodeportação. A postagem foi feita para divulgar CBP Home, o serviço americano de autodeportação voluntária “Prezados imigrantes ilegais: entrem para a lista dos bonzinhos neste Natal.",
+      "title": "Governo dos EUA usa Papai Noel e Grinch para pedir autodeportação",
+      "summary": "O governo dos Estados Unidos divulgou uma campanha nas redes sociais para incentivar a saída voluntária de imigrantes em situação irregular durante o período de Natal. A publicação foi feita pelo Serviço de Imigração e Fiscalização Aduaneira dos Estados Unidos (ICE) em seu perfil oficial no X.A peça utiliza uma imagem produzida por inteligência artificial. O governo dos Estados Unidos aproveitou o clima natalino para pedir aos imigrantes ilegais no país, alvo declarado do presidente Donald Trump , que pratiquem a autodeportação.",
       "scores": {
         "cobertura": 10,
         "destaque": 8,
@@ -647,15 +354,9 @@
           "position": "editoria"
         },
         {
-          "name": "A Tarde",
-          "url": "https://atarde.com.br/mundo/governo-dos-eua-usa-papai-noel-e-grinch-para-pedir-autodeportacao-1412546",
-          "camp": "regional",
-          "position": "editoria"
-        },
-        {
-          "name": "Diário de Pernambuco",
-          "url": "https://www.diariodepernambuco.com.br/amp/mundo/2026/12/11731444-ice-usa-imagem-de-papai-noel-para-ameacar-imigrantes-ilegais-nos-eua-autodeportem-se.html",
-          "camp": "regional",
+          "name": "Poder360",
+          "url": "https://www.poder360.com.br/poder-internacional/ice-usa-papai-noel-para-ameacar-imigrantes-em-situacao-ilegal/",
+          "camp": "centro",
           "position": "editoria"
         },
         {
@@ -671,15 +372,9 @@
           "position": "editoria"
         },
         {
-          "name": "ND Mais",
-          "url": "https://ndmais.com.br/mundo/ice-usa-papai-noel-armado-em-campanha-para-pressionar-imigrantes-irregulares-a-deixarem-os-eua/",
-          "camp": "regional",
-          "position": "editoria"
-        },
-        {
-          "name": "O Povo",
-          "url": "https://www.opovo.com.br/noticias/mundo/2026/12/13/ice-usa-imagem-de-papai-noel-para-ameacar-imigrantes-ilegais-nos-eua-autodeportem-se.html",
-          "camp": "regional",
+          "name": "Folha de S.Paulo",
+          "url": "https://www1.folha.uol.com.br/mundo/2026/12/ice-usa-papai-noel-de-ia-para-pressionar-imigrantes.shtml",
+          "camp": "centro-esquerda",
           "position": "editoria"
         },
         {
@@ -689,15 +384,30 @@
           "position": "editoria"
         },
         {
-          "name": "Folha de S.Paulo",
-          "url": "https://www1.folha.uol.com.br/mundo/2026/12/ice-usa-papai-noel-de-ia-para-pressionar-imigrantes.shtml",
-          "camp": "centro-esquerda",
-          "position": "editoria"
+          "name": "A Tarde",
+          "url": "https://atarde.com.br/mundo/governo-dos-eua-usa-papai-noel-e-grinch-para-pedir-autodeportacao-1412546",
+          "camp": "regional",
+          "position": "editoria",
+          "via": "coleta"
         },
         {
-          "name": "Poder360",
-          "url": "https://www.poder360.com.br/poder-internacional/ice-usa-papai-noel-para-ameacar-imigrantes-em-situacao-ilegal/",
-          "camp": "centro",
+          "name": "O Povo",
+          "url": "https://www.opovo.com.br/noticias/mundo/2026/12/13/ice-usa-imagem-de-papai-noel-para-ameacar-imigrantes-ilegais-nos-eua-autodeportem-se.html",
+          "camp": "regional",
+          "position": "editoria",
+          "via": "coleta"
+        },
+        {
+          "name": "Diário de Pernambuco",
+          "url": "https://www.diariodepernambuco.com.br/amp/mundo/2026/12/11731444-ice-usa-imagem-de-papai-noel-para-ameacar-imigrantes-ilegais-nos-eua-autodeportem-se.html",
+          "camp": "regional",
+          "position": "editoria",
+          "via": "coleta"
+        },
+        {
+          "name": "ND Mais",
+          "url": "https://ndmais.com.br/mundo/ice-usa-papai-noel-armado-em-campanha-para-pressionar-imigrantes-irregulares-a-deixarem-os-eua/",
+          "camp": "regional",
           "position": "editoria"
         }
       ],
@@ -705,31 +415,31 @@
         "flag": false,
         "note": ""
       },
-      "latest_source_at": "2026-12-13T21:14:44-03:00"
+      "latest_source_at": "2026-12-13T20:07:24-03:00"
     },
     {
-      "id": "amplia-sus-assistencia-queimadas-nacional-atingidos-forca",
-      "segment": "politica",
-      "title": "PA: Força Nacional do SUS amplia assistência a atingidos por queimadas",
+      "id": "envia-nacional-queimadas-santarem-sus-forca-profissionais",
+      "segment": "seguranca",
+      "title": "Queimadas em Santarém: Força Nacional do SUS envia mais 34 profissionais ao Pará",
       "summary": "As populações afetadas pelas queimadas e pela estiagem em Santarém, no oeste do Pará, contam desde sábado (12) com o auxílio de mais 34 profissionais da Força Nacional do Sistema Único de Saúde (FN-SUS). Com isso, o efetivo totaliza 44 pessoas destinadas à missão, incluindo os dez que já atuam em territórios indígenas. Os profissionais têm experiência no atendimento a comunidades tradicionais e populações de áreas remotas, As equipes atuam no reforço da atenção primária à saúde (APS), priorizand.",
       "scores": {
-        "cobertura": 7.0,
+        "cobertura": 6.0,
         "destaque": 5,
         "persistencia": 4,
         "peso_voce": 10
       },
-      "score": 6.6,
+      "score": 6.3,
       "outlets": [
         {
-          "name": "Agência Brasil",
-          "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/pa-forca-nacional-do-sus-amplia-assistencia-atingidos-por-queimadas",
-          "camp": "estatal",
+          "name": "O Povo",
+          "url": "https://www.opovo.com.br/noticias/saude/2026/12/13/pa-forca-nacional-do-sus-amplia-assistencia-a-atingidos-por-queimadas.html",
+          "camp": "regional",
           "position": "editoria"
         },
         {
-          "name": "CartaCapital",
-          "url": "https://www.cartacapital.com.br/sociedade/forca-nacional-do-sus-amplia-atuacao-em-comunidades-afetadas-pelas-queimadas-em-santarem/",
-          "camp": "esquerda",
+          "name": "O Tempo",
+          "url": "https://www.otempo.com.br/brasil/2026/12/13/queimadas-em-santarem-forca-nacional-do-sus-envia-mais-34-profissionais-ao-para.amp",
+          "camp": "regional",
           "position": "editoria"
         },
         {
@@ -739,17 +449,10 @@
           "position": "editoria"
         },
         {
-          "name": "Meia Hora",
-          "url": "https://www.meiahora.com.br/geral/2026/12/7331299-pa-forca-nacional-do-sus-amplia-assistencia-a-atingidos-por-queimadas.html",
-          "camp": "rio",
+          "name": "Agência Brasil",
+          "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/pa-forca-nacional-do-sus-amplia-assistencia-atingidos-por-queimadas",
+          "camp": "estatal",
           "position": "editoria"
-        },
-        {
-          "name": "O Povo",
-          "url": "https://www.opovo.com.br/noticias/saude/2026/12/13/pa-forca-nacional-do-sus-amplia-assistencia-a-atingidos-por-queimadas.html",
-          "camp": "regional",
-          "position": "editoria",
-          "via": "coleta"
         }
       ],
       "asymmetry": {
@@ -759,181 +462,176 @@
       "latest_source_at": "2026-12-13T18:41:39-03:00"
     },
     {
-      "id": "protestam-trabalhadores-salarios-bahia-telhado-byd-chineses-",
+      "id": "encontrada-anos-ser-casa-inconsciente-morre-cantora-dentro",
       "segment": "seguranca",
-      "title": "Trabalhadores chineses protestam em telhado de fábrica da BYD na Bahia por salários atrasados",
-      "summary": "Caso aconteceu na última sexta-feira (11) em Camaçari, na Região Metropolitana de Salvador (BA); BYD afirmou que trabalhadores são funcionários de empresas terceirizadas responsáveis por obras da fábrica.",
+      "title": "Cantora sertaneja de 25 anos morre após ser encontrada inconsciente dentro de casa em SP",
+      "summary": "Bianca Stephany Almeida Rodrigues foi socorrida e levada a um hospital de Marília, mas não resistiu; Polícia Civil investiga as circunstâncias da morte. Na noite do sábado 12, a cantora Bianca Stephany faleceu depois de ser encontrada inconsciente em casa, em Lupércio, no interior de São Paulo. A Polícia Civil registrou o caso como morte suspeita e acionou a perícia técnica.",
       "scores": {
         "cobertura": 6.0,
-        "destaque": 6,
+        "destaque": 5,
         "persistencia": 4,
         "peso_voce": 10
       },
-      "score": 6.5,
+      "score": 6.3,
       "outlets": [
-        {
-          "name": "Poder360",
-          "url": "https://www.poder360.com.br/poder-economia/chineses-sobem-em-telhado-da-byd-em-protesto-por-salarios/",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "NSC Total",
-          "url": "https://www.nsctotal.com.br/cotidiano/chineses-ficam-oito-horas-em-telhado-de-fabrica-da-byd-na-bahia-em-protesto-contra-salarios-atrasados",
-          "camp": "regional",
-          "position": "editoria"
-        },
-        {
-          "name": "CNN Brasil",
-          "url": "https://www.cnnbrasil.com.br/nacional/nordeste/ba/funcionarios-chineses-sobem-em-telhado-da-byd-para-cobrar-salarios/",
-          "camp": "centro",
-          "position": "editoria"
-        },
         {
           "name": "Correio (Bahia)",
-          "url": "https://www.correio24horas.com.br/bahia/trabalhadores-chineses-sobem-em-telhado-da-byd-durante-protesto-apos-tres-meses-de-salarios-atrasados-1226",
+          "url": "https://www.correio24horas.com.br/brasil/cantora-sertaneja-de-25-anos-morre-apos-ser-encontrada-inconsciente-em-casa-1226",
           "camp": "regional",
-          "position": "editoria"
-        }
-      ],
-      "asymmetry": {
-        "flag": false,
-        "note": ""
-      },
-      "latest_source_at": "2026-12-13T21:07:59-03:00"
-    },
-    {
-      "id": "eliminado-rio-janeiro-mundial-vela-quartas",
-      "segment": "rio",
-      "title": "Espanha é campeã mundial também na vela e supera França em decisão no Rio",
-      "summary": "Seleção espanhola conquista a SSL Gold Cup 2026 na Baía de Guanabara. Seleção da Itália superou a Espanha por 3 a 1 na final disputada neste domingo (13) no Catar, após eliminar o Brasil nas quartas.",
-      "scores": {
-        "cobertura": 6.0,
-        "destaque": 6,
-        "persistencia": 4,
-        "peso_voce": 10
-      },
-      "score": 6.5,
-      "outlets": [
-        {
-          "name": "CNN Brasil",
-          "url": "https://www.cnnbrasil.com.br/esportes/futebol/italia-e-campea-do-mundial-sub-17-apos-bater-espanha/",
-          "camp": "centro",
           "position": "editoria"
         },
         {
-          "name": "CartaCapital",
-          "url": "https://www.cartacapital.com.br/esporte/espanha-e-campea-mundial-tambem-na-vela-e-supera-franca-em-decisao-no-rio/",
-          "camp": "esquerda",
+          "name": "Revista Oeste",
+          "url": "https://revistaoeste.com/brasil/cantora-sertaneja-bianca-stephany-morre-aos-25-anos-em-sp/",
+          "camp": "direita",
           "position": "editoria"
         },
         {
           "name": "O Povo",
-          "url": "https://www.opovo.com.br/noticias/mundo/2026/12/13/italia-vence-espanha-3-1-e-conquista-mundial-sub-17.html",
-          "camp": "regional",
-          "position": "editoria"
-        },
-        {
-          "name": "UOL",
-          "url": "https://noticias.uol.com.br/ultimas-noticias/afp/2026/12/13/italia-vence-espanha-3-1-e-conquista-mundial-sub-17.htm",
-          "camp": "centro-esquerda",
-          "position": "editoria"
-        }
-      ],
-      "asymmetry": {
-        "flag": true,
-        "note": "Teve destaque na esquerda e no centro-esquerda (CartaCapital, UOL) e não apareceu nos portais de direita da coleta."
-      },
-      "latest_source_at": "2026-12-13T17:50:26-03:00",
-      "desdobramento": "Atualização com manchete nova nas últimas 12 horas. Já tinha saído em 2026-12-12-06h."
-    },
-    {
-      "id": "controle-anuncia-reforco-verao-rio-acesso-praias-seguranca",
-      "segment": "rio",
-      "title": "Rio inicia operação Tolerância Zero com abordagens a ônibus e controle de acesso a praias",
-      "summary": "O programa de combate a crimes nas praias do Rio de Janeiro durante o verão começou a ser implementado neste domingo (13). No primeiro dia da operação Tolerância Zero, agentes da Força Municipal e da Guarda Municipal atuaram em abordagens a ônibus, controle de acesso à orla e policiamento.",
-      "scores": {
-        "cobertura": 6.0,
-        "destaque": 6,
-        "persistencia": 4,
-        "peso_voce": 10
-      },
-      "score": 6.5,
-      "outlets": [
-        {
-          "name": "R7",
-          "url": "https://noticias.r7.com/rio-de-janeiro/rio-inicia-operacao-tolerancia-zero-com-abordagens-a-onibus-e-controle-de-acesso-a-praias-13122026/",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "G1",
-          "url": "https://g1.globo.com/google/amp/rj/rio-de-janeiro/noticia/2026/12/14/tolerancia-zero-nas-praias-do-rio-balanco-primeiro-dia.ghtml",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "BandNews",
-          "url": "https://www.band.com.br/nacional/rj/com-grade-e-revista-praias-do-rio-tem-1o-dia-de-controle-de-acesso-a-praias",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "Pleno.News",
-          "url": "https://pleno.news/brasil/cidades/prefeitura-do-rio-inicia-operacao-de-revista-no-acesso-as-praias.html",
-          "camp": "direita",
-          "position": "editoria",
-          "via": "coleta"
-        }
-      ],
-      "asymmetry": {
-        "flag": false,
-        "note": ""
-      },
-      "latest_source_at": "2026-12-14T00:00:00-03:00",
-      "desdobramento": "Atualização com manchete nova nas últimas 12 horas. Já tinha saído em 2026-12-11-19h."
-    },
-    {
-      "id": "frigorificos-exportacao-brasileiros-habilita-china-sete-carn",
-      "segment": "internacional",
-      "title": "China habilita mais sete frigoríficos brasileiros para exportação de carnes",
-      "summary": "A China autorizou mais sete estabelecimentos brasileiros a exportar carnes para o mercado asiático. O anúncio foi feito na última sexta-feira (11) pela Administração-Geral de Aduanas da China (GACC) e contempla três unidades produtoras de carne bovina, três de carne de aves e uma de carne suína, distribuídas em cinco estados. De 17 a 23 de setembro, o governo chinês avaliou remotamente 17 unidades.",
-      "scores": {
-        "cobertura": 8.7,
-        "destaque": 5,
-        "persistencia": 4,
-        "peso_voce": 6
-      },
-      "score": 6.2,
-      "outlets": [
-        {
-          "name": "Agência Brasil",
-          "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/china-habilita-mais-sete-frigorificos-brasileiros-para-exportacao",
-          "camp": "estatal",
-          "position": "editoria"
-        },
-        {
-          "name": "Meia Hora",
-          "url": "https://www.meiahora.com.br/geral/2026/12/7331306-china-habilita-mais-sete-frigorificos-brasileiros-para-exportacao.html",
-          "camp": "rio",
-          "position": "editoria"
-        },
-        {
-          "name": "Folha de Londrina",
-          "url": "https://www.folhadelondrina.com.br/economia/china-habilita-mais-sete-frigorificos-brasileiros-para-exportacao-3330278e.html",
+          "url": "https://www.opovo.com.br/noticias/brasil/2026/12/13/cantora-sertaneja-morre-aos-25-anos-em-sao-paulo.html",
           "camp": "regional",
           "position": "editoria"
         },
         {
           "name": "ND Mais",
-          "url": "https://ndmais.com.br/economia/agronegocios/china-compra-quase-us-8-bilhoes-em-carnes-bovina-suina-e-de-frango-do-brasil-e-nova-decisao-abre-mercado-para-mais-sete-frigorificos-de-cinco-estados/",
+          "url": "https://ndmais.com.br/obituario/cantora-sertaneja-bianca-almeida-morre-apos-ser-encontrada-inconsciente-dentro-de-casa-em-sp/",
+          "camp": "regional",
+          "position": "editoria"
+        }
+      ],
+      "asymmetry": {
+        "flag": false,
+        "note": ""
+      },
+      "latest_source_at": "2026-12-13T22:23:11-03:00"
+    },
+    {
+      "id": "verao-trabalhadores-operacao-rio-turistas-opinioes-divide",
+      "segment": "rio",
+      "title": "Operação Verão no Rio divide opiniões entre trabalhadores e turistas",
+      "summary": "O tempo nublado, apesar do calor úmido, afastou banhistas das praias neste domingo (13), primeiro dia da Operação Tolerância Zero Contra o Crime no Verão nas Praias, da prefeitura do Rio de Janeiro. Desde as 7h, agentes de segurança estavam posicionados nos acessos às praias das zonas sul e sudoeste para fiscalizar a entrada e a saída de pessoas. O objetivo da ação, prevista para durar até fevereiro de 2027, é reduzir furtos e roubos.",
+      "scores": {
+        "cobertura": 6.0,
+        "destaque": 5,
+        "persistencia": 4,
+        "peso_voce": 10
+      },
+      "score": 6.3,
+      "outlets": [
+        {
+          "name": "SBT News",
+          "url": "https://sbtnews.sbt.com.br/noticia/brasil/operacao-verao-no-rio-divide-opinioes-entre-trabalhadores-e-turistas",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "O Povo",
+          "url": "https://www.opovo.com.br/noticias/brasil/2026/12/13/operacao-verao-no-rio-criticas-de-trabalhadores-elogios-de-turistas.html",
           "camp": "regional",
           "position": "editoria"
         },
         {
-          "name": "SBT News",
-          "url": "https://sbtnews.sbt.com.br/noticia/economia/china-habilita-mais-7-frigorificos-brasileiros-a-exportar-carne",
+          "name": "Agência Brasil",
+          "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/operacao-verao-no-rio-criticas-de-trabalhadores-elogios-de-turistas",
+          "camp": "estatal",
+          "position": "editoria"
+        },
+        {
+          "name": "Meia Hora",
+          "url": "https://www.meiahora.com.br/geral/2026/12/7331338-operacao-verao-no-rio-criticas-de-trabalhadores-elogios-de-turistas.html",
+          "camp": "rio",
+          "position": "editoria"
+        }
+      ],
+      "asymmetry": {
+        "flag": false,
+        "note": ""
+      },
+      "latest_source_at": "2026-12-13T23:22:56-03:00"
+    },
+    {
+      "id": "pede-microsoft-regras-acelere-presidente-congresso",
+      "segment": "politica",
+      "title": "Presidente da Microsoft pede que Congresso acelere regras para IA",
+      "summary": "Para ter acesso completo, acesse o link da matéria e faça o seu cadastro.",
+      "scores": {
+        "cobertura": 5.0,
+        "destaque": 5,
+        "persistencia": 4,
+        "peso_voce": 10
+      },
+      "score": 5.9,
+      "outlets": [
+        {
+          "name": "Valor Econômico",
+          "url": "https://valor.globo.com/empresas/noticia/2026/12/13/microsoft-pede-que-congresso-dos-eua-acelere-regulamentacao-da-ia.ghtml",
           "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "InfoMoney",
+          "url": "https://www.infomoney.com.br/business/presidente-da-microsoft-pede-que-congresso-acelere-regras-para-ia/",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "O Globo",
+          "url": "https://oglobo.globo.com/economia/tecnologia/noticia/2026/12/13/presidente-da-microsoft-pede-que-congresso-dos-eua-acerele-regras-de-ia-antes-que-haja-uma-catastrofe.ghtml",
+          "camp": "centro",
+          "position": "editoria"
+        }
+      ],
+      "asymmetry": {
+        "flag": false,
+        "note": ""
+      },
+      "latest_source_at": "2026-12-13T20:02:59-03:00"
+    },
+    {
+      "title": "Câmara pode votar redução da maioridade penal e criminalização da misoginia nessa semana",
+      "segment": "politica",
+      "summary": "A definição da pauta passará pela reunião do colégio de líderes desta terça-feira. Hugo Motta decide nesta terça se leva ao plenário da Câmara PEC que reduz de 18 para 16 anos a maioridade penal.",
+      "outlets": [
+        {
+          "name": "O Globo",
+          "url": "https://oglobo.globo.com/politica/noticia/2026/12/14/camara-pode-votar-reducao-da-maioridade-penal-e-criminalizacao-da-misoginia-nessa-semana.ghtml",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "Gazeta do Povo",
+          "url": "https://www.gazetadopovo.com.br/republica/motta-pode-pautar-reducao-da-maioridade-penal-na-ultima-semana-de-votacoes-da-camara/",
+          "camp": "direita",
+          "position": "editoria"
+        }
+      ],
+      "id": "reserva-camara-criminalizacao-maioridade-misoginia-nessa-penal-pode",
+      "latest_source_at": "2026-12-14T04:00:00-03:00",
+      "scores": {
+        "cobertura": 3.5,
+        "destaque": 6,
+        "persistencia": 4,
+        "peso_voce": 10
+      },
+      "score": 5.7
+    },
+    {
+      "id": "frigorificos-china-sete-brasileiros-exportacao-habilita",
+      "segment": "internacional",
+      "title": "China habilita mais sete frigoríficos brasileiros para exportação",
+      "summary": "A China autorizou mais sete estabelecimentos brasileiros a exportar carnes para o mercado asiático. O anúncio foi feito pela Administração-Geral de Aduanas da China. As unidades incluem produtoras de carne bovina, aves e suína.",
+      "scores": {
+        "cobertura": 7.0,
+        "destaque": 5,
+        "persistencia": 4,
+        "peso_voce": 6
+      },
+      "score": 5.7,
+      "outlets": [
+        {
+          "name": "Folha de Londrina",
+          "url": "https://www.folhadelondrina.com.br/economia/china-habilita-mais-sete-frigorificos-brasileiros-para-exportacao-3330278e.html",
+          "camp": "regional",
           "position": "editoria"
         },
         {
@@ -946,7 +644,22 @@
           "name": "InfoMoney",
           "url": "https://www.infomoney.com.br/business/china-habilita-mais-sete-frigorificos-brasileiros-para-exportacao-de-carnes/",
           "camp": "centro",
-          "position": "editoria"
+          "position": "editoria",
+          "via": "coleta"
+        },
+        {
+          "name": "Agência Brasil",
+          "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/china-habilita-mais-sete-frigorificos-brasileiros-para-exportacao",
+          "camp": "estatal",
+          "position": "editoria",
+          "via": "coleta"
+        },
+        {
+          "name": "Meia Hora",
+          "url": "https://www.meiahora.com.br/geral/2026/12/amp/7331306-china-habilita-mais-sete-frigorificos-brasileiros-para-exportacao.html",
+          "camp": "rio",
+          "position": "editoria",
+          "via": "coleta"
         }
       ],
       "asymmetry": {
@@ -956,61 +669,10 @@
       "latest_source_at": "2026-12-13T23:44:33-03:00"
     },
     {
-      "id": "podera-ultima-ser-vista-chuva-observar-meteoros-2026",
-      "segment": "ciencia",
-      "title": "Última grande chuva de meteoros de 2026 poderá ser vista no Brasil; como observar",
-      "summary": "A chuva de meteoros Geminídeas , a mais intensa de 2026, ocorrerá nas primeiras horas desta segunda-feira, 14, e poderá ser acompanhada no Brasil. Em condições favoráveis, a expectativa é que seja possível observar entre 40 e 50 meteoros por hora. O fenômeno poderá ser visto em todo o território nacional, mas as condições de observação são melhores nas regiões Norte e Nordeste.",
-      "scores": {
-        "cobertura": 7.0,
-        "destaque": 6,
-        "persistencia": 4,
-        "peso_voce": 6
-      },
-      "score": 5.9,
-      "outlets": [
-        {
-          "name": "UOL",
-          "url": "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/12/13/ultima-grande-chuva-de-meteoros-de-2026-podera-ser-vista-no-brasil-saiba-como-observar.htm",
-          "camp": "centro-esquerda",
-          "position": "editoria"
-        },
-        {
-          "name": "Estadão",
-          "url": "https://www.estadao.com.br/ciencia/ultima-grande-chuva-de-meteoros-de-2026-podera-ser-vista-no-brasil-saiba-como-observar/",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "NSC Total",
-          "url": "https://www.nsctotal.com.br/ciencia-e-tecnologia/chuva-de-meteoros-mais-intensa-do-ano-acontece-neste-domingo-e-podera-ser-vista-em-todo-o-brasil-veja-horario",
-          "camp": "regional",
-          "position": "editoria"
-        },
-        {
-          "name": "Meia Hora",
-          "url": "https://www.meiahora.com.br/geral/2026/12/7331313-ultima-grande-chuva-de-meteoros-de-2026-podera-ser-vista-no-brasil-saiba-como-observar.html",
-          "camp": "rio",
-          "position": "editoria"
-        },
-        {
-          "name": "Jovem Pan",
-          "url": "https://jovempan.com.br/brasil/ultima-grande-chuva-de-meteoros-de-2026-podera-ser-vista-no-brasil-saiba-como-observar/",
-          "camp": "direita",
-          "position": "editoria",
-          "via": "coleta"
-        }
-      ],
-      "asymmetry": {
-        "flag": false,
-        "note": ""
-      },
-      "latest_source_at": "2026-12-13T19:38:00-03:00"
-    },
-    {
-      "id": "investimento-universidades-debate-federais",
+      "id": "pode-deixar-investir-universidades",
       "segment": "educacao",
-      "title": "Debate sobre investimento nas universidades federais no Brasil",
-      "summary": "Artigos destacam que a ideia de que universidades federais produzem conhecimento inútil é equivocada e pode comprometer o futuro do país.",
+      "title": "O Brasil pode deixar de investir nas universidades?",
+      "summary": "A ideia de que as universidades federais produzem conhecimento inútil não é apenas equivocada. É um erro estratégico que pode comprometer o futuro do Brasil.",
       "scores": {
         "cobertura": 3.5,
         "destaque": 5,
@@ -1027,7 +689,7 @@
         },
         {
           "name": "Correio Braziliense",
-          "url": "https://1news.correiobraziliense.com.br/noticia/915966/esportes/jogador-do-botafogo-e-alvo-do-futebol-italiano-e-pode-deixar-o-clube-13122026",
+          "url": "https://1news.correiobraziliense.com.br/noticia/915956/esportes/cobicado-no-futebol-brasileiro-felipe-anderson-pode-deixar-o-palmeiras-em-2027-decisao-do-clube-vem-a-tona-13122026",
           "camp": "centro",
           "position": "editoria"
         }
@@ -1036,95 +698,74 @@
         "flag": false,
         "note": ""
       },
-      "latest_source_at": "2026-12-13T23:59:40-03:00"
+      "latest_source_at": "2026-12-13T22:00:00-03:00"
     },
     {
-      "id": "contratar-avanca-uruguaio-treinador-joaquin-flamengo-papa",
-      "segment": "esportes",
-      "title": "Joaquín Papa é homenageado em despedida pelo Del Valle antes de assumir o Flamengo",
-      "summary": "Joaquín Papa comandou o Del Valle pela última vez contra o Barcelona de Guayaquil.",
-      "scores": {
-        "cobertura": 7.0,
-        "destaque": 6,
-        "persistencia": 4,
-        "peso_voce": 3
-      },
-      "score": 5.3,
-      "outlets": [
-        {
-          "name": "Terra",
-          "url": "https://www.terra.com.br/esportes/flamengo/tecnico-joaquin-papa-traz-quatro-auxiliares-para-sua-comissao-tecnica-no-flamengo,b0215c3dc8ef7e4903a1c477f214e80e17lis9uz.html",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "Meia Hora",
-          "url": "https://www.meiahora.com.br/esportes/2026/12/7331315-tecnico-e-homenageado-na-despedida.html",
-          "camp": "rio",
-          "position": "editoria"
-        },
-        {
-          "name": "UOL",
-          "url": "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/13/joaquin-papa-anuncia-quatro-nomes-da-sua-comissao-tecnica-no-flamengo.ghtm",
-          "camp": "centro-esquerda",
-          "position": "editoria"
-        },
-        {
-          "name": "Metrópoles",
-          "url": "https://www.metropoles.com/esportes/novo-tecnico-do-flamengo-papa-e-homenageado-em-despedida-pelo-del-valle",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "O Dia",
-          "url": "https://odia.ig.com.br/esporte/flamengo/2026/12/7331295-novo-tecnico-do-flamengo-recebe-homenagem-em-despedida-no-del-valle.html",
-          "camp": "rio",
-          "position": "editoria"
-        }
-      ],
-      "asymmetry": {
-        "flag": false,
-        "note": ""
-      },
-      "latest_source_at": "2026-12-13T23:01:04-03:00",
-      "desdobramento": "Atualização com manchete nova nas últimas 12 horas. Já tinha saído em 2026-12-12-06h."
-    },
-    {
-      "title": "Nota fiscal: simplificou para quem? Preenchê-la se tornou o calvário do empresário brasileiro",
+      "id": "doutorado-periferia-fisica-jovem-viraliza",
       "segment": "educacao",
-      "summary": "Depois de muita espera, promessa, diz que diz, chute, boatos e algumas posições lúcidas questionando, como a do professor Ives Gandra da Silva Martins, a reforma tributária está aí. Desde o início, o projeto nunca foi visto como algo para diminuir a carga tributária nacional. O que se dizia é que ele simplificaria a vida do contribuinte.",
-      "outlets": [
-        {
-          "name": "Estadão",
-          "url": "https://www.estadao.com.br/economia/antonio-penteado-mendonca/nota-fiscal-simplificou-para-quem/",
-          "camp": "centro",
-          "position": "editoria"
-        }
-      ],
-      "id": "reserva-calvario-empresario-fiscal-nota-preenche-quem-simplificou",
-      "latest_source_at": "2026-12-13T17:00:00-03:00",
+      "title": "Jovem da periferia viraliza com doutorado em Física",
+      "summary": "Gregory Ferreira, jovem da periferia, conquistou doutorado em Física e viralizou por quebrar estereótipos. “Eu tinha curiosidade pela ciência e por entender o universo. E já tinha como certo que queria a carreira acadêmica, porque eu ia muito bem nas matérias.",
       "scores": {
         "cobertura": 2.0,
         "destaque": 5,
         "persistencia": 4,
         "peso_voce": 10
       },
-      "score": 5.0
-    },
-    {
-      "title": "Escolha de Fonteles para o MEC gera resistência e acusações de atropelo no governo",
-      "segment": "educacao",
-      "summary": "A escolha do governador do Piauí, Rafael Fonteles (PT), como futuro ministro da Educação gerou resistência e atritos dentro do governo.",
+      "score": 5.0,
       "outlets": [
         {
-          "name": "Folha de S.Paulo",
-          "url": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/escolha-de-fonteles-para-o-mec-gera-resistencia-e-acusacoes-de-atropelo-no-governo.shtml",
-          "camp": "centro-esquerda",
+          "name": "O Globo",
+          "url": "https://oglobo.globo.com/brasil/noticia/2026/12/14/prazer-dr-cria-o-depoimento-de-gregory-ferreira-o-jovem-da-periferia-que-viralizou-pelo-doutorado-em-fisica-e-por-quebrar-esterotipos.ghtml",
+          "camp": "centro",
           "position": "editoria"
         }
       ],
-      "id": "reserva-acusacoes-atropelo-escolha-fonteles-gera-mec-resistencia",
-      "latest_source_at": "2026-12-13T23:00:00-03:00",
+      "asymmetry": {
+        "flag": false,
+        "note": ""
+      },
+      "latest_source_at": "2026-12-14T03:30:00-03:00"
+    },
+    {
+      "id": "reduz-evasao-licenciaturas-professores-numero",
+      "segment": "educacao",
+      "title": "Evasão em licenciaturas reduz número de professores no Brasil",
+      "summary": "Isso seria suficiente para suprir 70% da carência de formação de docentes projetada para os anos de maior demanda da próxima década, segundo estudo inédito do Movimento Profissão Docent.",
+      "scores": {
+        "cobertura": 2.0,
+        "destaque": 5,
+        "persistencia": 4,
+        "peso_voce": 10
+      },
+      "score": 5.0,
+      "outlets": [
+        {
+          "name": "Estadão",
+          "url": "https://www.estadao.com.br/brasil/estadao-podcasts/noticia-no-seu-tempo-evasao-em-licenciaturas-tira-do-brasil-22-mil-professores-por-ano/",
+          "camp": "centro",
+          "position": "editoria"
+        }
+      ],
+      "asymmetry": {
+        "flag": false,
+        "note": ""
+      },
+      "latest_source_at": "2026-12-14T03:00:52-03:00"
+    },
+    {
+      "title": "Percy Jackson no teatro: musical protagonizado por João Lucas estreia no Rio em janeiro; veja como comprar",
+      "segment": "rio",
+      "summary": "Os fãs de Percy Jackson já têm programa marcado para as férias de verão. Depois de atrair mais de 38 mil espectadores em São Paulo, o musical “Percy Jackson , O Ladrão de Raios” chega ao Rio de Janeiro para uma temporada de um mês, a partir de 14 de janeiro de 2027, no Teatro Multiplan, no VillageMall, na Barra. Na versão brasileira, o cantor João Lucas assume o papel do jovem semideus, enquanto Igor Rickli interpreta Poseidon e Quíron.",
+      "outlets": [
+        {
+          "name": "O Globo",
+          "url": "https://oglobo.globo.com/rioshow/infantil/guia/percy-jackson-no-teatro-musical-protagonizado-por-joao-lucas-estreia-no-rio-em-janeiro-veja-como-comprar.ghtml",
+          "camp": "centro",
+          "position": "editoria"
+        }
+      ],
+      "id": "reserva-comprar-estreia-jackson-janeiro-joao-lucas-musical",
+      "latest_source_at": "2026-12-14T03:30:00-03:00",
       "scores": {
         "cobertura": 2.0,
         "destaque": 5,
@@ -1156,10 +797,93 @@
       "score": 5.0
     },
     {
-      "id": "tragedia-humana-gaza-critica-israel",
+      "id": "adolescentes-perfis-criancas-cobra-judicial-exibir-alvara-me",
+      "segment": "ciencia",
+      "title": "Meta cobra alvará judicial de pais para exibir crianças e adolescentes em perfis; entenda",
+      "summary": "Por Giovana Kebian (Folhapress) , Influenciadores que publicam imagens de crianças e adolescentes nas redes sociais receberam notificações da Meta para apresentar, em até 20 dias, um alvará judicial que autorize a exibição dos menores nos perfis. Quem não entregar o documento poderá ter a conta bloqueada no Brasil. A Meta começou a notificar influenciadores que publicam imagens de crianças e adolescentes nas redes sociais para exigir a apresentação de um alvará judicial que autorize a exposição dos menores.",
+      "scores": {
+        "cobertura": 5.0,
+        "destaque": 5,
+        "persistencia": 4,
+        "peso_voce": 6
+      },
+      "score": 5.0,
+      "outlets": [
+        {
+          "name": "ICL Notícias",
+          "url": "https://iclnoticias.com.br/meta-cobra-alvara-judicial-de-pais/",
+          "camp": "esquerda",
+          "position": "editoria"
+        },
+        {
+          "name": "Diário do Nordeste",
+          "url": "https://diariodonordeste.verdesmares.com.br/ultima-hora/pais/meta-notifica-perfis-no-brasil-e-exige-alvara-judicial-para-postar-criancas-nas-redes-sociais-1.3811669",
+          "camp": "regional",
+          "position": "editoria"
+        },
+        {
+          "name": "Revista Oeste",
+          "url": "https://revistaoeste.com/tecnologia/meta-exige-autorizacao-judicial-para-pais-que-exibem-filhos-nas-redes/",
+          "camp": "direita",
+          "position": "editoria",
+          "via": "coleta"
+        }
+      ],
+      "asymmetry": {
+        "flag": false,
+        "note": ""
+      },
+      "latest_source_at": "2026-12-13T19:27:51-03:00"
+    },
+    {
+      "id": "pcc-suspeito-litoral-preso-foragido-ligacao-paraguai",
       "segment": "internacional",
-      "title": "Novo governo de Israel critica \"tragédia humana\" em Gaza",
-      "summary": "Ministro do Exterior Yair Lapid diz que situação de palestinos \"não contribui em nada para a segurança de Israel\" e critica \"colonos terroristas\", mas descarta a criação de um Estado palestino \"nos próximos anos\".",
+      "title": "Foragido do Paraguai suspeito de ligação com o PCC é preso no litoral de SP",
+      "summary": "Homem era procurado por tráfico de drogas e foi abordado pela PM em Caraguatatuba; ele teria fugido da prisão em novembro deste ano. A Polícia Militar Rodoviária de São Paulo prendeu, no sábado 12, um homem suspeito de integrar o Primeiro Comando da Capital (PCC). Identificado como Rafael de Souza Baptista, ele estava foragido de um presídio do Paraguai , onde cumpria pena por tráfico de drogas.",
+      "scores": {
+        "cobertura": 6.0,
+        "destaque": 6,
+        "persistencia": 4,
+        "peso_voce": 3
+      },
+      "score": 4.9,
+      "outlets": [
+        {
+          "name": "CNN Brasil",
+          "url": "https://www.cnnbrasil.com.br/nacional/sudeste/sp/foragido-do-paraguai-suspeito-de-ligacao-com-o-pcc-e-preso-no-litoral-de-sp/",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "R7",
+          "url": "https://noticias.r7.com/cidades/homem-suspeito-de-integrar-pcc-e-preso-no-litoral-norte-de-sp-apos-fugir-de-prisao-no-paraguai-13122026/",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "Pleno.News",
+          "url": "https://pleno.news/brasil/suspeito-de-integrar-o-pcc-e-preso-apos-fugir-de-prisao-no-paraguai.html",
+          "camp": "direita",
+          "position": "editoria"
+        },
+        {
+          "name": "Revista Oeste",
+          "url": "https://revistaoeste.com/brasil/suspeito-de-integrar-o-pcc-e-preso-em-sp-depois-de-fugir-de-presidio-no-paraguai/",
+          "camp": "direita",
+          "position": "editoria"
+        }
+      ],
+      "asymmetry": {
+        "flag": true,
+        "note": "Teve destaque na direita (Pleno.News, Revista Oeste) e não apareceu nos portais de esquerda e centro-esquerda da coleta."
+      },
+      "latest_source_at": "2026-12-14T00:34:00-03:00"
+    },
+    {
+      "id": "madrid-vini-osasuna-goleia-golaco-real-liga",
+      "segment": "esportes",
+      "title": "Com golaço de Vini Jr., Real Madrid goleia Osasuna na La Liga",
+      "summary": "O Real Madrid dominou o Osasuna neste domingo no Santiago Bernabéu e com um golaço de Vini Jr . goleou por 5 a 0 pela 16ª rodada de La Liga. O time de José Mourinho chegou aos 40 pontos, 8 atrás do líder Barcelona. O Osasuna, que vinha de quatro jogos de invencibilidade, permanece com 19, na 12ª posição.",
       "scores": {
         "cobertura": 6.0,
         "destaque": 5,
@@ -1169,27 +893,27 @@
       "score": 4.7,
       "outlets": [
         {
-          "name": "UOL",
-          "url": "https://noticias.uol.com.br/ultimas-noticias/deutschewelle/2026/12/13/novo-governo-de-israel-critica-tragedia-humana-em-gaza.htm",
-          "camp": "centro-esquerda",
+          "name": "Meia Hora",
+          "url": "https://www.meiahora.com.br/esportes/2026/12/amp/7331308-vini-jr-marca-golaco-e-da-assistencia-em-goleada-do-real-madrid-sobre-o-osasuna.html",
+          "camp": "rio",
           "position": "editoria"
         },
         {
-          "name": "DW Brasil",
-          "url": "https://www.dw.com/pt-br/novo-governo-de-israel-critica-tragédia-humana-em-gaza/a-80213922?maca=bra-rss-br-all-1030-xml-mrss",
-          "camp": "internacional",
-          "position": "editoria"
-        },
-        {
-          "name": "O Povo",
-          "url": "https://www.opovo.com.br/noticias/mundo/2026/12/14/novo-governo-de-israel-critica-quottragedia-humana-quot-em-gaza.html",
-          "camp": "regional",
-          "position": "editoria"
-        },
-        {
-          "name": "Exame",
-          "url": "https://exame.com/mundo/novo-chanceler-de-israel-chama-situacao-em-gaza-de-tragedia/",
+          "name": "BandNews",
+          "url": "https://www.band.com.br/esportes/futebol/futebol-internacional/com-golaco-de-vini-jr-real-madrid-goleia-osasuna-na-la-liga",
           "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "Estadão",
+          "url": "https://www.estadao.com.br/esportes/futebol/vini-jr-marca-golaco-e-da-assistencia-em-goleada-do-real-madrid-sobre-o-osasuna/",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "O Dia",
+          "url": "https://odia.ig.com.br/esporte/2026/12/7331309-vini-jr-marca-e-real-madrid-goleia-osasuna-no-campeonato-espanhol.html",
+          "camp": "rio",
           "position": "editoria"
         }
       ],
@@ -1197,44 +921,37 @@
         "flag": false,
         "note": ""
       },
-      "latest_source_at": "2026-12-14T00:07:59-03:00",
-      "desdobramento": "Atualização com manchete nova nas últimas 12 horas. Já tinha saído em 2026-12-12-06h."
+      "latest_source_at": "2026-12-13T19:26:24-03:00"
     },
     {
-      "id": "acerto-clube-deixa-serie-encaminha-botafogo-edenilson",
+      "id": "edenilson-saida-acerto-clube-encaminha-2027-serie-botafogo",
       "segment": "esportes",
-      "title": "Edenílson encaminha acerto com clube da Série A e deixa o Botafogo",
-      "summary": "Com contrato até o fim deste ano, o meia não está nos planos do Glorioso para a próxima temporada e já está encaminhado com o Juventude.",
+      "title": "Edenílson encaminha saída do Botafogo e acerto com clube da Série A para 2027",
+      "summary": "O meia tem contrato até o fim deste ano.",
       "scores": {
-        "cobertura": 6.0,
+        "cobertura": 5.0,
         "destaque": 5,
         "persistencia": 4,
         "peso_voce": 3
       },
-      "score": 4.7,
+      "score": 4.4,
       "outlets": [
         {
-          "name": "Terra",
-          "url": "https://www.terra.com.br/esportes/botafogo/botafogo-encaminha-compra-milionaria,a7cfd9f74e9174cc66bfd48c0f44338by3cc10ol.html",
-          "camp": "centro",
+          "name": "O Dia",
+          "url": "https://odia.ig.com.br/esporte/botafogo/2026/12/7331284-edenilson-encaminha-acerto-com-clube-da-serie-a-e-deixa-o-botafogo.html",
+          "camp": "rio",
           "position": "editoria"
         },
         {
-          "name": "NSC Total",
-          "url": "https://www.nsctotal.com.br/esportes/aos-36-anos-edenilson-atrai-interesse-de-times-dos-estados-unidos-mas-encaminha-acerto-com-clube-da-serie-a-apos-rebaixamento-do-botafogo",
-          "camp": "regional",
+          "name": "Terra",
+          "url": "https://www.terra.com.br/esportes/futebol/mercado-da-bola/volante-do-botafogo-encaminha-ida-para-disputar-a-serie-a-no-juventude,d199e44ae737e84b4d2d1894c8aba66045kkdl4z.html",
+          "camp": "centro",
           "position": "editoria"
         },
         {
           "name": "Correio Braziliense",
           "url": "https://1news.correiobraziliense.com.br/noticia/915958/esportes/de-saida-do-botafogo-edenilson-esta-por-detalhes-de-fechar-com-clube-da-serie-a-para-2027-13122026",
           "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "O Dia",
-          "url": "https://odia.ig.com.br/esporte/botafogo/2026/12/7331284-edenilson-encaminha-acerto-com-clube-da-serie-a-e-deixa-o-botafogo.html",
-          "camp": "rio",
           "position": "editoria"
         }
       ],
@@ -1267,163 +984,112 @@
       "score": 4.1
     },
     {
-      "id": "final-crown-busca-rayssa-pentacampeonato-classifica-leal-sup",
-      "segment": "esportes",
-      "title": "Rayssa Leal tem quedas consecutivas e fica fora do pódio no SLS Super Crown",
-      "summary": "Zhe Ji/Getty Images Após o tetracampeonato seguido, Rayssa Leal teve duas fortes quedas e ficou fora do pódio do SLS Super Crown 2027 neste domingo (13). Coco Yoshizawa, também do Japão, com 33, e Chloe Covell, da Austrália. Maranhense se machucou durante treinamento na última sexta-feira e competiu com parte da mão imobilizada, mas foi superada pelas rivais.",
-      "scores": {
-        "cobertura": 5.0,
-        "destaque": 4,
-        "persistencia": 4,
-        "peso_voce": 3
-      },
-      "score": 4.1,
-      "outlets": [
-        {
-          "name": "Meia Hora",
-          "url": "https://www.meiahora.com.br/geral/2026/12/7331337-rayssa-leal-termina-em-quarto-lugar-no-sls-super-crown.html",
-          "camp": "rio",
-          "position": "editoria"
-        },
-        {
-          "name": "Gazeta de Alagoas",
-          "url": "https://www.gazetaweb.com/noticias/esportes/nacional/rayssa-leal-tem-quedas-consecutivas-e-fica-fora-do-podio-no-sls-super-crown-965148",
-          "camp": "regional",
-          "position": "editoria"
-        },
-        {
-          "name": "O Dia",
-          "url": "https://odia.ig.com.br/esporte/2026/12/7331288-rayssa-leal-sofre-quedas-e-termina-em-quarto-lugar-no-sls-super-crown.html",
-          "camp": "rio",
-          "position": "editoria",
-          "via": "coleta"
-        }
-      ],
-      "asymmetry": {
-        "flag": false,
-        "note": ""
-      },
-      "latest_source_at": "2026-12-13T18:57:56-03:00",
-      "desdobramento": "Atualização com manchete nova nas últimas 12 horas. Já tinha saído em 2026-12-13-06h."
-    },
-    {
-      "id": "leitor-palmeiras-mas-dramatico-fabrica-mundial-titulos",
-      "segment": "esportes",
-      "title": "'Uma fábrica de títulos, mas sem Mundial; é dramático', diz leitor sobre o Palmeiras",
-      "summary": "Mundial \"Palmeiras desperdiça chances, perde nos pênaltis e não vai à decisão mundial\" (Esporte, 12/12). O Corinthians continua a ser o último clube sul-americano bicampeão mundial, homologado pela Fifa. Títulos da Libertadores e Copa do Brasil coroaram a temporada vitoriosa do Palmeiras, que encerra o ano após a queda precoce no Mundial.",
-      "scores": {
-        "cobertura": 3.5,
-        "destaque": 6,
-        "persistencia": 4,
-        "peso_voce": 3
-      },
-      "score": 4.1,
-      "outlets": [
-        {
-          "name": "Folha de S.Paulo",
-          "url": "https://www1.folha.uol.com.br/paineldoleitor/2026/12/uma-fabrica-de-titulos-mas-sem-mundial-e-dramatico-diz-leitor-sobre-o-palmeiras.shtml",
-          "camp": "centro-esquerda",
-          "position": "editoria"
-        },
-        {
-          "name": "Metrópoles",
-          "url": "https://www.metropoles.com/esportes/palmeiras-encerra-o-ano-com-4-titulos-e-gosto-amargo-apos-queda-no-mundial",
-          "camp": "centro",
-          "position": "editoria"
-        }
-      ],
-      "asymmetry": {
-        "flag": false,
-        "note": ""
-      },
-      "latest_source_at": "2026-12-14T02:00:40-03:00"
-    },
-    {
-      "title": "Turbulências no setor de tecnologia devem provocar novos picos de volatilidade em 2027",
+      "title": "OpenAI usa IA para apresentar soluções a problemas históricos da matemática",
       "segment": "ciencia",
-      "summary": "A tensão entre o medo de ficar de fora dos últimos avanços em inteligência artificial (o sentimento de FOMO, na sigla em inglês para \"fear of missing out\") e as preocupações com a rentabilidade deve persistir em 2027. Esse cenário tende a manter os mercados acionários em geral relativamente tranquilos, mesmo diante de fortes oscilações nos preços de ações individuais. Para ter acesso completo, acesse o link da matéria e faça o seu cadastro.",
+      "summary": "Novos artigos publicados pela desenvolvedora desmonstram possíveis caminhos para resolver problemas matemáticos; estudos ainda precisam de revisão humana.",
       "outlets": [
         {
-          "name": "Valor Econômico",
-          "url": "https://valor.globo.com/financas/noticia/2026/12/13/turbulencias-no-setor-de-tecnologia-devem-provocar-novos-picos-de-volatilidade-em-2027.ghtml",
+          "name": "CNN Brasil",
+          "url": "https://www.cnnbrasil.com.br/economia/money/inteligencia-artificial/openai-usa-ia-para-apresentar-solucoes-a-problemas-historicos-da-matematica/",
           "camp": "centro",
           "position": "editoria"
         }
       ],
-      "id": "reserva-2027-devem-novos-picos-provocar-setor-tecnologia",
-      "latest_source_at": "2026-12-13T16:49:05-03:00",
+      "id": "reserva-apresentar-historicos-matematica-openai-problemas-solucoes-usa",
+      "latest_source_at": "2026-12-14T04:10:25-03:00",
       "scores": {
         "cobertura": 2.0,
-        "destaque": 3,
+        "destaque": 5,
         "persistencia": 4,
         "peso_voce": 6
       },
-      "score": 3.5
+      "score": 4.1
+    },
+    {
+      "id": "paulistao-final-definida-petrobras",
+      "segment": "esportes",
+      "title": "FINAL DO PAULISTÃO F PETROBRAS DEFINIDA!!!! 🏆📲",
+      "summary": "FINAL DO PAULISTÃO F PETROBRAS DEFINIDA!!!! 🏆 O Palmeiras se classificou no pênaltis e enfrentará a Ferroviária pela final do torneio.",
+      "scores": {
+        "cobertura": 3.5,
+        "destaque": 5,
+        "persistencia": 4,
+        "peso_voce": 3
+      },
+      "score": 3.9,
+      "outlets": [
+        {
+          "name": "BandNews",
+          "url": "https://www.band.com.br/esportes/futebol/times/palmeiras/palmeiras-bate-sao-paulo-nos-penaltis-e-esta-na-final-do-paulistao-feminino",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "R7",
+          "url": "https://noticias.r7.com/record-news/final-do-paulistao-f-petrobras-definida-recordnews-shorts-paulistaofpetrobras-noticias-13122026/",
+          "camp": "centro",
+          "position": "editoria"
+        }
+      ],
+      "asymmetry": {
+        "flag": false,
+        "note": ""
+      },
+      "latest_source_at": "2026-12-13T19:01:12-03:00"
     }
   ],
   "x_trends": [
     {
-      "nome": "CAMPEÃ",
-      "volume": 34781,
-      "posicao": 49,
-      "url": "https://x.com/search?q=CAMPE%C3%83",
+      "nome": "WhatsApp",
+      "volume": 273375,
+      "posicao": 1,
+      "url": "https://x.com/search?q=WhatsApp",
       "politico": false,
-      "assunto": "Espanha vence SSL Gold Cup 2026 na vela no Rio de Janeiro",
+      "assunto": "Instabilidade global afeta WhatsApp, Instagram e Facebook",
       "hashtag": "",
-      "sobre": "Seleção espanhola conquistou a SSL Gold Cup 2026 na Baía de Guanabara, superando a França na decisão. Seleção da Itália superou a Espanha por 3 a 1 na final disputada neste domingo (13) no Catar, após eliminar o Brasil nas quartas.",
+      "sobre": "Instagram, WhatsApp e Facebook passam por instabilidade global UOL Notícias.",
       "leitura": "neutro",
       "uso": "Usar o fato da matéria ligada para abrir o comentário, com o enquadramento do programa, sem repetir o título.",
-      "item_id": "eliminado-rio-janeiro-mundial-vela-quartas",
-      "apoio_trend": null,
+      "item_id": null,
+      "apoio_trend": {
+        "title": "Instagram, WhatsApp e Facebook passam por instabilidade global",
+        "summary": "Instagram, WhatsApp e Facebook passam por instabilidade global UOL Notícias",
+        "fonte": {
+          "name": "UOL",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNaGN5TlBEUXlJS0dDc3NsU0pGRzZnQThES3U5Sks1dDRhUVJJdTljaGs2Uk1LaEJvZi0tMnhOb1c0ODZWdzZUODBfUzczb3VlM3ZEdlo4SXhvMlMtRlE3cko0OEtFbldzMllvQmxKY1pVLWVJYk9ER2ZNQWprV3BHM0VnSl9id3owZVVMTHR6c3FjeVVxZXpyNGM5Tk9YcjlrMUhFbVM1SmRLNTFhbjJNLWZOUkZKUkdpOGZMVC1UTkJEUkRhM1Bia0pxeEZQLUd6X1E?oc=5"
+        }
+      },
       "sem_materia": false,
       "fonte": {
-        "name": "CNN Brasil",
-        "url": "https://www.cnnbrasil.com.br/esportes/futebol/italia-e-campea-do-mundial-sub-17-apos-bater-espanha/",
-        "camp": "centro",
-        "position": "editoria"
+        "name": "UOL",
+        "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNaGN5TlBEUXlJS0dDc3NsU0pGRzZnQThES3U5Sks1dDRhUVJJdTljaGs2Uk1LaEJvZi0tMnhOb1c0ODZWdzZUODBfUzczb3VlM3ZEdlo4SXhvMlMtRlE3cko0OEtFbldzMllvQmxKY1pVLWVJYk9ER2ZNQWprV3BHM0VnSl9id3owZVVMTHR6c3FjeVVxZXpyNGM5Tk9YcjlrMUhFbVM1SmRLNTFhbjJNLWZOUkZKUkdpOGZMVC1UTkJEUkRhM1Bia0pxeEZQLUd6X1E?oc=5"
       }
     },
     {
       "nome": "Grande Rio",
       "volume": null,
-      "posicao": 50,
+      "posicao": 47,
       "url": "https://x.com/search?q=Grande%20Rio",
       "politico": false,
-      "assunto": "Buscas continuam por 15 pescadores desaparecidos após naufrágio no RS",
+      "assunto": "Naufrágio no RS: buscas por 15 desaparecidos cobrem área de 6 mil km²",
       "hashtag": "",
-      "sobre": "Operação coordenada pela Marinha e Força Aérea abrange 6 mil km² para encontrar pescadores desaparecidos após naufrágio da embarcação Alalunga V. As buscas pelos 15 pescadores desaparecidos após o naufrágio da embarcação Alalunga V continuam no litoral norte do Rio Grande do Sul.",
+      "sobre": "Marinha e Força Aérea Brasileira atuam juntas nas buscas por desaparecidos no naufrágio da embarcação 'Alalunga V'; itens do barco foram localizados durante o fim de semana. As buscas pelos 15 pescadores desaparecidos depois do naufrágio do barco Alalunga V , no litoral do Rio Grande do Sul, continuam ininterruptamente.",
       "leitura": "neutro",
       "uso": "Usar o fato da matéria ligada para abrir o comentário, com o enquadramento do programa, sem repetir o título.",
-      "item_id": "continuam-buscas-naufragio-pescadores-desaparecidos",
+      "item_id": "cobrem-km2-naufragio-mil-buscas-area-desaparecidos",
       "apoio_trend": null,
       "sem_materia": false,
       "fonte": {
-        "name": "Agência Brasil",
-        "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/naufragio-no-rs-buscas-por-15-pescadores-continuam-neste-domingo",
-        "camp": "estatal",
+        "name": "Revista Oeste",
+        "url": "https://revistaoeste.com/brasil/buscas-por-15-desaparecidos-em-naufragio-no-rs-cobrem-area-maior-que-o-df/",
+        "camp": "direita",
         "position": "editoria"
       }
     },
     {
-      "nome": "Duda",
-      "volume": 90204,
-      "posicao": 3,
-      "url": "https://x.com/search?q=Duda",
-      "politico": false,
-      "assunto": "Duda",
-      "hashtag": "",
-      "sobre": "O termo apareceu entre os assuntos em alta na coleta do X. A origem do movimento não foi confirmada.",
-      "leitura": "neutro",
-      "uso": "",
-      "item_id": null,
-      "apoio_trend": null,
-      "sem_materia": true,
-      "fonte": null
-    },
-    {
       "nome": "Bills",
-      "volume": 87718,
-      "posicao": 8,
+      "volume": 112279,
+      "posicao": 13,
       "url": "https://x.com/search?q=Bills",
       "politico": false,
       "assunto": "Bills",
@@ -1437,9 +1103,73 @@
       "fonte": null
     },
     {
+      "nome": "Chivas",
+      "volume": 225688,
+      "posicao": 17,
+      "url": "https://x.com/search?q=Chivas",
+      "politico": false,
+      "assunto": "Chivas",
+      "hashtag": "",
+      "sobre": "O termo apareceu entre os assuntos em alta na coleta do X. A origem do movimento não foi confirmada.",
+      "leitura": "neutro",
+      "uso": "",
+      "item_id": null,
+      "apoio_trend": null,
+      "sem_materia": true,
+      "fonte": null
+    },
+    {
+      "nome": "Duda",
+      "volume": 90039,
+      "posicao": 5,
+      "url": "https://x.com/search?q=Duda",
+      "politico": false,
+      "assunto": "Duda",
+      "hashtag": "",
+      "sobre": "O termo apareceu entre os assuntos em alta na coleta do X. A origem do movimento não foi confirmada.",
+      "leitura": "neutro",
+      "uso": "",
+      "item_id": null,
+      "apoio_trend": null,
+      "sem_materia": true,
+      "fonte": null
+    },
+    {
+      "nome": "Packers",
+      "volume": 77073,
+      "posicao": 7,
+      "url": "https://x.com/search?q=Packers",
+      "politico": false,
+      "assunto": "Packers",
+      "hashtag": "",
+      "sobre": "O termo apareceu entre os assuntos em alta na coleta do X. A origem do movimento não foi confirmada.",
+      "leitura": "neutro",
+      "uso": "",
+      "item_id": null,
+      "apoio_trend": null,
+      "sem_materia": true,
+      "fonte": null
+    },
+    {
+      "nome": "Cruz Azul",
+      "volume": 125334,
+      "posicao": 19,
+      "url": "https://x.com/search?q=Cruz%20Azul",
+      "politico": false,
+      "assunto": "Cruz Azul",
+      "hashtag": "",
+      "sobre": "O termo apareceu entre os assuntos em alta na coleta do X. A origem do movimento não foi confirmada.",
+      "leitura": "neutro",
+      "uso": "",
+      "item_id": null,
+      "apoio_trend": null,
+      "sem_materia": true,
+      "fonte": null
+    },
+    {
       "nome": "49ers",
-      "volume": 58795,
-      "posicao": 35,
+      "volume": 63850,
+      "posicao": 33,
       "url": "https://x.com/search?q=49ers",
       "politico": false,
       "assunto": "49ers",
@@ -1455,9 +1185,21 @@
   ],
   "x_trends_lista": [
     {
+      "nome": "WhatsApp",
+      "volume": 273375,
+      "url": "https://x.com/search?q=WhatsApp",
+      "politico": false
+    },
+    {
       "nome": "Alfredo",
-      "volume": 40248,
+      "volume": 41885,
       "url": "https://x.com/search?q=Alfredo",
+      "politico": false
+    },
+    {
+      "nome": "Mark Zuckerberg",
+      "volume": null,
+      "url": "https://x.com/search?q=Mark%20Zuckerberg",
       "politico": false
     },
     {
@@ -1468,26 +1210,62 @@
     },
     {
       "nome": "Duda",
-      "volume": 90204,
+      "volume": 90039,
       "url": "https://x.com/search?q=Duda",
       "politico": false
     },
     {
+      "nome": "karlie",
+      "volume": null,
+      "url": "https://x.com/search?q=karlie",
+      "politico": false
+    },
+    {
       "nome": "Packers",
-      "volume": 47569,
+      "volume": 77073,
       "url": "https://x.com/search?q=Packers",
       "politico": false
     },
     {
-      "nome": "#Fantastico",
-      "volume": null,
-      "url": "https://x.com/search?q=%23Fantastico",
+      "nome": "Josh Allen",
+      "volume": 37104,
+      "url": "https://x.com/search?q=Josh%20Allen",
       "politico": false
     },
     {
-      "nome": "Josh Allen",
-      "volume": 19350,
-      "url": "https://x.com/search?q=Josh%20Allen",
+      "nome": "Meu Instagram",
+      "volume": null,
+      "url": "https://x.com/search?q=Meu%20Instagram",
+      "politico": false
+    },
+    {
+      "nome": "#LoveInTheFastLane",
+      "volume": 29959,
+      "url": "https://x.com/search?q=%23LoveInTheFastLane",
+      "politico": false
+    },
+    {
+      "nome": "Instagram e Facebook",
+      "volume": null,
+      "url": "https://x.com/search?q=Instagram%20e%20Facebook",
+      "politico": false
+    },
+    {
+      "nome": "#FabelEntertainment",
+      "volume": 19154,
+      "url": "https://x.com/search?q=%23FabelEntertainment",
+      "politico": false
+    },
+    {
+      "nome": "Bills",
+      "volume": 112279,
+      "url": "https://x.com/search?q=Bills",
+      "politico": false
+    },
+    {
+      "nome": "Matt LaFleur",
+      "volume": null,
+      "url": "https://x.com/search?q=Matt%20LaFleur",
       "politico": false
     },
     {
@@ -1497,33 +1275,15 @@
       "politico": false
     },
     {
-      "nome": "Bills",
-      "volume": 87718,
-      "url": "https://x.com/search?q=Bills",
+      "nome": "Reels",
+      "volume": 31503,
+      "url": "https://x.com/search?q=Reels",
       "politico": false
     },
     {
-      "nome": "#BBB27",
-      "volume": null,
-      "url": "https://x.com/search?q=%23BBB27",
-      "politico": false
-    },
-    {
-      "nome": "Ariela",
-      "volume": null,
-      "url": "https://x.com/search?q=Ariela",
-      "politico": false
-    },
-    {
-      "nome": "#FicaFran",
-      "volume": null,
-      "url": "https://x.com/search?q=%23FicaFran",
-      "politico": false
-    },
-    {
-      "nome": "O WhatsApp",
-      "volume": null,
-      "url": "https://x.com/search?q=O%20WhatsApp",
+      "nome": "Chivas",
+      "volume": 225688,
+      "url": "https://x.com/search?q=Chivas",
       "politico": false
     },
     {
@@ -1533,14 +1293,26 @@
       "politico": false
     },
     {
-      "nome": "Darlin",
+      "nome": "Cruz Azul",
+      "volume": 125334,
+      "url": "https://x.com/search?q=Cruz%20Azul",
+      "politico": false
+    },
+    {
+      "nome": "milla",
       "volume": null,
-      "url": "https://x.com/search?q=Darlin",
+      "url": "https://x.com/search?q=milla",
+      "politico": false
+    },
+    {
+      "nome": "Ariela",
+      "volume": null,
+      "url": "https://x.com/search?q=Ariela",
       "politico": false
     },
     {
       "nome": "Silver Palace",
-      "volume": 18530,
+      "volume": 24709,
       "url": "https://x.com/search?q=Silver%20Palace",
       "politico": false
     },
@@ -1551,27 +1323,15 @@
       "politico": false
     },
     {
-      "nome": "Livinho",
+      "nome": "Darlin",
       "volume": null,
-      "url": "https://x.com/search?q=Livinho",
+      "url": "https://x.com/search?q=Darlin",
       "politico": false
     },
     {
-      "nome": "Marian",
-      "volume": 18555,
-      "url": "https://x.com/search?q=Marian",
-      "politico": false
-    },
-    {
-      "nome": "Tadeu",
+      "nome": "Elain",
       "volume": null,
-      "url": "https://x.com/search?q=Tadeu",
-      "politico": false
-    },
-    {
-      "nome": "Markova",
-      "volume": null,
-      "url": "https://x.com/search?q=Markova",
+      "url": "https://x.com/search?q=Elain",
       "politico": false
     },
     {
@@ -1581,59 +1341,29 @@
       "politico": false
     },
     {
-      "nome": "Fernandinho",
-      "volume": null,
-      "url": "https://x.com/search?q=Fernandinho",
-      "politico": false
-    },
-    {
-      "nome": "sleeping with sirens",
-      "volume": null,
-      "url": "https://x.com/search?q=sleeping%20with%20sirens",
-      "politico": false
-    },
-    {
       "nome": "Otoniel",
       "volume": null,
       "url": "https://x.com/search?q=Otoniel",
       "politico": false
     },
     {
-      "nome": "Marta",
-      "volume": 29691,
-      "url": "https://x.com/search?q=Marta",
-      "politico": false
-    },
-    {
-      "nome": "Breno",
-      "volume": 10536,
-      "url": "https://x.com/search?q=Breno",
-      "politico": false
-    },
-    {
-      "nome": "Paolo Guerrero",
+      "nome": "Livinho",
       "volume": null,
-      "url": "https://x.com/search?q=Paolo%20Guerrero",
+      "url": "https://x.com/search?q=Livinho",
       "politico": false
     },
     {
-      "nome": "Mell",
-      "volume": 23955,
-      "url": "https://x.com/search?q=Mell",
-      "politico": false
-    },
-    {
-      "nome": "Giovana",
+      "nome": "Tadeu",
       "volume": null,
-      "url": "https://x.com/search?q=Giovana",
+      "url": "https://x.com/search?q=Tadeu",
       "politico": false
     },
     {
       "nome": "Faker",
-      "volume": 21311,
+      "volume": 19312,
       "url": "https://x.com/search?q=Faker",
       "politico": false
     }
   ],
-  "portais_na_coleta": 53
+  "portais_na_coleta": 52
 }
