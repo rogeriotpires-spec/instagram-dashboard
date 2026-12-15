@@ -1,49 +1,49 @@
 {
-  "generated": "2026-12-14T05:40:35-03:00",
+  "generated": "2026-12-15T05:40:32-03:00",
   "period": {
-    "start": "2026-12-07",
-    "end": "2026-12-13"
+    "start": "2026-12-08",
+    "end": "2026-12-14"
   },
   "compare": {
-    "start": "2026-11-30",
-    "end": "2026-12-06"
+    "start": "2026-12-01",
+    "end": "2026-12-07"
   },
-  "headline": "Na semana de 07 a 13/12/2026, o perfil teve 1.820.274 views, 27.925 shares e 3.867 comentários, com crescimento de 70,3% em views e 108,8% em compartilhamentos comparado à semana anterior.",
+  "headline": "Na semana de 8 a 14/12/2026, houve aumento de 30,6% em views e 153,1% em compartilhamentos, mas queda de 64,8% em comentários.",
   "kpis": [
     {
       "label": "Views recebidas pela conta",
-      "value": "1,82 mi",
-      "delta": "+70,3%",
+      "value": "1,63 mi",
+      "delta": "+30,6%",
       "dir": "up"
     },
     {
       "label": "Novos seguidores",
-      "value": "3.912",
-      "delta": "+636,7%",
+      "value": "4.134",
+      "delta": "+829%",
       "dir": "up"
     },
     {
       "label": "Deixaram de seguir",
-      "value": "247",
-      "delta": "−16,6%",
-      "dir": "up"
+      "value": "363",
+      "delta": "+12%",
+      "dir": "down"
     },
     {
       "label": "Compartilhamentos recebidos",
-      "value": "27.925",
-      "delta": "+108,8%",
+      "value": "27.321",
+      "delta": "+153,1%",
       "dir": "up"
     },
     {
       "label": "Comentários recebidos",
-      "value": "3.867",
-      "delta": "−43,1%",
+      "value": "2.205",
+      "delta": "−64,8%",
       "dir": "down"
     },
     {
       "label": "Alcance médio por dia",
-      "value": "104 mil",
-      "delta": "+827,4%",
+      "value": "113 mil",
+      "delta": "+1254,6%",
       "dir": "up"
     }
   ],
@@ -52,11 +52,12 @@
       "title": "O que funcionou",
       "status": "good",
       "status_label": "Repetir",
-      "diagnosis": "O post DgtByxsNrri do dia 08/12 às 19h teve 743.342 views e 16.212 compartilhamentos, impulsionando o desempenho da semana. A mediana de views dos reels foi alta (12.160).",
+      "diagnosis": "O post do dia 8/12 às 19h teve 771.469 views e 16.390 compartilhamentos, impulsionando o crescimento da semana.",
       "actions": [
-        "Publique reels no horário das 19h.",
-        "Aposte em temas políticos com forte apelo.",
-        "Reforce chamadas para compartilhamento."
+        "Continue produzindo reels políticos no horário das 19h.",
+        "Explore temas semelhantes ao post de maior sucesso.",
+        "Incentive compartilhamentos com chamadas claras.",
+        "Mantenha frequência de 9 posts semanais."
       ],
       "posts": [
         "DgtByxsNrri"
@@ -66,43 +67,46 @@
       "title": "O que não funcionou",
       "status": "warn",
       "status_label": "Ajustar",
-      "diagnosis": "Alguns reels como Dgqc7_Wttpl (411 views) e Dg56GXJyuFS (1.892 views) tiveram desempenho muito baixo, indicando que nem todo conteúdo está engajando.",
+      "diagnosis": "Comentários caíram 64,8%, mesmo com aumento de views e compartilhamentos, indicando menor debate.",
       "actions": [
-        "Revise temas e formatos dos reels com baixo desempenho.",
-        "Teste horários alternativos para esses conteúdos.",
-        "Avalie duração e edição dos vídeos."
-      ],
-      "posts": [
-        "Dgqc7_Wttpl",
-        "Dg56GXJyuFS"
-      ]
-    },
-    {
-      "title": "Maior aumento: Shares",
-      "status": "good",
-      "status_label": "Repetir",
-      "diagnosis": "Compartilhamentos subiram 108,8%, com destaque para DgtByxsNrri com 16.212 shares, mostrando que o público está mais ativo em distribuir o conteúdo.",
-      "actions": [
-        "Continue criando conteúdo viral e compartilhável.",
-        "Use chamadas para ação claras.",
-        "Explore temas atuais e polêmicos."
-      ],
-      "posts": [
-        "DgtByxsNrri"
-      ]
-    },
-    {
-      "title": "Maior queda: Comentários",
-      "status": "bad",
-      "status_label": "Ajustar",
-      "diagnosis": "Comentários caíram 43,1%, mesmo com posts como Dg4uOr9tlym com 478 comentários, indicando que a queda foi geral e precisa ser revertida.",
-      "actions": [
-        "Incentive perguntas e debates nos posts.",
-        "Responda comentários para estimular mais interação.",
-        "Crie conteúdos que provoquem opinião."
+        "Estimule perguntas e debates nos posts.",
+        "Use legendas que convidem à interação.",
+        "Responda comentários para aumentar engajamento.",
+        "Teste formatos que favoreçam comentários."
       ],
       "posts": [
         "Dg4uOr9tlym"
+      ]
+    },
+    {
+      "title": "Maior aumento: Novos seguidores",
+      "status": "good",
+      "status_label": "Repetir",
+      "diagnosis": "Novos seguidores cresceram 829%, chegando a 4.134 em 6 dias, mostrando boa atração de público.",
+      "actions": [
+        "Continue com temas que atraem seguidores.",
+        "Aposte em conteúdos opinativos e atuais.",
+        "Promova interações para fidelizar seguidores.",
+        "Monitore crescimento para ajustar estratégias."
+      ],
+      "posts": [
+        "DgtByxsNrri",
+        "Dg4uOr9tlym"
+      ]
+    },
+    {
+      "title": "Maior aumento: Alcance médio diário",
+      "status": "good",
+      "status_label": "Repetir",
+      "diagnosis": "Alcance médio diário subiu 1.254,6%, alcançando 113.106 contas, ampliando visibilidade.",
+      "actions": [
+        "Publique em horários de maior alcance.",
+        "Invista em reels com temas políticos.",
+        "Use recursos visuais para atrair atenção.",
+        "Analise dados para manter crescimento."
+      ],
+      "posts": [
+        "DgtByxsNrri"
       ]
     }
   ],

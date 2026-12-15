@@ -1,47 +1,47 @@
 {
-  "generated": "2026-12-14T05:40:35-03:00",
+  "generated": "2026-12-15T05:40:32-03:00",
   "dias": 90,
   "period": {
-    "start": "2026-09-15",
-    "end": "2026-12-13"
+    "start": "2026-09-16",
+    "end": "2026-12-14"
   },
-  "compare": "2026-06-17 a 2026-09-14",
-  "headline": "No período de 90 dias, o perfil alcançou 40.938.559 views, 827.930 shares e 71.083 comentários, com crescimento de 126,3% em views e 2.632% em compartilhamentos, além de 2.129% em comentários.",
+  "compare": "2026-06-18 a 2026-09-15",
+  "headline": "Nos últimos 90 dias, views aumentaram 121,3%, compartilhamentos 2.495,6% e novos seguidores 1.641,4%, com alcance médio diário 114,8% maior.",
   "kpis": [
     {
       "label": "Views recebidas pela conta",
-      "value": "40,94 mi",
-      "delta": "+126,3%",
+      "value": "40,8 mi",
+      "delta": "+121,3%",
       "dir": "up"
     },
     {
       "label": "Novos seguidores",
-      "value": "52.137",
-      "delta": "+1690,4%",
+      "value": "52.329",
+      "delta": "+1641,4%",
       "dir": "up"
     },
     {
       "label": "Deixaram de seguir",
-      "value": "3.633",
-      "delta": "+3393,3%",
+      "value": "3.794",
+      "delta": "+3035,5%",
       "dir": "down"
     },
     {
       "label": "Compartilhamentos recebidos",
       "value": "828 mil",
-      "delta": "+2632%",
+      "delta": "+2495,6%",
       "dir": "up"
     },
     {
       "label": "Comentários recebidos",
-      "value": "71.083",
-      "delta": "+2129%",
+      "value": "70.828",
+      "delta": "+1811,2%",
       "dir": "up"
     },
     {
       "label": "Salvamentos recebidos",
       "value": "102 mil",
-      "delta": "+2273,3%",
+      "delta": "+2028,3%",
       "dir": "up"
     }
   ],
@@ -50,55 +50,62 @@
       "title": "O que funcionou",
       "status": "good",
       "status_label": "Repetir",
-      "diagnosis": "Posts como Dd8pQedtGZL com 1.237.992 views e 39.599 compartilhamentos impulsionaram o crescimento expressivo. O aumento em todos os indicadores mostra forte engajamento.",
+      "diagnosis": "Posts como \"Fica a reflexão.\" com 1.237.992 views e 39.599 compartilhamentos impulsionaram crescimento expressivo.",
       "actions": [
-        "Mantenha a produção de conteúdo opinativo e político.",
-        "Aposte em formatos variados, incluindo imagens e reels.",
-        "Estimule compartilhamentos e comentários."
+        "Mantenha foco em posts opinativos e de alta qualidade.",
+        "Aposte em imagens e reels com temas políticos e opinião.",
+        "Explore horários variados para alcançar mais público.",
+        "Incentive compartilhamentos e salvamentos."
       ],
       "posts": [
-        "Dd8pQedtGZL"
+        "Dd8pQedtGZL",
+        "De8Q_S9MAJt"
       ]
     },
     {
       "title": "O que não funcionou",
       "status": "warn",
       "status_label": "Ajustar",
-      "diagnosis": "Alguns reels como Dgqc7_Wttpl tiveram desempenho muito baixo, com apenas 411 views, indicando necessidade de ajustes em certos conteúdos.",
+      "diagnosis": "Alguns reels tiveram baixo desempenho, como o de 7/12 com 420 views, indicando necessidade de ajustes.",
       "actions": [
-        "Revise temas e formatos de posts com baixo desempenho.",
-        "Teste novos horários e estilos de edição.",
-        "Avalie feedback dos seguidores."
+        "Revise conteúdos de baixo desempenho para entender falhas.",
+        "Teste novos formatos e abordagens.",
+        "Aumente frequência para melhorar presença.",
+        "Analise feedbacks para melhorias."
       ],
       "posts": [
         "Dgqc7_Wttpl"
       ]
     },
     {
-      "title": "Maior aumento: Shares",
+      "title": "Maior aumento: Compartilhamentos",
       "status": "good",
       "status_label": "Repetir",
-      "diagnosis": "Compartilhamentos cresceram 2.632%, com posts como DfZXNLStwXv alcançando 49.450 shares, mostrando grande viralização.",
+      "diagnosis": "Compartilhamentos cresceram 2.495,6%, ampliando muito o alcance orgânico.",
       "actions": [
-        "Continue criando conteúdo viral e compartilhável.",
-        "Use chamadas para ação claras.",
-        "Explore temas atuais e polêmicos."
+        "Continue criando conteúdos que incentivem compartilhamentos.",
+        "Use temas atuais e polêmicos para viralizar.",
+        "Inclua chamadas para ação claras.",
+        "Monitore posts com maior compartilhamento para replicar."
       ],
       "posts": [
-        "DfZXNLStwXv"
+        "Dd8pQedtGZL"
       ]
     },
     {
-      "title": "Maior queda: Nenhum indicador negativo relevante",
+      "title": "Maior aumento: Salvamentos",
       "status": "good",
       "status_label": "Repetir",
-      "diagnosis": "Todos os indicadores apresentaram crescimento expressivo, indicando que a estratégia atual está funcionando bem.",
+      "diagnosis": "Salvamentos subiram 2.028,3%, mostrando que o público valoriza o conteúdo para consulta futura.",
       "actions": [
-        "Mantenha a consistência e qualidade do conteúdo.",
-        "Continue monitorando o desempenho para ajustes finos.",
-        "Aposte em inovação para manter o crescimento."
+        "Produza conteúdos educativos e opinativos.",
+        "Incentive salvar posts com legendas estratégicas.",
+        "Explore temas de interesse duradouro.",
+        "Monitore salvamentos para ajustar temas."
       ],
-      "posts": []
+      "posts": [
+        "Dd8pQedtGZL"
+      ]
     }
   ]
 }

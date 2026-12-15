@@ -1,17 +1,17 @@
 {
-  "generated": "2026-12-14T05:40:35-03:00",
+  "generated": "2026-12-15T05:40:32-03:00",
   "dias": 1,
   "period": {
-    "start": "2026-12-13",
-    "end": "2026-12-13"
+    "start": "2026-12-14",
+    "end": "2026-12-14"
   },
   "compare": "média dos 7 dias anteriores",
-  "headline": "No dia 13/12/2026, o Instagram teve 137.836 views, 2.213 compartilhamentos e 600 comentários, com queda de 45,1% em views e aumento de 20,2% em comentários em relação à média da semana anterior.",
+  "headline": "No dia 14/12/2026, o post único teve 49.944 views, queda de 23,7% em relação à média da semana anterior.",
   "kpis": [
     {
       "label": "Views recebidas pela conta",
-      "value": "138 mil",
-      "delta": "−45,1%",
+      "value": "199 mil",
+      "delta": "−23,7%",
       "dir": "down"
     },
     {
@@ -28,79 +28,82 @@
     },
     {
       "label": "Compartilhamentos recebidos",
-      "value": "2.213",
-      "delta": "−42%",
+      "value": "2.053",
+      "delta": "−48,7%",
       "dir": "down"
     },
     {
       "label": "Comentários recebidos",
-      "value": "600",
-      "delta": "+20,2%",
-      "dir": "up"
+      "value": "256",
+      "delta": "−53,7%",
+      "dir": "down"
     },
     {
       "label": "Contas com interação por dia",
-      "value": "11.052",
-      "delta": "−31,2%",
+      "value": "8.532",
+      "delta": "−49,7%",
       "dir": "down"
     }
   ],
   "cards": [
     {
       "title": "O que funcionou",
-      "status": "good",
-      "status_label": "Repetir",
-      "diagnosis": "O post Dg4uOr9tlym às 08h com 60.406 views, 564 compartilhamentos e 478 comentários foi destaque, gerando alto engajamento. O aumento de 20,2% nos comentários indica que o público está interagindo mais.",
+      "status": "warn",
+      "status_label": "Ajustar",
+      "diagnosis": "O único post do dia foi um reel sobre política com 49.944 views e 402 compartilhamentos, mostrando bom alcance apesar da queda geral.",
       "actions": [
-        "Publique mais reels com temas políticos pela manhã.",
-        "Estimule comentários com perguntas no conteúdo.",
-        "Use formatos similares ao post de maior engajamento."
+        "Mantenha foco em reels com temas políticos.",
+        "Aposte em horários matutinos como 7h para publicação.",
+        "Explore formatos que gerem mais compartilhamentos.",
+        "Analise o conteúdo para reduzir queda de engajamento."
       ],
       "posts": [
-        "Dg4uOr9tlym"
+        "Dg7MF1VBT4T"
       ]
     },
     {
       "title": "O que não funcionou",
       "status": "bad",
-      "status_label": "Ajustar",
-      "diagnosis": "Houve queda de 45,1% em views e 42% em compartilhamentos no dia, com posts como Dg56GXJyuFS e Dg34PGQMPOy apresentando baixo alcance e poucos compartilhamentos.",
+      "status_label": "Atenção",
+      "diagnosis": "Houve queda de 48,7% em compartilhamentos e 53,7% em comentários, indicando menor engajamento no dia.",
       "actions": [
-        "Evite publicar reels muito curtos com baixa retenção.",
-        "Reavalie horários de publicação à noite.",
-        "Teste novos temas para aumentar alcance e compartilhamento."
+        "Incentive chamadas para ação nos posts.",
+        "Teste conteúdos que estimulem comentários.",
+        "Revise temas para maior interação.",
+        "Aumente frequência para melhorar alcance."
       ],
       "posts": [
-        "Dg56GXJyuFS",
-        "Dg34PGQMPOy"
+        "Dg7MF1VBT4T"
       ]
     },
     {
-      "title": "Maior aumento: Comentários",
-      "status": "good",
-      "status_label": "Repetir",
-      "diagnosis": "Os comentários subiram 20,2% no dia, impulsionados pelo post Dg4uOr9tlym com 478 comentários, mostrando que o público está mais engajado em debates.",
-      "actions": [
-        "Incentive debates e perguntas nos posts.",
-        "Responda comentários para aumentar interação.",
-        "Use temas polêmicos para estimular comentários."
-      ],
-      "posts": [
-        "Dg4uOr9tlym"
-      ]
-    },
-    {
-      "title": "Maior queda: Shares",
+      "title": "Maior queda: Alcance médio diário",
       "status": "bad",
-      "status_label": "Ajustar",
-      "diagnosis": "Compartilhamentos caíram 42%, com posts recentes acumulando poucas shares, como Dg56GXJyuFS com apenas 6 compartilhamentos.",
+      "status_label": "Atenção",
+      "diagnosis": "O alcance médio diário caiu 30%, impactando visibilidade dos posts.",
       "actions": [
-        "Crie chamadas mais fortes para compartilhamento.",
-        "Use conteúdos que gerem identificação e vontade de compartilhar.",
-        "Analise formatos que geram mais shares."
+        "Ajuste estratégias para ampliar alcance.",
+        "Invista em parcerias para aumentar exposição.",
+        "Use hashtags relevantes e atuais.",
+        "Monitore horários de pico para postagem."
       ],
       "posts": [
-        "Dg56GXJyuFS"
+        "Dg7MF1VBT4T"
+      ]
+    },
+    {
+      "title": "Maior queda: Contas com interação média diária",
+      "status": "bad",
+      "status_label": "Atenção",
+      "diagnosis": "Contas interagindo caíram 49,7%, mostrando menos envolvimento do público.",
+      "actions": [
+        "Crie conteúdos interativos e enquetes.",
+        "Responda comentários para estimular diálogo.",
+        "Promova lives para engajamento direto.",
+        "Avalie feedbacks para melhorias."
+      ],
+      "posts": [
+        "Dg7MF1VBT4T"
       ]
     }
   ]
