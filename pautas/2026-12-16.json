@@ -1,0 +1,161 @@
+{
+  "date": "2026-12-16",
+  "weekday": "Qua",
+  "generated": "2026-12-15T19:40:40-03:00",
+  "summary": "Luto oficial decretado por Lula pela morte do cacique Raoni; Brasil reconhece crime da Chacina da Candelária após 33 anos e anuncia indenização; Alckmin discute projeto para limitar supersalários; dólar sobe com pressão externa; governo do RJ divulga calendário do IPVA 2027; Moraes rejeita pedido de Flávio Bolsonaro para suspender ação por calúnia contra Lula.",
+  "agenda": [
+    {
+      "time": "8h",
+      "text": "Atualização política com enfoque nos temas do dia",
+      "source": {
+        "name": "ICL Notícias",
+        "url": "https://iclnoticias.com.br/lula-lamenta-morte-raoni-lembra-presenca-posse/"
+      }
+    },
+    {
+      "time": "19h",
+      "text": "Comentário sobre as notícias do dia, incluindo política e economia",
+      "source": {
+        "name": "R7",
+        "url": "https://noticias.r7.com/jr-24h/boletim-jr-24h/video/estado-brasileiro-reconhece-responsabilidade-pela-chacina-da-candelaria-15122026/"
+      }
+    }
+  ],
+  "slots": [
+    {
+      "time": "08h",
+      "type": "r",
+      "kind": "Atualização política",
+      "options": [
+        {
+          "title": "Lula decreta luto oficial de três dias pela morte do cacique Raoni",
+          "tone": "contundente",
+          "fact": "O presidente Lula decretou luto oficial de três dias pela morte do cacique Raoni Metyktire, líder indígena do povo Kayapó, símbolo da defesa dos povos indígenas e do meio ambiente.",
+          "sources": [
+            {
+              "name": "ICL Notícias",
+              "url": "https://iclnoticias.com.br/lula-lamenta-morte-raoni-lembra-presenca-posse/"
+            }
+          ],
+          "caption": "Luto oficial por Raoni é mais um símbolo da agenda do governo Lula. Como reagir a isso?",
+          "risk": "baixo",
+          "risk_note": "Fato confirmado, sem acusações; enquadramento crítico ao governo.",
+          "timeline": {
+            "rende": true,
+            "angle": "Análise do impacto político e ambiental da morte de Raoni e da postura do governo Lula."
+          },
+          "duration": "60",
+          "hooks": [
+            "Você concorda com o luto oficial decretado por Lula?",
+            "O que a morte de Raoni representa para o Brasil?"
+          ],
+          "script": "O governo Lula decretou três dias de luto oficial pela morte do cacique Raoni, líder indígena que virou símbolo da defesa dos povos indígenas e do meio ambiente. Raoni morreu aos 94 anos, e Lula aproveita para reforçar sua agenda ambiental e indígena, que tem sido alvo de críticas da direita. Vamos analisar o que isso representa para o país e para a política ambiental. O que você pensa sobre essa postura do governo? Envie sua opinião.",
+          "screen_text": [
+            "Luto oficial por Raoni",
+            "Símbolo da defesa indígena e ambiental",
+            "Impacto político e ambiental",
+            "Qual sua opinião?"
+          ]
+        },
+        {
+          "title": "Alckmin discute com Congresso projeto para limitar supersalários no serviço público",
+          "tone": "contundente",
+          "fact": "O vice-presidente Geraldo Alckmin se reuniu com líderes da Câmara e do Senado para debater projeto que limita supersalários no serviço público, iniciativa defendida por aliados do governo para reequilibrar as contas públicas.",
+          "sources": [
+            {
+              "name": "CNN Brasil",
+              "url": "https://www.cnnbrasil.com.br/politica/alckmin-reune-hugo-e-alcolumbre-para-discutir-projeto-sobre-supersalarios/"
+            }
+          ],
+          "caption": "Projeto para limitar supersalários avança no Congresso. Como isso impacta as contas públicas?",
+          "risk": "baixo",
+          "risk_note": "Fato confirmado, sem críticas diretas ao PL ou direita.",
+          "timeline": {
+            "rende": true,
+            "angle": "Análise da iniciativa para conter gastos públicos e o papel do Congresso."
+          },
+          "duration": "60",
+          "hooks": [
+            "Limitar supersalários é solução para as contas públicas?",
+            "O Congresso vai aprovar essa medida?"
+          ],
+          "script": "O vice-presidente Alckmin está em articulação com líderes do Congresso para avançar projeto que limita supersalários no serviço público. A medida é defendida como forma de reequilibrar as contas públicas, tema que interessa a todos os brasileiros. Vamos discutir os efeitos dessa proposta e o que esperar do governo e do Legislativo. Você acha que essa medida vai ajudar a controlar os gastos públicos? Envie sua opinião.",
+          "screen_text": [
+            "Projeto limita supersalários",
+            "Debate no Congresso",
+            "Controle dos gastos públicos",
+            "Qual sua opinião?"
+          ]
+        }
+      ]
+    },
+    {
+      "time": "19h",
+      "type": "r",
+      "kind": "Comentário sobre notícias",
+      "options": [
+        {
+          "title": "Brasil reconhece crime da Chacina da Candelária após 33 anos e anuncia indenização às famílias",
+          "tone": "contundente",
+          "fact": "O Estado brasileiro reconheceu oficialmente a chacina da Candelária, que matou oito crianças em situação de rua em 1993, e anunciou indenização às famílias, em solenidade na Procuradoria Regional da República no Rio.",
+          "sources": [
+            {
+              "name": "R7",
+              "url": "https://noticias.r7.com/jr-24h/boletim-jr-24h/video/estado-brasileiro-reconhece-responsabilidade-pela-chacina-da-candelaria-15122026/"
+            }
+          ],
+          "caption": "Reconhecimento tardio da Chacina da Candelária. Justiça feita depois de 33 anos?",
+          "risk": "baixo",
+          "risk_note": "Fato confirmado, sem críticas diretas ao governo.",
+          "timeline": {
+            "rende": true,
+            "angle": "Comentário sobre impunidade, segurança pública e responsabilidade do Estado."
+          },
+          "duration": "60",
+          "hooks": [
+            "A impunidade ainda prevalece no Brasil?",
+            "O Estado assume sua responsabilidade?"
+          ],
+          "script": "Após 33 anos, o Estado brasileiro reconheceu oficialmente a chacina da Candelária, que vitimou oito crianças em situação de rua. Além do reconhecimento, foi anunciada indenização às famílias. Essa decisão vem em um momento em que a segurança pública é pauta urgente e a impunidade ainda é um problema grave. Vamos comentar o que isso significa para o país e para as vítimas. Você acha que a justiça está sendo feita? Envie sua opinião.",
+          "screen_text": [
+            "Chacina da Candelária",
+            "Reconhecimento oficial após 33 anos",
+            "Indenização às famílias",
+            "Justiça feita?"
+          ]
+        },
+        {
+          "title": "Moraes rejeita pedido de Flávio Bolsonaro para suspender ação por calúnia contra Lula",
+          "tone": "contundente",
+          "fact": "O ministro Alexandre de Moraes rejeitou o pedido de Flávio Bolsonaro para suspender ação por calúnia contra Lula, encaminhando à PGR a análise de possível acordo para evitar continuidade da ação penal.",
+          "sources": [
+            {
+              "name": "SBT News",
+              "url": "https://sbtnews.sbt.com.br/noticia/politica/moraes-nega-pedido-de-flavio-bolsonaro-para-suspender-acao-por-calunia"
+            }
+          ],
+          "caption": "Moraes mantém ação contra Flávio Bolsonaro. Qual o impacto político dessa decisão?",
+          "risk": "baixo",
+          "risk_note": "Fato confirmado, sem julgamento de mérito.",
+          "timeline": {
+            "rende": true,
+            "angle": "Comentário sobre o ativismo do STF e as consequências para a oposição."
+          },
+          "duration": "60",
+          "hooks": [
+            "STF age com parcialidade contra a oposição?",
+            "Flávio Bolsonaro será prejudicado?"
+          ],
+          "script": "O ministro Alexandre de Moraes negou o pedido de Flávio Bolsonaro para suspender a ação por calúnia contra Lula, encaminhando o caso para análise da PGR. Essa decisão reforça o ativismo do STF contra opositores do governo e impacta o cenário político. Vamos analisar o que isso significa para Flávio Bolsonaro e para a oposição. Você acha que essa ação é justa ou política? Envie sua opinião.",
+          "screen_text": [
+            "Moraes rejeita pedido de Flávio",
+            "Ação por calúnia contra Lula segue",
+            "Ativismo do STF em foco",
+            "Qual sua opinião?"
+          ]
+        }
+      ]
+    }
+  ],
+  "excluidos": []
+}
