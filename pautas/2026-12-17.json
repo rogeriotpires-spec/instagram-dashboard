@@ -1,0 +1,133 @@
+{
+  "date": "2026-12-17",
+  "weekday": "Qui",
+  "generated": "2026-12-16T19:40:38-03:00",
+  "summary": "Escala 5x2 começa a valer nesta quarta-feira após decisão do STF; Senado aprova punição a bancos que negarem serviços a políticos; STF valida Lei da Dosimetria que pode beneficiar Bolsonaro; análise da conjuntura política e social com foco em segurança e justiça.",
+  "agenda": [
+    {
+      "time": "8h",
+      "text": "Reel sobre início da escala 5x2 e impacto para trabalhadores e empresas",
+      "source": {
+        "name": "Gazeta de Alagoas",
+        "url": "https://www.gazetaweb.com/noticias/politica/stf-conclui-julgamento-e-por-maioria-mantem-inicio-da-5x2-nesta-quarta-feira-965552"
+      }
+    },
+    {
+      "time": "20h",
+      "text": "Análise da validação da Lei da Dosimetria pelo STF e consequências para a política nacional",
+      "source": {
+        "name": "Gazeta do Povo",
+        "url": "https://www.gazetadopovo.com.br/republica/stf-valida-lei-da-dosimetria-e-abre-caminho-para-reduzir-pena-de-bolsonaro/"
+      }
+    }
+  ],
+  "slots": [
+    {
+      "time": "08h",
+      "type": "r",
+      "kind": "Política e sociedade",
+      "options": [
+        {
+          "title": "STF mantém início da escala 5x2 a partir desta quarta-feira",
+          "tone": "contundente",
+          "fact": "O Supremo Tribunal Federal decidiu por maioria que a escala 5x2 substitui a antiga 6x1, garantindo dois dias de descanso remunerado por semana a partir de 16/12, apesar de pressão para adiamento.",
+          "sources": [
+            {
+              "name": "Gazeta de Alagoas",
+              "url": "https://www.gazetaweb.com/noticias/politica/stf-conclui-julgamento-e-por-maioria-mantem-inicio-da-5x2-nesta-quarta-feira-965552"
+            }
+          ],
+          "caption": "A nova escala 5x2 começa a valer para trabalhadores em todo o país. Você concorda com essa mudança?",
+          "risk": "baixo",
+          "risk_note": "Decisão judicial confirmada, sem controvérsias legais.",
+          "timeline": {
+            "rende": false,
+            "motivo": "Reel informativo curto sobre decisão judicial."
+          },
+          "duration": "30",
+          "script": "O STF confirmou: a escala 5x2 começa a valer a partir desta quarta-feira, substituindo a antiga 6x1. Trabalhadores terão direito a dois dias de descanso remunerado por semana. A decisão é importante para garantir direitos e melhorar a qualidade de vida. Você concorda com essa mudança? Envie sua opinião.",
+          "screen_text": [
+            "STF confirma escala 5x2\nDois dias de descanso por semana\nComeça nesta quarta-feira"
+          ]
+        },
+        {
+          "title": "Senado aprova punição a bancos que negarem serviços a políticos",
+          "tone": "contundente",
+          "fact": "O Senado aprovou projeto que pune bancos que se recusarem a abrir contas ou conceder crédito a pessoas politicamente expostas, com multa diária para instituições que descumprirem prazos.",
+          "sources": [
+            {
+              "name": "Exame",
+              "url": "https://exame.com/brasil/senado-aprova-projeto-que-restringe-recusa-de-servicos-bancarios-a-politicos-e-autoridades/"
+            }
+          ],
+          "caption": "Bancos terão que atender políticos sem negar serviços. Você acha essa medida justa?",
+          "risk": "baixo",
+          "risk_note": "Projeto aprovado pelo Senado, sem questionamento judicial imediato.",
+          "timeline": {
+            "rende": false,
+            "motivo": "Reel informativo curto sobre aprovação legislativa."
+          },
+          "duration": "30",
+          "script": "O Senado aprovou projeto que pune bancos que negarem serviços a políticos, como abertura de contas e concessão de crédito. A medida prevê multa diária para os bancos que descumprirem os prazos. Essa decisão protege pessoas politicamente expostas contra abusos. Você acha essa medida justa? Comente e compartilhe.",
+          "screen_text": [
+            "Senado pune bancos\nQue negarem serviços a políticos\nMulta diária prevista"
+          ]
+        }
+      ]
+    },
+    {
+      "time": "20h",
+      "type": "r",
+      "kind": "Análise de conjuntura",
+      "options": [
+        {
+          "title": "STF valida Lei da Dosimetria que reduz pena de condenados por tentativa de golpe",
+          "tone": "contundente",
+          "fact": "O Supremo Tribunal Federal validou a Lei da Dosimetria que reduz penas de condenados pela invasão dos Poderes em 8 de janeiro de 2023, decisão que pode beneficiar o ex-presidente Jair Bolsonaro.",
+          "sources": [
+            {
+              "name": "Gazeta do Povo",
+              "url": "https://www.gazetadopovo.com.br/republica/stf-valida-lei-da-dosimetria-e-abre-caminho-para-reduzir-pena-de-bolsonaro/"
+            }
+          ],
+          "caption": "STF abre caminho para redução de pena de Bolsonaro. Qual sua opinião sobre essa decisão?",
+          "risk": "baixo",
+          "risk_note": "Decisão judicial confirmada, sem condenação criminal nova.",
+          "timeline": {
+            "rende": true,
+            "angle": "Análise da decisão do STF e seus impactos políticos e jurídicos, com foco na defesa da legalidade e crítica ao ativismo judicial."
+          },
+          "duration": "60",
+          "script": "O STF validou a Lei da Dosimetria que reduz a pena de condenados pela tentativa de golpe em 8 de janeiro de 2023. Essa decisão pode beneficiar o ex-presidente Jair Bolsonaro, que foi condenado nesse processo. O presidente do STF, Edson Fachin, votou contra trecho que prevê progressão de regime mais rápida, mas a maioria manteve a validade da lei. Essa decisão é um marco para a justiça e a segurança jurídica no país. Qual sua opinião sobre essa decisão? Envie sua mensagem.",
+          "screen_text": [
+            "STF valida Lei da Dosimetria\nRedução de pena para condenados\nImpacto direto para Bolsonaro"
+          ]
+        },
+        {
+          "title": "Análise da conjuntura política: decisões do STF e avanços legislativos",
+          "tone": "contundente",
+          "fact": "O cenário político mostra decisões importantes do STF e avanços no Congresso, como a punição a bancos e a mudança na escala de trabalho, refletindo a luta por direitos e segurança jurídica.",
+          "sources": [
+            {
+              "name": "Revista Oeste",
+              "url": "https://revistaoeste.com/politica/camara-aprova-mp-que-preve-ate-r-15-bi-para-desenrola-3-0/"
+            }
+          ],
+          "caption": "O que essas decisões significam para o Brasil conservador? Sua opinião importa.",
+          "risk": "baixo",
+          "risk_note": "Análise baseada em fatos confirmados e decisões públicas.",
+          "timeline": {
+            "rende": true,
+            "angle": "Análise crítica sobre o ativismo do STF e a atuação do Congresso, com foco na defesa da direita conservadora."
+          },
+          "duration": "60",
+          "script": "Nesta análise da conjuntura política, destacamos as recentes decisões do STF, como a validação da Lei da Dosimetria, e os avanços legislativos no Congresso, incluindo a punição a bancos que negam serviços a políticos e a adoção da escala 5x2. Essas medidas reforçam a importância da segurança jurídica e da defesa dos direitos dos trabalhadores e da classe política. Vamos discutir o que isso significa para o Brasil conservador. Envie sua opinião e compartilhe.",
+          "screen_text": [
+            "Análise política e jurídica\nDecisões do STF e Congresso\nImpactos para o Brasil conservador"
+          ]
+        }
+      ]
+    }
+  ],
+  "excluidos": []
+}
