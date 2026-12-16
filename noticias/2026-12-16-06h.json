@@ -1,22 +1,103 @@
 {
-  "collected_at": "2026-12-16T04:21:23-03:00",
-  "generated": "2026-12-16T04:24:07-03:00",
+  "collected_at": "2026-12-16T05:00:45-03:00",
+  "generated": "2026-12-16T05:04:03-03:00",
   "gerador": "ia",
-  "modelo": "gpt-4.1-mini",
-  "headline": "Senado aprova projeto que pune bancos por negar conta a políticos; STF valida Lei da Dosimetria que reduz pena de condenados por atos de 8 de janeiro; STF mantém início da escala de trabalho 5x2 para esta quarta-feira",
+  "modelo": "gpt-4.1-mini, gpt-4.1",
+  "headline": "Escala 5x2 começa a valer nesta quarta-feira; Senado aprova punição a bancos que negarem serviços a políticos; STF valida Lei da Dosimetria que reduz pena de condenados por tentativa de golpe",
   "top": [
-    "dosimetria-atos-reduz-valida-condenados-lei-stf-janeiro",
-    "bancos-politicos-negar-senado-pune-conta-aprova-projeto",
+    "nesta-feira-valer-quarta-escala-comeca-5x2",
+    "politicos-negarem-punicao-senado-servicos-bancos-aprova",
     "pgr-escala-inicio-5x2-defende-adiamento",
-    "nao-g20-final-divulgada-declaracao-assina-eua",
-    "pedia-acao-turno-stf-janeiro-extingue-rio"
+    "tentativa-lei-stf-condenados-pena-dosimetria-golpe-valida",
+    "turno-extingue-acao-stf-pedia-janeiro-rio"
   ],
   "items": [
     {
-      "id": "bancos-politicos-negar-senado-pune-conta-aprova-projeto",
+      "id": "nesta-feira-valer-quarta-escala-comeca-5x2",
       "segment": "politica",
-      "title": "Senado aprova projeto que pune bancos por negar conta a políticos",
-      "summary": "O Senado aprovou projeto que prevê punições administrativas a bancos que se recusarem a abrir ou manter contas ou conceder empréstimos a políticos. A medida alcança parlamentares e autoridades dos Três Poderes. O texto foi aprovado em votação simbólica, mas a oposição solicitou que os votos fossem computados individualmente.",
+      "title": "Escala 5x2 começa a valer nesta quarta-feira",
+      "summary": "A mudança substitui a escala 6x1 e garante dois dias de descanso remunerado por semana. A decisão do STF confirmou o início da nova escala a partir de quarta-feira. STF fechou votação na noite de 3ª (15/12) e decidiu, por maioria, que a escala 5x2 começa a ser aplicada no país a partir desta 4ª (16/12).",
+      "scores": {
+        "cobertura": 10,
+        "destaque": 8,
+        "persistencia": 4,
+        "peso_voce": 10
+      },
+      "score": 8.3,
+      "outlets": [
+        {
+          "name": "Gazeta de Alagoas",
+          "url": "https://www.gazetaweb.com/noticias/politica/stf-conclui-julgamento-e-por-maioria-mantem-inicio-da-5x2-nesta-quarta-feira-965552",
+          "camp": "regional",
+          "position": "editoria"
+        },
+        {
+          "name": "Diário de Pernambuco",
+          "url": "https://www.diariodepernambuco.com.br/amp/brasil/2026/12/11731649-stf-forma-maioria-e-escala-5x2-inicia-nesta-quarta-feira-16.html",
+          "camp": "regional",
+          "position": "editoria"
+        },
+        {
+          "name": "Folha de Londrina",
+          "url": "https://www.folhadelondrina.com.br/politica/maioria-do-stf-mantem-para-quarta-16-inicio-da-escala-5x2-3330353e.html",
+          "camp": "regional",
+          "position": "editoria"
+        },
+        {
+          "name": "Metrópoles",
+          "url": "https://www.metropoles.com/brasil/entenda-o-que-muda-com-a-escala-5x2-que-passa-a-vigorar-nesta-4a-16-12",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "Estado de Minas",
+          "url": "https://www.em.com.br/economia/2026/12/7555117-escala-5x2-entra-em-vigor-nesta-quarta-16-veja-regras-de-transicao-e-prazos.html",
+          "camp": "regional",
+          "position": "editoria"
+        },
+        {
+          "name": "Correio do Povo",
+          "url": "https://www.correiodopovo.com.br/not%C3%ADcias/pol%C3%ADtica/stf-forma-maioria-para-manter-inicio-da-escala-5x2-nesta-quarta-feira-1.1773189",
+          "camp": "regional",
+          "position": "editoria"
+        },
+        {
+          "name": "UOL",
+          "url": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/15/stf-tem-maioria-para-transicao-a-escala-5x2-comecar-na-quarta-feira.ghtm",
+          "camp": "centro-esquerda",
+          "position": "editoria"
+        },
+        {
+          "name": "Valor Econômico",
+          "url": "https://valor.globo.com/legislacao/noticia/2026/12/16/na-escala-5x2-que-comeca-a-valer-nesta-quarta-feriado-conta-como-folga.ghtml",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "CBN",
+          "url": "https://cbn.globo.com/politica/noticia/2026/12/15/stf-forma-maioria-para-manter-inicio-da-escala-5x2-nesta-quarta-feira-16.ghtml",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "ND Mais",
+          "url": "https://ndmais.com.br/transportes/vai-ter-paralisacao-de-onibus-em-florianopolis-nesta-quarta-feira/",
+          "camp": "regional",
+          "position": "editoria",
+          "via": "coleta"
+        }
+      ],
+      "asymmetry": {
+        "flag": false,
+        "note": ""
+      },
+      "latest_source_at": "2026-12-16T04:30:54-03:00"
+    },
+    {
+      "id": "politicos-negarem-punicao-senado-servicos-bancos-aprova",
+      "segment": "politica",
+      "title": "Senado aprova punição a bancos que negarem serviços a políticos",
+      "summary": "O Senado aprovou projeto que pune bancos que se recusarem a abrir contas ou conceder crédito a pessoas politicamente expostas. A medida prevê multa diária para bancos que descumprirem prazos para recurso e abertura ou manutenção de contas. O texto foi aprovado em votação simbólica, mas a oposição solicitou que os votos fossem computados individualmente.",
       "scores": {
         "cobertura": 9.3,
         "destaque": 8,
@@ -26,26 +107,26 @@
       "score": 8.1,
       "outlets": [
         {
-          "name": "R7",
-          "url": "https://noticias.r7.com/jr-24h/boletim-jr-24h/video/camara-aprova-nova-versao-do-desenrola-e-senado-avanca-projeto-que-protege-politicos-de-bancos-16122026/",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
           "name": "Exame",
           "url": "https://exame.com/brasil/senado-aprova-projeto-que-restringe-recusa-de-servicos-bancarios-a-politicos-e-autoridades/",
           "camp": "centro",
           "position": "editoria"
         },
         {
-          "name": "Valor Econômico",
-          "url": "https://valor.globo.com/financas/noticia/2026/12/15/senado-aprova-pl-que-aplica-sanes-administrativas-a-bancos-por-discriminao-contra-pessoas-politicamente-expostas.ghtml",
+          "name": "UOL",
+          "url": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/15/senado-aprova-multa-a-bancos-por-negar-abrir-conta-a-politicos-veja-votos.ghtm",
+          "camp": "centro-esquerda",
+          "position": "editoria"
+        },
+        {
+          "name": "R7",
+          "url": "https://noticias.r7.com/jr-24h/boletim-jr-24h/video/camara-aprova-nova-versao-do-desenrola-e-senado-avanca-projeto-que-protege-politicos-de-bancos-16122026/",
           "camp": "centro",
           "position": "editoria"
         },
         {
           "name": "CNN Brasil",
-          "url": "https://www.cnnbrasil.com.br/politica/veja-como-senado-votou-no-texto-que-pune-bancos-por-negar-conta-a-politicos/",
+          "url": "https://www.cnnbrasil.com.br/politica/senado-aprova-projeto-que-pune-bancos-por-negar-conta-a-politicos/",
           "camp": "centro",
           "position": "editoria"
         },
@@ -56,21 +137,21 @@
           "position": "editoria"
         },
         {
-          "name": "Gazeta do Povo",
-          "url": "https://www.gazetadopovo.com.br/republica/senado-aprova-punicao-a-bancos-que-negarem-servicos-a-politicos-e-pessoas-ligadas-a-eles/",
-          "camp": "direita",
-          "position": "editoria"
-        },
-        {
           "name": "Revista Oeste",
           "url": "https://revistaoeste.com/politica/senado-aprova-projeto-que-protege-politicos-de-restricoes-bancarias/",
           "camp": "direita",
           "position": "editoria"
         },
         {
-          "name": "UOL",
-          "url": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/15/senado-aprova-multa-a-bancos-por-negar-abrir-conta-a-politicos-veja-votos.ghtm",
-          "camp": "centro-esquerda",
+          "name": "Gazeta do Povo",
+          "url": "https://www.gazetadopovo.com.br/republica/senado-aprova-punicao-a-bancos-que-negarem-servicos-a-politicos-e-pessoas-ligadas-a-eles/",
+          "camp": "direita",
+          "position": "editoria"
+        },
+        {
+          "name": "Valor Econômico",
+          "url": "https://valor.globo.com/financas/noticia/2026/12/15/senado-aprova-pl-que-aplica-sanes-administrativas-a-bancos-por-discriminao-contra-pessoas-politicamente-expostas.ghtml",
+          "camp": "centro",
           "position": "editoria"
         }
       ],
@@ -81,24 +162,18 @@
       "latest_source_at": "2026-12-16T01:02:04-03:00"
     },
     {
-      "id": "dosimetria-atos-reduz-valida-condenados-lei-stf-janeiro",
+      "id": "tentativa-lei-stf-condenados-pena-dosimetria-golpe-valida",
       "segment": "politica",
-      "title": "STF valida Lei da Dosimetria que reduz pena de condenados por atos de 8 de janeiro",
-      "summary": "STF conclui julgamento e valida Lei da Dosimetria que pode beneficiar o ex-presidente Jair Bolsonaro. Ministros apresentam divergências sobre a aplicação das novas regras; redução para o ex-presidente não será automática.",
+      "title": "STF valida Lei da Dosimetria que reduz pena de condenados por tentativa de golpe",
+      "summary": "O Supremo Tribunal Federal validou a Lei da Dosimetria que reduz penas de condenados pela invasão dos Poderes em 8 de janeiro de 2023. O presidente do STF, Edson Fachin, votou contra trecho que prevê progressão de regime mais rápida. A decisão pode beneficiar o ex-presidente Jair Bolsonaro.",
       "scores": {
-        "cobertura": 8.7,
+        "cobertura": 9.3,
         "destaque": 8,
         "persistencia": 4,
         "peso_voce": 10
       },
-      "score": 7.9,
+      "score": 8.1,
       "outlets": [
-        {
-          "name": "Gazeta do Povo",
-          "url": "https://www.gazetadopovo.com.br/republica/stf-valida-lei-da-dosimetria-e-abre-caminho-para-reduzir-pena-de-bolsonaro/",
-          "camp": "direita",
-          "position": "editoria"
-        },
         {
           "name": "CartaCapital",
           "url": "https://www.cartacapital.com.br/justica/fachin-abre-divergencia-e-vota-para-derrubar-trecho-da-dosimetria-que-reduz-a-pena-de-bolsonaro/",
@@ -106,8 +181,38 @@
           "position": "editoria"
         },
         {
+          "name": "Gazeta do Povo",
+          "url": "https://www.gazetadopovo.com.br/republica/stf-valida-lei-da-dosimetria-e-abre-caminho-para-reduzir-pena-de-bolsonaro/",
+          "camp": "direita",
+          "position": "editoria"
+        },
+        {
+          "name": "Valor Econômico",
+          "url": "https://valor.globo.com/politica/noticia/2026/12/15/fachin-diverge-e-vota-para-derrubar-regra-sobre-progresso-de-regime-da-lei-da-dosimetria.ghtml",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "ICL Notícias",
+          "url": "https://iclnoticias.com.br/fachin-abre-divergencia-lei-dosimetria/",
+          "camp": "esquerda",
+          "position": "editoria"
+        },
+        {
           "name": "Veja",
           "url": "https://veja.abril.com.br/politica/por-8-votos-a-2-stf-valida-lei-da-dosimetria-que-pode-beneficiar-bolsonaro/",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "O Globo",
+          "url": "https://oglobo.globo.com/blogs/malu-gaspar/post/2026/12/pena-de-debora-do-batom-pode-cair-pela-metade-apos-stf-confirmar-dosimetria.ghtml",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "CNN Brasil",
+          "url": "https://www.cnnbrasil.com.br/politica/dosimetria-o-que-pode-mudar-nas-penas-de-bolsonaro-e-outros-condenados/",
           "camp": "centro",
           "position": "editoria"
         },
@@ -123,73 +228,76 @@
         "flag": false,
         "note": ""
       },
-      "latest_source_at": "2026-12-16T04:00:00-03:00"
+      "latest_source_at": "2026-12-16T02:30:51-03:00"
     },
     {
       "id": "pgr-escala-inicio-5x2-defende-adiamento",
       "segment": "politica",
-      "title": "STF mantém início da escala de trabalho 5x2 para esta quarta-feira",
-      "summary": "O Supremo Tribunal Federal formou maioria para manter o início da escala de trabalho 5x2, com cinco dias de trabalho e dois de folga, a partir desta quarta-feira. O voto do relator, ministro Flávio Dino, foi seguido pela maioria dos ministros. Em sessão virtual, ministros acompanham o voto de Dino, mas flexibilizam algumas regras previstas para o período de transição de um ano.",
+      "title": "Maioria do STF mantém início da escala 5x2",
+      "summary": "O STF formou maioria para manter o início da escala 5x2 nesta quarta-feira. A decisão flexibiliza algumas regras previstas para o período de transição de um ano. A discussão envolvia ações apresentadas por entidades empresariais da indústria e do comércio que questionam esse prazo para a adaptação das empresas e estão pedindo mais tempo para cumprir as novas exigências da jornada.",
       "scores": {
         "cobertura": 10,
-        "destaque": 5,
+        "destaque": 6,
         "persistencia": 4,
         "peso_voce": 10
       },
-      "score": 7.5,
+      "score": 7.8,
       "outlets": [
         {
-          "name": "Portal iG",
-          "url": "https://ultimosegundo.ig.com.br/brasil/2026-12-15/stf-forma-maioria-para-manter-inicio-da-escala-5x2-nesta-quarta.html",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "Diário de Pernambuco",
-          "url": "https://www.diariodepernambuco.com.br/amp/brasil/2026/12/11731649-stf-forma-maioria-e-escala-5x2-inicia-nesta-quarta-feira-16.html",
-          "camp": "regional",
-          "position": "editoria"
-        },
-        {
-          "name": "CBN",
-          "url": "https://cbn.globo.com/politica/noticia/2026/12/15/stf-forma-maioria-para-manter-inicio-da-escala-5x2-nesta-quarta-feira-16.ghtml",
+          "name": "BandNews",
+          "url": "https://www.band.com.br/politica/saiba-como-votou-cada-ministro-na-decisao-sobre-inicio-da-escala-5x2",
           "camp": "centro",
           "position": "editoria"
         },
         {
           "name": "Gazeta de Alagoas",
-          "url": "https://www.gazetaweb.com/noticias/politica/stf-conclui-julgamento-e-por-maioria-mantem-inicio-da-5x2-nesta-quarta-feira-965552",
+          "url": "https://www.gazetaweb.com/noticias/politica/5x2-apos-maioria-no-stf-fux-diverge-e-vota-para-adiar-inicio-da-escala-965537",
           "camp": "regional",
           "position": "editoria"
         },
         {
-          "name": "JOTA",
-          "url": "https://www.jota.info/trabalho/stf-forma-maioria-para-manter-16-de-dezembro-como-inicio-do-regime-de-transicao-da-5x2",
+          "name": "R7",
+          "url": "https://noticias.r7.com/jr-na-tv/stf-ja-tem-maioria-de-votos-para-manter-calendario-da-escala-5-por-2-jr24h-shorts-16122026/",
           "camp": "centro",
           "position": "editoria"
         },
         {
-          "name": "Correio do Povo",
-          "url": "https://www.correiodopovo.com.br/not%C3%ADcias/pol%C3%ADtica/stf-forma-maioria-para-manter-inicio-da-escala-5x2-nesta-quarta-feira-1.1773189",
-          "camp": "regional",
-          "position": "editoria"
-        },
-        {
-          "name": "Folha de Londrina",
-          "url": "https://www.folhadelondrina.com.br/politica/maioria-do-stf-mantem-para-quarta-16-inicio-da-escala-5x2-3330353e.html",
-          "camp": "regional",
-          "position": "editoria"
-        },
-        {
-          "name": "Jornal do Commercio",
-          "url": "https://jc.uol.com.br/politica/2026/12/15/stf-forma-maioria-para-manter-calendario-de-implementacao-da-nova-jornada.html",
-          "camp": "regional",
+          "name": "Diário do Poder",
+          "url": "https://diariodopoder.com.br/brasil-e-regioes/ttc-brasil/maioria-do-stf-endossa-escala-de-trabalho-eleitoreira-que-ja-provoca-onda-de-demissoes-no-pais",
+          "camp": "direita",
           "position": "editoria"
         },
         {
           "name": "O Dia",
           "url": "https://odia.ig.com.br/brasil/2026/12/7331949-maioria-do-stf-mantem-inicio-da-escala-5x2.html",
           "camp": "rio",
+          "position": "editoria"
+        },
+        {
+          "name": "Correio do Povo",
+          "url": "https://www.correiodopovo.com.br/not%C3%ADcias/pol%C3%ADtica/stf-forma-maioria-para-manter-inicio-da-escala-5x2-nesta-quarta-feira-1.1773189",
+          "camp": "regional",
+          "position": "editoria",
+          "via": "coleta"
+        },
+        {
+          "name": "Diário de Pernambuco",
+          "url": "https://www.diariodepernambuco.com.br/amp/brasil/2026/12/11731649-stf-forma-maioria-e-escala-5x2-inicia-nesta-quarta-feira-16.html",
+          "camp": "regional",
+          "position": "editoria",
+          "via": "coleta"
+        },
+        {
+          "name": "Folha de Londrina",
+          "url": "https://www.folhadelondrina.com.br/politica/maioria-do-stf-mantem-para-quarta-16-inicio-da-escala-5x2-3330353e.html",
+          "camp": "regional",
+          "position": "editoria",
+          "via": "coleta"
+        },
+        {
+          "name": "CBN",
+          "url": "https://cbn.globo.com/politica/noticia/2026/12/15/stf-forma-maioria-para-manter-inicio-da-escala-5x2-nesta-quarta-feira-16.ghtml",
+          "camp": "centro",
           "position": "editoria",
           "via": "coleta"
         }
@@ -198,14 +306,14 @@
         "flag": false,
         "note": ""
       },
-      "latest_source_at": "2026-12-15T20:08:46-03:00",
+      "latest_source_at": "2026-12-15T23:27:59-03:00",
       "desdobramento": "Atualização com manchete nova nas últimas 12 horas. Já tinha saído em 2026-12-12-06h."
     },
     {
-      "id": "nao-g20-final-divulgada-declaracao-assina-eua",
+      "id": "nao-final-divulgada-declaracao-assina-eua-g20",
       "segment": "internacional",
       "title": "Brasil não assina declaração final do G20 divulgada pelos EUA",
-      "summary": "O Brasil foi o único país entre os 37 participantes que não assinou a declaração final da cúpula do G20 realizada em Miami. O Brasil não aparece como um dos países que assinam o texto divulgado pela Casa Branca nesta terça-feira (15) após a Cúpula do G20 em Miami. Chamado de “Declaração de Doral”, o texto foi publicado no site oficial do governo dos Estados Unidos e assinado por todos os outros países que participaram do encontro, além da União Europeia e da União Africana.",
+      "summary": "O Brasil não assinou a declaração final da cúpula do G20 realizada em Miami. O Itamaraty criticou omissões sobre questões ambientais e tarifas aplicadas pelos EUA. O governo brasileiro não reconhece o documento como declaração oficial do grupo.",
       "scores": {
         "cobertura": 10,
         "destaque": 6,
@@ -215,9 +323,9 @@
       "score": 6.9,
       "outlets": [
         {
-          "name": "A Tarde",
-          "url": "https://atarde.com.br/mundo/eua-deixam-brasil-de-fora-da-declaracao-do-g20-1412799",
-          "camp": "regional",
+          "name": "Portal iG",
+          "url": "https://ultimosegundo.ig.com.br/brasil/2026-12-15/brasil-nao-assina-declaracao-do-g20-divulgada-pelos-eua.html",
+          "camp": "centro",
           "position": "editoria"
         },
         {
@@ -233,51 +341,21 @@
           "position": "editoria"
         },
         {
-          "name": "Agência Brasil",
-          "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/brasil-nao-assina-documento-final-do-g20-divulgado-pela-casa-branca",
-          "camp": "estatal",
-          "position": "editoria"
-        },
-        {
-          "name": "CartaCapital",
-          "url": "https://www.cartacapital.com.br/politica/brasil-diz-que-nao-reconhece-declaracao-do-g20-divulgada-pelo-governo-trump/",
-          "camp": "esquerda",
-          "position": "editoria"
-        },
-        {
           "name": "Veja",
           "url": "https://veja.abril.com.br/mundo/brasil-nao-assina-declaracao-final-do-g20-divulgada-pelos-eua-de-donald-trump/",
           "camp": "centro",
           "position": "editoria"
         },
         {
-          "name": "O Dia",
-          "url": "https://odia.ig.com.br/mundo-e-ciencia/2026/12/7332040-brasil-nao-assina-documento-final-do-g20-divulgado-pela-casa-branca.html",
-          "camp": "rio",
-          "position": "editoria"
-        },
-        {
-          "name": "Diário de Pernambuco",
-          "url": "https://www.diariodepernambuco.com.br/mundo/2026/12/11731664-g20-brasil-foi-unico-participante-que-nao-assinou-declaracao-do-doral.html",
+          "name": "A Tarde",
+          "url": "https://atarde.com.br/mundo/eua-deixam-brasil-de-fora-da-declaracao-do-g20-1412799",
           "camp": "regional",
           "position": "editoria"
         },
         {
-          "name": "Meia Hora",
-          "url": "https://www.meiahora.com.br/geral/2026/12/7332046-brasil-nao-assina-documento-final-do-g20-divulgado-pela-casa-branca.html",
+          "name": "O Dia",
+          "url": "https://odia.ig.com.br/mundo-e-ciencia/2026/12/7332040-brasil-nao-assina-documento-final-do-g20-divulgado-pela-casa-branca.html",
           "camp": "rio",
-          "position": "editoria"
-        },
-        {
-          "name": "Portal iG",
-          "url": "https://ultimosegundo.ig.com.br/brasil/2026-12-15/brasil-nao-assina-declaracao-do-g20-divulgada-pelos-eua.html",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "Brasil 247",
-          "url": "https://www.brasil247.com/brasil/lula-explica-ausencia-em-jantar-de-trump-e-critica-declaracao-final-do-g20/",
-          "camp": "esquerda",
           "position": "editoria"
         },
         {
@@ -288,7 +366,13 @@
         },
         {
           "name": "O Povo",
-          "url": "https://www.opovo.com.br/noticias/mundo/2026/12/15/brasil-nao-assinou-declaracao-porque-nao-se-assina-documento-sem-concordar-diz-lula.html",
+          "url": "https://www.opovo.com.br/noticias/mundo/2026/12/15/vieira-lamentamos-nao-conseguir-consenso-na-declaracao-final-dessa-presidencia-do-g20.html",
+          "camp": "regional",
+          "position": "editoria"
+        },
+        {
+          "name": "Diário de Pernambuco",
+          "url": "https://www.diariodepernambuco.com.br/mundo/2026/12/11731664-g20-brasil-foi-unico-participante-que-nao-assinou-declaracao-do-doral.html",
           "camp": "regional",
           "position": "editoria"
         },
@@ -297,31 +381,96 @@
           "url": "https://cbn.globo.com/politica/noticia/2026/12/15/brasil-nao-assina-a-declaracao-do-g20-pela-casa-branca.ghtml",
           "camp": "centro",
           "position": "editoria"
+        },
+        {
+          "name": "Meia Hora",
+          "url": "https://www.meiahora.com.br/geral/2026/12/7332046-brasil-nao-assina-documento-final-do-g20-divulgado-pela-casa-branca.html",
+          "camp": "rio",
+          "position": "editoria"
+        },
+        {
+          "name": "SBT News",
+          "url": "https://sbtnews.sbt.com.br/noticia/politica/brasil-critica-conducao-do-g20-pelos-eua-e-rejeita-declaracao-final",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "CartaCapital",
+          "url": "https://www.cartacapital.com.br/politica/brasil-nao-assina-declaracao-do-g20-divulgada-pelo-governo-trump/",
+          "camp": "esquerda",
+          "position": "editoria",
+          "via": "coleta"
         }
       ],
       "asymmetry": {
         "flag": false,
         "note": ""
       },
-      "latest_source_at": "2026-12-16T04:07:38-03:00"
+      "latest_source_at": "2026-12-16T02:23:31-03:00"
     },
     {
-      "id": "pedia-acao-turno-stf-janeiro-extingue-rio",
-      "segment": "politica",
-      "title": "STF extingue ação que pedia segundo turno no Rio de Janeiro",
-      "summary": "O Supremo Tribunal Federal (STF) tem placar parcial de 4 a 2 contra a tramitação da ação apresentada pelo PSD que tenta garantir a realização de um segundo turno no Rio de Janeiro entre Douglas Ruas e Eduardo Paes. Nesta terça-feira (15), a ministra Cármen Lúcia acompanhou o relator, Cristiano Zanin, enquanto o ministro Flávio Dino votou a favor da continuidade da discussão, seguindo a divergência aberta por Gilmar Mendes. Os ministros julgam uma Arguição de Descumprimento de Preceito Fundamenta.",
+      "id": "renegociacao-desenrola-dividas-aprova-camara",
+      "segment": "economia",
+      "title": "Câmara aprova “Desenrola 3.0” para renegociação de dívidas",
+      "summary": "Medida Provisória se tornou \"prioridade\" do governo federal antes do fim do ano Legislativo; texto, que vai ao Senado, estendeu a renegociação à classe dos MEIs. A medida autoriza a União a destinar até R$ 15 bilhões à aquisição de dívidas privadas. O texto inclui os microempreendedores individuais (MEIs) entre os beneficiários do programa de renegociação de dívidas do governo federal.",
       "scores": {
-        "cobertura": 6.0,
-        "destaque": 5,
+        "cobertura": 7.0,
+        "destaque": 6,
         "persistencia": 4,
         "peso_voce": 10
       },
-      "score": 6.3,
+      "score": 6.8,
       "outlets": [
         {
-          "name": "O Antagonista",
-          "url": "https://oantagonista.com.br/brasil/stf-forma-maioria-para-rejeitar-acao-do-psd-por-segundo-turno-no-rio/",
-          "camp": "centro-direita",
+          "name": "CNN Brasil",
+          "url": "https://www.cnnbrasil.com.br/politica/camara-aprova-desenrola-3-0-para-renegociacao-de-dividas/",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "Revista Oeste",
+          "url": "https://revistaoeste.com/politica/camara-aprova-mp-que-preve-ate-r-15-bi-para-desenrola-3-0/",
+          "camp": "direita",
+          "position": "editoria"
+        },
+        {
+          "name": "SBT News",
+          "url": "https://sbtnews.sbt.com.br/noticia/economia/comissao-aprova-texto-que-cria-desenrola-3-0-e-prorroga-gas-do-povo",
+          "camp": "centro",
+          "position": "editoria",
+          "via": "coleta"
+        },
+        {
+          "name": "Congresso em Foco",
+          "url": "https://www.congressoemfoco.com.br/noticia/132505/camara-aprova-medida-provisoria-da-terceira-edicao-do-desenrola-brasil",
+          "camp": "centro",
+          "position": "editoria",
+          "via": "coleta"
+        }
+      ],
+      "asymmetry": {
+        "flag": false,
+        "note": ""
+      },
+      "latest_source_at": "2026-12-15T23:38:20-03:00"
+    },
+    {
+      "id": "turno-extingue-acao-stf-pedia-janeiro-rio",
+      "segment": "politica",
+      "title": "STF extingue ação que pedia segundo turno no Rio de Janeiro",
+      "summary": "Placar final da votação foi de 7 votos a favor da rejeição da ação do PSD e 3 contrários. O Supremo Tribunal Federal (STF) tem placar parcial de 4 a 2 contra a tramitação da ação apresentada pelo PSD que tenta garantir a realização de um segundo turno no Rio de Janeiro entre Douglas Ruas e Eduardo Paes. Nesta terça-feira (15), a ministra Cármen Lúcia acompanhou o relator, Cristiano Zanin, enquanto o ministro Flávio Dino votou a favor da continuidade da discussão, seguindo a divergência aberta por Gilmar Mendes.",
+      "scores": {
+        "cobertura": 6.0,
+        "destaque": 6,
+        "persistencia": 4,
+        "peso_voce": 10
+      },
+      "score": 6.5,
+      "outlets": [
+        {
+          "name": "SBT News",
+          "url": "https://sbtnews.sbt.com.br/noticia/politica/stf-extingue-acao-sobre-2-turno-no-rio-de-janeiro",
+          "camp": "centro",
           "position": "editoria"
         },
         {
@@ -331,8 +480,8 @@
           "position": "editoria"
         },
         {
-          "name": "SBT News",
-          "url": "https://sbtnews.sbt.com.br/noticia/politica/stf-extingue-acao-sobre-2-turno-no-rio-de-janeiro",
+          "name": "Poder360",
+          "url": "https://www.poder360.com.br/poder-justica/stf-extingue-acao-por-2o-turno-nas-eleicoes-do-rio-de-janeiro/",
           "camp": "centro",
           "position": "editoria"
         },
@@ -348,222 +497,55 @@
         "flag": false,
         "note": ""
       },
-      "latest_source_at": "2026-12-16T00:15:25-03:00"
+      "latest_source_at": "2026-12-16T04:52:29-03:00"
     },
     {
-      "id": "escala-entra-vigor-desafia-comercio-dias-nove-natal",
-      "segment": "economia",
-      "title": "Escala 5x2 entra em vigor e desafia comércio a nove dias do Natal",
-      "summary": "O comércio precisa se adaptar para atender a demanda do Natal. A nove dias do Natal, a entrada em vigor da escala de trabalho 5x2, nesta quarta-feira, impõe um desafio adicional ao varejo em um dos períodos mais movimentados do ano. Em meio à corrida para abastecer estoques, atender à demanda dos consumidores e garantir a entrega de encomendas, o setor precisa adaptar suas operações à nova jornada, que garante aos trabalhadores formais dois dias de descanso semanal remunerado.",
+      "id": "nao-canada-precisamos-deles-trump-esnoba-mexico-alianca",
+      "segment": "internacional",
+      "title": "‘Não precisamos deles’: Trump esnoba aliança Brasil-México-Canadá",
+      "summary": "O presidente Donald Trump esnobou a aliança criada entre Brasil, México e Canadá, assinada nesta terça-feira em Miami, às margens da cúpula do G20. Os três países que vem sendo assediado por Washington com tarifas e ameaças costuraram uma aproximação para fortalecer suas posições sobre democracia, comércio, recursos naturais e a defesa da soberania. Jamieson Greer afirma que não vê acordo comercial e de minerais críticos como ameaça e diz que Washington manterá sua estratégia de defesa dos interesses econômicos.",
       "scores": {
-        "cobertura": 6.0,
-        "destaque": 5,
+        "cobertura": 8.0,
+        "destaque": 6,
         "persistencia": 4,
-        "peso_voce": 10
-      },
-      "score": 6.3,
-      "outlets": [
-        {
-          "name": "Estado de Minas",
-          "url": "https://www.em.com.br/economia/2026/12/7555117-escala-5x2-entra-em-vigor-nesta-quarta-16-veja-regras-de-transicao-e-prazos.html",
-          "camp": "regional",
-          "position": "editoria"
-        },
-        {
-          "name": "O Globo",
-          "url": "https://oglobo.globo.com/economia/noticia/2026/12/16/escala-5x2-desafia-comercio-a-nove-dias-do-natal-e-setor-usa-vagas-temporarias-para-facilitar-transicao.ghtml",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "O Popular",
-          "url": "https://daqui.opopular.com.br/geral/comercio-goiano-define-regras-para-escala-5x2-1.3492251",
-          "camp": "regional",
-          "position": "editoria"
-        },
-        {
-          "name": "Correio Braziliense",
-          "url": "https://www.correiobraziliense.com.br/brasil/2026/12/7554785-escala-5x2-entra-em-vigor-nesta-quarta-16-veja-regras-e-prazos.html",
-          "camp": "centro",
-          "position": "editoria"
-        }
-      ],
-      "asymmetry": {
-        "flag": false,
-        "note": ""
-      },
-      "latest_source_at": "2026-12-16T04:00:00-03:00"
-    },
-    {
-      "id": "6x1-empresas-fim-escala",
-      "segment": "economia",
-      "title": "Fim da escala 6x1 nas empresas",
-      "summary": "Por Cristiane Gercina (Folhapress) , A CUT (Central Única dos Trabalhadores) se prepara para ir à Justiça contra empresas e empregadores que não adotarem o fim da escala 6×1. A partir desta quarta-feira (16), a carga horária de trabalho será reduzida de 44 horas semanais para 42 horas, com adoção da escala 5×2 -cinco dias […].",
-      "scores": {
-        "cobertura": 6.0,
-        "destaque": 5,
-        "persistencia": 4,
-        "peso_voce": 10
-      },
-      "score": 6.3,
-      "outlets": [
-        {
-          "name": "O Globo",
-          "url": "https://oglobo.globo.com/blogs/miriam-leitao/post/2026/12/de-mudancas-nos-horarios-a-inteligencia-artificial-como-empresas-se-preparam-para-o-fim-da-escala-6x1.ghtml",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "ICL Notícias",
-          "url": "https://iclnoticias.com.br/cut-se-prepara-para-ir-a-justica-contra-empresas-que-nao-adotarem-fim-da-escala-6x1/",
-          "camp": "esquerda",
-          "position": "editoria"
-        },
-        {
-          "name": "O Popular",
-          "url": "https://opopular.com.br/opiniao/artigos/fim-da-escala-6x1-nas-empresas-1.3492277",
-          "camp": "regional",
-          "position": "editoria"
-        },
-        {
-          "name": "Zero Hora (GZH)",
-          "url": "https://gauchazh.clicrbs.com.br/video/fim-da-escala-6x1-gera-duvidas-e-confusao-nas-empresas-cmxp7333a000s01ajmk7mhak6.html",
-          "camp": "regional",
-          "position": "editoria"
-        }
-      ],
-      "asymmetry": {
-        "flag": false,
-        "note": ""
-      },
-      "latest_source_at": "2026-12-15T23:19:42-03:00",
-      "desdobramento": "Atualização com manchete nova nas últimas 12 horas. Já tinha saído em 2026-12-12-06h."
-    },
-    {
-      "id": "andre-rescindir-corinthians-liminar-contrato-obtem",
-      "segment": "seguranca",
-      "title": "Além de Yuri Alberto, veja quem pode deixar o Corinthians em 2027",
-      "summary": "Atacante entrou com uma ação na Justiça para rescindir unilateralmente com o Timão; outros jogadores do elenco podem seguir o mesmo caminho.",
-      "scores": {
-        "cobertura": 6.0,
-        "destaque": 5,
-        "persistencia": 4,
-        "peso_voce": 10
+        "peso_voce": 6
       },
       "score": 6.3,
       "outlets": [
         {
           "name": "CNN Brasil",
-          "url": "https://www.cnnbrasil.com.br/esportes/futebol/corinthians/alem-de-yuri-alberto-veja-quem-pode-deixar-o-corinthians-em-2027/",
+          "url": "https://www.cnnbrasil.com.br/internacional/pacto-entre-brasil-canada-e-mexico-nao-afetara-os-eua-diz-negociador/",
           "camp": "centro",
           "position": "editoria"
         },
         {
-          "name": "SBT News",
-          "url": "https://sbtnews.sbt.com.br/noticia/brasil/justica-suspende-rescisao-e-barra-saida-de-yuri-alberto-do-corinthians",
+          "name": "R7",
+          "url": "https://noticias.r7.com/brasilia/lula-volta-ao-brasil-apos-g20-com-criticas-aos-eua-e-acordo-com-canada-e-mexico-16122026/",
           "camp": "centro",
           "position": "editoria"
         },
         {
-          "name": "CartaCapital",
-          "url": "https://www.cartacapital.com.br/esporte/caso-yuri-alberto-corinthians-aplica-reviravolta-e-promete-negociar-dividas/",
+          "name": "ICL Notícias",
+          "url": "https://iclnoticias.com.br/nao-precisamos-deles-trump-esnoba-alianca-brasil-mexico-canada/",
           "camp": "esquerda",
           "position": "editoria"
         },
         {
-          "name": "O Dia",
-          "url": "https://odia.ig.com.br/esporte/2026/12/7331997-corinthians-trava-rescisao-de-yuri-alberto-especulado-no-flamengo.html",
-          "camp": "rio",
-          "position": "editoria"
-        }
-      ],
-      "asymmetry": {
-        "flag": false,
-        "note": ""
-      },
-      "latest_source_at": "2026-12-16T04:00:42-03:00",
-      "desdobramento": "Atualização com manchete nova nas últimas 12 horas. Já tinha saído em 2026-12-12-06h."
-    },
-    {
-      "id": "prisao-prior-esgota-anos-bbb-recursos-estupro-cumprir",
-      "segment": "seguranca",
-      "title": "Ex-BBB Felipe Prior esgota recursos e terá de cumprir oito anos de prisão por estupro",
-      "summary": "Ex-BBB deve ser intimado a cumprir oito anos de prisão no semiaberto. Criminalista explica quando ele poderá pedir a progressão para o regime aberto.",
-      "scores": {
-        "cobertura": 6.0,
-        "destaque": 5,
-        "persistencia": 4,
-        "peso_voce": 10
-      },
-      "score": 6.3,
-      "outlets": [
-        {
-          "name": "Veja",
-          "url": "https://veja.abril.com.br/brasil/o-que-acontecera-com-felipe-prior-apos-condenacao-definitiva-por-estupro/",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "Meia Hora",
-          "url": "https://www.meiahora.com.br/geral/2026/12/7332020-ex-bbb-felipe-prior-esgota-recursos-e-tera-de-cumprir-oito-anos-de-prisao-por-estupro.html",
-          "camp": "rio",
+          "name": "O Povo",
+          "url": "https://www.opovo.com.br/noticias/mundo/2026/12/16/brasil-mexico-e-canada-anunciam-parceria-estrategica-no-g20.html",
+          "camp": "regional",
           "position": "editoria"
         },
         {
           "name": "Pleno.News",
-          "url": "https://pleno.news/brasil/ex-bbb-esgota-recursos-e-tera-de-cumprir-oito-anos-de-prisao.html",
+          "url": "https://pleno.news/mundo/politica-internacional/donald-trump-diz-que-nao-precisa-do-mexico-e-do-canada.html",
           "camp": "direita",
           "position": "editoria"
         },
         {
-          "name": "Diário de Pernambuco",
-          "url": "https://www.diariodepernambuco.com.br/amp/brasil/2026/12/11731644-ex-bbb-felipe-prior-e-condenado-a-8-anos-por-estupro.html",
-          "camp": "regional",
-          "position": "editoria",
-          "via": "coleta"
-        }
-      ],
-      "asymmetry": {
-        "flag": false,
-        "note": ""
-      },
-      "latest_source_at": "2026-12-15T20:42:00-03:00"
-    },
-    {
-      "id": "remedios-popular-vai-pediatricas-oferecer-farmacia-versoes-m",
-      "segment": "educacao",
-      "title": "Farmácia Popular vai oferecer remédios manipulados em versões pediátricas",
-      "summary": "O Ministério da Saúde prevê iniciar em 2027 a oferta de medicamentos manipulados para crianças pelo Programa Farmácia Popular. A iniciativa permitirá que farmácias credenciadas produzam remédios em doses adequadas ao peso infantil.",
-      "scores": {
-        "cobertura": 6.0,
-        "destaque": 5,
-        "persistencia": 4,
-        "peso_voce": 10
-      },
-      "score": 6.3,
-      "outlets": [
-        {
-          "name": "ICL Notícias",
-          "url": "https://iclnoticias.com.br/farmacia-popular-remedio-manipulado-pediatrico/",
-          "camp": "esquerda",
-          "position": "editoria"
-        },
-        {
-          "name": "O Tempo",
-          "url": "https://www.otempo.com.br/brasil/2026/12/15/farmacia-popular-tera-remedio-manipulado-em-versoes-pediatricas-veja-a-previsao.amp",
-          "camp": "regional",
-          "position": "editoria"
-        },
-        {
-          "name": "Correio do Povo",
-          "url": "https://www.correiodopovo.com.br/not%C3%ADcias/sa%C3%BAde/farmacia-popular-vai-ofertar-medicamentos-manipulados-pediatricos-1.1773276",
-          "camp": "regional",
-          "position": "editoria"
-        },
-        {
-          "name": "Meia Hora",
-          "url": "https://www.meiahora.com.br/geral/2026/12/7332019-farmacia-popular-vai-ofertar-medicamentos-manipulados-pediatricos.html",
-          "camp": "rio",
+          "name": "Exame",
+          "url": "https://exame.com/mundo/o-que-limita-e-o-que-sustenta-a-alianca-de-brasil-mexico-e-canada-anunciada-no-g20/",
+          "camp": "centro",
           "position": "editoria"
         }
       ],
@@ -571,13 +553,13 @@
         "flag": false,
         "note": ""
       },
-      "latest_source_at": "2026-12-15T19:57:10-03:00"
+      "latest_source_at": "2026-12-16T02:17:44-03:00"
     },
     {
-      "id": "centro-gas-valvula-incendio-atinge-aclimacao-cai-energizado",
-      "segment": "seguranca",
-      "title": "Fio energizado cai, atinge válvula de gás e provoca incêndio no Parque da Aclimação, no centro de SP",
-      "summary": "As chamas tiveram início após a queda de um fio energizado. Segundo a equipe do Corpo de Bombeiros que atendeu o chamado, o fogo se propagou ao atingir um válvula da Companhia de Gás de São Paulo (Comgás). A queda de um fio energizado sobre uma válvula de gás da Comgás provocou um incêndio que atingiu parte do Parque da Aclimação , na região central de São Paulo , na noite desta terça-feira (15).",
+      "id": "jabutis-catadores-bilhao-aprova-projeto-camara",
+      "segment": "economia",
+      "title": "Câmara aprova projeto sobre catadores com R$ 1,5 bilhão em “jabutis”",
+      "summary": "Mudanças incluídas na proposta original incluem regras para passagens aéreas, incentivos à cultura, esporte e SUS, além da antecipação de até R$ 3 bilhões do Fundo Social. A Câmara dos Deputados aprovou, na noite desta terça-feira, 15, um projeto originalmente destinado a conceder benefícios tributários à cadeia de reciclagem de resíduos sólidos. O texto, entretanto, recebeu uma série de jabutis legislativos que beneficiam companhias aéreas, projetos financiados pela Lei Rouanet e empresas ligadas à realização da Copa do Mundo Feminina de 2027.",
       "scores": {
         "cobertura": 5.0,
         "destaque": 6,
@@ -587,35 +569,36 @@
       "score": 6.2,
       "outlets": [
         {
-          "name": "Estadão",
-          "url": "https://www.estadao.com.br/sao-paulo/fio-energizado-cai-atinge-valvula-de-gas-e-provoca-incendio-no-parque-da-aclimacao-no-centro-de-sp-npr/",
+          "name": "CNN Brasil",
+          "url": "https://www.cnnbrasil.com.br/politica/camara-aprova-projeto-sobre-catadores-com-r-15-bilhao-em-jabutis/",
           "camp": "centro",
           "position": "editoria"
         },
         {
-          "name": "Folha de S.Paulo",
-          "url": "https://www1.folha.uol.com.br/cotidiano/2026/12/incendio-atinge-parte-do-parque-da-aclimacao-apos-queda-de-fio-energizado.shtml",
-          "camp": "centro-esquerda",
+          "name": "Revista Oeste",
+          "url": "https://revistaoeste.com/politica/camara-aprova-jabutis-beneficios-fiscais/",
+          "camp": "direita",
           "position": "editoria"
         },
         {
-          "name": "Terra",
-          "url": "https://www.terra.com.br/noticias/brasil/cidades/fio-energizado-cai-atinge-valvula-de-gas-e-provoca-incendio-no-parque-da-aclimacao-no-centro-de-sp,22fafaf2bbd052c5e35f255c31623fccjbgyou40.html",
+          "name": "Congresso em Foco",
+          "url": "https://www.congressoemfoco.com.br/noticia/132504/camara-aprova-beneficios-fiscais-para-reciclagem-cultura-e-esporte",
           "camp": "centro",
-          "position": "editoria"
+          "position": "editoria",
+          "via": "coleta"
         }
       ],
       "asymmetry": {
         "flag": false,
         "note": ""
       },
-      "latest_source_at": "2026-12-16T02:47:47-03:00"
+      "latest_source_at": "2026-12-15T23:05:08-03:00"
     },
     {
-      "id": "alerj-deficit-bilhoes-aprova-orcamento-2027-rio",
-      "segment": "educacao",
+      "id": "orcamento-bilhoes-2027-deficit-alerj-rio-aprova",
+      "segment": "rio",
       "title": "Alerj aprova orçamento do Rio com déficit de R$ 12 bilhões para 2027",
-      "summary": "A construção de novas unidades de saúde, a ampliação da rede municipal de ensino e investimentos em mobilidade urbana estão entre as ações contempladas no orçamento de Salvador para 2027. A proposta, aprovada pela Câmara Municipal nesta terça-feira, 15, estabelece receitas e despesas de R$ 15,77 bilhões e será encaminhada ao prefeito Bruno Reis para sanção.Entre as áreas que concentram os maiores volumes de recursos estão saúde e educação.",
+      "summary": "A previsão de déficit foi reduzida para R$ 12,29 bilhões. O orçamento é o primeiro do governo Douglas Ruas. A construção de novas unidades de saúde, a ampliação da rede municipal de ensino e investimentos em mobilidade urbana estão entre as ações contempladas no orçamento de Salvador para 2027.",
       "scores": {
         "cobertura": 5.0,
         "destaque": 6,
@@ -651,48 +634,62 @@
       "latest_source_at": "2026-12-15T18:38:52-03:00"
     },
     {
-      "id": "justica-rio-homens-refens-monges-mosteiro-mantem-presos",
-      "segment": "rio",
-      "title": "Justiça mantém presos homens que fizeram monges reféns em mosteiro no Rio",
-      "summary": "Decisão do MPRJ confirma custódia do trio acusado de render cerca de 20 religiosos e exigir transferências bancárias na Zona Sul.",
+      "id": "ninhos-preso-nativas-formigas-949-aeroporto-estrangeiro",
+      "segment": "ciencia",
+      "title": "Estrangeiro é preso em aeroporto de SP com 949 ninhos de formigas nativas",
+      "summary": "O material biológico foi avaliado pelo Ibama em quase R$ 900 mil. Suspeito tentava embarcar para a Europa com material biológico avaliado pelo Ibama (Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis) em quase 900 mil reais.",
       "scores": {
-        "cobertura": 5.0,
+        "cobertura": 7.0,
         "destaque": 6,
         "persistencia": 4,
-        "peso_voce": 10
+        "peso_voce": 6
       },
-      "score": 6.2,
+      "score": 5.9,
       "outlets": [
         {
-          "name": "UOL",
-          "url": "https://noticias.uol.com.br/cotidiano/ultimas-noticias/2026/12/15/justica-mantem-presos-homens-que-fizeram-monges-refens-em-mosteiro-no-rio.ghtm",
-          "camp": "centro-esquerda",
-          "position": "editoria"
-        },
-        {
-          "name": "Agência Brasil",
-          "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/justica-mantem-prisao-de-assaltantes-de-mosteiro-no-rio",
-          "camp": "estatal",
+          "name": "O Tempo",
+          "url": "https://www.otempo.com.br/brasil/2026/12/15/pf-prende-estrangeiro-com-949-ninhos-de-formigas-avaliados-em-quase-r-900-mil-em-guarulhos.amp",
+          "camp": "regional",
           "position": "editoria"
         },
         {
           "name": "CNN Brasil",
-          "url": "https://www.cnnbrasil.com.br/nacional/sudeste/rj/justica-do-rio-mantem-prisao-de-suspeitos-de-assalto-a-mosteiro/",
+          "url": "https://www.cnnbrasil.com.br/nacional/sudeste/sp/alemao-e-detido-em-aeroporto-de-sp-levando-quase-mil-ninhos-de-formigas/",
           "camp": "centro",
           "position": "editoria"
+        },
+        {
+          "name": "SBT News",
+          "url": "https://sbtnews.sbt.com.br/noticia/brasil/alemao-e-preso-com-949-ninhos-de-formigas-nativas-em-aeroporto-de-sp",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "Correio Braziliense",
+          "url": "https://www.correiobraziliense.com.br/brasil/2026/12/7555072-pf-apreende-mais-de-900-ninhos-de-formigas-nativas-em-guarulhos.html",
+          "camp": "centro",
+          "position": "editoria",
+          "via": "coleta"
+        },
+        {
+          "name": "Correio do Povo",
+          "url": "https://www.correiodopovo.com.br/not%C3%ADcias/pol%C3%ADcia/pf-prende-homem-com-mais-de-900-ninhos-de-formigas-nativas-no-aeroporto-de-guarulhos-1.1773289",
+          "camp": "regional",
+          "position": "editoria",
+          "via": "coleta"
         }
       ],
       "asymmetry": {
         "flag": false,
         "note": ""
       },
-      "latest_source_at": "2026-12-15T22:45:15-03:00"
+      "latest_source_at": "2026-12-15T21:16:11-03:00"
     },
     {
-      "id": "39oc-registra-calor-entra-protocolo-nivel-temperatura-rio",
-      "segment": "rio",
-      "title": "Rio registra temperatura de 39ºC e entra em protocolo de calor nível 3",
-      "summary": "A cidade do Rio de Janeiro atingiu 39 graus Celsius nesta terça-feira, segundo a Rede de Meteorologia do Comando da Aeronáutica. Já a temperatura mínima de 22,6ºC, foi registrada à 1h35m na estação Alto da Boa Vista, de acordo com o Sistema Alerta Rio. Para este fim de noite, áreas de instabilidade seguirão influenciando o tempo na cidade com previsão de pancadas isoladas de chuva moderada, podendo ser pontua.",
+      "id": "escala-6x1-empresas-fim",
+      "segment": "economia",
+      "title": "Fim da escala 6x1 nas empresas",
+      "summary": "Por Cristiane Gercina (Folhapress) , A CUT (Central Única dos Trabalhadores) se prepara para ir à Justiça contra empresas e empregadores que não adotarem o fim da escala 6×1. A partir desta quarta-feira (16), a carga horária de trabalho será reduzida de 44 horas semanais para 42 horas, com adoção da escala 5×2 -cinco dias […].",
       "scores": {
         "cobertura": 5.0,
         "destaque": 4,
@@ -702,15 +699,54 @@
       "score": 5.7,
       "outlets": [
         {
-          "name": "O Povo",
-          "url": "https://www.opovo.com.br/noticias/brasil/2026/12/15/com-temperatura-de-39c-rio-entra-em-protocolo-de-calor-nivel-3.html",
+          "name": "Zero Hora (GZH)",
+          "url": "https://gauchazh.clicrbs.com.br/video/fim-da-escala-6x1-gera-duvidas-e-confusao-nas-empresas-cmxp7333a000s01ajmk7mhak6.html",
           "camp": "regional",
           "position": "editoria"
         },
         {
+          "name": "O Popular",
+          "url": "https://opopular.com.br/opiniao/artigos/fim-da-escala-6x1-nas-empresas-1.3492277",
+          "camp": "regional",
+          "position": "editoria"
+        },
+        {
+          "name": "ICL Notícias",
+          "url": "https://iclnoticias.com.br/cut-se-prepara-para-ir-a-justica-contra-empresas-que-nao-adotarem-fim-da-escala-6x1/",
+          "camp": "esquerda",
+          "position": "editoria"
+        }
+      ],
+      "asymmetry": {
+        "flag": false,
+        "note": ""
+      },
+      "latest_source_at": "2026-12-15T23:19:42-03:00",
+      "desdobramento": "Atualização com manchete nova nas últimas 12 horas. Já tinha saído em 2026-12-12-06h."
+    },
+    {
+      "id": "nivel-calor-protocolo-temperatura-rio-entra-39oc",
+      "segment": "rio",
+      "title": "Rio entra em protocolo de calor nível 3 com temperatura de 39ºC",
+      "summary": "A cidade do Rio de Janeiro registrou temperatura máxima de 39 graus Celsius no Aeroporto de Jacarepaguá. A temperatura mínima registrada foi de 22,6ºC na estação Alto da Boa Vista. Para este fim de noite, áreas de instabilidade seguirão influenciando o tempo na cidade com previsão de pancadas isoladas de chuva moderada, podendo ser pontua.",
+      "scores": {
+        "cobertura": 5.0,
+        "destaque": 4,
+        "persistencia": 4,
+        "peso_voce": 10
+      },
+      "score": 5.7,
+      "outlets": [
+        {
           "name": "Meia Hora",
           "url": "https://www.meiahora.com.br/geral/2026/12/7332056-com-temperatura-de-39c-rio-entra-em-protocolo-de-calor-nivel-3.html",
           "camp": "rio",
+          "position": "editoria"
+        },
+        {
+          "name": "O Povo",
+          "url": "https://www.opovo.com.br/noticias/brasil/2026/12/15/com-temperatura-de-39c-rio-entra-em-protocolo-de-calor-nivel-3.html",
+          "camp": "regional",
           "position": "editoria"
         },
         {
@@ -727,10 +763,199 @@
       "latest_source_at": "2026-12-15T21:33:16-03:00"
     },
     {
-      "id": "vagas-unidade-realengo-340-gratuitas-faetec-inaugura",
+      "id": "dia-tempo-calor-graus-vira-todo-quase",
+      "segment": "rio",
+      "title": "RJ: tempo vira depois de calor de quase 40 graus durante quase todo o dia",
+      "summary": "Chuva forte também provocou alagamentos em cidades da Baixada Fluminense.",
+      "scores": {
+        "cobertura": 3.5,
+        "destaque": 6,
+        "persistencia": 4,
+        "peso_voce": 10
+      },
+      "score": 5.7,
+      "outlets": [
+        {
+          "name": "R7",
+          "url": "https://noticias.r7.com/jr-na-tv/rj-tempo-vira-depois-de-calor-de-quase-40-graus-durante-quase-todo-o-dia-jr24h-shorts-16122026/",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "CNN Brasil",
+          "url": "https://www.cnnbrasil.com.br/nacional/sudeste/rj/apos-calor-de-40c-rio-tem-pancadas-de-chuva-e-mudanca-de-tempo/",
+          "camp": "centro",
+          "position": "editoria",
+          "via": "coleta"
+        }
+      ],
+      "asymmetry": {
+        "flag": false,
+        "note": ""
+      },
+      "latest_source_at": "2026-12-15T22:50:00-03:00"
+    },
+    {
+      "id": "trafico-flagrante-prende-operacao-dois-animais-rio",
+      "segment": "seguranca",
+      "title": "Operação contra tráfico de animais prende dois em flagrante no Rio",
+      "summary": "O MPRJ e a Polícia Civil cumpriram 21 mandados em nove municípios da Região Sudeste.",
+      "scores": {
+        "cobertura": 3.5,
+        "destaque": 5,
+        "persistencia": 4,
+        "peso_voce": 10
+      },
+      "score": 5.5,
+      "outlets": [
+        {
+          "name": "O Dia",
+          "url": "https://odia.ig.com.br/rio-de-janeiro/2026/12/7332054-operacao-contra-trafico-de-animais-prende-dois-em-flagrante-no-rio.html",
+          "camp": "rio",
+          "position": "editoria"
+        },
+        {
+          "name": "R7",
+          "url": "https://noticias.r7.com/jr-na-tv/exclusivo-mp-e-policia-civil-investigam-negociacoes-de-uma-rede-de-trafico-de-animais-jr24h-short-16122026/",
+          "camp": "centro",
+          "position": "editoria"
+        }
+      ],
+      "asymmetry": {
+        "flag": false,
+        "note": ""
+      },
+      "latest_source_at": "2026-12-15T23:15:09-03:00"
+    },
+    {
+      "id": "enem-tema-redacao-precoce-2026-aborda-adultizacao",
+      "segment": "educacao",
+      "title": "Tema da redação do Enem 2026 aborda adultização precoce",
+      "summary": "A redação da reaplicação do Enem 2026 tratou da adultização precoce.",
+      "scores": {
+        "cobertura": 3.5,
+        "destaque": 5,
+        "persistencia": 4,
+        "peso_voce": 10
+      },
+      "score": 5.5,
+      "outlets": [
+        {
+          "name": "Metrópoles",
+          "url": "https://www.metropoles.com/celebridades/tema-da-redacao-do-enem-aborda-adultizacao-apos-caso-felca-e-hytalo",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "SBT News",
+          "url": "https://sbtnews.sbt.com.br/noticia/brasil/enem-2026-redacao-da-reaplicacao-aborda-adultizacao-precoce",
+          "camp": "centro",
+          "position": "editoria"
+        }
+      ],
+      "asymmetry": {
+        "flag": false,
+        "note": ""
+      },
+      "latest_source_at": "2026-12-15T20:39:00-03:00"
+    },
+    {
+      "id": "rio-montam-sequestram-barricadas-nove-onibus-criminosos-deus",
+      "segment": "rio",
+      "title": "Criminosos sequestram nove ônibus e montam barricadas na Cidade de Deus, no Rio",
+      "summary": "Nove ônibus foram sequestrados e usados como barricadas por traficantes na Cidade de Deus. Os veículos bloquearam vias para impedir avanço da Polícia Militar. A ação ocorreu durante operação na comunidade.",
+      "scores": {
+        "cobertura": 3.5,
+        "destaque": 5,
+        "persistencia": 4,
+        "peso_voce": 10
+      },
+      "score": 5.5,
+      "outlets": [
+        {
+          "name": "CBN",
+          "url": "https://cbn.globo.com/rio-de-janeiro/noticia/2026/12/15/sete-onibus-sao-usados-como-barricadas-durante-operacao-na-cidade-de-deus.ghtml",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "Estadão",
+          "url": "https://www.estadao.com.br/brasil/criminosos-sequestram-sete-onibus-e-montam-barricadas-na-cidade-de-deus-npr/",
+          "camp": "centro",
+          "position": "editoria"
+        }
+      ],
+      "asymmetry": {
+        "flag": false,
+        "note": ""
+      },
+      "latest_source_at": "2026-12-15T19:13:28-03:00"
+    },
+    {
+      "id": "quadrilha-desarticula-agia-caixa-correntistas",
+      "segment": "seguranca",
+      "title": "PF desarticula quadrilha que agia contra correntistas da Caixa",
+      "summary": "A Polícia Federal realizou operação para desarticular grupo criminoso que promovia invasões de sistemas e fraudes eletrônicas contra correntistas da Caixa Econômica Federal. Os agentes federais da Delegacia de Repressão a Crimes Cibernéticos cumpriram um mandado de prisão preventiva, três mandados de busca e apreensão e três medidas cautelares diversas da prisão, com recolhimento de passaporte do investigado.",
+      "scores": {
+        "cobertura": 3.5,
+        "destaque": 4,
+        "persistencia": 4,
+        "peso_voce": 10
+      },
+      "score": 5.2,
+      "outlets": [
+        {
+          "name": "Agência Brasil",
+          "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/pf-desarticula-quadrilha-que-agia-contra-correntistas-da-caixa",
+          "camp": "estatal",
+          "position": "editoria"
+        },
+        {
+          "name": "Meia Hora",
+          "url": "https://www.meiahora.com.br/geral/2026/12/7332062-pf-desarticula-quadrilha-que-agia-contra-correntistas-da-caixa.html",
+          "camp": "rio",
+          "position": "editoria"
+        }
+      ],
+      "asymmetry": {
+        "flag": false,
+        "note": ""
+      },
+      "latest_source_at": "2026-12-15T21:44:00-03:00"
+    },
+    {
+      "title": "Homem é preso após comprar faca e ameaçar ex-mulher em Salvador",
+      "segment": "seguranca",
+      "summary": "Um homem de 57 anos foi preso nesta terça-feira, 15, suspeito de ameaçar a ex-companheira e descumprir medidas protetivas de urgência, no bairro de Mussurunga, em Salvador. A prisão foi realizada por equipes da Polícia Civil da Bahia.Segundo as investigações, as ameaças aconteceram no dia 15 de outubro, no bairro de Periperi. Na ocasião, o investigado teria enviado áudios à ex-companheira afirmando que havia comprado uma faca e que não sossegaria enquanto não a encontrasse.",
+      "outlets": [
+        {
+          "name": "A Tarde",
+          "url": "https://atarde.com.br/policia/homem-e-preso-apos-comprar-faca-e-ameacar-ex-mulher-em-salvador-1412786",
+          "camp": "regional",
+          "position": "editoria"
+        },
+        {
+          "name": "ND Mais",
+          "url": "https://ndmais.com.br/seguranca/homem-ataca-residencia-com-coquetel-molotov-ameaca-moradores-com-faca-e-acaba-preso-em-sc/",
+          "camp": "regional",
+          "position": "editoria"
+        }
+      ],
+      "id": "reserva-ameacar-comprar-faca-homem-mulher-preso-salvador",
+      "latest_source_at": "2026-12-15T21:32:38-03:00",
+      "scores": {
+        "cobertura": 3.5,
+        "destaque": 4,
+        "persistencia": 4,
+        "peso_voce": 10
+      },
+      "score": 5.2
+    },
+    {
+      "id": "inaugura-vagas-340-realengo-gratuitas-unidade-faetec",
       "segment": "educacao",
       "title": "Faetec inaugura nova unidade em Realengo com 340 vagas gratuitas",
-      "summary": "A escola oferece dez cursos profissionalizantes de tecnologia e serviços.",
+      "summary": "A nova escola da Faetec na Zona Oeste do Rio oferece dez cursos profissionalizantes de tecnologia e serviços. Inaugurada nesta terça-feira, escola na Zona Oeste conta com dez cursos profissionalizantes de tecnologia e serviços.",
       "scores": {
         "cobertura": 3.5,
         "destaque": 4,
@@ -759,10 +984,10 @@
       "latest_source_at": "2026-12-15T20:35:56-03:00"
     },
     {
-      "id": "auge-empobrecimento-favelas-estudo-upps-rio",
+      "id": "favelas-auge-upps-estudo-rio-empobrecimento",
       "segment": "rio",
       "title": "Estudo aponta empobrecimento de favelas do Rio durante auge das UPPs",
-      "summary": "Pesquisa inédita do Insper revela que as favelas do Rio empobreceram no período considerado mais bem-sucedido das UPPs. O estudo foi antecipado por especialista em direitos humanos. A conclusão foi antecipada nesta terça-feira (15) pelo historiador e especialista na área de direitos humanos Ricardo Balestreri, coordenador do Núcleo de Urbanismo Social e Segurança Pública da instituição, onde o trabalho será apresentado.",
+      "summary": "Um estudo inédito realizado por uma pesquisadora do Insper revela que as favelas do Rio de Janeiro empobreceram durante o período considerado mais bem-sucedido das Unidades de Polícia Pacificadora (UPPs). A conclusão foi antecipada nesta terça-feira (15) pelo historiador e especialista na área de direitos humanos Ricardo Balestreri, coordenador do Núcleo de Urbanismo Social e Segurança Pública da instituição, onde o trabalho será apresentado.",
       "scores": {
         "cobertura": 3.5,
         "destaque": 4,
@@ -791,10 +1016,62 @@
       "latest_source_at": "2026-12-15T19:33:00-03:00"
     },
     {
-      "id": "identifica-harvard-temporario-espermatozoides-tubas-estudo-r",
+      "id": "doutorado-mestrado-mec-quantos-ineditos-fazem-negros-traz",
       "segment": "educacao",
-      "title": "Estudo de Harvard identifica possível reservatório temporário de espermatozoides nas tubas uterinas",
-      "summary": "Pesquisadores observaram mecanismo de armazenamento em modelo de tecido humano. Pesquisadores da Universidade Harvard identificaram um possível mecanismo de armazenamento temporário de espermatozoides nas tubas uterinas, estruturas do sistema reprodutor feminino onde normalmente ocorre a fecundação. Por meio de um modelo de tecido humano desenvolvido em laboratório, os cientistas observaram que pequenas dobras microscópicas conseguiam reter espermatozoides por até três dias, preservando sua capacidade de voltar a nadar.",
+      "title": "Quantos negros fazem mestrado e doutorado no Brasil? Censo do MEC traz dados inéditos",
+      "summary": "O Censo do MEC apresenta dados inéditos sobre a participação de negros em mestrado e doutorado no Brasil.",
+      "scores": {
+        "cobertura": 2.0,
+        "destaque": 5,
+        "persistencia": 4,
+        "peso_voce": 10
+      },
+      "score": 5.0,
+      "outlets": [
+        {
+          "name": "Estadão",
+          "url": "https://www.estadao.com.br/em-alta/educacao/quantos-negros-fazem-mestrado-e-doutorado-no-brasil-censo-do-mec-mostra-pela-1-vez/",
+          "camp": "centro",
+          "position": "editoria"
+        }
+      ],
+      "asymmetry": {
+        "flag": false,
+        "note": ""
+      },
+      "latest_source_at": "2026-12-15T17:05:12-03:00"
+    },
+    {
+      "id": "tecnologias-mostra-adaptando-pesquisa-aula-professores-uso-e",
+      "segment": "educacao",
+      "title": "Pesquisa mostra como professores estão se adaptando ao uso de novas tecnologias, como a IA, nas salas de aula",
+      "summary": "Professores estão se adaptando ao uso de novas tecnologias, incluindo inteligência artificial, nas salas de aula.",
+      "scores": {
+        "cobertura": 2.0,
+        "destaque": 5,
+        "persistencia": 4,
+        "peso_voce": 10
+      },
+      "score": 5.0,
+      "outlets": [
+        {
+          "name": "G1",
+          "url": "https://g1.globo.com/jornal-nacional/noticia/2026/12/15/pesquisa-mostra-como-professores-estao-se-adaptando-ao-uso-de-novas-tecnologias-como-a-ia-nas-salas-de-aula.ghtml",
+          "camp": "centro",
+          "position": "editoria"
+        }
+      ],
+      "asymmetry": {
+        "flag": false,
+        "note": ""
+      },
+      "latest_source_at": "2026-12-15T22:10:34-03:00"
+    },
+    {
+      "id": "ficar-ouvido-ceo-chamar-salvador-luigi-ali-precisei",
+      "segment": "educacao",
+      "title": "Filho de CEO morto por Luigi Mangione diz ter ouvido colega chamar assassino de 'salvador' na escola: 'Ainda precisei ficar sentado ali'",
+      "summary": "Um dos filhos de Brian Thompson, ex-diretor-executivo da UnitedHealthcare assassinado em dezembro de 2024, contou que ouviu um colega de escola chamar Luigi Mangione, acusado pelo crime, de “salvador”. O jovem disse que precisou permanecer na sala e terminar uma tarefa enquanto ouvia o comentário.",
       "scores": {
         "cobertura": 2.0,
         "destaque": 5,
@@ -805,7 +1082,7 @@
       "outlets": [
         {
           "name": "O Globo",
-          "url": "https://oglobo.globo.com/saude/noticia/2026/12/16/sala-de-espera-de-espermatozoides-estudo-de-harvard-identifica-possivel-reservatorio-nas-tubas-uterinas-entenda-descoberta.ghtml",
+          "url": "https://oglobo.globo.com/mundo/epoca/noticia/2026/12/16/filho-de-ceo-morto-por-luigi-mangione-diz-ter-ouvido-colega-chamar-assassino-de-salvador-na-escola-ainda-precisei-ficar-sentado-ali.ghtml",
           "camp": "centro",
           "position": "editoria"
         }
@@ -814,13 +1091,13 @@
         "flag": false,
         "note": ""
       },
-      "latest_source_at": "2026-12-16T04:00:00-03:00"
+      "latest_source_at": "2026-12-16T04:00:01-03:00"
     },
     {
-      "id": "anuncia-devido-700-perdao-cuba-vaticano-acordo-presidencial",
+      "id": "devido-perdao-anuncia-vaticano-presidencial-acordo-presos-70",
       "segment": "internacional",
       "title": "Cuba anuncia perdão presidencial para mais de 700 presos devido a acordo com o Vaticano",
-      "summary": "O governo de Cuba anunciou nesta terça-feira, 15, um indulto presidencial para mais de 700 presos, no âmbito de um acordo com o Vaticano e em um contexto de fortes tensões com Washington.",
+      "summary": "O governo cubano concedeu indulto presidencial a 709 presos. O governo de Cuba anunciou nesta terça-feira, 15, um indulto presidencial para mais de 700 presos, no âmbito de um acordo com o Vaticano e em um contexto de fortes tensões com Washington.",
       "scores": {
         "cobertura": 6.0,
         "destaque": 6,
@@ -829,12 +1106,6 @@
       },
       "score": 4.9,
       "outlets": [
-        {
-          "name": "UOL",
-          "url": "https://noticias.uol.com.br/ultimas-noticias/afp/2026/12/15/governo-de-cuba-anuncia-indulto-presidencial-para-mais-de-700-presos.htm",
-          "camp": "centro-esquerda",
-          "position": "editoria"
-        },
         {
           "name": "O Povo",
           "url": "https://www.opovo.com.br/noticias/mundo/2026/12/15/governo-de-cuba-anuncia-indulto-presidencial-para-mais-de-700-presos.html",
@@ -845,6 +1116,12 @@
           "name": "Estadão",
           "url": "https://www.estadao.com.br/internacional/cuba-anuncia-perdao-presidencial-mais-700-presos-acordo-vaticano-npr/",
           "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "UOL",
+          "url": "https://noticias.uol.com.br/ultimas-noticias/afp/2026/12/15/governo-de-cuba-anuncia-indulto-presidencial-para-mais-de-700-presos.htm",
+          "camp": "centro-esquerda",
           "position": "editoria"
         },
         {
@@ -860,6 +1137,134 @@
         "note": ""
       },
       "latest_source_at": "2026-12-15T23:48:27-03:00"
+    },
+    {
+      "id": "andre-rescindir-corinthians-liminar-contrato-obtem",
+      "segment": "esportes",
+      "title": "Justiça suspende rescisão de Yuri Alberto com o Corinthians",
+      "summary": "Atacante entrou com uma ação na Justiça para rescindir unilateralmente com o Timão; outros jogadores do elenco podem seguir o mesmo caminho.",
+      "scores": {
+        "cobertura": 6.0,
+        "destaque": 5,
+        "persistencia": 4,
+        "peso_voce": 3
+      },
+      "score": 4.7,
+      "outlets": [
+        {
+          "name": "CartaCapital",
+          "url": "https://www.cartacapital.com.br/esporte/caso-yuri-alberto-corinthians-aplica-reviravolta-e-promete-negociar-dividas/",
+          "camp": "esquerda",
+          "position": "editoria"
+        },
+        {
+          "name": "O Dia",
+          "url": "https://odia.ig.com.br/esporte/2026/12/7331997-corinthians-trava-rescisao-de-yuri-alberto-especulado-no-flamengo.html",
+          "camp": "rio",
+          "position": "editoria"
+        },
+        {
+          "name": "SBT News",
+          "url": "https://sbtnews.sbt.com.br/noticia/brasil/justica-suspende-rescisao-e-barra-saida-de-yuri-alberto-do-corinthians",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "CNN Brasil",
+          "url": "https://www.cnnbrasil.com.br/esportes/futebol/corinthians/alem-de-yuri-alberto-veja-quem-pode-deixar-o-corinthians-em-2027/",
+          "camp": "centro",
+          "position": "editoria"
+        }
+      ],
+      "asymmetry": {
+        "flag": false,
+        "note": ""
+      },
+      "latest_source_at": "2026-12-16T04:00:42-03:00",
+      "desdobramento": "Atualização com manchete nova nas últimas 12 horas. Já tinha saído em 2026-12-12-06h."
+    },
+    {
+      "id": "avanca-barcelona-rei-dois-jesus-gols-zaragoza-gabriel",
+      "segment": "esportes",
+      "title": "Barcelona vence Zaragoza e avança na Copa do Rei com dois gols de Gabriel Jesus",
+      "summary": "Reforço do Barcelona para a temporada de 2026-27, Gabriel Jesus vive boa fase no clube catalão e correspondeu novamente nesta terça-feira, 15, ao marcar duas vezes na vitória por 3 a 0 sobre o Zaragoza na Copa do Rei. O problema é que ele enfrenta a dura concorrência de Raphinha , que faz um dos melhores anos de sua carreira e o coloca em “papel muito difícil”, segundo ele mesmo em entrevista após a partida. São quatro gols nos últimos dois jogos para o centroavante revelado pelo Palmeiras, mas.",
+      "scores": {
+        "cobertura": 6.0,
+        "destaque": 5,
+        "persistencia": 4,
+        "peso_voce": 3
+      },
+      "score": 4.7,
+      "outlets": [
+        {
+          "name": "Meia Hora",
+          "url": "https://www.meiahora.com.br/esportes/2026/12/7332060-gabriel-jesus-desabafa-apos-dois-gols-na-copa-do-rei-nao-sabem-como-e-dificil.html",
+          "camp": "rio",
+          "position": "editoria"
+        },
+        {
+          "name": "O Povo",
+          "url": "https://www.opovo.com.br/noticias/mundo/2026/12/15/com-2-de-gabriel-jesus-barcelona-vence-zaragoza-fora-de-casa-e-avanca-na-copa-do-rei.html",
+          "camp": "regional",
+          "position": "editoria"
+        },
+        {
+          "name": "O Dia",
+          "url": "https://odia.ig.com.br/esporte/2026/12/7331987-com-show-de-gabriel-jesus-barcelona-vence-e-avanca-na-copa-do-rei.html",
+          "camp": "rio",
+          "position": "editoria"
+        },
+        {
+          "name": "Estadão",
+          "url": "https://www.estadao.com.br/esportes/futebol/gabriel-jesus-barcelona-nao-sabem-como-e-dificil-o-que-significa-desabafo-npres/",
+          "camp": "centro",
+          "position": "editoria",
+          "via": "coleta"
+        }
+      ],
+      "asymmetry": {
+        "flag": false,
+        "note": ""
+      },
+      "latest_source_at": "2026-12-15T21:03:36-03:00"
+    },
+    {
+      "id": "orcamento-salarial-fluminense-2027-corte-folha-aprova-consel",
+      "segment": "esportes",
+      "title": "Conselho do Fluminense aprova orçamento de 2027 com corte de 30% na folha salarial",
+      "summary": "O Conselho Deliberativo do Fluminense aprovou o orçamento para 2027 com redução de 30% na folha salarial. Camisas tricolor e branca ficaram expostas para apreciação antes da votação, em reunião nesta terça-feira, nas Laranjeiras.",
+      "scores": {
+        "cobertura": 5.0,
+        "destaque": 6,
+        "persistencia": 4,
+        "peso_voce": 3
+      },
+      "score": 4.6,
+      "outlets": [
+        {
+          "name": "O Globo",
+          "url": "https://oglobo.globo.com/esportes/futebol/fluminense/noticia/2026/12/15/com-reducao-de-30percent-da-folha-conselho-deliberativo-do-fluminense-aprova-orcamento-de-2027.ghtml",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "O Dia",
+          "url": "https://odia.ig.com.br/esporte/fluminense/2026/12/7332032-conselho-do-fluminense-aprova-por-unanimidade-uniformes-para-2027.html",
+          "camp": "rio",
+          "position": "editoria"
+        },
+        {
+          "name": "Terra",
+          "url": "https://www.terra.com.br/esportes/fluminense/fluminense-aprova-orcamento-de-2027-com-corte-de-30-na-folha-salarial,6493f5281baaf2581202a40d755a7ce7bj15xw49.html",
+          "camp": "centro",
+          "position": "editoria"
+        }
+      ],
+      "asymmetry": {
+        "flag": false,
+        "note": ""
+      },
+      "latest_source_at": "2026-12-15T22:35:00-03:00"
     },
     {
       "title": "China está disposta a aprofundar cooperação com o Brasil em IA, minerais críticos, comunicações por satélite e finanças, diz Xi Jinping em encontro com Lula",
@@ -884,10 +1289,10 @@
       "score": 4.5
     },
     {
-      "id": "taiwanesa-fabrica-vai-gigante-semicondutores-construir-eua",
+      "id": "taiwanesa-construir-semicondutores-vai-fabrica-gigante-eua",
       "segment": "internacional",
       "title": "Gigante taiwanesa vai construir fábrica de semicondutores nos EUA",
-      "summary": "A gigante taiwanesa TSMC vai investir mais de US$ 22 bilhões na construção de um complexo de fábricas de semicondutores no estado americano do Texas, anunciou nesta terça-feira, 15, o governador republicano Greg Abbott.",
+      "summary": "A TSMC vai investir mais de US$ 22 bilhões em um complexo de fábricas no Texas. O governador republicano Greg Abbott destacou que o investimento reforça a segurança nacional.",
       "scores": {
         "cobertura": 5.0,
         "destaque": 5,
@@ -897,9 +1302,9 @@
       "score": 4.4,
       "outlets": [
         {
-          "name": "MSN Notícias",
-          "url": "https://www.msn.com/pt-br/dinheiro/tecnologia/gigante-taiwanesa-vai-construir-f%C3%A1brica-de-semicondutores-nos-eua/ar-AA2jE8DO?ocid=finance-verthp-feeds",
-          "camp": "centro",
+          "name": "O Povo",
+          "url": "https://www.opovo.com.br/noticias/mundo/2026/12/16/gigante-taiwanesa-vai-construir-fabrica-de-semicondutores-nos-eua.html",
+          "camp": "regional",
           "position": "editoria"
         },
         {
@@ -909,9 +1314,9 @@
           "position": "editoria"
         },
         {
-          "name": "O Povo",
-          "url": "https://www.opovo.com.br/noticias/mundo/2026/12/16/gigante-taiwanesa-vai-construir-fabrica-de-semicondutores-nos-eua.html",
-          "camp": "regional",
+          "name": "MSN Notícias",
+          "url": "https://www.msn.com/pt-br/dinheiro/tecnologia/gigante-taiwanesa-vai-construir-f%C3%A1brica-de-semicondutores-nos-eua/ar-AA2jE8DO?ocid=finance-verthp-feeds",
+          "camp": "centro",
           "position": "editoria"
         }
       ],
@@ -922,47 +1327,17 @@
       "latest_source_at": "2026-12-16T01:04:33-03:00"
     },
     {
-      "id": "jesus-vence-barcelona-avanca-copa-gabriel-show-rei",
-      "segment": "esportes",
-      "title": "Com show de Gabriel Jesus, Barcelona vence e avança na Copa do Rei",
-      "summary": "Culés bateram o Real Zaragoza por 3 a 0, nesta terça-feira (15), com dois gols do brasileiro e um do alemão Karim Adeyemi. Reforço do Barcelona para a temporada de 2026-27, Gabriel Jesus vive boa fase no clube catalão e correspondeu novamente nesta terça-feira, 15, ao marcar duas vezes na vitória por 3 a 0 sobre o Zaragoza na Copa do Rei. O problema é que ele enfrenta a dura concorrência de Raphinha , que faz um dos melhores anos de sua carreira e o coloca em “papel muito difícil”, segundo ele mesmo em entrevista após a partida.",
+      "id": "evitar-tecnologia-ajuda-preve-prejuizos-ameacas",
+      "segment": "ciencia",
+      "title": "Tecnologia prevê ameaças e ajuda a evitar prejuízos",
+      "summary": "A chegada do verão exige atenção redobrada dos produtores rurais. Chuvas intensas, altas temperaturas, períodos de estiagem e aumento da umidade podem favorecer o surgimento de pragas e doenças, além de comprometer o desenvolvimento das lavouras. Nesse cenário, a inteligência artificial ganha espaço no agronegócio, oferecendo ferramentas para monitorar plantações, identificar alterações e antecipar problemas antes que se transformem em prejuízos.",
       "scores": {
-        "cobertura": 5.0,
+        "cobertura": 2.0,
         "destaque": 5,
         "persistencia": 4,
-        "peso_voce": 3
+        "peso_voce": 6
       },
-      "score": 4.4,
-      "outlets": [
-        {
-          "name": "O Povo",
-          "url": "https://www.opovo.com.br/noticias/mundo/2026/12/15/com-2-de-gabriel-jesus-barcelona-vence-zaragoza-fora-de-casa-e-avanca-na-copa-do-rei.html",
-          "camp": "regional",
-          "position": "editoria"
-        },
-        {
-          "name": "Estadão",
-          "url": "https://www.estadao.com.br/esportes/futebol/gabriel-jesus-barcelona-nao-sabem-como-e-dificil-o-que-significa-desabafo-npres/",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "O Dia",
-          "url": "https://odia.ig.com.br/esporte/2026/12/7331987-com-show-de-gabriel-jesus-barcelona-vence-e-avanca-na-copa-do-rei.html",
-          "camp": "rio",
-          "position": "editoria"
-        }
-      ],
-      "asymmetry": {
-        "flag": false,
-        "note": ""
-      },
-      "latest_source_at": "2026-12-15T21:29:57-03:00"
-    },
-    {
-      "title": "Tecnologia prevê ameaças e ajuda a evitar prejuízos",
-      "segment": "ciencia",
-      "summary": "A chegada do verão exige atenção redobrada dos produtores rurais. Chuvas intensas, altas temperaturas, períodos de estiagem e aumento da umidade podem favorecer o surgimento de pragas e doenças, além de comprometer o desenvolvimento das lavouras. Nesse cenário, a inteligência artificial ganha espaço no agronegócio, oferecendo ferramentas para monitorar plantações, identificar alterações e antecipar problemas antes que se transformem em prejuízos.",
+      "score": 4.1,
       "outlets": [
         {
           "name": "Revista Oeste",
@@ -971,42 +1346,16 @@
           "position": "editoria"
         }
       ],
-      "id": "reserva-ajuda-ameacas-evitar-prejuizos-preve-tecnologia",
-      "latest_source_at": "2026-12-15T22:00:00-03:00",
-      "scores": {
-        "cobertura": 2.0,
-        "destaque": 5,
-        "persistencia": 4,
-        "peso_voce": 6
+      "asymmetry": {
+        "flag": false,
+        "note": ""
       },
-      "score": 4.1
+      "latest_source_at": "2026-12-15T22:00:00-03:00"
     },
     {
-      "title": "Brasil avança como polo de pesquisa clínica, mas enfrenta críticas sobre proteção a voluntários",
-      "segment": "ciencia",
-      "summary": "O Brasil ficou mais atraente para a pesquisa clínica , a etapa em que novos remédios são testados em seres humanos. Os prazos de aprovação encurtaram, os pedidos de estudos à Anvisa (Agência Nacional de Vigilância Sanitária) atingiram o maior número desde 2021 e o país chegou ao 12º lugar no ranking mundial da área no início de 2026.",
-      "outlets": [
-        {
-          "name": "Folha de S.Paulo",
-          "url": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/equilibrioesaude/2026/12/brasil-avanca-como-polo-de-pesquisa-clinica-mas-enfrenta-criticas-sobre-protecao-a-voluntarios.shtml",
-          "camp": "centro-esquerda",
-          "position": "editoria"
-        }
-      ],
-      "id": "reserva-avanca-clinica-criticas-enfrenta-mas-pesquisa-polo",
-      "latest_source_at": "2026-12-16T04:00:00-03:00",
-      "scores": {
-        "cobertura": 2.0,
-        "destaque": 5,
-        "persistencia": 4,
-        "peso_voce": 6
-      },
-      "score": 4.1
-    },
-    {
-      "id": "remigracao-cria-governador-escritorio-alemanha",
+      "id": "planeja-organizar-afd-alemanha-escritorio-remigracao-governa",
       "segment": "internacional",
-      "title": "Alemanha: Governador cria “escritório de remigração”",
+      "title": "Governador da AfD planeja escritório para organizar 'remigração' na Alemanha",
       "summary": "Ulrich Siegmund, primeiro governador de extrema direita da Alemanha desde a Segunda Guerra Mundial , afirmou nesta terça-feira (15) que pretende criar um escritório para organizar a \"remigração\", eufemismo para deportações em massa de imigrantes.",
       "scores": {
         "cobertura": 3.5,
@@ -1034,198 +1383,50 @@
         "note": ""
       },
       "latest_source_at": "2026-12-16T00:03:20-03:00"
-    },
-    {
-      "id": "900-milhoes-libera-fmi-argentina",
-      "segment": "internacional",
-      "title": "FMI libera US$ 900 milhões para a Argentina",
-      "summary": "O Fundo Monetário Internacional concluiu a terceira revisão do programa de empréstimo para a Argentina. O país terá acesso imediato a cerca de US$ 900 milhões em financiamento. O conselho do FMI concedeu autorização para o repasse.",
-      "scores": {
-        "cobertura": 3.5,
-        "destaque": 4,
-        "persistencia": 4,
-        "peso_voce": 3
-      },
-      "score": 3.6,
-      "outlets": [
-        {
-          "name": "O Povo",
-          "url": "https://www.opovo.com.br/noticias/mundo/2026/12/15/fmi-aprova-repasse-de-900-milhoes-de-dolares-para-argentina.html",
-          "camp": "regional",
-          "position": "editoria"
-        },
-        {
-          "name": "Valor Econômico",
-          "url": "https://valor.globo.com/mundo/noticia/2026/12/15/fmi-libera-us-900-milhes-para-a-argentina.ghtml",
-          "camp": "centro",
-          "position": "editoria"
-        }
-      ],
-      "asymmetry": {
-        "flag": false,
-        "note": ""
-      },
-      "latest_source_at": "2026-12-16T00:13:58-03:00"
-    },
-    {
-      "title": "Cartel de remédios fez repasse a empresa citada no caso Corinthians",
-      "segment": "esportes",
-      "summary": "Distribuidora de medicamentos fez transferência no mesmo período em que recursos sob suspeita no caso do Corinthians circulavam pela empresa.",
-      "outlets": [
-        {
-          "name": "Metrópoles",
-          "url": "https://www.metropoles.com/colunas/rogerio-pagnan/cartel-de-remedios-fez-repasse-a-empresa-citada-no-caso-corinthians",
-          "camp": "centro",
-          "position": "editoria"
-        }
-      ],
-      "id": "reserva-cartel-caso-citada-corinthians-empresa-fez-remedios",
-      "latest_source_at": "2026-12-16T02:53:59-03:00",
-      "scores": {
-        "cobertura": 2.0,
-        "destaque": 5,
-        "persistencia": 4,
-        "peso_voce": 3
-      },
-      "score": 3.4
-    },
-    {
-      "title": "Bap diz que Abel Ferreira não teria sucesso como técnico do Flamengo",
-      "segment": "esportes",
-      "summary": "Presidente rubro-negro enfatizou que o estilo de jogo do português vai contra o perfil que a torcida almeja e defendeu Joaquín Papa.",
-      "outlets": [
-        {
-          "name": "O Dia",
-          "url": "https://odia.ig.com.br/esporte/flamengo/2026/12/7331986-bap-diz-que-abel-ferreira-nao-teria-sucesso-como-tecnico-do-flamengo.html",
-          "camp": "rio",
-          "position": "editoria"
-        }
-      ],
-      "id": "reserva-abel-bap-ferreira-flamengo-nao-sucesso-tecnico",
-      "latest_source_at": "2026-12-15T19:58:42-03:00",
-      "scores": {
-        "cobertura": 2.0,
-        "destaque": 3,
-        "persistencia": 4,
-        "peso_voce": 3
-      },
-      "score": 2.9
     }
   ],
-  "x_trends": [
-    {
-      "nome": "Marvel",
-      "volume": 213666,
-      "posicao": 2,
-      "url": "https://x.com/search?q=Marvel",
-      "politico": false,
-      "assunto": "‘Vingadores: Doutor Destino’ aposta na nostalgia, mas será que a Marvel consegue recuperar sua grandiosidade?",
-      "hashtag": "",
-      "sobre": "Depois de anos tentando recuperar o entusiasmo do público e encontrar um novo caminho para seu universo cinematográfico, o estúdio aposta em uma de suas cartas mais poderosas.",
-      "leitura": "neutro",
-      "uso": "Usar o fato da matéria ligada para abrir o comentário, com o enquadramento do programa, sem repetir o título.",
-      "item_id": null,
-      "apoio_trend": {
-        "title": "‘Vingadores: Doutor Destino’ aposta na nostalgia, mas será que a Marvel consegue recuperar sua grandiosidade?",
-        "summary": "Depois de anos tentando recuperar o entusiasmo do público e encontrar um novo caminho para seu universo cinematográfico, o estúdio aposta em uma de suas cartas mais poderosas",
-        "fonte": {
-          "name": "Jovem Pan",
-          "url": "https://jovempan.com.br/entretenimento/tv-e-cinema/vingadores-doutor-destino-aposta-na-nostalgia-mas-sera-que-a-marvel-consegue-recuperar-sua-grandiosidade/"
-        }
-      },
-      "sem_materia": false,
-      "fonte": {
-        "name": "Jovem Pan",
-        "url": "https://jovempan.com.br/entretenimento/tv-e-cinema/vingadores-doutor-destino-aposta-na-nostalgia-mas-sera-que-a-marvel-consegue-recuperar-sua-grandiosidade/"
-      }
-    },
-    {
-      "nome": "Thor",
-      "volume": 62101,
-      "posicao": 3,
-      "url": "https://x.com/search?q=Thor",
-      "politico": false,
-      "assunto": "Thor",
-      "hashtag": "",
-      "sobre": "O termo apareceu entre os assuntos em alta na coleta do X. A origem do movimento não foi confirmada.",
-      "leitura": "neutro",
-      "uso": "",
-      "item_id": null,
-      "apoio_trend": null,
-      "sem_materia": true,
-      "fonte": null
-    },
-    {
-      "nome": "Wanda",
-      "volume": 52011,
-      "posicao": 5,
-      "url": "https://x.com/search?q=Wanda",
-      "politico": false,
-      "assunto": "Wanda",
-      "hashtag": "",
-      "sobre": "O termo apareceu entre os assuntos em alta na coleta do X. A origem do movimento não foi confirmada.",
-      "leitura": "neutro",
-      "uso": "",
-      "item_id": null,
-      "apoio_trend": null,
-      "sem_materia": true,
-      "fonte": null
-    },
-    {
-      "nome": "Loki",
-      "volume": 65002,
-      "posicao": 12,
-      "url": "https://x.com/search?q=Loki",
-      "politico": false,
-      "assunto": "Loki",
-      "hashtag": "",
-      "sobre": "O termo apareceu entre os assuntos em alta na coleta do X. A origem do movimento não foi confirmada.",
-      "leitura": "neutro",
-      "uso": "",
-      "item_id": null,
-      "apoio_trend": null,
-      "sem_materia": true,
-      "fonte": null
-    },
-    {
-      "nome": "Gabriel",
-      "volume": 195245,
-      "posicao": 13,
-      "url": "https://x.com/search?q=Gabriel",
-      "politico": false,
-      "assunto": "Com show de Gabriel Jesus, Barcelona vence e avança na Copa do Rei",
-      "hashtag": "",
-      "sobre": "Culés bateram o Real Zaragoza por 3 a 0, nesta terça-feira (15), com dois gols do brasileiro e um do alemão Karim Adeyemi. Reforço do Barcelona para a temporada de 2026-27, Gabriel Jesus vive boa fase no clube catalão e correspondeu novamente nesta terça-feira, 15, ao marcar duas vezes na vitória por 3 a 0 sobre o Zaragoza na Copa do Rei.",
-      "leitura": "neutro",
-      "uso": "Usar o fato da matéria ligada para abrir o comentário, com o enquadramento do programa, sem repetir o título.",
-      "item_id": "jesus-vence-barcelona-avanca-copa-gabriel-show-rei",
-      "apoio_trend": null,
-      "sem_materia": false,
-      "fonte": {
-        "name": "O Povo",
-        "url": "https://www.opovo.com.br/noticias/mundo/2026/12/15/com-2-de-gabriel-jesus-barcelona-vence-zaragoza-fora-de-casa-e-avanca-na-copa-do-rei.html",
-        "camp": "regional",
-        "position": "editoria"
-      }
-    }
-  ],
+  "x_trends": [],
   "x_trends_lista": [
     {
       "nome": "vingadores",
-      "volume": 34999,
+      "volume": 37811,
       "url": "https://x.com/search?q=vingadores",
       "politico": false
     },
     {
       "nome": "Marvel",
-      "volume": 213666,
+      "volume": 215502,
       "url": "https://x.com/search?q=Marvel",
       "politico": false
     },
     {
       "nome": "Thor",
-      "volume": 62101,
+      "volume": 63367,
       "url": "https://x.com/search?q=Thor",
+      "politico": false
+    },
+    {
+      "nome": "Tony Stark",
+      "volume": 17472,
+      "url": "https://x.com/search?q=Tony%20Stark",
+      "politico": false
+    },
+    {
+      "nome": "Wanda",
+      "volume": 54128,
+      "url": "https://x.com/search?q=Wanda",
+      "politico": false
+    },
+    {
+      "nome": "Steve Rogers",
+      "volume": 12161,
+      "url": "https://x.com/search?q=Steve%20Rogers",
+      "politico": false
+    },
+    {
+      "nome": "Loki",
+      "volume": 66418,
+      "url": "https://x.com/search?q=Loki",
       "politico": false
     },
     {
@@ -1235,27 +1436,15 @@
       "politico": false
     },
     {
-      "nome": "Wanda",
-      "volume": 52011,
-      "url": "https://x.com/search?q=Wanda",
-      "politico": false
-    },
-    {
-      "nome": "Tony Stark",
-      "volume": 16711,
-      "url": "https://x.com/search?q=Tony%20Stark",
-      "politico": false
-    },
-    {
       "nome": "#LavaçãoNaFazenda",
       "volume": null,
       "url": "https://x.com/search?q=%23Lava%C3%A7%C3%A3oNaFazenda",
       "politico": false
     },
     {
-      "nome": "#CorridaDasBlogueiras8",
-      "volume": 41679,
-      "url": "https://x.com/search?q=%23CorridaDasBlogueiras8",
+      "nome": "Danica",
+      "volume": 42323,
+      "url": "https://x.com/search?q=Danica",
       "politico": false
     },
     {
@@ -1265,69 +1454,21 @@
       "politico": false
     },
     {
-      "nome": "Danica",
-      "volume": 43603,
-      "url": "https://x.com/search?q=Danica",
-      "politico": false
-    },
-    {
-      "nome": "Steve Rogers",
-      "volume": 11076,
-      "url": "https://x.com/search?q=Steve%20Rogers",
-      "politico": false
-    },
-    {
-      "nome": "Loki",
-      "volume": 65002,
-      "url": "https://x.com/search?q=Loki",
-      "politico": false
-    },
-    {
-      "nome": "Gabriel",
-      "volume": 195245,
-      "url": "https://x.com/search?q=Gabriel",
-      "politico": false
-    },
-    {
-      "nome": "Raça Negra",
-      "volume": null,
-      "url": "https://x.com/search?q=Ra%C3%A7a%20Negra",
-      "politico": false
-    },
-    {
-      "nome": "#TsaritsasCallToArms",
-      "volume": null,
-      "url": "https://x.com/search?q=%23TsaritsasCallToArms",
-      "politico": false
-    },
-    {
-      "nome": "Miguel",
-      "volume": 167201,
-      "url": "https://x.com/search?q=Miguel",
-      "politico": false
-    },
-    {
       "nome": "Guerras Secretas",
       "volume": null,
       "url": "https://x.com/search?q=Guerras%20Secretas",
       "politico": false
     },
     {
-      "nome": "Jokic",
-      "volume": null,
-      "url": "https://x.com/search?q=Jokic",
+      "nome": "Tobey",
+      "volume": 21288,
+      "url": "https://x.com/search?q=Tobey",
       "politico": false
     },
     {
-      "nome": "cigarette smoke",
-      "volume": null,
-      "url": "https://x.com/search?q=cigarette%20smoke",
-      "politico": false
-    },
-    {
-      "nome": "Luiz Carlos",
-      "volume": null,
-      "url": "https://x.com/search?q=Luiz%20Carlos",
+      "nome": "#CorridaDasBlogueiras8",
+      "volume": 42074,
+      "url": "https://x.com/search?q=%23CorridaDasBlogueiras8",
       "politico": false
     },
     {
@@ -1337,21 +1478,15 @@
       "politico": false
     },
     {
-      "nome": "Fran",
-      "volume": 66119,
-      "url": "https://x.com/search?q=Fran",
+      "nome": "Gabriel",
+      "volume": 195529,
+      "url": "https://x.com/search?q=Gabriel",
       "politico": false
     },
     {
-      "nome": "Talitah",
-      "volume": 12191,
-      "url": "https://x.com/search?q=Talitah",
-      "politico": false
-    },
-    {
-      "nome": "barbara",
-      "volume": 52371,
-      "url": "https://x.com/search?q=barbara",
+      "nome": "Jokic",
+      "volume": 10800,
+      "url": "https://x.com/search?q=Jokic",
       "politico": false
     },
     {
@@ -1361,33 +1496,75 @@
       "politico": false
     },
     {
-      "nome": "Alia",
-      "volume": 16698,
-      "url": "https://x.com/search?q=Alia",
+      "nome": "#TsaritsasCallToArms",
+      "volume": 10384,
+      "url": "https://x.com/search?q=%23TsaritsasCallToArms",
       "politico": false
     },
     {
-      "nome": "Tobey",
-      "volume": 20231,
-      "url": "https://x.com/search?q=Tobey",
+      "nome": "Magneto",
+      "volume": 11304,
+      "url": "https://x.com/search?q=Magneto",
       "politico": false
     },
     {
-      "nome": "Duna 3",
-      "volume": 11335,
-      "url": "https://x.com/search?q=Duna%203",
+      "nome": "cigarette smoke",
+      "volume": 10078,
+      "url": "https://x.com/search?q=cigarette%20smoke",
       "politico": false
     },
     {
-      "nome": "charli",
-      "volume": 17391,
-      "url": "https://x.com/search?q=charli",
+      "nome": "Guerra Infinita",
+      "volume": null,
+      "url": "https://x.com/search?q=Guerra%20Infinita",
       "politico": false
     },
     {
-      "nome": "Thanos",
-      "volume": 13386,
-      "url": "https://x.com/search?q=Thanos",
+      "nome": "Miguel",
+      "volume": 167391,
+      "url": "https://x.com/search?q=Miguel",
+      "politico": false
+    },
+    {
+      "nome": "Raça Negra",
+      "volume": null,
+      "url": "https://x.com/search?q=Ra%C3%A7a%20Negra",
+      "politico": false
+    },
+    {
+      "nome": "Luiz Carlos",
+      "volume": null,
+      "url": "https://x.com/search?q=Luiz%20Carlos",
+      "politico": false
+    },
+    {
+      "nome": "Peggy",
+      "volume": 12580,
+      "url": "https://x.com/search?q=Peggy",
+      "politico": false
+    },
+    {
+      "nome": "Fran",
+      "volume": 66090,
+      "url": "https://x.com/search?q=Fran",
+      "politico": false
+    },
+    {
+      "nome": "Deadpool",
+      "volume": 14382,
+      "url": "https://x.com/search?q=Deadpool",
+      "politico": false
+    },
+    {
+      "nome": "Talitah",
+      "volume": 12314,
+      "url": "https://x.com/search?q=Talitah",
+      "politico": false
+    },
+    {
+      "nome": "Robert Downey Jr",
+      "volume": 43910,
+      "url": "https://x.com/search?q=Robert%20Downey%20Jr",
       "politico": false
     }
   ],
