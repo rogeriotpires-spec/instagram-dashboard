@@ -1,6 +1,24 @@
 {
-  "atualizado": "2026-12-16T03:46:31.220795+00:00",
+  "atualizado": "2026-12-16T15:26:19.656826+00:00",
   "items": [
+    {
+      "titulo_original": "Brazil rejects G-20 declaration, as Lula confronts Trump on climate policy",
+      "veiculo": "The Washington Post",
+      "pais": "Estados Unidos",
+      "tema": "Meio ambiente",
+      "publicado_em": "2026-12-16T14:58:51+00:00",
+      "url": "https://www.washingtonpost.com/world/2026/12/16/brazil-rejects-g-20-declaration-lula-confronts-trump-climate-policy/",
+      "titulo": "Brasil rejeita declaração do G-20, enquanto Lula confronta Trump sobre política climática"
+    },
+    {
+      "titulo_original": "México no alcanza acuerdo comercial con EU; se alía con Canadá y Brasil",
+      "veiculo": "El Universal",
+      "pais": "México",
+      "tema": "Relações exteriores",
+      "publicado_em": "2026-12-16T08:11:54+00:00",
+      "url": "https://www.eluniversal.com.mx/nacion/mexico-no-alcanza-acuerdo-comercial-con-eu-se-alia-con-canada-y-brasil/",
+      "titulo": "México não alcança acordo comercial com EUA; alia-se com Canadá e Brasil"
+    },
     {
       "titulo_original": "Lula exhibe crisis con Trump; le niega saludo, le exige entregar a brasileños corruptos y no firma declaración del G20",
       "veiculo": "El Universal",
@@ -72,31 +90,6 @@
       "publicado_em": "2026-12-15T19:10:48+00:00",
       "url": "https://www.clarin.com/mundo/cumbre-g20-brasil-canada-mexico-arman-frente-comun-desafios-arancelarios-donald-trump_0_eDva9INWhX.html",
       "titulo": "Cúpula do G20: Brasil, Canadá e México formam frente comum diante dos desafios tarifários de Donald Trump"
-    },
-    {
-      "titulo_original": "El Gobierno declaró como organizaciones terroristas a dos de las principales bandas criminales de Brasil",
-      "veiculo": "La Nación",
-      "pais": "Argentina",
-      "tema": "Transparência e instituições",
-      "publicado_em": "2026-12-15T05:11:00+00:00",
-      "url": "https://www.lanacion.com.ar/politica/el-gobierno-declaro-como-organizaciones-terroristas-a-dos-de-las-principales-bandas-criminales-de-nid15122026/",
-      "titulo": "O Governo declarou como organizações terroristas duas das principais gangues criminosas do Brasil",
-      "resumo": "O governo argentino declarou como organizações terroristas as gangues brasileiras Primeiro Comando da Capital (PCC) e Comando Vermelho (CV) para prevenir sua instalação no território argentino.",
-      "fontes_resumo": [
-        {
-          "name": "La Nación",
-          "url": "https://www.lanacion.com.ar/politica/el-gobierno-declaro-como-organizaciones-terroristas-a-dos-de-las-principales-bandas-criminales-de-nid15122026/"
-        }
-      ]
-    },
-    {
-      "titulo_original": "Lula critica el uso de aranceles discriminatorios que convierte al comercio en un arma - La Nación",
-      "veiculo": "La Nación",
-      "pais": "Argentina",
-      "tema": "Contas públicas e economia",
-      "publicado_em": "2026-12-14T20:33:55+00:00",
-      "url": "https://www.lanacion.com.ar/agencias/lula-critica-el-uso-de-aranceles-discriminatorios-que-convierte-al-comercio-en-un-arma-nid14122026/",
-      "titulo": "Lula critica o uso de tarifas discriminatórias que transformam o comércio em uma arma - La Nación"
     }
   ],
   "cards": [
@@ -125,34 +118,6 @@
         {
           "name": "El Universal",
           "url": "https://www.eluniversal.com.mx/mundo/lula-exhibe-crisis-con-trump-le-niega-saludo-le-exige-entregar-a-brasilenos-corruptos-y-no-firma-declaracion-del-g20/"
-        }
-      ]
-    },
-    {
-      "id": "brasil-no-exterior-22b99527a2faa993",
-      "segment": "brasil-no-exterior",
-      "title": "O Governo declarou como organizações terroristas duas das principais gangues criminosas do Brasil",
-      "summary": "O governo argentino declarou como organizações terroristas as gangues brasileiras Primeiro Comando da Capital (PCC) e Comando Vermelho (CV) para prevenir sua instalação no território argentino.",
-      "scores": {
-        "cobertura": 2.0,
-        "destaque": 5,
-        "persistencia": 4,
-        "peso_voce": 6
-      },
-      "score": 4.1,
-      "outlets": [
-        {
-          "name": "La Nación",
-          "url": "https://www.lanacion.com.ar/politica/el-gobierno-declaro-como-organizaciones-terroristas-a-dos-de-las-principales-bandas-criminales-de-nid15122026/",
-          "camp": "internacional",
-          "pais": "Argentina"
-        }
-      ],
-      "latest_source_at": "2026-12-15T05:11:00+00:00",
-      "fontes_resumo": [
-        {
-          "name": "La Nación",
-          "url": "https://www.lanacion.com.ar/politica/el-gobierno-declaro-como-organizaciones-terroristas-a-dos-de-las-principales-bandas-criminales-de-nid15122026/"
         }
       ]
     }
@@ -874,6 +839,36 @@
           {
             "name": "La Nación",
             "url": "https://www.lanacion.com.ar/politica/el-gobierno-declaro-como-organizaciones-terroristas-a-dos-de-las-principales-bandas-criminales-de-nid15122026/"
+          }
+        ]
+      }
+    ],
+    "2026-12-16-06h": [
+      {
+        "id": "brasil-no-exterior-5f19a9fe1dfac627",
+        "segment": "brasil-no-exterior",
+        "title": "Lula exibe crise com Trump; nega cumprimento, exige entrega de brasileiros corruptos e não assina declaração do G20",
+        "summary": "Lula criticou a ineficácia dos documentos do G20, afirmando que não se pode celebrar reuniões com potências mundiais e produzir documentos inoperantes.",
+        "scores": {
+          "cobertura": 2.0,
+          "destaque": 5,
+          "persistencia": 4,
+          "peso_voce": 10
+        },
+        "score": 5.0,
+        "outlets": [
+          {
+            "name": "El Universal",
+            "url": "https://www.eluniversal.com.mx/mundo/lula-exhibe-crisis-con-trump-le-niega-saludo-le-exige-entregar-a-brasilenos-corruptos-y-no-firma-declaracion-del-g20/",
+            "camp": "internacional",
+            "pais": "México"
+          }
+        ],
+        "latest_source_at": "2026-12-16T02:14:38+00:00",
+        "fontes_resumo": [
+          {
+            "name": "El Universal",
+            "url": "https://www.eluniversal.com.mx/mundo/lula-exhibe-crisis-con-trump-le-niega-saludo-le-exige-entregar-a-brasilenos-corruptos-y-no-firma-declaracion-del-g20/"
           }
         ]
       }
