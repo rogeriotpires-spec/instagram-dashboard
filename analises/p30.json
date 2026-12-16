@@ -1,47 +1,47 @@
 {
-  "generated": "2026-12-15T05:40:32-03:00",
+  "generated": "2026-12-16T05:40:37-03:00",
   "dias": 30,
   "period": {
-    "start": "2026-11-15",
-    "end": "2026-12-14"
+    "start": "2026-11-16",
+    "end": "2026-12-15"
   },
-  "compare": "2026-10-16 a 2026-11-14",
-  "headline": "Nos últimos 30 dias, houve queda de 67,8% em views e 72,7% em compartilhamentos, com redução de 76,8% em novos seguidores.",
+  "compare": "2026-10-17 a 2026-11-15",
+  "headline": "No período de 16/11 a 15/12/2026, 5.637.113 views e 385.730 likes, queda de 66,9% em views e 76,9% em saves comparado ao mês anterior.",
   "kpis": [
     {
       "label": "Views recebidas pela conta",
-      "value": "5,62 mi",
-      "delta": "−67,8%",
+      "value": "5,64 mi",
+      "delta": "−66,9%",
       "dir": "down"
     },
     {
       "label": "Novos seguidores",
-      "value": "7.421",
-      "delta": "−76,8%",
+      "value": "7.406",
+      "delta": "−76,6%",
       "dir": "down"
     },
     {
       "label": "Deixaram de seguir",
-      "value": "1.487",
-      "delta": "−18,6%",
+      "value": "1.503",
+      "delta": "−18,8%",
       "dir": "up"
     },
     {
       "label": "Compartilhamentos recebidos",
-      "value": "93.812",
-      "delta": "−72,7%",
+      "value": "90.335",
+      "delta": "−73,5%",
       "dir": "down"
     },
     {
       "label": "Comentários recebidos",
-      "value": "19.559",
-      "delta": "−30,3%",
+      "value": "19.542",
+      "delta": "−27,3%",
       "dir": "down"
     },
     {
       "label": "Salvamentos recebidos",
-      "value": "12.379",
-      "delta": "−76,5%",
+      "value": "12.053",
+      "delta": "−76,9%",
       "dir": "down"
     }
   ],
@@ -50,12 +50,12 @@
       "title": "O que funcionou",
       "status": "warn",
       "status_label": "Ajustar",
-      "diagnosis": "O post do dia 8/12 às 19h manteve destaque com 771.469 views e 16.390 compartilhamentos, apesar da queda geral.",
+      "diagnosis": "Apesar da queda geral, posts como o reel DgtByxsNrri com 788.044 views e 16.483 compartilhamentos se destacaram. Os reels ainda dominam o conteúdo com 29 publicações.",
       "actions": [
-        "Reforce produção de reels com temas políticos fortes.",
-        "Aposte em conteúdos que gerem muitos compartilhamentos.",
-        "Mantenha foco em horários de pico como 19h.",
-        "Revise conteúdos para evitar quedas maiores."
+        "Analisar motivos da queda para ajustar conteúdo",
+        "Investir em reels com maior potencial de viralização",
+        "Diversificar formatos incluindo imagens e carrosséis",
+        "Aumentar frequência para recuperar alcance"
       ],
       "posts": [
         "DgtByxsNrri"
@@ -65,43 +65,42 @@
       "title": "O que não funcionou",
       "status": "bad",
       "status_label": "Atenção",
-      "diagnosis": "Quedas expressivas em views (-67,8%), compartilhamentos (-72,7%) e novos seguidores (-76,8%) indicam perda de alcance e engajamento.",
+      "diagnosis": "Queda forte em todos os indicadores principais: views (-66,9%), shares (-73,5%), saves (-76,9%) e novos seguidores (-76,6%). Post Dg_Wbmcs7FB teve desempenho muito baixo.",
       "actions": [
-        "Reavalie temas e formatos para reconquistar público.",
-        "Aumente frequência de posts para maior presença.",
-        "Invista em interatividade e chamadas para ação.",
-        "Analise concorrência para ajustar estratégias."
+        "Revisar temas e formatos que não engajam",
+        "Evitar posts com baixa aceitação",
+        "Focar em conteúdos que geram mais compartilhamentos e saves",
+        "Estimular mais interações e engajamento"
       ],
       "posts": [
-        "Dgqc7_Wttpl",
-        "Dgdr3BhNhzx"
+        "Dg_Wbmcs7FB"
       ]
     },
     {
-      "title": "Maior queda: Salvamentos",
+      "title": "Maior queda em novos seguidores",
       "status": "bad",
       "status_label": "Atenção",
-      "diagnosis": "Salvamentos caíram 76,5%, reduzindo retenção de conteúdo para o público.",
+      "diagnosis": "Houve redução de 76,6% em novos seguidores, totalizando 7.406 em 29 dias, sinalizando necessidade de reavaliar estratégias para atrair público.",
       "actions": [
-        "Crie conteúdos mais úteis e relevantes.",
-        "Incentive salvar posts com legendas estratégicas.",
-        "Explore formatos educativos e opinativos.",
-        "Monitore salvamentos para ajustar temas."
+        "Criar conteúdos que incentivem seguidores a seguir",
+        "Apostar em temas atuais e polêmicos",
+        "Utilizar chamadas para ação claras",
+        "Aumentar interação com seguidores atuais"
       ],
       "posts": [
         "DgtByxsNrri"
       ]
     },
     {
-      "title": "Maior queda: Alcance médio diário",
+      "title": "Queda no alcance médio diário",
       "status": "bad",
       "status_label": "Atenção",
-      "diagnosis": "Alcance médio diário caiu 69,8%, limitando exposição dos posts.",
+      "diagnosis": "O alcance médio diário caiu 68,9%, chegando a 51.200 contas, impactando negativamente o desempenho geral.",
       "actions": [
-        "Amplie uso de hashtags e parcerias.",
-        "Publique em horários de maior audiência.",
-        "Invista em reels com temas políticos atuais.",
-        "Monitore alcance para ajustes rápidos."
+        "Incrementar frequência e qualidade das publicações",
+        "Ajustar horários para maximizar alcance",
+        "Investir em formatos que ampliem visibilidade",
+        "Monitorar métricas para ajustes rápidos"
       ],
       "posts": [
         "DgtByxsNrri"

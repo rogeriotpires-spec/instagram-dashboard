@@ -1,17 +1,17 @@
 {
-  "generated": "2026-12-15T05:40:32-03:00",
+  "generated": "2026-12-16T05:40:37-03:00",
   "dias": 1,
   "period": {
-    "start": "2026-12-14",
-    "end": "2026-12-14"
+    "start": "2026-12-15",
+    "end": "2026-12-15"
   },
   "compare": "média dos 7 dias anteriores",
-  "headline": "No dia 14/12/2026, o post único teve 49.944 views, queda de 23,7% em relação à média da semana anterior.",
+  "headline": "Em 15/12/2026, 93.306 views e 3.536 likes, queda de 60,1% em views e 76,7% em contas de interação em relação à média da semana anterior.",
   "kpis": [
     {
       "label": "Views recebidas pela conta",
-      "value": "199 mil",
-      "delta": "−23,7%",
+      "value": "93.306",
+      "delta": "−60,1%",
       "dir": "down"
     },
     {
@@ -28,20 +28,20 @@
     },
     {
       "label": "Compartilhamentos recebidos",
-      "value": "2.053",
-      "delta": "−48,7%",
+      "value": "890",
+      "delta": "−77,2%",
       "dir": "down"
     },
     {
       "label": "Comentários recebidos",
-      "value": "256",
-      "delta": "−53,7%",
+      "value": "106",
+      "delta": "−66,3%",
       "dir": "down"
     },
     {
       "label": "Contas com interação por dia",
-      "value": "8.532",
-      "delta": "−49,7%",
+      "value": "3.488",
+      "delta": "−76,7%",
       "dir": "down"
     }
   ],
@@ -50,60 +50,60 @@
       "title": "O que funcionou",
       "status": "warn",
       "status_label": "Ajustar",
-      "diagnosis": "O único post do dia foi um reel sobre política com 49.944 views e 402 compartilhamentos, mostrando bom alcance apesar da queda geral.",
+      "diagnosis": "Houve uma única publicação (reel Dg_Wbmcs7FB) com 417 views e 2 comentários, número baixo para o padrão recente. O engajamento foi muito inferior à média da semana anterior.",
       "actions": [
-        "Mantenha foco em reels com temas políticos.",
-        "Aposte em horários matutinos como 7h para publicação.",
-        "Explore formatos que gerem mais compartilhamentos.",
-        "Analise o conteúdo para reduzir queda de engajamento."
+        "Aumentar frequência de posts para melhorar alcance",
+        "Testar horários diferentes para publicação",
+        "Investir em temas mais engajadores",
+        "Analisar formatos que geram mais interação"
       ],
       "posts": [
-        "Dg7MF1VBT4T"
+        "Dg_Wbmcs7FB"
       ]
     },
     {
       "title": "O que não funcionou",
       "status": "bad",
       "status_label": "Atenção",
-      "diagnosis": "Houve queda de 48,7% em compartilhamentos e 53,7% em comentários, indicando menor engajamento no dia.",
+      "diagnosis": "Queda forte em todos os indicadores: shares (-77,2%), comments (-66,3%), saves (-73,5%) e alcance médio (-68,2%). O único post teve baixa performance e pouca retenção (40% pulo no reel).",
       "actions": [
-        "Incentive chamadas para ação nos posts.",
-        "Teste conteúdos que estimulem comentários.",
-        "Revise temas para maior interação.",
-        "Aumente frequência para melhorar alcance."
+        "Evitar posts com baixa relevância ou pouco atrativos",
+        "Revisar conteúdo para aumentar interesse e compartilhamentos",
+        "Ajustar duração dos reels para reduzir pulo",
+        "Estimular comentários com chamadas à ação"
       ],
       "posts": [
-        "Dg7MF1VBT4T"
+        "Dg_Wbmcs7FB"
       ]
     },
     {
-      "title": "Maior queda: Alcance médio diário",
+      "title": "Maior queda em views",
       "status": "bad",
       "status_label": "Atenção",
-      "diagnosis": "O alcance médio diário caiu 30%, impactando visibilidade dos posts.",
+      "diagnosis": "O post Dg_Wbmcs7FB teve apenas 417 views, muito abaixo da mediana semanal de 11.239 views por reel no período de 7 dias.",
       "actions": [
-        "Ajuste estratégias para ampliar alcance.",
-        "Invista em parcerias para aumentar exposição.",
-        "Use hashtags relevantes e atuais.",
-        "Monitore horários de pico para postagem."
+        "Analisar conteúdo do post para entender baixa aceitação",
+        "Evitar temas pouco atrativos",
+        "Focar em temas que geram mais views",
+        "Aumentar investimento em reels com maior potencial"
       ],
       "posts": [
-        "Dg7MF1VBT4T"
+        "Dg_Wbmcs7FB"
       ]
     },
     {
-      "title": "Maior queda: Contas com interação média diária",
+      "title": "Redução no alcance médio diário",
       "status": "bad",
       "status_label": "Atenção",
-      "diagnosis": "Contas interagindo caíram 49,7%, mostrando menos envolvimento do público.",
+      "diagnosis": "O alcance médio diário caiu 68,2% em relação à média da semana anterior, impactando diretamente o desempenho geral.",
       "actions": [
-        "Crie conteúdos interativos e enquetes.",
-        "Responda comentários para estimular diálogo.",
-        "Promova lives para engajamento direto.",
-        "Avalie feedbacks para melhorias."
+        "Incrementar frequência de posts",
+        "Utilizar hashtags e descrições mais eficazes",
+        "Interagir mais com seguidores para aumentar alcance",
+        "Experimentar formatos diferentes para ampliar visibilidade"
       ],
       "posts": [
-        "Dg7MF1VBT4T"
+        "Dg_Wbmcs7FB"
       ]
     }
   ]

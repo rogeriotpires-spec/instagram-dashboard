@@ -1,49 +1,49 @@
 {
-  "generated": "2026-12-15T05:40:32-03:00",
+  "generated": "2026-12-16T05:40:37-03:00",
   "period": {
-    "start": "2026-12-08",
-    "end": "2026-12-14"
+    "start": "2026-12-09",
+    "end": "2026-12-15"
   },
   "compare": {
-    "start": "2026-12-01",
-    "end": "2026-12-07"
+    "start": "2026-12-02",
+    "end": "2026-12-08"
   },
-  "headline": "Na semana de 8 a 14/12/2026, houve aumento de 30,6% em views e 153,1% em compartilhamentos, mas queda de 64,8% em comentários.",
+  "headline": "Na semana de 09 a 15/12/2026, 1.394.806 views e 85.524 likes, aumento de 9,6% em views e 13,8% em contas de interação em relação à semana anterior.",
   "kpis": [
     {
       "label": "Views recebidas pela conta",
-      "value": "1,63 mi",
-      "delta": "+30,6%",
+      "value": "1,39 mi",
+      "delta": "+9,6%",
       "dir": "up"
     },
     {
       "label": "Novos seguidores",
-      "value": "4.134",
-      "delta": "+829%",
+      "value": "3.330",
+      "delta": "+147,6%",
       "dir": "up"
     },
     {
       "label": "Deixaram de seguir",
-      "value": "363",
-      "delta": "+12%",
+      "value": "381",
+      "delta": "+11,4%",
       "dir": "down"
     },
     {
       "label": "Compartilhamentos recebidos",
-      "value": "27.321",
-      "delta": "+153,1%",
+      "value": "20.695",
+      "delta": "+31,9%",
       "dir": "up"
     },
     {
       "label": "Comentários recebidos",
-      "value": "2.205",
-      "delta": "−64,8%",
+      "value": "1.751",
+      "delta": "−66,4%",
       "dir": "down"
     },
     {
       "label": "Alcance médio por dia",
-      "value": "113 mil",
-      "delta": "+1254,6%",
+      "value": "101 mil",
+      "delta": "+306,1%",
       "dir": "up"
     }
   ],
@@ -52,61 +52,64 @@
       "title": "O que funcionou",
       "status": "good",
       "status_label": "Repetir",
-      "diagnosis": "O post do dia 8/12 às 19h teve 771.469 views e 16.390 compartilhamentos, impulsionando o crescimento da semana.",
+      "diagnosis": "Os reels continuam sendo o formato principal com mediana de 11.239 views e destaque para o post Dg7MF1VBT4T com 69.918 views e 503 compartilhamentos. Crescimento de 31,9% em shares e 147,6% em novos seguidores.",
       "actions": [
-        "Continue produzindo reels políticos no horário das 19h.",
-        "Explore temas semelhantes ao post de maior sucesso.",
-        "Incentive compartilhamentos com chamadas claras.",
-        "Mantenha frequência de 9 posts semanais."
+        "Manter foco em reels com temas políticos",
+        "Publicar nos horários de maior engajamento (07h e 08h)",
+        "Estimular compartilhamentos com chamadas diretas",
+        "Aproveitar temas que geram muitos comentários"
       ],
       "posts": [
-        "DgtByxsNrri"
+        "Dg7MF1VBT4T",
+        "Dg4uOr9tlym",
+        "DgvtZksNn-N"
       ]
     },
     {
       "title": "O que não funcionou",
       "status": "warn",
       "status_label": "Ajustar",
-      "diagnosis": "Comentários caíram 64,8%, mesmo com aumento de views e compartilhamentos, indicando menor debate.",
+      "diagnosis": "Comentários caíram 66,4% apesar do aumento de views e shares. Alguns reels tiveram baixa performance, como Dg_Wbmcs7FB com 417 views e 2 comentários.",
       "actions": [
-        "Estimule perguntas e debates nos posts.",
-        "Use legendas que convidem à interação.",
-        "Responda comentários para aumentar engajamento.",
-        "Teste formatos que favoreçam comentários."
+        "Incentivar mais comentários com perguntas e enquetes",
+        "Analisar conteúdo dos posts com baixo engajamento",
+        "Ajustar duração dos vídeos para reduzir abandono",
+        "Testar diferentes estilos para aumentar diálogo"
       ],
       "posts": [
+        "Dg_Wbmcs7FB"
+      ]
+    },
+    {
+      "title": "Maior aumento em novos seguidores",
+      "status": "good",
+      "status_label": "Repetir",
+      "diagnosis": "Houve aumento de 147,6% em novos seguidores, totalizando 3.330 em 6 dias, impulsionado por posts como Dg7MF1VBT4T e Dg4uOr9tlym.",
+      "actions": [
+        "Continuar explorando temas que atraem seguidores",
+        "Focar em conteúdos opinativos e políticos",
+        "Aproveitar o crescimento para reforçar marca pessoal",
+        "Estimular seguidores a compartilhar conteúdo"
+      ],
+      "posts": [
+        "Dg7MF1VBT4T",
         "Dg4uOr9tlym"
       ]
     },
     {
-      "title": "Maior aumento: Novos seguidores",
+      "title": "Maior crescimento no alcance médio diário",
       "status": "good",
       "status_label": "Repetir",
-      "diagnosis": "Novos seguidores cresceram 829%, chegando a 4.134 em 6 dias, mostrando boa atração de público.",
+      "diagnosis": "O alcance médio diário subiu 306,1% em relação à semana anterior, chegando a 100.604 contas, refletindo maior visibilidade dos reels publicados.",
       "actions": [
-        "Continue com temas que atraem seguidores.",
-        "Aposte em conteúdos opinativos e atuais.",
-        "Promova interações para fidelizar seguidores.",
-        "Monitore crescimento para ajustar estratégias."
+        "Manter frequência de publicações nos horários de pico",
+        "Apostar em temas quentes da política",
+        "Aumentar interações para ampliar alcance",
+        "Monitorar desempenho para ajustar estratégias"
       ],
       "posts": [
-        "DgtByxsNrri",
+        "Dg7MF1VBT4T",
         "Dg4uOr9tlym"
-      ]
-    },
-    {
-      "title": "Maior aumento: Alcance médio diário",
-      "status": "good",
-      "status_label": "Repetir",
-      "diagnosis": "Alcance médio diário subiu 1.254,6%, alcançando 113.106 contas, ampliando visibilidade.",
-      "actions": [
-        "Publique em horários de maior alcance.",
-        "Invista em reels com temas políticos.",
-        "Use recursos visuais para atrair atenção.",
-        "Analise dados para manter crescimento."
-      ],
-      "posts": [
-        "DgtByxsNrri"
       ]
     }
   ],
