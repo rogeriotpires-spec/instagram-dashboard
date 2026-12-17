@@ -1,95 +1,62 @@
 {
-  "generated": "2026-12-16T05:40:37-03:00",
+  "generated": "2026-12-17T05:40:33-03:00",
   "period": {
-    "start": "2026-12-09",
-    "end": "2026-12-15"
+    "start": "2026-12-10",
+    "end": "2026-12-16"
   },
   "compare": {
-    "start": "2026-12-02",
-    "end": "2026-12-08"
+    "start": "2026-12-03",
+    "end": "2026-12-09"
   },
-  "headline": "Na semana de 09 a 15/12/2026, 1.394.806 views e 85.524 likes, aumento de 9,6% em views e 13,8% em contas de interação em relação à semana anterior.",
+  "headline": "Entre 10 e 16/12/2026, o Instagram teve 1.002.188 views, queda de 41,3%, e 12.289 shares, queda de 50,5%, com 8 reels publicados.",
   "kpis": [
     {
       "label": "Views recebidas pela conta",
-      "value": "1,39 mi",
-      "delta": "+9,6%",
-      "dir": "up"
+      "value": "1 mi",
+      "delta": "−41,3%",
+      "dir": "down"
     },
     {
       "label": "Novos seguidores",
-      "value": "3.330",
-      "delta": "+147,6%",
-      "dir": "up"
+      "value": "1.523",
+      "delta": "−52,7%",
+      "dir": "down"
     },
     {
       "label": "Deixaram de seguir",
-      "value": "381",
-      "delta": "+11,4%",
+      "value": "372",
+      "delta": "+6,9%",
       "dir": "down"
     },
     {
       "label": "Compartilhamentos recebidos",
-      "value": "20.695",
-      "delta": "+31,9%",
-      "dir": "up"
-    },
-    {
-      "label": "Comentários recebidos",
-      "value": "1.751",
-      "delta": "−66,4%",
+      "value": "12.289",
+      "delta": "−50,5%",
       "dir": "down"
     },
     {
-      "label": "Alcance médio por dia",
-      "value": "101 mil",
-      "delta": "+306,1%",
-      "dir": "up"
+      "label": "Comentários recebidos",
+      "value": "1.822",
+      "delta": "−64,3%",
+      "dir": "down"
+    },
+    {
+      "label": "Salvamentos recebidos",
+      "value": "2.072",
+      "delta": "−40,9%",
+      "dir": "down"
     }
   ],
   "cards": [
     {
       "title": "O que funcionou",
-      "status": "good",
-      "status_label": "Repetir",
-      "diagnosis": "Os reels continuam sendo o formato principal com mediana de 11.239 views e destaque para o post Dg7MF1VBT4T com 69.918 views e 503 compartilhamentos. Crescimento de 31,9% em shares e 147,6% em novos seguidores.",
-      "actions": [
-        "Manter foco em reels com temas políticos",
-        "Publicar nos horários de maior engajamento (07h e 08h)",
-        "Estimular compartilhamentos com chamadas diretas",
-        "Aproveitar temas que geram muitos comentários"
-      ],
-      "posts": [
-        "Dg7MF1VBT4T",
-        "Dg4uOr9tlym",
-        "DgvtZksNn-N"
-      ]
-    },
-    {
-      "title": "O que não funcionou",
       "status": "warn",
       "status_label": "Ajustar",
-      "diagnosis": "Comentários caíram 66,4% apesar do aumento de views e shares. Alguns reels tiveram baixa performance, como Dg_Wbmcs7FB com 417 views e 2 comentários.",
+      "diagnosis": "Reels com temas políticos tiveram mediana de 11.289,5 views, com destaque para 'Fulano divide a direita' com 70.424 views e 506 shares.",
       "actions": [
-        "Incentivar mais comentários com perguntas e enquetes",
-        "Analisar conteúdo dos posts com baixo engajamento",
-        "Ajustar duração dos vídeos para reduzir abandono",
-        "Testar diferentes estilos para aumentar diálogo"
-      ],
-      "posts": [
-        "Dg_Wbmcs7FB"
-      ]
-    },
-    {
-      "title": "Maior aumento em novos seguidores",
-      "status": "good",
-      "status_label": "Repetir",
-      "diagnosis": "Houve aumento de 147,6% em novos seguidores, totalizando 3.330 em 6 dias, impulsionado por posts como Dg7MF1VBT4T e Dg4uOr9tlym.",
-      "actions": [
-        "Continuar explorando temas que atraem seguidores",
-        "Focar em conteúdos opinativos e políticos",
-        "Aproveitar o crescimento para reforçar marca pessoal",
-        "Estimular seguidores a compartilhar conteúdo"
+        "Produza mais reels no horário das 7h e 8h, que geraram maior audiência",
+        "Explore temas políticos que geram comentários e compartilhamentos",
+        "Ajuste duração dos reels para reduzir taxa de pulo"
       ],
       "posts": [
         "Dg7MF1VBT4T",
@@ -97,18 +64,42 @@
       ]
     },
     {
-      "title": "Maior crescimento no alcance médio diário",
-      "status": "good",
-      "status_label": "Repetir",
-      "diagnosis": "O alcance médio diário subiu 306,1% em relação à semana anterior, chegando a 100.604 contas, refletindo maior visibilidade dos reels publicados.",
+      "title": "O que não funcionou",
+      "status": "bad",
+      "status_label": "Atenção",
+      "diagnosis": "Queda de 64,3% nos comentários e 40,9% nos saves, com reels de baixa performance como 'Não sei se o Alexandre autorizaria' com 1.008 views.",
       "actions": [
-        "Manter frequência de publicações nos horários de pico",
-        "Apostar em temas quentes da política",
-        "Aumentar interações para ampliar alcance",
-        "Monitorar desempenho para ajustar estratégias"
+        "Evite postar reels em horários com baixa audiência (21h)",
+        "Revise conteúdos que geram poucos compartilhamentos",
+        "Incentive saves com chamadas para ação"
       ],
       "posts": [
-        "Dg7MF1VBT4T",
+        "Dg_Wbmcs7FB"
+      ]
+    },
+    {
+      "title": "Maior queda",
+      "status": "bad",
+      "status_label": "Atenção",
+      "diagnosis": "Shares caíram 50,5% e alcance médio diário 3,4% menor que semana anterior, impactando visibilidade geral.",
+      "actions": [
+        "Use chamadas mais fortes para compartilhamento",
+        "Invista em conteúdos virais",
+        "Analise concorrência para ajustar estratégia"
+      ],
+      "posts": []
+    },
+    {
+      "title": "Mais comentários",
+      "status": "good",
+      "status_label": "Repetir",
+      "diagnosis": "Reel 'Quem precisa de oposição quando tem gente dentro da…' teve 514 comentários, mostrando potencial para engajamento.",
+      "actions": [
+        "Crie conteúdos que provoquem debate",
+        "Responda comentários para manter interação",
+        "Use temas atuais e polêmicos"
+      ],
+      "posts": [
         "Dg4uOr9tlym"
       ]
     }
@@ -119,13 +110,18 @@
       [
         [
           "r",
-          "08h",
+          "07h",
           "Política atual"
         ],
         [
           "r",
-          "19h",
-          "Análise política aprofundada"
+          "08h",
+          "Análise política"
+        ],
+        [
+          "r",
+          "Noite",
+          "Debate político"
         ]
       ]
     ],
@@ -135,12 +131,17 @@
         [
           "r",
           "07h30",
-          "Opinião política"
+          "Opinião forte"
         ],
         [
           "r",
-          "20h",
-          "Debate político"
+          "08h",
+          "Política nacional"
+        ],
+        [
+          "r",
+          "Noite",
+          "Engajamento com seguidores"
         ]
       ]
     ],
@@ -149,13 +150,18 @@
       [
         [
           "r",
-          "08h",
+          "07h",
           "Atualização política"
         ],
         [
           "r",
-          "19h",
-          "Comentário sobre notícias"
+          "08h",
+          "Comentário político"
+        ],
+        [
+          "r",
+          "Noite",
+          "Perguntas e respostas"
         ]
       ]
     ],
@@ -164,13 +170,18 @@
       [
         [
           "r",
-          "08h",
-          "Política e sociedade"
+          "07h",
+          "Análise de notícias"
         ],
         [
           "r",
-          "20h",
-          "Análise de conjuntura"
+          "08h",
+          "Política regional"
+        ],
+        [
+          "r",
+          "Noite",
+          "Debate ao vivo"
         ]
       ]
     ],
@@ -179,13 +190,18 @@
       [
         [
           "r",
-          "07h30",
-          "Resumo político semanal"
+          "07h",
+          "Resumo da semana"
         ],
         [
           "r",
-          "19h",
-          "Discussão política"
+          "08h",
+          "Opinião pessoal"
+        ],
+        [
+          "r",
+          "Noite",
+          "Interação com seguidores"
         ]
       ]
     ],
@@ -194,13 +210,13 @@
       [
         [
           "r",
-          "Dia todo",
-          "Bastidores e opinião"
+          "08h",
+          "Política e opinião"
         ],
         [
           "r",
           "Noite",
-          "Política e opinião"
+          "Conteúdo leve"
         ]
       ]
     ],
@@ -210,12 +226,12 @@
         [
           "r",
           "08h",
-          "Resumo semanal"
+          "Análise semanal"
         ],
         [
           "r",
-          "19h",
-          "Reflexão política"
+          "Noite",
+          "Bastidores e pessoal"
         ]
       ]
     ]

@@ -1,47 +1,47 @@
 {
-  "generated": "2026-12-16T05:40:37-03:00",
+  "generated": "2026-12-17T05:40:33-03:00",
   "dias": 60,
   "period": {
-    "start": "2026-10-17",
-    "end": "2026-12-15"
+    "start": "2026-10-18",
+    "end": "2026-12-16"
   },
-  "compare": "2026-08-18 a 2026-10-16",
-  "headline": "Entre 17/10 e 15/12/2026, 22.648.428 views e 1.588.954 likes, queda de 15% em views e aumento de 64,4% em comentários comparado ao período anterior.",
+  "compare": "2026-08-19 a 2026-10-17",
+  "headline": "Nos últimos 60 dias, o perfil teve 22.246.489 views, queda de 17%, e 425.422 shares, queda de 2,7%, com 78 publicações, 69 reels e 8 imagens.",
   "kpis": [
     {
       "label": "Views recebidas pela conta",
-      "value": "22,65 mi",
-      "delta": "−15%",
+      "value": "22,25 mi",
+      "delta": "−17%",
       "dir": "down"
     },
     {
       "label": "Novos seguidores",
-      "value": "39.100",
-      "delta": "+138,1%",
+      "value": "38.855",
+      "delta": "+131,5%",
       "dir": "up"
     },
     {
       "label": "Deixaram de seguir",
-      "value": "3.354",
-      "delta": "+436,6%",
+      "value": "3.370",
+      "delta": "+425,7%",
       "dir": "down"
     },
     {
       "label": "Compartilhamentos recebidos",
-      "value": "431 mil",
-      "delta": "+0,1%",
-      "dir": "up"
+      "value": "425 mil",
+      "delta": "−2,7%",
+      "dir": "down"
     },
     {
       "label": "Comentários recebidos",
-      "value": "46.415",
-      "delta": "+64,4%",
+      "value": "46.048",
+      "delta": "+58,3%",
       "dir": "up"
     },
     {
       "label": "Salvamentos recebidos",
-      "value": "64.231",
-      "delta": "+51,7%",
+      "value": "63.406",
+      "delta": "+45,7%",
       "dir": "up"
     }
   ],
@@ -50,63 +50,54 @@
       "title": "O que funcionou",
       "status": "good",
       "status_label": "Repetir",
-      "diagnosis": "Posts como De8Q_S9MAJt com 983.443 views e 19.590 compartilhamentos se destacaram. Comentários cresceram 64,4% e saves 51,7%, mostrando maior engajamento.",
+      "diagnosis": "Reels como 'Fiz a conta do primeiro para o segundo turno' alcançaram 983.449 views e 19.590 shares, mantendo bom desempenho.",
       "actions": [
-        "Manter foco em reels políticos",
-        "Estimular debates e comentários",
-        "Apostar em vídeos com duração média para retenção",
-        "Diversificar temas para ampliar público"
+        "Continue investindo em reels políticos",
+        "Aposte em vídeos com duração entre 60 e 130 segundos",
+        "Explore temas atuais e análises profundas"
       ],
       "posts": [
-        "De8Q_S9MAJt",
-        "DgtByxsNrri",
-        "De8104Zt6iS"
+        "De8Q_S9MAJt"
       ]
     },
     {
       "title": "O que não funcionou",
       "status": "warn",
       "status_label": "Ajustar",
-      "diagnosis": "Alcance médio diário caiu 33,8% e contas de interação 5,1%, indicando que o aumento de comentários não compensou a queda em alcance.",
+      "diagnosis": "Alguns reels tiveram baixa performance, como 'Retrospectiva | 07/12' com 427 views e alta taxa de pulo (75%).",
       "actions": [
-        "Aumentar alcance com parcerias e hashtags",
-        "Estimular mais interações além de comentários",
-        "Revisar conteúdo para ampliar visibilidade",
-        "Testar formatos diferentes para engajamento"
+        "Revise formatos e duração dos reels",
+        "Teste novos estilos de edição",
+        "Evite conteúdos repetitivos"
       ],
       "posts": [
-        "Dg_Wbmcs7FB"
+        "Dgqc7_Wttpl"
       ]
     },
     {
-      "title": "Maior aumento em comentários",
+      "title": "Maior mudança positiva",
       "status": "good",
       "status_label": "Repetir",
-      "diagnosis": "Comentários subiram 64,4%, com destaque para reels como Df-_XyhsPuG com 735 comentários e Dg4uOr9tlym com 512.",
+      "diagnosis": "Comentários aumentaram 58,3% e saves 45,7%, mostrando maior engajamento qualitativo.",
       "actions": [
-        "Continuar incentivando debates nos posts",
-        "Usar perguntas e enquetes para aumentar comentários",
-        "Responder comentários para manter engajamento",
-        "Focar em temas polêmicos e atuais"
+        "Estimule comentários com perguntas",
+        "Incentive saves com conteúdo exclusivo",
+        "Responda comentários para manter diálogo"
       ],
-      "posts": [
-        "Df-_XyhsPuG",
-        "Dg4uOr9tlym"
-      ]
+      "posts": []
     },
     {
-      "title": "Redução no alcance médio diário",
-      "status": "warn",
-      "status_label": "Ajustar",
-      "diagnosis": "O alcance médio diário caiu 33,8% comparado ao período anterior, prejudicando o potencial de crescimento do perfil.",
+      "title": "Mais seguidores",
+      "status": "good",
+      "status_label": "Repetir",
+      "diagnosis": "Imagem 'Flávio Livre.' gerou 284 seguidores e 289 saves, destacando-se na captação de público.",
       "actions": [
-        "Aumentar frequência de posts em horários estratégicos",
-        "Apostar em conteúdos que gerem compartilhamentos",
-        "Melhorar qualidade visual e textual dos posts",
-        "Monitorar desempenho para ajustes rápidos"
+        "Produza mais imagens de opinião fortes",
+        "Use chamadas para ação para seguir o perfil",
+        "Aposte em temas polêmicos"
       ],
       "posts": [
-        "Dg_Wbmcs7FB"
+        "DfBOEyBsDWf"
       ]
     }
   ]
