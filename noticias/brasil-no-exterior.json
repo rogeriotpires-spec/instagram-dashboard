@@ -1,6 +1,33 @@
 {
-  "atualizado": "2026-12-16T23:05:51.907984+00:00",
+  "atualizado": "2026-12-17T05:58:20.308607+00:00",
   "items": [
+    {
+      "titulo_original": "Mexico will continue pushing for trade deal with US after boosting ties with Brazil and Canada",
+      "veiculo": "Associated Press",
+      "pais": "Estados Unidos",
+      "tema": "Relações exteriores",
+      "publicado_em": "2026-12-16T21:37:37+00:00",
+      "url": "https://apnews.com/article/mexico-us-trade-agreement-canada-brazil-g20-068a3213cbbf67e131cac4195c55a33e",
+      "titulo": "México continuará pressionando por acordo comercial com os EUA após fortalecer laços com Brasil e Canadá",
+      "outras_fontes": [
+        {
+          "titulo_original": "México no alcanza acuerdo comercial con EU; se alía con Canadá y Brasil",
+          "veiculo": "El Universal",
+          "pais": "México",
+          "tema": "Relações exteriores",
+          "publicado_em": "2026-12-16T08:11:54+00:00",
+          "url": "https://www.eluniversal.com.mx/nacion/mexico-no-alcanza-acuerdo-comercial-con-eu-se-alia-con-canada-y-brasil/",
+          "titulo": "México não alcança acordo comercial com EUA; alia-se com Canadá e Brasil"
+        }
+      ],
+      "resumo": "Após reunião do G20, México reforça laços com Brasil e Canadá e mantém pressão para acordo comercial com os EUA, formando um eixo contra o narcotráfico.",
+      "fontes_resumo": [
+        {
+          "name": "El Universal",
+          "url": "https://www.eluniversal.com.mx/nacion/mexico-no-alcanza-acuerdo-comercial-con-eu-se-alia-con-canada-y-brasil/"
+        }
+      ]
+    },
     {
       "titulo_original": "Brazil rejects G-20 declaration, as Lula confronts Trump on climate policy",
       "veiculo": "The Washington Post",
@@ -9,15 +36,6 @@
       "publicado_em": "2026-12-16T14:58:51+00:00",
       "url": "https://www.washingtonpost.com/world/2026/12/16/brazil-rejects-g-20-declaration-lula-confronts-trump-climate-policy/",
       "titulo": "Brasil rejeita declaração do G-20, enquanto Lula confronta Trump sobre política climática"
-    },
-    {
-      "titulo_original": "México no alcanza acuerdo comercial con EU; se alía con Canadá y Brasil",
-      "veiculo": "El Universal",
-      "pais": "México",
-      "tema": "Relações exteriores",
-      "publicado_em": "2026-12-16T08:11:54+00:00",
-      "url": "https://www.eluniversal.com.mx/nacion/mexico-no-alcanza-acuerdo-comercial-con-eu-se-alia-con-canada-y-brasil/",
-      "titulo": "México não alcança acordo comercial com EUA; alia-se com Canadá e Brasil"
     },
     {
       "titulo_original": "Lula exhibe crisis con Trump; le niega saludo, le exige entregar a brasileños corruptos y no firma declaración del G20",
@@ -118,6 +136,40 @@
         {
           "name": "El Universal",
           "url": "https://www.eluniversal.com.mx/mundo/lula-exhibe-crisis-con-trump-le-niega-saludo-le-exige-entregar-a-brasilenos-corruptos-y-no-firma-declaracion-del-g20/"
+        }
+      ]
+    },
+    {
+      "id": "brasil-no-exterior-15228aa0673e8f5a",
+      "segment": "brasil-no-exterior",
+      "title": "México continuará pressionando por acordo comercial com os EUA após fortalecer laços com Brasil e Canadá",
+      "summary": "Após reunião do G20, México reforça laços com Brasil e Canadá e mantém pressão para acordo comercial com os EUA, formando um eixo contra o narcotráfico.",
+      "scores": {
+        "cobertura": 3.5,
+        "destaque": 6,
+        "persistencia": 4,
+        "peso_voce": 6
+      },
+      "score": 4.8,
+      "outlets": [
+        {
+          "name": "Associated Press",
+          "url": "https://apnews.com/article/mexico-us-trade-agreement-canada-brazil-g20-068a3213cbbf67e131cac4195c55a33e",
+          "camp": "internacional",
+          "pais": "Estados Unidos"
+        },
+        {
+          "name": "El Universal",
+          "url": "https://www.eluniversal.com.mx/nacion/mexico-no-alcanza-acuerdo-comercial-con-eu-se-alia-con-canada-y-brasil/",
+          "camp": "internacional",
+          "pais": "México"
+        }
+      ],
+      "latest_source_at": "2026-12-16T21:37:37+00:00",
+      "fontes_resumo": [
+        {
+          "name": "El Universal",
+          "url": "https://www.eluniversal.com.mx/nacion/mexico-no-alcanza-acuerdo-comercial-con-eu-se-alia-con-canada-y-brasil/"
         }
       ]
     }
@@ -899,6 +951,40 @@
           {
             "name": "El Universal",
             "url": "https://www.eluniversal.com.mx/mundo/lula-exhibe-crisis-con-trump-le-niega-saludo-le-exige-entregar-a-brasilenos-corruptos-y-no-firma-declaracion-del-g20/"
+          }
+        ]
+      },
+      {
+        "id": "brasil-no-exterior-15228aa0673e8f5a",
+        "segment": "brasil-no-exterior",
+        "title": "México continuará pressionando por acordo comercial com os EUA após fortalecer laços com Brasil e Canadá",
+        "summary": "Após reunião do G20, México reforça laços com Brasil e Canadá e mantém pressão para acordo comercial com os EUA, formando um eixo contra o narcotráfico.",
+        "scores": {
+          "cobertura": 3.5,
+          "destaque": 6,
+          "persistencia": 4,
+          "peso_voce": 6
+        },
+        "score": 4.8,
+        "outlets": [
+          {
+            "name": "Associated Press",
+            "url": "https://apnews.com/article/mexico-us-trade-agreement-canada-brazil-g20-068a3213cbbf67e131cac4195c55a33e",
+            "camp": "internacional",
+            "pais": "Estados Unidos"
+          },
+          {
+            "name": "El Universal",
+            "url": "https://www.eluniversal.com.mx/nacion/mexico-no-alcanza-acuerdo-comercial-con-eu-se-alia-con-canada-y-brasil/",
+            "camp": "internacional",
+            "pais": "México"
+          }
+        ],
+        "latest_source_at": "2026-12-16T21:37:37+00:00",
+        "fontes_resumo": [
+          {
+            "name": "El Universal",
+            "url": "https://www.eluniversal.com.mx/nacion/mexico-no-alcanza-acuerdo-comercial-con-eu-se-alia-con-canada-y-brasil/"
           }
         ]
       }
