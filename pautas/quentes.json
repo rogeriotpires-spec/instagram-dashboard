@@ -1,6 +1,78 @@
 {
   "alerts": [
     {
+      "time": "2026-12-17T17:55:40-03:00",
+      "published": "2026-12-17T16:37:25-03:00",
+      "title": "Comissão do Congresso aprova Orçamento 2027 com recorde de R$ 69 bilhões em emendas parlamentares",
+      "fact": "A Comissão Mista de Orçamento do Congresso aprovou o Orçamento de 2027 com R$ 68,9 bilhões em emendas parlamentares, o maior valor da história. O projeto seguirá para análise do plenário do Legislativo. A aprovação reforça a força do Congresso na definição dos recursos para o próximo ano.",
+      "sources": [
+        {
+          "name": "InfoMoney",
+          "url": "https://www.infomoney.com.br/politica/comissao-aprova-orcamento-de-2027-com-superavit-de-r-438-bi-e-r-687-bi-em-emendas/"
+        },
+        {
+          "name": "Estadão",
+          "url": "https://www.estadao.com.br/economia/comissao-do-congresso-aprova-orcamento-2027-com-recorde-de-r-69-bilhoes-em-emendas-parlamentares/"
+        }
+      ],
+      "suggestion": "Roteiro para teleprompter, edição das 20h",
+      "hook": "Orçamento 2027 aprovado com recorde em emendas parlamentares: R$ 69 bilhões para deputados e senadores",
+      "script": "A Comissão Mista de Orçamento aprovou o Orçamento de 2027 com recorde histórico de R$ 68,9 bilhões em emendas parlamentares. Esse valor reforça o papel do Congresso na alocação dos recursos públicos. O projeto segue agora para o plenário. Como isso impacta a política e o orçamento do país? Vamos analisar.",
+      "timeline": {
+        "rende": "alto",
+        "angle": "Enfatizar a força do Congresso e o protagonismo das emendas parlamentares no orçamento"
+      },
+      "image_prompt": "Crie uma ilustração editorial vertical 4:5 (1080x1350), estilo charge política em HQ / graphic novel, traço de nanquim marcado, hachuras e sombreamento chapado, paleta quente e dessaturada. No centro, deputados e senadores em plenário discutindo animadamente, com papéis e gráficos nas mãos. No fundo, o Congresso Nacional estilizado. No topo, texto em letras brancas e pesadas: \"Orçamento 2027 aprovado\". Em destaque amarelo, \"R$ 69 bilhões em emendas\". No rodapé, centralizado, em letras pequenas e discretas: \"Siga\" + ícone do Instagram + \"@rogerrio\" + ícone do X + \"@rogerrioX\". Se não puder retratar essas pessoas, use silhuetas reconhecíveis pelo contexto e mantenha o resto da composição."
+    },
+    {
+      "time": "2026-12-17T17:55:40-03:00",
+      "published": "2026-12-17T16:30:00-03:00",
+      "title": "Moraes concede prisão domiciliar a Rodrigo Bacellar, ex-presidente da Alerj",
+      "fact": "O ministro Alexandre de Moraes autorizou a prisão domiciliar de Rodrigo Bacellar, ex-presidente da Assembleia Legislativa do Rio, devido a seu quadro de saúde após cirurgia bariátrica. Bacellar usará tornozeleira eletrônica durante o cumprimento da medida.",
+      "sources": [
+        {
+          "name": "Folha de S.Paulo",
+          "url": "https://www1.folha.uol.com.br/poder/2026/12/moraes-da-aval-para-prisao-domiciliar-de-rodrigo-bacellar-ex-presidente-da-assembleia-do-rj.shtml"
+        },
+        {
+          "name": "Diário do Rio",
+          "url": "https://diariodorio.com/politica/2026/12/17/preso-desde-marco-rodrigo-bacellar-consegue-prisao-domiciliar-por-razoes-de-saude.html"
+        }
+      ],
+      "suggestion": "Roteiro para teleprompter, edição das 20h",
+      "hook": "Moraes autoriza prisão domiciliar para ex-presidente da Alerj por razões de saúde",
+      "script": "O ministro Alexandre de Moraes concedeu prisão domiciliar a Rodrigo Bacellar, ex-presidente da Alerj, considerando seu estado de saúde após cirurgia bariátrica. Bacellar deverá usar tornozeleira eletrônica. A decisão mostra atenção às condições pessoais, mas mantém o rigor da Justiça. Qual o impacto dessa decisão no cenário político do Rio?",
+      "timeline": {
+        "rende": "médio",
+        "angle": "Destacar a decisão judicial e o respeito às condições de saúde sem perder a firmeza"
+      },
+      "image_prompt": "Crie uma ilustração editorial vertical 4:5 (1080x1350), estilo charge política em HQ / graphic novel, traço de nanquim marcado, hachuras e sombreamento chapado, paleta quente e dessaturada. Rodrigo Bacellar em cadeira, expressão séria, com tornozeleira eletrônica visível. Ao fundo, símbolos do Judiciário e da Assembleia Legislativa do Rio. No topo, texto em letras brancas e pesadas: \"Prisão domiciliar concedida\". No rodapé, centralizado, em letras pequenas e discretas: \"Siga\" + ícone do Instagram + \"@rogerrio\" + ícone do X + \"@rogerrioX\". Se não puder retratar essas pessoas, use silhuetas reconhecíveis pelo contexto e mantenha o resto da composição."
+    },
+    {
+      "time": "2026-12-17T17:55:40-03:00",
+      "published": "2026-12-17T16:18:00-03:00",
+      "title": "Inframerica mantém concessão do Aeroporto de Brasília sem concorrentes",
+      "fact": "A Inframerica, controlada pela argentina Corporación América, manteve a concessão do Aeroporto de Brasília até 2037 após ser a única empresa a participar do leilão realizado na B3, em São Paulo. O acordo inclui também outros dez aeroportos regionais no chamado \"Bloco Brasília\".",
+      "sources": [
+        {
+          "name": "Folha de S.Paulo",
+          "url": "https://c-level.folha.uol.com.br/infraestrutura/2026/12/inframerica-arremata-bloco-com-aeroporto-de-brasilia-em-leilao-sem-concorrentes.shtml"
+        },
+        {
+          "name": "Exame",
+          "url": "https://exame.com/brasil/infraestrutura/sem-concorrentes-inframerica-vence-leilao-de-r-21-bi-do-aeroporto-de-brasilia/"
+        }
+      ],
+      "suggestion": "Roteiro para teleprompter, edição das 20h",
+      "hook": "Inframerica vence leilão e mantém concessão do Aeroporto de Brasília até 2037",
+      "script": "A Inframerica renovou a concessão do Aeroporto de Brasília até 2037, após ser a única empresa a participar do leilão. O acordo inclui também dez aeroportos regionais, fortalecendo a gestão privada na infraestrutura aeroportuária. O que essa decisão significa para o desenvolvimento e a eficiência dos aeroportos no país?",
+      "timeline": {
+        "rende": "médio",
+        "angle": "Valorizar a iniciativa privada na infraestrutura e a continuidade da concessão"
+      },
+      "image_prompt": "Crie uma ilustração editorial vertical 4:5 (1080x1350), estilo charge política em HQ / graphic novel, traço de nanquim marcado, hachuras e sombreamento chapado, paleta quente e dessaturada. No centro, o Aeroporto de Brasília com aviões e a logo da Inframerica estilizada. Ao fundo, gráficos de crescimento e mapas do Brasil. No topo, texto em letras brancas e pesadas: \"Concessão renovada até 2037\". No rodapé, centralizado, em letras pequenas e discretas: \"Siga\" + ícone do Instagram + \"@rogerrio\" + ícone do X + \"@rogerrioX\". Se não puder retratar essas pessoas, use silhuetas reconhecíveis pelo contexto e mantenha o resto da composição."
+    },
+    {
       "time": "2026-12-11T11:55:35-03:00",
       "published": "2026-12-11T11:52:54-03:00",
       "title": "Fachin marca julgamento sobre escala 5x2 no STF para próxima semana",
