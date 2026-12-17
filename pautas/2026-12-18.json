@@ -1,0 +1,222 @@
+{
+  "date": "2026-12-18",
+  "weekday": "Sex",
+  "generated": "2026-12-17T19:40:42-03:00",
+  "summary": "Deltan Dallagnol é diplomado senador pelo Paraná em meio a disputa judicial no TSE; Comissão do Congresso aprova Orçamento 2027 com recorde de R$ 69 bilhões em emendas; Sarney é internado pela quarta vez com pneumonia e insuficiência cardíaca.",
+  "agenda": [
+    {
+      "time": "7h",
+      "text": "Resumo da semana com análise dos números do Instagram e engajamento",
+      "source": {
+        "name": "Análise interna",
+        "url": "https://www.jovempan.com.br/politica/tribunal-superior-eleitoral-deltan-dallagnol-eleicoes-senado/"
+      }
+    },
+    {
+      "time": "8h",
+      "text": "Opinião pessoal sobre a diplomação de Deltan e o ativismo do TSE",
+      "source": {
+        "name": "Gazeta do Povo",
+        "url": "https://www.gazetadopovo.com.br/republica/acompanhe-ao-vivo-tse-julga-diplomacao-do-senador-eleito-deltan-dallagnol/"
+      }
+    }
+  ],
+  "slots": [
+    {
+      "time": "07h",
+      "type": "r",
+      "kind": "Resumo da semana",
+      "options": [
+        {
+          "title": "Resumo da semana mostra queda de 41,3% em views e 50,5% em shares no Instagram",
+          "tone": "contundente",
+          "fact": "Entre 10 e 16/12/2026, o Instagram do Rogerio Pires teve 1.002.188 views, queda de 41,3%, e 12.289 compartilhamentos, queda de 50,5%, com 8 reels publicados.",
+          "sources": [
+            {
+              "name": "Jovem Pan",
+              "url": "https://jovempan.com.br/politica/tribunal-superior-eleitoral-deltan-dallagnol-eleicoes-senado/"
+            }
+          ],
+          "caption": "Queda forte no alcance e engajamento nas redes sociais. Como reverter? Envie sua opinião.",
+          "risk": "baixo",
+          "risk_note": "Dados oficiais da análise interna da conta do Rogerio Pires.",
+          "timeline": {
+            "rende": false,
+            "motivo": "Resumo com dados de performance, não artigo."
+          },
+          "duration": "30",
+          "hooks": [
+            "O que derrubou o alcance da nossa conta?",
+            "Queremos ouvir você: como melhorar o engajamento?"
+          ],
+          "script": "A semana fechou com queda expressiva no Instagram: 1 milhão de views, 41,3% menos que antes, e metade dos compartilhamentos. Precisamos entender o que não funcionou para retomar o crescimento. Você percebeu algo diferente? Mande sua mensagem.",
+          "screen_text": [
+            "Resumo da semana",
+            "Queda de 41,3% em views",
+            "Queda de 50,5% em shares"
+          ]
+        },
+        {
+          "title": "Semana com queda forte no alcance e engajamento nas redes sociais",
+          "tone": "contundente",
+          "fact": "A análise da semana mostra queda de 64,3% nos comentários e 40,9% nos saves, com reels de baixa performance, impactando a visibilidade geral.",
+          "sources": [
+            {
+              "name": "Jovem Pan",
+              "url": "https://jovempan.com.br/politica/tribunal-superior-eleitoral-deltan-dallagnol-eleicoes-senado/"
+            }
+          ],
+          "caption": "Engajamento em queda: precisamos reagir para manter a força da direita nas redes. Concorda?",
+          "risk": "baixo",
+          "risk_note": "Dados oficiais da análise interna da conta do Rogerio Pires.",
+          "timeline": {
+            "rende": false,
+            "motivo": "Resumo de performance, não artigo."
+          },
+          "duration": "30",
+          "hooks": [
+            "Como recuperar o engajamento nas redes?",
+            "Sua opinião é fundamental para a pauta do dia."
+          ],
+          "script": "Os comentários e saves despencaram na última semana, com reels que não performaram bem. Isso afeta nossa visibilidade e alcance. É hora de ajustar a estratégia para manter a direita forte nas redes. Você tem sugestões? Envie agora.",
+          "screen_text": [
+            "Engajamento em queda",
+            "64,3% menos comentários",
+            "40,9% menos saves"
+          ]
+        }
+      ]
+    },
+    {
+      "time": "08h",
+      "type": "r",
+      "kind": "Opinião pessoal",
+      "options": [
+        {
+          "title": "Deltan Dallagnol é diplomado senador apesar de maioria no TSE contra sua candidatura",
+          "tone": "contundente",
+          "fact": "Deltan Dallagnol foi diplomado senador pelo Tribunal Regional Eleitoral do Paraná, mesmo com maioria no TSE para negar seu registro, julgamento suspenso por pedido de vista do ministro André Mendonça.",
+          "sources": [
+            {
+              "name": "JOTA",
+              "url": "https://www.jota.info/eleicoes/eleicoes-2026/maioria-no-tse-barra-candidatura-de-dallagnol-mas-mendonca-pede-vista"
+            }
+          ],
+          "caption": "Judiciário em xeque: Deltan diplomado mesmo com maioria contra no TSE. O que isso revela para a política? Veja minha análise.",
+          "risk": "baixo",
+          "risk_note": "Fato confirmado, sem acusações, com análise crítica do Rogerio.",
+          "timeline": {
+            "rende": true,
+            "angle": "Análise do ativismo judicial e seus impactos na política brasileira."
+          },
+          "duration": "60",
+          "hooks": [
+            "Como o Judiciário tem interferido na política?",
+            "Deltan diplomado: vitória ou contradição?"
+          ],
+          "script": "Deltan Dallagnol foi diplomado senador pelo Paraná, apesar da maioria no TSE que rejeita seu registro, com o julgamento suspenso por André Mendonça. Isso mostra o alcance e a confusão do Judiciário, que interfere na política de forma contraditória. É um alerta para a direita: precisamos estar atentos e fortes para enfrentar esse ativismo judicial que tenta barrar nossos representantes legítimos. O que você acha dessa situação? Envie sua opinião.",
+          "screen_text": [
+            "Deltan diplomado senador",
+            "TSE tem maioria contra candidatura",
+            "Julgamento suspenso por Mendonça"
+          ]
+        },
+        {
+          "title": "Orçamento 2027 aprovado com recorde de R$ 69 bilhões em emendas parlamentares",
+          "tone": "contundente",
+          "fact": "Comissão do Congresso aprovou Orçamento 2027 com R$ 68,9 bilhões em emendas parlamentares, o maior valor da história, reforçando o poder do Legislativo na distribuição de recursos.",
+          "sources": [
+            {
+              "name": "InfoMoney",
+              "url": "https://www.infomoney.com.br/politica/comissao-aprova-orcamento-de-2027-com-superavit-de-r-438-bi-e-r-687-bi-em-emendas/"
+            }
+          ],
+          "caption": "Orçamento recorde em emendas: mais poder para o Congresso, menos controle para o governo. O que isso significa para o país?",
+          "risk": "baixo",
+          "risk_note": "Fato confirmado, análise crítica do Rogerio.",
+          "timeline": {
+            "rende": true,
+            "angle": "Análise do impacto das emendas parlamentares e do controle do orçamento."
+          },
+          "duration": "60",
+          "hooks": [
+            "Orçamento recorde: avanço ou problema?",
+            "Quem controla o dinheiro público?"
+          ],
+          "script": "A Comissão Mista de Orçamento aprovou o Orçamento de 2027 com recorde de quase R$ 69 bilhões em emendas parlamentares. Isso mostra o poder crescente do Congresso na distribuição de recursos, muitas vezes sem transparência e controle. O governo Lula perde espaço para a barganha política, enquanto o país sofre com gastos excessivos e falta de prioridade para o que realmente importa. Precisamos cobrar responsabilidade e transparência. O que você pensa sobre isso? Mande sua mensagem.",
+          "screen_text": [
+            "Orçamento 2027 aprovado",
+            "R$ 69 bilhões em emendas",
+            "Maior valor da história"
+          ]
+        }
+      ]
+    },
+    {
+      "time": "Noite",
+      "type": "r",
+      "kind": "Interação com seguidores",
+      "options": [
+        {
+          "title": "Sarney é internado pela quarta vez com pneumonia e insuficiência cardíaca",
+          "tone": "sóbrio",
+          "fact": "O ex-presidente José Sarney, 96 anos, foi internado em São Luís com pneumonia e insuficiência cardíaca, enfrentando problemas de saúde recorrentes.",
+          "sources": [
+            {
+              "name": "Diário do Poder",
+              "url": "https://diariodopoder.com.br/brasil-e-regioes/e07-brasil/sarney-volta-a-ser-internado-com-insuficiencia-cardiaca-e-pneumonia"
+            }
+          ],
+          "caption": "Sarney enfrenta nova internação. Qual o legado político que ele deixa para o Brasil? Participe da conversa.",
+          "risk": "baixo",
+          "risk_note": "Fato confirmado, sem especulação.",
+          "timeline": {
+            "rende": false,
+            "motivo": "Interação com seguidores, não análise longa."
+          },
+          "duration": "30",
+          "hooks": [
+            "Sarney: passado ou lição para o futuro?",
+            "Qual o impacto político da saúde dos líderes?"
+          ],
+          "script": "O ex-presidente José Sarney foi internado novamente com pneumonia e insuficiência cardíaca. Um político que marcou época, mas que também representa o passado da política brasileira. Qual sua opinião sobre o legado dele? Envie sua mensagem e participe do debate.",
+          "screen_text": [
+            "Sarney internado",
+            "Pneumonia e insuficiência cardíaca",
+            "Quarta internação recente"
+          ]
+        },
+        {
+          "title": "Orçamento 2027 com recorde em emendas parlamentares: o que isso significa para o Brasil?",
+          "tone": "contundente",
+          "fact": "Comissão do Congresso aprovou Orçamento 2027 com R$ 68,9 bilhões em emendas parlamentares, o maior valor da história, reforçando o poder do Legislativo na distribuição de recursos.",
+          "sources": [
+            {
+              "name": "InfoMoney",
+              "url": "https://www.infomoney.com.br/politica/comissao-aprova-orcamento-de-2027-com-superavit-de-r-438-bi-e-r-687-bi-em-emendas/"
+            }
+          ],
+          "caption": "Orçamento recorde em emendas: mais poder para o Congresso, menos controle para o governo. O que você acha? Participe.",
+          "risk": "baixo",
+          "risk_note": "Fato confirmado, análise crítica do Rogerio.",
+          "timeline": {
+            "rende": false,
+            "motivo": "Interação com seguidores."
+          },
+          "duration": "30",
+          "hooks": [
+            "Orçamento recorde: avanço ou problema?",
+            "Quem controla o dinheiro público?"
+          ],
+          "script": "O Orçamento de 2027 foi aprovado com recorde de emendas parlamentares, quase R$ 69 bilhões. Isso reforça o poder do Congresso, mas também levanta dúvidas sobre prioridades e transparência. O que você pensa sobre isso? Envie sua opinião e vamos debater juntos.",
+          "screen_text": [
+            "Orçamento 2027 aprovado",
+            "R$ 69 bilhões em emendas",
+            "Maior valor da história"
+          ]
+        }
+      ]
+    }
+  ],
+  "excluidos": []
+}
