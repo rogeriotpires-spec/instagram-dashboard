@@ -1,0 +1,132 @@
+{
+  "date": "2026-12-19",
+  "weekday": "Sáb",
+  "generated": "2026-12-18T19:40:49-03:00",
+  "summary": "Mendonça bloqueia bens de Ibaneis Rocha e Antonio Rueda na operação Compliance Zero; Moraes arquiva inquérito sobre suposta interferência de Bolsonaro na Polícia Federal; Márcio Canella é solto e diplomado deputado por procuração no Rio de Janeiro; análise da proposta de código de conduta para ministros do STF; Orçamento 2027 aprovado com recorde em emendas parlamentares.",
+  "agenda": [],
+  "slots": [
+    {
+      "time": "08h",
+      "type": "r",
+      "kind": "Política e opinião",
+      "options": [
+        {
+          "title": "Mendonça bloqueia bens de Ibaneis Rocha e Antonio Rueda na operação Compliance Zero",
+          "tone": "contundente",
+          "fact": "O ministro André Mendonça determinou o bloqueio de bens e contas do ex-governador Ibaneis Rocha e do presidente do União Brasil, Antonio Rueda, na 12ª fase da operação que investiga corrupção e lavagem na negociação entre Banco Master e BRB.",
+          "sources": [
+            {
+              "name": "Pleno.News",
+              "url": "https://pleno.news/brasil/politica-nacional/caso-master-mendonca-bloqueia-bens-de-rueda-e-ibaneis.html"
+            }
+          ],
+          "caption": "Mendonça age contra corrupção no DF e União Brasil; medida reforça combate à impunidade. Você concorda com essa linha dura?",
+          "risk": "baixo",
+          "risk_note": "Medida judicial confirmada, sem acusações criminais definitivas.",
+          "timeline": {
+            "rende": false,
+            "motivo": "Reação rápida, sem análise longa."
+          },
+          "duration": "30",
+          "hooks": [
+            "Mendonça age contra corrupção",
+            "Você apoia o bloqueio de bens?"
+          ],
+          "script": "André Mendonça mostra que a Justiça não recua diante da corrupção. Bloqueio de bens de Ibaneis Rocha e Antonio Rueda na operação Compliance Zero é um passo firme contra a impunidade. A direita conservadora apoia medidas assim para limpar a política. E você, o que pensa dessa ação? Envie sua opinião.",
+          "screen_text": [
+            "Mendonça bloqueia bens de Ibaneis e Rueda\nOperação Compliance Zero\nCombate à corrupção"
+          ]
+        },
+        {
+          "title": "Moraes arquiva inquérito sobre suposta interferência de Bolsonaro na Polícia Federal",
+          "tone": "contundente",
+          "fact": "O ministro Alexandre de Moraes arquivou o inquérito que investigava possível interferência do ex-presidente Jair Bolsonaro na Polícia Federal, atendendo pedido da PGR que não identificou novos elementos nas diligências.",
+          "sources": [
+            {
+              "name": "Gazeta do Povo",
+              "url": "https://www.gazetadopovo.com.br/republica/moraes-arquiva-inquerito-sobre-suposta-interferencia-de-bolsonaro-na-pf/"
+            }
+          ],
+          "caption": "Moraes encerra investigação sem provas contra Bolsonaro; mais uma vez, o STF age politicamente? O que você acha?",
+          "risk": "baixo",
+          "risk_note": "Decisão judicial oficial, sem acusações criminais.",
+          "timeline": {
+            "rende": false,
+            "motivo": "Notícia de decisão judicial, sem análise longa."
+          },
+          "duration": "30",
+          "hooks": [
+            "STF arquiva inquérito contra Bolsonaro",
+            "Você apoia o fim da perseguição?"
+          ],
+          "script": "Alexandre de Moraes arquiva inquérito contra Bolsonaro por suposta interferência na PF. A PGR não encontrou provas e pediu o fim da investigação. Mais uma vez, o STF mostra seu ativismo seletivo. A direita conservadora repudia esse tipo de perseguição. Você concorda que é hora de respeitar a democracia?",
+          "screen_text": [
+            "Moraes arquiva inquérito\nSem provas contra Bolsonaro\nSTF e ativismo judicial"
+          ]
+        }
+      ]
+    },
+    {
+      "time": "Noite",
+      "type": "r",
+      "kind": "Conteúdo leve",
+      "options": [
+        {
+          "title": "Márcio Canella é solto e diplomado deputado por procuração no Rio de Janeiro",
+          "tone": "contundente",
+          "fact": "O deputado Márcio Canella, preso desde outubro, foi solto após habeas corpus concedido pelo STF e diplomado deputado estadual por procuração no mesmo dia, retomando suas funções pelo União Brasil.",
+          "sources": [
+            {
+              "name": "Folha de S.Paulo",
+              "url": "https://www1.folha.uol.com.br/poder/2026/12/marcio-canella-e-diplomado-como-deputado-por-procuracao-no-mesmo-dia-em-sai-da-prisao-no-rj.shtml"
+            }
+          ],
+          "caption": "Canella retoma mandato com habeas corpus e diplomação; vitória da Justiça e da política limpa? O que você pensa?",
+          "risk": "baixo",
+          "risk_note": "Decisão judicial e diplomação oficiais.",
+          "timeline": {
+            "rende": false,
+            "motivo": "Notícia de soltura e diplomação, sem análise longa."
+          },
+          "duration": "30",
+          "hooks": [
+            "Canella retoma mandato",
+            "Você apoia a presunção de inocência?"
+          ],
+          "script": "Márcio Canella, do União Brasil, sai da prisão e é diplomado deputado por procuração no Rio. A Justiça agiu para garantir seus direitos e o mandato. A direita conservadora valoriza a presunção de inocência e o respeito às instituições. Você concorda que políticos devem ter direito à defesa plena?",
+          "screen_text": [
+            "Canella solto e diplomado\nUnião Brasil retoma mandato\nJustiça e política"
+          ]
+        },
+        {
+          "title": "Fachin propõe código de conduta para ministros do STF e abre prazo para debate",
+          "tone": "contundente",
+          "fact": "O presidente do STF, Edson Fachin, enviou proposta para o primeiro código de conduta da Corte, elaborado pela ministra Cármen Lúcia, com prazo de 90 dias para debate entre os ministros.",
+          "sources": [
+            {
+              "name": "O Dia",
+              "url": "https://odia.ig.com.br/brasil/2026/12/7332996-em-meio-a-crises-fachin-propoe-codigo-de-conduta-para-o-stf.html"
+            }
+          ],
+          "caption": "Fachin tenta controlar o STF com código de conduta; será que a Corte respeitará as regras? Qual sua opinião?",
+          "risk": "baixo",
+          "risk_note": "Proposta interna do STF, sem impacto imediato.",
+          "timeline": {
+            "rende": true,
+            "angle": "Análise da tentativa do STF de se autorregular e o impacto para a democracia e o ativismo judicial."
+          },
+          "duration": "60",
+          "hooks": [
+            "STF tenta se autorregular",
+            "Você acredita no respeito às regras?"
+          ],
+          "script": "Edson Fachin propõe o primeiro código de conduta para ministros do STF, buscando conter excessos e ativismo. A minuta, elaborada por Cármen Lúcia, abre prazo de 90 dias para debate. A direita conservadora cobra transparência e respeito à Constituição. Será que o STF vai se autorregular ou continuar atropelando a democracia? Vamos analisar os riscos e as possibilidades.",
+          "screen_text": [
+            "Fachin propõe código de conduta\nSTF sob pressão e críticas\nAtivismo judicial em debate"
+          ]
+        }
+      ]
+    }
+  ],
+  "excluidos": []
+}
