@@ -2,10 +2,45 @@
   "date": "2026-12-18",
   "generated": "2026-12-18T09:18:33-03:00",
   "programa": "Conversa Timeline",
-  "titulo": "Congresso derruba veto de Lula e garante reajustes ao Judiciário; Contas externas do Brasil têm déficit recorde; Burnham propõe reforma na Câmara dos Lordes",
-  "abertura": "O Congresso Nacional derrubou os vetos do presidente Lula e garantiu reajustes salariais para servidores do Judiciário, acumulando quase 26% em três anos. Enquanto isso, as contas externas do Brasil registram déficit recorde, agravando a crise fiscal e pressionando o bolso do trabalhador. No cenário internacional, o primeiro-ministro britânico Burnham busca acordo para acabar com a Câmara dos Lordes, propondo uma reforma que reduz pela metade o número de integrantes e substitui a Casa Alta por um Senado. Esses temas revelam os desafios fiscais, institucionais e políticos que marcam o fim do ano.",
+  "titulo": "Confusão no PL de Goiás com agressão e deputada hospitalizada; Congresso aprova Orçamento recorde e derruba veto de Lula",
+  "abertura": "Começamos o programa com a grave confusão na confraternização do PL em Brasília, onde uma briga entre deputados do partido terminou com uma deputada hospitalizada. Essa crise interna no PL de Goiás revela a tensão e disputa pelo comando da legenda. No Congresso, o Orçamento de 2027 foi aprovado com recorde em emendas parlamentares, enquanto vetos do presidente Lula foram derrubados para garantir reajustes no Judiciário. Esses temas mostram os desafios políticos e fiscais que marcam o cenário nacional.",
   "agenda": [],
   "itens": [
+    {
+      "id": "10",
+      "bloco": "Política nacional",
+      "titulo": "Confusão em confraternização do PL de Goiás termina com deputada hospitalizada",
+      "subtitulo": "Deputado e senador do PL-GO brigam em festa; Bia Kicis se machuca e é hospitalizada",
+      "resumo": "Durante a festa de confraternização dos parlamentares do PL em Brasília, o deputado Gustavo Gayer e o senador Wilder Morais se agrediram fisicamente. A confusão começou quando Gayer jogou uma taça de vinho na cara de Wilder, presidente do PL em Goiás. A deputada Bia Kicis quase foi atingida pela taça, caiu e precisou ser hospitalizada para exames. A briga tem origem na disputa pelo controle do PL em Goiás e acusações de sabotagem e ataques nas redes sociais. Após o ocorrido, Gayer pediu desculpas aos colegas de bancada e testemunhas da confusão.",
+      "contexto": [
+        "Disputa interna pelo comando do PL em Goiás entre Gustavo Gayer e Wilder Morais",
+        "Acusações de sabotagem e tentativa de acelerar processo no STF contra Gayer",
+        "Confraternização ocorreu em Brasília com presença de líderes do PL",
+        "Deputada Bia Kicis sofreu queda e foi hospitalizada para tomografia"
+      ],
+      "angulo": [
+        "Conflito interno expõe divisão e tensão no PL de Goiás",
+        "Agressão física entre parlamentares reforça crise na legenda",
+        "Hospitalização de deputada evidencia gravidade da confusão",
+        "Pedido de desculpas não apaga desgaste político"
+      ],
+      "perguntas": [
+        "Quais as consequências políticas para o PL após a briga entre Gayer e Morais?",
+        "Como a disputa interna pode afetar a atuação do PL em Goiás?",
+        "Que medidas o partido pode tomar para evitar novos conflitos?",
+        "Qual o impacto da hospitalização de Bia Kicis na bancada do PL?"
+      ],
+      "fontes": [
+        {
+          "name": "Hora do Povo",
+          "url": "https://horadopovo.com.br/confraternizacao-do-pl-de-goias-tem-taca-de-vinho-na-cara-porrada-e-deputada-hospitalizada/"
+        }
+      ],
+      "avulsa": true,
+      "destaque": true,
+      "pedido": "https://horadopovo.com.br/confraternizacao-do-pl-de-goias-tem-taca-de-vinho-na-cara-porrada-e-deputada-hospitalizada/",
+      "issue": 248
+    },
     {
       "id": "orcamento-2027-recorde-emendas",
       "bloco": "Economia",
@@ -335,5 +370,6 @@
     {
       "titulo": "Douglas Ruas anuncia mais três secretários e chega a 21 nomes para governo do Rio"
     }
-  ]
+  ],
+  "atualizado": "2026-12-18T11:01:30-03:00"
 }
