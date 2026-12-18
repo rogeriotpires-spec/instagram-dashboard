@@ -1,437 +1,247 @@
 {
-  "collected_at": "2026-12-17T16:41:05-03:00",
-  "generated": "2026-12-17T16:43:19-03:00",
+  "collected_at": "2026-12-17T22:25:10-03:00",
+  "generated": "2026-12-17T22:27:45-03:00",
   "gerador": "ia",
-  "modelo": "gpt-4.1-mini, gpt-4.1",
-  "headline": "Deltan Dallagnol é diplomado senador pelo Paraná em meio a disputa judicial e maioria no TSE contra sua candidatura; Comissão do Congresso aprova Orçamento 2027 com recorde de R$ 69 bilhões em emendas parlamentares; Sarney é internado pela quarta vez com pneumonia e insuficiência cardíaca",
+  "modelo": "gpt-4.1-mini",
+  "headline": "Ministro do TSE suspende diplomação de Deltan Dallagnol e STF reverte decisão em meio a disputa judicial; Ministro Alexandre de Moraes concede prisão domiciliar a ex-presidente da Alerj Rodrigo Bacellar; Congresso derruba vetos de Lula e confirma reajustes salariais para servidores do Judiciário, MPU, Senado e TCU",
   "top": [
-    "dallagnol-maioria-senador-judicial-parana-candidatura-deltan",
-    "quarta-vez-sarney-insuficiencia-internado-pneumonia-cardiaca",
-    "emendas-2027-bilhoes-parlamentares-aprova-comissao-congresso",
-    "pede-prisao-pena-dosimetria-reducao-bolsonaro-anos",
-    "presidente-prisao-alerj-rodrigo-moraes-bacellar-concede-domi"
+    "senador-suspende-eleito-dino-flavio-diplomacao-deltan-dallag",
+    "rodrigo-ministro-domiciliar-moraes-bacellar-presidente-prisa",
+    "congresso-tcu-servidores-reajustes-mpu-lula-senado-judiciari",
+    "whatsapp-grupo-estudantes-racismo-uerj-denunciam",
+    "urinaria-internado-sarney-tratar-infeccao-jose-presidente"
   ],
   "items": [
     {
-      "id": "dallagnol-maioria-senador-judicial-parana-candidatura-deltan",
+      "id": "senador-suspende-eleito-dino-flavio-diplomacao-deltan-dallag",
       "segment": "politica",
-      "title": "Deltan Dallagnol é diplomado senador pelo Paraná em meio a disputa judicial e maioria no TSE contra sua candidatura",
-      "summary": "Deltan Dallagnol foi diplomado senador pelo Tribunal Regional Eleitoral do Paraná. O Tribunal Superior Eleitoral formou maioria para negar o registro de sua candidatura, mas o julgamento foi suspenso por pedido de vista do ministro André Mendonça. Em meio a disputa judicial, o senador eleito Deltan Dallagnol (Novo-PR) celebrou nesta quinta-feira ter sido diplomado para o cargo. \"Este mandato não é meu.",
+      "title": "Ministro do TSE suspende diplomação de Deltan Dallagnol e STF reverte decisão em meio a disputa judicial",
+      "summary": "O ministro Floriano de Azevedo Marques, do TSE, suspendeu a diplomação do senador eleito Deltan Dallagnol até o julgamento do registro de candidatura. O ministro barrou a posse do ex-procurador da Lava-Jato até que o TSE finalize o julgamento sobre seu registro de candidatura. O senador eleito Deltan Dallagnol (Novo-PR) criticou o ministro Floriano Azevedo Marques, do Tribunal Superior Eleitoral (TSE), por suspender os efeitos da diplomação ocorrida na tarde desta quinta-feira.",
       "scores": {
         "cobertura": 10,
         "destaque": 8,
-        "persistencia": 4,
+        "persistencia": 10,
         "peso_voce": 10
       },
-      "score": 8.3,
+      "score": 9.5,
       "outlets": [
         {
-          "name": "JOTA",
-          "url": "https://www.jota.info/eleicoes/eleicoes-2026/maioria-no-tse-barra-candidatura-de-dallagnol-mas-mendonca-pede-vista",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "Jovem Pan",
-          "url": "https://jovempan.com.br/politica/tribunal-superior-eleitoral-deltan-dallagnol-eleicoes-senado/",
-          "camp": "direita",
-          "position": "editoria"
-        },
-        {
-          "name": "Gazeta do Povo",
-          "url": "https://www.gazetadopovo.com.br/republica/acompanhe-ao-vivo-tse-julga-diplomacao-do-senador-eleito-deltan-dallagnol/",
-          "camp": "direita",
-          "position": "editoria"
-        },
-        {
-          "name": "Diário de Pernambuco",
-          "url": "https://www.diariodepernambuco.com.br/amp/brasil/2026/12/11731851-mendonca-pede-vista-e-suspende-julgamento-que-pode-barrar-candidatura-de-dallagnol.html",
-          "camp": "regional",
-          "position": "editoria"
-        },
-        {
-          "name": "CBN",
-          "url": "https://cbn.globo.com/politica/noticia/2026/12/17/crise-no-stf-se-agrava-apos-fux-derrubar-decisao-de-dino-sobre-diplomacao-de-deltan-dallagnol.ghtml",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "Folha de S.Paulo",
-          "url": "https://www1.folha.uol.com.br/poder/2026/12/tre-do-parana-mantem-diplomacao-de-deltan-dallagnol-apos-pedido-de-vista-de-andre-mendonca.shtml",
-          "camp": "centro-esquerda",
-          "position": "editoria"
-        },
-        {
-          "name": "Diário do Poder",
-          "url": "https://diariodopoder.com.br/brasil-e-regioes/e01-brasil/tse-forma-maioria-para-barrar-dallagnol-e-ameaca-anular-29-milhoes-de-votos",
-          "camp": "direita",
-          "position": "editoria"
-        },
-        {
-          "name": "R7",
-          "url": "https://noticias.r7.com/brasilia/deltan-dallagnol-e-diplomado-senador-do-parana-mas-o-mandato-ainda-pode-ser-cassado-17122026/",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "ICL Notícias",
-          "url": "https://iclnoticias.com.br/tre-parana-mantem-diplomacao-deltan-dallagnol/",
-          "camp": "esquerda",
-          "position": "editoria"
-        },
-        {
-          "name": "O Globo",
-          "url": "https://oglobo.globo.com/politica/noticia/2026/12/17/em-meio-a-disputa-judicial-deltan-dallagnol-celebra-diplomacao-este-mandato-nao-e-meu-e-do-povo.ghtml",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "CartaCapital",
-          "url": "https://www.cartacapital.com.br/politica/deltan-e-diplomado-senador-pelo-parana-apesar-de-maioria-no-tse-contra-sua-posse/",
-          "camp": "esquerda",
-          "position": "editoria"
-        },
-        {
-          "name": "O Antagonista",
-          "url": "https://oantagonista.com.br/brasil/deltan-dallagnol-e-diplomado-pelo-tre-pr/",
-          "camp": "centro-direita",
-          "position": "editoria"
-        },
-        {
-          "name": "Tribuna do Norte",
-          "url": "https://tribunadonorte.com.br/politica/tse-maioria-vota-contra-candidatura-de-dallagnol-mendonca-pede-vista/",
+          "name": "ND Mais",
+          "url": "https://ndmais.com.br/justica/fux-derruba-suspensao-do-tse-mantem-diplomacao-de-dallagnol-ao-senado-e-barra-pressao-de-dino-sobre-tre-pr/",
           "camp": "regional",
           "position": "editoria"
         },
         {
           "name": "Gazeta de Alagoas",
-          "url": "https://www.gazetaweb.com/noticias/politica/deltan-dallagnol-e-diplomado-senador-em-meio-a-impasses-no-stf-e-tse-965963",
+          "url": "https://www.gazetaweb.com/noticias/politica/fux-derruba-decisao-do-tse-e-mantem-validade-da-diplomacao-de-dallagnol-966035",
           "camp": "regional",
-          "position": "editoria"
-        },
-        {
-          "name": "Veja",
-          "url": "https://veja.abril.com.br/politica/ameacado-no-stf-deltan-dallagnol-e-diplomado-e-se-ajoelha-em-cerimonia-no-tre-pr/",
-          "camp": "centro",
           "position": "editoria"
         },
         {
           "name": "Portal iG",
-          "url": "https://ultimosegundo.ig.com.br/brasil/2026-12-17/tse-forma-maioria-contra-dallagnol--mas-julgamento-e-suspenso.html",
+          "url": "https://ultimosegundo.ig.com.br/politica/2026-12-17/fux-suspende-decisao-do-tse-e-restabelece-diplomacao-de-dallagnol.html",
           "camp": "centro",
           "position": "editoria"
         },
         {
-          "name": "SBT News",
-          "url": "https://sbtnews.sbt.com.br/noticia/politica/tse-julga-validade-da-eleicao-de-deltan-dallagnol-nesta-quinta-17",
-          "camp": "centro",
+          "name": "Brasil 247",
+          "url": "https://www.brasil247.com/sul/fux-suspende-decisao-do-tse-e-garante-diplomacao-de-deltan-dallagnol/",
+          "camp": "esquerda",
           "position": "editoria"
         },
         {
-          "name": "Revista Oeste",
-          "url": "https://revistaoeste.com/politica/tre-do-parana-diploma-deltan-dallagnol-senador/",
+          "name": "Jovem Pan",
+          "url": "https://jovempan.com.br/colunistas/bruno-pinheiro/fux-derruba-decisao-de-ministro-do-tse-e-restabelece-diplomacao-dallagnol/",
           "camp": "direita",
           "position": "editoria"
         },
         {
-          "name": "BandNews",
-          "url": "https://www.band.com.br/politica/ao-vivo-tse-analisa-candidatura-de-deltan-dallagnol-ao-senado",
-          "camp": "centro",
+          "name": "Meia Hora",
+          "url": "https://www.meiahora.com.br/geral/2026/12/7332778-tse-suspende-diplomacao-de-deltan-dallagnol.html",
+          "camp": "rio",
           "position": "editoria"
         },
         {
-          "name": "Zero Hora (GZH)",
-          "url": "https://gauchazh.clicrbs.com.br/video/deltan-dallagnol-tse-julga-validade-da-candidatura-ao-senado-cmxrd866m001o01bax4ds72kf.html",
-          "camp": "regional",
-          "position": "editoria"
-        },
-        {
-          "name": "UOL",
-          "url": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/17/tse-julgamento-deltan-dallagnol.ghtm",
-          "camp": "centro-esquerda",
-          "position": "editoria"
-        },
-        {
-          "name": "Correio Braziliense",
-          "url": "https://www.correiobraziliense.com.br/politica/2026/12/7556093-mendonca-pede-vista-e-suspende-julgamento-que-pode-barrar-candidatura-de-dallagnol.html",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "Folha de Londrina",
-          "url": "https://www.folhadelondrina.com.br/politica/maioria-do-tse-vota-contra-candidatura-de-dallagnol-3330411e.html",
-          "camp": "regional",
-          "position": "editoria"
-        },
-        {
-          "name": "CNN Brasil",
-          "url": "https://www.cnnbrasil.com.br/politica/dallagnol-e-diplomado-como-senador-no-parana-em-meio-a-impasse-no-tse-e-stf/",
-          "camp": "centro",
-          "position": "editoria",
-          "via": "coleta"
-        },
-        {
-          "name": "Valor Econômico",
-          "url": "https://valor.globo.com/politica/noticia/2026/12/17/deltan-dallagnol-diplomado-pelo-tre-do-paran.ghtml",
-          "camp": "centro",
-          "position": "editoria",
-          "via": "coleta"
-        }
-      ],
-      "asymmetry": {
-        "flag": false,
-        "note": ""
-      },
-      "latest_source_at": "2026-12-17T16:40:19-03:00"
-    },
-    {
-      "id": "emendas-2027-bilhoes-parlamentares-aprova-comissao-congresso",
-      "segment": "politica",
-      "title": "Comissão do Congresso aprova Orçamento 2027 com recorde de R$ 69 bilhões em emendas parlamentares",
-      "summary": "BRASÍLIA , A Comissão Mista de Orçamento (CMO) do Congresso Nacional aprovou, nesta quinta-feira, 17, o Orçamento de 2027, com um recorde de R$ 68,9 bilhões em emendas parlamentares, o maior valor da história. O projeto orçamentário será analisado na sequência pelo plenário do Legislativo. Em ofício enviado na segunda-feira, 14, ao deputado Domingos Neto (PSD-CE), presidente da CMO, Félix requereu a reabertura do sistema, “em caráter excepcional”, “com o objetivo de não penalizar o estado do Ceará com a perda dos re.",
-      "scores": {
-        "cobertura": 10,
-        "destaque": 8,
-        "persistencia": 4,
-        "peso_voce": 10
-      },
-      "score": 8.3,
-      "outlets": [
-        {
-          "name": "InfoMoney",
-          "url": "https://www.infomoney.com.br/politica/comissao-aprova-orcamento-de-2027-com-superavit-de-r-438-bi-e-r-687-bi-em-emendas/",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "Estadão",
-          "url": "https://www.estadao.com.br/economia/comissao-do-congresso-aprova-orcamento-2027-com-recorde-de-r-69-bilhoes-em-emendas-parlamentares/",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "SBT News",
-          "url": "https://sbtnews.sbt.com.br/noticia/economia/comissao-mista-aprova-relatorio-do-orcamento-de-2027",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "Revista Oeste",
-          "url": "https://revistaoeste.com/politica/emendas-parlamentares-orcamento-2027/",
-          "camp": "direita",
-          "position": "editoria"
-        },
-        {
-          "name": "R7",
-          "url": "https://noticias.r7.com/brasilia/orcamento-2027-congresso-infla-recursos-de-ministerios-negociados-com-o-centrao-17122026/",
+          "name": "Congresso em Foco",
+          "url": "https://www.congressoemfoco.com.br/noticia/132594/dino-suspende-diplomacao-de-suplente-do-novo-ao-senado-pelo-maranhao",
           "camp": "centro",
           "position": "editoria"
         },
         {
           "name": "Exame",
-          "url": "https://exame.com/brasil/comissao-aprova-orcamento-da-uniao-para-2027-com-r-69-bi-para-emendas-parlamentares/",
+          "url": "https://exame.com/brasil/luiz-fux-cassa-decisao-do-tse-e-mantem-diplomacao-de-deltan-dallagnol/",
           "camp": "centro",
           "position": "editoria"
         },
         {
-          "name": "Diário do Poder",
-          "url": "https://diariodopoder.com.br/brasil-e-regioes/e12-brasil/emendas-parlamentares-chegam-a-r-687-bi-no-orcamento-de-2027",
-          "camp": "direita",
+          "name": "CBN",
+          "url": "https://cbn.globo.com/politica/noticia/2026/12/17/deltan-dallagnol-e-diplomado-senador-tse-tem-maioria-contra-a-candidatura.ghtml",
+          "camp": "centro",
           "position": "editoria"
         },
         {
-          "name": "Poder360",
-          "url": "https://www.poder360.com.br/poder-congresso/comissao-aprova-orcamento-de-r-75-tri-com-cortes-fiscais-em-2027/",
+          "name": "O Globo",
+          "url": "https://oglobo.globo.com/politica/noticia/2026/12/17/fux-suspende-decisao-do-tse-e-mandar-tre-restabelecer-diplomacao-de-deltan.ghtml",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "CartaCapital",
+          "url": "https://www.cartacapital.com.br/justica/leia-a-decisao-de-fux-que-restabeleceu-diplomacao-de-deltan-dallagnol/",
+          "camp": "esquerda",
+          "position": "editoria"
+        },
+        {
+          "name": "Folha de Londrina",
+          "url": "https://www.folhadelondrina.com.br/politica/em-guerra-de-liminares-fux-manda-restabelecer-diplomacao-de-dallagnol-3330449e.html",
+          "camp": "regional",
+          "position": "editoria"
+        },
+        {
+          "name": "Metrópoles",
+          "url": "https://www.metropoles.com/colunas/manoela-alcantara/fux-derruba-decisao-do-tse-que-suspendeu-diplomacao-de-deltan-dallagnol",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "Estadão",
+          "url": "https://www.estadao.com.br/politica/blog-do-fausto-macedo/fux-derruba-decisao-de-ministro-do-tse-que-suspendia-diplomacao-de-dallagnol/",
           "camp": "centro",
           "position": "editoria"
         },
         {
           "name": "Valor Econômico",
-          "url": "https://valor.globo.com/politica/noticia/2026/12/17/cmo-aprova-orcamento-2027-com-previsao-de-r-687-bi-em-emendas-parlamentares.ghtml",
+          "url": "https://valor.globo.com/politica/noticia/2026/12/17/ministro-do-tse-suspende-diplomacao-de-deltan-dallagnol.ghtml",
           "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "Diário de Pernambuco",
-          "url": "https://www.diariodepernambuco.com.br/pernambuco/2026/12/11731794-veja-a-previsao-do-tempo-para-esta-quinta-feira-17.html",
-          "camp": "regional",
-          "position": "editoria",
-          "via": "coleta"
-        },
-        {
-          "name": "Congresso em Foco",
-          "url": "https://www.congressoemfoco.com.br/noticia/132590/cmo-aprova-orcamento-com-previsao-de-r-68-7-bilhoes-em-emendas",
-          "camp": "centro",
-          "position": "editoria",
-          "via": "coleta"
-        },
-        {
-          "name": "CBN",
-          "url": "https://cbn.globo.com/sao-paulo/noticia/2026/12/17/camara-de-sao-paulo-aprova-orcamento-de-r-147-bilhoes-para-2027.ghtml",
-          "camp": "centro",
-          "position": "editoria",
-          "via": "coleta"
-        }
-      ],
-      "asymmetry": {
-        "flag": true,
-        "note": "Teve destaque na direita (Revista Oeste, Diário do Poder) e não apareceu nos portais de esquerda e centro-esquerda da coleta."
-      },
-      "latest_source_at": "2026-12-17T16:37:25-03:00",
-      "desdobramento": "Atualização com manchete nova nas últimas 12 horas. Já tinha saído em 2026-12-16-06h."
-    },
-    {
-      "id": "quarta-vez-sarney-insuficiencia-internado-pneumonia-cardiaca",
-      "segment": "politica",
-      "title": "Sarney é internado pela quarta vez com pneumonia e insuficiência cardíaca",
-      "summary": "O ex-presidente José Sarney , 96, voltou a ser internado em São Luís para tratar um quadro de pneumonia e insuficiência cardíaca. O político tem enfrentado problemas de saúde recorrentes nos últimos meses, com sucessivas internações hospitalares. O ex-presidente foi hospitalizado, nesta quinta-feira, em São Luís, com um quadro de pneumonia e insuficiência cardíaca.",
-      "scores": {
-        "cobertura": 10,
-        "destaque": 8,
-        "persistencia": 4,
-        "peso_voce": 10
-      },
-      "score": 8.3,
-      "outlets": [
-        {
-          "name": "Diário do Poder",
-          "url": "https://diariodopoder.com.br/brasil-e-regioes/e07-brasil/sarney-volta-a-ser-internado-com-insuficiencia-cardiaca-e-pneumonia",
-          "camp": "direita",
-          "position": "editoria"
-        },
-        {
-          "name": "O Povo",
-          "url": "https://www.opovo.com.br/noticias/saude/2026/12/17/jose-sarney-esta-internado-com-pneumonia-e-insuficiencia-cardiaca.html",
-          "camp": "regional",
-          "position": "editoria"
-        },
-        {
-          "name": "SBT News",
-          "url": "https://sbtnews.sbt.com.br/noticia/brasil/jose-sarney-volta-a-ser-internado-tres-dias-apos-receber-alta-hospitalar",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "Correio (Bahia)",
-          "url": "https://www.correio24horas.com.br/politica/com-pneumonia-e-insuficiencia-cardiaca-jose-sarney-e-transferido-para-sao-paulo-1226",
-          "camp": "regional",
-          "position": "editoria"
-        },
-        {
-          "name": "Correio Braziliense",
-          "url": "https://www.correiobraziliense.com.br/brasil/2026/12/7555928-jose-sarney-volta-a-ser-internado-para-tratar-infeccao-em-sao-luis.html",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "Gazeta do Povo",
-          "url": "https://www.gazetadopovo.com.br/republica/jose-sarney-internado-novamente-sao-luis-suspeita-infeccao/",
-          "camp": "direita",
-          "position": "editoria"
-        },
-        {
-          "name": "Jornal do Commercio",
-          "url": "https://jc.uol.com.br/politica/2026/12/17/ex-presidente-jose-sarney-e-internado-com-insuficiencia-cardiaca-e-pneumonia-em-sao-luis.html",
-          "camp": "regional",
-          "position": "editoria"
-        },
-        {
-          "name": "Diário de Pernambuco",
-          "url": "https://www.diariodepernambuco.com.br/amp/brasil/2026/12/11731842-jose-sarney-volta-a-ser-internado-para-tratar-infeccao-em-sao-luis-ma.html",
-          "camp": "regional",
           "position": "editoria"
         },
         {
           "name": "Folha de S.Paulo",
-          "url": "https://www1.folha.uol.com.br/poder/2026/12/sarney-e-internado-pela-quarta-vez-com-pneumonia-e-insuficiencia-cardiaca.shtml",
+          "url": "https://www1.folha.uol.com.br/poder/2026/12/fux-reverte-decisao-do-tse-e-devolve-diploma-de-senador-a-deltan-dallagnol.shtml",
           "camp": "centro-esquerda",
           "position": "editoria"
         },
         {
-          "name": "CartaCapital",
-          "url": "https://www.cartacapital.com.br/cartaexpressa/tres-dias-apos-alta-sarney-volta-a-ser-internado-no-maranhao/",
-          "camp": "esquerda",
-          "position": "editoria"
-        },
-        {
-          "name": "O Dia",
-          "url": "https://odia.ig.com.br/brasil/2026/12/7332651-sarney-e-internado-com-insuficiencia-cardiaca-e-pneumonia.html",
-          "camp": "rio",
-          "position": "editoria",
-          "via": "coleta"
-        }
-      ],
-      "asymmetry": {
-        "flag": false,
-        "note": ""
-      },
-      "latest_source_at": "2026-12-17T15:54:17-03:00"
-    },
-    {
-      "id": "pede-prisao-pena-dosimetria-reducao-bolsonaro-anos",
-      "segment": "politica",
-      "title": "Após dosimetria, Bolsonaro pede redução de pena para 22 anos de prisão",
-      "summary": "Primeira aplicação da lei da dosimetria trouxe pistas sobre critério a ser adotado por Moraes. Entenda na Gazeta do Povo. Advogados querem diminuir condenação de 27 anos e 3 meses após validação da Lei da Dosimetria; ex-presidente foi condenado por liderar trama golpista.",
-      "scores": {
-        "cobertura": 10,
-        "destaque": 8,
-        "persistencia": 4,
-        "peso_voce": 10
-      },
-      "score": 8.3,
-      "outlets": [
-        {
-          "name": "Correio do Povo",
-          "url": "https://www.correiodopovo.com.br/not%C3%ADcias/pol%C3%ADtica/defesa-de-jair-bolsonaro-pede-reducao-de-pena-ao-stf-1.1773634",
+          "name": "NSC Total",
+          "url": "https://www.nsctotal.com.br/politica/tse-suspende-diplomacao-de-deltan-dallagnol-e-impede-ex-procurador-de-tomar-posse-no-senado",
           "camp": "regional",
           "position": "editoria"
         },
         {
-          "name": "Diário do Poder",
-          "url": "https://diariodopoder.com.br/brasil-e-regioes/e07-brasil/bolsonaro-pede-reducao-de-pena-para-22-anos-apos-validacao-da-dosimetria",
-          "camp": "direita",
+          "name": "Estado de Minas",
+          "url": "https://www.em.com.br/politica/2026/12/7556477-tse-suspende-diplomacao-de-dallagnol-e-dino-cobra-explicacoes-do-tre-pr.html",
+          "camp": "regional",
           "position": "editoria"
         },
         {
           "name": "UOL",
-          "url": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/17/defesa-pede-corte-de-5-anos-na-pena-de-bolsonaro-apos-decisao-do-stf.ghtm",
+          "url": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/17/fux-restabelece-diplomacao-de-deltan.ghtm",
           "camp": "centro-esquerda",
           "position": "editoria"
         },
         {
-          "name": "CBN",
-          "url": "https://cbn.globo.com/politica/noticia/2026/12/17/defesa-de-bolsonaro-pede-ao-stf-reducao-de-pena-apos-supremo-reconhecer-lei-da-dosimetria.ghtml",
+          "name": "Poder360",
+          "url": "https://www.poder360.com.br/poder-justica/fux-derruba-decisao-de-floriano-e-mantem-diploma-de-deltan/",
           "camp": "centro",
           "position": "editoria"
         },
         {
-          "name": "G1",
-          "url": "https://g1.globo.com/globonews/globonews-em-ponto/video/defesa-de-bolsonaro-pede-reducao-de-pena-do-ex-presidente-para-22-anos-15341535.ghtml",
-          "camp": "centro",
+          "name": "Agência Brasil",
+          "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/fux-manda-restabelecer-validade-de-diplomacao-de-deltan-dallagnol",
+          "camp": "estatal",
           "position": "editoria"
         },
         {
-          "name": "Correio Braziliense",
-          "url": "https://www.correiobraziliense.com.br/politica/2026/12/7555887-defesa-pede-reducao-da-pena-de-bolsonaro-apos-stf-validar-dosimetria.html",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "Portal iG",
-          "url": "https://ultimosegundo.ig.com.br/2026-12-17/defesa-pede-reducao-da-pena-de-bolsonaro-para-22-anos-no-stf.html",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "Diário de Pernambuco",
-          "url": "https://www.diariodepernambuco.com.br/brasil/2026/12/11731798-defesa-de-bolsonaro-pede-ao-stf-reducao-de-cinco-anos-na-pena.html",
-          "camp": "regional",
+          "name": "Revista Oeste",
+          "url": "https://revistaoeste.com/no-ponto/fux-derruba-decisao-de-ministro-do-tse-e-volta-a-restabelecer-diplomacao-de-dallagnol/",
+          "camp": "direita",
           "position": "editoria"
         },
         {
           "name": "Gazeta do Povo",
-          "url": "https://www.gazetadopovo.com.br/republica/bolsonaro-pede-reducao-de-5-anos-na-pena-mas-moraes-pode-conceder-menos-de-3-entenda/",
+          "url": "https://www.gazetadopovo.com.br/republica/fux-derruba-ordem-do-tse-e-restabelece-diplomacao-de-deltan/",
           "camp": "direita",
+          "position": "editoria"
+        },
+        {
+          "name": "JOTA",
+          "url": "https://www.jota.info/stf/do-supremo/fux-derruba-decisao-de-floriano-e-mantem-diplomacao-de-dallagnol-como-senador",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "CNN Brasil",
+          "url": "https://www.cnnbrasil.com.br/politica/fux-suspende-decisao-de-ministro-do-tse-e-restabelece-diplomacao-de-deltan/",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "Jornal do Commercio",
+          "url": "https://jc.uol.com.br/politica/2026/12/17/tse-suspende-diplomacao-de-deltan-dallagnol.html",
+          "camp": "regional",
+          "position": "editoria"
+        },
+        {
+          "name": "InfoMoney",
+          "url": "https://www.infomoney.com.br/politica/fux-cassa-decisao-do-tse-e-mantem-diplomacao-de-deltan-dallagnol/",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "Veja",
+          "url": "https://veja.abril.com.br/politica/fux-contraria-tse-e-restabelece-diplomacao-de-deltan-dallagnol/",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "Diário do Poder",
+          "url": "https://diariodopoder.com.br/politica/e02-politica/relator-do-tse-suspende-diploma-de-deltan-dallagnol-e-trava-posse-no-senado",
+          "camp": "direita",
+          "position": "editoria"
+        },
+        {
+          "name": "ICL Notícias",
+          "url": "https://iclnoticias.com.br/dino-cobra-explicacoes-diplomacao-deltan-fux/",
+          "camp": "esquerda",
+          "position": "editoria"
+        },
+        {
+          "name": "O Antagonista",
+          "url": "https://oantagonista.com.br/brasil/dino-da-24-horas-para-tre-pr-explicar-diplomacao-de-deltan/",
+          "camp": "centro-direita",
+          "position": "editoria"
+        },
+        {
+          "name": "O Dia",
+          "url": "https://odia.ig.com.br/brasil/2026/12/7332758-tse-suspende-diplomacao-de-deltan-dallagnol.html",
+          "camp": "rio",
+          "position": "editoria"
+        },
+        {
+          "name": "R7",
+          "url": "https://noticias.r7.com/jr-na-tv/justica-eleitoral-suspende-diplomacao-de-deltan-dallagnol-shorts-jr24h-18122026/",
+          "camp": "centro",
+          "position": "editoria",
+          "via": "coleta"
+        },
+        {
+          "name": "SBT News",
+          "url": "https://sbtnews.sbt.com.br/noticia/politica/ministro-do-tse-suspende-diplomacao-de-dallagnol",
+          "camp": "centro",
+          "position": "editoria",
+          "via": "coleta"
+        },
+        {
+          "name": "BandNews",
+          "url": "https://www.band.com.br/politica/em-meio-a-disputa-no-tse-deltan-dallagnol-e-diplomado-senador-no-parana",
+          "camp": "centro",
+          "position": "editoria",
+          "via": "coleta"
+        },
+        {
+          "name": "Correio Braziliense",
+          "url": "https://www.correiobraziliense.com.br/politica/2026/12/7556378-tse-suspende-diplomacao-de-dallagnol-e-dino-cobra-explicacoes-do-tre-pr.html",
+          "camp": "centro",
           "position": "editoria",
           "via": "coleta"
         }
@@ -440,13 +250,14 @@
         "flag": false,
         "note": ""
       },
-      "latest_source_at": "2026-12-17T09:16:43-03:00"
+      "latest_source_at": "2026-12-17T22:00:12-03:00",
+      "desdobramento": "STF reverte suspensão da diplomação e mantém validade do diploma de Deltan Dallagnol."
     },
     {
-      "id": "presidente-prisao-alerj-rodrigo-moraes-bacellar-concede-domi",
-      "segment": "seguranca",
-      "title": "Moraes concede prisão domiciliar a Rodrigo Bacellar, ex-presidente da Alerj",
-      "summary": "O ministro Alexandre de Moraes autorizou a transferência de Rodrigo Bacellar para prisão domiciliar. A decisão considerou o quadro de saúde do ex-deputado, que perdeu peso após cirurgia bariátrica. Bacellar deverá usar tornozeleira eletrônica.",
+      "id": "rodrigo-ministro-domiciliar-moraes-bacellar-presidente-prisa",
+      "segment": "politica",
+      "title": "Ministro Alexandre de Moraes concede prisão domiciliar a ex-presidente da Alerj Rodrigo Bacellar",
+      "summary": "O ministro Alexandre de Moraes, do STF, autorizou a prisão domiciliar de Rodrigo Bacellar, ex-presidente da Assembleia Legislativa do Rio de Janeiro. Ele será solto da penitenciária onde está custodiado no Rio de Janeiro com tornozeleira eletrônica e terá de seguir uma série de medidas cautelares, não podendo utilizar, por exemplo, redes sociais nem receber visitas. Ex-presidente da Alerj saiu do Instituto Penal Coronel PM Francisco Spargoli Rocha, em Niterói, horas depois da decisão do STF.",
       "scores": {
         "cobertura": 10,
         "destaque": 8,
@@ -456,27 +267,99 @@
       "score": 8.3,
       "outlets": [
         {
-          "name": "Folha de S.Paulo",
-          "url": "https://www1.folha.uol.com.br/poder/2026/12/moraes-da-aval-para-prisao-domiciliar-de-rodrigo-bacellar-ex-presidente-da-assembleia-do-rj.shtml",
-          "camp": "centro-esquerda",
-          "position": "editoria"
-        },
-        {
-          "name": "Portal iG",
-          "url": "https://ultimosegundo.ig.com.br/brasil/2026-12-17/moraes-autoriza-prisao-domiciliar-de-rodrigo-bacellar.html",
+          "name": "CNN Brasil",
+          "url": "https://www.cnnbrasil.com.br/politica/moraes-concede-prisao-domiciliar-a-rodrigo-bacellar-ex-presidente-da-alerj/",
           "camp": "centro",
           "position": "editoria"
         },
         {
-          "name": "Diário do Rio",
-          "url": "https://diariodorio.com/politica/2026/12/17/preso-desde-marco-rodrigo-bacellar-consegue-prisao-domiciliar-por-razoes-de-saude.html",
-          "camp": "rio",
+          "name": "O Globo",
+          "url": "https://oglobo.globo.com/rio/noticia/2026/12/17/moraes-concede-prisao-domiciliar-a-rodrigo-bacellar-com-uso-de-tornozeleira-eletronica.ghtml",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "Congresso em Foco",
+          "url": "https://www.congressoemfoco.com.br/noticia/132601/moraes-concede-prisao-domiciliar-a-bacellar-ex-presidente-da-alerj",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "Poder360",
+          "url": "https://www.poder360.com.br/poder-justica/moraes-concede-prisao-domiciliar-a-rodrigo-bacellar/",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "SBT News",
+          "url": "https://sbtnews.sbt.com.br/noticia/politica/moraes-concede-prisao-domiciliar-a-rodrigo-bacellar",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "NSC Total",
+          "url": "https://www.nsctotal.com.br/cotidiano/moraes-concede-prisao-domiciliar-a-rodrigo-bacellar-ex-presidente-da-alerj-suspeito-de-ligacao-com-comando-vermelho",
+          "camp": "regional",
           "position": "editoria"
         },
         {
           "name": "BandNews",
           "url": "https://bandnewstv.uol.com.br/justica/moraes-concede-prisao-domiciliar-a-rodrigo-bacellar-ex-presidente-da-alerj",
           "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "G1",
+          "url": "https://g1.globo.com/rj/rio-de-janeiro/rj2/video/moraes-concede-prisao-domiciliar-a-bacellar-ex-presidente-da-alerj-15343897.ghtml",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "UOL",
+          "url": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/17/moraes-domiciliar-bacellar.ghtm",
+          "camp": "centro-esquerda",
+          "position": "editoria"
+        },
+        {
+          "name": "Diário de Pernambuco",
+          "url": "https://www.diariodepernambuco.com.br/brasil/2026/12/11731853-moraes-concede-prisao-domiciliar-a-rodrigo-bacellar-ex-presidente-da-alerj.html",
+          "camp": "regional",
+          "position": "editoria"
+        },
+        {
+          "name": "Diário do Poder",
+          "url": "https://diariodopoder.com.br/brasil-e-regioes/e12-brasil/moraes-concede-prisao-domiciliar-a-rodrigo-bacellar-por-motivos-de-saude",
+          "camp": "direita",
+          "position": "editoria"
+        },
+        {
+          "name": "R7",
+          "url": "https://www.r7.com/rio-de-janeiro/rodrigo-bacellar-ex-presidente-da-alerj-tem-prisao-domiciliar-autorizada-pelo-stf-17122026/",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "O Tempo",
+          "url": "https://www.otempo.com.br/politica/judiciario/2026/12/17/moraes-atende-a-rodrigo-bacellar-e-substitui-prisao-preventiva-por-domiciliar",
+          "camp": "regional",
+          "position": "editoria"
+        },
+        {
+          "name": "Meia Hora",
+          "url": "https://www.meiahora.com.br/geral/2026/12/7332659-stf-concede-prisao-domiciliar-para-rodrigo-bacellar.html",
+          "camp": "rio",
+          "position": "editoria"
+        },
+        {
+          "name": "CBN",
+          "url": "https://cbn.globo.com/rio-de-janeiro/noticia/2026/12/17/ex-presidente-a-alerj-rodrigo-bacellar-sera-transferido-para-prisao-domiciliar.ghtml",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "Brasil 247",
+          "url": "https://www.brasil247.com/sudeste/moraes-concede-prisao-domiciliar-ao-ex-presidente-da-alerj-rodrigo-bacellar/",
+          "camp": "esquerda",
           "position": "editoria"
         },
         {
@@ -492,247 +375,136 @@
           "position": "editoria"
         },
         {
-          "name": "UOL",
-          "url": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/17/moraes-domiciliar-bacellar.ghtm",
+          "name": "O Dia",
+          "url": "https://odia.ig.com.br/rio-de-janeiro/2026/12/7332791-bacellar-deixa-cadeia-e-passa-a-cumprir-prisao-domiciliar.html",
+          "camp": "rio",
+          "position": "editoria"
+        },
+        {
+          "name": "Portal iG",
+          "url": "https://ultimosegundo.ig.com.br/brasil/2026-12-17/moraes-autoriza-prisao-domiciliar-de-rodrigo-bacellar.html",
+          "camp": "centro",
+          "position": "editoria"
+        }
+      ],
+      "asymmetry": {
+        "flag": false,
+        "note": ""
+      },
+      "latest_source_at": "2026-12-17T21:08:53-03:00"
+    },
+    {
+      "id": "congresso-tcu-servidores-reajustes-mpu-lula-senado-judiciari",
+      "segment": "politica",
+      "title": "Congresso derruba vetos de Lula e confirma reajustes salariais para servidores do Judiciário, MPU, Senado e TCU",
+      "summary": "O Congresso Nacional derrubou vetos presidenciais a reajustes salariais de servidores do Judiciário, Ministério Público da União, Senado e Tribunal de Contas da União. Os aumentos serão pagos entre 2027 e 2029, sem retroativos. A decisão ocorre seis dias após a promulgação de uma emenda à Constituição que estabelece mecanismos de contenção dos gastos com pessoal dos Três Poderes.",
+      "scores": {
+        "cobertura": 10,
+        "destaque": 8,
+        "persistencia": 4,
+        "peso_voce": 10
+      },
+      "score": 8.3,
+      "outlets": [
+        {
+          "name": "Folha de Londrina",
+          "url": "https://www.folhadelondrina.com.br/politica/congresso-derruba-17-vetos-e-restabelece-reajustes-de-servidores-3330448e.html",
+          "camp": "regional",
+          "position": "editoria"
+        },
+        {
+          "name": "Agência Brasil",
+          "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/congresso-derruba-17-vetos-e-restabelece-reajustes-de-servidores",
+          "camp": "estatal",
+          "position": "editoria"
+        },
+        {
+          "name": "ND Mais",
+          "url": "https://ndmais.com.br/politica/congresso-derruba-vetos-reajuste-judiciario-mpu-senado-tcu/",
+          "camp": "regional",
+          "position": "editoria"
+        },
+        {
+          "name": "SBT News",
+          "url": "https://sbtnews.sbt.com.br/noticia/politica/congresso-derruba-vetos-de-lula-a-reajustes-de-servidores-do-judiciario",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "InfoMoney",
+          "url": "https://www.infomoney.com.br/politica/congresso-derruba-vetos-de-lula-a-reajustes-salariais-de-servidores/",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "Folha de S.Paulo",
+          "url": "https://www1.folha.uol.com.br/mercado/2026/12/congresso-derruba-vetos-de-lula-e-confirma-aumento-salarial-a-servidores-do-judiciario-senado-mp-e-tcu.shtml",
           "camp": "centro-esquerda",
           "position": "editoria"
         },
         {
-          "name": "O Antagonista",
-          "url": "https://oantagonista.com.br/brasil/moraes-concede-prisao-domiciliar-a-rodrigo-bacellar-por-razoes-de-saude/",
-          "camp": "centro-direita",
-          "position": "editoria"
-        },
-        {
-          "name": "G1",
-          "url": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/17/moraes-domiciliar-bacellar.ghtml",
+          "name": "Estadão",
+          "url": "https://www.estadao.com.br/economia/congresso-derruba-vetos-a-reajustes-salariais-de-servidores-uma-semana-apos-aprovar-ajuste-fiscal/",
           "camp": "centro",
           "position": "editoria"
         },
         {
           "name": "Valor Econômico",
-          "url": "https://valor.globo.com/politica/noticia/2026/12/17/moraes-concede-prisao-domiciliar-a-rodrigo-bacellar.ghtml",
+          "url": "https://valor.globo.com/politica/noticia/2026/12/17/congresso-derruba-vetos-de-lula-e-mantem-aumento-a-servidores-do-senado-judiciario-mp-e-tcu.ghtml",
           "camp": "centro",
           "position": "editoria"
         },
         {
-          "name": "Diário do Poder",
-          "url": "https://diariodopoder.com.br/brasil-e-regioes/e12-brasil/moraes-concede-prisao-domiciliar-a-rodrigo-bacellar-por-motivos-de-saude",
-          "camp": "direita",
-          "position": "editoria"
-        },
-        {
-          "name": "O Dia",
-          "url": "https://odia.ig.com.br/rio-de-janeiro/2026/12/7332649-moraes-concede-prisao-domiciliar-para-rodrigo-bacellar.html",
-          "camp": "rio",
-          "position": "editoria"
-        },
-        {
-          "name": "Diário de Pernambuco",
-          "url": "https://www.diariodepernambuco.com.br/brasil/2026/12/11731853-moraes-concede-prisao-domiciliar-a-rodrigo-bacellar-ex-presidente-da-alerj.html",
-          "camp": "regional",
-          "position": "editoria"
-        },
-        {
-          "name": "Brasil 247",
-          "url": "https://www.brasil247.com/sudeste/moraes-concede-prisao-domiciliar-ao-ex-presidente-da-alerj-rodrigo-bacellar/",
+          "name": "ICL Notícias",
+          "url": "https://iclnoticias.com.br/congresso-vetos-lula-aumento-servidores/",
           "camp": "esquerda",
           "position": "editoria"
         },
         {
-          "name": "CNN Brasil",
-          "url": "https://www.cnnbrasil.com.br/politica/moraes-concede-prisao-domiciliar-a-rodrigo-bacellar-ex-presidente-da-alerj/",
+          "name": "O Globo",
+          "url": "https://oglobo.globo.com/economia/noticia/2026/12/17/congresso-derruba-vetos-de-lula-a-reajustes-de-servidores-seis-dias-apos-aprovar-ajuste-fiscal.ghtml",
           "camp": "centro",
           "position": "editoria"
         },
         {
-          "name": "Revista Oeste",
-          "url": "https://revistaoeste.com/politica/moraes-autoriza-bacellar-a-cumprir-prisao-domiciliar/",
+          "name": "CartaCapital",
+          "url": "https://www.cartacapital.com.br/politica/congresso-derruba-veto-de-lula-e-garante-novos-aumentos-salariais-a-servidores-do-judiciario/",
+          "camp": "esquerda",
+          "position": "editoria"
+        },
+        {
+          "name": "Gazeta do Povo",
+          "url": "https://www.gazetadopovo.com.br/republica/congresso-derruba-vetos-de-lula-a-reajustes-de-servidores-apos-aprovar-ajuste-fiscal/",
           "camp": "direita",
           "position": "editoria"
-        }
-      ],
-      "asymmetry": {
-        "flag": false,
-        "note": ""
-      },
-      "latest_source_at": "2026-12-17T16:30:00-03:00"
-    },
-    {
-      "id": "uerj-racismo-whatsapp-direito-hora-falando-grupo-preto",
-      "segment": "educacao",
-      "title": "Preto tá falando’: alunos da Uerj denunciam racismo em grupo de WhatsApp de estudantes de direito",
-      "summary": "‘Isso não é hora de preto tá falando’: alunos da Uerj denunciam racismo em grupo de WhatsApp de estudantes de direito. Mensagens racistas foram compartilhadas em um grupo de WhatsApp criado para acolher calouros da Faculdade de Direito da Universidade do Estado do Rio de Janeiro (Uerj).",
-      "scores": {
-        "cobertura": 9.3,
-        "destaque": 8,
-        "persistencia": 4,
-        "peso_voce": 10
-      },
-      "score": 8.1,
-      "outlets": [
+        },
         {
-          "name": "G1",
-          "url": "https://g1.globo.com/rj/rio-de-janeiro/bom-dia-rio/video/alunos-da-uerj-denunciam-caso-de-racimos-num-grupo-de-whatsapp-15341504.ghtml",
+          "name": "JOTA",
+          "url": "https://www.jota.info/legislativo/congresso-derruba-vetos-e-confirma-reajustes-a-servidores-do-judiciario-mpu-senado-e-tcu",
           "camp": "centro",
           "position": "editoria"
         },
         {
-          "name": "Diário do Rio",
-          "url": "https://diariodorio.com/rio-de-janeiro/2026/12/17/prints-mostram-mensagens-racistas-contra-aluno-negro-em-grupo-de-calouros-de-direito-da-uerj.html",
-          "camp": "rio",
-          "position": "editoria"
-        },
-        {
-          "name": "A Tarde",
-          "url": "https://atarde.com.br/brasil/alunos-da-uerj-denunciam-racismo-em-grupo-de-whatsapp-1412970",
-          "camp": "regional",
-          "position": "editoria"
-        },
-        {
-          "name": "Veja",
-          "url": "https://veja.abril.com.br/brasil/centro-academico-da-uerj-denuncia-alunos-de-direito-ao-ministerio-publico-por-racismo/",
+          "name": "Portal iG",
+          "url": "https://ultimosegundo.ig.com.br/brasil/2026-12-17/congresso-derruba-11-vetos-e-retoma-reajuste-do-judiciario.html",
           "camp": "centro",
           "position": "editoria"
         },
         {
-          "name": "O Dia",
-          "url": "https://odia.ig.com.br/rio-de-janeiro/2026/12/7332572-e-crime-alunos-da-uerj-fazem-ato-apos-racismo-em-grupo-de-direito.html",
-          "camp": "rio",
-          "position": "editoria"
-        },
-        {
-          "name": "Terra",
-          "url": "https://www.terra.com.br/noticias/educacao/alunos-da-uerj-denunciam-racismo-em-grupo-de-estudantes-de-direito-isso-nao-e-hora-de-preto-falando-diz-uma-das-mensagens,89f228a71dfd8ba5c3bf8e9980607254yxxq0lij.html",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "UOL",
-          "url": "https://noticias.uol.com.br/cotidiano/ultimas-noticias/2026/12/17/uerj-apura-mensagens-racistas-e-capacitistas-em-grupo-de-alunos-de-direito.ghtm",
-          "camp": "centro-esquerda",
-          "position": "editoria"
-        },
-        {
-          "name": "Diário de Pernambuco",
-          "url": "https://www.diariodepernambuco.com.br/amp/brasil/2026/12/11731836-alunos-de-direito-da-uerj-sao-denunciados-ao-ministerio-publico-por-racismo.html",
-          "camp": "regional",
-          "position": "editoria",
-          "via": "coleta"
-        }
-      ],
-      "asymmetry": {
-        "flag": false,
-        "note": ""
-      },
-      "latest_source_at": "2026-12-17T14:49:01-03:00"
-    },
-    {
-      "id": "concessao-aeroporto-brasilia-inframerica-mantem-concorrentes",
-      "segment": "economia",
-      "title": "Sem concorrentes, Inframerica mantém concessão do Aeroporto de Brasília",
-      "summary": "A Inframerica, controlada pela argentina Corporación América, manteve a concessão do Aeroporto de Brasília até 2037 após ser a única empresa a participar do certame, que ocorreu nesta quinta-feira (17), na B3, em São Paulo. O acordo também incorpora outros dez aeroportos regionais à concessão, no chamado \"Bloco Brasília\". A Inframerica, atual concessionária do aeroporto de Brasília , arrematou o leilão de repactuação do terminal.",
-      "scores": {
-        "cobertura": 8.7,
-        "destaque": 8,
-        "persistencia": 4,
-        "peso_voce": 10
-      },
-      "score": 7.9,
-      "outlets": [
-        {
-          "name": "Folha de S.Paulo",
-          "url": "https://c-level.folha.uol.com.br/infraestrutura/2026/12/inframerica-arremata-bloco-com-aeroporto-de-brasilia-em-leilao-sem-concorrentes.shtml",
-          "camp": "centro-esquerda",
-          "position": "editoria"
-        },
-        {
-          "name": "O Globo",
-          "url": "https://oglobo.globo.com/economia/noticia/2026/12/17/sem-concorrentes-inframerica-mantem-concessao-do-aeroporto-de-brasilia.ghtml",
+          "name": "Poder360",
+          "url": "https://www.poder360.com.br/poder-congresso/congresso-derruba-18-vetos-de-lula-total-ou-parcialmente/",
           "camp": "centro",
           "position": "editoria"
         },
         {
           "name": "Exame",
-          "url": "https://exame.com/brasil/infraestrutura/sem-concorrentes-inframerica-vence-leilao-de-r-21-bi-do-aeroporto-de-brasilia/",
+          "url": "https://exame.com/brasil/congresso-derruba-vetos-de-lula-e-concede-reajustes-a-servidores-do-judiciario-do-tcu-e-do-mpu/",
           "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "CNN Brasil",
-          "url": "https://www.cnnbrasil.com.br/infra/com-proposta-unica-inframerica-mantem-concessao-do-aeroporto-de-brasilia/",
-          "camp": "centro",
-          "position": "editoria",
-          "via": "coleta"
-        },
-        {
-          "name": "Poder360",
-          "url": "https://www.poder360.com.br/poder-infra/sem-interessados-aeroporto-de-brasilia-segue-com-a-inframerica/",
-          "camp": "centro",
-          "position": "editoria",
-          "via": "coleta"
-        },
-        {
-          "name": "Valor Econômico",
-          "url": "https://valor.globo.com/empresas/noticia/2026/12/17/leilao-aeroporto-sem-competicao-inframerica-conclui-renegociacao-e-mantem-concessao-do-terminal-de-brasilia.ghtml",
-          "camp": "centro",
-          "position": "editoria",
-          "via": "coleta"
-        },
-        {
-          "name": "Brasil 247",
-          "url": "https://www.brasil247.com/brasilia/sem-concorrentes-inframerica-mantem-aeroporto-de-brasilia-e-assume-outros-dez-terminais/",
-          "camp": "esquerda",
-          "position": "editoria",
-          "via": "coleta"
-        }
-      ],
-      "asymmetry": {
-        "flag": false,
-        "note": ""
-      },
-      "latest_source_at": "2026-12-17T16:18:00-03:00"
-    },
-    {
-      "id": "continua-padilha-alexandre-ministro-saude-anuncia-lula",
-      "segment": "politica",
-      "title": "Lula anuncia que Alexandre Padilha continua como ministro da Saúde",
-      "summary": "O presidente Luiz Inácio Lula da Silva anunciou nesta quinta-feira (17) a recondução de Alexandre Padilha no Ministério da Saúde para o quarto mandato. O petista já era cotado para seguir na pasta, que comanda desde março de 2025. “Eu nem preciso dizer para vocês que o Padilha vai continuar sendo ministro da Saúde”, disse Lula durante um evento sobre a Força Nacional do Sistema Único de Saúde (FN-SUS), no Palácio do Planalto, na presença do ministro.",
-      "scores": {
-        "cobertura": 10,
-        "destaque": 6,
-        "persistencia": 4,
-        "peso_voce": 10
-      },
-      "score": 7.8,
-      "outlets": [
-        {
-          "name": "BandNews",
-          "url": "https://www.band.com.br/politica/lula-confirma-alexandre-padilha-na-saude-para-seu-quarto-mandato-em-2027",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "Meia Hora",
-          "url": "https://www.meiahora.com.br/geral/2026/12/7332618-lula-anuncia-que-padilha-permanecera-a-frente-do-ministerio-da-saude.html",
-          "camp": "rio",
           "position": "editoria"
         },
         {
           "name": "Correio (Bahia)",
           "url": "https://www.correio24horas.com.br/politica/lula-confirma-permanencia-de-alexandre-padilha-no-ministerio-da-saude-em-2027-1226",
-          "camp": "regional",
-          "position": "editoria"
-        },
-        {
-          "name": "UOL",
-          "url": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/17/governo-lula-confirma-permanencia-de-alexandre-padilha-ministerio-saude.ghtm",
-          "camp": "centro-esquerda",
-          "position": "editoria"
-        },
-        {
-          "name": "O Povo",
-          "url": "https://www.opovo.com.br/noticias/saude/2026/12/17/lula-anuncia-que-padilha-permanecera-a-frente-do-ministerio-da-saude.html",
           "camp": "regional",
           "position": "editoria"
         },
@@ -743,33 +515,9 @@
           "position": "editoria"
         },
         {
-          "name": "A Tarde",
-          "url": "https://atarde.com.br/politica/lula-confirma-permanencia-de-alexandre-padilha-na-saude-em-novo-mandato-1412993",
-          "camp": "regional",
-          "position": "editoria"
-        },
-        {
-          "name": "Valor Econômico",
-          "url": "https://valor.globo.com/politica/noticia/2026/12/17/lula-anuncia-reconducao-de-alexandre-padilha-como-ministro-da-saude.ghtml",
+          "name": "CNN Brasil",
+          "url": "https://www.cnnbrasil.com.br/politica/congresso-derruba-vetos-e-retoma-reajustes-para-o-judiciario-senado-e-tcu/",
           "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "SBT News",
-          "url": "https://sbtnews.sbt.com.br/noticia/politica/lula-confirma-padilha-no-ministerio-da-saude",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "Correio do Povo",
-          "url": "https://www.correiodopovo.com.br/not%C3%ADcias/pol%C3%ADtica/lula-anuncia-permanencia-de-padilha-no-ministerio-da-saude-1.1773739",
-          "camp": "regional",
-          "position": "editoria"
-        },
-        {
-          "name": "Diário do Poder",
-          "url": "https://diariodopoder.com.br/brasil-e-regioes/e10-brasil/lula-confirma-padilha-na-saude-para-o-proximo-mandato",
-          "camp": "direita",
           "position": "editoria",
           "via": "coleta"
         }
@@ -778,131 +526,450 @@
         "flag": false,
         "note": ""
       },
-      "latest_source_at": "2026-12-17T15:57:53-03:00"
+      "latest_source_at": "2026-12-17T22:22:18-03:00"
     },
     {
-      "id": "chileno-estreia-bolivia-athletico-santos-altitude-vai-encara",
-      "segment": "esportes",
-      "title": "Libertadores: Santos estreia contra time chileno; Athletico-PR vai encarar altitude na Bolívia ou no Peru",
-      "summary": "A Conmebol sorteou nesta quinta-feira os confrontos das primeiras fases da Copa Libertadores. Santos e Athletico-PR já sabem seus adversários da fase 2 da competição, que será disputada a partir da segunda quinzena de fevereiro. O paranaenses terão de aguardar o vencedor do confronto entre Real Potosí-BOL x Melgar-PER pela fase 1 do torneio,.",
+      "id": "urinaria-internado-sarney-tratar-infeccao-jose-presidente",
+      "segment": "politica",
+      "title": "Ex-presidente José Sarney é internado com pneumonia e insuficiência cardíaca e transferido para São Paulo",
+      "summary": "José Sarney foi internado novamente em São Luís com quadro de pneumonia e insuficiência cardíaca. Ele foi transferido para o hospital Sírio-Libanês, em São Paulo, para tratamento. Sarney já havia sido internado neste mês para tratar uma infecção urinária.",
       "scores": {
         "cobertura": 10,
         "destaque": 8,
         "persistencia": 4,
-        "peso_voce": 3
+        "peso_voce": 10
       },
-      "score": 6.7,
+      "score": 8.3,
       "outlets": [
         {
-          "name": "Folha de S.Paulo",
-          "url": "https://www1.folha.uol.com.br/esporte/2026/12/sorteio-define-adversarios-de-santos-e-athletico-pr-na-pre-libertadores.shtml",
+          "name": "Gazeta do Povo",
+          "url": "https://www.gazetadopovo.com.br/republica/jose-sarney-internado-novamente-sao-luis-suspeita-infeccao/",
+          "camp": "direita",
+          "position": "editoria"
+        },
+        {
+          "name": "Diário de Pernambuco",
+          "url": "https://www.diariodepernambuco.com.br/amp/brasil/2026/12/11731842-jose-sarney-volta-a-ser-internado-para-tratar-infeccao-em-sao-luis-ma.html",
+          "camp": "regional",
+          "position": "editoria"
+        },
+        {
+          "name": "Portal iG",
+          "url": "https://ultimosegundo.ig.com.br/brasil/2026-12-17/sarney-e-transferido-para-o-hospital-sirio-libanes--em-sao-paulo.html",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "BandNews",
+          "url": "https://www.band.com.br/politica/internado-com-pneumonia-sarney-e-transferido-do-maranhao-para-sao-paulo",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "UOL",
+          "url": "https://noticias.uol.com.br/colunas/natalia-portinari/2026/12/17/com-suspeita-de-infeccao-sarney-e-transferido-para-hospital-em-sao-paulo.htm",
           "camp": "centro-esquerda",
           "position": "editoria"
         },
         {
-          "name": "Estadão",
-          "url": "https://www.estadao.com.br/esportes/futebol/everton-chi-invicto-santos-pre-libertadores-ja-enfrentou-cinco-brasileiros-npres/",
+          "name": "SBT News",
+          "url": "https://sbtnews.sbt.com.br/noticia/brasil/jose-sarney-volta-a-ser-internado-tres-dias-apos-receber-alta-hospitalar",
           "camp": "centro",
           "position": "editoria"
         },
         {
-          "name": "Metrópoles",
-          "url": "https://www.metropoles.com/esportes/athletico-pr-tera-desafio-na-altitude-pela-pre-libertadores",
-          "camp": "centro",
+          "name": "Jornal do Commercio",
+          "url": "https://jc.uol.com.br/politica/2026/12/17/ex-presidente-jose-sarney-e-internado-com-insuficiencia-cardiaca-e-pneumonia-em-sao-luis.html",
+          "camp": "regional",
           "position": "editoria"
         },
         {
-          "name": "Correio do Povo",
-          "url": "http://www.correiodopovo.com.br/esportes/sorteio-da-fase-previa-da-libertadores-coloca-athletico-paranaense-e-santos-como-visitantes-1.1773743",
+          "name": "Correio (Bahia)",
+          "url": "https://www.correio24horas.com.br/politica/ex-presidente-jose-sarney-esta-internado-com-pneumonia-e-insuficiencia-cardiaca-1226",
           "camp": "regional",
           "position": "editoria"
         },
         {
           "name": "O Globo",
-          "url": "https://oglobo.globo.com/esportes/futebol/noticia/2026/12/17/libertadores-santos-estreia-contra-time-chileno-athletico-pr-vai-encarar-altitude-na-bolivia-ou-no-peru.ghtml",
+          "url": "https://oglobo.globo.com/politica/noticia/2026/12/17/jose-sarney-sera-transferido-para-o-hospital-sirio-libanes-em-sao-paulo.ghtml",
           "camp": "centro",
-          "position": "editoria"
+          "position": "editoria",
+          "via": "coleta"
         },
         {
-          "name": "Agência Brasil",
-          "url": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/santos-e-athletico-pr-conhecem-adversarios-na-pre-libertadores",
-          "camp": "estatal",
-          "position": "editoria"
-        },
+          "name": "R7",
+          "url": "https://noticias.r7.com/jr-na-tv/video/jose-sarney-deve-ser-transferido-para-sp-para-tratar-pneumonia-e-quadro-de-insuficiencia-cardiaca-18122026/",
+          "camp": "centro",
+          "position": "editoria",
+          "via": "coleta"
+        }
+      ],
+      "asymmetry": {
+        "flag": false,
+        "note": ""
+      },
+      "latest_source_at": "2026-12-17T19:52:27-03:00",
+      "desdobramento": "Atualização com manchete nova nas últimas 12 horas. Já tinha saído em 2026-12-13-06h."
+    },
+    {
+      "id": "congresso-veto-documentos-epstein-eua-divulgacao-trump-obrig",
+      "segment": "politica",
+      "title": "Congresso dos EUA derruba veto de Trump e obriga divulgação de documentos do caso Epstein",
+      "summary": "O governo agora é obrigado a divulgar as provas. O Congresso derrubou nesta quinta-feira um veto feito pelo governo a uma lei que cria regras especiais para contratações CLT de jovens entre 18 a 29 anos. A proposta, que foi batizada de Lei do Primeiro Emprego, havia sido vetada integralmente pelo vice-presidente Geraldo Alckmin em junho, quando estava no exercício da Presidência.",
+      "scores": {
+        "cobertura": 10,
+        "destaque": 8,
+        "persistencia": 4,
+        "peso_voce": 10
+      },
+      "score": 8.3,
+      "outlets": [
         {
-          "name": "BandNews",
-          "url": "https://www.band.com.br/esportes/futebol/santos-encara-everton-e-athletico-aguarda-rival-na-libertadores-2027",
+          "name": "Correio Braziliense",
+          "url": "https://www.correiobraziliense.com.br/mundo/2026/12/7556139-caso-epstein-camara-dos-eua-derrubam-veto-de-trump-sobre-documentos.html",
           "camp": "centro",
           "position": "editoria"
         },
         {
           "name": "O Povo",
-          "url": "https://www.opovo.com.br/noticias/mundo/2026/12/17/santos-vai-enfrentar-chileno-everton-em-sua-estreia-na-libertadores-2027.html",
+          "url": "https://www.opovo.com.br/noticias/mundo/2026/12/17/congresso-dos-eua-derruba-veto-de-trump-que-barrava-liberacao-de-registros-do-caso-epstein.html",
           "camp": "regional",
           "position": "editoria"
         },
         {
-          "name": "Jovem Pan",
-          "url": "https://jovempan.com.br/esportes/futebol/santos-e-athletico-pr-conhecem-adversarios-na-fase-preliminar-da-libertadores-confira/",
-          "camp": "direita",
+          "name": "R7",
+          "url": "https://noticias.r7.com/jr-na-tv/caso-epstein-congresso-derruba-veto-de-trump-e-governo-e-obrigado-a-divulgar-provas-jr24h-shorts-18122026/",
+          "camp": "centro",
           "position": "editoria"
+        },
+        {
+          "name": "O Globo",
+          "url": "https://oglobo.globo.com/economia/noticia/2026/12/17/congresso-derruba-veto-a-lei-que-flexibiliza-clt-para-contratacao-de-jovens.ghtml",
+          "camp": "centro",
+          "position": "editoria",
+          "via": "coleta"
+        },
+        {
+          "name": "UOL",
+          "url": "https://noticias.uol.com.br/internacional/ultimas-noticias/2026/12/17/caso-epstein-camara-tem-ampla-maioria-para-reverter-veto-de-trump-a-lei.ghtm",
+          "camp": "centro-esquerda",
+          "position": "editoria",
+          "via": "coleta"
+        },
+        {
+          "name": "InfoMoney",
+          "url": "https://www.infomoney.com.br/politica/congresso-derruba-veto-a-lei-que-flexibiliza-clt-para-contratacao-de-jovens/",
+          "camp": "centro",
+          "position": "editoria",
+          "via": "coleta"
+        },
+        {
+          "name": "CartaCapital",
+          "url": "https://www.cartacapital.com.br/mundo/congresso-dos-eua-derruba-veto-de-trump-a-lei-que-exige-mais-transparencia-no-caso-epstein/",
+          "camp": "esquerda",
+          "position": "editoria",
+          "via": "coleta"
+        },
+        {
+          "name": "DW Brasil",
+          "url": "https://www.dw.com/pt-br/congresso-dos-eua-derruba-veto-de-trump-à-abertura-de-arquivos-epstein/a-80259746?maca=bra-rss-br-all-1030-xml-mrss",
+          "camp": "internacional",
+          "position": "editoria",
+          "via": "coleta"
+        },
+        {
+          "name": "Correio do Povo",
+          "url": "https://www.correiodopovo.com.br/not%C3%ADcias/mundo/camara-dos-eua-desafia-veto-de-trump-em-lei-sobre-epstein-1.1773789",
+          "camp": "regional",
+          "position": "editoria",
+          "via": "coleta"
         }
       ],
       "asymmetry": {
         "flag": false,
         "note": ""
       },
-      "latest_source_at": "2026-12-17T16:38:13-03:00"
+      "latest_source_at": "2026-12-17T22:03:48-03:00"
     },
     {
-      "id": "teto-pode-simples-bilhoes-durigan-100-ate-aumento",
-      "segment": "economia",
-      "title": "Durigan: aumento de teto do Simples pode ter impacto de até R$ 100 bilhões",
-      "summary": "Ministro da Fazenda argumenta que o país não conseguiria \"assimilar um impacto deste tamanho\". Proposta está em análise no Congresso. Ministro da Fazenda diz que país não suporta perda de arrecadação e defende debate amplo sobre tributação corporativa.",
+      "id": "whatsapp-grupo-estudantes-racismo-uerj-denunciam",
+      "segment": "educacao",
+      "title": "Estudantes da Uerj denunciam racismo em grupo de WhatsApp",
+      "summary": "A universidade abriu procedimento para apurar o caso. As mensagens, enviadas há cerca de seis meses, vieram a público recentemente após denúncias de universitários. Centro Acadêmico levou denúncias ao MPRJ com registros de mensagens em grupos do Whatsapp; estudantes organizaram ato para esta quinta-feira (17).",
       "scores": {
-        "cobertura": 6.0,
-        "destaque": 5,
+        "cobertura": 10,
+        "destaque": 8,
         "persistencia": 4,
         "peso_voce": 10
       },
-      "score": 6.3,
+      "score": 8.3,
       "outlets": [
         {
-          "name": "Brasil 247",
-          "url": "https://www.brasil247.com/economia/durigan-alerta-que-ampliacao-do-simples-pode-custar-ate-r-100-bilhoes/",
-          "camp": "esquerda",
-          "position": "editoria"
-        },
-        {
-          "name": "Meia Hora",
-          "url": "https://www.meiahora.com.br/geral/2026/12/7332637-durigan-estima-impacto-de-rs-100-bi-de-aumento-do-teto-do-simples.html",
+          "name": "O Dia",
+          "url": "https://odia.ig.com.br/rio-de-janeiro/2026/12/7332572-e-crime-alunos-da-uerj-fazem-ato-apos-racismo-em-grupo-de-direito.html",
           "camp": "rio",
           "position": "editoria"
         },
         {
-          "name": "Metrópoles",
-          "url": "https://www.metropoles.com/brasil/durigan-aumento-de-teto-do-simples-pode-ter-impacto-de-ate-r-100-bilhoes",
+          "name": "Diário do Rio",
+          "url": "https://diariodorio.com/rio-de-janeiro/2026/12/17/prints-mostram-mensagens-racistas-contra-aluno-negro-em-grupo-de-calouros-de-direito-da-uerj.html",
+          "camp": "rio",
+          "position": "editoria"
+        },
+        {
+          "name": "Diário de Pernambuco",
+          "url": "https://www.diariodepernambuco.com.br/amp/brasil/2026/12/11731836-alunos-de-direito-da-uerj-sao-denunciados-ao-ministerio-publico-por-racismo.html",
+          "camp": "regional",
+          "position": "editoria"
+        },
+        {
+          "name": "UOL",
+          "url": "https://noticias.uol.com.br/cotidiano/ultimas-noticias/2026/12/17/uerj-apura-mensagens-racistas-e-capacitistas-em-grupo-de-alunos-de-direito.ghtm",
+          "camp": "centro-esquerda",
+          "position": "editoria"
+        },
+        {
+          "name": "A Tarde",
+          "url": "https://atarde.com.br/brasil/alunos-da-uerj-denunciam-racismo-em-grupo-de-whatsapp-1412970",
+          "camp": "regional",
+          "position": "editoria"
+        },
+        {
+          "name": "Terra",
+          "url": "https://www.terra.com.br/noticias/educacao/alunos-da-uerj-denunciam-racismo-em-grupo-de-estudantes-de-direito-isso-nao-e-hora-de-preto-falando-diz-uma-das-mensagens,89f228a71dfd8ba5c3bf8e9980607254yxxq0lij.html",
           "camp": "centro",
           "position": "editoria"
         },
         {
-          "name": "ICL Notícias",
-          "url": "https://iclnoticias.com.br/economia/durigan-impacto-100-bi-teto-do-simples/",
-          "camp": "esquerda",
+          "name": "O Povo",
+          "url": "https://www.opovo.com.br/noticias/brasil/2026/12/17/estudantes-da-uerj-denunciam-racismo-em-grupo-de-whatsapp.html",
+          "camp": "regional",
+          "position": "editoria"
+        },
+        {
+          "name": "Agência Brasil",
+          "url": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/estudantes-da-uerj-denunciam-racismo-em-grupo-de-whatsapp",
+          "camp": "estatal",
+          "position": "editoria"
+        },
+        {
+          "name": "O Globo",
+          "url": "https://oglobo.globo.com/rio/noticia/2026/12/17/estudantes-da-uerj-denunciam-racismo-em-grupo-de-whatsapp-universidade-apura-o-caso.ghtml",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "Portal iG",
+          "url": "https://ultimosegundo.ig.com.br/educacao/2026-12-17/alunos-da-uerj-sao-denunciados-por-falas-racistas-contra-colegas.html",
+          "camp": "centro",
+          "position": "editoria",
+          "via": "coleta"
+        }
+      ],
+      "asymmetry": {
+        "flag": false,
+        "note": ""
+      },
+      "latest_source_at": "2026-12-17T21:56:08-03:00"
+    },
+    {
+      "id": "cientifico-maior-inteligencia-eleita-artificial-2026-matemat",
+      "segment": "ciencia",
+      "title": "Inteligência artificial na matemática é eleita o maior avanço científico de 2026 pela revista Science",
+      "summary": "O OnStar, plataforma de serviços conectados da General Motors, realiza a quarta edição da Campanha de Natal. Nas anteriores, atendentes davam voz ao Papai Noel. Desta vez, a inteligência artificial amplia o acesso à experiência com atendimento imediato e personalizado, mesmo em conversas simultâneas.",
+      "scores": {
+        "cobertura": 10,
+        "destaque": 8,
+        "persistencia": 4,
+        "peso_voce": 6
+      },
+      "score": 7.4,
+      "outlets": [
+        {
+          "name": "Exame",
+          "url": "https://exame.com/inteligencia-artificial/o-que-o-pix-pode-nos-ensinar-sobre-o-futuro-da-inteligencia-artificial-no-brasil/",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "G1",
+          "url": "https://g1.globo.com/educacao/noticia/2026/12/17/ia-na-matematica-maior-avanco-cientifico-de-2026-revista-science.ghtml",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "Estadão",
+          "url": "https://www.estadao.com.br/em-alta/economia/negocios/governo-cria-o-instituto-nacional-de-inteligencia-artificial-no-porto-digital-de-recife/",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "O Povo",
+          "url": "https://www.opovo.com.br/noticias/politica/2026/12/17/governo-lula-lanca-instituto-de-inteligencia-artificial-no-recife.html",
+          "camp": "regional",
+          "position": "editoria"
+        },
+        {
+          "name": "O Dia",
+          "url": "https://portalodia.com/noticias/livius-barreto/a-aposta-americana-na-inteligencia-artificial-600004536.html",
+          "camp": "rio",
+          "position": "editoria"
+        },
+        {
+          "name": "Gazeta do Povo",
+          "url": "https://www.gazetadopovo.com.br/vida-e-cidadania/lula-quer-inteligencia-artificial-com-erros-de-portugues-nos-quer-nos-vai/",
+          "camp": "direita",
+          "position": "editoria"
+        },
+        {
+          "name": "Estado de Minas",
+          "url": "https://www.em.com.br/colunistas/juventude-reversa/2026/12/7556244-uma-inteligencia-artificial-que-envelhece-conosco-o-que-esperar.html",
+          "camp": "regional",
+          "position": "editoria"
+        },
+        {
+          "name": "Folha de S.Paulo",
+          "url": "https://www1.folha.uol.com.br/ciencia/2026/12/revolucao-da-ia-na-matematica-e-o-principal-avanco-cientifico-de-2026-diz-science.shtml",
+          "camp": "centro-esquerda",
+          "position": "editoria"
+        },
+        {
+          "name": "Diário do Rio",
+          "url": "https://diariodorio.com/economia/2026/12/17/rio-recebera-supercomputador-de-inteligencia-artificial-em-projeto-de-rs-12-bilhao.html",
+          "camp": "rio",
+          "position": "editoria"
+        },
+        {
+          "name": "Gazeta de Alagoas",
+          "url": "https://www.gazetaweb.com/blogs/acelerando-por-ai/onstar-usa-inteligencia-artificial-para-criar-conversas-com-papai-noel-a-bordo-966038",
+          "camp": "regional",
           "position": "editoria"
         }
       ],
       "asymmetry": {
-        "flag": true,
-        "note": "Teve destaque na esquerda e no centro-esquerda (Brasil 247, ICL Notícias) e não apareceu nos portais de direita da coleta."
+        "flag": false,
+        "note": ""
       },
-      "latest_source_at": "2026-12-17T16:17:39-03:00"
+      "latest_source_at": "2026-12-17T19:55:11-03:00"
     },
     {
-      "id": "supervisao-lista-notas-2026-enamed-cursos-mec-insatisfatoria",
-      "segment": "educacao",
-      "title": "Cursos de Medicina recebem notas máximas no Enamed 2026 em diferentes estados",
-      "summary": "O curso de Medicina da FAMINAS alcançou conceito 4 no Enamed 2026. A UPE conquistou conceito máximo e liderou o ranking estadual com seus três cursos de Medicina.",
+      "id": "congresso-veto-libera-inadimplentes-pequenos-municipios-derr",
+      "segment": "economia",
+      "title": "Congresso derruba veto e libera emendas a pequenos municípios inadimplentes",
+      "summary": "O Congresso derrubou veto do presidente Lula e permitiu que municípios com até 65 mil habitantes inadimplentes continuem recebendo transferências voluntárias da União e dos estados. A medida altera a Lei de Responsabilidade Fiscal. O Congresso derrubou nesta quinta-feira um veto feito pelo governo a uma lei que cria regras especiais para contratações CLT de jovens entre 18 a 29 anos.",
+      "scores": {
+        "cobertura": 6.0,
+        "destaque": 6,
+        "persistencia": 4,
+        "peso_voce": 10
+      },
+      "score": 6.5,
+      "outlets": [
+        {
+          "name": "CNN Brasil",
+          "url": "https://www.cnnbrasil.com.br/politica/congresso-derruba-veto-de-lula-e-libera-repasses-a-municipios-inadimplentes/",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "Folha de S.Paulo",
+          "url": "https://www1.folha.uol.com.br/poder/2026/12/congresso-derruba-veto-e-libera-emendas-a-pequenos-municipios-inadimplentes.shtml",
+          "camp": "centro-esquerda",
+          "position": "editoria"
+        },
+        {
+          "name": "InfoMoney",
+          "url": "https://www.infomoney.com.br/politica/congresso-derruba-veto-que-impedia-municipios-receberem-recursos-com-contas-pendentes/",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "O Globo",
+          "url": "https://oglobo.globo.com/economia/noticia/2026/12/17/congresso-derruba-veto-a-lei-que-flexibiliza-clt-para-contratacao-de-jovens.ghtml",
+          "camp": "centro",
+          "position": "editoria",
+          "via": "coleta"
+        }
+      ],
+      "asymmetry": {
+        "flag": false,
+        "note": ""
+      },
+      "latest_source_at": "2026-12-17T22:11:00-03:00"
+    },
+    {
+      "id": "real-manifesta-silencio-madrid-quebra-quero-endrick-deixar",
+      "segment": "esportes",
+      "title": "Endrick quebra o silêncio e manifesta desejo de deixar o Real Madrid: 'Quero sair'",
+      "summary": "Endrick manifestou publicamente o desejo de deixar o Real Madrid para ter mais oportunidades em campo. Após a vitória por 2 a 0 sobre o Real Ávila, pela Copa do Rei, o atacante brasileiro afirmou que espera conseguir uma transferência na janela de janeiro, que se abre no fim de dezembro. Com os brasileiros Endrick e Vinícius Júnior desde o início e decisivos, o remexido Real Madrid não deu chances ao modesto Real Ávila e se garantiu nas oitavas de final da Copa do Rei com vitória de 3 a 1 fora de casa.",
+      "scores": {
+        "cobertura": 9.3,
+        "destaque": 8,
+        "persistencia": 4,
+        "peso_voce": 3
+      },
+      "score": 6.5,
+      "outlets": [
+        {
+          "name": "BandNews",
+          "url": "https://www.band.com.br/esportes/futebol/futebol-internacional/futebol-espanhol/real-madrid/endrick-confirma-desejo-de-sair-do-real-quero-ter-minutos",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "Terra",
+          "url": "https://www.terra.com.br/esportes/futebol/internacional/endrick-admite-desejo-de-sair-do-real-madrid-quero-ter-minutos-e-jogar,58390efa3fef7c21e3d9ec3f3306a3d0esb5rcxv.html",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "O Dia",
+          "url": "https://odia.ig.com.br/esporte/2026/12/7332809-endrick-pede-para-deixar-o-real-madrid-quero-sair-e-jogar.html",
+          "camp": "rio",
+          "position": "editoria"
+        },
+        {
+          "name": "Estadão",
+          "url": "https://www.estadao.com.br/esportes/futebol/real-madrid-copa-do-rei-vini-marca-endrick-assistencia-desbanca-avila-npres/",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "O Povo",
+          "url": "https://www.opovo.com.br/noticias/mundo/2026/12/17/endrick-pede-para-sair-do-real-madrid-na-janela-de-janeiro.html",
+          "camp": "regional",
+          "position": "editoria"
+        },
+        {
+          "name": "O Globo",
+          "url": "https://oglobo.globo.com/esportes/futebol-internacional/noticia/2026/12/17/endrick-quebra-o-silencio-e-manifesta-desejo-de-deixar-o-real-madrid-quero-sair.ghtml",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "CartaCapital",
+          "url": "https://www.cartacapital.com.br/esporte/endrick-forca-saida-do-real-madrid-e-afronta-planos-de-mourinho-quero-ter-minutos/",
+          "camp": "esquerda",
+          "position": "editoria"
+        },
+        {
+          "name": "Metrópoles",
+          "url": "https://www.metropoles.com/esportes/endrick-reforca-desejo-de-deixar-o-real-madrid-entre-dezembro-e-janeiro",
+          "camp": "centro",
+          "position": "editoria"
+        }
+      ],
+      "asymmetry": {
+        "flag": false,
+        "note": ""
+      },
+      "latest_source_at": "2026-12-17T22:02:19-03:00"
+    },
+    {
+      "id": "taxacao-camara-big-produtores-fiscal-aprova-projeto-urgencia",
+      "segment": "economia",
+      "title": "Congresso vota Orçamento de 2027 com medidas de ajuste fiscal",
+      "summary": "Galípolo elogia o pacote de ajuste fiscal. Com foco no equilíbrio das contas públicas, na governança da Política Industrial e na modernização do licenciamento ambiental, o presidente Roberto Serquiz projeta boa relação com o novo governo.",
       "scores": {
         "cobertura": 6.0,
         "destaque": 5,
@@ -912,27 +979,27 @@
       "score": 6.3,
       "outlets": [
         {
-          "name": "Zero Hora (GZH)",
-          "url": "https://gauchazh.clicrbs.com.br/pioneiro/geral/noticia/2026/12/curso-de-medicina-da-ucs-recebe-pela-primeira-vez-nota-maxima-no-enamed-2026-cmxrk3zs901ad017fo76nwnmr.html",
+          "name": "Diário do Poder",
+          "url": "https://diariodopoder.com.br/brasil-e-regioes/e10-brasil/pressao-popular-dificulta-ajuste-fiscal-afirma-galipolo",
+          "camp": "direita",
+          "position": "editoria"
+        },
+        {
+          "name": "Tribuna do Norte",
+          "url": "https://tribunadonorte.com.br/economia/ajuste-fiscal-transicao-e-marcos-legais-dao-o-tom-da-agenda-da-fiern-para-o-ciclo-de-2027-no-rn/",
           "camp": "regional",
           "position": "editoria"
         },
         {
-          "name": "Estado de Minas",
-          "url": "https://www.em.com.br/patrocinado/faminas/2026/12/7556085-medicina-da-faminas-alcanca-conceito-4-no-enamed-2026.html",
-          "camp": "regional",
+          "name": "CBN",
+          "url": "https://cbn.globo.com/economia/noticia/2026/12/17/bc-reduz-projecao-do-pib-de-2027-para-07percent-mas-galipolo-elogia-pacote-de-ajuste-fiscal.ghtml",
+          "camp": "centro",
           "position": "editoria"
         },
         {
           "name": "Diário de Pernambuco",
-          "url": "https://www.diariodepernambuco.com.br/amp/pernambuco/2026/12/11731823-upe-conquista-conceito-maximo-e-lidera-ranking-estadual-com-os-tres-cursos-de-medicina-no-enamed-2026.html",
+          "url": "https://www.diariodepernambuco.com.br/amp/brasil/2026/12/11731829-congresso-vota-orcamento-de-2027-com-medidas-de-ajuste-fiscal.html",
           "camp": "regional",
-          "position": "editoria"
-        },
-        {
-          "name": "G1",
-          "url": "https://g1.globo.com/educacao/noticia/2026/12/17/mec-reduz-vagas-e-suspende-novos-contratos-do-fies-e-do-prouni-em-cursos-de-medicina-com-nota-baixa-no-enamed.ghtml",
-          "camp": "centro",
           "position": "editoria"
         }
       ],
@@ -940,14 +1007,14 @@
         "flag": false,
         "note": ""
       },
-      "latest_source_at": "2026-12-17T14:03:00-03:00",
-      "desdobramento": "Atualização com manchete nova nas últimas 12 horas. Já tinha saído em 2026-12-16-19h."
+      "latest_source_at": "2026-12-17T19:03:29-03:00",
+      "desdobramento": "Atualização com manchete nova nas últimas 12 horas. Já tinha saído em 2026-12-13-06h."
     },
     {
-      "id": "central-banco-2027-crescimento-pib-previsao-reduz",
-      "segment": "economia",
-      "title": "Banco Central reduz previsão de crescimento do PIB para 0,7% em 2027",
-      "summary": "A projeção para 2026 também foi revisada para baixo. Índice vai passar de 1,4% para 0,7%, o pior resultado em sete anos.",
+      "id": "homem-mulheres-sexualmente-estetica-gerais-minas-importunar-",
+      "segment": "seguranca",
+      "title": "Homem é preso suspeito de importunar sexualmente mulheres em clínicas de estética em Minas Gerais",
+      "summary": "Um homem de 23 anos foi preso preventivamente em Betim, região metropolitana de Belo Horizonte. Ele é suspeito de importunar sexualmente ao menos seis mulheres durante sessões em clínicas de estética. Alerta: o texto abaixo aborda temas sensíveis como violência contra a mulher, violência doméstica e estupro.",
       "scores": {
         "cobertura": 5.0,
         "destaque": 5,
@@ -957,20 +1024,46 @@
       "score": 5.9,
       "outlets": [
         {
-          "name": "CartaCapital",
-          "url": "https://www.cartacapital.com.br/economia/bc-corta-pela-metade-a-previsao-de-crescimento-do-pib-em-2027/",
-          "camp": "esquerda",
+          "name": "O Tempo",
+          "url": "https://www.otempo.com.br/cidades/2026/12/17/barbeiro-e-preso-suspeito-de-se-masturbar-durante-sessoes-de-depilacao-em-clinicas-de-bh-e-contagem",
+          "camp": "regional",
           "position": "editoria"
         },
         {
-          "name": "Meia Hora",
-          "url": "https://www.meiahora.com.br/geral/2026/12/7332553-bc-reduz-de-14-para-07-previsao-de-crescimento-do-pib-em-2027.html",
-          "camp": "rio",
+          "name": "Estadão",
+          "url": "https://www.estadao.com.br/brasil/homem-preso-suspeito-importunar-sexualmente-ao-menos-6-mulheres-clinicas-estetica-mg-npr/",
+          "camp": "centro",
           "position": "editoria"
         },
         {
-          "name": "R7",
-          "url": "https://noticias.r7.com/record-news/conexao-record-news/video/bc-corta-a-projecao-de-crescimento-do-pib-em-2027-17122026/",
+          "name": "BHAZ",
+          "url": "https://bhaz.com.br/noticias/bh/homem-preso-suspeito-importunacao-sexual-em-clinicas-depilacao-bh/",
+          "camp": "regional",
+          "position": "editoria"
+        }
+      ],
+      "asymmetry": {
+        "flag": false,
+        "note": ""
+      },
+      "latest_source_at": "2026-12-17T20:41:56-03:00"
+    },
+    {
+      "id": "ensinos-fundamental-medio-matriz-curricular-aprovada",
+      "segment": "educacao",
+      "title": "Nova matriz curricular para os ensinos Fundamental e Médio do DF é aprovada",
+      "summary": "A aprovação ocorreu na tarde desta quinta-feira (17/12) e vale para a rede pública de ensino do DF, a partir de 2027.",
+      "scores": {
+        "cobertura": 5.0,
+        "destaque": 5,
+        "persistencia": 4,
+        "peso_voce": 10
+      },
+      "score": 5.9,
+      "outlets": [
+        {
+          "name": "Metrópoles",
+          "url": "https://www.metropoles.com/distrito-federal/nova-matriz-curricular-para-os-ensinos-fundamental-e-medio-do-df-e-aprovada",
           "camp": "centro",
           "position": "editoria"
         }
@@ -979,37 +1072,75 @@
         "flag": false,
         "note": ""
       },
-      "latest_source_at": "2026-12-17T15:50:07-03:00"
+      "latest_source_at": "2026-12-17T22:23:19-03:00"
     },
     {
-      "id": "central-banco-liquidacao-decreta-bank-extrajudicial",
-      "segment": "economia",
-      "title": "Banco Central decreta liquidação extrajudicial do BK Bank",
-      "summary": "Instituição foi investigada na Operação Carbono Oculto, que apura suspeitas de lavagem de dinheiro e ligações com PCC. O Banco Central do Brasil (BC) decretou a liquidação extrajudicial da BK Instituição de Pagamento S.A, conhecida como BK Bank. BC destacou ‘violações graves’ de deveres legais e regulamentares.",
+      "id": "deve-alckmin-valer-entrar-combate-federal-crime",
+      "segment": "seguranca",
+      "title": "Alckmin diz que governo federal deve entrar para valer no combate ao crime",
+      "summary": "O vice-presidente Geraldo Alckmin afirmou que o governo federal terá atuação mais direta no enfrentamento ao crime organizado. Ele defende que a União lidere a articulação com estados e municípios. A atuação está prevista pela PEC da Segurança Pública.",
       "scores": {
-        "cobertura": 5.0,
-        "destaque": 4,
+        "cobertura": 3.5,
+        "destaque": 6,
         "persistencia": 4,
         "peso_voce": 10
       },
       "score": 5.7,
       "outlets": [
         {
-          "name": "Veja",
-          "url": "https://veja.abril.com.br/economia/banco-central-decreta-liquidacao-extrajudicial-do-bk-bank/",
+          "name": "Estadão",
+          "url": "https://www.estadao.com.br/politica/alckmin-governo-federal-deve-entrar-pra-valer-no-combate-ao-crime-nprp/",
           "camp": "centro",
           "position": "editoria"
         },
         {
-          "name": "JOTA",
-          "url": "https://www.jota.info/tributos-e-empresas/mercado/banco-central-decreta-liquidacao-extrajudicial-da-bk-instituicao-de-pagamento",
+          "name": "R7",
+          "url": "https://noticias.r7.com/brasilia/alckmin-diz-que-governo-federal-deve-entrar-para-valer-no-combate-ao-crime-18122026/",
+          "camp": "centro",
+          "position": "editoria"
+        }
+      ],
+      "asymmetry": {
+        "flag": false,
+        "note": ""
+      },
+      "latest_source_at": "2026-12-17T21:55:13-03:00"
+    },
+    {
+      "id": "vacina-comeca-doses-ministerio-sexta-mpox-nesta-distribuir",
+      "segment": "ciencia",
+      "title": "Mpox: Ministério da Saúde começa a distribuir novas doses de vacina nesta sexta (18)",
+      "summary": "Iniciativa busca atender grupos prioritários em meio ao maior surto desde 2022.",
+      "scores": {
+        "cobertura": 6.0,
+        "destaque": 6,
+        "persistencia": 4,
+        "peso_voce": 6
+      },
+      "score": 5.6,
+      "outlets": [
+        {
+          "name": "R7",
+          "url": "https://noticias.r7.com/jr-na-tv/mpox-ministerio-da-saude-comeca-a-distribuir-novas-doses-de-vacina-nesta-sexta-18-jr24h-shorts-18122026/",
           "camp": "centro",
           "position": "editoria"
         },
         {
-          "name": "A Tarde",
-          "url": "https://atarde.com.br/economia/lavagem-a-faccao-e-dinheiro-oculto-o-que-levou-o-fim-da-bk-bank-1412989",
+          "name": "O Tempo",
+          "url": "https://www.otempo.com.br/saude-e-bem-estar/2026/12/17/brasil-distribuira-25-mil-doses-de-vacina-contra-mpox-a-partir-desta-sexta-18",
           "camp": "regional",
+          "position": "editoria"
+        },
+        {
+          "name": "BandNews",
+          "url": "https://www.band.com.br/saude/saude-inicia-distribuicao-de-doses-da-vacina-contra-a-mpox",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "UOL",
+          "url": "https://noticias.uol.com.br/saude/ultimas-noticias/redacao/2026/12/17/saude-inicia-distribuicao-de-25-mil-doses-de-vacina-contra-mpox.ghtm",
+          "camp": "centro-esquerda",
           "position": "editoria",
           "via": "coleta"
         }
@@ -1018,28 +1149,28 @@
         "flag": false,
         "note": ""
       },
-      "latest_source_at": "2026-12-17T16:15:19-03:00"
+      "latest_source_at": "2026-12-17T22:03:19-03:00"
     },
     {
-      "title": "Câmara dos EUA derruba veto de Trump sobre divulgação de arquivos de Epstein",
-      "segment": "internacional",
-      "summary": "Projeto que prevê a liberação de milhões de documentos recebeu 415 votos pela derrubada do veto presidencial; texto segue agora para análise do Senado. O Senado tem agora a responsabilidade de convocar uma sessão plenária de emergência para votar se confirma essa contestação à autoridade do presidente.",
+      "title": "Congresso derruba veto e mantém Bolsa Família para safristas",
+      "segment": "economia",
+      "summary": "Medida exclui remuneração de contratos de safra do cálculo da renda familiar para manutenção do benefício e busca estimular a formalização no campo. O projeto, de autoria do deputado Zé Vitor (PL-MG), previa que o salário pago em contrato de safra deixasse de contar no critério utilizado para determinar se uma família segue recebendo o Bolsa Família.",
       "outlets": [
         {
-          "name": "Jovem Pan",
-          "url": "https://jovempan.com.br/mundo/camara-dos-eua-derruba-veto-de-trump-sobre-divulgacao-de-arquivos-de-epstein/",
-          "camp": "direita",
+          "name": "CNN Brasil",
+          "url": "https://www.cnnbrasil.com.br/agro/congresso-derruba-veto-e-mantem-bolsa-familia-para-safristas/",
+          "camp": "centro",
           "position": "editoria"
         },
         {
-          "name": "CartaCapital",
-          "url": "https://www.cartacapital.com.br/mundo/camara-dos-eua-desafia-veto-de-trump-a-lei-sobre-transparencia-do-caso-epstein/",
-          "camp": "esquerda",
+          "name": "Valor Econômico",
+          "url": "https://valor.globo.com/politica/noticia/2026/12/17/congresso-mantem-regra-de-concessao-do-bolsa-familia-a-trabalhadores-safristas.ghtml",
+          "camp": "centro",
           "position": "editoria"
         }
       ],
-      "id": "reserva-arquivos-camara-derruba-divulgacao-epstein-eua-trump",
-      "latest_source_at": "2026-12-17T16:04:51-03:00",
+      "id": "reserva-bolsa-congresso-derruba-familia-mantem-safristas-veto",
+      "latest_source_at": "2026-12-17T20:56:22-03:00",
       "scores": {
         "cobertura": 3.5,
         "destaque": 5,
@@ -1049,10 +1180,10 @@
       "score": 5.5
     },
     {
-      "id": "homem-indios-investiga-baleado-morte-policia-palmeira",
-      "segment": "seguranca",
-      "title": "Polícia investiga morte de homem baleado por PM em Palmeira dos Índios",
-      "summary": "A Polícia Civil investiga a morte de um homem de 32 anos, atingido por disparos de arma de fogo efetuados por um policial militar na tarde desta quarta-feira (16), no bairro Cafurna, em Palmeira dos Índios, no Agreste de Alagoas.",
+      "id": "escrita-redigir-redes-plataforma-saeb-programa-publicas-lanc",
+      "segment": "educacao",
+      "title": "Plataforma Redigir lança programa de escrita e simulado Saeb para redes públicas",
+      "summary": "O programa Redigir Mais é destinado ao desenvolvimento da habilidade de escrita no Ensino Fundamental Anos Finais. A iniciativa atende redes municipais e estaduais e inclui um simulado diagnóstico para os alunos. Até aqui, a empresa atua com escolas e redes privadas e soma mais de 6 milhões de redações corrigidas e cerca de 500 mil estudantes atendidos.",
       "scores": {
         "cobertura": 3.5,
         "destaque": 5,
@@ -1062,15 +1193,15 @@
       "score": 5.5,
       "outlets": [
         {
-          "name": "Gazeta de Alagoas",
-          "url": "https://www.gazetaweb.com/noticias/policia/policia-investiga-morte-de-homem-baleado-por-pm-em-palmeira-dos-indios-965971",
-          "camp": "regional",
+          "name": "O Globo",
+          "url": "https://oglobo.globo.com/patrocinado/dino/noticia/2026/12/17/plataforma-redigir-lanca-programa-de-escrita-e-simulado-saeb-1.ghtml",
+          "camp": "centro",
           "position": "editoria"
         },
         {
-          "name": "UOL",
-          "url": "https://noticias.uol.com.br/cotidiano/ultimas-noticias/2026/12/17/morte-cachorro-rio-de-janeiro-baleado.ghtm",
-          "camp": "centro-esquerda",
+          "name": "Valor Econômico",
+          "url": "https://valor.globo.com/patrocinado/dino/noticia/2026/12/17/plataforma-redigir-lanca-programa-de-escrita-e-simulado-saeb-1.ghtml",
+          "camp": "centro",
           "position": "editoria"
         }
       ],
@@ -1078,156 +1209,30 @@
         "flag": false,
         "note": ""
       },
-      "latest_source_at": "2026-12-17T13:12:44-03:00"
+      "latest_source_at": "2026-12-17T20:19:48-03:00"
     },
     {
-      "title": "Homem é preso após arrancar couro cabeludo de namorada com a ajuda de faca",
-      "segment": "seguranca",
-      "summary": "Suspeito de 18 anos foi indiciado por tentativa de feminicídio após atacar adolescente de 17 anos por ciúmes. A Justiça de São Paulo converteu em preventiva, nesta quinta-feira (17/12), a prisão em flagrante do ajudante de pintor Davi Ferreira Storti, de 18 anos. Indiciado por tentativa de feminicídio, o jovem permanecerá detido.",
-      "outlets": [
-        {
-          "name": "Metrópoles",
-          "url": "https://www.metropoles.com/distrito-federal/na-mira/homem-e-preso-apos-arrancar-couro-cabeludo-de-namorada-com-a-ajuda-de-faca",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "Gazeta de Alagoas",
-          "url": "https://www.gazetaweb.com/noticias/brasil/homem-e-preso-apos-arrancar-couro-cabeludo-de-namorada-com-a-ajuda-de-faca-965968",
-          "camp": "regional",
-          "position": "editoria"
-        }
-      ],
-      "id": "reserva-ajuda-arrancar-cabeludo-couro-faca-homem-namorada",
-      "latest_source_at": "2026-12-17T15:57:12-03:00",
+      "id": "bronzeamento-energia-clinica-janeiro-furto-presa-dona-rio",
+      "segment": "rio",
+      "title": "Dona de clínica de bronzeamento é presa no Rio de Janeiro por furto de energia",
+      "summary": "A empresária foi detida após investigação de queimaduras graves sofridas por influenciadora digital de 26 anos. A proprietária de uma clínica de bronzeamento artificial em Rio das Ostras, na Região dos Lagos do Rio de Janeiro, foi presa em flagrante na quarta-feira (16), suspeita de furto de energia elétrica. O estabelecimento também é investigado após uma influenciadora digital de 26 anos sofrer queimaduras em diferentes partes do corpo durante um procedimento […].",
       "scores": {
         "cobertura": 3.5,
         "destaque": 5,
         "persistencia": 4,
         "peso_voce": 10
       },
-      "score": 5.5
-    },
-    {
-      "id": "cai-restricoes-numero-medicina-cursos-mec",
-      "segment": "educacao",
-      "title": "Número de cursos de medicina com restrições do MEC cai 44%",
-      "summary": "O MEC anunciou supervisão para 52 cursos de medicina com conceitos 1 ou 2. No ano passado, eram 93, ou seja, houve uma redução de 44%.",
-      "scores": {
-        "cobertura": 2.0,
-        "destaque": 5,
-        "persistencia": 4,
-        "peso_voce": 10
-      },
-      "score": 5.0,
+      "score": 5.5,
       "outlets": [
         {
-          "name": "Folha de S.Paulo",
-          "url": "https://www1.folha.uol.com.br/educacao/2026/12/com-melhora-no-desempenho-cai-em-44-o-numero-de-cursos-de-medicina-que-sofrerao-restricoes-do-mec.shtml",
-          "camp": "centro-esquerda",
+          "name": "ICL Notícias",
+          "url": "https://iclnoticias.com.br/dona-clinica-bronzeamento-presa-influenciadora/",
+          "camp": "esquerda",
           "position": "editoria"
-        }
-      ],
-      "asymmetry": {
-        "flag": false,
-        "note": ""
-      },
-      "latest_source_at": "2026-12-17T15:44:00-03:00"
-    },
-    {
-      "title": "SBT promove segundo dia seguido de demissões e faz cortes no Rio de Janeiro",
-      "segment": "rio",
-      "summary": "O SBT promove nesta quinta-feira (17) um segundo dia seguido de demissões. Até o início da tarde, ao menos 30 funcionários foram dispensados. Nenhum programa foi finalizado até agora.",
-      "outlets": [
-        {
-          "name": "Folha de S.Paulo",
-          "url": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://f5.folha.uol.com.br/colunistas/outro-canal/2026/12/sbt-promove-segundo-dia-seguido-de-demissoes-e-faz-cortes-no-rio-de-janeiro.shtml",
-          "camp": "centro-esquerda",
-          "position": "editoria"
-        }
-      ],
-      "id": "reserva-cortes-demissoes-dia-faz-janeiro-promove-rio",
-      "latest_source_at": "2026-12-17T13:45:00-03:00",
-      "scores": {
-        "cobertura": 2.0,
-        "destaque": 5,
-        "persistencia": 4,
-        "peso_voce": 10
-      },
-      "score": 5.0
-    },
-    {
-      "title": "Ambev vence pregão e patrocinará Carnaval de rua de SP por R$ 36 milhões",
-      "segment": "rio",
-      "summary": "Valor é recorde para a festa na capital paulista; edição de 2027 já tem 780 blocos inscritos e será distribuída por três fins de semana.",
-      "outlets": [
+        },
         {
           "name": "CNN Brasil",
-          "url": "https://www.cnnbrasil.com.br/pop/carnaval/ambev-vence-pregao-e-patrocinara-carnaval-de-rua-de-sp-por-r-36-milhoes/",
-          "camp": "centro",
-          "position": "editoria"
-        }
-      ],
-      "id": "reserva-ambev-carnaval-milhoes-patrocinara-pregao-rua-vence",
-      "latest_source_at": "2026-12-17T13:46:06-03:00",
-      "scores": {
-        "cobertura": 2.0,
-        "destaque": 5,
-        "persistencia": 4,
-        "peso_voce": 10
-      },
-      "score": 5.0
-    },
-    {
-      "title": "Katy Perry vem ao Rio de Janeiro para gravar show acústico; saiba como assistir",
-      "segment": "rio",
-      "summary": "Transmissão da apresentação começará na TV aberta e no streaming por volta das 22h30 de segunda-feira (21).",
-      "outlets": [
-        {
-          "name": "Jovem Pan",
-          "url": "https://jovempan.com.br/entretenimento/musica/katy-perry-vem-ao-rio-de-janeiro-para-gravar-show-acustico-saiba-como-assistir/",
-          "camp": "direita",
-          "position": "editoria"
-        }
-      ],
-      "id": "reserva-acustico-assistir-gravar-janeiro-katy-perry-rio",
-      "latest_source_at": "2026-12-17T14:43:28-03:00",
-      "scores": {
-        "cobertura": 2.0,
-        "destaque": 5,
-        "persistencia": 4,
-        "peso_voce": 10
-      },
-      "score": 5.0
-    },
-    {
-      "id": "vacina-resultados-cancer-bexiga-personalizada-apresenta-prom",
-      "segment": "ciencia",
-      "title": "Vacina personalizada contra câncer de bexiga apresenta resultados promissores",
-      "summary": "A Moderna e a MSD anunciaram resultados promissores da fase 2 de testes clínicos de uma vacina personalizada contra câncer de bexiga. A pesquisa combina uma abordagem individualizada baseada em mRNA com imunoterapia.",
-      "scores": {
-        "cobertura": 5.0,
-        "destaque": 5,
-        "persistencia": 4,
-        "peso_voce": 6
-      },
-      "score": 5.0,
-      "outlets": [
-        {
-          "name": "O Globo",
-          "url": "https://oglobo.globo.com/saude/noticia/2026/12/17/moderna-e-msd-afirmam-que-resultados-de-estudo-de-vacina-contra-cancer-de-bexiga-sao-promissores.ghtml",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "InfoMoney",
-          "url": "https://www.infomoney.com.br/business/vacina-da-moderna-e-da-merck-contra-o-cancer-de-bexiga-mostra-resultados-promissores/",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "Exame",
-          "url": "https://exame.com/ciencia/vacina-contra-o-cancer-da-moderna-apresenta-resultados-iniciais-positivos-contra-tumor-de-bexiga/",
+          "url": "https://www.cnnbrasil.com.br/nacional/sudeste/rj/dona-de-clinica-de-bronzeamento-artificial-e-presa-no-rio-de-janeiro/",
           "camp": "centro",
           "position": "editoria"
         }
@@ -1236,102 +1241,31 @@
         "flag": false,
         "note": ""
       },
-      "latest_source_at": "2026-12-17T15:32:59-03:00"
+      "latest_source_at": "2026-12-17T20:02:57-03:00"
     },
     {
-      "id": "manchas-encontradas-goiana-praias-pernambuco-oleo-sao",
-      "segment": "ciencia",
-      "title": "Manchas de óleo são encontradas em praias de Goiana, em Pernambuco",
-      "summary": "Manchas de óleo foram encontradas nas praias de Carne de Vaca e Ponta de Pedras, no município de Goiana, em Pernambuco nesta quarta (16) e quinta-feira (17). Ao longo da semana, os resíduos apareceram também em praias da Paraíba e do Rio Grande do Norte.",
-      "scores": {
-        "cobertura": 5.0,
-        "destaque": 5,
-        "persistencia": 4,
-        "peso_voce": 6
-      },
-      "score": 5.0,
-      "outlets": [
-        {
-          "name": "Folha de S.Paulo",
-          "url": "https://www1.folha.uol.com.br/ambiente/2026/12/manchas-de-oleo-sao-encontradas-em-praias-de-goiana-em-pernambuco.shtml",
-          "camp": "centro-esquerda",
-          "position": "editoria"
-        },
-        {
-          "name": "Diário de Pernambuco",
-          "url": "https://www.diariodepernambuco.com.br/amp/pernambuco/2026/12/11731802-manchas-de-oleo-sao-encontradas-em-praia-de-goiana-no-litoral-norte-de-pernambuco.html",
-          "camp": "regional",
-          "position": "editoria"
-        }
-      ],
-      "asymmetry": {
-        "flag": false,
-        "note": ""
-      },
-      "latest_source_at": "2026-12-17T15:50:00-03:00"
-    },
-    {
-      "id": "quatro-conmebol-suspenso-jorginho-meses-flamengo",
-      "segment": "esportes",
-      "title": "Jorginho, do Flamengo, é suspenso por quatro meses por doping",
-      "summary": "Jorginho recebeu suspensão de quatro meses da Conmebol por doping. Flamengo não deve recorrer da decisão. O atacante brasileiro João Pedro poderá retornar à competição com o Chelsea na segunda-feira contra o Aston Villa, pela Premier League, adiantou nesta quinta-feira o técnico Xabi Alonso.",
-      "scores": {
-        "cobertura": 5.0,
-        "destaque": 5,
-        "persistencia": 4,
-        "peso_voce": 3
-      },
-      "score": 4.4,
-      "outlets": [
-        {
-          "name": "Diário do Poder",
-          "url": "https://diariodopoder.com.br/esporte/e07-esporte/flamengo-jorginho-pega-suspensao-de-4-meses-da-conmebol-por-doping",
-          "camp": "direita",
-          "position": "editoria"
-        },
-        {
-          "name": "BandNews",
-          "url": "https://www.band.com.br/esportes/futebol/times/flamengo/cicinho-e-ronaldo-questionam-pena-leve-a-jorginho-do-flamengo-por-doping",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "O Globo",
-          "url": "https://oglobo.globo.com/blogs/diogo-dantas/coluna/2026/12/entenda-por-que-o-flamengo-nao-deve-recorrer-de-punicao-de-jorginho-por-doping.ghtml",
-          "camp": "centro",
-          "position": "editoria"
-        }
-      ],
-      "asymmetry": {
-        "flag": false,
-        "note": ""
-      },
-      "latest_source_at": "2026-12-17T12:30:50-03:00",
-      "desdobramento": "Atualização com manchete nova nas últimas 12 horas. Já tinha saído em 2026-12-16-19h."
-    },
-    {
-      "id": "tres-vencem-mulheres-cientista-premio-jovem-categorias",
-      "segment": "ciencia",
-      "title": "Prêmio Jovem Cientista: mulheres vencem nas três categorias",
-      "summary": "As pesquisadoras Amanda Ambriola, de 38 anos (no doutorado), Manuela Antonelli, de 20 (no ensino superior) e Eloá da Silva, de 17 (no ensino médio) conquistaram o primeiro lugar, em suas categorias, na 32ª edição Prêmio Jovem Cientista. O reconhecimento foi entregue nessa quarta-feira (16), em Brasília. As pesquisas tiveram como tema principal o uso da inteligência artificial para o bem comum.",
+      "id": "fim-unido-lordes-reino-prepara-eleito-propoe-senado",
+      "segment": "internacional",
+      "title": "Reino Unido prepara fim da Câmara dos Lordes e propõe Senado eleito",
+      "summary": "Trabalhista Andy Burnham dá passo em reforma legislativa, que argumenta por maior representatividade de regiões e nações. Casa remonta à Idade Média e tinha assentos hereditários até março.",
       "scores": {
         "cobertura": 3.5,
         "destaque": 4,
         "persistencia": 4,
-        "peso_voce": 6
+        "peso_voce": 10
       },
-      "score": 4.3,
+      "score": 5.2,
       "outlets": [
         {
-          "name": "Valor Econômico",
-          "url": "https://valor.globo.com/inovacao/noticia/2026/12/17/premio-jovem-cientista-mulheres-vencem-nas-tres-categorias.ghtml",
-          "camp": "centro",
+          "name": "DW Brasil",
+          "url": "https://www.dw.com/pt-br/premier-britânico-propõe-trocar-câmara-dos-lordes-por-senado-eleito/a-80257985?maca=bra-rss-br-all-1030-xml-mrss",
+          "camp": "internacional",
           "position": "editoria"
         },
         {
-          "name": "Agência Brasil",
-          "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/premio-jovem-cientista-mulheres-vencem-nas-tres-categorias",
-          "camp": "estatal",
+          "name": "Diário do Poder",
+          "url": "https://diariodopoder.com.br/exteriores/e10-internacional/reino-unido-prepara-fim-da-camara-dos-lordes-e-propoe-senado-eleito",
+          "camp": "direita",
           "position": "editoria"
         }
       ],
@@ -1339,30 +1273,112 @@
         "flag": false,
         "note": ""
       },
-      "latest_source_at": "2026-12-17T15:54:43-03:00"
+      "latest_source_at": "2026-12-17T22:02:00-03:00"
     },
     {
-      "id": "derrota-eliminado-penaltis-palmeiras-mundial-sundowns-mamelo",
-      "segment": "esportes",
-      "title": "Sada Cruzeiro é eliminado do Mundial de Clubes após derrota para Al Ahly",
-      "summary": "A equipe brasileira foi surpreendida e se despediu da competição. Equipe brasileira não se encontra em quadra e é surpreendida pelo Al Ahly, do Egito, na fase de grupos da competição na Polônia.",
+      "id": "mantem-pcc-armas-condenacao-stm-militares-desviaram-exercito",
+      "segment": "seguranca",
+      "title": "STM mantém condenação de militares que desviaram armas do Exército para PCC e CV",
+      "summary": "Das 22 metralhadoras e fuzil furtadas, 20 foram recuperadas pelas polícias de São Paulo e Rio de Janeiro.",
       "scores": {
         "cobertura": 3.5,
-        "destaque": 5,
+        "destaque": 4,
         "persistencia": 4,
-        "peso_voce": 3
+        "peso_voce": 10
       },
-      "score": 3.9,
+      "score": 5.2,
       "outlets": [
         {
-          "name": "CNN Brasil",
-          "url": "https://www.cnnbrasil.com.br/esportes/volei/sada-cruzeiro-e-surpreendido-perde-pro-al-ahly-e-se-despede-do-mundial/",
+          "name": "Veja",
+          "url": "https://veja.abril.com.br/brasil/stm-mantem-condenacao-de-militares-que-desviaram-armas-do-exercito-para-pcc-e-cv/",
           "camp": "centro",
           "position": "editoria"
         },
         {
-          "name": "O Tempo",
-          "url": "https://www.otempo.com.br/sports/volei/2026/12/17/sada-cruzeiro-pega-o-al-ahly-egy-valendo-vaga-na-semifinal-do-mundial-de-clubes",
+          "name": "Meia Hora",
+          "url": "https://www.meiahora.com.br/geral/2026/12/7332683-stm-mantem-penas-de-militares-por-furto-de-armas-do-exercito-em-sp.html",
+          "camp": "rio",
+          "position": "editoria"
+        }
+      ],
+      "asymmetry": {
+        "flag": false,
+        "note": ""
+      },
+      "latest_source_at": "2026-12-17T18:55:50-03:00"
+    },
+    {
+      "title": "Temporal causa morte e alagamentos no RJ",
+      "segment": "rio",
+      "summary": "Um forte temporal atingiu o Estado do Rio de Janeiro entre quarta-feira (16) e quinta-feira (17). O fenômeno provocou alagamentos, quedas de árvores, deslizamentos e danos em diferentes cidades. Uma mulher morreu depois que um deslizamento de terra atingiu uma residência em Barra do Piraí, no Sul Fluminense.",
+      "outlets": [
+        {
+          "name": "Revista Oeste",
+          "url": "https://revistaoeste.com/brasil/temporal-causa-morte-e-alagamentos-no-rj/",
+          "camp": "direita",
+          "position": "editoria"
+        }
+      ],
+      "id": "reserva-alagamentos-causa-morte-temporal",
+      "latest_source_at": "2026-12-17T20:51:39-03:00",
+      "scores": {
+        "cobertura": 2.0,
+        "destaque": 5,
+        "persistencia": 4,
+        "peso_voce": 10
+      },
+      "score": 5.0
+    },
+    {
+      "title": "Azul terá 381 voos extras para 34 destinos no Carnaval de 2027",
+      "segment": "rio",
+      "summary": "A Azul programou 381 voos extras para atender à demanda do Carnaval de 2027, entre os dias 5 e 14 de fevereiro. A operação prevê a oferta de cerca de 57 mil assentos adicionais, distribuídos por 34 destinos brasileiros.",
+      "outlets": [
+        {
+          "name": "Folha de S.Paulo",
+          "url": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/monicabergamo/2026/12/azul-tera-381-voos-extras-para-34-destinos-no-carnaval-de-2027.shtml",
+          "camp": "centro-esquerda",
+          "position": "editoria"
+        }
+      ],
+      "id": "reserva-2027-381-azul-carnaval-destinos-extras-tera",
+      "latest_source_at": "2026-12-17T19:30:00-03:00",
+      "scores": {
+        "cobertura": 2.0,
+        "destaque": 5,
+        "persistencia": 4,
+        "peso_voce": 10
+      },
+      "score": 5.0
+    },
+    {
+      "id": "oleo-manchas-encontradas-sao-estados-tres-praias-nordeste",
+      "segment": "ciencia",
+      "title": "Manchas de óleo são encontradas em praias de três estados do Nordeste",
+      "summary": "O Ibama confirmou a presença de óleo nas praias da Paraíba e Pernambuco e investiga o caso. Praias da Paraíba , de Pernambuco e do Rio Grande do Norte registram manchas de óleo desde terça-feira, 15, segundo relatos recebidos pelo Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis (Ibama). O órgão confirmou a presença do material nos litorais paraibano e pernambucano e apura o caso.",
+      "scores": {
+        "cobertura": 5.0,
+        "destaque": 5,
+        "persistencia": 4,
+        "peso_voce": 6
+      },
+      "score": 5.0,
+      "outlets": [
+        {
+          "name": "Meia Hora",
+          "url": "https://www.meiahora.com.br/geral/2026/12/7332795-praias-de-tres-estados-do-nordeste-registram-manchas-de-oleo-ibama-investiga.html",
+          "camp": "rio",
+          "position": "editoria"
+        },
+        {
+          "name": "Estadão",
+          "url": "https://www.estadao.com.br/brasil/praias-tres-estados-nordeste-registram-manchas-oleo-ibama-investiga-npr/",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "Correio (Bahia)",
+          "url": "https://www.correio24horas.com.br/brasil/manchas-de-oleo-atingem-praias-de-pernambuco-paraiba-e-rio-grande-do-norte-origem-e-investigada-1226",
           "camp": "regional",
           "position": "editoria"
         }
@@ -1371,202 +1387,374 @@
         "flag": false,
         "note": ""
       },
-      "latest_source_at": "2026-12-17T15:29:06-03:00",
-      "desdobramento": "Atualização com manchete nova nas últimas 12 horas. Já tinha saído em 2026-12-13-06h."
+      "latest_source_at": "2026-12-17T22:14:11-03:00"
+    },
+    {
+      "id": "arquivamento-alegando-imunidade-eua-maduro-presidencial-pede",
+      "segment": "internacional",
+      "title": "Maduro pede arquivamento de processo nos EUA alegando imunidade presidencial",
+      "summary": "A defesa argumenta que Maduro deve ter imunidade judicial por ser chefe de um país soberano. Ditador deposto da Venezuela afirma que era chefe de um país soberano, mas governo dos Estados Unidos não o reconheciam como líder do país sul-americano. Magistrada em Nova York avalia pedidos de arquivamento apresentados pela defesa e afirma que emitirá parecer no devido tempo; Maduro e Cilia foram sequestrados pelos EUA.",
+      "scores": {
+        "cobertura": 6.0,
+        "destaque": 6,
+        "persistencia": 4,
+        "peso_voce": 3
+      },
+      "score": 4.9,
+      "outlets": [
+        {
+          "name": "SBT News",
+          "url": "https://sbtnews.sbt.com.br/noticia/mundo/maduro-pede-arquivamento-de-processo-nos-eua-e-alega-imunidade-presidencial",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "Folha de S.Paulo",
+          "url": "https://www1.folha.uol.com.br/mundo/2026/12/maduro-volta-a-tribunal-nos-eua-e-advogado-pede-imunidade-presidencial-para-encerrar-acao.shtml",
+          "camp": "centro-esquerda",
+          "position": "editoria"
+        },
+        {
+          "name": "CNN Brasil",
+          "url": "https://www.cnnbrasil.com.br/internacional/maduro-alega-imunidade-soberana-e-pede-que-juiza-dos-eua-arquive-processo/",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "Brasil 247",
+          "url": "https://www.brasil247.com/mundo/justica-dos-eua-posterga-decisao-sobre-imunidade-soberana-de-maduro-e-cilia-flores/",
+          "camp": "esquerda",
+          "position": "editoria"
+        }
+      ],
+      "asymmetry": {
+        "flag": true,
+        "note": "Teve destaque na esquerda e no centro-esquerda (Folha de S.Paulo, Brasil 247) e não apareceu nos portais de direita da coleta."
+      },
+      "latest_source_at": "2026-12-17T21:58:31-03:00"
+    },
+    {
+      "id": "pesquisas-milhoes-anthropic-bolsas-oferece-area-ate-100",
+      "segment": "ciencia",
+      "title": "Anthropic oferece até US$ 100 milhões em bolsas para pesquisas na área de biologia",
+      "summary": "A Anthropic lançou um catálogo aberto com hipóteses biológicas identificadas por inteligência artificial. A Anthropic anunciou nesta quinta-feira (17) a oferta de até US$ 100 milhões em bolsas para pesquisadores e instituições científicas que queiram investigar hipóteses de biologia promissoras levantadas pelos modelos de IA Claude. A quantia equivale a R$ 567,1 milhões pela cotação atual.",
+      "scores": {
+        "cobertura": 3.5,
+        "destaque": 6,
+        "persistencia": 4,
+        "peso_voce": 6
+      },
+      "score": 4.8,
+      "outlets": [
+        {
+          "name": "Folha de S.Paulo",
+          "url": "https://c-level.folha.uol.com.br/ia/2026/12/anthropic-oferece-ate-us-100-mi-em-bolsas-para-cientistas-testarem-hipoteses-biologicas.shtml",
+          "camp": "centro-esquerda",
+          "position": "editoria"
+        },
+        {
+          "name": "Estadão",
+          "url": "https://www.estadao.com.br/tecmundo/stem/anthropic-oferece-us-100-milhoes-em-bolsas-para-pesquisas-na-area-de-biologia/",
+          "camp": "centro",
+          "position": "editoria"
+        }
+      ],
+      "asymmetry": {
+        "flag": false,
+        "note": ""
+      },
+      "latest_source_at": "2026-12-17T22:00:00-03:00"
+    },
+    {
+      "id": "tornozeleira-retira-eletronica-justica-kirchner-cristina-arg",
+      "segment": "internacional",
+      "title": "Justiça argentina retira tornozeleira eletrônica de Cristina Kirchner",
+      "summary": "Kirchner cumpre prisão domiciliar desde junho de 2025 após condenação. O ministro Alexandre de Moraes, do Supremo Tribunal Federal, concedeu prisão domiciliar ao ex-presidente da Assembleia Legislativa do Rio de Janeiro Rodrigo Bacellar. Ele será solto da penitenciária onde está custodiado no Rio de Janeiro com tornozeleira eletrônica e terá de seguir uma série de medidas cautelares, não podendo utilizar, por exemplo, redes sociais nem receber visitas.",
+      "scores": {
+        "cobertura": 6.0,
+        "destaque": 5,
+        "persistencia": 4,
+        "peso_voce": 3
+      },
+      "score": 4.7,
+      "outlets": [
+        {
+          "name": "O Povo",
+          "url": "https://www.opovo.com.br/noticias/mundo/2026/12/17/justica-argentina-flexibiliza-visitas-e-retira-tornozeleira-eletronica-da-ex-presidente-kirchner.html",
+          "camp": "regional",
+          "position": "editoria"
+        },
+        {
+          "name": "Exame",
+          "url": "https://exame.com/mundo/justica-da-argentina-manda-retirar-tornozeleira-eletronica-de-cristina-kirchner/",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "CartaCapital",
+          "url": "https://www.cartacapital.com.br/mundo/justica-argentina-flexibiliza-visitas-e-retira-tornozeleira-eletronica-de-cristina-kirchner/",
+          "camp": "esquerda",
+          "position": "editoria"
+        },
+        {
+          "name": "O Globo",
+          "url": "https://oglobo.globo.com/rio/noticia/2026/12/17/moraes-concede-prisao-domiciliar-a-rodrigo-bacellar-com-uso-de-tornozeleira-eletronica.ghtml",
+          "camp": "centro",
+          "position": "editoria",
+          "via": "coleta"
+        }
+      ],
+      "asymmetry": {
+        "flag": false,
+        "note": ""
+      },
+      "latest_source_at": "2026-12-17T22:18:46-03:00"
+    },
+    {
+      "title": "Casa da Cultura Tricolor estreia programação com arte e música ligada ao Fluminense",
+      "segment": "esportes",
+      "summary": "O time não entrará em campo, já que a temporada 2026 terminou, mas a torcida tem motivos para \"ficar maluca\". Neste sábado, dia 19, a partir das 11h, A Casa da Cultura Tricolor (CCT), dedicado à arte, à memória e à identidade do clube, terá a sua primeira grande programação cultural: a 1ª Mostra MArT. Com entrada gratuita, o local fica na Rua São Francisco Xavier, 467, Loja D, no bairro do Maracanã.",
+      "outlets": [
+        {
+          "name": "O Globo",
+          "url": "https://oglobo.globo.com/esportes/futebol/fluminense/noticia/2026/12/17/casa-da-cultura-tricolor-estreia-programacao-com-arte-e-musica-ligada-ao-fluminense.ghtml",
+          "camp": "centro",
+          "position": "editoria"
+        }
+      ],
+      "id": "reserva-arte-casa-cultura-estreia-fluminense-ligada-musica",
+      "latest_source_at": "2026-12-17T22:20:46-03:00",
+      "scores": {
+        "cobertura": 2.0,
+        "destaque": 5,
+        "persistencia": 4,
+        "peso_voce": 3
+      },
+      "score": 3.4
+    },
+    {
+      "title": "Veja datas e horários de Palmeiras x Boca Juniors na Recopa Sul-Americana 2027",
+      "segment": "esportes",
+      "summary": "A Conmebol anunciou nesta quinta-feira, 17, as datas e horários dos dois jogos da Recopa Sul-Americana de 2027, disputada entre o campeão da Libertadores , Palmeiras , e o vencedor da Sul-Americana , Boca Juniors , em um clássico Brasil x Argentina. A ida será em 18 de fevereiro e a volta, no dia 25 do mesmo mês.",
+      "outlets": [
+        {
+          "name": "Estadão",
+          "url": "https://www.estadao.com.br/esportes/futebol/palmeiras-boca-juniors-recopa-sul-americana-veja-datas-e-horarios-npres/",
+          "camp": "centro",
+          "position": "editoria"
+        }
+      ],
+      "id": "reserva-2027-americana-boca-datas-horarios-juniors-palmeiras",
+      "latest_source_at": "2026-12-17T19:55:42-03:00",
+      "scores": {
+        "cobertura": 2.0,
+        "destaque": 5,
+        "persistencia": 4,
+        "peso_voce": 3
+      },
+      "score": 3.4
     }
   ],
   "x_trends": [
     {
       "nome": "Deltan",
-      "volume": 79073,
-      "posicao": 2,
+      "volume": 100356,
+      "posicao": 4,
       "url": "https://x.com/search?q=Deltan",
       "politico": false,
-      "assunto": "Deltan Dallagnol diplomado senador pelo Paraná apesar de impasse no TSE",
+      "assunto": "Suspensão da diplomação de Deltan Dallagnol pelo TSE",
       "hashtag": "",
-      "sobre": "Deltan Dallagnol foi diplomado senador pelo Tribunal Regional Eleitoral do Paraná, mesmo com maioria no TSE para negar seu registro, julgamento suspenso por pedido de vista de André Mendonça. O Tribunal Superior Eleitoral formou maioria para negar o registro de sua candidatura, mas o julgamento foi suspenso por pedido de vista do ministro André Mendonça.",
+      "sobre": "Ministro do TSE suspendeu a diplomação do senador eleito Deltan Dallagnol até o julgamento do registro de candidatura, gerando disputa judicial com o STF. O ministro barrou a posse do ex-procurador da Lava-Jato até que o TSE finalize o julgamento sobre seu registro de candidatura.",
       "leitura": "neutro",
       "uso": "Cobrar o que o fato revela sobre o alcance do Judiciário e das instituições, com o que está na matéria.",
-      "item_id": "dallagnol-maioria-senador-judicial-parana-candidatura-deltan",
+      "item_id": "senador-suspende-eleito-dino-flavio-diplomacao-deltan-dallag",
       "apoio_trend": null,
       "sem_materia": false,
       "fonte": {
-        "name": "JOTA",
-        "url": "https://www.jota.info/eleicoes/eleicoes-2026/maioria-no-tse-barra-candidatura-de-dallagnol-mas-mendonca-pede-vista",
-        "camp": "centro",
+        "name": "ND Mais",
+        "url": "https://ndmais.com.br/justica/fux-derruba-suspensao-do-tse-mantem-diplomacao-de-dallagnol-ao-senado-e-barra-pressao-de-dino-sobre-tre-pr/",
+        "camp": "regional",
         "position": "editoria"
       }
     },
     {
-      "nome": "Senado",
-      "volume": 65969,
-      "posicao": 15,
-      "url": "https://x.com/search?q=Senado",
-      "politico": true,
-      "assunto": "Senado aprova benefícios que podem aumentar alíquota da Reforma Tributária",
+      "nome": "Senador",
+      "volume": 91426,
+      "posicao": 33,
+      "url": "https://x.com/search?q=Senador",
+      "politico": false,
+      "assunto": "STF mantém diplomação de Deltan Dallagnol como senador",
       "hashtag": "",
-      "sobre": "Ministro da Fazenda alerta que projeto aprovado no Senado pode elevar alíquota geral dos novos impostos sobre consumo em até 0,5 ponto percentual a partir de 2027 ou 2028. Segundo o ministro, o impacto sobre as alíquotas da Contribuição sobre Bens e Serviços (CBS), de competência federal, e do Imposto sobre Bens e Serviços (IBS), de estados e municípios, pode ocorrer já em 2027 ou em 2028.",
+      "sobre": "Decisão do ministro Fux do STF derruba suspensão do TSE e mantém diplomação de Dallagnol até conclusão do julgamento da Justiça Eleitoral. Decisão fica mantida até conclusão do julgamento da Justiça Eleitoral, tema acirrou conflito entre TSE e STF.",
       "leitura": "neutro",
-      "uso": "Abrir pelo impacto no bolso e nas contas públicas, com os números da matéria, e cobrar a responsabilidade do governo.",
+      "uso": "Cobrar o que o fato revela sobre o alcance do Judiciário e das instituições, com o que está na matéria.",
       "item_id": null,
       "apoio_trend": {
-        "title": "Benefícios aprovados pelo Senado podem elevar alíquota da Reforma Tributária em até 0,5 ponto percentual, diz ministro",
-        "summary": "O ministro da Fazenda, Dario Durigan, afirmou nesta quinta-feira que um projeto de lei complementar aprovado pelo Senado que amplia benefícios fiscais na Reforma Tributária pode elevar em até 0,5 ponto percentual a alíquota geral dos novos impostos sobre o consumo. Segundo o ministro, o impacto sobre as alíquotas da Contribuição sobre Bens e Serviços (CBS), de competência federal, e do Imposto sobre Bens e Serviços (IBS), de estados e municípios, pode ocorrer já em 2027 ou em 2028. O projeto foi",
+        "title": "Fux derruba decisão de Floriano e mantém diplomação de Dallagnol como senador",
+        "summary": "Decisão fica mantida até conclusão do julgamento da Justiça Eleitoral, tema acirrou conflito entre TSE e STF",
         "fonte": {
-          "name": "O Globo",
-          "url": "https://oglobo.globo.com/economia/noticia/2026/12/17/beneficios-aprovados-pelo-senado-podem-elevar-aliquota-da-reforma-tributaria-em-ate-05-ponto-percentual-diz-ministro.ghtml"
+          "name": "JOTA",
+          "url": "https://www.jota.info/stf/do-supremo/fux-derruba-decisao-de-floriano-e-mantem-diplomacao-de-dallagnol-como-senador"
         }
       },
       "sem_materia": false,
       "fonte": {
-        "name": "O Globo",
-        "url": "https://oglobo.globo.com/economia/noticia/2026/12/17/beneficios-aprovados-pelo-senado-podem-elevar-aliquota-da-reforma-tributaria-em-ate-05-ponto-percentual-diz-ministro.ghtml"
-      }
-    },
-    {
-      "nome": "Alerj",
-      "volume": null,
-      "posicao": 50,
-      "url": "https://x.com/search?q=Alerj",
-      "politico": false,
-      "assunto": "Moraes concede prisão domiciliar a ex-presidente da Alerj por motivos de saúde",
-      "hashtag": "",
-      "sobre": "Alexandre de Moraes autorizou prisão domiciliar para Rodrigo Bacellar, que passou por cirurgia bariátrica e deverá usar tornozeleira eletrônica. A decisão considerou o quadro de saúde do ex-deputado, que perdeu peso após cirurgia bariátrica.",
-      "leitura": "neutro",
-      "uso": "Cobrar o que o fato revela sobre o alcance do Judiciário e das instituições, com o que está na matéria.",
-      "item_id": "presidente-prisao-alerj-rodrigo-moraes-bacellar-concede-domi",
-      "apoio_trend": null,
-      "sem_materia": false,
-      "fonte": {
-        "name": "Folha de S.Paulo",
-        "url": "https://www1.folha.uol.com.br/poder/2026/12/moraes-da-aval-para-prisao-domiciliar-de-rodrigo-bacellar-ex-presidente-da-assembleia-do-rj.shtml",
-        "camp": "centro-esquerda",
-        "position": "editoria"
-      }
-    },
-    {
-      "nome": "Padilha",
-      "volume": null,
-      "posicao": 42,
-      "url": "https://x.com/search?q=Padilha",
-      "politico": false,
-      "assunto": "Lula confirma Alexandre Padilha como ministro da Saúde para continuidade do governo",
-      "hashtag": "",
-      "sobre": "O presidente Luiz Inácio Lula da Silva anunciou nesta quinta-feira (17) a recondução de Alexandre Padilha no Ministério da Saúde para o quarto mandato. O petista já era cotado para seguir na pasta, que comanda desde março de 2025.",
-      "leitura": "neutro",
-      "uso": "Enquadrar o fato como denúncia dos erros e absurdos do governo e das instituições, sem suavizar, e sem afirmar crime sem condenação.",
-      "item_id": "continua-padilha-alexandre-ministro-saude-anuncia-lula",
-      "apoio_trend": null,
-      "sem_materia": false,
-      "fonte": {
-        "name": "BandNews",
-        "url": "https://www.band.com.br/politica/lula-confirma-alexandre-padilha-na-saude-para-seu-quarto-mandato-em-2027",
-        "camp": "centro",
-        "position": "editoria"
-      }
-    },
-    {
-      "nome": "Ministério da Saúde",
-      "volume": null,
-      "posicao": 48,
-      "url": "https://x.com/search?q=Minist%C3%A9rio%20da%20Sa%C3%BAde",
-      "politico": true,
-      "assunto": "Lula anuncia que Alexandre Padilha continua como ministro da Saúde",
-      "hashtag": "",
-      "sobre": "O presidente Luiz Inácio Lula da Silva anunciou nesta quinta-feira (17) a recondução de Alexandre Padilha no Ministério da Saúde para o quarto mandato. O petista já era cotado para seguir na pasta, que comanda desde março de 2025.",
-      "leitura": "neutro",
-      "uso": "Enquadrar o fato como denúncia dos erros e absurdos do governo e das instituições, sem suavizar, e sem afirmar crime sem condenação.",
-      "item_id": "continua-padilha-alexandre-ministro-saude-anuncia-lula",
-      "apoio_trend": null,
-      "sem_materia": false,
-      "fonte": {
-        "name": "BandNews",
-        "url": "https://www.band.com.br/politica/lula-confirma-alexandre-padilha-na-saude-para-seu-quarto-mandato-em-2027",
-        "camp": "centro",
-        "position": "editoria"
-      }
-    },
-    {
-      "nome": "O TSE",
-      "volume": 18417,
-      "posicao": 19,
-      "url": "https://x.com/search?q=O%20TSE",
-      "politico": true,
-      "assunto": "TSE forma maioria para negar registro de candidatura de Deltan Dallagnol",
-      "hashtag": "",
-      "sobre": "Tribunal Superior Eleitoral tem maioria para negar registro de candidatura de Deltan, mas julgamento está suspenso por pedido de vista do ministro André Mendonça. Deltan Dallagnol foi diplomado senador pelo Tribunal Regional Eleitoral do Paraná.",
-      "leitura": "neutro",
-      "uso": "Cobrar o que o fato revela sobre o alcance do Judiciário e das instituições, com o que está na matéria.",
-      "item_id": "dallagnol-maioria-senador-judicial-parana-candidatura-deltan",
-      "apoio_trend": null,
-      "sem_materia": false,
-      "fonte": {
         "name": "JOTA",
-        "url": "https://www.jota.info/eleicoes/eleicoes-2026/maioria-no-tse-barra-candidatura-de-dallagnol-mas-mendonca-pede-vista",
-        "camp": "centro",
-        "position": "editoria"
+        "url": "https://www.jota.info/stf/do-supremo/fux-derruba-decisao-de-floriano-e-mantem-diplomacao-de-dallagnol-como-senador"
       }
     },
     {
       "nome": "Epstein",
-      "volume": 732844,
-      "posicao": 23,
+      "volume": 1074026,
+      "posicao": 42,
       "url": "https://x.com/search?q=Epstein",
       "politico": false,
-      "assunto": "Câmara dos EUA derruba veto de Trump sobre divulgação de arquivos de Epstein",
+      "assunto": "Congresso obriga divulgação de documentos do caso Epstein",
       "hashtag": "",
-      "sobre": "Congresso dos EUA derruba veto de Trump à lei sobre Epstein. Projeto que prevê a liberação de milhões de documentos recebeu 415 votos pela derrubada do veto presidencial; texto segue agora para análise do Senado.",
+      "sobre": "Congresso dos EUA derruba veto de Trump e obriga o governo a divulgar provas relacionadas ao caso Epstein, aumentando transparência. O governo agora é obrigado a divulgar as provas.",
       "leitura": "neutro",
-      "uso": "Usar o fato da matéria ligada para abrir o comentário, com o enquadramento do programa, sem repetir o título.",
-      "item_id": "reserva-arquivos-camara-derruba-divulgacao-epstein-eua-trump",
+      "uso": "Enquadrar o fato como denúncia dos erros e absurdos do governo e das instituições, sem suavizar, e sem afirmar crime sem condenação.",
+      "item_id": "congresso-veto-documentos-epstein-eua-divulgacao-trump-obrig",
       "apoio_trend": null,
       "sem_materia": false,
       "fonte": {
-        "name": "Jovem Pan",
-        "url": "https://jovempan.com.br/mundo/camara-dos-eua-derruba-veto-de-trump-sobre-divulgacao-de-arquivos-de-epstein/",
-        "camp": "direita",
+        "name": "Correio Braziliense",
+        "url": "https://www.correiobraziliense.com.br/mundo/2026/12/7556139-caso-epstein-camara-dos-eua-derrubam-veto-de-trump-sobre-documentos.html",
+        "camp": "centro",
         "position": "editoria"
       }
     },
     {
-      "nome": "André Mendonça",
-      "volume": 22340,
-      "posicao": 1,
-      "url": "https://x.com/search?q=Andr%C3%A9%20Mendon%C3%A7a",
+      "nome": "Clinton",
+      "volume": 53961,
+      "posicao": 45,
+      "url": "https://x.com/search?q=Clinton",
       "politico": false,
-      "assunto": "André Mendonça suspende julgamento sobre candidatura de Deltan no TSE",
+      "assunto": "Clinton",
       "hashtag": "",
-      "sobre": "Deltan Dallagnol foi diplomado senador pelo Tribunal Regional Eleitoral do Paraná. O Tribunal Superior Eleitoral formou maioria para negar o registro de sua candidatura, mas o julgamento foi suspenso por pedido de vista do ministro André Mendonça.",
+      "sobre": "O termo apareceu entre os assuntos em alta na coleta do X. A origem do movimento não foi confirmada.",
+      "leitura": "neutro",
+      "uso": "",
+      "item_id": null,
+      "apoio_trend": null,
+      "sem_materia": true,
+      "fonte": null
+    },
+    {
+      "nome": "Benjamin",
+      "volume": 63620,
+      "posicao": 50,
+      "url": "https://x.com/search?q=Benjamin",
+      "politico": false,
+      "assunto": "Benjamin",
+      "hashtag": "",
+      "sobre": "O termo apareceu entre os assuntos em alta na coleta do X. A origem do movimento não foi confirmada.",
+      "leitura": "neutro",
+      "uso": "",
+      "item_id": null,
+      "apoio_trend": null,
+      "sem_materia": true,
+      "fonte": null
+    },
+    {
+      "nome": "STF e TSE",
+      "volume": null,
+      "posicao": 44,
+      "url": "https://x.com/search?q=STF%20e%20TSE",
+      "politico": true,
+      "assunto": "Disputa judicial entre STF e TSE sobre diplomação de Deltan",
+      "hashtag": "",
+      "sobre": "Ministro do TSE suspende diplomação de Deltan Dallagnol, mas STF reverte decisão, evidenciando conflito institucional. O ministro Floriano de Azevedo Marques, do TSE, suspendeu a diplomação do senador eleito Deltan Dallagnol até o julgamento do registro de candidatura.",
       "leitura": "neutro",
       "uso": "Cobrar o que o fato revela sobre o alcance do Judiciário e das instituições, com o que está na matéria.",
-      "item_id": "dallagnol-maioria-senador-judicial-parana-candidatura-deltan",
+      "item_id": "senador-suspende-eleito-dino-flavio-diplomacao-deltan-dallag",
       "apoio_trend": null,
       "sem_materia": false,
       "fonte": {
-        "name": "JOTA",
-        "url": "https://www.jota.info/eleicoes/eleicoes-2026/maioria-no-tse-barra-candidatura-de-dallagnol-mas-mendonca-pede-vista",
-        "camp": "centro",
+        "name": "ND Mais",
+        "url": "https://ndmais.com.br/justica/fux-derruba-suspensao-do-tse-mantem-diplomacao-de-dallagnol-ao-senado-e-barra-pressao-de-dino-sobre-tre-pr/",
+        "camp": "regional",
         "position": "editoria"
       }
     }
   ],
   "x_trends_lista": [
     {
-      "nome": "André Mendonça",
-      "volume": 22340,
-      "url": "https://x.com/search?q=Andr%C3%A9%20Mendon%C3%A7a",
+      "nome": "#LoungeDasBlogueiras",
+      "volume": null,
+      "url": "https://x.com/search?q=%23LoungeDasBlogueiras",
+      "politico": false
+    },
+    {
+      "nome": "#TheClarionIsClear",
+      "volume": null,
+      "url": "https://x.com/search?q=%23TheClarionIsClear",
+      "politico": false
+    },
+    {
+      "nome": "Endrick",
+      "volume": 32239,
+      "url": "https://x.com/search?q=Endrick",
       "politico": false
     },
     {
       "nome": "Deltan",
-      "volume": 79073,
+      "volume": 100356,
       "url": "https://x.com/search?q=Deltan",
       "politico": false
     },
     {
-      "nome": "#TheChurchAgeEnding",
+      "nome": "Floriano",
       "volume": null,
-      "url": "https://x.com/search?q=%23TheChurchAgeEnding",
+      "url": "https://x.com/search?q=Floriano",
+      "politico": false
+    },
+    {
+      "nome": "Mourinho",
+      "volume": 25102,
+      "url": "https://x.com/search?q=Mourinho",
+      "politico": false
+    },
+    {
+      "nome": "Erika",
+      "volume": 33801,
+      "url": "https://x.com/search?q=Erika",
+      "politico": false
+    },
+    {
+      "nome": "Erwin",
+      "volume": 12446,
+      "url": "https://x.com/search?q=Erwin",
+      "politico": false
+    },
+    {
+      "nome": "TRE-PR",
+      "volume": null,
+      "url": "https://x.com/search?q=TRE-PR",
+      "politico": false
+    },
+    {
+      "nome": "João Klauss",
+      "volume": null,
+      "url": "https://x.com/search?q=Jo%C3%A3o%20Klauss",
+      "politico": false
+    },
+    {
+      "nome": "Tchau",
+      "volume": null,
+      "url": "https://x.com/search?q=Tchau",
+      "politico": false
+    },
+    {
+      "nome": "Milan",
+      "volume": 57335,
+      "url": "https://x.com/search?q=Milan",
+      "politico": false
+    },
+    {
+      "nome": "INELEGÍVEL",
+      "volume": 12171,
+      "url": "https://x.com/search?q=INELEG%C3%8DVEL",
       "politico": false
     },
     {
@@ -1576,159 +1764,99 @@
       "politico": false
     },
     {
-      "nome": "#LUSTTheseriesEP1",
-      "volume": 20781,
-      "url": "https://x.com/search?q=%23LUSTTheseriesEP1",
-      "politico": false
-    },
-    {
-      "nome": "Clinton",
-      "volume": 45567,
-      "url": "https://x.com/search?q=Clinton",
-      "politico": false
-    },
-    {
-      "nome": "Maja",
-      "volume": 21177,
-      "url": "https://x.com/search?q=Maja",
-      "politico": false
-    },
-    {
-      "nome": "Ana Castela",
-      "volume": null,
-      "url": "https://x.com/search?q=Ana%20Castela",
-      "politico": false
-    },
-    {
-      "nome": "LET THE LUST BEGIN",
-      "volume": 19297,
-      "url": "https://x.com/search?q=LET%20THE%20LUST%20BEGIN",
-      "politico": false
-    },
-    {
-      "nome": "Garro",
-      "volume": null,
-      "url": "https://x.com/search?q=Garro",
-      "politico": false
-    },
-    {
-      "nome": "#LoveOnHireFinalEP",
-      "volume": 48808,
-      "url": "https://x.com/search?q=%23LoveOnHireFinalEP",
-      "politico": false
-    },
-    {
-      "nome": "#ThisIsLiving",
-      "volume": null,
-      "url": "https://x.com/search?q=%23ThisIsLiving",
-      "politico": false
-    },
-    {
-      "nome": "#CoronaSunsets",
-      "volume": null,
-      "url": "https://x.com/search?q=%23CoronaSunsets",
-      "politico": false
-    },
-    {
-      "nome": "Joss",
-      "volume": 29551,
-      "url": "https://x.com/search?q=Joss",
-      "politico": false
-    },
-    {
-      "nome": "Senado",
-      "volume": 65969,
-      "url": "https://x.com/search?q=Senado",
-      "politico": true
-    },
-    {
-      "nome": "Sul-Americano Sub-20",
-      "volume": null,
-      "url": "https://x.com/search?q=Sul-Americano%20Sub-20",
-      "politico": false
-    },
-    {
-      "nome": "Leal",
-      "volume": 12969,
-      "url": "https://x.com/search?q=Leal",
-      "politico": false
-    },
-    {
       "nome": "Paraná",
-      "volume": 14715,
+      "volume": 20179,
       "url": "https://x.com/search?q=Paran%C3%A1",
       "politico": false
     },
     {
-      "nome": "O TSE",
-      "volume": 18417,
-      "url": "https://x.com/search?q=O%20TSE",
-      "politico": true
-    },
-    {
-      "nome": "Viva o SUS",
+      "nome": "VOLTA LOGO",
       "volume": null,
-      "url": "https://x.com/search?q=Viva%20o%20SUS",
+      "url": "https://x.com/search?q=VOLTA%20LOGO",
       "politico": false
     },
     {
-      "nome": "Sada Cruzeiro",
+      "nome": "#niteroitwt",
       "volume": null,
-      "url": "https://x.com/search?q=Sada%20Cruzeiro",
+      "url": "https://x.com/search?q=%23niteroitwt",
       "politico": false
     },
     {
-      "nome": "Coquimbo Unido",
+      "nome": "#WSLnoSportv",
       "volume": null,
-      "url": "https://x.com/search?q=Coquimbo%20Unido",
+      "url": "https://x.com/search?q=%23WSLnoSportv",
       "politico": false
     },
     {
-      "nome": "Epstein",
-      "volume": 732844,
-      "url": "https://x.com/search?q=Epstein",
-      "politico": false
-    },
-    {
-      "nome": "LOVE ON HIRE WEDDING",
-      "volume": 49846,
-      "url": "https://x.com/search?q=LOVE%20ON%20HIRE%20WEDDING",
-      "politico": false
-    },
-    {
-      "nome": "jonghyun",
+      "nome": "Pedro Raul",
       "volume": null,
-      "url": "https://x.com/search?q=jonghyun",
+      "url": "https://x.com/search?q=Pedro%20Raul",
       "politico": false
     },
     {
-      "nome": "Benjamin",
-      "volume": 65491,
-      "url": "https://x.com/search?q=Benjamin",
-      "politico": false
-    },
-    {
-      "nome": "Baptistella",
+      "nome": "Marinada",
       "volume": null,
-      "url": "https://x.com/search?q=Baptistella",
+      "url": "https://x.com/search?q=Marinada",
       "politico": false
     },
     {
-      "nome": "Pavanato",
+      "nome": "lana parrilla",
       "volume": null,
-      "url": "https://x.com/search?q=Pavanato",
+      "url": "https://x.com/search?q=lana%20parrilla",
       "politico": false
     },
     {
-      "nome": "Everton",
-      "volume": 12383,
-      "url": "https://x.com/search?q=Everton",
-      "politico": false
-    },
-    {
-      "nome": "Ana Clara",
+      "nome": "Se o Vasco",
       "volume": null,
-      "url": "https://x.com/search?q=Ana%20Clara",
+      "url": "https://x.com/search?q=Se%20o%20Vasco",
+      "politico": false
+    },
+    {
+      "nome": "Real Ávila",
+      "volume": 18695,
+      "url": "https://x.com/search?q=Real%20%C3%81vila",
+      "politico": false
+    },
+    {
+      "nome": "#FinalAFazenda",
+      "volume": null,
+      "url": "https://x.com/search?q=%23FinalAFazenda",
+      "politico": false
+    },
+    {
+      "nome": "Danilo",
+      "volume": 17935,
+      "url": "https://x.com/search?q=Danilo",
+      "politico": false
+    },
+    {
+      "nome": "Brandão",
+      "volume": null,
+      "url": "https://x.com/search?q=Brand%C3%A3o",
+      "politico": false
+    },
+    {
+      "nome": "Mendonça",
+      "volume": 49907,
+      "url": "https://x.com/search?q=Mendon%C3%A7a",
+      "politico": false
+    },
+    {
+      "nome": "Luiz Fux",
+      "volume": null,
+      "url": "https://x.com/search?q=Luiz%20Fux",
+      "politico": false
+    },
+    {
+      "nome": "Mikasa",
+      "volume": 12814,
+      "url": "https://x.com/search?q=Mikasa",
+      "politico": false
+    },
+    {
+      "nome": "Soraya",
+      "volume": null,
+      "url": "https://x.com/search?q=Soraya",
       "politico": false
     }
   ],
