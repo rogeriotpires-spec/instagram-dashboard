@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-18T15:03:35.976836+00:00",
+  "atualizado": "2026-12-18T20:34:17.368190+00:00",
   "items": [
     {
       "titulo_original": "Desflorestação na Amazónia brasileira diminui 22,3% no acumulado anual",
@@ -16,6 +16,15 @@
           "url": "https://www.rtp.pt/noticias/mundo/desflorestacao-na-amazonia-brasileira-diminui-22-3-no-acumulado-anual_n1528425"
         }
       ]
+    },
+    {
+      "titulo_original": "Business Monitor prevê que economia do Brasil vá regredir 0,5%",
+      "veiculo": "RTP",
+      "pais": "Portugal",
+      "tema": "Contas públicas e economia",
+      "publicado_em": "2026-12-18T11:58:37+00:00",
+      "url": "https://www.rtp.pt/noticias/mundo/business-monitor-preve-que-economia-do-brasil-va-regredir-0-5_n820500",
+      "titulo": "Business Monitor prevê que economia do Brasil vá regredir 0,5%"
     },
     {
       "titulo_original": "Brasil reduz projeção de crescimento do PIB de 2,1% para 1,5% em 2022",
@@ -77,15 +86,6 @@
       "publicado_em": "2026-12-17T17:10:49+00:00",
       "url": "https://www.thehindu.com/news/international/tensions-between-milei-and-lula-cast-a-shadow-over-the-unity-of-mercosur/article71827273.ece",
       "titulo": "Tensões entre Milei e Lula lançam sombra sobre a unidade do Mercosul"
-    },
-    {
-      "titulo_original": "OMC examinará aranceles adicionales de EU a Brasil; vulnera normas que regulan solución de diferencias, alega el país sudamericano",
-      "veiculo": "El Universal",
-      "pais": "México",
-      "tema": "Contas públicas e economia",
-      "publicado_em": "2026-12-17T16:29:25+00:00",
-      "url": "https://www.eluniversal.com.mx/cartera/omc-examinara-aranceles-adicionales-de-eu-a-brasil-vulnera-normas-que-regulan-solucion-de-diferencias-alega-el-pais-sudamericano/",
-      "titulo": "OMC examinará tarifas adicionais dos EUA ao Brasil; país sul-americano alega violação das normas que regulam solução de controvérsias"
     }
   ],
   "cards": [
@@ -1056,6 +1056,64 @@
       }
     ],
     "2026-12-18-06h": [
+      {
+        "id": "brasil-no-exterior-fb5f9aae4a1f3289",
+        "segment": "brasil-no-exterior",
+        "title": "Desmatamento na Amazônia brasileira diminui 22,3% no acumulado anual",
+        "summary": "A taxa oficial de desmatamento na Amazônia brasileira caiu 22,3% entre agosto de 2022 e julho de 2023, totalizando 9.001 km², a menor desde 2019, atribuída ao aumento das ações de comando e controle do Ibama.",
+        "scores": {
+          "cobertura": 2.0,
+          "destaque": 5,
+          "persistencia": 4,
+          "peso_voce": 6
+        },
+        "score": 4.1,
+        "outlets": [
+          {
+            "name": "RTP",
+            "url": "https://www.rtp.pt/noticias/mundo/desflorestacao-na-amazonia-brasileira-diminui-22-3-no-acumulado-anual_n1528425",
+            "camp": "internacional",
+            "pais": "Portugal"
+          }
+        ],
+        "latest_source_at": "2026-12-18T11:58:37+00:00",
+        "fontes_resumo": [
+          {
+            "name": "RTP",
+            "url": "https://www.rtp.pt/noticias/mundo/desflorestacao-na-amazonia-brasileira-diminui-22-3-no-acumulado-anual_n1528425"
+          }
+        ]
+      },
+      {
+        "id": "brasil-no-exterior-633b3b3befd4beeb",
+        "segment": "brasil-no-exterior",
+        "title": "Deram alta aos feridos: a polícia confirmou a dinâmica da colisão entre o caminhão e o micro-ônibus com argentinos no Brasil",
+        "summary": "Na colisão entre um caminhão e um micro-ônibus com argentinos na BR-386, Rio Grande do Sul, morreram os dois motoristas; a polícia realiza perícias para determinar as causas do acidente.",
+        "scores": {
+          "cobertura": 2.0,
+          "destaque": 5,
+          "persistencia": 4,
+          "peso_voce": 6
+        },
+        "score": 4.1,
+        "outlets": [
+          {
+            "name": "La Nación",
+            "url": "https://www.lanacion.com.ar/sociedad/dieron-de-alta-a-los-heridos-la-policia-confirmo-la-mecanica-del-choque-entre-el-camion-y-el-micro-nid17122026/",
+            "camp": "internacional",
+            "pais": "Argentina"
+          }
+        ],
+        "latest_source_at": "2026-12-17T23:22:00+00:00",
+        "fontes_resumo": [
+          {
+            "name": "La Nación",
+            "url": "https://www.lanacion.com.ar/sociedad/dieron-de-alta-a-los-heridos-la-policia-confirmo-la-mecanica-del-choque-entre-el-camion-y-el-micro-nid17122026/"
+          }
+        ]
+      }
+    ],
+    "2026-12-18-19h": [
       {
         "id": "brasil-no-exterior-fb5f9aae4a1f3289",
         "segment": "brasil-no-exterior",
