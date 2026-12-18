@@ -1,47 +1,47 @@
 {
-  "generated": "2026-12-17T05:40:33-03:00",
+  "generated": "2026-12-18T05:40:36-03:00",
   "dias": 30,
   "period": {
-    "start": "2026-11-17",
-    "end": "2026-12-16"
+    "start": "2026-11-18",
+    "end": "2026-12-17"
   },
-  "compare": "2026-10-18 a 2026-11-16",
-  "headline": "Nos últimos 30 dias, o perfil teve 5.744.712 views, queda de 65,2%, e 90.653 shares, queda de 72,9%, com 32 publicações, 28 reels e 3 imagens.",
+  "compare": "2026-10-19 a 2026-11-17",
+  "headline": "No último mês, o perfil teve 6,1 milhões de views e 93.331 shares, com queda acentuada de até 75,7% em novos seguidores.",
   "kpis": [
     {
       "label": "Views recebidas pela conta",
-      "value": "5,74 mi",
-      "delta": "−65,2%",
+      "value": "6,06 mi",
+      "delta": "−61,9%",
       "dir": "down"
     },
     {
       "label": "Novos seguidores",
-      "value": "7.439",
-      "delta": "−76,3%",
+      "value": "7.530",
+      "delta": "−75,7%",
       "dir": "down"
     },
     {
       "label": "Deixaram de seguir",
-      "value": "1.487",
-      "delta": "−21%",
+      "value": "1.491",
+      "delta": "−21,7%",
       "dir": "up"
     },
     {
       "label": "Compartilhamentos recebidos",
-      "value": "90.653",
-      "delta": "−72,9%",
+      "value": "93.331",
+      "delta": "−71,6%",
       "dir": "down"
     },
     {
       "label": "Comentários recebidos",
-      "value": "19.894",
-      "delta": "−23,9%",
+      "value": "20.383",
+      "delta": "−20,6%",
       "dir": "down"
     },
     {
       "label": "Salvamentos recebidos",
-      "value": "12.256",
-      "delta": "−76%",
+      "value": "12.808",
+      "delta": "−74,6%",
       "dir": "down"
     }
   ],
@@ -50,13 +50,16 @@
       "title": "O que funcionou",
       "status": "warn",
       "status_label": "Ajustar",
-      "diagnosis": "Imagem 'O brasileiro já entrou na escala 6 por 1.' gerou 75.994 views e 32 seguidores, mostrando potencial em opinião.",
+      "diagnosis": "Posts de imagem tiveram mediana de 66.471 views e carrossel 14.312 views, mas reels tiveram mediana menor (10.227). O post 'A capa de Vossa Excelência...' (DgtByxsNrri) teve 895.242 views e 17.334 shares.",
       "actions": [
-        "Aumente publicações de imagens com temas de opinião",
-        "Combine formatos para diversificar conteúdo",
-        "Invista em temas que geram seguidores"
+        "Aumente a frequência de posts de imagem e carrossel.",
+        "Ajuste os reels para melhorar alcance e engajamento.",
+        "Explore temas similares ao post de maior sucesso.",
+        "Invista em conteúdos que gerem saves e seguidores."
       ],
       "posts": [
+        "DgtByxsNrri",
+        "Df-_XyhsPuG",
         "Df8HkZuNtxs"
       ]
     },
@@ -64,40 +67,49 @@
       "title": "O que não funcionou",
       "status": "bad",
       "status_label": "Atenção",
-      "diagnosis": "Queda de 76% nos saves e 76,3% em novos seguidores, com reels de baixa performance como 'Retrospectiva | 07/12' com 427 views.",
+      "diagnosis": "Houve queda forte em views (-61,9%), shares (-71,6%), saves (-74,6%) e novos seguidores (-75,7%) em relação ao mês anterior.",
       "actions": [
-        "Revise conteúdos que não geram saves",
-        "Incentive seguidores a salvar posts",
-        "Promova reels com maior engajamento"
+        "Reavalie a estratégia de conteúdo para recuperar audiência.",
+        "Teste novos formatos e temas para atrair seguidores.",
+        "Aumente a interação com a audiência para melhorar engajamento.",
+        "Monitore os posts com pior desempenho para evitar repetições."
+      ],
+      "posts": [
+        "Dgqc7_Wttpl",
+        "Dgdr3BhNhzx",
+        "Dg_Wbmcs7FB"
+      ]
+    },
+    {
+      "title": "Maior queda: saves",
+      "status": "bad",
+      "status_label": "Atenção",
+      "diagnosis": "Os saves caíram 74,6%, afetando o engajamento de longo prazo. Posts com poucos saves, como 'Retrospectiva 07/12' (Dgqc7_Wttpl), tiveram zero saves.",
+      "actions": [
+        "Crie conteúdos que incentivem salvar para referência futura.",
+        "Use chamadas para salvar posts importantes.",
+        "Analise temas que geram mais saves e replique.",
+        "Explore formatos educativos e opinativos."
       ],
       "posts": [
         "Dgqc7_Wttpl"
       ]
     },
     {
-      "title": "Maior queda",
+      "title": "Maior mudança negativa: novos seguidores",
       "status": "bad",
       "status_label": "Atenção",
-      "diagnosis": "Alcance médio diário caiu 67,7% e contas com interação 64,2% menor, indicando perda de visibilidade e engajamento.",
+      "diagnosis": "Novos seguidores caíram 75,7%, com apenas 7.530 ganhos no mês, indicando necessidade de estratégias para atrair e reter público.",
       "actions": [
-        "Reforce promoções e parcerias",
-        "Aposte em conteúdos virais",
-        "Ajuste horários de postagem"
-      ],
-      "posts": []
-    },
-    {
-      "title": "Mais seguidores",
-      "status": "good",
-      "status_label": "Repetir",
-      "diagnosis": "Imagem 'Agora sim, ninguém invade minha internet!' trouxe 32 seguidores e 149 saves, destacando-se em captação.",
-      "actions": [
-        "Produza mais imagens com apelo pessoal",
-        "Estimule seguidores a compartilhar",
-        "Use chamadas para ação claras"
+        "Inclua CTAs para seguir o perfil em todos os posts.",
+        "Promova sorteios ou interações para captar seguidores.",
+        "Aposte em conteúdos virais e compartilháveis.",
+        "Analise os posts que geraram mais seguidores para replicar."
       ],
       "posts": [
-        "DgFjjHAt7c_"
+        "DgFjjHAt7c_",
+        "Df8HkZuNtxs",
+        "DgOeEGTDF8W"
       ]
     }
   ]

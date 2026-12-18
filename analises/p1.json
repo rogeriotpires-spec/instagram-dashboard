@@ -1,18 +1,18 @@
 {
-  "generated": "2026-12-17T05:40:33-03:00",
+  "generated": "2026-12-18T05:40:36-03:00",
   "dias": 1,
   "period": {
-    "start": "2026-12-16",
-    "end": "2026-12-16"
+    "start": "2026-12-17",
+    "end": "2026-12-17"
   },
   "compare": "média dos 7 dias anteriores",
-  "headline": "No dia 16/12/2026, sem publicações, houve queda de 20,5% nas views e 46,6% nos shares, mas comentários dobraram em relação à média da semana anterior.",
+  "headline": "Em 1 dia, o post reel alcançou 33,5 mil views, 3.488 shares e 523 comentários, com aumento de até 133% em views.",
   "kpis": [
     {
       "label": "Views recebidas pela conta",
-      "value": "158 mil",
-      "delta": "−20,5%",
-      "dir": "down"
+      "value": "335 mil",
+      "delta": "+133,1%",
+      "dir": "up"
     },
     {
       "label": "Novos seguidores",
@@ -28,71 +28,81 @@
     },
     {
       "label": "Compartilhamentos recebidos",
-      "value": "1.579",
-      "delta": "−46,6%",
-      "dir": "down"
-    },
-    {
-      "label": "Comentários recebidos",
-      "value": "501",
-      "delta": "+100,3%",
+      "value": "3.488",
+      "delta": "+98,7%",
       "dir": "up"
     },
     {
-      "label": "Alcance médio por dia",
-      "value": "33.952",
-      "delta": "−66,3%",
-      "dir": "down"
+      "label": "Comentários recebidos",
+      "value": "523",
+      "delta": "+100,9%",
+      "dir": "up"
+    },
+    {
+      "label": "Contas com interação por dia",
+      "value": "22.995",
+      "delta": "+146,6%",
+      "dir": "up"
     }
   ],
   "cards": [
     {
       "title": "O que funcionou",
-      "status": "warn",
-      "status_label": "Ajustar",
-      "diagnosis": "Apesar de não ter postagens no dia 16/12, os comentários aumentaram 100,3%, indicando engajamento em conteúdos anteriores.",
+      "status": "good",
+      "status_label": "Repetir",
+      "diagnosis": "O único post do dia, um reel sobre STF (DhEBsYyyMyQ), teve 52.526 views, 1.906 compartilhamentos e 174 comentários, superando a média da semana anterior em views (+133%) e shares (+99%).",
       "actions": [
-        "Planeje publicações para manter o engajamento",
-        "Responda aos comentários para estimular interação",
-        "Analise conteúdos que geraram comentários para replicar temas"
+        "Continue postando reels com temas políticos atuais.",
+        "Explore horários próximos às 17h para publicação.",
+        "Incentive compartilhamentos com chamadas diretas.",
+        "Monitore engajamento para ajustar conteúdos similares."
       ],
-      "posts": []
+      "posts": [
+        "DhEBsYyyMyQ"
+      ]
     },
     {
       "title": "O que não funcionou",
-      "status": "bad",
-      "status_label": "Atenção",
-      "diagnosis": "Views caíram 20,5% e shares 46,6% no dia 16/12, com alcance médio diário 66,3% menor que a média da semana anterior.",
+      "status": "warn",
+      "status_label": "Ajustar",
+      "diagnosis": "Apesar do aumento expressivo em views e shares, o número de seguidores novos não foi registrado, indicando necessidade de estratégias para conversão de audiência.",
       "actions": [
-        "Publique conteúdos novos para recuperar alcance",
-        "Use formatos que geram mais compartilhamentos",
-        "Avalie horários de postagem para melhorar alcance"
+        "Inclua chamadas para seguir o perfil nos reels.",
+        "Teste formatos interativos para captar seguidores.",
+        "Analise conteúdos que geram seguidores em períodos anteriores.",
+        "Promova conteúdos com maior potencial de conversão."
       ],
       "posts": []
     },
     {
-      "title": "Maior queda",
-      "status": "bad",
-      "status_label": "Atenção",
-      "diagnosis": "Alcance médio diário caiu 66,3% e shares caíram 46,6% no dia 16/12, impactando visibilidade.",
-      "actions": [
-        "Invista em reels com alto potencial de compartilhamento",
-        "Promova posts para ampliar alcance",
-        "Teste novos temas para atrair seguidores"
-      ],
-      "posts": []
-    },
-    {
-      "title": "Engajamento positivo",
+      "title": "Maior aumento: shares",
       "status": "good",
       "status_label": "Repetir",
-      "diagnosis": "Comentários aumentaram 100,3%, mostrando que o público está ativo mesmo sem novas postagens.",
+      "diagnosis": "O share quase dobrou (+98,7%) em relação à média dos 7 dias anteriores, com destaque para o post DhEBsYyyMyQ que teve 1.906 compartilhamentos.",
       "actions": [
-        "Estimule debates nos comentários",
-        "Crie enquetes e perguntas para aumentar comentários",
-        "Monitore respostas para manter o engajamento"
+        "Estimule compartilhamentos com CTAs claros.",
+        "Crie conteúdos que provoquem debate e engajamento.",
+        "Use temas quentes e atuais para aumentar o alcance.",
+        "Aproveite o formato reel para viralizar."
       ],
-      "posts": []
+      "posts": [
+        "DhEBsYyyMyQ"
+      ]
+    },
+    {
+      "title": "Maior aumento: contas com interação",
+      "status": "good",
+      "status_label": "Repetir",
+      "diagnosis": "As contas com interação média diária subiram 146,6%, mostrando maior engajamento no conteúdo do dia 17/12.",
+      "actions": [
+        "Mantenha o foco em conteúdos que geram interação.",
+        "Responda comentários para aumentar engajamento.",
+        "Use enquetes e perguntas nos stories para ampliar interação.",
+        "Aposte em temas políticos para engajar o público."
+      ],
+      "posts": [
+        "DhEBsYyyMyQ"
+      ]
     }
   ]
 }

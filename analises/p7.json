@@ -1,47 +1,47 @@
 {
-  "generated": "2026-12-17T05:40:33-03:00",
+  "generated": "2026-12-18T05:40:36-03:00",
   "dias": 7,
   "period": {
-    "start": "2026-12-10",
-    "end": "2026-12-16"
+    "start": "2026-12-11",
+    "end": "2026-12-17"
   },
-  "compare": "2026-12-03 a 2026-12-09",
-  "headline": "Entre 10 e 16/12/2026, o Instagram teve 1.002.188 views, queda de 41,3%, e 12.289 shares, queda de 50,5%, com 8 reels publicados.",
+  "compare": "2026-12-04 a 2026-12-10",
+  "headline": "Nos últimos 7 dias, o Instagram teve 1,2 milhão de views e 13.502 shares, mas houve queda de até 59,6% em novos seguidores.",
   "kpis": [
     {
       "label": "Views recebidas pela conta",
-      "value": "1 mi",
-      "delta": "−41,3%",
+      "value": "1,2 mi",
+      "delta": "−25,7%",
       "dir": "down"
     },
     {
       "label": "Novos seguidores",
-      "value": "1.523",
-      "delta": "−52,7%",
+      "value": "1.395",
+      "delta": "−59,6%",
       "dir": "down"
     },
     {
       "label": "Deixaram de seguir",
-      "value": "372",
-      "delta": "+6,9%",
+      "value": "382",
+      "delta": "+14%",
       "dir": "down"
     },
     {
       "label": "Compartilhamentos recebidos",
-      "value": "12.289",
-      "delta": "−50,5%",
+      "value": "13.502",
+      "delta": "−46,5%",
       "dir": "down"
     },
     {
       "label": "Comentários recebidos",
-      "value": "1.822",
-      "delta": "−64,3%",
+      "value": "2.168",
+      "delta": "−42%",
       "dir": "down"
     },
     {
       "label": "Salvamentos recebidos",
-      "value": "2.072",
-      "delta": "−40,9%",
+      "value": "2.363",
+      "delta": "−30,2%",
       "dir": "down"
     }
   ],
@@ -50,55 +50,65 @@
       "title": "O que funcionou",
       "status": "warn",
       "status_label": "Ajustar",
-      "diagnosis": "Reels com temas políticos tiveram mediana de 11.289,5 views, com destaque para 'Fulano divide a direita' com 70.424 views e 506 shares.",
+      "diagnosis": "Os reels continuam sendo o formato principal, com mediana de views em 13.371, e posts como 'Fulano divide a direita' (Dg7MF1VBT4T) alcançando 70.633 views e 510 shares.",
       "actions": [
-        "Produza mais reels no horário das 7h e 8h, que geraram maior audiência",
-        "Explore temas políticos que geram comentários e compartilhamentos",
-        "Ajuste duração dos reels para reduzir taxa de pulo"
+        "Continue investindo em reels com temas políticos.",
+        "Ajuste o conteúdo para reduzir queda em seguidores.",
+        "Explore formatos que gerem mais saves e comentários.",
+        "Analise horários de maior alcance para otimizar posts."
       ],
       "posts": [
         "Dg7MF1VBT4T",
-        "Dg4uOr9tlym"
+        "Dg4uOr9tlym",
+        "DhEBsYyyMyQ"
       ]
     },
     {
       "title": "O que não funcionou",
       "status": "bad",
       "status_label": "Atenção",
-      "diagnosis": "Queda de 64,3% nos comentários e 40,9% nos saves, com reels de baixa performance como 'Não sei se o Alexandre autorizaria' com 1.008 views.",
+      "diagnosis": "Houve queda significativa em views (-25,7%), shares (-46,5%), comentários (-42%) e novos seguidores (-59,6%) comparado à semana anterior.",
       "actions": [
-        "Evite postar reels em horários com baixa audiência (21h)",
-        "Revise conteúdos que geram poucos compartilhamentos",
-        "Incentive saves com chamadas para ação"
+        "Revise temas e formatos para recuperar audiência.",
+        "Teste novos horários e formatos de conteúdo.",
+        "Incorpore feedbacks da audiência para ajustes.",
+        "Planeje campanhas para atrair seguidores."
+      ],
+      "posts": [
+        "Dg_Wbmcs7FB",
+        "Dg34PGQMPOy",
+        "Dg56GXJyuFS"
+      ]
+    },
+    {
+      "title": "Maior queda: shares",
+      "status": "bad",
+      "status_label": "Atenção",
+      "diagnosis": "Os compartilhamentos caíram 46,5%, com posts de baixo desempenho como 'Não sei se o Alexandre autorizaria' (Dg_Wbmcs7FB) com apenas 2 shares.",
+      "actions": [
+        "Incentive compartilhamentos com chamadas claras.",
+        "Crie conteúdos mais provocativos e relevantes.",
+        "Analise os motivos dos baixos shares em certos posts.",
+        "Aposte em temas que gerem debates."
       ],
       "posts": [
         "Dg_Wbmcs7FB"
       ]
     },
     {
-      "title": "Maior queda",
-      "status": "bad",
-      "status_label": "Atenção",
-      "diagnosis": "Shares caíram 50,5% e alcance médio diário 3,4% menor que semana anterior, impactando visibilidade geral.",
+      "title": "Maior mudança positiva: comentários",
+      "status": "warn",
+      "status_label": "Ajustar",
+      "diagnosis": "Apesar da queda geral, posts como 'Quem precisa de oposição...' (Dg4uOr9tlym) tiveram 517 comentários, mostrando potencial para engajamento.",
       "actions": [
-        "Use chamadas mais fortes para compartilhamento",
-        "Invista em conteúdos virais",
-        "Analise concorrência para ajustar estratégia"
-      ],
-      "posts": []
-    },
-    {
-      "title": "Mais comentários",
-      "status": "good",
-      "status_label": "Repetir",
-      "diagnosis": "Reel 'Quem precisa de oposição quando tem gente dentro da…' teve 514 comentários, mostrando potencial para engajamento.",
-      "actions": [
-        "Crie conteúdos que provoquem debate",
-        "Responda comentários para manter interação",
-        "Use temas atuais e polêmicos"
+        "Estimule comentários com perguntas e enquetes.",
+        "Responda comentários para aumentar interação.",
+        "Use temas polêmicos para gerar debates.",
+        "Promova discussões nos stories."
       ],
       "posts": [
-        "Dg4uOr9tlym"
+        "Dg4uOr9tlym",
+        "DhEBsYyyMyQ"
       ]
     }
   ]
