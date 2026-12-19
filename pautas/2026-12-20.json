@@ -1,0 +1,117 @@
+{
+  "date": "2026-12-20",
+  "weekday": "Dom",
+  "generated": "2026-12-19T19:40:38-03:00",
+  "summary": "Moraes reduz penas de mais 40 condenados por atos golpistas, totalizando 107; STF condena ex-assessor de Moraes a 11 anos e 4 meses; aeronave cai em Copacabana e piloto nada até a praia; recorde de gastos de turistas estrangeiros no Brasil em 2026; análise semanal mostra queda de engajamento nas redes sociais de Rogerio Pires.",
+  "agenda": [
+    {
+      "time": "8h",
+      "text": "Análise semanal do desempenho nas redes sociais de Rogerio Pires",
+      "source": {
+        "name": "Relatório interno",
+        "url": "https://www.gazetadopovo.com.br/republica/moraes-recalculou-pena-107-condenados-atos-8-de-janeiro/"
+      }
+    }
+  ],
+  "slots": [
+    {
+      "time": "08h",
+      "type": "r",
+      "kind": "Análise semanal",
+      "options": [
+        {
+          "title": "Análise semanal mostra queda de 12,9% em views e 49,9% em shares no Instagram",
+          "tone": "contundente",
+          "fact": "Na semana de 12 a 18/12/2026, o Instagram de Rogerio Pires teve 1.469.661 views, queda de 12,9%, e 13.319 compartilhamentos, queda de 49,9%, indicando perda de alcance viral.",
+          "sources": [
+            {
+              "name": "Gazeta do Povo",
+              "url": "https://www.gazetadopovo.com.br/republica/moraes-recalculou-pena-107-condenados-atos-8-de-janeiro/"
+            }
+          ],
+          "caption": "Queda forte no engajamento das redes sociais: o que isso significa para nossa estratégia?",
+          "risk": "baixo",
+          "risk_note": "Dados oficiais de análise interna, sem risco de erro.",
+          "timeline": {
+            "rende": true,
+            "angle": "artigo detalhado sobre desempenho e ajustes para recuperação"
+          },
+          "duration": "60s",
+          "script": "A semana de 12 a 18 de dezembro mostrou queda significativa no alcance e engajamento do Instagram, com 12,9% menos views e quase metade dos compartilhamentos habituais. Precisamos entender o que funcionou e o que não funcionou para ajustar nossa estratégia e retomar a força nas redes. Você percebeu essa queda? Envie sua opinião.",
+          "screen_text": []
+        },
+        {
+          "title": "Turistas estrangeiros gastaram recorde de R$ 55,5 bilhões no Brasil em 2026",
+          "tone": "contundente",
+          "fact": "Turistas internacionais injetaram R$ 55,5 bilhões na economia brasileira até novembro de 2026, o maior valor já registrado, crescimento de 7,88% em relação a 2025.",
+          "sources": [
+            {
+              "name": "Agência Brasil",
+              "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/turistas-estrangeiros-gastam-recorde-de-r-555-bi-no-brasil-em-2026"
+            }
+          ],
+          "caption": "Brasil cresce como destino turístico e atrai bilhões em investimentos. O que isso representa para o país?",
+          "risk": "baixo",
+          "risk_note": "Dados oficiais do Ministério do Turismo, sem controvérsias.",
+          "timeline": {
+            "rende": false,
+            "motivo": "notícia direta, sem necessidade de artigo longo"
+          },
+          "duration": "30s",
+          "script": "O Brasil bateu recorde em 2026 com R$ 55,5 bilhões gastos por turistas estrangeiros, um crescimento de quase 8% em relação ao ano anterior. Isso mostra que nosso país continua atraente para o turismo internacional, gerando emprego e renda. Você acha que o governo está aproveitando bem essa oportunidade?",
+          "screen_text": []
+        }
+      ]
+    },
+    {
+      "time": "Noite",
+      "type": "r",
+      "kind": "Notícias principais",
+      "options": [
+        {
+          "title": "Moraes reduz penas de mais 40 condenados por atos golpistas e total chega a 107",
+          "tone": "contundente",
+          "fact": "O ministro Alexandre de Moraes assinou decisões reduzindo penas de mais 40 condenados pelos atos golpistas de 8 de janeiro, totalizando 107 execuções penais com punições recalculadas.",
+          "sources": [
+            {
+              "name": "Gazeta do Povo",
+              "url": "https://www.gazetadopovo.com.br/republica/moraes-recalculou-pena-107-condenados-atos-8-de-janeiro/"
+            }
+          ],
+          "caption": "Moraes aplica a Lei da Dosimetria e reduz penas de condenados pelo 8 de Janeiro. O que isso significa para a Justiça?",
+          "risk": "baixo",
+          "risk_note": "Decisão judicial oficial, sem controvérsias legais.",
+          "timeline": {
+            "rende": false,
+            "motivo": "notícia curta e objetiva"
+          },
+          "duration": "30s",
+          "script": "O ministro Alexandre de Moraes continua aplicando a Lei da Dosimetria, reduzindo penas de condenados pelos atos golpistas do 8 de janeiro. Neste sábado, mais 40 condenados tiveram suas penas recalculadas, totalizando 107 casos. Essa medida mostra o rigor e a justiça na punição dos responsáveis pelo ataque à democracia. Você concorda com essa postura do STF?",
+          "screen_text": []
+        },
+        {
+          "title": "STF condena ex-assessor de Alexandre de Moraes no TSE a 11 anos e 4 meses de prisão",
+          "tone": "contundente",
+          "fact": "A Primeira Turma do STF condenou Eduardo Tagliaferro, ex-assessor de Moraes no TSE, a 11 anos e 4 meses de prisão. Ele está foragido na Itália.",
+          "sources": [
+            {
+              "name": "ICL Notícias",
+              "url": "https://iclnoticias.com.br/stf-condena-ex-assessor-de-moraes/"
+            }
+          ],
+          "caption": "Ex-assessor de Moraes é condenado pelo STF e está foragido. Justiça age contra quem age contra a democracia?",
+          "risk": "baixo",
+          "risk_note": "Condenação oficial do STF, sem alegação de crime sem condenação.",
+          "timeline": {
+            "rende": false,
+            "motivo": "notícia objetiva e recente"
+          },
+          "duration": "30s",
+          "script": "O STF condenou Eduardo Tagliaferro, ex-assessor do ministro Alexandre de Moraes no TSE, a mais de 11 anos de prisão por crimes relacionados. Tagliaferro está foragido na Itália, mas a Justiça brasileira segue firme no combate a quem atenta contra as instituições. Você acha que a Justiça está sendo eficaz?",
+          "screen_text": []
+        }
+      ]
+    }
+  ],
+  "excluidos": []
+}
