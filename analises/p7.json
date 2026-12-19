@@ -1,115 +1,109 @@
 {
-  "generated": "2026-12-18T05:40:36-03:00",
+  "generated": "2026-12-19T05:40:36-03:00",
   "dias": 7,
   "period": {
-    "start": "2026-12-11",
-    "end": "2026-12-17"
+    "start": "2026-12-12",
+    "end": "2026-12-18"
   },
-  "compare": "2026-12-04 a 2026-12-10",
-  "headline": "Nos últimos 7 dias, o Instagram teve 1,2 milhão de views e 13.502 shares, mas houve queda de até 59,6% em novos seguidores.",
+  "compare": "2026-12-05 a 2026-12-11",
+  "headline": "Na semana de 12 a 18/12/2026, você teve 1.469.661 views, 13.319 shares, 2.376 comentários, 2.584 saves e 94.026 likes, com alcance médio diário de 92.002 e contas interagindo em 12.934, queda de 12,9% em views e 49,9% em shares.",
   "kpis": [
     {
       "label": "Views recebidas pela conta",
-      "value": "1,2 mi",
-      "delta": "−25,7%",
+      "value": "1,47 mi",
+      "delta": "−12,9%",
       "dir": "down"
     },
     {
       "label": "Novos seguidores",
-      "value": "1.395",
-      "delta": "−59,6%",
+      "value": "1.525",
+      "delta": "−59,4%",
       "dir": "down"
     },
     {
       "label": "Deixaram de seguir",
-      "value": "382",
-      "delta": "+14%",
+      "value": "385",
+      "delta": "+21,5%",
       "dir": "down"
     },
     {
       "label": "Compartilhamentos recebidos",
-      "value": "13.502",
-      "delta": "−46,5%",
+      "value": "13.319",
+      "delta": "−49,9%",
       "dir": "down"
     },
     {
       "label": "Comentários recebidos",
-      "value": "2.168",
-      "delta": "−42%",
+      "value": "2.376",
+      "delta": "−32,5%",
       "dir": "down"
     },
     {
       "label": "Salvamentos recebidos",
-      "value": "2.363",
-      "delta": "−30,2%",
+      "value": "2.584",
+      "delta": "−27,9%",
       "dir": "down"
     }
   ],
   "cards": [
     {
       "title": "O que funcionou",
-      "status": "warn",
-      "status_label": "Ajustar",
-      "diagnosis": "Os reels continuam sendo o formato principal, com mediana de views em 13.371, e posts como 'Fulano divide a direita' (Dg7MF1VBT4T) alcançando 70.633 views e 510 shares.",
+      "status": "good",
+      "status_label": "Repetir",
+      "diagnosis": "O post DhEBsYyyMyQ em 17/12 teve 250.509 views, 2.720 compartilhamentos e 274 comentários, mostrando forte engajamento. Reels continuam sendo o formato dominante com mediana de 3.453,5 views.",
       "actions": [
-        "Continue investindo em reels com temas políticos.",
-        "Ajuste o conteúdo para reduzir queda em seguidores.",
-        "Explore formatos que gerem mais saves e comentários.",
-        "Analise horários de maior alcance para otimizar posts."
+        "Continue focando em reels com temas políticos",
+        "Publique em horários de pico como 17h",
+        "Explore formatos de vídeo com duração média de 166s",
+        "Estimule comentários com perguntas e análises"
       ],
       "posts": [
-        "Dg7MF1VBT4T",
-        "Dg4uOr9tlym",
         "DhEBsYyyMyQ"
       ]
     },
     {
       "title": "O que não funcionou",
-      "status": "bad",
-      "status_label": "Atenção",
-      "diagnosis": "Houve queda significativa em views (-25,7%), shares (-46,5%), comentários (-42%) e novos seguidores (-59,6%) comparado à semana anterior.",
-      "actions": [
-        "Revise temas e formatos para recuperar audiência.",
-        "Teste novos horários e formatos de conteúdo.",
-        "Incorpore feedbacks da audiência para ajustes.",
-        "Planeje campanhas para atrair seguidores."
-      ],
-      "posts": [
-        "Dg_Wbmcs7FB",
-        "Dg34PGQMPOy",
-        "Dg56GXJyuFS"
-      ]
-    },
-    {
-      "title": "Maior queda: shares",
-      "status": "bad",
-      "status_label": "Atenção",
-      "diagnosis": "Os compartilhamentos caíram 46,5%, com posts de baixo desempenho como 'Não sei se o Alexandre autorizaria' (Dg_Wbmcs7FB) com apenas 2 shares.",
-      "actions": [
-        "Incentive compartilhamentos com chamadas claras.",
-        "Crie conteúdos mais provocativos e relevantes.",
-        "Analise os motivos dos baixos shares em certos posts.",
-        "Aposte em temas que gerem debates."
-      ],
-      "posts": [
-        "Dg_Wbmcs7FB"
-      ]
-    },
-    {
-      "title": "Maior mudança positiva: comentários",
       "status": "warn",
       "status_label": "Ajustar",
-      "diagnosis": "Apesar da queda geral, posts como 'Quem precisa de oposição...' (Dg4uOr9tlym) tiveram 517 comentários, mostrando potencial para engajamento.",
+      "diagnosis": "Shares caíram 49,9% e comentários 32,5%, indicando menor engajamento. Posts como DhF9mF7tlmS e DhHPgKYt_46 tiveram views muito baixas (1 e 63).",
       "actions": [
-        "Estimule comentários com perguntas e enquetes.",
-        "Responda comentários para aumentar interação.",
-        "Use temas polêmicos para gerar debates.",
-        "Promova discussões nos stories."
+        "Revise conteúdos com baixo desempenho para ajustes",
+        "Evite postar conteúdos pouco atrativos ou repetitivos",
+        "Incentive mais compartilhamentos com chamadas claras",
+        "Teste novos temas para aumentar comentários"
       ],
       "posts": [
-        "Dg4uOr9tlym",
-        "DhEBsYyyMyQ"
+        "DhF9mF7tlmS",
+        "DhHPgKYt_46"
       ]
+    },
+    {
+      "title": "Maior queda em shares",
+      "status": "bad",
+      "status_label": "Ajustar",
+      "diagnosis": "Shares caíram 49,9% na semana, impactando o alcance viral. Mesmo posts com bom alcance como DhHKPn4t41R não conseguiram manter o volume de compartilhamentos.",
+      "actions": [
+        "Crie conteúdos mais compartilháveis e atuais",
+        "Use chamadas para ação específicas para compartilhar",
+        "Analise o timing e formato dos posts para shares",
+        "Aposte em temas polêmicos para estimular compartilhamentos"
+      ],
+      "posts": [
+        "DhHKPn4t41R"
+      ]
+    },
+    {
+      "title": "Maior queda em novos seguidores",
+      "status": "bad",
+      "status_label": "Atenção",
+      "diagnosis": "Novos seguidores caíram 59,4%, apesar do alcance médio diário subir 7,5%. Isso indica que o crescimento não está convertendo em seguidores.",
+      "actions": [
+        "Inclua chamadas para seguir o perfil nos posts",
+        "Ofereça conteúdos exclusivos para seguidores",
+        "Monitore o perfil para entender perda de seguidores",
+        "Aposte em formatos que gerem mais engajamento direto"
+      ],
+      "posts": []
     }
   ]
 }

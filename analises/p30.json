@@ -1,47 +1,47 @@
 {
-  "generated": "2026-12-18T05:40:36-03:00",
+  "generated": "2026-12-19T05:40:36-03:00",
   "dias": 30,
   "period": {
-    "start": "2026-11-18",
-    "end": "2026-12-17"
+    "start": "2026-11-19",
+    "end": "2026-12-18"
   },
-  "compare": "2026-10-19 a 2026-11-17",
-  "headline": "No último mês, o perfil teve 6,1 milhões de views e 93.331 shares, com queda acentuada de até 75,7% em novos seguidores.",
+  "compare": "2026-10-20 a 2026-11-18",
+  "headline": "Nos últimos 30 dias até 18/12/2026, você teve 6.421.086 views, 92.763 shares, 20.450 comentários, 13.079 saves e 433.431 likes, com alcance médio diário de 62.459 e contas interagindo em 13.915, queda de 58,7% em views e 71,4% em shares.",
   "kpis": [
     {
       "label": "Views recebidas pela conta",
-      "value": "6,06 mi",
-      "delta": "−61,9%",
+      "value": "6,42 mi",
+      "delta": "−58,7%",
       "dir": "down"
     },
     {
       "label": "Novos seguidores",
-      "value": "7.530",
-      "delta": "−75,7%",
+      "value": "7.865",
+      "delta": "−74,5%",
       "dir": "down"
     },
     {
       "label": "Deixaram de seguir",
-      "value": "1.491",
-      "delta": "−21,7%",
+      "value": "1.477",
+      "delta": "−23,4%",
       "dir": "up"
     },
     {
       "label": "Compartilhamentos recebidos",
-      "value": "93.331",
-      "delta": "−71,6%",
+      "value": "92.763",
+      "delta": "−71,4%",
       "dir": "down"
     },
     {
       "label": "Comentários recebidos",
-      "value": "20.383",
-      "delta": "−20,6%",
+      "value": "20.450",
+      "delta": "−19,5%",
       "dir": "down"
     },
     {
       "label": "Salvamentos recebidos",
-      "value": "12.808",
-      "delta": "−74,6%",
+      "value": "13.079",
+      "delta": "−73,8%",
       "dir": "down"
     }
   ],
@@ -50,66 +50,59 @@
       "title": "O que funcionou",
       "status": "warn",
       "status_label": "Ajustar",
-      "diagnosis": "Posts de imagem tiveram mediana de 66.471 views e carrossel 14.312 views, mas reels tiveram mediana menor (10.227). O post 'A capa de Vossa Excelência...' (DgtByxsNrri) teve 895.242 views e 17.334 shares.",
+      "diagnosis": "Posts como DgtByxsNrri com 954.555 views e 17.654 shares e Df-_XyhsPuG com 524.380 views tiveram bom desempenho, mas a mediana geral de views em reels caiu para 5.680.",
       "actions": [
-        "Aumente a frequência de posts de imagem e carrossel.",
-        "Ajuste os reels para melhorar alcance e engajamento.",
-        "Explore temas similares ao post de maior sucesso.",
-        "Invista em conteúdos que gerem saves e seguidores."
+        "Reforce os temas que geram maior alcance e compartilhamento",
+        "Avalie a frequência de posts para evitar saturação",
+        "Invista em conteúdos que gerem saves e comentários",
+        "Aposte em formatos variados para diversificar o público"
       ],
       "posts": [
         "DgtByxsNrri",
-        "Df-_XyhsPuG",
-        "Df8HkZuNtxs"
+        "Df-_XyhsPuG"
       ]
     },
     {
       "title": "O que não funcionou",
       "status": "bad",
       "status_label": "Atenção",
-      "diagnosis": "Houve queda forte em views (-61,9%), shares (-71,6%), saves (-74,6%) e novos seguidores (-75,7%) em relação ao mês anterior.",
+      "diagnosis": "Queda de 73,8% em saves e 74,5% em novos seguidores. Posts como DhF9mF7tlmS tiveram desempenho muito baixo, indicando necessidade de revisão.",
       "actions": [
-        "Reavalie a estratégia de conteúdo para recuperar audiência.",
-        "Teste novos formatos e temas para atrair seguidores.",
-        "Aumente a interação com a audiência para melhorar engajamento.",
-        "Monitore os posts com pior desempenho para evitar repetições."
+        "Revise conteúdos com baixo engajamento para ajustes",
+        "Incentive mais salvamentos com chamadas específicas",
+        "Aposte em conteúdos que gerem valor para seguidores",
+        "Monitore a qualidade do conteúdo para evitar perda de interesse"
       ],
       "posts": [
-        "Dgqc7_Wttpl",
-        "Dgdr3BhNhzx",
-        "Dg_Wbmcs7FB"
+        "DhF9mF7tlmS"
       ]
     },
     {
-      "title": "Maior queda: saves",
+      "title": "Maior queda em alcance médio",
       "status": "bad",
       "status_label": "Atenção",
-      "diagnosis": "Os saves caíram 74,6%, afetando o engajamento de longo prazo. Posts com poucos saves, como 'Retrospectiva 07/12' (Dgqc7_Wttpl), tiveram zero saves.",
+      "diagnosis": "Alcance médio diário caiu 57%, impactando a visibilidade geral do perfil. A mediana de views por hora mostra queda em horários tradicionais.",
       "actions": [
-        "Crie conteúdos que incentivem salvar para referência futura.",
-        "Use chamadas para salvar posts importantes.",
-        "Analise temas que geram mais saves e replique.",
-        "Explore formatos educativos e opinativos."
+        "Ajuste horários de postagem para maximizar alcance",
+        "Use hashtags e parcerias para ampliar visibilidade",
+        "Invista em conteúdos que gerem compartilhamentos",
+        "Analise concorrentes para identificar oportunidades"
       ],
-      "posts": [
-        "Dgqc7_Wttpl"
-      ]
+      "posts": []
     },
     {
-      "title": "Maior mudança negativa: novos seguidores",
+      "title": "Maior queda em shares",
       "status": "bad",
       "status_label": "Atenção",
-      "diagnosis": "Novos seguidores caíram 75,7%, com apenas 7.530 ganhos no mês, indicando necessidade de estratégias para atrair e reter público.",
+      "diagnosis": "Shares caíram 71,4%, reduzindo o potencial viral dos posts. Mesmo posts com alto alcance não mantiveram o volume de compartilhamentos.",
       "actions": [
-        "Inclua CTAs para seguir o perfil em todos os posts.",
-        "Promova sorteios ou interações para captar seguidores.",
-        "Aposte em conteúdos virais e compartilháveis.",
-        "Analise os posts que geraram mais seguidores para replicar."
+        "Crie conteúdos mais compartilháveis e atuais",
+        "Use chamadas para ação específicas para compartilhar",
+        "Analise o timing e formato dos posts para shares",
+        "Aposte em temas polêmicos para estimular compartilhamentos"
       ],
       "posts": [
-        "DgFjjHAt7c_",
-        "Df8HkZuNtxs",
-        "DgOeEGTDF8W"
+        "DgtByxsNrri"
       ]
     }
   ]
