@@ -1,22 +1,22 @@
 {
-  "collected_at": "2026-12-18T16:41:28-03:00",
-  "generated": "2026-12-18T16:43:54-03:00",
+  "collected_at": "2026-12-18T22:11:41-03:00",
+  "generated": "2026-12-18T22:14:00-03:00",
   "gerador": "ia",
   "modelo": "gpt-4.1-mini",
-  "headline": "Mendonça determina bloqueio de bens e contas de Ibaneis Rocha e Antonio Rueda; Moraes arquiva inquérito sobre suposta interferência de Bolsonaro na Polícia Federal; Márcio Canella é solto e diplomado deputado por procuração no Rio de Janeiro",
+  "headline": "Lula escolhe Audo Faleiro para comandar o Itamaraty no próximo mandato; Trabuco renuncia à presidência do conselho do Bradesco para assumir Ministério da Fazenda; Moraes arquiva inquérito sobre suposta interferência de Bolsonaro na Polícia Federal",
   "top": [
-    "antonio-ibaneis-rocha-bens-mendonca-rueda-contas-bloqueio",
-    "moraes-policia-interferencia-suposta-inquerito-bolsonaro-arq",
-    "janeiro-marcio-canella-solto-deputado-rio-diplomado-procurac",
-    "codigo-ministros-debate-stf-prazo-propoe-conduta-fachin",
-    "salario-minimo-deve-743-chegar-2027"
+    "escolhe-faleiro-lula-itamaraty-proximo-mandato-audo-comandar",
+    "interferencia-policia-federal-arquiva-bolsonaro-moraes-inque",
+    "presidencia-trabuco-conselho-assumir-bradesco-renuncia-minis",
+    "reduz-batom-pena-meses-debora-moraes-anos",
+    "suspeito-policial-informacoes-milicia-sigilosas-civil-vazar-"
   ],
   "items": [
     {
-      "id": "antonio-ibaneis-rocha-bens-mendonca-rueda-contas-bloqueio",
+      "id": "escolhe-faleiro-lula-itamaraty-proximo-mandato-audo-comandar",
       "segment": "politica",
-      "title": "Mendonça determina bloqueio de bens e contas de Ibaneis Rocha e Antonio Rueda",
-      "summary": "O ministro André Mendonça ordenou o bloqueio de bens do ex-governador do Distrito Federal Ibaneis Rocha e do presidente do União Brasil, Antonio Rueda. A medida faz parte da 12ª fase da operação Compliance Zero, que investiga suspeitas de corrupção e lavagem de dinheiro na negociação entre o Banco Master e o BRB. Ordem de André Mendonça inclui contas e aplicações financeiras na investigação sobre o Banco Master.",
+      "title": "Lula escolhe Audo Faleiro para comandar o Itamaraty no próximo mandato",
+      "summary": "Audo Faleiro, assessor-chefe adjunto da Assessoria Especial do Presidente, foi escolhido para substituir Mauro Vieira no Ministério das Relações Exteriores. Atual assessor de Celso Amorim, diplomata assumirá o Ministério das Relações Exteriores no quarto mandato do petista. O presidente Luiz Inácio Lula da Silva (PT) escolheu Audo Faleiro para o Ministério das Relações Exteriores, posto ocupado hoje pelo ministro Mauro Vieira.A informação é do portal G1, sem confirmação oficial do Palácio do Planalto até o momento.",
       "scores": {
         "cobertura": 10,
         "destaque": 8,
@@ -25,411 +25,45 @@
       },
       "score": 8.3,
       "outlets": [
-        {
-          "name": "UOL",
-          "url": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/18/stf-bloqueia-bens-e-contas-de-ibaneis-rocha-e-antonio-rueda.ghtm",
-          "camp": "centro-esquerda",
-          "position": "editoria"
-        },
-        {
-          "name": "Pleno.News",
-          "url": "https://pleno.news/brasil/politica-nacional/caso-master-mendonca-bloqueia-bens-de-rueda-e-ibaneis.html",
-          "camp": "direita",
-          "position": "editoria"
-        },
-        {
-          "name": "Diário do Poder",
-          "url": "https://diariodopoder.com.br/brasil-e-regioes/e07-brasil/mendonca-manda-bloquear-bens-de-ibaneis-e-antonio-rueda-alvos-da-compliance-zero",
-          "camp": "direita",
-          "position": "editoria"
-        },
-        {
-          "name": "CBN",
-          "url": "https://cbn.globo.com/politica/noticia/2026/12/18/andre-mendonca-determina-bloqueio-de-bens-do-ex-governador-ibaneis-rocha-e-do-presidente-do-uniao-brasil.ghtml",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "Agência Brasil",
-          "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/caso-master-mendonca-determina-o-bloqueio-de-bens-de-ibaneis-e-rueda",
-          "camp": "estatal",
-          "position": "editoria"
-        },
-        {
-          "name": "CartaCapital",
-          "url": "https://www.cartacapital.com.br/politica/stf-determina-bloqueio-de-bens-de-ibaneis-rocha-e-antonio-rueda/",
-          "camp": "esquerda",
-          "position": "editoria"
-        },
-        {
-          "name": "Gazeta do Povo",
-          "url": "https://www.gazetadopovo.com.br/republica/mendonca-bloqueia-bens-ibaneis-rueda-suspeita-ligacao-master/",
-          "camp": "direita",
-          "position": "editoria"
-        },
-        {
-          "name": "Poder360",
-          "url": "https://www.poder360.com.br/poder-justica/stf-determina-bloqueio-de-bens-de-ibaneis-rocha-e-antonio-rueda/",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "O Dia",
-          "url": "https://odia.ig.com.br/brasil/2026/12/7332997-mendonca-determina-bloqueio-de-bens-de-ibaneis-e-rueda.html",
-          "camp": "rio",
-          "position": "editoria"
-        },
-        {
-          "name": "Portal iG",
-          "url": "https://ultimosegundo.ig.com.br/brasil/2026-12-18/banco-master--stf-bloqueia-contas-e-bens-de-ibaneis-e-rueda.html",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "SBT News",
-          "url": "https://sbtnews.sbt.com.br/noticia/brasil/mendonca-determina-bloqueio-de-bens-de-ibaneis-e-rueda-no-caso-master",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "Correio Braziliense",
-          "url": "https://www.correiobraziliense.com.br/politica/2026/12/7556624-stf-bloqueia-bens-e-contas-do-ex-governador-ibaneis-rocha-e-de-antonio-rueda.html",
-          "camp": "centro",
-          "position": "editoria",
-          "via": "coleta"
-        }
-      ],
-      "asymmetry": {
-        "flag": false,
-        "note": ""
-      },
-      "latest_source_at": "2026-12-18T15:22:11-03:00"
-    },
-    {
-      "id": "moraes-policia-interferencia-suposta-inquerito-bolsonaro-arq",
-      "segment": "politica",
-      "title": "Moraes arquiva inquérito sobre suposta interferência de Bolsonaro na Polícia Federal",
-      "summary": "O ministro Alexandre de Moraes determinou o arquivamento do inquérito que investigava a possível interferência do ex-presidente Jair Bolsonaro na Polícia Federal. A decisão atende a pedido da Procuradoria-Geral da República, que não identificou novos elementos nas diligências da Polícia Federal. A apuração também encerra investigação sobre Sergio Moro por denunciação caluniosa.",
-      "scores": {
-        "cobertura": 10,
-        "destaque": 8,
-        "persistencia": 4,
-        "peso_voce": 10
-      },
-      "score": 8.3,
-      "outlets": [
-        {
-          "name": "SBT News",
-          "url": "https://sbtnews.sbt.com.br/noticia/politica/moraes-arquiva-inquerito-que-apurava-intervencao-de-bolsonaro-na-pf",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "Estadão",
-          "url": "https://www.estadao.com.br/politica/blog-do-fausto-macedo/moraes-arquiva-inquerito-que-investigava-bolsonaro-por-interferencia-indevida-na-policia-federal/",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "Gazeta do Povo",
-          "url": "https://www.gazetadopovo.com.br/republica/moraes-arquiva-inquerito-sobre-suposta-interferencia-de-bolsonaro-na-pf/",
-          "camp": "direita",
-          "position": "editoria"
-        },
-        {
-          "name": "Jovem Pan",
-          "url": "https://jovempan.com.br/colunistas/bruno-pinheiro/moraes-arquiva-inquerito-sobre-suposta-intervencao-de-bolsonaro-na-pf/",
-          "camp": "direita",
-          "position": "editoria"
-        },
-        {
-          "name": "BandNews",
-          "url": "https://www.band.com.br/politica/moraes-arquiva-inquerito-sobre-interferencia-de-bolsonaro-na-pf-apos-6-anos",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "Pleno.News",
-          "url": "https://pleno.news/brasil/politica-nacional/alexandre-de-moraes-arquiva-inquerito-contra-jair-bolsonaro.html",
-          "camp": "direita",
-          "position": "editoria"
-        },
-        {
-          "name": "CartaCapital",
-          "url": "https://www.cartacapital.com.br/justica/moraes-arquiva-inquerito-sobre-interferencia-de-bolsonaro-na-pf/",
-          "camp": "esquerda",
-          "position": "editoria"
-        },
-        {
-          "name": "CNN Brasil",
-          "url": "https://www.cnnbrasil.com.br/politica/moraes-arquiva-inquerito-sobre-suposta-interferencia-de-bolsonaro-na-pf/",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "Folha de S.Paulo",
-          "url": "https://www1.folha.uol.com.br/poder/2026/12/moraes-arquiva-inquerito-sobre-suposta-interferencia-de-bolsonaro-na-pf-por-falta-de-provas.shtml",
-          "camp": "centro-esquerda",
-          "position": "editoria"
-        },
-        {
-          "name": "Agência Brasil",
-          "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/moraes-arquiva-inquerito-sobre-interferencia-de-bolsonaro-na-pf",
-          "camp": "estatal",
-          "position": "editoria"
-        }
-      ],
-      "asymmetry": {
-        "flag": false,
-        "note": ""
-      },
-      "latest_source_at": "2026-12-18T16:03:00-03:00"
-    },
-    {
-      "id": "janeiro-marcio-canella-solto-deputado-rio-diplomado-procurac",
-      "segment": "politica",
-      "title": "Márcio Canella é solto e diplomado deputado por procuração no Rio de Janeiro",
-      "summary": "O deputado Márcio Canella, preso desde outubro, foi solto após habeas corpus concedido pelo STF. Ele foi diplomado deputado estadual por procuração no mesmo dia da soltura. O deputado Márcio Canella (União Brasil) foi solto nesta sexta-feira após conseguir um habeas corpus.",
-      "scores": {
-        "cobertura": 8.7,
-        "destaque": 8,
-        "persistencia": 4,
-        "peso_voce": 10
-      },
-      "score": 7.9,
-      "outlets": [
-        {
-          "name": "Pleno.News",
-          "url": "https://pleno.news/brasil/politica-nacional/preso-marcio-canella-pede-para-ser-diplomado-por-procuracao.html",
-          "camp": "direita",
-          "position": "editoria"
-        },
-        {
-          "name": "Folha de S.Paulo",
-          "url": "https://www1.folha.uol.com.br/poder/2026/12/marcio-canella-e-diplomado-como-deputado-por-procuracao-no-mesmo-dia-em-sai-da-prisao-no-rj.shtml",
-          "camp": "centro-esquerda",
-          "position": "editoria"
-        },
-        {
-          "name": "Portal iG",
-          "url": "https://ultimosegundo.ig.com.br/brasil/rj/2026-12-18/preso-canella-sera-diplomado-deputado-por-procuracao-no-rj.html",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "CNN Brasil",
-          "url": "https://www.cnnbrasil.com.br/nacional/sudeste/rj/marcio-canella-deixa-presidio-com-tornozeleira-apos-decisao-do-stf/",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "O Globo",
-          "url": "https://oglobo.globo.com/rio/noticia/2026/12/18/marcio-canella-e-solto-de-bangu-8-apos-conseguir-habeas-corpus-mais-cedo-havia-sido-diplomado-deputado-por-procuracao.ghtml",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "Terra",
-          "url": "https://www.terra.com.br/noticias/brasil/politica/preso-marcio-canella-pede-ao-tre-rj-para-ser-diplomado-por-procuracao,56a3d07d96f70d54ac2cf97e73d404fcwsro9h4r.html",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "O Dia",
-          "url": "https://odia.ig.com.br/rio-de-janeiro/2026/12/7332998-stf-concede-habeas-corpus-para-marcio-canella.html",
-          "camp": "rio",
-          "position": "editoria"
-        }
-      ],
-      "asymmetry": {
-        "flag": false,
-        "note": ""
-      },
-      "latest_source_at": "2026-12-18T16:40:11-03:00"
-    },
-    {
-      "id": "codigo-ministros-debate-stf-prazo-propoe-conduta-fachin",
-      "segment": "politica",
-      "title": "Fachin propõe código de conduta para ministros do STF e abre prazo para debate",
-      "summary": "O presidente do Supremo Tribunal Federal, Edson Fachin, enviou aos ministros uma proposta para o primeiro código de conduta da Corte. A minuta foi elaborada pela ministra Cármen Lúcia, que recebeu a missão diretamente de Fachin. Os ministros terão 90 dias para analisar e apresentar sugestões sobre as regras de conduta.",
-      "scores": {
-        "cobertura": 10,
-        "destaque": 6,
-        "persistencia": 4,
-        "peso_voce": 10
-      },
-      "score": 7.8,
-      "outlets": [
-        {
-          "name": "O Dia",
-          "url": "https://odia.ig.com.br/brasil/2026/12/7332996-em-meio-a-crises-fachin-propoe-codigo-de-conduta-para-o-stf.html",
-          "camp": "rio",
-          "position": "editoria"
-        },
-        {
-          "name": "Agência Brasil",
-          "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/fachin-envia-proposta-de-novo-codigo-de-conduta-ministros-do-stf",
-          "camp": "estatal",
-          "position": "editoria"
-        },
-        {
-          "name": "CBN",
-          "url": "https://cbn.globo.com/politica/noticia/2026/12/18/fachin-da-90-dias-para-ministros-analisarem-proposta-de-codigo-de-etica-do-stf.ghtml",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "Congresso em Foco",
-          "url": "https://www.congressoemfoco.com.br/noticia/132639/fachin-anuncia-90-dias-de-debate-sobre-codigo-de-conduta-do-stf",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "Correio do Povo",
-          "url": "https://www.correiodopovo.com.br/not%C3%ADcias/pol%C3%ADtica/fachin-abre-90-dias-de-debate-interno-sobre-codigo-de-etica-do-stf-1.1774039",
-          "camp": "regional",
-          "position": "editoria"
-        },
-        {
-          "name": "Gazeta do Povo",
-          "url": "https://www.gazetadopovo.com.br/republica/fachin-admite-ano-de-asperezas-no-stf-e-defende-codigo-de-etica-para-ministros/",
-          "camp": "direita",
-          "position": "editoria"
-        },
-        {
-          "name": "JOTA",
-          "url": "https://www.jota.info/stf/do-supremo/fachin-envia-estudo-sobre-codigo-de-conduta-para-colegas-do-stf-e-da-90-dias-para-analise",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "Diário do Poder",
-          "url": "https://diariodopoder.com.br/brasil-e-regioes/e07-brasil/carmen-lucia-apresenta-proposta-do-codigo-de-etica-a-fachin-em-meio-a-nova-crise-no-stf",
-          "camp": "direita",
-          "position": "editoria"
-        },
-        {
-          "name": "BandNews",
-          "url": "https://www.band.com.br/politica/apos-ano-de-asperezas-fachin-abre-prazo-de-90-dias-para-codigo-de-conduta",
-          "camp": "centro",
-          "position": "editoria"
-        }
-      ],
-      "asymmetry": {
-        "flag": true,
-        "note": "Teve destaque na direita (Gazeta do Povo, Diário do Poder) e não apareceu nos portais de esquerda e centro-esquerda da coleta."
-      },
-      "latest_source_at": "2026-12-18T15:04:05-03:00"
-    },
-    {
-      "id": "salario-minimo-deve-743-chegar-2027",
-      "segment": "economia",
-      "title": "Salário mínimo deve chegar a R$ 1.743 em 2027",
-      "summary": "O salário mínimo para 2027 está projetado em R$ 1.743, considerando o Índice Nacional de Preços ao Consumidor acumulado até novembro. O salário mínimo de 2027 deve ficar em R$ 1.743, considerando as regras de reajuste usadas para o piso brasileiro. Novo valor deve começar a valer em 1º de janeiro.",
-      "scores": {
-        "cobertura": 10,
-        "destaque": 5,
-        "persistencia": 4,
-        "peso_voce": 10
-      },
-      "score": 7.5,
-      "outlets": [
-        {
-          "name": "Correio Braziliense",
-          "url": "https://www.correiobraziliense.com.br/economia/2026/12/7556667-salario-minimo-de-2027-e-estimado-em-rs-1-743-com-inpc-de-novembro-veja-impactos.html",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "BHAZ",
-          "url": "https://bhaz.com.br/noticias/brasil/salario-minimo-de-2027-e-confirmado-em-r-1-743-veja-o-que-muda/",
-          "camp": "regional",
-          "position": "editoria"
-        },
-        {
-          "name": "SBT News",
-          "url": "https://sbtnews.sbt.com.br/noticia/politica/salario-minimo-sera-de-r-1-743-a-partir-de-janeiro",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "Agência Brasil",
-          "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/salario-minimo-deve-chegar-r-1743-em-2027",
-          "camp": "estatal",
-          "position": "editoria"
-        },
         {
           "name": "A Tarde",
-          "url": "https://atarde.com.br/economia/salario-minimo-chega-a-r-1743-em-2027-veja-o-que-muda-1413123",
+          "url": "https://atarde.com.br/politica/lula-escolhe-audo-faleiro-para-o-itamaraty-no-lugar-de-mauro-vieira-1413153",
           "camp": "regional",
-          "position": "editoria"
-        },
-        {
-          "name": "CartaCapital",
-          "url": "https://www.cartacapital.com.br/economia/salario-minimo-deve-chegar-a-r-1-743-em-2027/",
-          "camp": "esquerda",
-          "position": "editoria"
-        },
-        {
-          "name": "Correio do Povo",
-          "url": "https://www.correiodopovo.com.br/not%C3%ADcias/economia/ministerio-do-planejamento-e-orcamento-calcula-salario-minimo-de-r-1743-para-2027-1.1774037",
-          "camp": "regional",
-          "position": "editoria"
-        },
-        {
-          "name": "BandNews",
-          "url": "https://www.band.com.br/economia/salario-minimo-tera-aumento-para-r-1-743-a-partir-de-janeiro-de-2027",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "Pleno.News",
-          "url": "https://pleno.news/economia/salario-minimo-sera-de-r-1-743-em-2027-se-lula-assinar-decreto.html",
-          "camp": "direita",
-          "position": "editoria"
-        },
-        {
-          "name": "Meia Hora",
-          "url": "https://www.meiahora.com.br/geral/2026/12/7332980-salario-minimo-deve-chegar-a-rs-1-743-em-2027.html",
-          "camp": "rio",
           "position": "editoria"
         },
         {
           "name": "NSC Total",
-          "url": "https://www.nsctotal.com.br/economia/governo-confirma-novo-salario-minimo-de-r-1-743-para-2027-veja-quando-comeca-a-valer",
+          "url": "https://www.nsctotal.com.br/politica/lula-muda-de-ideia-e-escolhe-diplomata-afastado-por-bolsonaro-para-comandar-o-itamaraty",
           "camp": "regional",
-          "position": "editoria",
-          "via": "coleta"
-        }
-      ],
-      "asymmetry": {
-        "flag": false,
-        "note": ""
-      },
-      "latest_source_at": "2026-12-18T15:19:14-03:00"
-    },
-    {
-      "id": "lula-mauro-itamaraty-comando-deve-audo-faleiro-vieira",
-      "segment": "politica",
-      "title": "Lula deve trocar Mauro Vieira por Audo Faleiro no comando do Itamaraty",
-      "summary": "O presidente Luiz Inácio Lula da Silva decidiu substituir Mauro Vieira pelo embaixador Audo Faleiro no Ministério das Relações Exteriores. BRASÍLIA , O presidente Luiz Inácio Lula da Silva resolveu trocar o comando do Itamaraty no seu quarto mandato. Interlocutores do petista no Palácio do Planalto disseram ao Estadão que Lula vai nomear o embaixador Audo Faleiro como ministro das Relações Exteriores no lugar de Mauro Vieira.",
-      "scores": {
-        "cobertura": 8.7,
-        "destaque": 6,
-        "persistencia": 4,
-        "peso_voce": 10
-      },
-      "score": 7.4,
-      "outlets": [
+          "position": "editoria"
+        },
         {
-          "name": "InfoMoney",
-          "url": "https://www.infomoney.com.br/politica/conheca-audo-faleiro-diplomata-de-carreira-escolhido-por-lula-para-o-itamaraty/",
+          "name": "UOL",
+          "url": "https://noticias.uol.com.br/colunas/janaina-figueiredo/2026/12/18/lula-escolhe-audo-faleiro-diplomata-do-povo-para-assumir-o-itamaraty.htm",
+          "camp": "centro-esquerda",
+          "position": "editoria"
+        },
+        {
+          "name": "CNN Brasil",
+          "url": "https://www.cnnbrasil.com.br/politica/quem-e-o-diplomata-audo-faleiro-futuro-chefe-do-itamaraty/",
           "camp": "centro",
           "position": "editoria"
         },
         {
-          "name": "SBT News",
-          "url": "https://sbtnews.sbt.com.br/noticia/politica/lula-deve-trocar-mauro-vieira-por-audo-faleiro-no-itamaraty",
+          "name": "O Tempo",
+          "url": "https://www.otempo.com.br/politica/congresso/2026/12/18/audo-faleiro-deve-substituir-mauro-vieira-no-comando-do-itamaraty-no-proximo-mandato-de-lula",
+          "camp": "regional",
+          "position": "editoria"
+        },
+        {
+          "name": "Correio do Povo",
+          "url": "https://www.correiodopovo.com.br/not%C3%ADcias/pol%C3%ADtica/lula-deve-mudar-comando-do-itamaraty-no-quarto-mandato-1.1774211",
+          "camp": "regional",
+          "position": "editoria"
+        },
+        {
+          "name": "Correio Braziliense",
+          "url": "https://www.correiobraziliense.com.br/politica/2026/12/7556905-audo-faleiro-e-o-escolhido-de-lula-para-suceder-vieira-dizem-auxiliares.html",
           "camp": "centro",
           "position": "editoria"
         },
@@ -440,84 +74,292 @@
           "position": "editoria"
         },
         {
-          "name": "JOTA",
-          "url": "https://www.jota.info/legislativo/quem-e-audo-faleiro-escolhido-por-lula-para-comandar-itamaraty-no-quarto-mandato",
+          "name": "Jovem Pan",
+          "url": "https://jovempan.com.br/politica/lula-escolhe-audo-faleiro-para-substituir-mauro-vieira-no-comando-do-itamaraty/",
+          "camp": "direita",
+          "position": "editoria"
+        },
+        {
+          "name": "Diário de Pernambuco",
+          "url": "https://www.diariodepernambuco.com.br/amp/brasil/2026/12/11731998-lula-vai-mudar-comando-do-itamaraty-no-quarto-mandato.html",
+          "camp": "regional",
+          "position": "editoria"
+        },
+        {
+          "name": "SBT News",
+          "url": "https://sbtnews.sbt.com.br/noticia/politica/lula-deve-trocar-mauro-vieira-por-audo-faleiro-no-itamaraty",
           "camp": "centro",
           "position": "editoria"
         },
         {
-          "name": "Veja",
-          "url": "https://veja.abril.com.br/politica/lula-avanca-mais-uma-casa-no-desenho-da-esplanada-e-escala-audo-faleiro-para-o-itamaraty/",
+          "name": "JOTA",
+          "url": "https://www.jota.info/legislativo/quem-e-audo-faleiro-escolhido-por-lula-para-comandar-itamaraty-no-quarto-mandato",
+          "camp": "centro",
+          "position": "editoria"
+        }
+      ],
+      "asymmetry": {
+        "flag": false,
+        "note": ""
+      },
+      "latest_source_at": "2026-12-18T20:45:47-03:00"
+    },
+    {
+      "id": "presidencia-trabuco-conselho-assumir-bradesco-renuncia-minis",
+      "segment": "politica",
+      "title": "Trabuco renuncia à presidência do conselho do Bradesco para assumir Ministério da Fazenda",
+      "summary": "Luiz Carlos Trabuco renunciou ao cargo de presidente do conselho de administração do Bradesco para assumir como ministro da Fazenda no governo Lula a partir de 2027. Prestes a assumir como ministro da Fazenda, Luiz Carlos Trabuco acaba de renunciar ao conselho de administração do Bradesco, colegiado do qual era presidente desde 2017. Quem vai substituí-lo na presidência do conselho é o até então vice-presidente, Alexandre da Silva Glüher.",
+      "scores": {
+        "cobertura": 10,
+        "destaque": 8,
+        "persistencia": 4,
+        "peso_voce": 10
+      },
+      "score": 8.3,
+      "outlets": [
+        {
+          "name": "Poder360",
+          "url": "https://www.poder360.com.br/poder-economia/rumo-a-fazenda-trabuco-deixa-presidencia-do-conselho-do-bradesco/",
           "camp": "centro",
           "position": "editoria"
         },
         {
           "name": "Estadão",
-          "url": "https://www.estadao.com.br/politica/lula-vai-mudar-comando-do-itamaraty-no-quarto-mandato/",
+          "url": "https://www.estadao.com.br/economia/negocios/bradesco-trabuco-oficializa-saida-do-conselho-de-administracao-e-gluher-assume-cargo/",
           "camp": "centro",
           "position": "editoria"
         },
         {
-          "name": "Terra",
-          "url": "https://www.terra.com.br/noticias/brasil/politica/lula-vai-mudar-comando-do-itamaraty-no-quarto-mandato,78e278d7f23e60af69c94acbc7c46c05o72jx9ly.html",
-          "camp": "centro",
-          "position": "editoria"
-        }
-      ],
-      "asymmetry": {
-        "flag": false,
-        "note": ""
-      },
-      "latest_source_at": "2026-12-18T16:35:29-03:00"
-    },
-    {
-      "id": "publica-trilhoes-preve-ate-divida-2027-tesouro",
-      "segment": "economia",
-      "title": "Tesouro prevê dívida pública de até R$ 11,5 trilhões em 2027",
-      "summary": "Após estrear no mercado chinês neste mês, governo pretende diversificar a base de investidores e elevar gradualmente a participação da dívida externa. Secretário Daniel Cardoso Leal vê oportunidade com o vencimento de R$ 1,18 trilhão em títulos remunerados pela taxa básica de juros. Plano Anual de Financiamento projeta estoque entre R$ 10,9 trilhões e R$ 11,5 trilhões no próximo ano.",
-      "scores": {
-        "cobertura": 8.0,
-        "destaque": 6,
-        "persistencia": 4,
-        "peso_voce": 10
-      },
-      "score": 7.2,
-      "outlets": [
-        {
-          "name": "InfoMoney",
-          "url": "https://www.infomoney.com.br/economia/tesouro-preve-que-divida-publica-federal-crescera-para-ate-r-115-tri-em-2027/",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "Metrópoles",
-          "url": "https://www.metropoles.com/brasil/divida-publica-pode-chegar-a-r-115-trilhoes-em-2027-diz-tesouro",
+          "name": "Exame",
+          "url": "https://exame.com/invest/mercados/trabuco-renuncia-a-presidencia-dos-conselhos-do-bradesco-e-da-bradespar-para-assumir-fazenda-em-2027/",
           "camp": "centro",
           "position": "editoria"
         },
         {
           "name": "CNN Brasil",
-          "url": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/tesouro-preve-divida-publica-de-ate-r-115-trilhoes-em-2027/",
+          "url": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/trabuco-renuncia-a-presidencia-do-conselho-do-bradesco-para-assumir-fazenda/",
           "camp": "centro",
           "position": "editoria"
         },
         {
+          "name": "InfoMoney",
+          "url": "https://www.infomoney.com.br/business/bradesco-escolhe-alexandre-gluher-para-presidir-conselho-apos-saida-de-trabuco/",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "ICL Notícias",
+          "url": "https://iclnoticias.com.br/economia/trabuco-renuncia-e-gluher-assume/",
+          "camp": "esquerda",
+          "position": "editoria"
+        },
+        {
+          "name": "O Globo",
+          "url": "https://oglobo.globo.com/blogs/capital/post/2026/12/trabuco-deixa-conselho-do-bradesco-para-virar-ministro-e-banco-escolhe-veterano-para-o-seu-lugar.ghtml",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "O Tempo",
+          "url": "https://www.otempo.com.br/economia/2026/12/18/trabuco-renuncia-a-cargo-de-presidente-do-conselho-no-bradesco-veja-quem-assume",
+          "camp": "regional",
+          "position": "editoria"
+        },
+        {
+          "name": "CartaCapital",
+          "url": "https://www.cartacapital.com.br/politica/apos-indicacao-para-fazenda-trabuco-oficializa-saida-do-conselho-do-bradesco/",
+          "camp": "esquerda",
+          "position": "editoria"
+        },
+        {
+          "name": "Folha de S.Paulo",
+          "url": "https://c-level.folha.uol.com.br/financas/2026/12/trabuco-renuncia-e-gluher-assume-presidencia-do-conselho-do-bradesco.shtml",
+          "camp": "centro-esquerda",
+          "position": "editoria"
+        },
+        {
           "name": "Veja",
-          "url": "https://veja.abril.com.br/economia/sob-pressao-dos-juros-divida-federal-pode-atingir-r-115-trilhoes-em-2027/",
+          "url": "https://veja.abril.com.br/economia/trabuco-oficializa-saida-do-bradesco-para-assumir-o-ministerio-da-fazenda/",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "Valor Econômico",
+          "url": "https://valor.globo.com/financas/noticia/2026/12/18/luiz-carlos-trabuco-renuncia-ao-cargo-de-presidente-do-conselho-de-administracao-do-bradesco.ghtml",
+          "camp": "centro",
+          "position": "editoria",
+          "via": "coleta"
+        }
+      ],
+      "asymmetry": {
+        "flag": true,
+        "note": "Teve destaque na esquerda e no centro-esquerda (ICL Notícias, CartaCapital, Folha de S.Paulo) e não apareceu nos portais de direita da coleta."
+      },
+      "latest_source_at": "2026-12-18T22:08:24-03:00"
+    },
+    {
+      "id": "interferencia-policia-federal-arquiva-bolsonaro-moraes-inque",
+      "segment": "politica",
+      "title": "Moraes arquiva inquérito sobre suposta interferência de Bolsonaro na Polícia Federal",
+      "summary": "O ministro Alexandre de Moraes determinou o arquivamento do inquérito que investigava suposta interferência na Polícia Federal durante o governo Bolsonaro. A deputada federal Erika Hilton afirmou nesta sexta-feira que deseja disputar a prefeitura de São Paulo pelo PT em 2028. A declaração ocorreu pouco antes do evento que marcará a filiação da parlamentar ao partido do presidente Luiz Inácio Lula da Silva.",
+      "scores": {
+        "cobertura": 10,
+        "destaque": 8,
+        "persistencia": 4,
+        "peso_voce": 10
+      },
+      "score": 8.3,
+      "outlets": [
+        {
+          "name": "Portal iG",
+          "url": "https://ultimosegundo.ig.com.br/2026-12-18/moraes-arquiva-inquerito-sobre-interferencia-de-bolsonaro-na-pf.html",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "Gazeta do Povo",
+          "url": "https://www.gazetadopovo.com.br/republica/moraes-arquiva-inquerito-sobre-suposta-interferencia-de-bolsonaro-na-pf/",
+          "camp": "direita",
+          "position": "editoria"
+        },
+        {
+          "name": "UOL",
+          "url": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/18/moraes-arquiva-inquerito-sobre-bolsonaro-na-policia-federal.ghtm",
+          "camp": "centro-esquerda",
+          "position": "editoria"
+        },
+        {
+          "name": "Estadão",
+          "url": "https://acervo.estadao.com.br/politica/blog-do-fausto-macedo/moraes-arquiva-inquerito-que-investigava-bolsonaro-por-interferencia-indevida-na-policia-federal/",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "O Globo",
+          "url": "https://oglobo.globo.com/politica/noticia/2026/12/18/moraes-arquiva-inquerito-sobre-interferencia-na-pf-durante-governo-bolsonaro.ghtml",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "G1",
+          "url": "https://g1.globo.com/politica/noticia/2026/12/18/moraes-manda-arquivar-inquerito-sobre-suspeita-de-interferencia-de-bolsonaro-na-pf.ghtml",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "Correio do Povo",
+          "url": "https://www.correiodopovo.com.br/not%C3%ADcias/pol%C3%ADtica/moraes-arquiva-inquerito-sobre-interferencia-de-bolsonaro-na-pf-1.1774168",
+          "camp": "regional",
+          "position": "editoria"
+        },
+        {
+          "name": "SBT News",
+          "url": "https://sbtnews.sbt.com.br/noticia/politica/moraes-arquiva-inquerito-que-apurava-intervencao-de-bolsonaro-na-pf",
           "camp": "centro",
           "position": "editoria"
         },
         {
           "name": "Poder360",
-          "url": "https://www.poder360.com.br/poder-economia/tesouro-quer-reduzir-fatia-da-divida-atrelada-a-selic-em-2027/",
+          "url": "https://www.poder360.com.br/poder-justica/moraes-arquiva-inquerito-sobre-interferencia-de-bolsonaro-na-pf/",
           "camp": "centro",
-          "position": "editoria",
-          "via": "coleta"
+          "position": "editoria"
         },
         {
-          "name": "Brasil 247",
-          "url": "https://www.brasil247.com/tecnologia/tesouro-preve-divida-de-ate-r-115-trilhoes-em-2027-e-quer-reduzir-peso-da-selic/",
+          "name": "InfoMoney",
+          "url": "https://www.infomoney.com.br/politica/moraes-arquiva-inquerito-que-investigava-bolsonaro-por-interferencia-indevida-na-pf/",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "Diário do Poder",
+          "url": "https://diariodopoder.com.br/brasil-e-regioes/e12-brasil/moraes-arquiva-inquerito-sobre-interferencia-de-bolsonaro-na-pf",
+          "camp": "direita",
+          "position": "editoria"
+        }
+      ],
+      "asymmetry": {
+        "flag": false,
+        "note": ""
+      },
+      "latest_source_at": "2026-12-18T21:18:16-03:00"
+    },
+    {
+      "id": "reduz-batom-pena-meses-debora-moraes-anos",
+      "segment": "politica",
+      "title": "Moraes reduz pena de Débora do Batom para 9 anos e 6 meses",
+      "summary": "O ministro Alexandre de Moraes aplicou a Lei da Dosimetria para reduzir a pena da cabeleireira Débora Rodrigues de 14 anos para 9 anos e 6 meses. Débora ficou conhecida por pichar a estátua da Justiça durante os atos de 8 de janeiro. Débora, que tem 41 anos, ficou […].",
+      "scores": {
+        "cobertura": 10,
+        "destaque": 8,
+        "persistencia": 4,
+        "peso_voce": 10
+      },
+      "score": 8.3,
+      "outlets": [
+        {
+          "name": "R7",
+          "url": "https://noticias.r7.com/jr-na-tv/video/debora-do-batom-moraes-reduz-pena-de-cabeleireira-de-14-para-nove-anos-e-seis-meses-18122026/",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "Correio do Povo",
+          "url": "https://www.correiodopovo.com.br/not%C3%ADcias/pol%C3%ADtica/moraes-reduz-pena-de-debora-do-batom-para-9-anos-e-6-meses-1.1774200",
+          "camp": "regional",
+          "position": "editoria"
+        },
+        {
+          "name": "ICL Notícias",
+          "url": "https://iclnoticias.com.br/moraes-dosimetria-debora-batom-pena-14-9-anos-6/",
           "camp": "esquerda",
+          "position": "editoria"
+        },
+        {
+          "name": "Gazeta do Povo",
+          "url": "https://www.gazetadopovo.com.br/vida-e-cidadania/moraes-reduz-pena-debora-do-batom-com-base-lei-dosimetria/",
+          "camp": "direita",
+          "position": "editoria"
+        },
+        {
+          "name": "SBT News",
+          "url": "https://sbtnews.sbt.com.br/noticia/politica/moraes-reduz-pena-de-debora-do-batom-para-9-anos-e-6-meses",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "CBN",
+          "url": "https://cbn.globo.com/politica/noticia/2026/12/18/moraes-reduz-pena-de-debora-do-batom-para-9-anos-e-6-meses-de-prisao.ghtml",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "Diário do Poder",
+          "url": "https://diariodopoder.com.br/brasil-e-regioes/e12-brasil/moraes-reduz-pena-de-debora-do-batom-para-9-anos-e-6-meses",
+          "camp": "direita",
+          "position": "editoria"
+        },
+        {
+          "name": "Correio (Bahia)",
+          "url": "https://www.correio24horas.com.br/brasil/cinco-anos-a-menos-entenda-como-pena-de-debora-do-batom-foi-reduzida-1226",
+          "camp": "regional",
+          "position": "editoria"
+        },
+        {
+          "name": "Diário de Pernambuco",
+          "url": "https://www.diariodepernambuco.com.br/mundo/2026/12/11731993-moraes-reduz-pena-de-debora-do-batom-de-14-para-9-anos-e-6-meses.html",
+          "camp": "regional",
+          "position": "editoria"
+        },
+        {
+          "name": "Portal iG",
+          "url": "https://ultimosegundo.ig.com.br/2026-12-18/debora-do-batom-pena-reduzida-dosimetria.html",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "UOL",
+          "url": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/18/com-dosimetria-moraes-reduz-em-4-anos-e-meio-pena-de-debora-do-batom.ghtm",
+          "camp": "centro-esquerda",
           "position": "editoria",
           "via": "coleta"
         }
@@ -526,42 +368,282 @@
         "flag": false,
         "note": ""
       },
-      "latest_source_at": "2026-12-18T16:11:54-03:00"
+      "latest_source_at": "2026-12-18T21:53:38-03:00"
     },
     {
-      "id": "janeiro-inscricoes-sisu-2027-comecam",
-      "segment": "educacao",
-      "title": "Inscrições para o Sisu 2027 começam em 19 de janeiro",
-      "summary": "As inscrições estarão abertas de 19 a 23 de janeiro. A disputa por uma vaga no ensino superior público já tem data para começar.",
+      "id": "diplomado-estadual-rio-deputado-procuracao-solto-marcio-cane",
+      "segment": "politica",
+      "title": "Márcio Canella é solto e diplomado deputado estadual por procuração no Rio",
+      "summary": "O ex-prefeito de Belford Roxo Márcio Canella foi solto por ordem do ministro Alexandre de Moraes no mesmo dia em que foi diplomado deputado estadual por procuração. Por Italo Nogueira (Folhapress) , O ex-prefeito de Belford Roxo (RJ) Márcio Canella (União Brasil) foi solto nesta sexta-feira (18) por ordem do ministro Alexandre de Moraes, do STF (Supremo Tribunal Federal). A diplomação foi realizada por procuração.",
       "scores": {
-        "cobertura": 8.0,
-        "destaque": 6,
+        "cobertura": 10,
+        "destaque": 8,
         "persistencia": 4,
         "peso_voce": 10
       },
-      "score": 7.2,
+      "score": 8.3,
       "outlets": [
         {
-          "name": "O Tempo",
-          "url": "https://www.otempo.com.br/content/gruposada/sempreeditora/otempo/editorias/educacao/2026/12/18/sisu-2027-inscricoes-calendario-regras.html",
+          "name": "ICL Notícias",
+          "url": "https://iclnoticias.com.br/canella-diplomado-procuracao-dia-que-sai-prisao/",
+          "camp": "esquerda",
+          "position": "editoria"
+        },
+        {
+          "name": "Terra",
+          "url": "https://www.terra.com.br/noticias/brasil/politica/preso-marcio-canella-e-diplomado-deputado-estadual-por-procuracao,3eefbe9ed12db5c9f50eddf9aff16be6dzy1irhb.html",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "CBN",
+          "url": "https://cbn.globo.com/rio-de-janeiro/noticia/2026/12/18/marcio-canella-e-solto-apos-habeas-corpus-mas-tera-que-cumprir-medidas-cautelares.ghtml",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "R7",
+          "url": "https://noticias.r7.com/jr-na-tv/video/marcio-canella-deputado-estadual-mais-votado-no-rj-e-diplomado-mesmo-preso-e-deixa-presidio-18122026/",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "SBT News",
+          "url": "https://sbtnews.sbt.com.br/noticia/brasil/exclusivo-justica-do-rio-concede-habeas-corpus-a-marcio-canella",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "Meia Hora",
+          "url": "https://www.meiahora.com.br/geral/2026/12/7333057-marcio-canella-deixa-a-prisao-apos-conseguir-habeas-corpus.html",
+          "camp": "rio",
+          "position": "editoria"
+        },
+        {
+          "name": "CNN Brasil",
+          "url": "https://www.cnnbrasil.com.br/blogs/cleber-rodrigues/politica/preso-em-bangu-marcio-canella-e-diplomado-por-procuracao-no-rio/",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "O Globo",
+          "url": "https://oglobo.globo.com/rio/noticia/2026/12/18/marcio-canella-e-solto-de-bangu-8-apos-conseguir-habeas-corpus-mais-cedo-havia-sido-diplomado-deputado-por-procuracao.ghtml",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "Portal iG",
+          "url": "https://ultimosegundo.ig.com.br/brasil/rj/2026-12-18/preso-canella-sera-diplomado-deputado-por-procuracao-no-rj.html",
+          "camp": "centro",
+          "position": "editoria"
+        }
+      ],
+      "asymmetry": {
+        "flag": true,
+        "note": "Teve destaque na esquerda e no centro-esquerda (ICL Notícias, UOL) e não apareceu nos portais de direita da coleta."
+      },
+      "latest_source_at": "2026-12-18T20:46:58-03:00"
+    },
+    {
+      "id": "prisao-mangione-anos-luigi-assassinato-condenado",
+      "segment": "seguranca",
+      "title": "Luigi Mangione é condenado a mais de 35 anos de prisão por assassinato",
+      "summary": "Homem dos Estados Unidos matou o então CEO da UnitedHealthcare, Brian Thompson, em 2024; promotores buscavam prisão perpétua. A pena será de 425 meses de prisão e cinco anos de liberdade condicional supervisionada. O engenheiro de 28 anos confessou ter assassinado o CEO da UnitedHealthcare.",
+      "scores": {
+        "cobertura": 10,
+        "destaque": 8,
+        "persistencia": 4,
+        "peso_voce": 10
+      },
+      "score": 8.3,
+      "outlets": [
+        {
+          "name": "O Globo",
+          "url": "https://oglobo.globo.com/mundo/noticia/2026/12/18/herdeiro-de-imperio-bilionario-acusado-de-matar-ceo-luigi-mangione-e-condenado-em-tribunal-federal-nos-eua.ghtml",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "CNN Brasil",
+          "url": "https://www.cnnbrasil.com.br/internacional/sentenca-luigi-mangione-assassinato/",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "DW Brasil",
+          "url": "https://www.dw.com/pt-br/luigi-mangione-é-condenado-a-35-anos-de-prisão-nos-eua/a-80265364?maca=bra-rss-br-all-1030-xml-mrss",
+          "camp": "internacional",
+          "position": "editoria"
+        },
+        {
+          "name": "Portal iG",
+          "url": "https://ultimosegundo.ig.com.br/mundo/2026-12-18/luigi-mangione-e-condenado-a-mais-de-35-anos-por-morte-de-ceo.html",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "O Povo",
+          "url": "https://www.opovo.com.br/noticias/mundo/2026/12/18/mangione-e-condenado-a-mais-de-35-anos-de-prisao-pelo-assassinato-do-ceo-da-unitedhealthcare.html",
           "camp": "regional",
+          "position": "editoria"
+        },
+        {
+          "name": "O Dia",
+          "url": "https://odia.ig.com.br/mundo-e-ciencia/2026/12/7333141-luigi-mangione-assassino-de-ceo-e-condenado-a-35-anos-de-prisao.html",
+          "camp": "rio",
+          "position": "editoria"
+        },
+        {
+          "name": "CartaCapital",
+          "url": "https://www.cartacapital.com.br/mundo/luigi-mangione-assassino-de-executivo-de-seguradora-de-saude-nos-eua-pega-35-anos-de-prisao/",
+          "camp": "esquerda",
+          "position": "editoria"
+        },
+        {
+          "name": "Exame",
+          "url": "https://exame.com/mundo/luigi-mangione-e-condenado-a-mais-de-35-anos-de-prisao-pelo-assassinato-do-ceo-da-unitedhealthcare/",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "Estado de Minas",
+          "url": "https://www.em.com.br/internacional/2026/12/7557126-luigi-mangione-e-condenado-por-assassinato-de-ceo.html",
+          "camp": "regional",
+          "position": "editoria"
+        },
+        {
+          "name": "SBT News",
+          "url": "https://sbtnews.sbt.com.br/noticia/mundo/luigi-mangione-e-condenado-a-35-anos-e-4-meses-de-prisao-por-morte-de-ceo",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "Correio Braziliense",
+          "url": "https://www.correiobraziliense.com.br/mundo/2026/12/7557085-luigi-mangione-e-condenado-por-assassinato-de-ceo.html",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "Veja",
+          "url": "https://veja.abril.com.br/mundo/luigi-mangione-e-condenado-a-35-anos-de-prisao-por-matar-ceo-de-plano-de-saude/",
+          "camp": "centro",
+          "position": "editoria"
+        }
+      ],
+      "asymmetry": {
+        "flag": false,
+        "note": ""
+      },
+      "latest_source_at": "2026-12-18T21:25:52-03:00"
+    },
+    {
+      "id": "suspeito-policial-informacoes-milicia-sigilosas-civil-vazar-",
+      "segment": "seguranca",
+      "title": "Policial civil é preso suspeito de vazar informações sigilosas para maior milícia do RJ",
+      "summary": "Inspetor de Santa Cruz é suspeito de repassar informações sigilosas à maior milícia da região. O policial Rafael Juergen Shult, irmão do homem detido nesta sexta-feira, foi preso em setembro. Ambos são suspeitos de participar do grupo.",
+      "scores": {
+        "cobertura": 10,
+        "destaque": 8,
+        "persistencia": 4,
+        "peso_voce": 10
+      },
+      "score": 8.3,
+      "outlets": [
+        {
+          "name": "Folha de S.Paulo",
+          "url": "https://www1.folha.uol.com.br/cotidiano/2026/12/policial-civil-e-preso-dentro-de-delegacia-no-rio-sob-acusacao-de-vazar-dados-a-milicia-de-zinho.shtml",
+          "camp": "centro-esquerda",
+          "position": "editoria"
+        },
+        {
+          "name": "BandNews",
+          "url": "https://www.band.com.br/nacional/rj/inspetor-da-delegacia-de-santa-cruz-e-preso-por-ligacao-com-narcomilicia",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "Metrópoles",
+          "url": "https://www.metropoles.com/sao-paulo/irmao-de-policial-suspeito-de-liderar-grupo-de-extorsao-e-preso-em-sp",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "Correio Braziliense",
+          "url": "https://www.correiobraziliense.com.br/brasil/2026/12/7557024-policial-civil-e-preso-por-vazar-informacoes-a-milicia-do-rj.html",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "CBN",
+          "url": "https://cbn.globo.com/rio-de-janeiro/noticia/2026/12/18/policial-civil-e-preso-suspeito-de-vazar-informacoes-para-milicia-no-rio.ghtml",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "R7",
+          "url": "https://noticias.r7.com/jr-na-tv/video/policial-civil-e-preso-suspeito-de-vazar-informacoes-sigilosas-para-maior-milicia-do-rj-18122026/",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "Estadão",
+          "url": "https://www.estadao.com.br/brasil/policial-recem-formado-e-preso-dentro-de-delegacia-por-ligacao-com-narcomilicia-no-rio-de-janeiro-npr/",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "Brasil 247",
+          "url": "https://www.brasil247.com/sudeste/inspetor-e-preso-em-delegacia-do-rio-acusado-de-repassar-dados-a-milicia-de-zinho/",
+          "camp": "esquerda",
+          "position": "editoria"
+        },
+        {
+          "name": "Agência Brasil",
+          "url": "https://agenciabrasil.ebc.com.br/radioagencia-nacional/seguranca/audio/2026-12/policial-civil-e-preso-acusado-de-passar-informacoes-para-milicia",
+          "camp": "estatal",
+          "position": "editoria"
+        }
+      ],
+      "asymmetry": {
+        "flag": true,
+        "note": "Teve destaque na esquerda e no centro-esquerda (Folha de S.Paulo, Brasil 247) e não apareceu nos portais de direita da coleta."
+      },
+      "latest_source_at": "2026-12-18T20:59:27-03:00"
+    },
+    {
+      "id": "sisu-comecam-edicoes-notas-abrangem-enem-tres-ultimas",
+      "segment": "educacao",
+      "title": "Inscrições para o Sisu 2027 começam em 19 de janeiro e abrangem notas das três últimas edições do Enem",
+      "summary": "O Ministério da Educação publicou o edital do Sisu 2027. As inscrições serão gratuitas e abertas de 19 a 23 de janeiro, exclusivamente pela internet. A capital de São Paulo entrou em estado de atenção para alagamentos na noite desta sexta-feira.",
+      "scores": {
+        "cobertura": 10,
+        "destaque": 8,
+        "persistencia": 4,
+        "peso_voce": 10
+      },
+      "score": 8.3,
+      "outlets": [
+        {
+          "name": "O Dia",
+          "url": "https://odia.ig.com.br/brasil/2026/12/7333149-sisu-2027-abre-inscricoes-de-19-a-23-de-janeiro.html",
+          "camp": "rio",
+          "position": "editoria"
+        },
+        {
+          "name": "CNN Brasil",
+          "url": "https://www.cnnbrasil.com.br/educacao/inscricoes-para-o-sisu-2027-comecam-em-janeiro-e-abrangem-notas-das-tres-ultimas-edicoes-do-enem-saiba-as-datas/",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "Metrópoles",
+          "url": "https://www.metropoles.com/brasil/sisu-2027-inscricoes-comecam-em-19-de-janeiro-veja-calendario",
+          "camp": "centro",
           "position": "editoria"
         },
         {
           "name": "O Povo",
           "url": "https://www.opovo.com.br/noticias/enem/2026/12/18/sisu-2027-inscricoes-ocorrerao-de-19-a-23-de-janeiro-veja.html",
-          "camp": "regional",
-          "position": "editoria"
-        },
-        {
-          "name": "BandNews",
-          "url": "https://www.band.com.br/educacao/sisu-2027-inscricoes-comecam-em-19-de-janeiro-veja-o-cronograma",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "A Tarde",
-          "url": "https://atarde.com.br/educacao/sisu-2027-inscricoes-comecam-em-janeiro-veja-calendario-1413093",
           "camp": "regional",
           "position": "editoria"
         },
@@ -572,9 +654,57 @@
           "position": "editoria"
         },
         {
-          "name": "Correio Braziliense",
-          "url": "https://www.correiobraziliense.com.br/euestudante/sisu/2026/12/7556604-mec-divulga-regras-do-sisu-2027-inscricoes-comecam-em-janeiro.html",
+          "name": "Terra",
+          "url": "https://www.terra.com.br/noticias/educacao/mec-publica-edital-do-sisu-2027-e-adota-melhor-media-entre-tres-edicoes-do-enem,7b9aacf4e3ce2f5ad1949bd88391199acmgk1nvm.html",
           "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "Gazeta de Alagoas",
+          "url": "https://www.gazetaweb.com/noticias/brasil/sisu-2027-inscricoes-comecam-em-19-de-janeiro-veja-calendario-966248",
+          "camp": "regional",
+          "position": "editoria"
+        },
+        {
+          "name": "BandNews",
+          "url": "https://www.band.com.br/educacao/sisu-2027-inscricoes-comecam-em-19-de-janeiro-veja-o-cronograma",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "Agência Brasil",
+          "url": "https://agenciabrasil.ebc.com.br/educacao/noticia/2026-12/inscricoes-para-o-sisu-2027-estarao-abertas-de-19-23-de-janeiro",
+          "camp": "estatal",
+          "position": "editoria"
+        },
+        {
+          "name": "O Globo",
+          "url": "https://oglobo.globo.com/brasil/educacao/noticia/2026/12/18/sisu-2027-inscricoes-comecam-em-19-de-janeiro.ghtml",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "Veja",
+          "url": "https://veja.abril.com.br/educacao/mec-divulga-datas-de-inscricao-do-sisu-2027-veja-quem-pode-participar/",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "ND Mais",
+          "url": "https://ndmais.com.br/educacao/sisu-2027-anuncia-nova-regra-que-pode-mudar-a-classificacao-dos-candidatos-e-permite-participacao-de-quem-fez-o-enem-nos-ultimos-tres-anos/",
+          "camp": "regional",
+          "position": "editoria"
+        },
+        {
+          "name": "Zero Hora (GZH)",
+          "url": "https://gauchazh.clicrbs.com.br/educacao/ensino-superior/noticia/2026/12/edital-do-sisu-2027-e-publicado-saiba-como-se-inscrever-cmxtfemt901v0017fskknig0e.html",
+          "camp": "regional",
+          "position": "editoria"
+        },
+        {
+          "name": "O Tempo",
+          "url": "https://www.otempo.com.br/content/gruposada/sempreeditora/otempo/editorias/educacao/2026/12/18/sisu-2027-inscricoes-calendario-regras.html",
+          "camp": "regional",
           "position": "editoria"
         }
       ],
@@ -582,36 +712,62 @@
         "flag": false,
         "note": ""
       },
-      "latest_source_at": "2026-12-18T15:50:04-03:00"
+      "latest_source_at": "2026-12-18T20:48:47-03:00"
     },
     {
-      "id": "receita-mil-concurso-abre-ate-146-federal-vagas",
+      "id": "sera-minimo-743-salario-122-aumento-2027",
       "segment": "economia",
-      "title": "Receita Federal abre concurso com 146 vagas e salários de até R$ 22,9 mil",
-      "summary": "A Receita Federal lançou um novo concurso com 146 vagas efetivas para cargos de auditor-fiscal e analista-tributário. As oportunidades são de nível superior, com salário de até R$ 24 mil.As inscrições terão início na próxima segunda-feira, 21, e ficarão disponíveis até o início de fevereiro de 2027. As provas estão previstas para março, em todas as capitais brasileiras.O concurso está sob responsabilidade da Fundação Getulio Vargas (FGV) e contempla oportunidades para graduandos de qualquer área.",
+      "title": "Salário mínimo será de R$ 1.743 em 2027, com aumento de R$ 122",
+      "summary": "O salário mínimo no Brasil será de R$ 1.743 a partir de 1º de janeiro de 2027, representando um aumento nominal de 7,5%. Congresso aprova orçamento com despesas totais de R$ 7,5 trilhões para 2027. Quem recebe o salário mínimo terá um aumento de R$ 122 a partir de janeiro de 2027.",
       "scores": {
-        "cobertura": 8.0,
-        "destaque": 5,
+        "cobertura": 8.7,
+        "destaque": 6,
         "persistencia": 4,
         "peso_voce": 10
       },
-      "score": 6.9,
+      "score": 7.4,
       "outlets": [
         {
-          "name": "Zero Hora (GZH)",
-          "url": "https://gauchazh.clicrbs.com.br/viral/noticia/2026/12/receita-federal-divulga-edital-de-novo-concurso-com-146-vagas-e-salarios-de-ate-r-229-mil-cmxt355uw012t01he7czneyf9.html",
-          "camp": "regional",
-          "position": "editoria"
-        },
-        {
-          "name": "BHAZ",
-          "url": "https://bhaz.com.br/carreiras/concursos/receita-federal-abre-concurso-com-146-vagas-e-salarios-de-ate-r-22-9-mil/",
-          "camp": "regional",
+          "name": "Meia Hora",
+          "url": "https://www.meiahora.com.br/geral/2026/12/7333162-salario-minimo-vai-para-rs-1-743-a-partir-de-janeiro.html",
+          "camp": "rio",
           "position": "editoria"
         },
         {
           "name": "A Tarde",
-          "url": "https://atarde.com.br/concursos/receita-federal-abre-concurso-com-salarios-de-ate-r-24-mil-1413120",
+          "url": "https://atarde.com.br/economia/salario-minimo-chega-a-r-1743-em-2027-veja-o-que-muda-1413123",
+          "camp": "regional",
+          "position": "editoria"
+        },
+        {
+          "name": "Correio Braziliense",
+          "url": "https://www.correiobraziliense.com.br/economia/2026/12/7556667-salario-minimo-de-2027-e-estimado-em-rs-1-743-com-inpc-de-novembro-veja-impactos.html",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "BandNews",
+          "url": "https://www.band.com.br/economia/salario-minimo-tera-aumento-para-r-1-743-a-partir-de-janeiro-de-2027",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "R7",
+          "url": "https://noticias.r7.com/jr-na-tv/video/congresso-aprova-orcamento-de-2027-e-salario-minimo-sobe-para-r-1743-19122026/",
+          "camp": "centro",
+          "position": "editoria",
+          "via": "coleta"
+        },
+        {
+          "name": "Correio do Povo",
+          "url": "https://www.correiodopovo.com.br/not%C3%ADcias/economia/ministerio-do-planejamento-e-orcamento-calcula-salario-minimo-de-r-1743-para-2027-1.1774037",
+          "camp": "regional",
+          "position": "editoria",
+          "via": "coleta"
+        },
+        {
+          "name": "BHAZ",
+          "url": "https://bhaz.com.br/noticias/brasil/salario-minimo-de-2027-e-confirmado-em-r-1-743-veja-o-que-muda/",
           "camp": "regional",
           "position": "editoria",
           "via": "coleta"
@@ -621,163 +777,114 @@
         "flag": false,
         "note": ""
       },
-      "latest_source_at": "2026-12-18T16:18:45-03:00"
+      "latest_source_at": "2026-12-18T21:05:48-03:00"
     },
     {
-      "id": "salario-segunda-deve-parcela-ser-13o-paga-feira",
-      "segment": "economia",
-      "title": "Empresas têm até esta sexta para pagar segunda parcela do 13º salário",
-      "summary": "Empresas e órgãos públicos devem pagar a segunda parcela do décimo terceiro salário de 2026 até esta sexta-feira (18). O benefício alcança 99,7 milhões de trabalhadores. O pagamento pode ser antecipado, mas não pode ultrapassar o prazo previsto na legislação.",
+      "id": "cela-levada-incendio-atingir-hospital-presidio-bezerra-deola",
+      "segment": "seguranca",
+      "title": "Deolane Bezerra é levada ao hospital após incêndio atingir cela em presídio",
+      "summary": "A influenciadora digital Deolane Bezerra foi encaminhada ao pronto-socorro de Tupi Paulista, em São Paulo, após um ventilador da penitenciária pegar fogo na noite de quinta-feira. A defesa pediu explicações à direção da unidade e solicitou a preservação do espaço e dos equipamentos envolvidos para uma perícia. Deolane não estava na cela quando o fogo começou.",
       "scores": {
-        "cobertura": 7.0,
-        "destaque": 5,
+        "cobertura": 8.0,
+        "destaque": 6,
         "persistencia": 4,
         "peso_voce": 10
       },
-      "score": 6.6,
+      "score": 7.2,
       "outlets": [
         {
-          "name": "ICL Notícias",
-          "url": "https://iclnoticias.com.br/economia/empresas-tem-ate-esta-sexta-para-pagar/",
+          "name": "Terra",
+          "url": "https://www.terra.com.br/diversao/gente/filho-de-deolane-bezerra-dispara-contra-justica-e-faz-apelo-pela-mae-nao-exigimos-privilegios,59469669c9c962bf088e4a2b2f28f929k8296qv7.html",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "Super Notícia",
+          "url": "https://www.otempo.com.br/super-noticia/famosos/2026/12/18/filho-de-deolane-bezerra-faz-desabafo-apos-incendio-em-presidio-e-revela-situacao-da-mae",
+          "camp": "regional",
+          "position": "editoria"
+        },
+        {
+          "name": "Revista Oeste",
+          "url": "https://revistaoeste.com/brasil/incendio-atinge-cela-de-deolane-bezerra-em-presidio-de-sp/",
+          "camp": "direita",
+          "position": "editoria"
+        },
+        {
+          "name": "BandNews",
+          "url": "https://www.band.com.br/entretenimento/celebridades/deolane-bezerra-e-levada-ao-hospital-apos-incendio-atingir-cela-em-presidio",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "Tribuna do Norte",
+          "url": "https://tribunadonorte.com.br/brasil/deolane-bezerra-e-levada-a-pronto-socorro-apos-ventilador-em-cela-pegar-fogo/",
+          "camp": "regional",
+          "position": "editoria"
+        },
+        {
+          "name": "O Globo",
+          "url": "https://oglobo.globo.com/brasil/noticia/2026/12/18/deolane-bezerra-e-levada-a-pronto-socorro-apos-ventilador-pegar-fogo-em-penitenciaria-de-sao-paulo.ghtml",
+          "camp": "centro",
+          "position": "editoria"
+        }
+      ],
+      "asymmetry": {
+        "flag": false,
+        "note": ""
+      },
+      "latest_source_at": "2026-12-18T21:48:48-03:00"
+    },
+    {
+      "id": "whatsapp-grupo-estudantes-racismo-uerj-denunciam",
+      "segment": "educacao",
+      "title": "Polícia investiga caso de racismo em grupo de WhatsApp de estudantes de direito da Uerj",
+      "summary": "A polícia também investiga a denúncia.",
+      "scores": {
+        "cobertura": 6.0,
+        "destaque": 6,
+        "persistencia": 4,
+        "peso_voce": 10
+      },
+      "score": 6.5,
+      "outlets": [
+        {
+          "name": "CartaCapital",
+          "url": "https://www.cartacapital.com.br/educacao/policia-investiga-denuncia-de-racismo-envolvendo-estudantes-da-uerj/",
           "camp": "esquerda",
           "position": "editoria"
         },
         {
           "name": "BandNews",
-          "url": "https://www.band.com.br/economia/empresas-depositam-2a-parcela-do-13-nesta-sexta-atraso-pode-gerar-multa",
+          "url": "https://www.band.com.br/nacional/rj/uerj-abre-investigacao-sobre-comentarios-racistas-entre-alunos-de-direito",
           "camp": "centro",
           "position": "editoria"
         },
         {
-          "name": "CBN",
-          "url": "https://cbn.globo.com/economia/noticia/2026/12/18/empresas-tem-ate-esta-sexta-18-para-pagar-segunda-parcela-do-13o-salario.ghtml",
+          "name": "G1",
+          "url": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/18/policia-investiga-caso-de-racismo-uerj.ghtml",
           "camp": "centro",
           "position": "editoria"
         },
         {
-          "name": "Meia Hora",
-          "url": "https://www.meiahora.com.br/geral/2026/12/7332871-empresas-tem-ate-esta-sexta-para-pagar-segunda-parcela-do-13.html",
-          "camp": "rio",
+          "name": "Terra",
+          "url": "https://www.terra.com.br/noticias/educacao/alunos-da-uerj-denunciam-racismo-em-grupo-de-estudantes-de-direito-isso-nao-e-hora-de-preto-falando-diz-uma-das-mensagens,89f228a71dfd8ba5c3bf8e9980607254yxxq0lij.html",
+          "camp": "centro",
           "position": "editoria"
-        },
-        {
-          "name": "Diário de Pernambuco",
-          "url": "https://www.diariodepernambuco.com.br/pernambuco/2026/12/11731911-veja-a-previsao-do-tempo-para-esta-sexta-feira-18.html",
-          "camp": "regional",
-          "position": "editoria",
-          "via": "coleta"
         }
       ],
       "asymmetry": {
         "flag": false,
         "note": ""
       },
-      "latest_source_at": "2026-12-18T14:44:58-03:00",
-      "desdobramento": "Atualização com manchete nova nas últimas 12 horas. Já tinha saído em 2026-12-16-06h."
+      "latest_source_at": "2026-12-18T17:14:06-03:00",
+      "desdobramento": "Atualização com manchete nova nas últimas 12 horas. Já tinha saído em 2026-12-17-19h."
     },
     {
-      "id": "orcamento-bilhoes-2027-deficit-alerj-rio-aprova",
+      "id": "conter-fins-noite-limita-feriados-semana-golpes-dinheiro",
       "segment": "economia",
-      "title": "Congresso aprova Orçamento de 2027 com recorde em emendas parlamentares",
-      "summary": "O valor recorde de emendas parlamentares foi confirmado pelo Congresso. Do total de R$ 68,7 bilhões em emendas e recursos adicionais, R$ 11,3 bilhões ficarão sob gestão do Executivo. Orçamento de 2027 prevê despesas de R$ 7,5 trilhões e salário mínimo de R$ 1.",
-      "scores": {
-        "cobertura": 7.0,
-        "destaque": 5,
-        "persistencia": 4,
-        "peso_voce": 10
-      },
-      "score": 6.6,
-      "outlets": [
-        {
-          "name": "CBN",
-          "url": "https://cbn.globo.com/politica/noticia/2026/12/18/congresso-contorna-ajuste-fiscal-e-aprova-valor-recorde-de-emendas-parlamentares-no-orcamento-de-2027.ghtml",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "Pleno.News",
-          "url": "https://pleno.news/brasil/politica-nacional/congresso-aprova-orcamento-de-2027-com-recorde-em-emendas.html",
-          "camp": "direita",
-          "position": "editoria"
-        },
-        {
-          "name": "Diário de Pernambuco",
-          "url": "https://www.diariodepernambuco.com.br/brasil/2026/12/11731903-congresso-aprova-orcamento-para-2027-com-despesas-de-rs-75-trilhoes.html",
-          "camp": "regional",
-          "position": "editoria"
-        },
-        {
-          "name": "DW Brasil",
-          "url": "https://www.dw.com/pt-br/congresso-aprova-orçamento-com-recorde-de-r-68-7-bi-em-emendas/a-80260706?maca=bra-rss-br-all-1030-xml-mrss",
-          "camp": "internacional",
-          "position": "editoria",
-          "via": "coleta"
-        },
-        {
-          "name": "Portal iG",
-          "url": "https://ultimosegundo.ig.com.br/agencias/dw/2026-12-18/congresso-aprova-orcamento-com-recorde-de-r--68-7-bi-em-emendas.html",
-          "camp": "centro",
-          "position": "editoria",
-          "via": "coleta"
-        }
-      ],
-      "asymmetry": {
-        "flag": false,
-        "note": ""
-      },
-      "latest_source_at": "2026-12-18T07:31:00-03:00",
-      "desdobramento": "Atualização com manchete nova nas últimas 12 horas. Já tinha saído em 2026-12-16-06h."
-    },
-    {
-      "id": "zona-imovel-deixa-paulo-desabamento-sao-leste-mortos",
-      "segment": "seguranca",
-      "title": "Desabamento de imóvel na Zona Leste de São Paulo deixa três mortos",
-      "summary": "Um pai e dois filhos morreram após o desabamento de uma casa durante a madrugada.",
-      "scores": {
-        "cobertura": 6.0,
-        "destaque": 5,
-        "persistencia": 4,
-        "peso_voce": 10
-      },
-      "score": 6.3,
-      "outlets": [
-        {
-          "name": "SBT News",
-          "url": "https://sbtnews.sbt.com.br/noticia/brasil/desabamento-de-imovel-deixa-tres-mortos-na-zona-leste-de-sao-paulo",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "CBN",
-          "url": "https://cbn.globo.com/sao-paulo/noticia/2026/12/18/ao-menos-tres-morrem-em-desabamento-de-uma-casa-na-zona-leste-de-sao-paulo.ghtml",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "Meia Hora",
-          "url": "https://www.meiahora.com.br/geral/2026/12/7332881-pai-e-dois-filhos-morrem-em-desabamento-de-casa-em-sao-paulo.html",
-          "camp": "rio",
-          "position": "editoria"
-        },
-        {
-          "name": "BandNews",
-          "url": "https://www.band.com.br/nacional/sp/policia-lamenta-morte-de-pm-e-filhos-em-desabamento-de-imovel-em-sp",
-          "camp": "centro",
-          "position": "editoria",
-          "via": "coleta"
-        }
-      ],
-      "asymmetry": {
-        "flag": false,
-        "note": ""
-      },
-      "latest_source_at": "2026-12-18T06:16:12-03:00"
-    },
-    {
-      "id": "aplicativo-condenado-importunacao-motorista-anapolis-sexual",
-      "segment": "seguranca",
-      "title": "Motorista de aplicativo é condenado por importunação sexual em Anápolis",
-      "summary": "Além de expor a genitália, o homem travou as portas do carro para impedir a saída da mulher. Justiça também fixou indenização de R$ 10 mil. Um motorista de aplicativo foi condenado a 1 ano e 2 meses de reclusão e indenização mínima de R$ 10 mil por ter importunado sexualmente uma passageira.",
+      "title": "Banco Central limita movimentação de dinheiro à noite, fins de semana e feriados para conter golpes",
+      "summary": "Pessoas físicas poderão movimentar até R$ 7 mil do que entra na conta nesses períodos. O Banco Central (BC) vai limitar o uso do dinheiro recebido à noite, nos fins de semana e nos feriados para dificultar a ação de golpistas. Para empresas, o teto é de R$ 30 mil.",
       "scores": {
         "cobertura": 5.0,
         "destaque": 5,
@@ -787,118 +894,21 @@
       "score": 5.9,
       "outlets": [
         {
-          "name": "Metrópoles",
-          "url": "https://www.metropoles.com/distrito-federal/entorno/motorista-de-app-e-condenado-a-1-ano-de-prisao-por-expor-penis-a-passageira",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "Gazeta de Alagoas",
-          "url": "https://www.gazetaweb.com/noticias/brasil/motorista-de-app-e-condenado-a-1-ano-de-prisao-por-expor-penis-a-passageira-966214",
-          "camp": "regional",
-          "position": "editoria"
-        },
-        {
-          "name": "Correio do Povo",
-          "url": "https://www.correiodopovo.com.br/not%C3%ADcias/pol%C3%ADcia/medico-e-condenado-por-importunacao-sexual-contra-pacientes-em-taquara-1.1773973",
-          "camp": "regional",
-          "position": "editoria",
-          "via": "coleta"
-        }
-      ],
-      "asymmetry": {
-        "flag": false,
-        "note": ""
-      },
-      "latest_source_at": "2026-12-18T15:54:13-03:00"
-    },
-    {
-      "id": "reserva-centro-consolida-crack-cracolandia-dispersao-pesquisa-pontos",
-      "segment": "seguranca",
-      "title": "Uso de crack se consolida em ao menos 18 pontos no centro de São Paulo após dispersão da cracolândia",
-      "summary": "Um levantamento aponta que o consumo de crack em espaços públicos se espalhou em ao menos 18 pontos no centro de São Paulo. O número de frequentadores é menor que antes da dispersão da cracolândia. Persistem problemas relacionados ao acesso e à continuação do consumo.",
-      "scores": {
-        "cobertura": 3.5,
-        "destaque": 5,
-        "persistencia": 4,
-        "peso_voce": 10
-      },
-      "score": 5.5,
-      "outlets": [
-        {
-          "name": "ICL Notícias",
-          "url": "https://iclnoticias.com.br/apos-dispersao-da-cracolandia-uso-de-crack/",
-          "camp": "esquerda",
-          "position": "editoria"
-        },
-        {
-          "name": "CNN Brasil",
-          "url": "https://www.cnnbrasil.com.br/nacional/sudeste/sp/cracolandia-se-espalha-em-18-pontos-do-centro-de-sao-paulo/",
-          "camp": "centro",
-          "position": "editoria"
-        }
-      ],
-      "asymmetry": {
-        "flag": false,
-        "note": ""
-      },
-      "latest_source_at": "2026-12-18T16:32:57-03:00"
-    },
-    {
-      "id": "autonomia-diretor-afirma-geral-atua-imparcialidade-orgao",
-      "segment": "seguranca",
-      "title": "Diretor-geral da PF afirma que órgão atua com autonomia e imparcialidade",
-      "summary": "O diretor-geral da Polícia Federal afirmou que a corporação é alvo de muitos ataques.",
-      "scores": {
-        "cobertura": 3.5,
-        "destaque": 5,
-        "persistencia": 4,
-        "peso_voce": 10
-      },
-      "score": 5.5,
-      "outlets": [
-        {
-          "name": "SBT News",
-          "url": "https://sbtnews.sbt.com.br/noticia/politica/diretor-diz-que-pf-atua-sem-proteger-ou-perseguir",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "CNN Brasil",
-          "url": "https://www.cnnbrasil.com.br/politica/andrei-cita-ataques-a-pf-e-diz-que-orgao-atua-sem-proteger-ou-perseguir/",
-          "camp": "centro",
-          "position": "editoria"
-        }
-      ],
-      "asymmetry": {
-        "flag": false,
-        "note": ""
-      },
-      "latest_source_at": "2026-12-18T13:43:57-03:00"
-    },
-    {
-      "id": "homem-bar-defender-mulheres-niteroi-vitimas-assedio-espancad",
-      "segment": "rio",
-      "title": "Homem é espancado após defender mulheres vítimas de assédio em bar de Niterói",
-      "summary": "Um homem foi agredido em um bar de Niterói após intervir em um caso de assédio contra um casal de mulheres.",
-      "scores": {
-        "cobertura": 3.5,
-        "destaque": 5,
-        "persistencia": 4,
-        "peso_voce": 10
-      },
-      "score": 5.5,
-      "outlets": [
-        {
           "name": "O Globo",
-          "url": "https://oglobo.globo.com/rio/video/grupo-agride-homem-em-bar-de-niteroi-apos-defender-mulheres-de-assedio-15345302.ghtml",
+          "url": "https://oglobo.globo.com/economia/noticia/2026/12/18/bc-vai-limitar-uso-de-dinheiro-recebido-a-noite-e-nos-fins-de-semana-para-conter-golpes.ghtml",
           "camp": "centro",
           "position": "editoria"
         },
         {
-          "name": "Veja",
-          "url": "https://veja.abril.com.br/brasil/homem-e-espancado-ao-defender-mulheres-vitimas-de-assedio-em-bar-de-niteroi/",
-          "camp": "centro",
+          "name": "Agência Brasil",
+          "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/bc-limita-repasses-de-dinheiro-noite-e-nos-fins-de-semana",
+          "camp": "estatal",
+          "position": "editoria"
+        },
+        {
+          "name": "O Dia",
+          "url": "https://odia.ig.com.br/economia/2026/12/7333177-bc-limita-repasses-de-dinheiro-a-noite-e-nos-fins-de-semana.html",
+          "camp": "rio",
           "position": "editoria"
         }
       ],
@@ -906,81 +916,86 @@
         "flag": false,
         "note": ""
       },
-      "latest_source_at": "2026-12-18T14:43:10-03:00"
+      "latest_source_at": "2026-12-18T21:52:32-03:00"
     },
     {
-      "id": "caminho-governadores-proibicao-avaliar-alemanha-afd-abrem",
-      "segment": "internacional",
-      "title": "Governadores da Alemanha abrem caminho para avaliar proibição da AfD",
-      "summary": "A Câmara Alta do Parlamento alemão pediu ao governo federal a criação de comissão para avaliar banimento da AfD. Chanceler Friedrich Merz se distanciou, por enquanto, dos apelos pela proibição, afirmando que esperaria primeiro por uma decisão judicial sobre se o partido é formalmente classificado como extremista.",
-      "scores": {
-        "cobertura": 6.0,
-        "destaque": 5,
-        "persistencia": 4,
-        "peso_voce": 6
-      },
-      "score": 5.4,
-      "outlets": [
-        {
-          "name": "Portal iG",
-          "url": "https://ultimosegundo.ig.com.br/agencias/dw/2026-12-18/governadores-da-alemanha-abrem-caminho-para-avaliar-proibicao-da-afd.html",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "CartaCapital",
-          "url": "https://www.cartacapital.com.br/mundo/governadores-da-alemanha-abrem-caminho-para-avaliar-proibicao-da-afd/",
-          "camp": "esquerda",
-          "position": "editoria"
-        },
-        {
-          "name": "DW Brasil",
-          "url": "https://www.dw.com/pt-br/governadores-da-alemanha-abrem-caminho-para-avaliar-proibição-da-afd/a-80262720?maca=bra-rss-br-all-1030-xml-mrss",
-          "camp": "internacional",
-          "position": "editoria"
-        },
-        {
-          "name": "CNN Brasil",
-          "url": "https://www.cnnbrasil.com.br/internacional/camara-alta-da-alemanha-apoia-revisao-que-poderia-levar-a-proibicao-do-afd/",
-          "camp": "centro",
-          "position": "editoria",
-          "via": "coleta"
-        }
-      ],
-      "asymmetry": {
-        "flag": false,
-        "note": ""
-      },
-      "latest_source_at": "2026-12-18T13:39:24-03:00"
-    },
-    {
-      "id": "avanca-cancer-vacina-tratamento-bexiga-personalizada-mrna",
-      "segment": "ciencia",
-      "title": "Vacina personalizada de mRNA avança no tratamento do câncer de bexiga",
-      "summary": "A pesquisa envolve 210 pacientes e atingiu critério para expansão do estudo.",
+      "id": "adia-petrobras-pedido-mas-vista-decisao-anp-maioria",
+      "segment": "economia",
+      "title": "ANP tem maioria para reduzir poder da Petrobras no gás, mas pedido de vista adia decisão",
+      "summary": "A diretoria da ANP (Agência Nacional do Petróleo , Gás Natural e Biocombustíveis) já tem maioria para aprovar programa que reduz o poder da Petrobras no mercado de gás natural. A decisão, porém, foi adiada nesta sexta-feira (18) por pedido de vista do diretor-geral da agência, Artur Watt.",
       "scores": {
         "cobertura": 5.0,
-        "destaque": 6,
+        "destaque": 5,
         "persistencia": 4,
-        "peso_voce": 6
+        "peso_voce": 10
       },
-      "score": 5.3,
+      "score": 5.9,
       "outlets": [
         {
           "name": "Folha de S.Paulo",
-          "url": "https://www1.folha.uol.com.br/equilibrioesaude/2026/12/vacina-de-mrna-mostra-avanco-em-teste-contra-cancer-de-bexiga.shtml",
+          "url": "https://c-level.folha.uol.com.br/negocios/2026/12/anp-tem-maioria-para-reduzir-poder-da-petrobras-no-gas-mas-pedido-de-vista-adia-decisao.shtml",
           "camp": "centro-esquerda",
           "position": "editoria"
         },
         {
-          "name": "G1",
-          "url": "https://g1.globo.com/saude/noticia/2026/12/18/vacina-de-mrna-tem-resultado-promissor-no-tratamento-do-cancer-de-bexiga-aponta-estudo.ghtml",
+          "name": "Valor Econômico",
+          "url": "https://valor.globo.com/empresas/noticia/2026/12/18/anp-adia-decisao-sobre-leiloes-compulsorios-de-gas-da-petrobras-em-meio-a-impasse-juridico.ghtml",
           "camp": "centro",
           "position": "editoria"
         },
         {
-          "name": "CNN Brasil",
-          "url": "https://www.cnnbrasil.com.br/saude/vacina-personalizada-de-mrna-contra-cancer-de-bexiga-avanca-em-estudo/",
+          "name": "ICL Notícias",
+          "url": "https://iclnoticias.com.br/economia/anp-tem-maioria-para-reduzir-poder-da/",
+          "camp": "esquerda",
+          "position": "editoria"
+        }
+      ],
+      "asymmetry": {
+        "flag": true,
+        "note": "Teve destaque na esquerda e no centro-esquerda (Folha de S.Paulo, ICL Notícias) e não apareceu nos portais de direita da coleta."
+      },
+      "latest_source_at": "2026-12-18T20:47:13-03:00"
+    },
+    {
+      "id": "vacina-recebe-mpox-paulo-estado-frascos-mil-sao",
+      "segment": "ciencia",
+      "title": "Estado de São Paulo recebe 3 mil frascos de vacina contra mpox",
+      "summary": "O Ministério da Saúde entregou ao estado de São Paulo três mil frascos da vacina contra mpox. A distribuição prioriza a capital paulista e grupos vulneráveis à doença. Cada frasco permite até cinco aplicações com a técnica intradérmica.",
+      "scores": {
+        "cobertura": 7.0,
+        "destaque": 6,
+        "persistencia": 4,
+        "peso_voce": 6
+      },
+      "score": 5.9,
+      "outlets": [
+        {
+          "name": "Agência Brasil",
+          "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/ministerio-da-saude-entrega-sp-3-mil-frascos-de-vacina-contra-mpox",
+          "camp": "estatal",
+          "position": "editoria"
+        },
+        {
+          "name": "O Povo",
+          "url": "https://www.opovo.com.br/noticias/saude/2026/12/18/ministerio-da-saude-entrega-a-sp-3-mil-frascos-de-vacina-contra-mpox.html",
+          "camp": "regional",
+          "position": "editoria"
+        },
+        {
+          "name": "Meia Hora",
+          "url": "https://www.meiahora.com.br/geral/2026/12/7333190-ministerio-da-saude-entrega-a-sp-3-mil-frascos-de-vacina-contra-mpox.html",
+          "camp": "rio",
+          "position": "editoria"
+        },
+        {
+          "name": "Folha de S.Paulo",
+          "url": "https://www1.folha.uol.com.br/equilibrioesaude/2026/12/estado-de-sao-paulo-recebe-3000-frascos-de-vacina-contra-mpox.shtml",
+          "camp": "centro-esquerda",
+          "position": "editoria"
+        },
+        {
+          "name": "R7",
+          "url": "https://noticias.r7.com/jr-na-tv/video/mpox-estado-de-sp-recebe-tres-mil-frascos-de-vacina-18122026/",
           "camp": "centro",
           "position": "editoria"
         }
@@ -989,13 +1004,76 @@
         "flag": false,
         "note": ""
       },
-      "latest_source_at": "2026-12-18T15:31:45-03:00"
+      "latest_source_at": "2026-12-18T21:33:48-03:00"
     },
     {
-      "id": "urubu-tecnico-joaquin-flamengo-papa-ninho-instalacoes-conhec",
+      "id": "doping-lateral-suspenso-palmeiras-dois-jefte-anos",
       "segment": "esportes",
-      "title": "Novo técnico do Flamengo, Joaquín Papa conhece instalações do Ninho do Urubu",
-      "summary": "Joaquín Papa, treinador uruguaio de 40 anos, visitou o CT Ninho do Urubu nesta sexta-feira para conhecer as instalações. Ele assinou contrato com o Flamengo até 2028. O coordenador técnico Eduardo Barroca acompanhou a visita.",
+      "title": "Jefté, lateral do Palmeiras, é suspenso por dois anos por doping",
+      "summary": "Jogador testou positivo para furosemida, substância proibida pela Agência Mundial Antidoping. Defesa alegou ingestão acidental, mas tribunal manteve a punição. O Tribunal de Justiça Desportiva Antidopagem (TJD-AD) suspendeu por dois anos o lateral-esquerdo Jefté, do Palmeiras , depois que o atleta testou positivo para o uso de furosemida, uma substância diurética proibida.",
+      "scores": {
+        "cobertura": 8.7,
+        "destaque": 6,
+        "persistencia": 4,
+        "peso_voce": 3
+      },
+      "score": 5.8,
+      "outlets": [
+        {
+          "name": "CartaCapital",
+          "url": "https://www.cartacapital.com.br/esporte/jogador-do-palmeiras-e-suspenso-por-dois-anos-apos-condenacao-por-doping/",
+          "camp": "esquerda",
+          "position": "editoria"
+        },
+        {
+          "name": "Zero Hora (GZH)",
+          "url": "https://gauchazh.clicrbs.com.br/esportes/noticia/2026/12/jefte-lateral-do-palmeiras-pega-dois-anos-de-suspensao-por-doping-cmxtleh0k01xo017fus053g22.html",
+          "camp": "regional",
+          "position": "editoria"
+        },
+        {
+          "name": "CNN Brasil",
+          "url": "https://www.cnnbrasil.com.br/esportes/futebol/palmeiras/palmeiras-jefte-e-suspenso-por-dois-anos-por-doping/",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "Estadão",
+          "url": "https://www.estadao.com.br/esportes/futebol/jefte-lateral-do-palmeiras-pega-dois-anos-de-suspensao-por-doping/",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "BandNews",
+          "url": "https://www.band.com.br/esportes/futebol/times/palmeiras/jefte-do-palmeiras-e-suspenso-por-dois-anos-por-doping",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "O Dia",
+          "url": "https://odia.ig.com.br/esporte/2026/12/7333103-ex-fluminense-e-suspenso-por-dois-anos-por-doping.html",
+          "camp": "rio",
+          "position": "editoria"
+        },
+        {
+          "name": "CBN",
+          "url": "https://cbn.globo.com/esporte/noticia/2026/12/18/jefte-do-palmeiras-e-suspenso-por-dois-anos-apos-teste-positivo-para-substancia-proibida.ghtml",
+          "camp": "centro",
+          "position": "editoria",
+          "via": "coleta"
+        }
+      ],
+      "asymmetry": {
+        "flag": false,
+        "note": ""
+      },
+      "latest_source_at": "2026-12-18T20:16:37-03:00"
+    },
+    {
+      "id": "futebol-rodrigo-contratar-avanca-saf-forte-homem-botafogo",
+      "segment": "esportes",
+      "title": "Botafogo avança para contratar Rodrigo Caetano como homem forte do futebol na SAF",
+      "summary": "Atlético pode perder Rodrigo Caetano para o Botafogo. Ex-coordenador executivo geral da CBF se animou com o projeto de reestruturação apresentado pelo clube carioca e avançou nas conversas.",
       "scores": {
         "cobertura": 7.0,
         "destaque": 6,
@@ -1005,33 +1083,33 @@
       "score": 5.3,
       "outlets": [
         {
-          "name": "O Globo",
-          "url": "https://oglobo.globo.com/esportes/futebol/flamengo/noticia/2026/12/18/papa-conhece-o-ct-do-flamengo-e-diz-sobre-acerto-quando-surgiu-a-possibilidade-nao-tive-duvida.ghtml",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "BandNews",
-          "url": "https://www.band.com.br/nacional/brasil/edu-dracena-diz-para-diretoria-do-flamengo-ter-paciencia-com-joaquin-papa",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
           "name": "O Dia",
-          "url": "https://odia.ig.com.br/esporte/flamengo/2026/12/7333031-novo-tecnico-do-flamengo-joaquin-papa-conhece-instalacoes-do-ninho.html",
+          "url": "https://odia.ig.com.br/esporte/botafogo/2026/12/7333126-rodrigo-caetano-se-aproxima-de-acerto-com-botafogo.html",
           "camp": "rio",
           "position": "editoria"
         },
         {
-          "name": "UOL",
-          "url": "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/18/papa-e-recebido-por-bap-em-tour-pelo-ninho-do-urubu-no-1-dia-de-flamengo.ghtm",
-          "camp": "centro-esquerda",
+          "name": "O Tempo",
+          "url": "https://www.otempo.com.br/canal-o-tempo/o-tempo-sports/2026/12/18/atletico-pode-perder-rodrigo-caetano-para-o-botafogo",
+          "camp": "regional",
           "position": "editoria"
         },
         {
-          "name": "Pleno.News",
-          "url": "https://pleno.news/brasil/politica-nacional/julgamento-de-tagliaferro-no-tse-termina-nesta-sexta-feira.html",
-          "camp": "direita",
+          "name": "O Globo",
+          "url": "https://oglobo.globo.com/esportes/futebol/botafogo/noticia/2026/12/18/botafogo-rodrigo-caetano-e-a-primeira-opcao-para-se-tornar-o-homem-forte-do-futebol-na-saf.ghtml",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "Terra",
+          "url": "https://www.terra.com.br/esportes/futebol/mercado-da-bola/ex-selecao-rodrigo-caetano-vira-plano-a-no-botafogo,28d54fc22a603f8a5f703e96f93a9afae1jz3ic6.html",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "Super Notícia",
+          "url": "https://www.otempo.com.br/super-noticia/esportes/atletico/2026/12/18/atletico-mg-encerra-tratativas-com-rodrigo-caetano",
+          "camp": "regional",
           "position": "editoria",
           "via": "coleta"
         }
@@ -1040,270 +1118,114 @@
         "flag": false,
         "note": ""
       },
-      "latest_source_at": "2026-12-18T16:01:00-03:00"
+      "latest_source_at": "2026-12-18T19:55:00-03:00"
     },
     {
-      "id": "direita-extrema-criacao-aprova-proibir-parlamento-grupo-alem",
-      "segment": "internacional",
-      "title": "Parlamento alemão aprova criação de grupo de estudo para proibir partido de extrema direita",
-      "summary": "A Câmara Alta do Parlamento da Alemanha aprovou proposta para criar grupo de trabalho com autoridades federais e estaduais. O objetivo é discutir caminhos para dissolver partido de extrema direita dentro dos parâmetros constitucionais.",
+      "id": "marcao-tecnico-fluminense-confirma-2027",
+      "segment": "esportes",
+      "title": "Fluminense confirma Marcão como técnico para 2027",
+      "summary": "Marcão será o treinador do Fluminense para a próxima temporada. Nesta sexta-feira (18/12), o clube anunciou a sua permanência. Decisão da diretoria tricolor leva em conta desempenho em 2026, falta de opções no mercado e bom ambiente no elenco.",
       "scores": {
-        "cobertura": 5.0,
-        "destaque": 5,
+        "cobertura": 7.0,
+        "destaque": 6,
         "persistencia": 4,
-        "peso_voce": 6
+        "peso_voce": 3
       },
-      "score": 5.0,
+      "score": 5.3,
       "outlets": [
         {
+          "name": "O Dia",
+          "url": "https://odia.ig.com.br/esporte/fluminense/2026/12/7333086-fluminense-oficializa-continuidade-de-marcao-como-tecnico-em-2027.html",
+          "camp": "rio",
+          "position": "editoria"
+        },
+        {
+          "name": "BandNews",
+          "url": "https://www.band.com.br/esportes/futebol/times/fluminense/fluminense-confirma-marcao-como-tecnico-para-2027",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "UOL",
+          "url": "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/18/presidente-do-fluminense-confirma-marcao-como-tecnico-para-2027.ghtm",
+          "camp": "centro-esquerda",
+          "position": "editoria"
+        },
+        {
           "name": "O Globo",
-          "url": "https://oglobo.globo.com/mundo/noticia/2026/12/18/camara-do-parlamento-da-alemanha-aprova-criacao-de-grupo-de-estudo-para-proibir-partido-de-extrema-direita.ghtml",
+          "url": "https://oglobo.globo.com/esportes/futebol/fluminense/noticia/2026/12/18/fluminense-confirma-a-permanencia-de-marcao-para-a-temporada-2027.ghtml",
           "camp": "centro",
-          "position": "editoria"
+          "position": "editoria",
+          "via": "coleta"
         },
         {
-          "name": "Pleno.News",
-          "url": "https://pleno.news/brasil/politica-nacional/camara-dos-deputados-aprova-criacao-da-bancada-crista.html",
-          "camp": "direita",
-          "position": "editoria"
-        },
-        {
-          "name": "CBN",
-          "url": "https://cbn.globo.com/mundo/noticia/2026/12/18/parlamento-alemao-cria-grupo-de-estudos-para-proibir-partido-de-extrema-direita-alemao-afd.ghtml",
+          "name": "CNN Brasil",
+          "url": "https://www.cnnbrasil.com.br/esportes/futebol/fluminense/fluminense-oficializa-marcao-como-tecnico-para-2027/",
           "camp": "centro",
-          "position": "editoria"
+          "position": "editoria",
+          "via": "coleta"
         }
       ],
       "asymmetry": {
         "flag": false,
         "note": ""
       },
-      "latest_source_at": "2026-12-18T16:20:34-03:00"
+      "latest_source_at": "2026-12-18T19:23:15-03:00"
     },
     {
-      "title": "Sindicatos protestam contra Rafael Fonteles no MEC por 'projeto privatista' na educação pública",
-      "segment": "educacao",
-      "summary": "Sindicatos e associações que reúnem profissionais da educação se mostram preocupados com a indicação do governador do Piauí, Rafael Fonteles ( PT ), para chefiar o MEC (Ministério da Educação). O principal temor é o fato de o político defender a participação de instituições privadas e do terceiro setor na execução de políticas públicas.",
-      "outlets": [
-        {
-          "name": "Folha de S.Paulo",
-          "url": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/monicabergamo/2026/12/sindicatos-protestam-contra-rafael-fonteles-no-mec-por-projeto-privatista-na-educacao-publica.shtml",
-          "camp": "centro-esquerda",
-          "position": "editoria"
-        }
-      ],
-      "id": "reserva-educacao-fonteles-mec-privatista-projeto-protestam-publica",
-      "latest_source_at": "2026-12-18T15:51:00-03:00",
-      "scores": {
-        "cobertura": 2.0,
-        "destaque": 5,
-        "persistencia": 4,
-        "peso_voce": 10
-      },
-      "score": 5.0
-    },
-    {
-      "title": "Fim de A Praça É Nossa encerra uma história de 70 anos do humor popular no Brasil",
-      "segment": "educacao",
-      "summary": "Quando A Praça É Nossa estreou no SBT , em maio de 1987, os Trapalhões ainda estavam no ar, a Escolinha do Professor Raimundo ainda não tinha ganhado um programa próprio na Globo e o TV Pirata só estrearia um ano depois. José Sarney entrava em seu segundo ano de governo. Fernando Collor só seria eleito dois anos depois.",
-      "outlets": [
-        {
-          "name": "Folha de S.Paulo",
-          "url": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://f5.folha.uol.com.br/colunistas/thiagostivaletti/2026/12/fim-de-a-praca-e-nossa-encerra-uma-historia-de-70-anos-do-humor-popular-no-brasil.shtml",
-          "camp": "centro-esquerda",
-          "position": "editoria"
-        }
-      ],
-      "id": "reserva-anos-encerra-fim-historia-humor-nossa-popular",
-      "latest_source_at": "2026-12-18T14:20:00-03:00",
-      "scores": {
-        "cobertura": 2.0,
-        "destaque": 5,
-        "persistencia": 4,
-        "peso_voce": 10
-      },
-      "score": 5.0
-    },
-    {
-      "title": "Urina para plantio? Cientistas coletam xixi de mictórios masculinos e usam para cultivar vegetais; entenda",
-      "segment": "rio",
-      "summary": "Parece enredo de filme, mas cientistas da Universitat Autònoma de Barcelona realmente coletaram urina de mictórios masculinos e a utilizaram para cultivar vegetais para consumo humano. Os pesquisadores ainda revelaram que os produtos resultantes são seguros para consumo humano. Já fantasiou sexualmente com alguém que não era o seu parceiro.",
-      "outlets": [
-        {
-          "name": "O Globo",
-          "url": "https://oglobo.globo.com/saude/noticia/2026/12/18/urina-para-plantio-cientistas-coletam-xixi-de-mictorios-masculinos-e-usam-para-cultivar-vegetais-entenda.ghtml",
-          "camp": "centro",
-          "position": "editoria"
-        }
-      ],
-      "id": "reserva-cientistas-coletam-cultivar-masculinos-mictorios-plantio-urina",
-      "latest_source_at": "2026-12-18T16:19:29-03:00",
-      "scores": {
-        "cobertura": 2.0,
-        "destaque": 5,
-        "persistencia": 4,
-        "peso_voce": 10
-      },
-      "score": 5.0
-    },
-    {
-      "title": "Tensões no Vaticano: entre fé, poder e diálogo, 'Dois Papas' chega ao Rio em curta temporada no Teatro Nelson Rodrigues",
-      "segment": "rio",
-      "summary": "O Teatro Nelson Rodrigues recebe, de 14 a 24 de janeiro de 2027, o espetáculo \"Dois Papas\", que já foi visto por mais de 25 mil espectadores antes de chegar à capital fluminense. O espetáculo tem um currículo expressiv.",
-      "outlets": [
-        {
-          "name": "O Globo",
-          "url": "https://oglobo.globo.com/clube-o-globo/entretenimento/oferta/tensoes-no-vaticano-entre-fe-poder-e-dialogo-o-espetaculo-premiado-dois-papas-chega-ao-rio-em-curta-temporada-no-teatro-totalenergies.ghtml",
-          "camp": "centro",
-          "position": "editoria"
-        }
-      ],
-      "id": "reserva-chega-curta-dialogo-dois-nelson-papas-poder",
-      "latest_source_at": "2026-12-18T16:07:15-03:00",
-      "scores": {
-        "cobertura": 2.0,
-        "destaque": 5,
-        "persistencia": 4,
-        "peso_voce": 10
-      },
-      "score": 5.0
-    },
-    {
-      "id": "receita-tradicional-bolo-tarde-goiabada-lanche-rolo",
-      "segment": "ciencia",
-      "title": "Receita tradicional de bolo de rolo com goiabada para o lanche da tarde",
-      "summary": "O bolo de rolo é um doce típico pernambucano com camadas finas de massa e recheio de goiabada. Sua aparência em espiral chama a atenção logo no primeiro corte, enquanto a combinação da textura macia com o sabor adocicado da fruta.",
-      "scores": {
-        "cobertura": 5.0,
-        "destaque": 5,
-        "persistencia": 4,
-        "peso_voce": 6
-      },
-      "score": 5.0,
-      "outlets": [
-        {
-          "name": "R7",
-          "url": "https://noticias.r7.com/portal-edicase/bolo-de-rolo-com-goiabada-aprenda-a-fazer-essa-receita-tradicional-para-o-lanche-da-tarde-18122026/",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "O Antagonista",
-          "url": "https://oantagonista.com.br/ladooa/variedades/bolo-de-rolo-com-goiabada-aprenda-a-fazer-essa-receita-tradicional-para-o-lanche-da-tarde/",
-          "camp": "centro-direita",
-          "position": "editoria"
-        },
-        {
-          "name": "CartaCapital",
-          "url": "https://www.cartacapital.com.br/receitas/bolo-de-rolo-com-goiabada-aprenda-a-fazer-essa-receita-tradicional-para-o-lanche-da-tarde/",
-          "camp": "esquerda",
-          "position": "editoria"
-        }
-      ],
-      "asymmetry": {
-        "flag": false,
-        "note": ""
-      },
-      "latest_source_at": "2026-12-18T16:21:58-03:00"
-    },
-    {
-      "id": "servicos-integra-gemini-agilize-chatgpt-claude",
-      "segment": "ciencia",
-      "title": "Agilize integra serviços ao ChatGPT, Claude e Gemini",
-      "summary": "A Agilize desenvolveu uma integração que permite consultar e emitir notas fiscais por meio de conversas com assistentes de inteligência artificial. A Agilize é a primeira contabilidade online do Brasil especializada em micro e pequenas empresas. A nova funcionalidade permitirá aos empreendedores conectar suas contas a ferramentas como ChatGPT, Gemini e Claude para realizar diferentes tarefas da rotina contábil.",
+      "id": "condenacao-promotor-detento-ameaca-esquartejar-juiz",
+      "segment": "seguranca",
+      "title": "Detento ameaça esquartejar juiz e promotor após condenação",
+      "summary": "Ele disse que fugiria da prisão e citou acesso a drogas e internet na unidade.",
       "scores": {
         "cobertura": 3.5,
-        "destaque": 5,
-        "persistencia": 4,
-        "peso_voce": 6
-      },
-      "score": 4.5,
-      "outlets": [
-        {
-          "name": "Valor Econômico",
-          "url": "https://valor.globo.com/patrocinado/dino/noticia/2026/12/18/agilize-integra-servicos-ao-chatgpt-claude-e-gemini-1.ghtml",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "O Globo",
-          "url": "https://oglobo.globo.com/patrocinado/dino/noticia/2026/12/18/agilize-integra-servicos-ao-chatgpt-claude-e-gemini-1.ghtml",
-          "camp": "centro",
-          "position": "editoria"
-        }
-      ],
-      "asymmetry": {
-        "flag": false,
-        "note": ""
-      },
-      "latest_source_at": "2026-12-18T16:27:20-03:00"
-    },
-    {
-      "id": "ligadas-destruicao-enchentes-deslocamento-causam-paraguai-ni",
-      "segment": "internacional",
-      "title": "Enchentes ligadas ao El Niño causam destruição e deslocamento no Paraguai",
-      "summary": "Autoridades alertam para novas tempestades no fim de semana. As enchentes ligadas ao fenômeno El Niño desalojaram mais de 32 mil famílias no Paraguai , incluindo quase toda a população do município de Nanawa, onde os poucos moradores que permanecem se deslocam de canoa pelas ruas alagadas.",
-      "scores": {
-        "cobertura": 5.0,
-        "destaque": 5,
-        "persistencia": 4,
-        "peso_voce": 3
-      },
-      "score": 4.4,
-      "outlets": [
-        {
-          "name": "Veja",
-          "url": "https://veja.abril.com.br/mundo/enchentes-causadas-pelo-el-nino-deixam-21-mortos-e-esvaziam-cidade-no-paraguai/",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "O Povo",
-          "url": "https://www.opovo.com.br/noticias/mundo/2026/12/18/inundacoes-causadas-pelo-el-nino-forcam-populacao-a-se-deslocar-no-paraguai.html",
-          "camp": "regional",
-          "position": "editoria"
-        },
-        {
-          "name": "Folha de S.Paulo",
-          "url": "https://www1.folha.uol.com.br/mundo/2026/12/enchentes-causadas-pelo-el-nino-destroem-municipio-inteiro-no-paraguai.shtml",
-          "camp": "centro-esquerda",
-          "position": "editoria"
-        }
-      ],
-      "asymmetry": {
-        "flag": false,
-        "note": ""
-      },
-      "latest_source_at": "2026-12-18T15:43:49-03:00"
-    },
-    {
-      "id": "guerra-pos-expansao-japao-anuncia-maior-militar-programa",
-      "segment": "internacional",
-      "title": "Japão anuncia maior programa de expansão militar do pós-guerra",
-      "summary": "O Japão divulgou nova estratégia de segurança com investimentos em armamentos, drones e submarinos de propulsão nuclear. A medida ocorre em meio a tensões com China e Coreia do Norte.",
-      "scores": {
-        "cobertura": 5.0,
         "destaque": 4,
         "persistencia": 4,
-        "peso_voce": 3
+        "peso_voce": 10
       },
-      "score": 4.1,
+      "score": 5.2,
       "outlets": [
         {
-          "name": "Pleno.News",
-          "url": "https://pleno.news/mundo/japao-anuncia-maior-expansao-militar-desde-2a-guerra-mundial.html",
-          "camp": "direita",
+          "name": "Portal iG",
+          "url": "https://ultimosegundo.ig.com.br/2026-12-18/detento-ameaca-esquartejar-juiz-e-promotor-apos-condenacao.html",
+          "camp": "centro",
           "position": "editoria"
         },
         {
+          "name": "Diário do Poder",
+          "url": "https://diariodopoder.com.br/brasil-e-regioes/csa-brasil/assassino-ameaca-esquartejar-juiz-e-promotor-ao-zombar-de-julgamento",
+          "camp": "direita",
+          "position": "editoria"
+        }
+      ],
+      "asymmetry": {
+        "flag": false,
+        "note": ""
+      },
+      "latest_source_at": "2026-12-18T12:28:51-03:00"
+    },
+    {
+      "id": "poderes-alemanha-governador-ultradireita-primeiro-tem",
+      "segment": "educacao",
+      "title": "Que poderes tem o primeiro governador da ultradireita na Alemanha?",
+      "summary": "Entenda o que Ulrich Siegmund, da AfD, pode mudar em áreas como educação, imigração, segurança e cultura no estado da Saxônia-Anhalt e quais obstáculos enfrenta para implementar seus planos.",
+      "scores": {
+        "cobertura": 3.5,
+        "destaque": 4,
+        "persistencia": 4,
+        "peso_voce": 10
+      },
+      "score": 5.2,
+      "outlets": [
+        {
           "name": "Portal iG",
-          "url": "https://ultimosegundo.ig.com.br/agencias/dw/2026-12-18/japao-anuncia-maior-programa-de-expansao-militar-do-pos-guerra.html",
+          "url": "https://ultimosegundo.ig.com.br/agencias/dw/2026-12-18/que-poderes-tem-o-primeiro-governador-da-ultradireita-na-alemanha-.html",
           "camp": "centro",
           "position": "editoria"
         },
         {
           "name": "DW Brasil",
-          "url": "https://www.dw.com/pt-br/japão-anuncia-maior-programa-de-expansão-militar-do-pós-guerra/a-80262690?maca=bra-rss-br-all-1030-xml-mrss",
+          "url": "https://www.dw.com/pt-br/que-poderes-tem-o-primeiro-governador-da-ultradireita-na-alemanha/a-80262889?maca=bra-rss-br-all-1030-xml-mrss",
           "camp": "internacional",
           "position": "editoria"
         }
@@ -1312,30 +1234,30 @@
         "flag": false,
         "note": ""
       },
-      "latest_source_at": "2026-12-18T15:56:00-03:00"
+      "latest_source_at": "2026-12-18T17:42:29-03:00"
     },
     {
-      "id": "saida-quimica-dirigentes-arena-mudancas-promove-atingem-ate",
-      "segment": "esportes",
-      "title": "Corinthians promove saída de dirigentes, e mudanças atingem até a Neo Química Arena",
-      "summary": "O Corinthians confirmou a saída de três diretores em meio a reformulação nos bastidores do clube. A posse do presidente eleito Sergio Janikian está marcada para 4 de janeiro. Vinicius Manfredi de Azevedo, superintendente de marketing; Sandor Romanelli, superintendente comercial; e Ricardo Okabe, superintendente da Neo Química Arena, tiveram os vínculos rescindidos.",
+      "id": "atingido-menino-galho-cirurgia-arvore-leblon-anos-passa",
+      "segment": "rio",
+      "title": "Menino de 11 anos é atingido por galho de árvore no Leblon e passa por cirurgia",
+      "summary": "Um menino de 11 anos foi atingido na cabeça por um galho de árvore que caiu no Leblon, Zona Sul do Rio. A criança estava acompanhada da avó, Carla, quando foi atingida na cabeça por uma estrutura de grande porte que caiu na esquina das ruas Humberto de Campos e Almirante Guilhem, durante a chuva. Em entrevista à CBN, a avó contou que não se tratava apenas de um galho, mas de um tronco de grandes proporções.",
       "scores": {
         "cobertura": 3.5,
-        "destaque": 5,
+        "destaque": 4,
         "persistencia": 4,
-        "peso_voce": 3
+        "peso_voce": 10
       },
-      "score": 3.9,
+      "score": 5.2,
       "outlets": [
         {
-          "name": "Estadão",
-          "url": "https://www.estadao.com.br/esportes/futebol/corinthians-promove-saida-de-dirigentes-e-mudancas-atingem-ate-a-neo-quimica-arena-npres/",
+          "name": "CBN",
+          "url": "https://cbn.globo.com/rio-de-janeiro/noticia/2026/12/18/menino-de-11-anos-atingido-na-cabeca-por-galho-de-arvore-passa-por-cirurgia.ghtml",
           "camp": "centro",
           "position": "editoria"
         },
         {
-          "name": "Meia Hora",
-          "url": "https://www.meiahora.com.br/esportes/2026/12/7333006-corinthians-promove-saida-de-dirigentes-e-mudancas-atingem-ate-a-neo-quimica-arena.html",
+          "name": "Diário do Rio",
+          "url": "https://diariodorio.com/rio-de-janeiro/2026/12/18/menino-de-11-anos-e-atingido-por-galho-de-arvore-no-leblon-e-passa-por-cirurgia-no-cranio.html",
           "camp": "rio",
           "position": "editoria"
         }
@@ -1344,78 +1266,333 @@
         "flag": false,
         "note": ""
       },
-      "latest_source_at": "2026-12-18T14:00:55-03:00"
+      "latest_source_at": "2026-12-18T13:13:25-03:00"
     },
     {
-      "title": "Justiça do Rio encerra ação de Bandeira contra Dunshee por acusação sobre incêndio no Flamengo",
-      "segment": "esportes",
-      "summary": "O Tribunal de Justiça do Rio de Janeiro encerrou a ação movida pelo ex-presidente do Flamengo Eduardo Bandeira de Mello contra Rodrigo Dunshee de Abranches, ex-vice-presidente do clube na gestão de Rodolfo Landim. A decisão desta sexta-feira da 7ª Câmara Criminal considerou que não existem provas que liguem Dunshee a uma publicação que atribuía a Bandeira responsabilidade pelo incêndio no Ninho do Urubu, em fevereiro de 2019, que matou dez jovens da base rubro-negra.",
+      "title": "Acidente entre carreta e caminhão deixa um morto e um ferido na Dutra, no RJ",
+      "segment": "rio",
+      "summary": "Um homem morreu e outro ficou ferido em um acidente envolvendo uma carreta e um caminhão na manhã desta sexta-feira (18) na rodovia Presidente Dutra, na altura de Comendador Soares, em Nova Iguaçu, na Baixada Fluminense.",
       "outlets": [
         {
-          "name": "O Globo",
-          "url": "https://oglobo.globo.com/blogs/diogo-dantas/coluna/2026/12/justica-do-rio-encerra-acao-de-bandeira-contra-dunshee-por-acusacao-sobre-incendio-no-flamengo.ghtml",
-          "camp": "centro",
+          "name": "Folha de S.Paulo",
+          "url": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/cotidiano/2026/12/acidente-entre-carreta-e-caminhao-deixa-um-morto-e-um-ferido-na-dutra-no-rj.shtml",
+          "camp": "centro-esquerda",
           "position": "editoria"
         }
       ],
-      "id": "reserva-acao-acusacao-bandeira-dunshee-encerra-flamengo-incendio",
-      "latest_source_at": "2026-12-18T16:31:32-03:00",
+      "id": "reserva-acidente-caminhao-carreta-deixa-dutra-ferido-morto",
+      "latest_source_at": "2026-12-18T21:47:00-03:00",
       "scores": {
         "cobertura": 2.0,
         "destaque": 5,
         "persistencia": 4,
+        "peso_voce": 10
+      },
+      "score": 5.0
+    },
+    {
+      "title": "Vereador é alvo de ataque a tiros em São João de Meriti, na Baixada Fluminense",
+      "segment": "rio",
+      "summary": "O vereador Marcos Henrique Matos de Aquino, mais conhecido Aquino, foi vítima de um ataque a tiros em São João de Meriti, na Baixada Fluminense, na tarde desta sexta-feira (18).",
+      "outlets": [
+        {
+          "name": "R7",
+          "url": "https://noticias.r7.com/rio-de-janeiro/vereador-e-alvo-de-ataque-a-tiros-em-sao-joao-de-meriti-na-baixada-fluminense-18122026/",
+          "camp": "centro",
+          "position": "editoria"
+        }
+      ],
+      "id": "reserva-alvo-ataque-baixada-fluminense-joao-meriti-sao",
+      "latest_source_at": "2026-12-18T19:56:24-03:00",
+      "scores": {
+        "cobertura": 2.0,
+        "destaque": 5,
+        "persistencia": 4,
+        "peso_voce": 10
+      },
+      "score": 5.0
+    },
+    {
+      "id": "saude-social-estudo-idosos-periferias-mostra-higiene-brasile",
+      "segment": "ciencia",
+      "title": "Estudo mostra impacto da desigualdade social na higiene e saúde de idosos em periferias brasileiras",
+      "summary": "Pesquisa revela que dificuldades de locomoção e burocracia para obter fraldas gratuitas agravam a situação dos idosos.",
+      "scores": {
+        "cobertura": 5.0,
+        "destaque": 5,
+        "persistencia": 4,
+        "peso_voce": 6
+      },
+      "score": 5.0,
+      "outlets": [
+        {
+          "name": "UOL",
+          "url": "https://noticias.uol.com.br/ultimas-noticias/deutschewelle/2026/12/18/por-que-a-higiene-de-idosos-e-questao-de-saude-publica.htm",
+          "camp": "centro-esquerda",
+          "position": "editoria"
+        },
+        {
+          "name": "Portal iG",
+          "url": "https://ultimosegundo.ig.com.br/agencias/dw/2026-12-18/por-que-a-higiene-de-idosos-e-questao-de-saude-publica.html",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "DW Brasil",
+          "url": "https://www.dw.com/pt-br/por-que-a-higiene-de-idosos-é-questão-de-saúde-pública/a-80245493?maca=bra-rss-br-all-1030-xml-mrss",
+          "camp": "internacional",
+          "position": "editoria"
+        }
+      ],
+      "asymmetry": {
+        "flag": false,
+        "note": ""
+      },
+      "latest_source_at": "2026-12-18T18:03:30-03:00"
+    },
+    {
+      "id": "sancoes-militar-meio-acao-cuba-anunciam-possivel-eua",
+      "segment": "internacional",
+      "title": "EUA anunciam sanções a Cuba em meio a planos para possível ação militar",
+      "summary": "Secretário de Estado Marco Rubio anunciou medidas contra cinco pessoas e 11 entidades por sustentar o controle do governo cubano nos setores financeiro, industrial e energético. O presidente dos Estados Unidos , Donald Trump , disse nesta sexta-feira, 18, que “algo muito dramático e positivo” acontecerá em Cuba nos próximos dois anos, em meio a crescentes especulações sobre uma possível ação militar americana contra o governo da ilha. Os Estados Unidos estão conduzindo um planejamento militar de alto nível para uma possível operação em Cuba , segundo a rede americana CNN nesta sexta-feira, 18, citando autoridades e uma ex-autoridade americanas.",
+      "scores": {
+        "cobertura": 6.0,
+        "destaque": 6,
+        "persistencia": 4,
         "peso_voce": 3
       },
-      "score": 3.4
+      "score": 4.9,
+      "outlets": [
+        {
+          "name": "R7",
+          "url": "https://noticias.r7.com/internacional/eua-realizam-planejamento-militar-de-alto-nivel-para-possivel-operacao-em-cuba-diz-tv-18122026/",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "Estadão",
+          "url": "https://www.estadao.com.br/internacional/eua-realizam-planejamento-militar-alto-nivel-possivel-operacao-cuba-npr/",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "CNN Brasil",
+          "url": "https://www.cnnbrasil.com.br/internacional/eua-anunciam-sancoes-a-cuba-em-meio-a-planos-para-possivel-acao-militar/",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "O Povo",
+          "url": "https://www.opovo.com.br/noticias/mundo/2026/12/18/eua-realizam-planejamento-militar-de-alto-nivel-para-possivel-operacao-em-cuba-diz-tv.html",
+          "camp": "regional",
+          "position": "editoria"
+        }
+      ],
+      "asymmetry": {
+        "flag": false,
+        "note": ""
+      },
+      "latest_source_at": "2026-12-18T20:03:51-03:00"
+    },
+    {
+      "id": "militar-captura-400-mil-maduro-lucrar-eua-apostar",
+      "segment": "internacional",
+      "title": "Militar dos EUA é condenado por apostar e lucrar mais de US$ 400 mil com captura de Maduro",
+      "summary": "Gannon Van Dyke foi condenado por usar informações confidenciais para apostar na captura do ex-ditador venezuelano. Um soldado americano que participou da operação de captura de Nicolás Maduro foi condenado nesta sexta-feira (18) por apostar que o ex-ditador da Venezuela seria capturado, ganhando mais de US$ 400 mil (R$ 2,2 milhões) na plataforma Polymarket.",
+      "scores": {
+        "cobertura": 5.0,
+        "destaque": 6,
+        "persistencia": 4,
+        "peso_voce": 3
+      },
+      "score": 4.6,
+      "outlets": [
+        {
+          "name": "O Povo",
+          "url": "https://www.opovo.com.br/noticias/mundo/2026/12/18/militar-americano-e-considerado-culpado-por-apostar-na-queda-de-maduro.html",
+          "camp": "regional",
+          "position": "editoria"
+        },
+        {
+          "name": "Folha de S.Paulo",
+          "url": "https://www1.folha.uol.com.br/mundo/2026/12/soldado-dos-eua-que-participou-da-captura-de-maduro-e-condenado-por-apostar-na-operacao.shtml",
+          "camp": "centro-esquerda",
+          "position": "editoria"
+        },
+        {
+          "name": "CNN Brasil",
+          "url": "https://www.cnnbrasil.com.br/internacional/militar-dos-eua-e-condenado-por-apostar-e-lucrar-mais-de-us-400-mil-com-captura-de-maduro/",
+          "camp": "centro",
+          "position": "editoria"
+        }
+      ],
+      "asymmetry": {
+        "flag": false,
+        "note": ""
+      },
+      "latest_source_at": "2026-12-18T21:48:58-03:00"
+    },
+    {
+      "id": "tecnico-papa-joaquin-trabalho-inicia-flamengo",
+      "segment": "esportes",
+      "title": "Joaquín Papa inicia trabalho como técnico do Flamengo",
+      "summary": "Na avaliação da diretoria, Papa e Barroca devem ser bem aceitos pelo elenco rubro-negro, pois demonstram bastante conhecimento. O treinador, especialmente, já deu uma \"palhinha\" de seu conteúdo tático, o que deve fazer. Uruguaio deu sua primeira entrevista como técnico do Mais Querido durante visita ao Ninho do Urubu, nesta sexta-feira (18).",
+      "scores": {
+        "cobertura": 5.0,
+        "destaque": 6,
+        "persistencia": 4,
+        "peso_voce": 3
+      },
+      "score": 4.6,
+      "outlets": [
+        {
+          "name": "O Globo",
+          "url": "https://oglobo.globo.com/blogs/diogo-dantas/coluna/2026/12/as-primeiras-impressoes-do-flamengo-na-chegada-de-joaquin-papa-e-barroca.ghtml",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "O Dia",
+          "url": "https://odia.ig.com.br/esporte/flamengo/2026/12/7333182-joaquin-papa-garante-flamengo-protagonista-desejo-da-torcida.html",
+          "camp": "rio",
+          "position": "editoria"
+        },
+        {
+          "name": "UOL",
+          "url": "https://noticias.uol.com.br/ultimas-noticias/afp/2026/12/18/uruguaio-joaquin-papa-inicia-trabalho-no-flamengo-em-busca-de-maiores-desafios.htm",
+          "camp": "centro-esquerda",
+          "position": "editoria"
+        }
+      ],
+      "asymmetry": {
+        "flag": false,
+        "note": ""
+      },
+      "latest_source_at": "2026-12-18T21:26:22-03:00"
+    },
+    {
+      "id": "anvisa-autoriza-fase-estudo-custava-rara-remedio-milhoes",
+      "segment": "ciencia",
+      "title": "Anvisa autoriza estudo de fase 3 com remédio para doença rara que custava R$ 20 milhões",
+      "summary": "Indicado para condição que afeta músculos e movimentos de crianças, Elevidys teve registro cancelado excepcional em agosto; veja como será recrutamento.",
+      "scores": {
+        "cobertura": 3.5,
+        "destaque": 4,
+        "persistencia": 4,
+        "peso_voce": 6
+      },
+      "score": 4.3,
+      "outlets": [
+        {
+          "name": "Veja",
+          "url": "https://veja.abril.com.br/saude/anvisa-autoriza-estudo-de-fase-3-com-remedio-para-doenca-rara-que-custava-r-20-milhoes/",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "SBT News",
+          "url": "https://sbtnews.sbt.com.br/noticia/saude/anvisa-autoriza-estudo-de-remedio-de-r-20-mi-para-distrofia-muscular",
+          "camp": "centro",
+          "position": "editoria"
+        }
+      ],
+      "asymmetry": {
+        "flag": false,
+        "note": ""
+      },
+      "latest_source_at": "2026-12-18T18:38:02-03:00"
+    },
+    {
+      "id": "pessoas-estudo-mosquitos-fatores-identifica-atracao-aumentam",
+      "segment": "ciencia",
+      "title": "Estudo identifica fatores que aumentam atração de mosquitos por algumas pessoas",
+      "summary": "Cerveja, cannabis e até compartilhar a cama podem influenciar a atração dos mosquitos, segundo estudo realizado com 465 voluntários na Holanda.",
+      "scores": {
+        "cobertura": 3.5,
+        "destaque": 4,
+        "persistencia": 4,
+        "peso_voce": 6
+      },
+      "score": 4.3,
+      "outlets": [
+        {
+          "name": "Portal iG",
+          "url": "https://ultimosegundo.ig.com.br/agencias/dw/2026-12-18/por-que-algumas-pessoas-atraem-mais-mosquitos-que-outras-.html",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "DW Brasil",
+          "url": "https://www.dw.com/pt-br/por-que-algumas-pessoas-atraem-mais-mosquitos-que-outras/a-80258212?maca=bra-rss-br-all-1030-xml-mrss",
+          "camp": "internacional",
+          "position": "editoria"
+        }
+      ],
+      "asymmetry": {
+        "flag": false,
+        "note": ""
+      },
+      "latest_source_at": "2026-12-18T15:42:19-03:00"
+    },
+    {
+      "id": "exame-aprovam-limitada-eficacia-eua-cancer-sangue",
+      "segment": "internacional",
+      "title": "EUA aprovam exame de sangue para câncer com eficácia limitada",
+      "summary": "Teste identifica dezenas de tipos de câncer, mas deixou passar cerca de dois em cada três casos nos estudos. Ainda não há evidências de que o uso do exame reduza a mortalidade.",
+      "scores": {
+        "cobertura": 3.5,
+        "destaque": 4,
+        "persistencia": 4,
+        "peso_voce": 3
+      },
+      "score": 3.6,
+      "outlets": [
+        {
+          "name": "DW Brasil",
+          "url": "https://www.dw.com/pt-br/eua-aprovam-exame-de-sangue-para-câncer-apesar-de-eficácia-limitada/a-80263553?maca=bra-rss-br-all-1030-xml-mrss",
+          "camp": "internacional",
+          "position": "editoria"
+        },
+        {
+          "name": "Portal iG",
+          "url": "https://ultimosegundo.ig.com.br/agencias/dw/2026-12-18/eua-aprovam-exame-de-sangue-para-cancer-apesar-de-eficacia-limitada.html",
+          "camp": "centro",
+          "position": "editoria"
+        }
+      ],
+      "asymmetry": {
+        "flag": false,
+        "note": ""
+      },
+      "latest_source_at": "2026-12-18T15:42:26-03:00"
     }
   ],
   "x_trends": [
     {
-      "nome": "Fachin",
-      "volume": 12662,
-      "posicao": 22,
-      "url": "https://x.com/search?q=Fachin",
-      "politico": false,
-      "assunto": "Fachin propõe código de conduta para ministros do STF",
-      "hashtag": "",
-      "sobre": "O presidente do STF, Edson Fachin, enviou proposta para o primeiro código de conduta da Corte, com prazo de 90 dias para debate entre ministros. A minuta foi elaborada pela ministra Cármen Lúcia, que recebeu a missão diretamente de Fachin.",
-      "leitura": "neutro",
-      "uso": "Cobrar o que o fato revela sobre o alcance do Judiciário e das instituições, com o que está na matéria.",
-      "item_id": "codigo-ministros-debate-stf-prazo-propoe-conduta-fachin",
-      "apoio_trend": null,
-      "sem_materia": false,
-      "fonte": {
-        "name": "O Dia",
-        "url": "https://odia.ig.com.br/brasil/2026/12/7332996-em-meio-a-crises-fachin-propoe-codigo-de-conduta-para-o-stf.html",
-        "camp": "rio",
-        "position": "editoria"
-      }
-    },
-    {
-      "nome": "Receita Federal",
+      "nome": "Mauro Vieira",
       "volume": null,
-      "posicao": 36,
-      "url": "https://x.com/search?q=Receita%20Federal",
+      "posicao": 32,
+      "url": "https://x.com/search?q=Mauro%20Vieira",
       "politico": false,
-      "assunto": "Receita Federal abre concurso com 146 vagas e salários altos",
+      "assunto": "Lula nomeia Audo Faleiro para Ministério das Relações Exteriores",
       "hashtag": "",
-      "sobre": "A Receita Federal lançou um novo concurso com 146 vagas efetivas para cargos de auditor-fiscal e analista-tributário. As oportunidades são de nível superior, com salário de até R$ 24 mil.As inscrições terão início na próxima segunda-feira, 21, e ficarão disponíveis até o início de fevereiro de 2027.",
+      "sobre": "Audo Faleiro foi escolhido para substituir Mauro Vieira no comando do Itamaraty no próximo mandato presidencial, reforçando a equipe diplomática de Lula. Audo Faleiro, assessor-chefe adjunto da Assessoria Especial do Presidente, foi escolhido para substituir Mauro Vieira no Ministério das Relações Exteriores.",
       "leitura": "neutro",
-      "uso": "Usar o fato da matéria ligada para abrir o comentário, com o enquadramento do programa, sem repetir o título.",
-      "item_id": "receita-mil-concurso-abre-ate-146-federal-vagas",
+      "uso": "Enquadrar o fato como denúncia dos erros e absurdos do governo e das instituições, sem suavizar, e sem afirmar crime sem condenação.",
+      "item_id": "escolhe-faleiro-lula-itamaraty-proximo-mandato-audo-comandar",
       "apoio_trend": null,
       "sem_materia": false,
       "fonte": {
-        "name": "Zero Hora (GZH)",
-        "url": "https://gauchazh.clicrbs.com.br/viral/noticia/2026/12/receita-federal-divulga-edital-de-novo-concurso-com-146-vagas-e-salarios-de-ate-r-229-mil-cmxt355uw012t01he7czneyf9.html",
+        "name": "A Tarde",
+        "url": "https://atarde.com.br/politica/lula-escolhe-audo-faleiro-para-o-itamaraty-no-lugar-de-mauro-vieira-1413153",
         "camp": "regional",
         "position": "editoria"
       }
     },
     {
       "nome": "CONGRESSO INIMIGO DO POVO",
-      "volume": null,
-      "posicao": 3,
+      "volume": 10919,
+      "posicao": 14,
       "url": "https://x.com/search?q=CONGRESSO%20INIMIGO%20DO%20POVO",
       "politico": true,
       "assunto": "CONGRESSO INIMIGO DO POVO",
@@ -1429,61 +1606,97 @@
       "fonte": null
     },
     {
-      "nome": "Lisa",
-      "volume": 154913,
-      "posicao": 5,
-      "url": "https://x.com/search?q=Lisa",
+      "nome": "Luigi Mangione",
+      "volume": 28041,
+      "posicao": 8,
+      "url": "https://x.com/search?q=Luigi%20Mangione",
       "politico": false,
-      "assunto": "Lisa",
+      "assunto": "Luigi Mangione condenado a mais de 35 anos por assassinato nos EUA",
       "hashtag": "",
-      "sobre": "O termo apareceu entre os assuntos em alta na coleta do X. A origem do movimento não foi confirmada.",
+      "sobre": "Luigi Mangione foi sentenciado por matar o CEO da UnitedHealthcare em 2024; promotores buscavam prisão perpétua. A pena será de 425 meses de prisão e cinco anos de liberdade condicional supervisionada.",
       "leitura": "neutro",
-      "uso": "",
-      "item_id": null,
+      "uso": "Usar o fato da matéria ligada para abrir o comentário, com o enquadramento do programa, sem repetir o título.",
+      "item_id": "prisao-mangione-anos-luigi-assassinato-condenado",
       "apoio_trend": null,
-      "sem_materia": true,
-      "fonte": null
+      "sem_materia": false,
+      "fonte": {
+        "name": "O Globo",
+        "url": "https://oglobo.globo.com/mundo/noticia/2026/12/18/herdeiro-de-imperio-bilionario-acusado-de-matar-ceo-luigi-mangione-e-condenado-em-tribunal-federal-nos-eua.ghtml",
+        "camp": "centro",
+        "position": "editoria"
+      }
     },
     {
-      "nome": "Sara",
-      "volume": 318527,
-      "posicao": 11,
-      "url": "https://x.com/search?q=Sara",
-      "politico": false,
-      "assunto": "Sara",
-      "hashtag": "",
-      "sobre": "O termo apareceu entre os assuntos em alta na coleta do X. A origem do movimento não foi confirmada.",
-      "leitura": "neutro",
-      "uso": "",
-      "item_id": null,
-      "apoio_trend": null,
-      "sem_materia": true,
-      "fonte": null
-    },
-    {
-      "nome": "kristina",
-      "volume": 82386,
-      "posicao": 20,
-      "url": "https://x.com/search?q=kristina",
-      "politico": false,
-      "assunto": "kristina",
-      "hashtag": "",
-      "sobre": "O termo apareceu entre os assuntos em alta na coleta do X. A origem do movimento não foi confirmada.",
-      "leitura": "neutro",
-      "uso": "",
-      "item_id": null,
-      "apoio_trend": null,
-      "sem_materia": true,
-      "fonte": null
-    },
-    {
-      "nome": "#LoversAndGangstersEP8",
-      "volume": 223651,
+      "nome": "Deolane",
+      "volume": null,
       "posicao": 30,
-      "url": "https://x.com/search?q=%23LoversAndGangstersEP8",
+      "url": "https://x.com/search?q=Deolane",
       "politico": false,
-      "assunto": "Lovers And Gangsters EP8",
-      "hashtag": "#LoversAndGangstersEP8",
+      "assunto": "Deolane Bezerra hospitalizada após incêndio em cela de presídio",
+      "hashtag": "",
+      "sobre": "Deolane Bezerra é levada ao hospital após incêndio atingir cela em presídio. A influenciadora digital Deolane Bezerra foi encaminhada ao pronto-socorro de Tupi Paulista, em São Paulo, após um ventilador da penitenciária pegar fogo na noite de quinta-feira.",
+      "leitura": "neutro",
+      "uso": "Usar o fato da matéria ligada para abrir o comentário, com o enquadramento do programa, sem repetir o título.",
+      "item_id": "cela-levada-incendio-atingir-hospital-presidio-bezerra-deola",
+      "apoio_trend": null,
+      "sem_materia": false,
+      "fonte": {
+        "name": "Terra",
+        "url": "https://www.terra.com.br/diversao/gente/filho-de-deolane-bezerra-dispara-contra-justica-e-faz-apelo-pela-mae-nao-exigimos-privilegios,59469669c9c962bf088e4a2b2f28f929k8296qv7.html",
+        "camp": "centro",
+        "position": "editoria"
+      }
+    },
+    {
+      "nome": "Rodrigo Caetano",
+      "volume": null,
+      "posicao": 3,
+      "url": "https://x.com/search?q=Rodrigo%20Caetano",
+      "politico": false,
+      "assunto": "Botafogo avança para contratar Rodrigo Caetano para SAF",
+      "hashtag": "",
+      "sobre": "Atlético pode perder Rodrigo Caetano para o Botafogo. Ex-coordenador executivo geral da CBF se animou com o projeto de reestruturação apresentado pelo clube carioca e avançou nas conversas.",
+      "leitura": "neutro",
+      "uso": "Usar o fato da matéria ligada para abrir o comentário, com o enquadramento do programa, sem repetir o título.",
+      "item_id": "futebol-rodrigo-contratar-avanca-saf-forte-homem-botafogo",
+      "apoio_trend": null,
+      "sem_materia": false,
+      "fonte": {
+        "name": "O Dia",
+        "url": "https://odia.ig.com.br/esporte/botafogo/2026/12/7333126-rodrigo-caetano-se-aproxima-de-acerto-com-botafogo.html",
+        "camp": "rio",
+        "position": "editoria"
+      }
+    },
+    {
+      "nome": "Jefte",
+      "volume": null,
+      "posicao": 17,
+      "url": "https://x.com/search?q=Jefte",
+      "politico": false,
+      "assunto": "Jefté do Palmeiras suspenso por dois anos por doping",
+      "hashtag": "",
+      "sobre": "Jefté testou positivo para furosemida, substância proibida, e foi punido com suspensão de dois anos apesar da defesa alegar ingestão acidental. Defesa alegou ingestão acidental, mas tribunal manteve a punição.",
+      "leitura": "neutro",
+      "uso": "Comentar o resultado esportivo a partir da matéria ligada, sem puxar outro assunto.",
+      "item_id": "doping-lateral-suspenso-palmeiras-dois-jefte-anos",
+      "apoio_trend": null,
+      "sem_materia": false,
+      "fonte": {
+        "name": "CartaCapital",
+        "url": "https://www.cartacapital.com.br/esporte/jogador-do-palmeiras-e-suspenso-por-dois-anos-apos-condenacao-por-doping/",
+        "camp": "esquerda",
+        "position": "editoria"
+      }
+    },
+    {
+      "nome": "#ExercitoDoLulaContraMentiras",
+      "volume": null,
+      "posicao": 4,
+      "url": "https://x.com/search?q=%23ExercitoDoLulaContraMentiras",
+      "politico": true,
+      "assunto": "Exercito Do Lula Contra Mentiras",
+      "hashtag": "#ExercitoDoLulaContraMentiras",
       "sobre": "O termo apareceu entre os assuntos em alta na coleta do X. A origem do movimento não foi confirmada.",
       "leitura": "neutro",
       "uso": "",
@@ -1491,163 +1704,159 @@
       "apoio_trend": null,
       "sem_materia": true,
       "fonte": null
+    },
+    {
+      "nome": "#LulaBrasilComFuturo",
+      "volume": null,
+      "posicao": 6,
+      "url": "https://x.com/search?q=%23LulaBrasilComFuturo",
+      "politico": true,
+      "assunto": "Motorista morto na Av. Brasil esteve com filho horas antes do crime",
+      "hashtag": "#LulaBrasilComFuturo",
+      "sobre": "Jorge Ricardo da Cruz Júnior foi enterrado em Belford Roxo; pai e filho planejavam comprar presentes de Natal antes do assassinato.",
+      "leitura": "neutro",
+      "uso": "Usar o fato da matéria ligada para abrir o comentário, com o enquadramento do programa, sem repetir o título.",
+      "item_id": null,
+      "apoio_trend": {
+        "title": "Motorista morto na Av. Brasil esteve com filho horas antes do crime",
+        "summary": "Jorge Ricardo da Cruz Júnior foi enterrado nesta sexta-feira, em Belford Roxo; pai e filho planejavam comprar os presentes de Natal",
+        "fonte": {
+          "name": "O Dia",
+          "url": "https://odia.ig.com.br/rio-de-janeiro/2026/12/7333193-motorista-morto-na-av-brasil-esteve-com-filho-horas-antes-do-crime.html"
+        }
+      },
+      "sem_materia": false,
+      "fonte": {
+        "name": "O Dia",
+        "url": "https://odia.ig.com.br/rio-de-janeiro/2026/12/7333193-motorista-morto-na-av-brasil-esteve-com-filho-horas-antes-do-crime.html"
+      }
     }
   ],
   "x_trends_lista": [
     {
-      "nome": "caroline",
-      "volume": 30948,
-      "url": "https://x.com/search?q=caroline",
+      "nome": "Admar",
+      "volume": null,
+      "url": "https://x.com/search?q=Admar",
       "politico": false
     },
     {
-      "nome": "#ASuddenEvent",
+      "nome": "Richarlison",
       "volume": null,
-      "url": "https://x.com/search?q=%23ASuddenEvent",
+      "url": "https://x.com/search?q=Richarlison",
+      "politico": false
+    },
+    {
+      "nome": "Rodrigo Caetano",
+      "volume": null,
+      "url": "https://x.com/search?q=Rodrigo%20Caetano",
+      "politico": false
+    },
+    {
+      "nome": "#ExercitoDoLulaContraMentiras",
+      "volume": null,
+      "url": "https://x.com/search?q=%23ExercitoDoLulaContraMentiras",
+      "politico": true
+    },
+    {
+      "nome": "Brasil Sorridente",
+      "volume": null,
+      "url": "https://x.com/search?q=Brasil%20Sorridente",
+      "politico": false
+    },
+    {
+      "nome": "#LulaBrasilComFuturo",
+      "volume": null,
+      "url": "https://x.com/search?q=%23LulaBrasilComFuturo",
+      "politico": true
+    },
+    {
+      "nome": "Samsung",
+      "volume": 27733,
+      "url": "https://x.com/search?q=Samsung",
+      "politico": false
+    },
+    {
+      "nome": "Luigi Mangione",
+      "volume": 28041,
+      "url": "https://x.com/search?q=Luigi%20Mangione",
+      "politico": false
+    },
+    {
+      "nome": "Nelson Rubens",
+      "volume": null,
+      "url": "https://x.com/search?q=Nelson%20Rubens",
+      "politico": false
+    },
+    {
+      "nome": "ethel cain",
+      "volume": null,
+      "url": "https://x.com/search?q=ethel%20cain",
+      "politico": false
+    },
+    {
+      "nome": "LULA CONFIO E APOIO",
+      "volume": null,
+      "url": "https://x.com/search?q=LULA%20CONFIO%20E%20APOIO",
+      "politico": true
+    },
+    {
+      "nome": "Pedro Daniel",
+      "volume": null,
+      "url": "https://x.com/search?q=Pedro%20Daniel",
+      "politico": false
+    },
+    {
+      "nome": "Mirtes",
+      "volume": null,
+      "url": "https://x.com/search?q=Mirtes",
       "politico": false
     },
     {
       "nome": "CONGRESSO INIMIGO DO POVO",
-      "volume": null,
+      "volume": 10919,
       "url": "https://x.com/search?q=CONGRESSO%20INIMIGO%20DO%20POVO",
       "politico": true
+    },
+    {
+      "nome": "Jinshi",
+      "volume": 43591,
+      "url": "https://x.com/search?q=Jinshi",
+      "politico": false
+    },
+    {
+      "nome": "liz macedo",
+      "volume": 20843,
+      "url": "https://x.com/search?q=liz%20macedo",
+      "politico": false
+    },
+    {
+      "nome": "Jefte",
+      "volume": null,
+      "url": "https://x.com/search?q=Jefte",
+      "politico": false
+    },
+    {
+      "nome": "Matheus Gonçalves",
+      "volume": null,
+      "url": "https://x.com/search?q=Matheus%20Gon%C3%A7alves",
+      "politico": false
+    },
+    {
+      "nome": "#WeLoveYouNamjoon",
+      "volume": null,
+      "url": "https://x.com/search?q=%23WeLoveYouNamjoon",
+      "politico": false
+    },
+    {
+      "nome": "Artur",
+      "volume": 13087,
+      "url": "https://x.com/search?q=Artur",
+      "politico": false
     },
     {
       "nome": "Bruno Rodrigues",
       "volume": null,
       "url": "https://x.com/search?q=Bruno%20Rodrigues",
-      "politico": false
-    },
-    {
-      "nome": "Lisa",
-      "volume": 154913,
-      "url": "https://x.com/search?q=Lisa",
-      "politico": false
-    },
-    {
-      "nome": "Elain",
-      "volume": 13759,
-      "url": "https://x.com/search?q=Elain",
-      "politico": false
-    },
-    {
-      "nome": "Jinshi",
-      "volume": 26163,
-      "url": "https://x.com/search?q=Jinshi",
-      "politico": false
-    },
-    {
-      "nome": "Lucas Barbosa",
-      "volume": null,
-      "url": "https://x.com/search?q=Lucas%20Barbosa",
-      "politico": false
-    },
-    {
-      "nome": "liz macedo",
-      "volume": 13516,
-      "url": "https://x.com/search?q=liz%20macedo",
-      "politico": false
-    },
-    {
-      "nome": "Feyre",
-      "volume": null,
-      "url": "https://x.com/search?q=Feyre",
-      "politico": false
-    },
-    {
-      "nome": "Sara",
-      "volume": 318527,
-      "url": "https://x.com/search?q=Sara",
-      "politico": false
-    },
-    {
-      "nome": "Hércules",
-      "volume": null,
-      "url": "https://x.com/search?q=H%C3%A9rcules",
-      "politico": false
-    },
-    {
-      "nome": "Rhys",
-      "volume": 12673,
-      "url": "https://x.com/search?q=Rhys",
-      "politico": false
-    },
-    {
-      "nome": "big thief",
-      "volume": null,
-      "url": "https://x.com/search?q=big%20thief",
-      "politico": false
-    },
-    {
-      "nome": "James Blake",
-      "volume": null,
-      "url": "https://x.com/search?q=James%20Blake",
-      "politico": false
-    },
-    {
-      "nome": "vince staples",
-      "volume": null,
-      "url": "https://x.com/search?q=vince%20staples",
-      "politico": false
-    },
-    {
-      "nome": "#RicharlisonNoVasco",
-      "volume": null,
-      "url": "https://x.com/search?q=%23RicharlisonNoVasco",
-      "politico": false
-    },
-    {
-      "nome": "orville peck",
-      "volume": null,
-      "url": "https://x.com/search?q=orville%20peck",
-      "politico": false
-    },
-    {
-      "nome": "jodie",
-      "volume": null,
-      "url": "https://x.com/search?q=jodie",
-      "politico": false
-    },
-    {
-      "nome": "kristina",
-      "volume": 82386,
-      "url": "https://x.com/search?q=kristina",
-      "politico": false
-    },
-    {
-      "nome": "beth gibbons",
-      "volume": null,
-      "url": "https://x.com/search?q=beth%20gibbons",
-      "politico": false
-    },
-    {
-      "nome": "Fachin",
-      "volume": 12662,
-      "url": "https://x.com/search?q=Fachin",
-      "politico": false
-    },
-    {
-      "nome": "Maomao",
-      "volume": 31660,
-      "url": "https://x.com/search?q=Maomao",
-      "politico": false
-    },
-    {
-      "nome": "Ancelotti",
-      "volume": null,
-      "url": "https://x.com/search?q=Ancelotti",
-      "politico": false
-    },
-    {
-      "nome": "Alabama Shakes",
-      "volume": null,
-      "url": "https://x.com/search?q=Alabama%20Shakes",
-      "politico": false
-    },
-    {
-      "nome": "C6 Fest",
-      "volume": null,
-      "url": "https://x.com/search?q=C6%20Fest",
       "politico": false
     },
     {
@@ -1657,23 +1866,53 @@
       "politico": false
     },
     {
-      "nome": "Sextou",
+      "nome": "Maomao",
+      "volume": 46540,
+      "url": "https://x.com/search?q=Maomao",
+      "politico": false
+    },
+    {
+      "nome": "Pombo",
       "volume": null,
-      "url": "https://x.com/search?q=Sextou",
+      "url": "https://x.com/search?q=Pombo",
       "politico": false
     },
     {
-      "nome": "Ramon",
-      "volume": 49976,
-      "url": "https://x.com/search?q=Ramon",
+      "nome": "Código de Convite",
+      "volume": null,
+      "url": "https://x.com/search?q=C%C3%B3digo%20de%20Convite",
       "politico": false
     },
     {
-      "nome": "#LoversAndGangstersEP8",
-      "volume": 223651,
-      "url": "https://x.com/search?q=%23LoversAndGangstersEP8",
+      "nome": "Lucas Barbosa",
+      "volume": null,
+      "url": "https://x.com/search?q=Lucas%20Barbosa",
+      "politico": false
+    },
+    {
+      "nome": "Recuperação Judicial",
+      "volume": null,
+      "url": "https://x.com/search?q=Recupera%C3%A7%C3%A3o%20Judicial",
+      "politico": false
+    },
+    {
+      "nome": "São Bernardo",
+      "volume": null,
+      "url": "https://x.com/search?q=S%C3%A3o%20Bernardo",
+      "politico": false
+    },
+    {
+      "nome": "Ancelotti",
+      "volume": null,
+      "url": "https://x.com/search?q=Ancelotti",
+      "politico": false
+    },
+    {
+      "nome": "Deolane",
+      "volume": null,
+      "url": "https://x.com/search?q=Deolane",
       "politico": false
     }
   ],
-  "portais_na_coleta": 54
+  "portais_na_coleta": 55
 }
