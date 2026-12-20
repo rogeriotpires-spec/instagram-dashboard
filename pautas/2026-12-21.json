@@ -1,0 +1,222 @@
+{
+  "date": "2026-12-21",
+  "weekday": "Seg",
+  "generated": "2026-12-20T19:40:47-03:00",
+  "summary": "Lula escolhe Audo Faleiro para o Itamaraty e mantém três ministros; posse de Lula terá shows com artistas polêmicos; operação Lei Seca no Rio ganha reforço tecnológico; destaque para casos de violência no RJ e situação delicada de atleta brasileiro no exterior.",
+  "agenda": [
+    {
+      "time": "7h",
+      "text": "Comentário sobre a escolha de Audo Faleiro para o Ministério das Relações Exteriores",
+      "source": {
+        "name": "Revista Oeste",
+        "url": "https://revistaoeste.com/politica/lula-escolhe-audo-faleiro-para-comandar-o-itamaraty/"
+      }
+    },
+    {
+      "time": "8h",
+      "text": "Análise política da permanência de ministros e da programação da posse de Lula",
+      "source": {
+        "name": "O Globo",
+        "url": "https://oglobo.globo.com/politica/noticia/2026/12/20/janja-anuncia-que-posse-de-lula-tera-shows-de-ney-matogrosso-pablo-vittar-e-alceu-valenca.ghtml"
+      }
+    }
+  ],
+  "slots": [
+    {
+      "time": "07h",
+      "type": "r",
+      "kind": "Política atual",
+      "options": [
+        {
+          "title": "Lula escolhe Audo Faleiro para o Itamaraty e mantém três ministros",
+          "tone": "contundente",
+          "fact": "O presidente Lula anunciou o diplomata Audo Faleiro como novo chanceler, substituindo Mauro Vieira, e confirmou a permanência de Margareth Menezes, Esther Dweck e Luiz Marinho em seus ministérios.",
+          "sources": [
+            {
+              "name": "Revista Oeste",
+              "url": "https://revistaoeste.com/politica/lula-escolhe-audo-faleiro-para-comandar-o-itamaraty/"
+            }
+          ],
+          "caption": "Lula mantém velhas figuras e aposta em Audo Faleiro para o Itamaraty. O que esperar dessa mudança?",
+          "risk": "baixo",
+          "risk_note": "Fato confirmado por fontes oficiais, sem acusações.",
+          "timeline": {
+            "rende": true,
+            "angle": "Análise crítica da equipe ministerial de Lula e seus impactos para o Brasil."
+          },
+          "duration": "60",
+          "hooks": [
+            "Novo chanceler, velhas práticas?",
+            "O que muda com Audo Faleiro?"
+          ],
+          "script": "Lula escolheu Audo Faleiro para comandar o Itamaraty a partir de janeiro de 2027, mantendo três ministros polêmicos. Essa equipe mostra o compromisso do governo com a velha política e a continuidade de erros. O que isso significa para o Brasil? Envie sua opinião.",
+          "screen_text": [
+            "Lula anuncia novo chanceler",
+            "Audo Faleiro assume Itamaraty",
+            "Três ministros são mantidos"
+          ]
+        },
+        {
+          "title": "Brasileiro é sequestrado no Paraguai e criminosos exigem US$ 100 mil de resgate",
+          "tone": "contundente",
+          "fact": "Um produtor rural brasileiro foi sequestrado no Paraguai e ficou 12 horas em cativeiro; criminosos pediram US$ 100 mil de resgate e dois suspeitos foram presos.",
+          "sources": [
+            {
+              "name": "Pleno.News",
+              "url": "https://pleno.news/mundo/brasileiro-e-sequestrado-no-paraguai-e-criminosos-exigem-us-100-mil-de-resgate-2-sao-presos.html"
+            }
+          ],
+          "caption": "Criminosos no Paraguai exigem resgate milionário por brasileiro sequestrado. Segurança em xeque?",
+          "risk": "baixo",
+          "risk_note": "Informação oficial das autoridades paraguaias, sem acusações indevidas.",
+          "timeline": {
+            "rende": false,
+            "motivo": "Notícia de segurança internacional com impacto para brasileiros."
+          },
+          "duration": "30",
+          "hooks": [
+            "Segurança na fronteira em risco?",
+            "Brasil reage ao sequestro?"
+          ],
+          "script": "Um produtor rural brasileiro foi sequestrado no Paraguai e mantido em cativeiro por 12 horas. Os criminosos exigiram US$ 100 mil de resgate. Dois suspeitos já foram presos. Esse caso expõe a vulnerabilidade da segurança na região. O que o governo faz para proteger nossos cidadãos? Comente.",
+          "screen_text": [
+            "Brasileiro sequestrado no Paraguai",
+            "Criminosos pedem US$ 100 mil",
+            "Dois suspeitos presos"
+          ]
+        }
+      ]
+    },
+    {
+      "time": "08h",
+      "type": "r",
+      "kind": "Análise política",
+      "options": [
+        {
+          "title": "Posse de Lula terá shows de Ney Matogrosso, Pabllo Vittar e Alceu Valença",
+          "tone": "irônico",
+          "fact": "A primeira-dama Janja anunciou que a posse de Lula contará com shows de artistas como Ney Matogrosso, Pabllo Vittar e Alceu Valença, entre outros nomes da música popular.",
+          "sources": [
+            {
+              "name": "O Globo",
+              "url": "https://oglobo.globo.com/politica/noticia/2026/12/20/janja-anuncia-que-posse-de-lula-tera-shows-de-ney-matogrosso-pablo-vittar-e-alceu-valenca.ghtml"
+            }
+          ],
+          "caption": "A festa da posse de Lula terá artistas que dividem opiniões. Qual a sua reação?",
+          "risk": "baixo",
+          "risk_note": "Fato público e confirmado pela primeira-dama.",
+          "timeline": {
+            "rende": true,
+            "angle": "Crítica ao uso de recursos públicos para eventos com artistas controversos na posse."
+          },
+          "duration": "60",
+          "hooks": [
+            "Posse ou espetáculo?",
+            "Gasto público questionável?"
+          ],
+          "script": "A posse de Lula terá shows de Ney Matogrosso, Pabllo Vittar e Alceu Valença, anunciados pela primeira-dama Janja. Enquanto o país enfrenta desafios, o governo investe em uma festa com artistas que dividem opiniões. Isso é prioridade? Mande sua opinião.",
+          "screen_text": [
+            "Shows na posse de Lula",
+            "Ney Matogrosso e Pabllo Vittar",
+            "Festa ou gasto indevido?"
+          ]
+        },
+        {
+          "title": "Lula mantém Margareth Menezes, Esther Dweck e Luiz Marinho na equipe ministerial",
+          "tone": "contundente",
+          "fact": "Lula confirmou a permanência de Margareth Menezes na Cultura, Esther Dweck na Gestão e Inovação e Luiz Marinho no Trabalho, mantendo a equipe ministerial que já acumula críticas.",
+          "sources": [
+            {
+              "name": "Gazeta do Povo",
+              "url": "https://www.gazetadopovo.com.br/republica/margareth-menezes-esther-dweck-luiz-marinho-permanecem-lula-4/"
+            }
+          ],
+          "caption": "Lula insiste em manter ministros que não entregam resultados. E o Brasil sofre com isso?",
+          "risk": "baixo",
+          "risk_note": "Declaração oficial do presidente confirmada em live.",
+          "timeline": {
+            "rende": true,
+            "angle": "Análise da continuidade ministerial e seus efeitos negativos para o país."
+          },
+          "duration": "60",
+          "hooks": [
+            "Velha política em ação?",
+            "Ministros que não entregam?"
+          ],
+          "script": "Lula decidiu manter Margareth Menezes, Esther Dweck e Luiz Marinho em seus ministérios, ignorando críticas e a necessidade de renovação. Essa escolha mostra o apego ao passado e a falta de compromisso com mudanças reais. O que você acha dessa decisão? Participe.",
+          "screen_text": [
+            "Ministros mantidos por Lula",
+            "Margareth Menezes e outros",
+            "Continuidade da velha política"
+          ]
+        }
+      ]
+    },
+    {
+      "time": "Noite",
+      "type": "r",
+      "kind": "Debate político",
+      "options": [
+        {
+          "title": "Casos de violência no RJ e desafios da segurança pública",
+          "tone": "contundente",
+          "fact": "Um policial militar de São Paulo matou a esposa a tiros na Baixada Fluminense e depois atentou contra a própria vida; o caso é investigado como feminicídio e expõe a crise da segurança no Rio.",
+          "sources": [
+            {
+              "name": "CNN Brasil",
+              "url": "https://www.cnnbrasil.com.br/nacional/sudeste/rj/pm-de-sao-paulo-mata-esposa-a-tiros-na-baixada-fluminense/"
+            }
+          ],
+          "caption": "Violência doméstica e insegurança no RJ: até quando o descaso vai continuar?",
+          "risk": "baixo",
+          "risk_note": "Fato confirmado pela polícia e noticiado por veículos confiáveis.",
+          "timeline": {
+            "rende": true,
+            "angle": "Debate sobre segurança pública e violência doméstica no Rio de Janeiro."
+          },
+          "duration": "60",
+          "hooks": [
+            "Violência no RJ sem controle?",
+            "O que falta para a segurança?"
+          ],
+          "script": "Um policial militar de São Paulo matou a esposa a tiros na Baixada Fluminense e tentou suicídio. O caso é mais um exemplo da violência que assola o Rio e a falência da segurança pública. Como a sociedade e o governo devem reagir? Envie seu comentário.",
+          "screen_text": [
+            "PM mata esposa no RJ",
+            "Feminicídio na Baixada",
+            "Crise na segurança pública"
+          ]
+        },
+        {
+          "title": "Lesão grave de atleta brasileiro no exterior preocupa torcida",
+          "tone": "sóbrio",
+          "fact": "O atacante Arthur Sales, do Mamelodi Sundowns, sofreu uma grave lesão na cabeça durante treino na África do Sul e passou por cirurgia de emergência na Cidade do Cabo.",
+          "sources": [
+            {
+              "name": "Estadão",
+              "url": "https://www.estadao.com.br/esportes/futebol/brasileiro-do-mamelodi-sundowns-sofre-lesao-grave-na-cabeca-e-passa-por-cirurgia-de-emergencia/"
+            }
+          ],
+          "caption": "Arthur Sales luta pela recuperação após grave acidente. Torcida está em oração.",
+          "risk": "baixo",
+          "risk_note": "Informação oficial do clube e hospital.",
+          "timeline": {
+            "rende": false,
+            "motivo": "Notícia de saúde e solidariedade ao atleta brasileiro."
+          },
+          "duration": "30",
+          "hooks": [
+            "Força, Arthur Sales!",
+            "Recuperação rápida, atleta!"
+          ],
+          "script": "O atacante brasileiro Arthur Sales sofreu uma grave lesão na cabeça durante treino na África do Sul e foi submetido a cirurgia de emergência. A torcida está na expectativa pela recuperação do atleta. Vamos enviar força para ele.",
+          "screen_text": [
+            "Atacante Arthur Sales",
+            "Lesão grave na cabeça",
+            "Cirurgia de emergência"
+          ]
+        }
+      ]
+    }
+  ],
+  "excluidos": []
+}
