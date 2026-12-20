@@ -1,6 +1,22 @@
 {
-  "atualizado": "2026-12-19T23:06:13.535093+00:00",
+  "atualizado": "2026-12-20T05:10:06.168784+00:00",
   "items": [
+    {
+      "titulo_original": "Atividade económica do Brasil com queda de 4,11% em 2015",
+      "veiculo": "RTP",
+      "pais": "Portugal",
+      "tema": "Contas públicas e economia",
+      "publicado_em": "2026-12-19T22:47:31+00:00",
+      "url": "https://www.rtp.pt/noticias/economia/atividade-economica-do-brasil-com-queda-de-4-11-em-2015_n897125",
+      "titulo": "Atividade econômica do Brasil com queda de 4,11% em 2015",
+      "resumo": "A atividade econômica do Brasil caiu 4,11% em 2015, segundo o Índice de Atividade Econômica do Banco Central (IBC-Br), marcando o pior resultado em 25 anos e indicando uma profunda recessão no país.",
+      "fontes_resumo": [
+        {
+          "name": "RTP",
+          "url": "https://www.rtp.pt/noticias/economia/atividade-economica-do-brasil-com-queda-de-4-11-em-2015_n897125"
+        }
+      ]
+    },
     {
       "titulo_original": "Governo brasileiro propõe adiar por dois meses entrada em vigor da reforma fiscal",
       "veiculo": "Observador",
@@ -88,18 +104,37 @@
           "url": "https://www.rtp.pt/noticias/mundo/desflorestacao-na-amazonia-brasileira-diminui-22-3-no-acumulado-anual_n1528425"
         }
       ]
-    },
-    {
-      "titulo_original": "Business Monitor prevê que economia do Brasil vá regredir 0,5%",
-      "veiculo": "RTP",
-      "pais": "Portugal",
-      "tema": "Contas públicas e economia",
-      "publicado_em": "2026-12-18T11:58:37+00:00",
-      "url": "https://www.rtp.pt/noticias/mundo/business-monitor-preve-que-economia-do-brasil-va-regredir-0-5_n820500",
-      "titulo": "Business Monitor prevê que economia do Brasil vá regredir 0,5%"
     }
   ],
   "cards": [
+    {
+      "id": "brasil-no-exterior-4fb1156723fad9f1",
+      "segment": "brasil-no-exterior",
+      "title": "Atividade econômica do Brasil com queda de 4,11% em 2015",
+      "summary": "A atividade econômica do Brasil caiu 4,11% em 2015, segundo o Índice de Atividade Econômica do Banco Central (IBC-Br), marcando o pior resultado em 25 anos e indicando uma profunda recessão no país.",
+      "scores": {
+        "cobertura": 2.0,
+        "destaque": 5,
+        "persistencia": 4,
+        "peso_voce": 6
+      },
+      "score": 4.1,
+      "outlets": [
+        {
+          "name": "RTP",
+          "url": "https://www.rtp.pt/noticias/economia/atividade-economica-do-brasil-com-queda-de-4-11-em-2015_n897125",
+          "camp": "internacional",
+          "pais": "Portugal"
+        }
+      ],
+      "latest_source_at": "2026-12-19T22:47:31+00:00",
+      "fontes_resumo": [
+        {
+          "name": "RTP",
+          "url": "https://www.rtp.pt/noticias/economia/atividade-economica-do-brasil-com-queda-de-4-11-em-2015_n897125"
+        }
+      ]
+    },
     {
       "id": "brasil-no-exterior-daeafc24cc994675",
       "segment": "brasil-no-exterior",
@@ -1269,6 +1304,34 @@
       }
     ],
     "2026-12-19-19h": [
+      {
+        "id": "brasil-no-exterior-4fb1156723fad9f1",
+        "segment": "brasil-no-exterior",
+        "title": "Atividade econômica do Brasil com queda de 4,11% em 2015",
+        "summary": "A atividade econômica do Brasil caiu 4,11% em 2015, segundo o Índice de Atividade Econômica do Banco Central (IBC-Br), marcando o pior resultado em 25 anos e indicando uma profunda recessão no país.",
+        "scores": {
+          "cobertura": 2.0,
+          "destaque": 5,
+          "persistencia": 4,
+          "peso_voce": 6
+        },
+        "score": 4.1,
+        "outlets": [
+          {
+            "name": "RTP",
+            "url": "https://www.rtp.pt/noticias/economia/atividade-economica-do-brasil-com-queda-de-4-11-em-2015_n897125",
+            "camp": "internacional",
+            "pais": "Portugal"
+          }
+        ],
+        "latest_source_at": "2026-12-19T22:47:31+00:00",
+        "fontes_resumo": [
+          {
+            "name": "RTP",
+            "url": "https://www.rtp.pt/noticias/economia/atividade-economica-do-brasil-com-queda-de-4-11-em-2015_n897125"
+          }
+        ]
+      },
       {
         "id": "brasil-no-exterior-daeafc24cc994675",
         "segment": "brasil-no-exterior",
