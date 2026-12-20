@@ -1,6 +1,22 @@
 {
-  "atualizado": "2026-12-20T05:10:06.168784+00:00",
+  "atualizado": "2026-12-20T14:36:37.681436+00:00",
   "items": [
+    {
+      "titulo_original": "A water crisis in the Amazon tests Brazil’s reliance on hydropower as data centers expand",
+      "veiculo": "The Washington Post",
+      "pais": "Estados Unidos",
+      "tema": "Meio ambiente",
+      "publicado_em": "2026-12-20T14:16:56+00:00",
+      "url": "https://www.washingtonpost.com/world/2026/12/20/brazil-amazon-rainforest-belo-monte-electricity-hydropower-xingu-river/d9f7a386-fc7d-11f1-80de-af242cb53285_story.html",
+      "titulo": "Uma crise hídrica na Amazônia testa a dependência do Brasil em hidrelétricas com a expansão dos centros de dados",
+      "resumo": "A usina hidrelétrica Belo Monte, na Amazônia brasileira, está no centro de uma disputa sobre o uso da água, evidenciando a crise hídrica na região e a dependência do Brasil em hidrelétricas com a expansão dos centros de dados.",
+      "fontes_resumo": [
+        {
+          "name": "The Washington Post",
+          "url": "https://www.washingtonpost.com/world/2026/12/20/brazil-amazon-rainforest-belo-monte-electricity-hydropower-xingu-river/d9f7a386-fc7d-11f1-80de-af242cb53285_story.html"
+        }
+      ]
+    },
     {
       "titulo_original": "Atividade económica do Brasil com queda de 4,11% em 2015",
       "veiculo": "RTP",
@@ -16,6 +32,15 @@
           "url": "https://www.rtp.pt/noticias/economia/atividade-economica-do-brasil-com-queda-de-4-11-em-2015_n897125"
         }
       ]
+    },
+    {
+      "titulo_original": "Economia do Brasil cresceu 3,4% em 2024",
+      "veiculo": "RTP",
+      "pais": "Portugal",
+      "tema": "Contas públicas e economia",
+      "publicado_em": "2026-12-19T22:47:31+00:00",
+      "url": "https://www.rtp.pt/noticias/economia/economia-do-brasil-cresceu-3-4-em-2024_n1639090",
+      "titulo": "Economia do Brasil cresceu 3,4% em 2024"
     },
     {
       "titulo_original": "Governo brasileiro propõe adiar por dois meses entrada em vigor da reforma fiscal",
@@ -79,34 +104,37 @@
       "publicado_em": "2026-12-18T20:47:18+00:00",
       "url": "https://www.lanacion.com.ar/agencias/brasil-proyecta-que-la-deuda-federal-aumente-hasta-un-16-en-2027-nid18122026/",
       "titulo": "Brasil projeta que a dívida federal aumente até 16% em 2027"
-    },
-    {
-      "titulo_original": "Lula to Tap Close Adviser as Foreign Minister Amid Trump Dispute",
-      "veiculo": "Bloomberg",
-      "pais": "Estados Unidos",
-      "tema": "Transparência e instituições",
-      "publicado_em": "2026-12-18T20:11:04+00:00",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-18/lula-to-tap-close-adviser-as-foreign-minister-amid-trump-dispute",
-      "titulo": "Lula deve nomear assessor próximo como Ministro das Relações Exteriores em meio a disputa com Trump"
-    },
-    {
-      "titulo_original": "Desflorestação na Amazónia brasileira diminui 22,3% no acumulado anual",
-      "veiculo": "RTP",
-      "pais": "Portugal",
-      "tema": "Meio ambiente",
-      "publicado_em": "2026-12-18T11:58:37+00:00",
-      "url": "https://www.rtp.pt/noticias/mundo/desflorestacao-na-amazonia-brasileira-diminui-22-3-no-acumulado-anual_n1528425",
-      "titulo": "Desmatamento na Amazônia brasileira diminui 22,3% no acumulado anual",
-      "resumo": "A taxa oficial de desmatamento na Amazônia brasileira caiu 22,3% entre agosto de 2022 e julho de 2023, totalizando 9.001 km², a menor desde 2019, atribuída ao aumento das ações de comando e controle do Ibama.",
-      "fontes_resumo": [
-        {
-          "name": "RTP",
-          "url": "https://www.rtp.pt/noticias/mundo/desflorestacao-na-amazonia-brasileira-diminui-22-3-no-acumulado-anual_n1528425"
-        }
-      ]
     }
   ],
   "cards": [
+    {
+      "id": "brasil-no-exterior-bb7e4da379e5f39e",
+      "segment": "brasil-no-exterior",
+      "title": "Uma crise hídrica na Amazônia testa a dependência do Brasil em hidrelétricas com a expansão dos centros de dados",
+      "summary": "A usina hidrelétrica Belo Monte, na Amazônia brasileira, está no centro de uma disputa sobre o uso da água, evidenciando a crise hídrica na região e a dependência do Brasil em hidrelétricas com a expansão dos centros de dados.",
+      "scores": {
+        "cobertura": 2.0,
+        "destaque": 5,
+        "persistencia": 4,
+        "peso_voce": 6
+      },
+      "score": 4.1,
+      "outlets": [
+        {
+          "name": "The Washington Post",
+          "url": "https://www.washingtonpost.com/world/2026/12/20/brazil-amazon-rainforest-belo-monte-electricity-hydropower-xingu-river/d9f7a386-fc7d-11f1-80de-af242cb53285_story.html",
+          "camp": "internacional",
+          "pais": "Estados Unidos"
+        }
+      ],
+      "latest_source_at": "2026-12-20T14:16:56+00:00",
+      "fontes_resumo": [
+        {
+          "name": "The Washington Post",
+          "url": "https://www.washingtonpost.com/world/2026/12/20/brazil-amazon-rainforest-belo-monte-electricity-hydropower-xingu-river/d9f7a386-fc7d-11f1-80de-af242cb53285_story.html"
+        }
+      ]
+    },
     {
       "id": "brasil-no-exterior-4fb1156723fad9f1",
       "segment": "brasil-no-exterior",
@@ -160,34 +188,6 @@
         {
           "name": "Clarín",
           "url": "https://www.clarin.com/economia/ruptura-mercosur-favorece-integracion-mundo-brasil-argentina_0_oKcPO8H4p6.html"
-        }
-      ]
-    },
-    {
-      "id": "brasil-no-exterior-fb5f9aae4a1f3289",
-      "segment": "brasil-no-exterior",
-      "title": "Desmatamento na Amazônia brasileira diminui 22,3% no acumulado anual",
-      "summary": "A taxa oficial de desmatamento na Amazônia brasileira caiu 22,3% entre agosto de 2022 e julho de 2023, totalizando 9.001 km², a menor desde 2019, atribuída ao aumento das ações de comando e controle do Ibama.",
-      "scores": {
-        "cobertura": 2.0,
-        "destaque": 5,
-        "persistencia": 4,
-        "peso_voce": 6
-      },
-      "score": 4.1,
-      "outlets": [
-        {
-          "name": "RTP",
-          "url": "https://www.rtp.pt/noticias/mundo/desflorestacao-na-amazonia-brasileira-diminui-22-3-no-acumulado-anual_n1528425",
-          "camp": "internacional",
-          "pais": "Portugal"
-        }
-      ],
-      "latest_source_at": "2026-12-18T11:58:37+00:00",
-      "fontes_resumo": [
-        {
-          "name": "RTP",
-          "url": "https://www.rtp.pt/noticias/mundo/desflorestacao-na-amazonia-brasileira-diminui-22-3-no-acumulado-anual_n1528425"
         }
       ]
     }
@@ -1305,6 +1305,34 @@
     ],
     "2026-12-19-19h": [
       {
+        "id": "brasil-no-exterior-bb7e4da379e5f39e",
+        "segment": "brasil-no-exterior",
+        "title": "Uma crise hídrica na Amazônia testa a dependência do Brasil em hidrelétricas com a expansão dos centros de dados",
+        "summary": "A usina hidrelétrica Belo Monte, na Amazônia brasileira, está no centro de uma disputa sobre o uso da água, evidenciando a crise hídrica na região e a dependência do Brasil em hidrelétricas com a expansão dos centros de dados.",
+        "scores": {
+          "cobertura": 2.0,
+          "destaque": 5,
+          "persistencia": 4,
+          "peso_voce": 6
+        },
+        "score": 4.1,
+        "outlets": [
+          {
+            "name": "The Washington Post",
+            "url": "https://www.washingtonpost.com/world/2026/12/20/brazil-amazon-rainforest-belo-monte-electricity-hydropower-xingu-river/d9f7a386-fc7d-11f1-80de-af242cb53285_story.html",
+            "camp": "internacional",
+            "pais": "Estados Unidos"
+          }
+        ],
+        "latest_source_at": "2026-12-20T14:16:56+00:00",
+        "fontes_resumo": [
+          {
+            "name": "The Washington Post",
+            "url": "https://www.washingtonpost.com/world/2026/12/20/brazil-amazon-rainforest-belo-monte-electricity-hydropower-xingu-river/d9f7a386-fc7d-11f1-80de-af242cb53285_story.html"
+          }
+        ]
+      },
+      {
         "id": "brasil-no-exterior-4fb1156723fad9f1",
         "segment": "brasil-no-exterior",
         "title": "Atividade econômica do Brasil com queda de 4,11% em 2015",
@@ -1357,34 +1385,6 @@
           {
             "name": "Clarín",
             "url": "https://www.clarin.com/economia/ruptura-mercosur-favorece-integracion-mundo-brasil-argentina_0_oKcPO8H4p6.html"
-          }
-        ]
-      },
-      {
-        "id": "brasil-no-exterior-fb5f9aae4a1f3289",
-        "segment": "brasil-no-exterior",
-        "title": "Desmatamento na Amazônia brasileira diminui 22,3% no acumulado anual",
-        "summary": "A taxa oficial de desmatamento na Amazônia brasileira caiu 22,3% entre agosto de 2022 e julho de 2023, totalizando 9.001 km², a menor desde 2019, atribuída ao aumento das ações de comando e controle do Ibama.",
-        "scores": {
-          "cobertura": 2.0,
-          "destaque": 5,
-          "persistencia": 4,
-          "peso_voce": 6
-        },
-        "score": 4.1,
-        "outlets": [
-          {
-            "name": "RTP",
-            "url": "https://www.rtp.pt/noticias/mundo/desflorestacao-na-amazonia-brasileira-diminui-22-3-no-acumulado-anual_n1528425",
-            "camp": "internacional",
-            "pais": "Portugal"
-          }
-        ],
-        "latest_source_at": "2026-12-18T11:58:37+00:00",
-        "fontes_resumo": [
-          {
-            "name": "RTP",
-            "url": "https://www.rtp.pt/noticias/mundo/desflorestacao-na-amazonia-brasileira-diminui-22-3-no-acumulado-anual_n1528425"
           }
         ]
       }
