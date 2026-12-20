@@ -1,6 +1,76 @@
 {
   "alerts": [
     {
+      "time": "2026-12-20T17:55:56-03:00",
+      "published": "2026-12-20T15:22:04-03:00",
+      "title": "Lula anuncia Audo Faleiro como novo chanceler e confirma permanência de três ministros",
+      "fact": "O presidente Luiz Inácio Lula da Silva escolheu o diplomata Audo Faleiro para comandar o Ministério das Relações Exteriores a partir de janeiro de 2027. Lula confirmou a substituição do chanceler Mauro Vieira pelo diplomata, um dos principais formuladores da política externa do Palácio do Planalto. Com essa definição, oito integrantes do próximo governo já foram confirmados.",
+      "sources": [
+        {
+          "name": "Brasil 247",
+          "url": "https://www.brasil247.com/poder/diplomata-do-povo-faleiro-deve-promover-agenda-de-mudancas-no-itamaraty/"
+        },
+        {
+          "name": "Revista Oeste",
+          "url": "https://revistaoeste.com/politica/lula-escolhe-audo-faleiro-para-comandar-o-itamaraty/"
+        }
+      ],
+      "suggestion": "Roteiro para teleprompter, edição das 20h",
+      "hook": "Lula troca chanceler e mantém três ministros no governo que assume em 2027",
+      "script": "O presidente Lula anunciou Audo Faleiro como novo chanceler, substituindo Mauro Vieira. Faleiro é diplomata experiente e deve promover mudanças no Itamaraty. Lula confirmou também a permanência de três ministros, consolidando parte da equipe para o próximo governo. O que essa escolha indica para a política externa do Brasil? Vamos analisar.",
+      "timeline": {
+        "rende": "alto",
+        "angle": "esquerda conservadora, destacando a renovação e continuidade no governo Lula"
+      },
+      "image_prompt": "Crie uma ilustração editorial vertical 4:5 (1080x1350), estilo charge política em HQ / graphic novel, traço de nanquim marcado, hachuras e sombreamento chapado, paleta quente e dessaturada. Aparece Luiz Inácio Lula da Silva, presidente, com expressão decidida, e Audo Faleiro, chanceler indicado, em pose de conversa próxima, fundo com o Palácio do Planalto estilizado. No alto, texto branco e pesado: \"Lula anuncia novo chanceler\". Em quadro amarelo, data \"2026\". No rodapé, centralizado, em letras pequenas e discretas: \"Siga\" + ícone do Instagram + \"@rogerrio\" + ícone do X + \"@rogerrioX\". Se não puder retratar essas pessoas, use silhuetas reconhecíveis pelo contexto e mantenha o resto da composição."
+    },
+    {
+      "time": "2026-12-20T17:55:56-03:00",
+      "published": "2026-12-20T15:46:21-03:00",
+      "title": "Brasileiro é sequestrado no Paraguai e criminosos exigem US$ 100 mil de resgate",
+      "fact": "Dois suspeitos foram presos no Paraguai pelo sequestro de um produtor rural brasileiro. A vítima ficou cerca de 12 horas em cativeiro, e os criminosos exigiram resgate de US$ 100 mil. O crime ocorreu na madrugada do dia 7, segundo o Ministério Público do Paraguai.",
+      "sources": [
+        {
+          "name": "Estadão",
+          "url": "https://www.estadao.com.br/brasil/brasileiro-e-sequestrado-no-paraguai-e-criminosos-exigem-us-100-mil-de-resgate-dois-sao-presos-npr/"
+        },
+        {
+          "name": "Pleno.News",
+          "url": "https://pleno.news/mundo/brasileiro-e-sequestrado-no-paraguai-e-criminosos-exigem-us-100-mil-de-resgate-2-sao-presos.html"
+        }
+      ],
+      "suggestion": "Texto para redes sociais e teleprompter, edição das 20h",
+      "hook": "Brasileiro sequestrado no Paraguai: criminosos pedem US$ 100 mil de resgate",
+      "script": "Um produtor rural brasileiro foi sequestrado no Paraguai e ficou 12 horas em cativeiro. Os criminosos exigiram US$ 100 mil de resgate. Dois suspeitos já foram presos pelas autoridades paraguaias. Esse caso reforça a necessidade de maior segurança nas fronteiras e combate ao crime organizado. Como o governo pode agir para proteger brasileiros no exterior?",
+      "timeline": {
+        "rende": "médio",
+        "angle": "ênfase na segurança e combate ao crime transnacional"
+      }
+    },
+    {
+      "time": "2026-12-20T17:55:56-03:00",
+      "published": "2026-12-20T16:01:22-03:00",
+      "title": "Atacante brasileiro Arthur Sales passa por cirurgia de emergência após lesão na cabeça em treino",
+      "fact": "O atacante Arthur Sales, do Mamelodi Sundowns, sofreu um choque de cabeça durante treino na África do Sul. Ele foi hospitalizado e passou por cirurgia de emergência na Cidade do Cabo. O clube informou que o jogador está sob cuidados médicos e pediu privacidade neste momento.",
+      "sources": [
+        {
+          "name": "Estadão",
+          "url": "https://www.estadao.com.br/esportes/futebol/brasileiro-do-mamelodi-sundowns-sofre-lesao-grave-na-cabeca-e-passa-por-cirurgia-de-emergencia/"
+        },
+        {
+          "name": "Brasil 247",
+          "url": "https://www.brasil247.com/esporte/arthur-sales-passa-por-cirurgia-de-emergencia-apos-choque-na-cabeca-em-treino/"
+        }
+      ],
+      "suggestion": "Roteiro para teleprompter, edição das 20h",
+      "hook": "Atacante Arthur Sales passa por cirurgia após grave lesão na cabeça",
+      "script": "O atacante brasileiro Arthur Sales sofreu uma grave lesão na cabeça durante treino do Mamelodi Sundowns, na África do Sul. Ele foi submetido a cirurgia de emergência e está sob cuidados médicos. O clube pediu privacidade para o atleta neste momento delicado. Desejamos rápida recuperação ao jogador. Como o futebol brasileiro pode apoiar seus atletas no exterior?",
+      "timeline": {
+        "rende": "médio",
+        "angle": "solidariedade e atenção à saúde dos atletas brasileiros"
+      }
+    },
+    {
       "time": "2026-12-19T17:55:38-03:00",
       "published": "2026-12-19T16:25:37-03:00",
       "title": "Moraes reduz penas de mais 40 condenados por atos golpistas e total chega a 107",
@@ -658,82 +728,6 @@
       "timeline": {
         "rende": "Alto: assunto dominante do dia, com repercussão nacional e internacional e público cobrando posição.",
         "angle": "Flávio deixou o Brasil depois de a ordem de Moraes reter o passaporte, e os aliados falam em perseguição política enquanto a coletiva em Miami fica marcada para quinta."
-      }
-    },
-    {
-      "time": "2026-10-26T12:58:00-03:00",
-      "title": "Bolsa aciona circuit breaker e dólar dispara 12% a R$ 5,60 após reeleição de Lula",
-      "fact": "Na primeira sessão depois da vitória de Lula no segundo turno, a B3 acionou o circuit breaker na abertura desta segunda (26/10), o primeiro desde março de 2020. O dólar, que fechou a sexta (23) em R$ 4,99, chegou a R$ 5,60, alta de cerca de 12%. Ao retomar os negócios, o Ibovespa caía cerca de 16%, as ações da Petrobras recuavam mais de 10% e as do Banco do Brasil, mais de 30%.",
-      "sources": [
-        {
-          "name": "Gazeta do Povo",
-          "url": "https://www.gazetadopovo.com.br/economia/dolar-dispara-apos-vitoria-de-lula-acompanhe-a-reacao-do-mercado/"
-        },
-        {
-          "name": "Itatiaia",
-          "url": "https://www.itatiaia.com.br/economia/negocios/bolsa-circuit-breaker-dolar-dispara-eleicoes/"
-        },
-        {
-          "name": "Poder360",
-          "url": "https://www.poder360.com.br/"
-        }
-      ],
-      "suggestion": "Reel de reação hoje, entre 14h e 16h, com o número do dólar na tela, e story com a pergunta ao público no fim do dia.",
-      "hook": "A Bolsa travou e o dólar foi a R$ 5,60 no primeiro dia depois da eleição.",
-      "script": "O mercado deu o recado logo na abertura. A Bolsa travou com o circuit breaker, o primeiro desde 2020. O dólar saiu de R$ 4,99 na sexta e foi a R$ 5,60. O Banco do Brasil caiu mais de 30%, a Petrobras, mais de 10%. Isso chega no preço do mercado, no juro e no bolso de quem paga conta. O governo vai ter que explicar como pretende acalmar esse cenário. Você sentiu o dólar no seu bolso? Me conta nos comentários.",
-      "timeline": {
-        "rende": "Alto: reação imediata do mercado ao resultado, assunto dominante do dia e com impacto direto no bolso.",
-        "angle": "O mercado reagiu à reeleição de Lula com circuit breaker e dólar a R$ 5,60, e a conta do cenário que o governo oferece chega ao bolso do brasileiro."
-      }
-    },
-    {
-      "time": "2026-10-20T15:30:00-03:00",
-      "title": "Pesquisa Real Time Big Data dá Flávio Bolsonaro 52% e Lula 48% nos votos válidos no 2º turno",
-      "fact": "Pesquisa Real Time Big Data divulgada nesta terça (20/10) mostra Flávio Bolsonaro (PL) com 52% dos votos válidos e Lula (PT) com 48% no segundo turno, que acontece domingo (25/10). Foram ouvidos 2 mil eleitores por telefone entre 15 e 19 de outubro, com margem de erro de 2 pontos e registro BR-02952/2026 no TSE.",
-      "sources": [
-        {
-          "name": "Tribuna PR",
-          "url": "https://www.tribunapr.com.br/noticias/brasil/5-dias-segundo-turno-pesquisa-mostra-flavio-bolsonaro-4-pontos-frente-lula/"
-        },
-        {
-          "name": "BP Money",
-          "url": "https://bpmoney.com.br/politica/real-time-big-data-flavio-52-lula-48-segundo-turno/"
-        }
-      ],
-      "suggestion": "Reel de reação hoje, entre 17h e 19h, e story com a pergunta ao público logo depois.",
-      "hook": "Cinco dias da eleição e Flávio abre vantagem em mais uma pesquisa.",
-      "script": "Faltam cinco dias para o segundo turno e saiu pesquisa nova. Flávio Bolsonaro tem 52% dos votos válidos. Lula, 48%. É a Real Time Big Data, ouvindo dois mil eleitores entre os dias 15 e 19. A margem é de dois pontos, e o número está registrado no TSE. A campanha chega na reta final com Flávio na frente. Você acha que esse voto vai se confirmar domingo? Responde aqui nos comentários.",
-      "timeline": {
-        "rende": "Alto: reta final do segundo turno, assunto dominante.",
-        "angle": "Flávio chega à última semana à frente, e a pesquisa de rua pesa mais que a militância do PT nas redes."
-      }
-    },
-    {
-      "time": "2026-10-15T12:20:04-03:00",
-      "title": "PF prende deputado estadual eleito Márcio Canella e ex-secretário de Polícia Civil do Rio em operação contra lavagem de R$ 7,6 bilhões",
-      "fact": "Nesta quinta (15/10), a Polícia Federal prendeu o deputado estadual eleito Márcio Canella (União-RJ), segundo mais votado para a Alerj, e o delegado Marcus Amim, ex-secretário estadual de Polícia Civil, na 8ª fase da Operação Unha e Carne. Moraes autorizou seis prisões e 16 buscas, o sequestro de bens e a suspensão de 112 empresas, 96 delas postos de combustíveis. Segundo a PF, a rede lavou R$ 7,6 bilhões em seis anos e Canella fazia a articulação política do grupo. As defesas dizem que só falam após acesso aos autos.",
-      "sources": [
-        {
-          "name": "Poder360",
-          "url": "https://www.poder360.com.br/poder-justica/canella-exercia-funcao-estrategica-em-esquema-de-r-76-bi-diz-pf/"
-        },
-        {
-          "name": "Gazeta do Povo",
-          "url": "https://www.gazetadopovo.com.br/brasil/pf-prende-deputado-eleito-delegado-rj-ligacao-crime-organizado/"
-        },
-        {
-          "name": "Poder360 (decisão de Moraes)",
-          "url": "https://www.poder360.com.br/poder-flash/leia-a-decisao-de-moraes-que-autorizou-a-prisao-de-marcio-canella/"
-        }
-      ],
-      "suggestion": "Reel de reação ainda hoje, entre 14h e 15h, com o que se sabe até agora; imagem realista às 18h com a pergunta sobre crime organizado dentro das instituições do Rio.",
-      "hook": "Um deputado eleito e um ex-secretário de Polícia Civil presos no Rio. A PF fala em R$ 7,6 bilhões lavados em postos de combustível.",
-      "script": "Um deputado eleito e um ex-secretário de Polícia Civil, presos no Rio, na mesma operação. Márcio Canella, o segundo mais votado para a Alerj, e o delegado Marcus Amim. A PF diz que uma rede de postos de combustível lavou R$ 7,6 bilhões em seis anos, com agentes públicos e articulação política. Moraes mandou suspender 112 empresas. Os dois são investigados e as defesas só falam depois de ver os autos. Mas a pergunta fica: quanto do crime organizado já chegou perto do poder no Rio? Você quer que eu acompanhe esse caso aqui? Responde sim ou não nos comentários.",
-      "image_prompt": "Crie uma imagem fotográfica realista, vertical 4:5 (1080x1350), estilo fotojornalismo, de madrugada, fileira de viaturas da Polícia Federal com giroflex ligado diante de um posto de combustível no Rio de Janeiro, bombas ao fundo e fita de isolamento, sem rosto de ninguém reconhecível, pessoas apenas em silhueta e de costas. No alto, em letras condensadas, brancas e pesadas, em caixa alta: \"R$ 7,6 BILHÕES EM POSTOS\". Num quadro amarelo com letras pretas: \"PF prende deputado eleito no Rio\". Faixa vermelha com \"112 empresas suspensas\". Embaixo, frase forte em branco com sublinhado vermelho pincelado: \"Até onde o crime chegou?\". Selo pequeno \"Imagem ilustrativa\" no canto inferior direito. No rodapé, centralizado, em letras pequenas e discretas, em branco com leve transparência: 'Siga' + ícone do Instagram + '@rogerrio' + ícone do X + '@rogerrioX'.",
-      "style": "realista",
-      "timeline": {
-        "rende": true,
-        "angle": "Deputado eleito e ex-secretário de Polícia Civil presos em esquema de R$ 7,6 bilhões com postos de combustível no Rio: o que a operação diz sobre a infiltração do crime organizado na política e na segurança do estado."
       }
     }
   ]
