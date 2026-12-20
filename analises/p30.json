@@ -1,108 +1,109 @@
 {
-  "generated": "2026-12-19T05:40:36-03:00",
+  "generated": "2026-12-20T05:40:36-03:00",
   "dias": 30,
   "period": {
-    "start": "2026-11-19",
-    "end": "2026-12-18"
+    "start": "2026-11-20",
+    "end": "2026-12-19"
   },
-  "compare": "2026-10-20 a 2026-11-18",
-  "headline": "Nos últimos 30 dias até 18/12/2026, você teve 6.421.086 views, 92.763 shares, 20.450 comentários, 13.079 saves e 433.431 likes, com alcance médio diário de 62.459 e contas interagindo em 13.915, queda de 58,7% em views e 71,4% em shares.",
+  "compare": "2026-10-21 a 2026-11-19",
+  "headline": "No último mês, 6.644.935 views e 97.081 shares, queda de 56,7% em views e 69,9% em compartilhamentos.",
   "kpis": [
     {
       "label": "Views recebidas pela conta",
-      "value": "6,42 mi",
-      "delta": "−58,7%",
+      "value": "6,64 mi",
+      "delta": "−56,7%",
       "dir": "down"
     },
     {
       "label": "Novos seguidores",
-      "value": "7.865",
-      "delta": "−74,5%",
+      "value": "8.174",
+      "delta": "−73,4%",
       "dir": "down"
     },
     {
       "label": "Deixaram de seguir",
-      "value": "1.477",
-      "delta": "−23,4%",
+      "value": "1.445",
+      "delta": "−26,4%",
       "dir": "up"
     },
     {
       "label": "Compartilhamentos recebidos",
-      "value": "92.763",
-      "delta": "−71,4%",
+      "value": "97.081",
+      "delta": "−69,9%",
       "dir": "down"
     },
     {
       "label": "Comentários recebidos",
-      "value": "20.450",
-      "delta": "−19,5%",
+      "value": "22.150",
+      "delta": "−12,9%",
       "dir": "down"
     },
     {
       "label": "Salvamentos recebidos",
-      "value": "13.079",
-      "delta": "−73,8%",
+      "value": "14.014",
+      "delta": "−71,7%",
       "dir": "down"
     }
   ],
   "cards": [
     {
       "title": "O que funcionou",
-      "status": "warn",
-      "status_label": "Ajustar",
-      "diagnosis": "Posts como DgtByxsNrri com 954.555 views e 17.654 shares e Df-_XyhsPuG com 524.380 views tiveram bom desempenho, mas a mediana geral de views em reels caiu para 5.680.",
+      "status": "good",
+      "status_label": "Repetir",
+      "diagnosis": "O reel \"A capa de Vossa Excelência é igual à minha.\" (DgtByxsNrri) teve 989.267 views e 18.082 compartilhamentos, sendo o destaque absoluto do período. Posts políticos continuam gerando engajamento.",
       "actions": [
-        "Reforce os temas que geram maior alcance e compartilhamento",
-        "Avalie a frequência de posts para evitar saturação",
-        "Invista em conteúdos que gerem saves e comentários",
-        "Aposte em formatos variados para diversificar o público"
+        "Produza mais reels com temas políticos fortes.",
+        "Invista em conteúdos que gerem muitos compartilhamentos.",
+        "Aposte em vídeos com duração média de 2 minutos.",
+        "Mantenha a frequência de publicações alta."
       ],
       "posts": [
-        "DgtByxsNrri",
-        "Df-_XyhsPuG"
+        "DgtByxsNrri"
       ]
     },
     {
       "title": "O que não funcionou",
       "status": "bad",
       "status_label": "Atenção",
-      "diagnosis": "Queda de 73,8% em saves e 74,5% em novos seguidores. Posts como DhF9mF7tlmS tiveram desempenho muito baixo, indicando necessidade de revisão.",
+      "diagnosis": "Queda forte de 71,7% em saves e 55,2% no alcance médio diário, indicando perda de interesse geral. Posts como \"Engraçadinhos?\" (DhF9mF7tlmS) tiveram desempenho quase nulo.",
       "actions": [
-        "Revise conteúdos com baixo engajamento para ajustes",
-        "Incentive mais salvamentos com chamadas específicas",
-        "Aposte em conteúdos que gerem valor para seguidores",
-        "Monitore a qualidade do conteúdo para evitar perda de interesse"
+        "Revise a estratégia de conteúdo para recuperar alcance.",
+        "Aposte em temas mais variados para ampliar o público.",
+        "Reforce chamadas para salvar posts.",
+        "Analise horários e formatos para otimizar alcance."
       ],
       "posts": [
         "DhF9mF7tlmS"
       ]
     },
     {
-      "title": "Maior queda em alcance médio",
-      "status": "bad",
-      "status_label": "Atenção",
-      "diagnosis": "Alcance médio diário caiu 57%, impactando a visibilidade geral do perfil. A mediana de views por hora mostra queda em horários tradicionais.",
+      "title": "Maior aumento de seguidores",
+      "status": "good",
+      "status_label": "Repetir",
+      "diagnosis": "O post \"Agora sim, ninguém invade minha internet!\" (DgFjjHAt7c_) gerou 32 novos seguidores, mostrando que posts de opinião também atraem público.",
       "actions": [
-        "Ajuste horários de postagem para maximizar alcance",
-        "Use hashtags e parcerias para ampliar visibilidade",
-        "Invista em conteúdos que gerem compartilhamentos",
-        "Analise concorrentes para identificar oportunidades"
-      ],
-      "posts": []
-    },
-    {
-      "title": "Maior queda em shares",
-      "status": "bad",
-      "status_label": "Atenção",
-      "diagnosis": "Shares caíram 71,4%, reduzindo o potencial viral dos posts. Mesmo posts com alto alcance não mantiveram o volume de compartilhamentos.",
-      "actions": [
-        "Crie conteúdos mais compartilháveis e atuais",
-        "Use chamadas para ação específicas para compartilhar",
-        "Analise o timing e formato dos posts para shares",
-        "Aposte em temas polêmicos para estimular compartilhamentos"
+        "Continue postando opiniões relevantes.",
+        "Incentive seguidores a compartilhar o perfil.",
+        "Use legendas que convidem a seguir.",
+        "Promova interações para aumentar seguidores."
       ],
       "posts": [
-        "DgtByxsNrri"
+        "DgFjjHAt7c_"
+      ]
+    },
+    {
+      "title": "Maior queda em compartilhamentos",
+      "status": "bad",
+      "status_label": "Atenção",
+      "diagnosis": "Compartilhamentos caíram 69,9%, impactando a viralização. Posts com baixa performance, como \"Retrospectiva | 07/12\" (Dgqc7_Wttpl), precisam ser repensados.",
+      "actions": [
+        "Evite conteúdos que não geram compartilhamento.",
+        "Teste novos formatos e temas.",
+        "Use chamadas para ação mais claras.",
+        "Analise o público para entender preferências."
+      ],
+      "posts": [
+        "Dgqc7_Wttpl"
       ]
     }
   ]

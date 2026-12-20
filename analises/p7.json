@@ -1,48 +1,48 @@
 {
-  "generated": "2026-12-19T05:40:36-03:00",
+  "generated": "2026-12-20T05:40:36-03:00",
   "dias": 7,
   "period": {
-    "start": "2026-12-12",
-    "end": "2026-12-18"
+    "start": "2026-12-13",
+    "end": "2026-12-19"
   },
-  "compare": "2026-12-05 a 2026-12-11",
-  "headline": "Na semana de 12 a 18/12/2026, você teve 1.469.661 views, 13.319 shares, 2.376 comentários, 2.584 saves e 94.026 likes, com alcance médio diário de 92.002 e contas interagindo em 12.934, queda de 12,9% em views e 49,9% em shares.",
+  "compare": "2026-12-06 a 2026-12-12",
+  "headline": "Na última semana, 1.704.132 views e 18.214 shares, com queda de 3,1% em views e 31,8% em compartilhamentos.",
   "kpis": [
     {
       "label": "Views recebidas pela conta",
-      "value": "1,47 mi",
-      "delta": "−12,9%",
+      "value": "1,7 mi",
+      "delta": "−3,1%",
       "dir": "down"
     },
     {
       "label": "Novos seguidores",
-      "value": "1.525",
-      "delta": "−59,4%",
+      "value": "1.675",
+      "delta": "−57,9%",
       "dir": "down"
     },
     {
       "label": "Deixaram de seguir",
-      "value": "385",
-      "delta": "+21,5%",
+      "value": "376",
+      "delta": "+25,8%",
       "dir": "down"
     },
     {
       "label": "Compartilhamentos recebidos",
-      "value": "13.319",
-      "delta": "−49,9%",
+      "value": "18.214",
+      "delta": "−31,8%",
       "dir": "down"
     },
     {
       "label": "Comentários recebidos",
-      "value": "2.376",
-      "delta": "−32,5%",
-      "dir": "down"
+      "value": "4.381",
+      "delta": "+25,4%",
+      "dir": "up"
     },
     {
-      "label": "Salvamentos recebidos",
-      "value": "2.584",
-      "delta": "−27,9%",
-      "dir": "down"
+      "label": "Contas com interação por dia",
+      "value": "17.978",
+      "delta": "+12%",
+      "dir": "up"
     }
   ],
   "cards": [
@@ -50,12 +50,12 @@
       "title": "O que funcionou",
       "status": "good",
       "status_label": "Repetir",
-      "diagnosis": "O post DhEBsYyyMyQ em 17/12 teve 250.509 views, 2.720 compartilhamentos e 274 comentários, mostrando forte engajamento. Reels continuam sendo o formato dominante com mediana de 3.453,5 views.",
+      "diagnosis": "O reel \"E se o terremoto que vem provocando rachaduras no STF…\" (DhEBsYyyMyQ) teve 261.923 views e 2.914 compartilhamentos, sendo o destaque da semana. Posts políticos continuam dominando o engajamento.",
       "actions": [
-        "Continue focando em reels com temas políticos",
-        "Publique em horários de pico como 17h",
-        "Explore formatos de vídeo com duração média de 166s",
-        "Estimule comentários com perguntas e análises"
+        "Continue produzindo reels políticos com alta qualidade.",
+        "Invista em temas atuais e polêmicos para manter o interesse.",
+        "Explore formatos de vídeo para maior alcance.",
+        "Mantenha consistência na frequência de publicações."
       ],
       "posts": [
         "DhEBsYyyMyQ"
@@ -65,45 +65,46 @@
       "title": "O que não funcionou",
       "status": "warn",
       "status_label": "Ajustar",
-      "diagnosis": "Shares caíram 49,9% e comentários 32,5%, indicando menor engajamento. Posts como DhF9mF7tlmS e DhHPgKYt_46 tiveram views muito baixas (1 e 63).",
+      "diagnosis": "Houve queda de 31,8% nos compartilhamentos e 7,5% no alcance médio diário. Posts como \"Engraçadinhos?\" (DhF9mF7tlmS) tiveram apenas 1 view, indicando falhas em alguns conteúdos.",
       "actions": [
-        "Revise conteúdos com baixo desempenho para ajustes",
-        "Evite postar conteúdos pouco atrativos ou repetitivos",
-        "Incentive mais compartilhamentos com chamadas claras",
-        "Teste novos temas para aumentar comentários"
+        "Revise a qualidade e relevância dos posts com baixo desempenho.",
+        "Evite publicar conteúdos que não geram interesse.",
+        "Teste novos horários para publicação.",
+        "Analise o feedback do público para ajustes."
       ],
       "posts": [
-        "DhF9mF7tlmS",
-        "DhHPgKYt_46"
+        "DhF9mF7tlmS"
       ]
     },
     {
-      "title": "Maior queda em shares",
-      "status": "bad",
-      "status_label": "Ajustar",
-      "diagnosis": "Shares caíram 49,9% na semana, impactando o alcance viral. Mesmo posts com bom alcance como DhHKPn4t41R não conseguiram manter o volume de compartilhamentos.",
+      "title": "Maior aumento de comentários",
+      "status": "good",
+      "status_label": "Repetir",
+      "diagnosis": "O post \"Quem precisa de oposição quando tem gente dentro da…\" (Dg4uOr9tlym) teve 533 comentários, contribuindo para o aumento de 25,4% nos comentários totais.",
       "actions": [
-        "Crie conteúdos mais compartilháveis e atuais",
-        "Use chamadas para ação específicas para compartilhar",
-        "Analise o timing e formato dos posts para shares",
-        "Aposte em temas polêmicos para estimular compartilhamentos"
+        "Estimule debates com perguntas nos posts.",
+        "Responda comentários para aumentar o engajamento.",
+        "Promova discussões em temas relevantes.",
+        "Use enquetes e caixas de perguntas."
       ],
       "posts": [
-        "DhHKPn4t41R"
+        "Dg4uOr9tlym"
       ]
     },
     {
-      "title": "Maior queda em novos seguidores",
+      "title": "Maior queda em compartilhamentos",
       "status": "bad",
       "status_label": "Atenção",
-      "diagnosis": "Novos seguidores caíram 59,4%, apesar do alcance médio diário subir 7,5%. Isso indica que o crescimento não está convertendo em seguidores.",
+      "diagnosis": "Compartilhamentos caíram 31,8%, impactando o alcance. Posts com baixo compartilhamento precisam ser repensados, como \"21 anos depois, a promessa continua de pé…\" (DhHPgKYt_46).",
       "actions": [
-        "Inclua chamadas para seguir o perfil nos posts",
-        "Ofereça conteúdos exclusivos para seguidores",
-        "Monitore o perfil para entender perda de seguidores",
-        "Aposte em formatos que gerem mais engajamento direto"
+        "Crie chamadas mais fortes para compartilhamento.",
+        "Evite temas que não geram interesse para o público.",
+        "Analise o conteúdo dos posts com baixa performance.",
+        "Teste formatos diferentes para aumentar o compartilhamento."
       ],
-      "posts": []
+      "posts": [
+        "DhHPgKYt_46"
+      ]
     }
   ]
 }
