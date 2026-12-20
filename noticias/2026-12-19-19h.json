@@ -1,22 +1,22 @@
 {
-  "collected_at": "2026-12-19T16:04:30-03:00",
-  "generated": "2026-12-19T16:06:49-03:00",
+  "collected_at": "2026-12-19T21:48:31-03:00",
+  "generated": "2026-12-19T21:50:56-03:00",
   "gerador": "ia",
   "modelo": "gpt-4.1-mini",
-  "headline": "Dosimetria: Moraes já reduziu penas de 107 condenados pelo 8 de Janeiro; Ministro Alexandre de Moraes reduz penas de mais 40 condenados por atos golpistas e total chega a 107; STF condena ex-assessor de Alexandre de Moraes no TSE a 11 anos e 4 meses de prisão",
+  "headline": "Especialistas veem como positivo o acordo para adiar Reforma Tributária, mas alertam para instabilidade jurídica; STF condena Eduardo Tagliaferro, ex-assessor de Moraes no TSE, a 11 anos de prisão; Moraes reduz penas de mais de 40 condenados pelos atos golpistas de 8 de janeiro e total chega a 107 casos",
   "top": [
-    "assessor-tse-anos-prisao-condena-moraes-meses-alexandre",
-    "sociais-influenciador-elisa-racistas-deputada-ana-mpf-ataque",
-    "participante-cantora-oliveira-fabi-anos-voice-morre-cirurgia",
-    "cai-copacabana-piloto-proximo-forte-nada-aeronave-ate",
-    "condenados-dosimetria-penas-reduziu-moraes-janeiro-107"
+    "juridica-tributaria-especialistas-acordo-reforma-adiar-mas-p",
+    "moraes-107-penas-total-condenados-casos-janeiro-golpistas",
+    "condena-moraes-anos-prisao-tagliaferro-eduardo-assessor-tse",
+    "brumadinho-discutir-vitimas-audiencia-mendes-convoca-gilmar-",
+    "lula-socorro-homologado-acordo-publica-brb-stf-viabilizar"
   ],
   "items": [
     {
-      "id": "condenados-dosimetria-penas-reduziu-moraes-janeiro-107",
+      "id": "juridica-tributaria-especialistas-acordo-reforma-adiar-mas-p",
       "segment": "politica",
-      "title": "Dosimetria: Moraes já reduziu penas de 107 condenados pelo 8 de Janeiro",
-      "summary": "Ministro reduziu penas de mais 40 condenados neste sábado (19.dez), entre eles Débora do Batom, beneficiada pela Lei da Dosimetria. O ministro Alexandre de Moraes, do Supremo Tribunal Federal (STF), assinou neste sábado mais 40 decisões reduzindo as penas de condenados por crimes contra o Estado Democrático de Direito, em aplicação à Lei da Dosimetria. Com isso, chega a 107 o número de execuções penais em que houve o recálculo das punições desde quinta-feira, quando o magistrado iniciou o trabalho de revisão das condenações.",
+      "title": "Especialistas veem como positivo o acordo para adiar Reforma Tributária, mas alertam para instabilidade jurídica",
+      "summary": "O governo anunciou ontem um acordo para propor o adiamento em dois meses da Reforma Tributária, postergando seu início para 1° de março. Em nota, o Ministério da Fazenda informou que, em conjunto com a Advocacia-Geral da União (AGU) e o Comitê Gestor do IBS, acolheu pedido de confederações de setores econômicos para que a proposta de nova data seja levada ao Supremo Tribunal Federal (STF). Até que haja uma decisão da Corte, o início da cobrança dos novos impostos fica em 1º de janeiro.",
       "scores": {
         "cobertura": 10,
         "destaque": 8,
@@ -26,258 +26,167 @@
       "score": 8.3,
       "outlets": [
         {
-          "name": "Gazeta do Povo",
-          "url": "https://www.gazetadopovo.com.br/republica/moraes-recalculou-pena-107-condenados-atos-8-de-janeiro/",
-          "camp": "direita",
-          "position": "editoria"
-        },
-        {
-          "name": "Poder360",
-          "url": "https://www.poder360.com.br/poder-justica/dosimetria-moraes-ja-reduziu-penas-de-107-condenados-pelo-8-de-janeiro/",
+          "name": "Valor Econômico",
+          "url": "https://valor.globo.com/legislacao/noticia/2026/12/19/fazenda-acolhe-pedido-de-associaes-para-propor-ao-stf-adiamento-para-maro-do-incio-de-testes-da-reforma-tributria.ghtml",
           "camp": "centro",
           "position": "editoria"
         },
         {
-          "name": "Diário do Poder",
-          "url": "https://diariodopoder.com.br/brasil-e-regioes/csa-brasil/moraes-alcanca-107-penas-reduzidas-por-crimes-do-8-de-janeiro",
-          "camp": "direita",
-          "position": "editoria"
-        },
-        {
-          "name": "ND Mais",
-          "url": "https://ndmais.com.br/justica/lei-da-dosimetria-altera-penas-de-107-condenados-pelos-atos-de-8-de-janeiro/",
+          "name": "A Tarde",
+          "url": "https://atarde.com.br/politica/governo-propoe-ao-stf-adiar-inicio-da-reforma-tributaria-para-marco-de-2027-1413220",
           "camp": "regional",
           "position": "editoria"
         },
         {
-          "name": "O Globo",
-          "url": "https://oglobo.globo.com/politica/noticia/2026/12/19/moraes-reduz-penas-de-mais-40-condenados-por-atos-golpistas-e-total-chega-a-107.ghtml",
-          "camp": "centro",
-          "position": "editoria",
-          "via": "coleta"
-        },
-        {
-          "name": "Folha de S.Paulo",
-          "url": "https://www1.folha.uol.com.br/poder/2026/12/moraes-reduz-penas-de-fatima-de-tubarao-e-mais-de-40-condenados-pelo-8-de-janeiro-no-stf.shtml",
-          "camp": "centro-esquerda",
-          "position": "editoria",
-          "via": "coleta"
-        },
-        {
-          "name": "Estadão",
-          "url": "https://www.estadao.com.br/politica/moraes-aplica-a-lei-da-dosimetria-para-mais-40-condenados-por-atos-golpistas/",
-          "camp": "centro",
-          "position": "editoria",
-          "via": "coleta"
-        },
-        {
-          "name": "CNN Brasil",
-          "url": "https://www.cnnbrasil.com.br/politica/dosimetria-moraes-reduz-pena-de-mais-40-condenados-pelo-8-de-janeiro-total-chega-a-107/",
-          "camp": "centro",
-          "position": "editoria",
-          "via": "coleta"
+          "name": "Correio do Povo",
+          "url": "https://www.correiodopovo.com.br/not%C3%ADcias/pol%C3%ADtica/fazenda-aceita-acordo-e-pede-ao-stf-para-adiar-inicio-da-reforma-tributaria-para-marco-de-2027-1.1774387",
+          "camp": "regional",
+          "position": "editoria"
         },
         {
           "name": "Agência Brasil",
-          "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/dosimetria-ja-reduziu-penas-de-107-condenados-por-atos-golpistas",
+          "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-aceita-aumentar-periodo-de-testes-da-reforma-tributaria",
           "camp": "estatal",
-          "position": "editoria",
-          "via": "coleta"
+          "position": "editoria"
         },
         {
-          "name": "CartaCapital",
-          "url": "https://www.cartacapital.com.br/justica/moraes-assina-reducao-de-penas-de-mais-40-condenados-por-atos-golpistas-neste-sabado/",
-          "camp": "esquerda",
-          "position": "editoria",
-          "via": "coleta"
+          "name": "InfoMoney",
+          "url": "https://www.infomoney.com.br/politica/adiar-reforma-tributaria-por-dois-meses-so-traz-prejuizos-diz-hauly-do-podemos/",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "CNN Brasil",
+          "url": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/governo-propoe-acordo-para-adiar-inicio-de-novos-impostos-da-reforma-tributaria-para-marco/",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "Exame",
+          "url": "https://exame.com/economia/governo-propoe-ao-stf-adiamento-da-reforma-tributaria-para-marco-de-2027/",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "R7",
+          "url": "https://noticias.r7.com/economia/setor-produtivo-elogia-adiamento-da-reforma-tributaria-e-diz-que-medida-reduz-riscos-19122026/",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "Congresso em Foco",
+          "url": "https://www.congressoemfoco.com.br/noticia/132663/governo-pede-adiamento-de-implementacao-da-reforma-tributaria-ao-stf",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "Estadão",
+          "url": "https://www.estadao.com.br/economia/fazenda-aceita-acordo-e-pede-ao-stf-para-adiar-inicio-da-reforma-tributaria-para-marco-de-2027/",
+          "camp": "centro",
+          "position": "editoria"
         },
         {
           "name": "Pleno.News",
-          "url": "https://pleno.news/brasil/politica-nacional/moraes-aplica-a-lei-da-dosimetria-para-mais-40-condenados-do-8-1.html",
+          "url": "https://pleno.news/brasil/politica-nacional/governo-lula-faz-acordo-para-adiar-inicio-da-reforma-tributaria.html",
           "camp": "direita",
-          "position": "editoria",
-          "via": "coleta"
+          "position": "editoria"
         },
         {
-          "name": "O Antagonista",
-          "url": "https://oantagonista.com.br/brasil/moraes-reduz-penas-de-mais-40-condenados-pelo-8-de-janeiro/",
-          "camp": "centro-direita",
-          "position": "editoria",
-          "via": "coleta"
+          "name": "Gazeta do Povo",
+          "url": "https://www.gazetadopovo.com.br/economia/governo-propoe-adiar-reforma-tributaria-marco-2027/",
+          "camp": "direita",
+          "position": "editoria"
         },
         {
-          "name": "O Dia",
-          "url": "https://odia.ig.com.br/brasil/2026/12/7333320-moraes-reduz-penas-de-107-condenados-pelos-atos-golpistas-de-2023.html",
+          "name": "Meia Hora",
+          "url": "https://www.meiahora.com.br/geral/2026/12/7333372-governo-aceita-aumentar-periodo-de-testes-da-reforma-tributaria.html",
           "camp": "rio",
-          "position": "editoria",
-          "via": "coleta"
+          "position": "editoria"
         },
         {
-          "name": "R7",
-          "url": "https://noticias.r7.com/brasilia/moraes-reduz-penas-de-mais-40-condenados-pelo-8-de-janeiro-e-total-chega-a-107-casos-19122026/",
-          "camp": "centro",
-          "position": "editoria",
-          "via": "coleta"
-        },
-        {
-          "name": "Veja",
-          "url": "https://veja.abril.com.br/brasil/moraes-reduz-penas-de-mais-40-condenados-pelo-8-de-janeiro/",
-          "camp": "centro",
-          "position": "editoria",
-          "via": "coleta"
-        },
-        {
-          "name": "Diário de Pernambuco",
-          "url": "https://www.diariodepernambuco.com.br/brasil/2026/12/11732030-moraes-aplica-a-lei-da-dosimetria-para-mais-40-condenados-por-atos-golpistas.html",
+          "name": "ND Mais",
+          "url": "https://ndmais.com.br/economia/governo-lula-propoe-ao-stf-adiar-para-marco-de-2027-cobranca-de-novos-impostos-da-reforma-tributaria/",
           "camp": "regional",
-          "position": "editoria",
-          "via": "coleta"
+          "position": "editoria"
         },
         {
           "name": "CBN",
-          "url": "https://cbn.globo.com/brasil/noticia/2026/12/19/moraes-assina-mais-40-decisoes-que-reduzem-penas-de-condenados-de-8-de-janeiro.ghtml",
+          "url": "https://cbn.globo.com/politica/noticia/2026/12/19/governo-vai-propor-ao-stf-adiamento-da-cobranca-dos-novos-impostos-da-reforma-tributaria.ghtml",
           "camp": "centro",
-          "position": "editoria",
-          "via": "coleta"
-        }
-      ],
-      "asymmetry": {
-        "flag": true,
-        "note": "Teve destaque na direita (Gazeta do Povo, Diário do Poder) e não apareceu nos portais de esquerda e centro-esquerda da coleta."
-      },
-      "latest_source_at": "2026-12-19T15:10:15-03:00"
-    },
-    {
-      "id": "condenados-penas-reduz-total-moraes-ministro-golpistas-chega",
-      "segment": "politica",
-      "title": "Ministro Alexandre de Moraes reduz penas de mais 40 condenados por atos golpistas e total chega a 107",
-      "summary": "O ministro Alexandre de Moraes, do STF, assinou decisões reduzindo penas de mais 40 condenados por crimes contra o Estado Democrático de Direito. Com isso, chega a 107 o número de execuções penais com punições recalculadas desde o início da aplicação da Lei da Dosimetria. A medida é aplicada a condenados pelos atos golpistas de 8 de janeiro de 2023.",
-      "scores": {
-        "cobertura": 10,
-        "destaque": 8,
-        "persistencia": 4,
-        "peso_voce": 10
-      },
-      "score": 8.3,
-      "outlets": [
-        {
-          "name": "CNN Brasil",
-          "url": "https://www.cnnbrasil.com.br/politica/dosimetria-moraes-reduz-pena-de-mais-40-condenados-pelo-8-de-janeiro-total-chega-a-107/",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "Estadão",
-          "url": "https://www.estadao.com.br/politica/moraes-aplica-a-lei-da-dosimetria-para-mais-40-condenados-por-atos-golpistas/",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "Agência Brasil",
-          "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/dosimetria-ja-reduziu-penas-de-107-condenados-por-atos-golpistas",
-          "camp": "estatal",
-          "position": "editoria"
-        },
-        {
-          "name": "Valor Econômico",
-          "url": "https://valor.globo.com/politica/noticia/2026/12/19/moraes-reduz-penas-de-mais-40-condenados-de-atos-golpistas-e-total-chega-a-107-casos.ghtml",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "O Globo",
-          "url": "https://oglobo.globo.com/politica/noticia/2026/12/19/moraes-reduz-penas-de-mais-40-condenados-por-atos-golpistas-e-total-chega-a-107.ghtml",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "CartaCapital",
-          "url": "https://www.cartacapital.com.br/justica/moraes-assina-reducao-de-penas-de-mais-40-condenados-por-atos-golpistas-neste-sabado/",
-          "camp": "esquerda",
           "position": "editoria"
         },
         {
           "name": "Folha de S.Paulo",
-          "url": "https://www1.folha.uol.com.br/poder/2026/12/moraes-reduz-penas-de-fatima-de-tubarao-e-mais-de-40-condenados-pelo-8-de-janeiro-no-stf.shtml",
+          "url": "https://www1.folha.uol.com.br/mercado/2026/12/governo-vai-pedir-ao-stf-adiamento-por-2-meses-de-nova-etapa-da-reforma-tributaria.shtml",
           "camp": "centro-esquerda",
-          "position": "editoria",
-          "via": "coleta"
+          "position": "editoria"
         },
         {
-          "name": "Poder360",
-          "url": "https://www.poder360.com.br/poder-justica/dosimetria-moraes-ja-reduziu-penas-de-107-condenados-pelo-8-de-janeiro/",
+          "name": "BandNews",
+          "url": "https://www.band.com.br/politica/governo-propoe-ao-stf-adiar-cobranca-da-reforma-tributaria-para-marco-de-2027",
           "camp": "centro",
-          "position": "editoria",
-          "via": "coleta"
+          "position": "editoria"
         },
         {
-          "name": "Diário do Poder",
-          "url": "https://diariodopoder.com.br/brasil-e-regioes/csa-brasil/moraes-alcanca-107-penas-reduzidas-por-crimes-do-8-de-janeiro",
+          "name": "SBT News",
+          "url": "https://sbtnews.sbt.com.br/noticia/politica/governo-aceita-adiar-inicio-da-reforma-tributaria-para-marco-de-2027",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "Jovem Pan",
+          "url": "https://jovempan.com.br/politica/adiar-reforma-tributaria-por-dois-meses-so-traz-prejuizos-diz-hauly/",
           "camp": "direita",
-          "position": "editoria",
-          "via": "coleta"
+          "position": "editoria"
         },
         {
-          "name": "O Antagonista",
-          "url": "https://oantagonista.com.br/brasil/moraes-reduz-penas-de-mais-40-condenados-pelo-8-de-janeiro/",
-          "camp": "centro-direita",
-          "position": "editoria",
-          "via": "coleta"
+          "name": "CartaCapital",
+          "url": "https://www.cartacapital.com.br/economia/governo-propoe-adiar-para-marco-novos-impostos-da-reforma-tributaria/",
+          "camp": "esquerda",
+          "position": "editoria"
+        },
+        {
+          "name": "Estado de Minas",
+          "url": "https://www.em.com.br/politica/2026/12/7557330-governo-fecha-acordo-para-adiar-nova-etapa-da-reforma-tributaria.html",
+          "camp": "regional",
+          "position": "editoria"
+        },
+        {
+          "name": "Diário do Nordeste",
+          "url": "https://diariodonordeste.verdesmares.com.br/negocios/reforma-tributaria-governo-tenta-acordo-com-stf-para-adiar-novos-impostos-para-marco-de-2027-1.3813186",
+          "camp": "regional",
+          "position": "editoria"
+        },
+        {
+          "name": "O Globo",
+          "url": "https://oglobo.globo.com/economia/noticia/2026/12/19/governo-anuncia-acordo-para-adiar-entrada-em-vigor-do-cbs-para-marco.ghtml",
+          "camp": "centro",
+          "position": "editoria"
         },
         {
           "name": "O Dia",
-          "url": "https://odia.ig.com.br/brasil/2026/12/7333320-moraes-reduz-penas-de-107-condenados-pelos-atos-golpistas-de-2023.html",
+          "url": "https://odia.ig.com.br/economia/2026/12/7333349-fazenda-pede-ao-stf-para-adiar-inicio-da-reforma-tributaria-para-marco.html",
           "camp": "rio",
-          "position": "editoria",
-          "via": "coleta"
+          "position": "editoria"
         },
         {
-          "name": "R7",
-          "url": "https://noticias.r7.com/brasilia/moraes-reduz-penas-de-mais-40-condenados-pelo-8-de-janeiro-e-total-chega-a-107-casos-19122026/",
+          "name": "Correio Braziliense",
+          "url": "https://www.correiobraziliense.com.br/politica/2026/12/7557311-governo-anuncia-acordo-para-adiar-inicio-de-novos-impostos-para-marco.html",
           "camp": "centro",
-          "position": "editoria",
-          "via": "coleta"
-        },
-        {
-          "name": "Veja",
-          "url": "https://veja.abril.com.br/brasil/moraes-reduz-penas-de-mais-40-condenados-pelo-8-de-janeiro/",
-          "camp": "centro",
-          "position": "editoria",
-          "via": "coleta"
-        },
-        {
-          "name": "ND Mais",
-          "url": "https://ndmais.com.br/justica/lei-da-dosimetria-altera-penas-de-107-condenados-pelos-atos-de-8-de-janeiro/",
-          "camp": "regional",
-          "position": "editoria",
-          "via": "coleta"
-        },
-        {
-          "name": "Diário de Pernambuco",
-          "url": "https://www.diariodepernambuco.com.br/brasil/2026/12/11732030-moraes-aplica-a-lei-da-dosimetria-para-mais-40-condenados-por-atos-golpistas.html",
-          "camp": "regional",
-          "position": "editoria",
-          "via": "coleta"
-        },
-        {
-          "name": "CBN",
-          "url": "https://cbn.globo.com/brasil/noticia/2026/12/19/moraes-assina-mais-40-decisoes-que-reduzem-penas-de-condenados-de-8-de-janeiro.ghtml",
-          "camp": "centro",
-          "position": "editoria",
-          "via": "coleta"
+          "position": "editoria"
         }
       ],
       "asymmetry": {
         "flag": false,
         "note": ""
       },
-      "latest_source_at": "2026-12-19T15:40:40-03:00"
+      "latest_source_at": "2026-12-19T21:42:09-03:00"
     },
     {
-      "id": "assessor-tse-anos-prisao-condena-moraes-meses-alexandre",
+      "id": "condena-moraes-anos-prisao-tagliaferro-eduardo-assessor-tse",
       "segment": "politica",
-      "title": "STF condena ex-assessor de Alexandre de Moraes no TSE a 11 anos e 4 meses de prisão",
-      "summary": "A Primeira Turma do Supremo Tribunal Federal condenou Eduardo Tagliaferro, ex-assessor do ministro Alexandre de Moraes no Tribunal Superior Eleitoral, a 11 anos e 4 meses de prisão. Tagliaferro está na Itália e é considerado foragido. O julgamento, realizado no plenário virtual da Corte, foi concluído na noite desta sexta-feira.",
+      "title": "STF condena Eduardo Tagliaferro, ex-assessor de Moraes no TSE, a 11 anos de prisão",
+      "summary": "A Primeira Turma do Supremo Tribunal Federal (STF) condenou Eduardo Tagliaferro, ex-assessor do ministro Alexandre de Moraes no Tribunal Superior Eleitoral (TSE), a 11 anos e quatro meses de prisão. O julgamento, realizado no plenário virtual da Corte, foi concluído na noite desta sexta-feira. Tagliaferro foi acusado pela Procuradoria-Geral da República (PGR) de divulgar informações sigilosas obtidas em razão do cargo e de atuar para obstruir as investigações sobre a trama golpista.",
       "scores": {
         "cobertura": 10,
         "destaque": 8,
@@ -293,68 +202,32 @@
           "position": "editoria"
         },
         {
-          "name": "InfoMoney",
-          "url": "https://www.infomoney.com.br/politica/stf-condena-ex-assessor-de-moraes-que-vazou-informacoes-de-gabinete-do-tse/",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "Estado de Minas",
-          "url": "https://www.em.com.br/politica/2026/12/7557295-stf-condena-ex-assessor-de-moraes-no-tse-a-11-anos-e-4-meses-de-prisao.html",
-          "camp": "regional",
-          "position": "editoria"
-        },
-        {
-          "name": "Agência Brasil",
-          "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/stf-condena-ex-assessor-de-moraes-11-anos-de-prisao",
-          "camp": "estatal",
-          "position": "editoria"
-        },
-        {
-          "name": "O Globo",
-          "url": "https://oglobo.globo.com/politica/noticia/2026/12/19/stf-condena-eduardo-tagliaferro-ex-assessor-de-moraes-no-tse-a-11-anos-de-prisao.ghtml",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "CNN Brasil",
-          "url": "https://www.cnnbrasil.com.br/politica/primeira-turma-do-stf-condena-ex-assessor-de-moraes-a-mais-de-11-anos-de-prisao-por-vazar-informacoes-sigilosas/",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "Gazeta do Povo",
-          "url": "https://www.gazetadopovo.com.br/republica/eduardo-tagliaferro-ex-assessor-de-moraes-e-condenado-a-11-anos-de-prisao/",
-          "camp": "direita",
-          "position": "editoria"
-        },
-        {
-          "name": "Jovem Pan",
-          "url": "https://jovempan.com.br/politica/stf-condena-ex-assessor-de-moraes-que-vazou-informacoes-de-gabinete-do-tse/",
-          "camp": "direita",
-          "position": "editoria"
-        },
-        {
-          "name": "Pleno.News",
-          "url": "https://pleno.news/brasil/politica-nacional/tagliaferro-e-condenado-pelo-stf-a-11-anos-e-4-meses-de-prisao.html",
-          "camp": "direita",
-          "position": "editoria"
-        },
-        {
           "name": "UOL",
           "url": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/19/primeira-turma-do-stf-condena-tagliaferro-ex-assessor-de-moraes-no-tse.ghtm",
           "camp": "centro-esquerda",
           "position": "editoria"
         },
         {
-          "name": "Estadão",
-          "url": "https://www.estadao.com.br/politica/stf-condena-ex-assessor-de-moraes-que-vazou-informacoes-de-gabinete-do-tse/",
+          "name": "Veja",
+          "url": "https://veja.abril.com.br/brasil/stf-condena-ex-assessor-de-alexandre-de-moraes-a-11-anos-e-4-meses-de-prisao/",
           "camp": "centro",
           "position": "editoria"
         },
         {
-          "name": "A Tarde",
-          "url": "https://atarde.com.br/politica/stf-condena-ex-assessor-de-moraes-a-11-anos-e-4-meses-de-prisao-1413209",
+          "name": "Diário de Pernambuco",
+          "url": "https://www.diariodepernambuco.com.br/amp/brasil/2026/12/11732041-stf-condena-ex-assessor-de-moraes-que-vazou-informacoes-de-gabinete-do-tse.html",
+          "camp": "regional",
+          "position": "editoria"
+        },
+        {
+          "name": "Tribuna do Norte",
+          "url": "https://tribunadonorte.com.br/brasil/stf-condena-ex-assessor-de-moraes-a-11-anos-de-prisao/",
+          "camp": "regional",
+          "position": "editoria"
+        },
+        {
+          "name": "Estado de Minas",
+          "url": "https://www.em.com.br/politica/2026/12/7557295-stf-condena-ex-assessor-de-moraes-no-tse-a-11-anos-e-4-meses-de-prisao.html",
           "camp": "regional",
           "position": "editoria"
         },
@@ -365,197 +238,71 @@
           "position": "editoria"
         },
         {
-          "name": "Congresso em Foco",
-          "url": "https://www.congressoemfoco.com.br/noticia/132661/1-turma-do-stf-condena-tagliaferro-a-11-anos-e-quatro-meses-de-prisao",
+          "name": "SBT News",
+          "url": "https://sbtnews.sbt.com.br/noticia/politica/stf-condena-ex-assessor-de-moraes-eduardo-tagliaferro-a-11-anos-de-prisao",
           "camp": "centro",
           "position": "editoria"
-        }
-      ],
-      "asymmetry": {
-        "flag": false,
-        "note": ""
-      },
-      "latest_source_at": "2026-12-19T15:53:48-03:00"
-    },
-    {
-      "id": "sociais-influenciador-elisa-racistas-deputada-ana-mpf-ataque",
-      "segment": "politica",
-      "title": "MPF processa influenciador e redes sociais por ataques racistas e misóginos contra deputada Ana Elisa",
-      "summary": "O MPF pede indenização de R$ 6,5 milhões por danos morais. Responsável pelas publicações e as plataformas são condenados a pagar R$ 6,5 milhões por danos morais. Com 21 anos na data da posse, Ana Elisa Santos Silva foi eleita com 524.219 votos na eleição de outubro, tornando-se a segunda candidatura mais votada para o cargo em Minas Gerais.",
-      "scores": {
-        "cobertura": 10,
-        "destaque": 8,
-        "persistencia": 4,
-        "peso_voce": 10
-      },
-      "score": 8.3,
-      "outlets": [
-        {
-          "name": "Estado de Minas",
-          "url": "https://www.em.com.br/politica/2026/12/7557282-mpf-pede-rs-65-milhoes-por-ataques-racistas-a-ana-elisa.html",
-          "camp": "regional",
-          "position": "editoria"
         },
         {
-          "name": "Agência Brasil",
-          "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/mpf-processa-influenciador-e-redes-sociais-por-ataques-ana-elisa",
-          "camp": "estatal",
-          "position": "editoria"
-        },
-        {
-          "name": "BHAZ",
-          "url": "https://bhaz.com.br/noticias/minas-gerais/mpf-processa-influenciador-e-redes-sociais-por-ataques-a-ana-elisa-e-pede-indenizacao-de-r-6-5-milhoes/",
-          "camp": "regional",
-          "position": "editoria"
-        },
-        {
-          "name": "Jovem Pan",
-          "url": "https://jovempan.com.br/politica/mpf-processa-influenciador-e-redes-sociais-por-ataques-a-ana-elisa/",
-          "camp": "direita",
-          "position": "editoria"
-        },
-        {
-          "name": "Veja",
-          "url": "https://veja.abril.com.br/politica/ataques-a-ana-elisa-mpf-processa-influenciador-e-redes-sociais-por-discursos-de-odio-direcionados-a-deputada-federal-eleita/",
+          "name": "Congresso em Foco",
+          "url": "https://www.congressoemfoco.com.br/noticia/132661/1-turma-do-stf-condena-tagliaferro-a-11-anos-e-quatro-meses-de-prisao",
           "camp": "centro",
           "position": "editoria"
         },
         {
           "name": "O Globo",
-          "url": "https://oglobo.globo.com/blogs/sonar-a-escuta-das-redes/post/2026/12/mpf-processa-influenciador-e-plataformas-por-ataques-racistas-e-misoginos-contra-deputada-ana-elisa.ghtml",
+          "url": "https://oglobo.globo.com/politica/noticia/2026/12/19/stf-condena-eduardo-tagliaferro-ex-assessor-de-moraes-no-tse-a-11-anos-de-prisao.ghtml",
           "camp": "centro",
           "position": "editoria"
         },
         {
-          "name": "Poder360",
-          "url": "https://www.poder360.com.br/poder-justica/mpf-processa-influenciador-e-redes-sociais-por-ataques-a-ana-elisa/",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "ICL Notícias",
-          "url": "https://iclnoticias.com.br/mpf-processa-influenciador-ana-elisa/",
-          "camp": "esquerda",
-          "position": "editoria"
-        },
-        {
-          "name": "Correio Braziliense",
-          "url": "https://www.correiobraziliense.com.br/politica/2026/12/7557231-mpf-move-acao-contra-influenciador-e-redes-por-ataques-a-ana-elisa.html",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "CBN",
-          "url": "https://cbn.globo.com/politica/noticia/2026/12/19/mpf-processa-influenciador-e-redes-sociais-por-discurso-de-odio-contra-deputada-ana-elisa.ghtml",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "Meia Hora",
-          "url": "https://www.meiahora.com.br/geral/2026/12/7333289-mpf-processa-influenciador-e-redes-sociais-por-ataques-a-ana-elisa.html",
-          "camp": "rio",
-          "position": "editoria"
-        }
-      ],
-      "asymmetry": {
-        "flag": false,
-        "note": ""
-      },
-      "latest_source_at": "2026-12-19T15:58:43-03:00"
-    },
-    {
-      "id": "participante-cantora-oliveira-fabi-anos-voice-morre-cirurgia",
-      "segment": "politica",
-      "title": "Cantora Fabi Oliveira, ex-participante do The Voice Brasil, morre aos 48 anos após complicações em cirurgia",
-      "summary": "Fabi Oliveira, vocalista da banda Young e ex-participante do The Voice Brasil, morreu aos 48 anos. A morte ocorreu após complicações em cirurgia cardíaca. Ela estava internada há cerca de 60 dias no Hospital Estadual de Urgências Governador Otávio Lage de Siqueira, em Goiânia.",
-      "scores": {
-        "cobertura": 10,
-        "destaque": 8,
-        "persistencia": 4,
-        "peso_voce": 10
-      },
-      "score": 8.3,
-      "outlets": [
-        {
-          "name": "O Popular",
-          "url": "https://daqui.opopular.com.br/famosos/cantora-que-participou-do-the-voice-brasil-morre-em-goiania-1.3493653",
-          "camp": "regional",
-          "position": "editoria"
-        },
-        {
-          "name": "Correio Braziliense",
-          "url": "https://www.correiobraziliense.com.br/diversao-e-arte/2026/12/7557229-cantora-fabi-oliveira-morre-apos-complicacoes-em-cirurgia.html",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "Estado de Minas",
-          "url": "https://www.em.com.br/cultura/2026/12/7557265-cantora-fabi-oliveira-morre-apos-complicacoes-em-cirurgia.html",
-          "camp": "regional",
+          "name": "Agência Brasil",
+          "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/stf-condena-ex-assessor-de-moraes-11-anos-de-prisao",
+          "camp": "estatal",
           "position": "editoria"
         },
         {
           "name": "A Tarde",
-          "url": "https://atarde.com.br/musica/ex-the-voice-cantora-fabi-oliveira-morre-aos-48-anos-apos-cirurgia-1413208",
-          "camp": "regional",
-          "position": "editoria"
-        },
-        {
-          "name": "Folha de S.Paulo",
-          "url": "https://www1.folha.uol.com.br/ilustrada/2026/12/morre-cantora-fabi-oliveira-ex-participante-do-the-voice-aos-48-anos.shtml",
-          "camp": "centro-esquerda",
-          "position": "editoria"
-        },
-        {
-          "name": "Estadão",
-          "url": "https://www.estadao.com.br/cultura/musica/fabi-oliveira-ex-the-voice-brasil-morre-aos-48-anos-de-idade/",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "Diário do Nordeste",
-          "url": "https://diariodonordeste.verdesmares.com.br/entretenimento/e-hit/ex-the-voice-cantora-fabi-oliveira-morre-aos-48-anos-apos-complicacoes-de-cirurgia-1.3813156",
+          "url": "https://atarde.com.br/politica/stf-condena-ex-assessor-de-moraes-a-11-anos-e-4-meses-de-prisao-1413209",
           "camp": "regional",
           "position": "editoria"
         },
         {
           "name": "Pleno.News",
-          "url": "https://pleno.news/entretenimento/musica/fabi-oliveira-vocalista-da-banda-young-morre-aos-48-anos.html",
+          "url": "https://pleno.news/brasil/politica-nacional/tagliaferro-e-condenado-pelo-stf-a-11-anos-e-4-meses-de-prisao.html",
           "camp": "direita",
           "position": "editoria"
         },
         {
-          "name": "Meia Hora",
-          "url": "https://www.meiahora.com.br/geral/2026/12/7333331-fabi-oliveira-ex-the-voice-brasil-morre-aos-48-anos-de-idade.html",
-          "camp": "rio",
+          "name": "Gazeta do Povo",
+          "url": "https://www.gazetadopovo.com.br/republica/eduardo-tagliaferro-ex-assessor-de-moraes-e-condenado-a-11-anos-de-prisao/",
+          "camp": "direita",
           "position": "editoria"
         },
         {
-          "name": "CNN Brasil",
-          "url": "https://www.cnnbrasil.com.br/pop/musica/morre-fabi-oliveira-ex-the-voice-brasil-2019-aos-48-anos/",
+          "name": "R7",
+          "url": "https://noticias.r7.com/brasilia/stf-condena-ex-assessor-de-moraes-que-vazou-informacoes-de-gabinete-do-tse-19122026/",
           "camp": "centro",
-          "position": "editoria",
-          "via": "coleta"
+          "position": "editoria"
         },
         {
-          "name": "Veja",
-          "url": "https://veja.abril.com.br/cultura/a-causa-de-morte-da-ex-the-voice-fabi-oliveira-aos-48-anos/",
-          "camp": "centro",
-          "position": "editoria",
-          "via": "coleta"
+          "name": "Meia Hora",
+          "url": "https://www.meiahora.com.br/geral/2026/12/7333336-stf-condena-ex-assessor-de-moraes-a-11-anos-de-prisao.html",
+          "camp": "rio",
+          "position": "editoria"
         }
       ],
       "asymmetry": {
         "flag": false,
         "note": ""
       },
-      "latest_source_at": "2026-12-19T14:59:12-03:00"
+      "latest_source_at": "2026-12-19T18:47:40-03:00"
     },
     {
-      "id": "cai-copacabana-piloto-proximo-forte-nada-aeronave-ate",
-      "segment": "seguranca",
-      "title": "Aeronave de propaganda aérea cai próximo ao Forte de Copacabana e piloto nada até a praia",
-      "summary": "Uma aeronave de propaganda aérea caiu entre a Praia do Diabo e o Forte de Copacabana, na Zona Sul do Rio, por volta das 12h deste sábado. Uma equipe do Corpo de Bombeiros informou que o piloto estava sozinho na aeronave e conseguiu nadar até a Terceira Praia, área reservada utilizada pelos militares. Ele é atendido na ambulância da corporação e está bem.",
+      "id": "moraes-107-penas-total-condenados-casos-janeiro-golpistas",
+      "segment": "politica",
+      "title": "Moraes reduz penas de mais de 40 condenados pelos atos golpistas de 8 de janeiro e total chega a 107 casos",
+      "summary": "O ministro Alexandre de Moraes, do STF, revisou penas de condenados pelos atos golpistas de 8 de janeiro de 2023. Entre os beneficiados está Maria de Fátima Mendonça Jacinto, conhecida como Fátima de Tubarão, cuja pena foi reduzida de 17 para 11 anos e 6 meses. Com a aplicação da Lei da Dosimetria, a punição passou de 17 anos de prisão para 11 anos e seis meses, uma redução de cinco anos e meio.",
       "scores": {
         "cobertura": 10,
         "destaque": 8,
@@ -565,51 +312,322 @@
       "score": 8.3,
       "outlets": [
         {
-          "name": "Diário do Rio",
-          "url": "https://diariodorio.com/rio-de-janeiro/2026/12/19/aviao-de-propaganda-aerea-cai-no-mar-entre-a-praia-do-diabo-e-o-forte-de-copacabana.html",
-          "camp": "rio",
+          "name": "Folha de S.Paulo",
+          "url": "https://www1.folha.uol.com.br/poder/2026/12/moraes-reduz-penas-de-fatima-de-tubarao-e-mais-de-40-condenados-pelo-8-de-janeiro-no-stf.shtml",
+          "camp": "centro-esquerda",
           "position": "editoria"
         },
         {
-          "name": "SBT News",
-          "url": "https://sbtnews.sbt.com.br/noticia/brasil/aviao-de-propaganda-cai-na-praia-da-zona-sul-do-rio-de-janeiro",
+          "name": "Valor Econômico",
+          "url": "https://valor.globo.com/politica/noticia/2026/12/19/moraes-reduz-penas-de-mais-40-condenados-de-atos-golpistas-e-total-chega-a-107-casos.ghtml",
           "camp": "centro",
           "position": "editoria"
         },
         {
-          "name": "Revista Oeste",
-          "url": "https://revistaoeste.com/brasil/video-aviao-de-propaganda-cai-no-mar-proximo-a-praia-do-diabo-no-rio/",
-          "camp": "direita",
+          "name": "R7",
+          "url": "https://noticias.r7.com/brasilia/moraes-reduz-penas-de-mais-40-condenados-pelo-8-de-janeiro-e-total-chega-a-107-casos-19122026/",
+          "camp": "centro",
           "position": "editoria"
         },
         {
-          "name": "A Tarde",
-          "url": "https://atarde.com.br/brasil/apos-queda-de-aviao-em-copacabana-piloto-nada-ate-a-praia-1413210",
+          "name": "CBN",
+          "url": "https://cbn.globo.com/brasil/noticia/2026/12/19/moraes-assina-mais-40-decisoes-que-reduzem-penas-de-condenados-de-8-de-janeiro.ghtml",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "Estado de Minas",
+          "url": "https://www.em.com.br/politica/2026/12/7557360-moraes-reduz-penas-de-fatima-de-tubarao-e-mais-de-40-condenados-pelo-8-de-janeiro-no-stf.html",
           "camp": "regional",
           "position": "editoria"
         },
         {
+          "name": "O Dia",
+          "url": "https://odia.ig.com.br/brasil/2026/12/7333320-moraes-reduz-penas-de-107-condenados-pelos-atos-golpistas-de-2023.html",
+          "camp": "rio",
+          "position": "editoria"
+        },
+        {
+          "name": "Gazeta do Povo",
+          "url": "https://www.gazetadopovo.com.br/republica/moraes-recalculou-pena-107-condenados-atos-8-de-janeiro/",
+          "camp": "direita",
+          "position": "editoria"
+        },
+        {
           "name": "O Globo",
-          "url": "https://oglobo.globo.com/rio/noticia/2026/12/19/aviao-de-propaganda-aerea-cai-proximo-ao-forte-de-copacabana.ghtml",
+          "url": "https://oglobo.globo.com/politica/noticia/2026/12/19/moraes-reduz-pena-de-fatima-de-tubarao-pelos-atos-golpistas-apos-lei-da-dosimetria.ghtml",
           "camp": "centro",
           "position": "editoria"
         },
         {
-          "name": "Estadão",
-          "url": "https://www.estadao.com.br/brasil/aeronave-de-propaganda-cai-proximo-ao-forte-de-copacabana/",
+          "name": "Diário do Poder",
+          "url": "https://diariodopoder.com.br/brasil-e-regioes/csa-brasil/moraes-alcanca-107-penas-reduzidas-por-crimes-do-8-de-janeiro",
+          "camp": "direita",
+          "position": "editoria"
+        },
+        {
+          "name": "Diário de Pernambuco",
+          "url": "https://www.diariodepernambuco.com.br/brasil/2026/12/11732030-moraes-aplica-a-lei-da-dosimetria-para-mais-40-condenados-por-atos-golpistas.html",
+          "camp": "regional",
+          "position": "editoria"
+        },
+        {
+          "name": "Portal iG",
+          "url": "https://ultimosegundo.ig.com.br/politica/2026-12-19/moraes-reduz-pena-de-mais-40-condenados-pelo-8-de-janeiro.html",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "ICL Notícias",
+          "url": "https://iclnoticias.com.br/dosimetria-ja-reduziu-penas-de-107-condenados-por-atos-golpistas/",
+          "camp": "esquerda",
+          "position": "editoria"
+        },
+        {
+          "name": "CartaCapital",
+          "url": "https://www.cartacapital.com.br/justica/moraes-assina-reducao-de-penas-de-mais-40-condenados-por-atos-golpistas-neste-sabado/",
+          "camp": "esquerda",
+          "position": "editoria"
+        },
+        {
+          "name": "Gazeta de Alagoas",
+          "url": "https://www.gazetaweb.com/noticias/brasil/moraes-reduz-penas-de-mais-40-condenados-pelo-81-total-chega-a-107-casos-966462",
+          "camp": "regional",
+          "position": "editoria",
+          "via": "coleta"
+        }
+      ],
+      "asymmetry": {
+        "flag": false,
+        "note": ""
+      },
+      "latest_source_at": "2026-12-19T21:08:11-03:00"
+    },
+    {
+      "id": "brumadinho-discutir-vitimas-audiencia-mendes-convoca-gilmar-",
+      "segment": "politica",
+      "title": "Gilmar Mendes convoca audiência para discutir indenizações para vítimas de Brumadinho",
+      "summary": "A reunião ocorrerá em 25 de janeiro de 2027, dia em que o incidente completa oito anos. A audiência foi marcada no âmbito de uma ação protocolada pelo Instituto Brasileiro de Mineração (Ibram). Quatro pessoas de uma mesma família morreram, neste sábado, em um acidente envolvendo dois carros e uma carreta na BR-116, em Jampruca, município localizado na região Leste de Minas Gerais.",
+      "scores": {
+        "cobertura": 10,
+        "destaque": 8,
+        "persistencia": 4,
+        "peso_voce": 10
+      },
+      "score": 8.3,
+      "outlets": [
+        {
+          "name": "InfoMoney",
+          "url": "https://www.infomoney.com.br/mercados/stf-marca-audiencia-sobre-brumadinho/",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "Meia Hora",
+          "url": "https://www.meiahora.com.br/geral/2026/12/7333363-stf-marca-audiencia-sobre-brumadinho.html",
+          "camp": "rio",
+          "position": "editoria"
+        },
+        {
+          "name": "Valor Econômico",
+          "url": "https://valor.globo.com/brasil/noticia/2026/12/19/gilmar-mendes-marca-para-janeiro-audincia-sobre-reparao-de-danos-em-brumadinho.ghtml",
           "camp": "centro",
           "position": "editoria"
         },
         {
           "name": "Jovem Pan",
-          "url": "https://jovempan.com.br/brasil/aeronave-de-propaganda-cai-proximo-ao-forte-de-copacabana-no-rio/",
+          "url": "https://jovempan.com.br/politica/gilmar-mendes-marca-audiencia-no-stf-sobre-brumadinho/",
           "camp": "direita",
           "position": "editoria"
         },
         {
-          "name": "O Povo",
-          "url": "https://www.opovo.com.br/noticias/brasil/2026/12/19/aviao-de-uso-publicitario-cai-perto-do-forte-de-copacabana.html",
+          "name": "Correio do Povo",
+          "url": "https://www.correiodopovo.com.br/not%C3%ADcias/pol%C3%ADtica/stf-marca-audiencia-sobre-reparacao-dos-danos-causados-pela-tragedia-de-brumadinho-1.1774390",
           "camp": "regional",
+          "position": "editoria"
+        },
+        {
+          "name": "O Globo",
+          "url": "https://oglobo.globo.com/brasil/noticia/2026/12/19/gilmar-mendes-convoca-audiencia-para-discutir-indenizacoes-para-vitimas-de-brumadinho.ghtml",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "Pleno.News",
+          "url": "https://pleno.news/brasil/politica-nacional/gilmar-marca-audiencia-sobre-indenizacoes-de-brumadinho.html",
+          "camp": "direita",
+          "position": "editoria"
+        },
+        {
+          "name": "Diário de Pernambuco",
+          "url": "https://www.diariodepernambuco.com.br/brasil/2026/12/11732034-apos-oito-anos-stf-discute-reparacao-em-brumadinho-em-audiencia.html",
+          "camp": "regional",
+          "position": "editoria"
+        },
+        {
+          "name": "O Dia",
+          "url": "https://odia.ig.com.br/brasil/2026/12/7333364-supremo-marca-audiencia-sobre-brumadinho.html",
+          "camp": "rio",
+          "position": "editoria"
+        },
+        {
+          "name": "Estadão",
+          "url": "https://www.estadao.com.br/brasil/stf-marca-audiencia-sobre-brumadinho-como-esta-o-caso-quase-8-anos-depois/",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "R7",
+          "url": "https://noticias.r7.com/brasilia/gilmar-mendes-marca-audiencia-sobre-reparacao-em-brumadinho-para-o-dia-em-que-tragedia-completa-oito-anos-19122026/",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "Estado de Minas",
+          "url": "https://www.em.com.br/politica/2026/12/7557343-gilmar-abre-negociacao-sobre-auxilio-a-vitimas-de-brumadinho.html",
+          "camp": "regional",
+          "position": "editoria"
+        },
+        {
+          "name": "Correio Braziliense",
+          "url": "https://www.correiobraziliense.com.br/politica/2026/12/7557241-gilmar-abre-negociacao-sobre-auxilio-a-vitimas-de-brumadinho.html",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "Revista Oeste",
+          "url": "https://revistaoeste.com/brasil/stf-marca-audiencia-sobre-brumadinho-para-data-em-que-desastre-completa-8-anos/",
+          "camp": "direita",
+          "position": "editoria"
+        }
+      ],
+      "asymmetry": {
+        "flag": true,
+        "note": "Teve destaque na direita (Jovem Pan, Pleno.News, Revista Oeste) e não apareceu nos portais de esquerda e centro-esquerda da coleta."
+      },
+      "latest_source_at": "2026-12-19T21:39:03-03:00"
+    },
+    {
+      "id": "lula-socorro-homologado-acordo-publica-brb-stf-viabilizar",
+      "segment": "politica",
+      "title": "Lula publica MP para viabilizar acordo de socorro ao BRB homologado pelo STF",
+      "summary": "O presidente Luiz Inácio Lula da Silva publicou neste sábado uma medida provisória (MP) para viabilizar o acordo firmado entre a União e o Distrito Federal para socorrer o Banco de Brasília (BRB). O acerto foi homologado na sexta-feira pelo ministro Luiz Fux, do Supremo Tribunal Federal (STF). BRASÍLIA , O presidente Luiz Inácio Lula da Silva assinou, neste sábado, 19, a medida provisória (MP) que cria um regime jurídico transitório para executar o acordo homologado pelo Supremo Tribunal Federal (STF) entre o Distrito Federal e a União.",
+      "scores": {
+        "cobertura": 10,
+        "destaque": 8,
+        "persistencia": 4,
+        "peso_voce": 10
+      },
+      "score": 8.3,
+      "outlets": [
+        {
+          "name": "O Globo",
+          "url": "https://oglobo.globo.com/economia/noticia/2026/12/19/lula-publica-mp-para-viabilizar-acordo-de-socorro-ao-brb-homologado-pelo-stf.ghtml",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "Revista Oeste",
+          "url": "https://revistaoeste.com/economia/governo-publica-mp-para-viabilizar-acordo-e-socorrer-o-brb/",
+          "camp": "direita",
+          "position": "editoria"
+        },
+        {
+          "name": "CNN Brasil",
+          "url": "https://www.cnnbrasil.com.br/politica/governo-lula-publica-mp-apos-acordo-do-brb-ser-homologado-por-fux-no-stf/",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "O Tempo",
+          "url": "https://www.otempo.com.br/content/gruposada/sempreeditora/otempo/editorias/politica/2026/12/19/lula-publica-medida-provisoria-que-facilita-socorro-ao-brb.html",
+          "camp": "regional",
+          "position": "editoria"
+        },
+        {
+          "name": "O Dia",
+          "url": "https://odia.ig.com.br/economia/2026/12/7333407-governo-lula-publica-mp-para-socorro-de-rs-3-bilhoes-da-caixa-ao-brb.html",
+          "camp": "rio",
+          "position": "editoria"
+        },
+        {
+          "name": "Folha de S.Paulo",
+          "url": "https://c-level.folha.uol.com.br/financas/2026/12/governo-lula-publica-medida-provisoria-que-regulamenta-acordo-para-socorrer-brb.shtml",
+          "camp": "centro-esquerda",
+          "position": "editoria"
+        },
+        {
+          "name": "Estadão",
+          "url": "https://www.estadao.com.br/economia/governo-lula-publica-mp-para-viabilizar-socorro-de-r-3-bilhoes-da-caixa-ao-brb/",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "Jovem Pan",
+          "url": "https://jovempan.com.br/politica/governo-publica-mp-para-viabilizar-socorro-de-r-3-bilhoes-da-caixa-ao-brb/",
+          "camp": "direita",
+          "position": "editoria"
+        },
+        {
+          "name": "Terra",
+          "url": "https://www.terra.com.br/economia/governo-lula-publica-mp-para-viabilizar-socorro-de-r-3-bilhoes-da-caixa-ao-brb,79eecd907981c5ec5be3f8143823ee2apvxkx3dy.html",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "R7",
+          "url": "https://noticias.r7.com/brasilia/governo-publica-mp-apos-acordo-para-socorrer-brb-ser-homologado-pelo-supremo-19122026/",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "InfoMoney",
+          "url": "https://www.infomoney.com.br/mercados/lula-publica-mp-para-viabilizar-acordo-de-socorro-ao-brb-homologado-pelo-stf/",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "Valor Econômico",
+          "url": "https://valor.globo.com/financas/noticia/2026/12/19/governo-publica-mp-para-viabilizar-acordo-de-socorro-ao-brb.ghtml",
+          "camp": "centro",
+          "position": "editoria"
+        }
+      ],
+      "asymmetry": {
+        "flag": false,
+        "note": ""
+      },
+      "latest_source_at": "2026-12-19T21:45:42-03:00"
+    },
+    {
+      "id": "mar-salva-propaganda-cai-aviao-copacabana-piloto",
+      "segment": "rio",
+      "title": "Avião de propaganda cai no mar em Copacabana; piloto se salva",
+      "summary": "Aeronave monomotor com propaganda caiu no mar na Zona Sul do Rio. O piloto, de 28 anos, estava sozinho e nadou até a praia próxima ao Forte de Copacabana. Ele foi resgatado pelo Corpo de Bombeiros e liberado após avaliação médica.",
+      "scores": {
+        "cobertura": 10,
+        "destaque": 8,
+        "persistencia": 4,
+        "peso_voce": 10
+      },
+      "score": 8.3,
+      "outlets": [
+        {
+          "name": "O Povo",
+          "url": "https://www.opovo.com.br/noticias/brasil/2026/12/19/aviao-monomotor-com-propaganda-cai-no-mar-e-piloto-se-salva-no-rio.html",
+          "camp": "regional",
+          "position": "editoria"
+        },
+        {
+          "name": "NSC Total",
+          "url": "https://www.nsctotal.com.br/seguranca/aviao-de-propaganda-cai-em-praia-no-rio-de-janeiro-mas-piloto-sobrevive-e-escapa-nadando-ate-a-praia",
+          "camp": "regional",
+          "position": "editoria"
+        },
+        {
+          "name": "Poder360",
+          "url": "https://www.poder360.com.br/poder-brasil/aviao-de-propaganda-cai-em-copacabana-assista/",
+          "camp": "centro",
           "position": "editoria"
         },
         {
@@ -619,9 +637,9 @@
           "position": "editoria"
         },
         {
-          "name": "O Dia",
-          "url": "https://odia.ig.com.br/rio-de-janeiro/2026/12/7333338-aviao-de-propaganda-cai-no-mar-na-zona-sul-do-rio.html",
-          "camp": "rio",
+          "name": "G1",
+          "url": "https://g1.globo.com/rj/rio-de-janeiro/rj2/video/policia-civil-e-cenipa-investigam-queda-de-aviao-de-propaganda-no-mar-na-zona-sul-do-rio-15349453.ghtml",
+          "camp": "centro",
           "position": "editoria"
         },
         {
@@ -631,72 +649,127 @@
           "position": "editoria"
         },
         {
+          "name": "O Dia",
+          "url": "https://odia.ig.com.br/rio-de-janeiro/2026/12/7333338-aviao-de-propaganda-cai-no-mar-na-zona-sul-do-rio.html",
+          "camp": "rio",
+          "position": "editoria"
+        },
+        {
+          "name": "A Tarde",
+          "url": "https://atarde.com.br/brasil/apos-queda-de-aviao-em-copacabana-piloto-nada-ate-a-praia-1413210",
+          "camp": "regional",
+          "position": "editoria"
+        },
+        {
+          "name": "Diário de Pernambuco",
+          "url": "https://www.diariodepernambuco.com.br/amp/brasil/2026/12/11732056-aeronave-de-propaganda-cai-proximo-ao-forte-de-copacabana.html",
+          "camp": "regional",
+          "position": "editoria"
+        },
+        {
+          "name": "CNN Brasil",
+          "url": "https://www.cnnbrasil.com.br/nacional/aviao-monomotor-com-propaganda-cai-no-mar-e-piloto-se-salva-no-rio/",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "Agência Brasil",
+          "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/aviao-monomotor-com-propaganda-cai-no-mar-e-piloto-se-salva-no-rio",
+          "camp": "estatal",
+          "position": "editoria",
+          "via": "coleta"
+        },
+        {
           "name": "Exame",
           "url": "https://exame.com/brasil/aviao-de-propaganda-cai-no-mar-em-copacabana-e-piloto-consegue-nadar-ate-a-praia/",
           "camp": "centro",
-          "position": "editoria"
+          "position": "editoria",
+          "via": "coleta"
         }
       ],
       "asymmetry": {
-        "flag": true,
-        "note": "Teve destaque na direita (Revista Oeste, Jovem Pan) e não apareceu nos portais de esquerda e centro-esquerda da coleta."
+        "flag": false,
+        "note": ""
       },
-      "latest_source_at": "2026-12-19T15:55:27-03:00"
+      "latest_source_at": "2026-12-19T21:02:28-03:00"
     },
     {
-      "id": "turistas-2026-recorde-gastaram-estrangeiros",
-      "segment": "economia",
-      "title": "Turistas estrangeiros gastaram recorde de R$ 55,5 bi no Brasil em 2026",
-      "summary": "Os gastos de turistas internacionais no Brasil injetaram R$ 55,5 bilhões (US$ 10,1 bilhões) na economia brasileira entre janeiro e novembro de 2026, segundo dados divulgados pelo Ministério do Turismo neste sábado (19). O valor é o maior já registrado para o período e representa um crescimento de 7,88% frente aos R$ 51,7 bilhões (US$ 9,4 bilhões) registrados no mesmo intervalo de 2025. Montante gasto no território nacional representa um crescimento de 7,8% ante o verificado no mesmo período do ano passado.",
+      "id": "severa-estagio-defesa-alerta-chuva-niteroi-coloca-civil",
+      "segment": "rio",
+      "title": "Defesa Civil emite alerta severo para chuva com raios no Rio de Janeiro",
+      "summary": "Após dia de calor intenso, a Defesa Civil do Rio enviou alerta para chuva moderada a forte com raios. O aviso recomendou evitar áreas alagadas. Houve registro de temporal em diferentes regiões da cidade.",
       "scores": {
-        "cobertura": 8.7,
-        "destaque": 6,
+        "cobertura": 10,
+        "destaque": 8,
         "persistencia": 4,
         "peso_voce": 10
       },
-      "score": 7.4,
+      "score": 8.3,
       "outlets": [
         {
-          "name": "Agência Brasil",
-          "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/turistas-estrangeiros-gastam-recorde-de-r-555-bi-no-brasil-em-2026",
-          "camp": "estatal",
-          "position": "editoria"
-        },
-        {
-          "name": "CartaCapital",
-          "url": "https://www.cartacapital.com.br/economia/turistas-estrangeiros-gastam-recorde-de-r-55-bilhoes-no-brasil-em-2026/",
-          "camp": "esquerda",
-          "position": "editoria"
-        },
-        {
-          "name": "Veja",
-          "url": "https://veja.abril.com.br/brasil/o-valor-recorde-e-bilionario-que-os-turistas-estrangeiros-gastaram-no-brasil-em-2026/",
+          "name": "O Globo",
+          "url": "https://oglobo.globo.com/rio/noticia/2026/12/19/defesa-civil-emite-alerta-severo-para-chuva-moderada-a-forte-com-raios-no-rio-neste-sabado.ghtml",
           "camp": "centro",
           "position": "editoria"
         },
         {
           "name": "Meia Hora",
-          "url": "https://www.meiahora.com.br/geral/2026/12/7333296-turistas-estrangeiros-gastaram-recorde-de-rs-555-bi-no-brasil-em-2026.html",
+          "url": "https://www.meiahora.com.br/geral/2026/12/7333370-defesa-civil-do-rio-alerta-para-possivel-chuva-forte-na-capital.html",
           "camp": "rio",
           "position": "editoria"
         },
         {
-          "name": "Metrópoles",
-          "url": "https://www.metropoles.com/brasil/turistas-estrangeiros-gastaram-us-101-bilhoes-no-brasil-ate-novembro",
+          "name": "Portal iG",
+          "url": "https://ultimosegundo.ig.com.br/2026-12-19/defesa-civil-emite-alerta-severo-de-chuva-forte-e-raios-no-rio.html",
           "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "R7",
+          "url": "https://noticias.r7.com/sao-paulo/defesa-civil-emite-alerta-severo-e-sp-fica-em-estado-de-atencao-para-alagamentos-19122026/",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "O Povo",
+          "url": "https://www.opovo.com.br/noticias/brasil/2026/12/19/defesa-civil-do-rio-alerta-para-possivel-chuva-forte-na-capital.html",
+          "camp": "regional",
+          "position": "editoria"
+        },
+        {
+          "name": "Estadão",
+          "url": "https://www.estadao.com.br/sao-paulo/sp-volta-a-ficar-em-estado-de-atencao-e-defesa-civil-emite-alerta-severo-npr/",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "G1",
+          "url": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/19/defesa-civil-alerta-rio.ghtml",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "Agência Brasil",
+          "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/defesa-civil-do-rio-alerta-para-possivel-chuva-forte-na-capital",
+          "camp": "estatal",
+          "position": "editoria"
+        },
+        {
+          "name": "CBN",
+          "url": "https://cbn.globo.com/sao-paulo/noticia/2026/12/19/defesa-civil-emite-alerta-severo-de-chuva-na-zona-leste-de-sao-paulo.ghtml",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "Estado de Minas",
+          "url": "https://www.em.com.br/gerais/2026/12/7557323-onda-de-calor-pode-durar-uma-semana-em-bh-alerta-defesa-civil.html",
+          "camp": "regional",
           "position": "editoria",
           "via": "coleta"
         },
         {
-          "name": "O Dia",
-          "url": "https://odia.ig.com.br/economia/2026/12/7333328-brasil-bate-recorde-de-receita-com-gastos-de-visitantes-estrangeiros.html",
-          "camp": "rio",
-          "position": "editoria",
-          "via": "coleta"
-        },
-        {
-          "name": "ND Mais",
-          "url": "https://ndmais.com.br/turismo/turistas-estrangeiros-deixam-r-555-bilhoes-no-brasil-e-pais-bate-meta-de-2027/",
+          "name": "O Tempo",
+          "url": "https://www.otempo.com.br/cidades/2026/12/19/defesa-civil-emite-alerta-para-pancadas-de-chuva-em-bh-com-raios-e-rajadas-de-vento-de-50-km-h",
           "camp": "regional",
           "position": "editoria",
           "via": "coleta"
@@ -706,13 +779,132 @@
         "flag": false,
         "note": ""
       },
-      "latest_source_at": "2026-12-19T14:21:23-03:00"
+      "latest_source_at": "2026-12-19T20:02:19-03:00",
+      "desdobramento": "Atualização com manchete nova nas últimas 12 horas. Já tinha saído em 2026-12-17-06h."
     },
     {
-      "id": "gabriel-surfe-tetracampeao-medina-mundial",
+      "id": "rio-centro-entrada-furtado-sbt-celular-motociclista-reporter",
+      "segment": "rio",
+      "title": "Repórter do SBT tem celular furtado por motociclista durante entrada ao vivo no Centro do Rio",
+      "summary": "A repórter Bruna Carvalho, do SBT, teve o celular furtado por um motociclista enquanto participava ao vivo do programa SBT Notícias, neste sábado, no Centro do Rio. A ação aconteceu durante a conversa da jornalista com o apresentador Darlisson Dutra e foi registrada pela câmera do próprio aparelho, que continuou filmando o suspeito durante parte da fuga. Luizinho, quadro de Bolsonaro barrado e 'after' de deputados com chope e uísque: o que rolou nos bastidores da diplomação.",
+      "scores": {
+        "cobertura": 8.7,
+        "destaque": 8,
+        "persistencia": 4,
+        "peso_voce": 10
+      },
+      "score": 7.9,
+      "outlets": [
+        {
+          "name": "Folha de S.Paulo",
+          "url": "https://f5.folha.uol.com.br/voceviu/2026/12/reporter-do-sbt-tem-celular-furtado-durante-entrada-ao-vivo-no-rio-de-janeiro.shtml",
+          "camp": "centro-esquerda",
+          "position": "editoria"
+        },
+        {
+          "name": "O Globo",
+          "url": "https://oglobo.globo.com/rio/noticia/2026/12/19/reporter-do-sbt-tem-celular-roubado-por-motociclista-durante-entrada-ao-vivo-no-centro-do-rio.ghtml",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "A Tarde",
+          "url": "https://atarde.com.br/televisao/reporter-do-sbt-tem-celular-roubado-por-motociclista-durante-transmissao-ao-vivo-assista-1413215",
+          "camp": "regional",
+          "position": "editoria"
+        },
+        {
+          "name": "Diário do Rio",
+          "url": "https://diariodorio.com/seguranca/2026/12/19/reporter-do-sbt-rio-tem-celular-furtado-durante-transmissao-ao-vivo-veja-video.html",
+          "camp": "rio",
+          "position": "editoria"
+        },
+        {
+          "name": "Correio (Bahia)",
+          "url": "https://www.correio24horas.com.br/em-alta/reporter-do-sbt-falava-sobre-crime-organizado-quando-teve-celular-roubado-ao-vivo-veja-a-reacao-1226",
+          "camp": "regional",
+          "position": "editoria"
+        },
+        {
+          "name": "Poder360",
+          "url": "https://www.poder360.com.br/poder-seguranca-publica/reporter-do-sbt-tem-celular-furtado-durante-transmissao-ao-vivo-no-rio/",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "Revista Oeste",
+          "url": "https://revistaoeste.com/brasil/reporter-do-sbt-tem-celular-furtado-ao-vivo/",
+          "camp": "direita",
+          "position": "editoria"
+        }
+      ],
+      "asymmetry": {
+        "flag": false,
+        "note": ""
+      },
+      "latest_source_at": "2026-12-19T20:48:45-03:00"
+    },
+    {
+      "id": "rio-provoca-temporal-queda-vasco-sao-estrutura-estadio",
+      "segment": "rio",
+      "title": "Temporal no Rio provoca queda de estrutura no estádio do Vasco e danos em São Januário",
+      "summary": "Internautas registraram bolsões d'água e alagamentos em várias vias da cidade. Altas temperaturas também colocaram a cidade de volta ao alerta de Calor 3 no mesmo dia em que entrou em estágio 2 por causa dos temporais. Equipamento estava em fase de montagem no estádio do Vasco; ainda não há informações sobre feridos.",
+      "scores": {
+        "cobertura": 8.0,
+        "destaque": 6,
+        "persistencia": 4,
+        "peso_voce": 10
+      },
+      "score": 7.2,
+      "outlets": [
+        {
+          "name": "SBT News",
+          "url": "https://sbtnews.sbt.com.br/noticia/brasil/torre-de-iluminacao-cai-no-estadio-do-vasco-apos-temporal-no-rio",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "Diário do Rio",
+          "url": "https://diariodorio.com/meio-ambiente/2026/12/19/chuva-forte-provoca-queda-de-estrutura-no-estadio-do-vasco-durante-temporal-no-rio.html",
+          "camp": "rio",
+          "position": "editoria"
+        },
+        {
+          "name": "O Tempo",
+          "url": "https://www.otempo.com.br/sports/futebol-nacional/vasco/2026/12/19/fortes-chuvas-castigam-sao-januario-e-torre-de-iluminacao-desaba-veja-video",
+          "camp": "regional",
+          "position": "editoria"
+        },
+        {
+          "name": "O Dia",
+          "url": "https://odia.ig.com.br/rio-de-janeiro/2026/12/7333387-temporal-e-ventania-provocam-caos-no-rio-torre-de-sao-januario-desaba.html",
+          "camp": "rio",
+          "position": "editoria"
+        },
+        {
+          "name": "CNN Brasil",
+          "url": "https://www.cnnbrasil.com.br/nacional/sudeste/rj/forte-temporal-coloca-rio-de-janeiro-em-estagio-2-e-causa-danos-em-sao-januario/",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "CartaCapital",
+          "url": "https://www.cartacapital.com.br/esporte/estrutura-cai-em-sao-januario-durante-temporal-no-rio/",
+          "camp": "esquerda",
+          "position": "editoria"
+        }
+      ],
+      "asymmetry": {
+        "flag": false,
+        "note": ""
+      },
+      "latest_source_at": "2026-12-19T20:45:01-03:00"
+    },
+    {
+      "id": "gabriel-comemora-mundial-tetracampeonato-pedro-scooby-medina",
       "segment": "esportes",
-      "title": "Gabriel Medina é tetracampeão mundial de surfe",
-      "summary": "Gabriel Medina venceu o australiano Ethan Ewing em Pipeline, no Havaí, e conquistou o quarto título mundial. Com a vitória, Medina se tornou o segundo maior campeão da história do Mundial de Surfe entre os homens. Não foi a bateria dos sonhos para os fãs do esporte.",
+      "title": "Pedro Scooby comemora tetracampeonato mundial de Gabriel Medina; veja vídeo",
+      "summary": "Pedro Scooby não escondeu a felicidade com o quarto título mundial de Gabriel Medina. Em entrevista na Marina da Glória, no Rio de Janeiro, chamou o amigo de irmão e disse que aquele era o seu dia. Pedro Scooby comemora vitória de Gabriel Medina no Mundial de Surfe “Meu irmão acabou de ser tetracampeão mundial.",
       "scores": {
         "cobertura": 10,
         "destaque": 8,
@@ -722,68 +914,44 @@
       "score": 6.7,
       "outlets": [
         {
-          "name": "Zero Hora (GZH)",
-          "url": "https://gauchazh.clicrbs.com.br/esportes/noticia/2026/12/gabriel-medina-e-tetracampeao-da-wsl-e-traz-nono-titulo-para-a-brazilian-storm-cmxurwvhv02130189tdjiuzag.html",
-          "camp": "regional",
-          "position": "editoria"
-        },
-        {
-          "name": "Terra",
-          "url": "https://www.terra.com.br/esportes/surfe/web-reage-ao-tetracampeonato-de-gabriel-medina-no-mundial-de-surfe-lenda,aa6cb14d2ce16cdac02b75c0de0943dfmqa0icbm.html",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "NSC Total",
-          "url": "https://www.nsctotal.com.br/esportes/no-aniversario-de-12-anos-do-1o-mundial-medina-pode-chegar-ao-tetra-da-wsl",
-          "camp": "regional",
-          "position": "editoria"
-        },
-        {
           "name": "BandNews",
-          "url": "https://www.band.com.br/esportes/mais-esportes/gabriel-medina-e-tetracampeao-mundial-de-surfe",
+          "url": "https://www.band.com.br/esportes/mais-esportes/medina-chora-apos-tetra-mundial-de-surfe-eu-acreditei-ate-o-final",
           "camp": "centro",
           "position": "editoria"
         },
         {
-          "name": "CNN Brasil",
-          "url": "https://www.cnnbrasil.com.br/esportes/outros-esportes/gabriel-medina-vence-ewing-nas-quartas-e-e-tetracampeao-mundial-da-wsl/",
+          "name": "Meia Hora",
+          "url": "https://www.meiahora.com.br/esportes/2026/12/7333347-medina-chora-ao-celebrar-historico-tetra-mundial-de-surfe-foi-um-ano-que-eu-aprendi-muito.html",
+          "camp": "rio",
+          "position": "editoria"
+        },
+        {
+          "name": "Valor Econômico",
+          "url": "https://valor.globo.com/brasil/noticia/2026/12/19/medina-tetracampeo-mundial-e-sobe-mais-um-degrau-no-olimpo-do-surfe.ghtml",
           "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "Metrópoles",
-          "url": "https://www.metropoles.com/esportes/gabriel-medina-passa-de-fase-em-pipeline-e-garante-tetracampeonato-da-wsl",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "Folha de S.Paulo",
-          "url": "https://www1.folha.uol.com.br/esporte/2026/12/medina-e-tetracampeao-mundial-e-sobe-mais-um-degrau-no-olimpo-do-surfe.shtml",
-          "camp": "centro-esquerda",
-          "position": "editoria"
-        },
-        {
-          "name": "Jovem Pan",
-          "url": "https://jovempan.com.br/esportes/outros-esportes/gabriel-medina-conquista-o-tetracampeonato-mundial-de-surfe-no-havai/",
-          "camp": "direita",
-          "position": "editoria"
-        },
-        {
-          "name": "Brasil 247",
-          "url": "https://www.brasil247.com/esporte/gabriel-medina-conquista-tetracampeonato-mundial-de-surfe-no-havai/",
-          "camp": "esquerda",
           "position": "editoria"
         },
         {
           "name": "O Globo",
-          "url": "https://oglobo.globo.com/esportes/noticia/2026/12/19/gabriel-medina-e-tetracampeao-mundial-de-surfe.ghtml",
+          "url": "https://oglobo.globo.com/esportes/noticia/2026/12/19/pedro-scooby-comemora-tetracampeonato-mundial-de-gabriel-medina-veja-video.ghtml",
           "camp": "centro",
           "position": "editoria"
         },
         {
-          "name": "Gazeta de Alagoas",
-          "url": "https://www.gazetaweb.com/noticias/esportes/nacional/gabriel-medina-vence-ewing-nas-quartas-e-e-tetracampeao-mundial-da-wsl-966460",
+          "name": "Diário de Pernambuco",
+          "url": "https://www.diariodepernambuco.com.br/esportes-dp/esportes/2026/12/11732042-gabriel-medina-e-tetracampeao-mundial-de-surfe-e-traz-nono-titulo-para-a-brazilian-storm.html",
+          "camp": "regional",
+          "position": "editoria"
+        },
+        {
+          "name": "A Tarde",
+          "url": "https://atarde.com.br/esportes/gabriel-medina-avanca-a-semifinal-e-e-tetracampeao-mundial-de-surfe-1413218",
+          "camp": "regional",
+          "position": "editoria"
+        },
+        {
+          "name": "NSC Total",
+          "url": "https://www.nsctotal.com.br/esportes/quanto-gabriel-medina-pode-receber-em-premiacao-com-o-titulo-mundial-da-wsl-em-pipeline",
           "camp": "regional",
           "position": "editoria"
         },
@@ -794,122 +962,240 @@
           "position": "editoria"
         },
         {
-          "name": "InfoMoney",
-          "url": "https://www.infomoney.com.br/esportes/gabriel-medina-e-tetracampeao-mundial-de-surfe-e-fica-atras-so-de-kelly-slater/",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "Estadão",
-          "url": "https://www.estadao.com.br/esportes/gabriel-medina-e-tetracampeao-da-wsl-e-traz-nono-titulo-para-a-brazilian-storm/",
-          "camp": "centro",
-          "position": "editoria"
-        }
-      ],
-      "asymmetry": {
-        "flag": false,
-        "note": ""
-      },
-      "latest_source_at": "2026-12-19T16:03:19-03:00"
-    },
-    {
-      "id": "noite-fixa-central-transferencias-feitas-limite-mil-feriados",
-      "segment": "economia",
-      "title": "Banco Central fixa limite de R$ 7 mil para transferências feitas à noite e em feriados",
-      "summary": "Aplicação das novas regras será obrigatória a partir de 1º de março de 2027; normas buscam evitar a movimentação de recursos oriundos de fraudes. Regra também cria teto de R$ 30 mil para empresas e começa a valer em março de 2027; objetivo é dificultar a movimentação de dinheiro obtido em golpes. Resolução limita a R$ 7 mil o dinheiro recebido entre 20h e 6h, em fins de semana e em feriados.",
-      "scores": {
-        "cobertura": 6.0,
-        "destaque": 5,
-        "persistencia": 4,
-        "peso_voce": 10
-      },
-      "score": 6.3,
-      "outlets": [
-        {
-          "name": "A Tarde",
-          "url": "https://atarde.com.br/brasil/banco-central-limita-a-r-7-mil-transferencias-a-noite-e-em-feriados-1413216",
-          "camp": "regional",
-          "position": "editoria"
-        },
-        {
-          "name": "Exame",
-          "url": "https://exame.com/invest/minhas-financas/bc-limita-transferencias-a-noite-e-em-fins-de-semana-para-evitar-fraudes/",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
           "name": "CartaCapital",
-          "url": "https://www.cartacapital.com.br/economia/bc-limita-transferencias-noturnas-e-em-feriados-a-r-7-mil-para-pessoas-fisicas/",
+          "url": "https://www.cartacapital.com.br/esporte/gabriel-medina-conquista-tetracampeonato-mundial-de-surfe-em-pipeline/",
           "camp": "esquerda",
           "position": "editoria"
         },
         {
           "name": "CNN Brasil",
-          "url": "https://www.cnnbrasil.com.br/economia/banco-central-fixa-limite-de-r-7-mil-para-transferencias-feitas-a-noite-e-em-feriados/",
+          "url": "https://www.cnnbrasil.com.br/esportes/outros-esportes/da-ausencia-no-circuito-ao-tetra-o-caminho-de-gabriel-medina-ate-novo-titulo-mundial/",
           "camp": "centro",
-          "position": "editoria"
-        }
-      ],
-      "asymmetry": {
-        "flag": false,
-        "note": ""
-      },
-      "latest_source_at": "2026-12-19T15:32:55-03:00"
-    },
-    {
-      "id": "real-manifesta-silencio-madrid-quebra-quero-endrick-deixar",
-      "segment": "esportes",
-      "title": "Mourinho descarta saída de Endrick do Real Madrid",
-      "summary": "José Mourinho frustrou neste sábado (19) as esperanças de Endrick de deixar o Real Madrid na janela de inverno, afirmando que o apelo público do atacante brasileiro por mais tempo em campo apenas reforçou sua determinação de mantê-lo no clube. Treinador português saiu em defesa do brasileiro e aproveitou a entrevista para mandar um recado sobre o mercado de transferências. Treinador rebatou declaração do jogador brasileiro, que tornou público seu desejo de deixar o clube espanhol.",
-      "scores": {
-        "cobertura": 9.3,
-        "destaque": 6,
-        "persistencia": 4,
-        "peso_voce": 3
-      },
-      "score": 6.0,
-      "outlets": [
-        {
-          "name": "Meia Hora",
-          "url": "https://www.meiahora.com.br/esportes/2026/12/7333235-mourinho-critica-o-milan-e-avisa-sobre-endrick-se-a-porta-estava-fechada-agora-mais-ainda.html",
-          "camp": "rio",
-          "position": "editoria"
-        },
-        {
-          "name": "Diário de Pernambuco",
-          "url": "https://www.diariodepernambuco.com.br/esportes-dp/internacional/2026/12/11732031-jose-mourinho-fecha-as-portas-para-saida-de-endrick-do-real-madrid.html",
-          "camp": "regional",
           "position": "editoria"
         },
         {
           "name": "O Povo",
-          "url": "https://www.opovo.com.br/noticias/mundo/2026/12/19/porta-de-saida-ainda-mais-fechada-diz-mourinho-sobre-endrick.html",
+          "url": "https://www.opovo.com.br/noticias/mundo/2026/12/19/gabriel-medina-conquista-quarto-titulo-mundial-de-surfe.html",
+          "camp": "regional",
+          "position": "editoria"
+        },
+        {
+          "name": "Tribuna do Norte",
+          "url": "https://tribunadonorte.com.br/esportes/gabriel-medina-conquista-tetracampeonato-mundial-de-surfe-no-havai/",
+          "camp": "regional",
+          "position": "editoria"
+        },
+        {
+          "name": "Gazeta de Alagoas",
+          "url": "https://www.gazetaweb.com/noticias/esportes/nacional/gabriel-medina-vence-ewing-nas-quartas-e-e-tetracampeao-mundial-da-wsl-966460",
+          "camp": "regional",
+          "position": "editoria"
+        },
+        {
+          "name": "CBN",
+          "url": "https://cbn.globo.com/esporte/noticia/2026/12/19/gabriel-medina-conquista-o-quarto-titulo-mundial-de-surfe.ghtml",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "Exame",
+          "url": "https://exame.com/esporte/gabriel-medina-e-tetracampeao-mundial-de-surfe-12-anos-apos-o-primeiro-titulo/",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "O Dia",
+          "url": "https://odia.ig.com.br/esporte/2026/12/7333345-gabriel-medina-conquista-tetracampeonato-mundial-de-surfe.html",
+          "camp": "rio",
+          "position": "editoria"
+        },
+        {
+          "name": "Correio do Povo",
+          "url": "https://www.correiodopovo.com.br/esportes/gabriel-medina-vence-australiano-e-se-consagra-tetracampeao-mundial-da-world-surfe-league-1.1774384",
+          "camp": "regional",
+          "position": "editoria"
+        },
+        {
+          "name": "Estadão",
+          "url": "https://www.estadao.com.br/esportes/medina-chora-ao-celebrar-historico-tetra-mundial-de-surfe-esse-foi-um-ano-que-eu-aprendi-muito/",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "ND Mais",
+          "url": "https://ndmais.com.br/surfe/gabriel-medina-faz-historia-e-conquista-tetracampeonato-mundial-de-surfe/",
           "camp": "regional",
           "position": "editoria"
         },
         {
           "name": "Folha de S.Paulo",
-          "url": "https://www1.folha.uol.com.br/esporte/2026/12/mourinho-descarta-saida-de-endrick-do-real-madrid.shtml",
+          "url": "https://www1.folha.uol.com.br/esporte/2026/12/medina-e-tetracampeao-mundial-e-sobe-mais-um-degrau-no-olimpo-do-surfe.shtml",
           "camp": "centro-esquerda",
           "position": "editoria"
         },
         {
-          "name": "CartaCapital",
-          "url": "https://www.cartacapital.com.br/esporte/mourinho-dispara-sobre-possivel-saida-de-endrick-do-real-madrid-porta-ainda-mais-fechada/",
-          "camp": "esquerda",
-          "position": "editoria",
-          "via": "coleta"
+          "name": "Agência Brasil",
+          "url": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/gabriel-medina-conquista-tetracampeonato-mundial-de-surfe-no-havai",
+          "camp": "estatal",
+          "position": "editoria"
+        }
+      ],
+      "asymmetry": {
+        "flag": true,
+        "note": "Teve destaque na esquerda e no centro-esquerda (CartaCapital, Folha de S.Paulo) e não apareceu nos portais de direita da coleta."
+      },
+      "latest_source_at": "2026-12-19T20:15:05-03:00"
+    },
+    {
+      "id": "rodada-tabela-brasileirao-nacional-classico-divulga-cbf-2027",
+      "segment": "esportes",
+      "title": "CBF divulga tabela do Brasileirão 2027, que terá clássico nacional já na 1ª rodada",
+      "summary": "*Matéria em atualização A CBF divulgou a tabela do Campeonato Brasileiro de 2027. O torneio, que começa em 27 de janeiro e vai até 1º de dezembro, já terá um clássico nacional entre Vasco e Corinthians na sua primeira rodada. Já os duelos entre clubes de grande torcida do mesmo estado começam na quinta rodada, nos dias 10 e 11 de março.",
+      "scores": {
+        "cobertura": 10,
+        "destaque": 8,
+        "persistencia": 4,
+        "peso_voce": 3
+      },
+      "score": 6.7,
+      "outlets": [
+        {
+          "name": "InfoMoney",
+          "url": "https://www.infomoney.com.br/esportes/cbf-divulga-tabela-completa-do-brasileirao-2027-veja-os-jogos-da-primeira-rodada/",
+          "camp": "centro",
+          "position": "editoria"
         },
         {
-          "name": "Veja",
-          "url": "https://veja.abril.com.br/esporte/mourinho-bate-o-martelo-sobre-possivel-saida-de-endrick-do-real-madrid/",
-          "camp": "centro",
-          "position": "editoria",
-          "via": "coleta"
+          "name": "UOL",
+          "url": "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/19/fluminense-estreia-contra-o-mirassol-no-brasileirao-de-2027-diz-tabela-da-cbf.ghtm",
+          "camp": "centro-esquerda",
+          "position": "editoria"
         },
         {
           "name": "O Tempo",
-          "url": "https://www.otempo.com.br/sports/futebol-internacional/2026/12/19/mourinho-manda-recado-sobre-saida-de-endrick-no-real-madrid-se-a-porta-estava-fechada-agora-esta-ainda-mais",
+          "url": "https://www.otempo.com.br/sports/atletico/2026/12/19/atletico-conhece-caminho-que-tera-no-brasileirao-de-2027-veja-a-tabela",
+          "camp": "regional",
+          "position": "editoria"
+        },
+        {
+          "name": "CartaCapital",
+          "url": "https://www.cartacapital.com.br/esporte/cbf-divulga-tabela-do-brasileirao-2027/",
+          "camp": "esquerda",
+          "position": "editoria"
+        },
+        {
+          "name": "Zero Hora (GZH)",
+          "url": "https://gauchazh.clicrbs.com.br/esportes/noticia/2026/12/cbf-divulga-tabela-completa-do-brasileirao-2027-palmeiras-e-sao-paulo-jogam-1a-rodada-em-casa-cmxv04kz4022d017f5rbg3pbg.html",
+          "camp": "regional",
+          "position": "editoria"
+        },
+        {
+          "name": "O Globo",
+          "url": "https://oglobo.globo.com/esportes/futebol/noticia/2026/12/19/cbf-divulga-tabela-do-brasileirao-2027-que-tera-classico-nacional-ja-na-1a-rodada.ghtml",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "Meia Hora",
+          "url": "https://www.meiahora.com.br/esportes/2026/12/7333385-cbf-divulga-tabela-completa-do-brasileirao-2027-palmeiras-e-sao-paulo-jogam-1-rodada-em-casa.html",
+          "camp": "rio",
+          "position": "editoria"
+        },
+        {
+          "name": "Correio do Povo",
+          "url": "https://www.correiodopovo.com.br/esportes/cbf-divulga-tabela-basica-do-brasileirao-veja-as-estreias-de-gremio-e-juventude-1.1774398",
+          "camp": "regional",
+          "position": "editoria"
+        },
+        {
+          "name": "Metrópoles",
+          "url": "https://www.metropoles.com/esportes/cbf-divulga-tabela-basica-do-campeonato-brasileiro-de-2027-confira",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "Estadão",
+          "url": "https://www.estadao.com.br/esportes/futebol/cbf-divulga-tabela-completa-do-brasileirao-2027-palmeiras-e-sao-paulo-jogam-1-rodada-em-casa/",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "BandNews",
+          "url": "https://www.band.com.br/esportes/futebol/brasileirao-serie-a/cbf-divulga-tabela-do-brasileirao-veja-jogos-da-primeira-rodada",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "CNN Brasil",
+          "url": "https://www.cnnbrasil.com.br/esportes/brasileirao/cbf-divulga-tabela-do-campeonato-brasileiro-de-2027-veja-todos-os-jogos-e-as-rodadas/",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "O Dia",
+          "url": "https://odia.ig.com.br/esporte/2026/12/7333392-cbf-divulga-tabela-basica-do-campeonato-brasileiro-2027.html",
+          "camp": "rio",
+          "position": "editoria"
+        },
+        {
+          "name": "SBT News",
+          "url": "https://sbtnews.sbt.com.br/noticia/brasil/brasileirao-2027-cbf-divulga-tabela-da-competicao-veja-jogos",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "A Tarde",
+          "url": "https://atarde.com.br/esportes/cbf-divulga-tabela-do-brasileirao-2027-veja-os-jogos-de-bahia-e-vitoria-1413227",
+          "camp": "regional",
+          "position": "editoria"
+        },
+        {
+          "name": "O Popular",
+          "url": "https://stories.opopular.com.br/web-stories/vila-nova-estreia-na-serie-a-contra-o-flamengo-em-casa-e-jogo-deve-ser-em-brasilia-veja-tabela-do-tigre-no-brasileirao/",
+          "camp": "regional",
+          "position": "editoria"
+        }
+      ],
+      "asymmetry": {
+        "flag": true,
+        "note": "Teve destaque na esquerda e no centro-esquerda (UOL, CartaCapital) e não apareceu nos portais de direita da coleta."
+      },
+      "latest_source_at": "2026-12-19T21:44:11-03:00"
+    },
+    {
+      "id": "anos-acidente-minas-pessoas-crianca-morrem-outras-gerais",
+      "segment": "seguranca",
+      "title": "Criança de 2 anos e outras três pessoas morrem em acidente na BR-116, em Minas Gerais",
+      "summary": "A Polícia Civil do Paraná prendeu um homem suspeito de matar a ex-companheira, encontrada carbonizada em um apartamento do município de Campo Mourão. A Polícia Militar e o Corpo de Bombeiros foram. Quatro pessoas de uma mesma família morreram, neste sábado, em um acidente envolvendo dois carros e uma carreta na BR-116, em Jampruca, município localizado na região Leste de Minas Gerais.",
+      "scores": {
+        "cobertura": 6.0,
+        "destaque": 6,
+        "persistencia": 4,
+        "peso_voce": 10
+      },
+      "score": 6.5,
+      "outlets": [
+        {
+          "name": "O Globo",
+          "url": "https://oglobo.globo.com/brasil/noticia/2026/12/19/familia-morre-em-acidente-entre-dois-carros-e-carreta-em-estrada-de-minas-gerais.ghtml",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "Estado de Minas",
+          "url": "https://www.em.com.br/gerais/2026/12/7557302-quatro-pessoas-morrem-em-acidente-entre-carros-e-carreta-na-br-116.html",
+          "camp": "regional",
+          "position": "editoria"
+        },
+        {
+          "name": "R7",
+          "url": "https://noticias.r7.com/minas-gerais/crianca-de-2-anos-e-outras-tres-pessoas-morrem-em-acidente-na-br-116-em-minas-gerais-19122026/",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "O Tempo",
+          "url": "https://www.otempo.com.br/cidades/2026/12/19/sete-pessoas-ficam-feridas-em-acidente-com-tres-carros-no-sul-de-minas",
           "camp": "regional",
           "position": "editoria",
           "via": "coleta"
@@ -919,14 +1205,155 @@
         "flag": false,
         "note": ""
       },
-      "latest_source_at": "2026-12-19T13:58:00-03:00",
-      "desdobramento": "Atualização com manchete nova nas últimas 12 horas. Já tinha saído em 2026-12-18-06h."
+      "latest_source_at": "2026-12-19T19:19:49-03:00"
     },
     {
-      "id": "sao-omitem-grupo-saude-risco-campanhas-ministerio-gays",
-      "segment": "seguranca",
-      "title": "Campanhas do Ministério da Saúde omitem que gays são grupo de risco para mpox",
-      "summary": "Apesar do avanço dos casos de mpox no Brasil, o Ministério da Saúde não identifica expressamente, em materiais recentes de conscientização sobre a doença, o grupo mais atingido pelo vírus: homens que fazem sexo com homens (HSH, na terminologia técnica). A concentração de casos nessa população consta nos dados epidemiológicos e em documentos técnicos da própria pasta. São Paulo, o estado com mais casos de mpox, recebeu 3 mil doses de vacina contra a doença.",
+      "id": "lula-show-roger-waters-justica-posse-detalhes-cobra",
+      "segment": "ciencia",
+      "title": "Justiça cobra detalhes sobre show de Roger Waters na posse de Lula",
+      "summary": "Conib (Confederação Israelita no Brasil) e membros da comunidade judaica no Brasil criticaram confirmação da apresentação, afirmando que o músico faz manifestações antissemitas durante suas performances. Pedido foi feito por vereador do Rio de Janeiro e diz respeito a elementos antissemitas já exibidos em shows de Roger Waters.",
+      "scores": {
+        "cobertura": 6.0,
+        "destaque": 6,
+        "persistencia": 4,
+        "peso_voce": 10
+      },
+      "score": 6.5,
+      "outlets": [
+        {
+          "name": "CNN Brasil",
+          "url": "https://www.cnnbrasil.com.br/politica/justica-cobra-detalhes-sobre-show-de-roger-waters-na-posse-de-lula/",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "Gazeta do Povo",
+          "url": "https://www.gazetadopovo.com.br/republica/vereador-aciona-justica-para-que-uniao-de-detalhes-sobre-show-de-rogers-waters/",
+          "camp": "direita",
+          "position": "editoria"
+        },
+        {
+          "name": "UOL",
+          "url": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/19/justica-cobra-detalhes-de-show-de-roger-waters-e-adia-restricoes.ghtm",
+          "camp": "centro-esquerda",
+          "position": "editoria",
+          "via": "coleta"
+        },
+        {
+          "name": "Diário do Rio",
+          "url": "https://diariodorio.com/politica/2026/12/19/acao-de-vereador-do-rio-pode-levar-a-restricoes-ao-show-de-roger-waters-na-posse-de-lula.html",
+          "camp": "rio",
+          "position": "editoria",
+          "via": "coleta"
+        }
+      ],
+      "asymmetry": {
+        "flag": false,
+        "note": ""
+      },
+      "latest_source_at": "2026-12-19T20:26:54-03:00"
+    },
+    {
+      "id": "anos-eliseu-embrapa-fundadores-alves-morre",
+      "segment": "ciencia",
+      "title": "Morre Eliseu Alves, um dos fundadores da Embrapa, aos 95 anos",
+      "summary": "Eliseu Alves, engenheiro agrônomo e um dos fundadores da Embrapa, faleceu aos 95 anos. Ele foi responsável por idealizar o modelo de pesquisa que transformou o Brasil em potência agrícola. Dedicou quase 70 anos à pesquisa agropecuária e é considerado uma liderança do setor.",
+      "scores": {
+        "cobertura": 8.0,
+        "destaque": 6,
+        "persistencia": 4,
+        "peso_voce": 6
+      },
+      "score": 6.3,
+      "outlets": [
+        {
+          "name": "Folha de S.Paulo",
+          "url": "https://c-level.folha.uol.com.br/agro/2026/12/morre-eliseu-alves-criador-da-embrapa-aos-95-anos.shtml",
+          "camp": "centro-esquerda",
+          "position": "editoria"
+        },
+        {
+          "name": "Metrópoles",
+          "url": "https://www.metropoles.com/distrito-federal/morre-eliseu-alves-um-dos-fundadores-da-embrapa-aos-95-anos",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "Correio Braziliense",
+          "url": "https://www.correiobraziliense.com.br/brasil/2026/12/7557351-eliseu-alves-um-dos-fundadores-e-ex-presidente-da-embrapa-morre-aos-95-anos.html",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "BandNews",
+          "url": "https://www.band.com.br/agro/fundador-da-embrapa-eliseu-alves-morre-aos-95-anos",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "Revista Oeste",
+          "url": "https://revistaoeste.com/agronegocio/morre-eliseu-alves-um-dos-fundadores-da-embrapa-aos-95-anos/",
+          "camp": "direita",
+          "position": "editoria",
+          "via": "coleta"
+        },
+        {
+          "name": "Veja",
+          "url": "https://veja.abril.com.br/economia/morre-eliseu-alves-um-dos-fundadores-da-embrapa-aos-95-anos/",
+          "camp": "centro",
+          "position": "editoria",
+          "via": "coleta"
+        }
+      ],
+      "asymmetry": {
+        "flag": false,
+        "note": ""
+      },
+      "latest_source_at": "2026-12-19T20:36:08-03:00"
+    },
+    {
+      "id": "vender-decide-raizen-unidade-moelis-combustiveis-contratar-d",
+      "segment": "economia",
+      "title": "Raízen decide contratar Moelis e Citi para vender unidade de distribuição de combustíveis",
+      "summary": "A Raízen acertou a contratação dos bancos Moelis & Company e Citigroup para conduzir a venda de seu negócio de distribuição de combustíveis e lubrificantes, segundo duas pessoas familiarizadas com a operação. Procurados pela Reuters, Raízen, Moelis e Citigroup não quiseram comentar. Instituições financeiras foram selecionadas entre 16 bancos por sua experiência prévia com a companhia de energia.",
+      "scores": {
+        "cobertura": 5.0,
+        "destaque": 6,
+        "persistencia": 4,
+        "peso_voce": 10
+      },
+      "score": 6.2,
+      "outlets": [
+        {
+          "name": "Folha de S.Paulo",
+          "url": "https://c-level.folha.uol.com.br/negocios/2026/12/raizen-decide-contratar-moelis-e-citi-para-vender-unidade-de-distribuicao-de-combustiveis.shtml",
+          "camp": "centro-esquerda",
+          "position": "editoria"
+        },
+        {
+          "name": "InfoMoney",
+          "url": "https://www.infomoney.com.br/mercados/raizen-contrata-moelis-e-citi-para-vender-unidade-de-distribuicao-de-combustiveis/",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "CNN Brasil",
+          "url": "https://www.cnnbrasil.com.br/agro/raizen-contratara-moelis-e-citigroup-para-vender-unidade-de-distribuicao-de-combustiveis-dizem-fontes/",
+          "camp": "centro",
+          "position": "editoria"
+        }
+      ],
+      "asymmetry": {
+        "flag": false,
+        "note": ""
+      },
+      "latest_source_at": "2026-12-19T20:30:00-03:00"
+    },
+    {
+      "id": "toma-rio-homem-desarmado-fuzil-morador-janeiro",
+      "segment": "rio",
+      "title": "Homem toma fuzil de PM e é desarmado por morador no Rio de Janeiro",
+      "summary": "Morador recuperou o armamento e o devolveu ao policial após dar um soco no homem, em Rocha Miranda, na Zona Norte do Rio.",
       "scores": {
         "cobertura": 5.0,
         "destaque": 5,
@@ -936,21 +1363,21 @@
       "score": 5.9,
       "outlets": [
         {
-          "name": "Gazeta de Alagoas",
-          "url": "https://www.gazetaweb.com/noticias/brasil/ministerio-da-saude-entrega-3-mil-doses-de-vacina-contra-mpox-a-sao-paulo-966430",
-          "camp": "regional",
+          "name": "Brasil 247",
+          "url": "https://www.brasil247.com/sudeste/homem-toma-fuzil-de-pm-em-rocha-miranda-diz-que-reagiu-a-xingamento-e-arma-e-recuperada-por-morador/",
+          "camp": "esquerda",
           "position": "editoria"
         },
         {
-          "name": "Revista Oeste",
-          "url": "https://revistaoeste.com/politica/campanhas-do-ministerio-da-saude-omitem-que-gays-sao-grupo-de-risco-para-mpox/",
-          "camp": "direita",
+          "name": "Metrópoles",
+          "url": "https://www.metropoles.com/distrito-federal/na-mira/homem-toma-fuzil-de-pm-e-e-desarmado-por-morador-no-rio-de-janeiro",
+          "camp": "centro",
           "position": "editoria"
         },
         {
-          "name": "Correio do Povo",
-          "url": "https://www.correiodopovo.com.br/not%C3%ADcias/sa%C3%BAde/ministerio-da-saude-entrega-a-sp-3-mil-frascos-de-vacina-contra-mpox-1.1774306",
-          "camp": "regional",
+          "name": "Diário do Rio",
+          "url": "https://diariodorio.com/seguranca/2026/12/19/homem-rouba-fuzil-de-pm-em-rocha-miranda-e-e-desarmado-por-pedestre.html",
+          "camp": "rio",
           "position": "editoria"
         }
       ],
@@ -958,13 +1385,13 @@
         "flag": false,
         "note": ""
       },
-      "latest_source_at": "2026-12-19T16:00:00-03:00"
+      "latest_source_at": "2026-12-19T18:48:30-03:00"
     },
     {
-      "id": "somalia-abre-deportar-milhares-trump-refugiados-caminho",
+      "id": "inferno-ilha-presidente-invadida-terra-for-promete-eua",
       "segment": "internacional",
-      "title": "Governo Trump abre caminho para deportar milhares de refugiados da Somália",
-      "summary": "A decisão foi tomada pelo secretário de Estado americano Marco Rubio. O Departamento de Estado alega que a comunidade representa ameaça terrorista persistente. O Departamento de Estado dos EUA emitiu uma ordem na sexta-feira determinando que todos os refugiados vindos da Somália que ainda não obtiveram a permissão de residência permanente no país podem ser deportados imediatamente.",
+      "title": "Presidente de Cuba promete 'inferno na Terra' se ilha for invadida pelos EUA",
+      "summary": "O presidente de Cuba , Miguel Díaz-Canel , prometeu neste sábado (19) transformar a ilha em um \"inferno na Terra\" para qualquer eventual agressor. A declaração foi feita um dia depois de novas ameaças de seu homólogo americano, Donald Trump. Miguel Díaz-Canel afirmou que não busca confronto e acredita no diálogo, mas que leva ameaças a sério enquanto o governo Donald Trump aumenta a pressão sobre Havana.",
       "scores": {
         "cobertura": 8.7,
         "destaque": 6,
@@ -974,133 +1401,143 @@
       "score": 5.8,
       "outlets": [
         {
-          "name": "CNN Brasil",
-          "url": "https://www.cnnbrasil.com.br/internacional/governo-trump-abre-caminho-para-deportar-milhares-de-refugiados-somalis/",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "InfoMoney",
-          "url": "https://www.infomoney.com.br/mundo/rubio-prepara-terreno-para-deportar-refugiados-somalis-dos-eua/",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "Portal iG",
-          "url": "https://ultimosegundo.ig.com.br/agencias/dw/2026-12-19/governo-trump-quer-deportar-mais-de-4-mil-refugiados-somalianos.html",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "Valor Econômico",
-          "url": "https://valor.globo.com/mundo/noticia/2026/12/19/rubio-abre-caminho-para-deportao-de-refugiados-somalis-dos-eua.ghtml",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "O Globo",
-          "url": "https://oglobo.globo.com/mundo/noticia/2026/12/19/governo-trump-abre-caminho-para-a-deportacao-de-refugiados-da-somalia-e-os-chama-de-ameaca-a-seguranca-nacional.ghtml",
-          "camp": "centro",
-          "position": "editoria",
-          "via": "coleta"
-        },
-        {
-          "name": "DW Brasil",
-          "url": "https://www.dw.com/pt-br/governo-trump-quer-deportar-mais-de-4-mil-refugiados-somalianos/a-80266025?maca=bra-rss-br-all-1030-xml-mrss",
-          "camp": "internacional",
-          "position": "editoria",
-          "via": "coleta"
-        },
-        {
-          "name": "R7",
-          "url": "https://noticias.r7.com/internacional/secretario-de-donald-trump-planeja-deportar-mais-de-quatro-mil-refugiados-somalianos-19122026/",
-          "camp": "centro",
-          "position": "editoria",
-          "via": "coleta"
-        }
-      ],
-      "asymmetry": {
-        "flag": false,
-        "note": ""
-      },
-      "latest_source_at": "2026-12-19T15:32:00-03:00"
-    },
-    {
-      "id": "rodrigo-ministro-domiciliar-moraes-bacellar-presidente-prisa",
-      "segment": "seguranca",
-      "title": "Moraes concede prisão domiciliar humanitária a Rodrigo Bacellar",
-      "summary": "O ministro Alexandre de Moraes autorizou prisão domiciliar humanitária para Rodrigo Bacellar. A decisão considera a necessidade de acompanhamento médico após cirurgia bariátrica. Segundo relatório de uma junta médica apresentado no processo, Bacellar precisa monitorar regularmente os níveis de eletrólitos, vitaminas e lipídios no sangue, além de recebe.",
-      "scores": {
-        "cobertura": 5.0,
-        "destaque": 4,
-        "persistencia": 4,
-        "peso_voce": 10
-      },
-      "score": 5.7,
-      "outlets": [
-        {
-          "name": "Meia Hora",
-          "url": "https://www.meiahora.com.br/geral/2026/12/7333312-moraes-concede-prisao-domiciliar-humanitaria-a-rodrigo-bacellar.html",
-          "camp": "rio",
-          "position": "editoria"
-        },
-        {
-          "name": "Correio do Povo",
-          "url": "https://www.correiodopovo.com.br/not%C3%ADcias/pol%C3%ADtica/moraes-concede-prisao-domiciliar-humanitaria-a-rodrigo-bacellar-1.1774337",
+          "name": "O Povo",
+          "url": "https://www.opovo.com.br/noticias/mundo/2026/12/19/presidente-de-cuba-promete-o-inferno-na-terra-a-eventual-agressor-apos-ameacas-de-trump.html",
           "camp": "regional",
           "position": "editoria"
         },
         {
-          "name": "Agência Brasil",
-          "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/moraes-concede-prisao-domiciliar-humanitaria-rodrigo-bacellar",
-          "camp": "estatal",
+          "name": "Exame",
+          "url": "https://exame.com/mundo/cuba-nao-quer-confronto-com-eua-mas-promete-inferno-a-qualquer-invasor/",
+          "camp": "centro",
           "position": "editoria"
+        },
+        {
+          "name": "Veja",
+          "url": "https://veja.abril.com.br/mundo/presidente-de-cuba-promete-inferno-na-terra-em-caso-de-invasao-de-trump/",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "UOL",
+          "url": "https://noticias.uol.com.br/internacional/ultimas-noticias/2026/12/19/apos-ameaca-de-trump-presidente-cubano-promete-inferno-a-invasores.ghtm",
+          "camp": "centro-esquerda",
+          "position": "editoria"
+        },
+        {
+          "name": "A Tarde",
+          "url": "https://atarde.com.br/politica/presidente-cubano-alerta-trump-que-invasao-a-ilha-pode-virar-inferno-na-terra-1413228",
+          "camp": "regional",
+          "position": "editoria"
+        },
+        {
+          "name": "Folha de S.Paulo",
+          "url": "https://www1.folha.uol.com.br/mundo/2026/12/presidente-de-cuba-diz-que-transformara-pais-em-inferno-na-terra-para-eventuais-invasores.shtml",
+          "camp": "centro-esquerda",
+          "position": "editoria"
+        },
+        {
+          "name": "CNN Brasil",
+          "url": "https://www.cnnbrasil.com.br/internacional/pressionado-pelos-eua-presidente-de-cuba-ameaca-ilha-sera-inferno-na-terra-para-invasores/",
+          "camp": "centro",
+          "position": "editoria"
+        }
+      ],
+      "asymmetry": {
+        "flag": true,
+        "note": "Teve destaque na esquerda e no centro-esquerda (UOL, Folha de S.Paulo) e não apareceu nos portais de direita da coleta."
+      },
+      "latest_source_at": "2026-12-19T20:10:37-03:00"
+    },
+    {
+      "id": "marca-dois-barcelona-relampago-raphinha-gols-vitoria",
+      "segment": "esportes",
+      "title": "Raphinha marca dois gols-relâmpago em vitória do Barcelona",
+      "summary": "Atual bicampeão espanhol venceu a Real Sociedad por 3 a 0 no Camp Nou e se isola ainda mais na liderança da liga nacional. Artilheiro com folga de La Liga , o brasileiro Raphinha marcou dois gols-relâmpago neste sábado na 17ª vitória do Barcelona em 18 rodadas da competição. O vice-líder Real Madrid tem 40 e faz sua última do ano no campeonato contra o La Coruña neste domingo.",
+      "scores": {
+        "cobertura": 8.7,
+        "destaque": 6,
+        "persistencia": 4,
+        "peso_voce": 3
+      },
+      "score": 5.8,
+      "outlets": [
+        {
+          "name": "O Tempo",
+          "url": "https://www.otempo.com.br/sports/futebol-internacional/2026/12/19/raphinha-marca-duas-vezes-e-barcelona-vence-o-real-sociedad-em-ultimo-jogo-do-ano",
+          "camp": "regional",
+          "position": "editoria"
+        },
+        {
+          "name": "Estadão",
+          "url": "https://www.estadao.com.br/esportes/futebol/raphinha-marca-2-gols-relampago-sobre-a-real-sociedad-na-ultima-vitoria-do-barcelona-em-2026/",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "Zero Hora (GZH)",
+          "url": "https://gauchazh.clicrbs.com.br/esportes/noticia/2026/12/raphinha-marca-2-gols-relampago-sobre-a-real-sociedad-na-ultima-vitoria-do-barcelona-em-2026-cmxuzevje0225017fj7nvx9ts.html",
+          "camp": "regional",
+          "position": "editoria"
+        },
+        {
+          "name": "O Dia",
+          "url": "https://odia.ig.com.br/esporte/2026/12/7333390-raphinha-marca-dois-gols-relampago-em-vitoria-do-barcelona.html",
+          "camp": "rio",
+          "position": "editoria"
+        },
+        {
+          "name": "Metrópoles",
+          "url": "https://www.metropoles.com/esportes/raphinha-brilha-e-barcelona-vence-a-real-sociedad-pelo-campeonato-espanhol",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "Veja",
+          "url": "https://veja.abril.com.br/esporte/raphinha-marca-contra-o-real-sociedad-e-supera-marca-de-neymar-no-barcelona/",
+          "camp": "centro",
+          "position": "editoria",
+          "via": "coleta"
         }
       ],
       "asymmetry": {
         "flag": false,
         "note": ""
       },
-      "latest_source_at": "2026-12-19T12:51:00-03:00",
-      "desdobramento": "Atualização com manchete nova nas últimas 12 horas. Já tinha saído em 2026-12-18-06h."
+      "latest_source_at": "2026-12-19T20:45:01-03:00"
     },
     {
-      "id": "prisao-mangione-anos-luigi-assassinato-condenado",
+      "title": "Ex-governador do DF queria como suplente empresário preso por fraude no BRB",
       "segment": "seguranca",
-      "title": "Luigi Mangione é condenado a 35 anos de prisão por assassinato",
-      "summary": "Luigi Mangione foi condenado a 35 anos de prisão por matar CEO de plano de saúde. Ele escapou da prisão perpétua em processo federal, mas ainda pode ser condenado à pena no estado. Especialistas afirmam que declarações e confissão de culpa fortalecem acusações de homicídio.",
+      "summary": "Empresário é apontado pela Polícia Federal como suposto operador do ex-governador do Distrito Federal nas negociações com Daniel Vorcaro.",
+      "outlets": [
+        {
+          "name": "Folha de S.Paulo",
+          "url": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/ex-governador-do-df-queria-como-suplente-empresario-preso-por-fraude-no-brb.shtml",
+          "camp": "centro-esquerda",
+          "position": "editoria"
+        },
+        {
+          "name": "Brasil 247",
+          "url": "https://www.brasil247.com/brasilia/ibaneis-queria-leonardo-valverde-preso-no-caso-brb-como-suplente-ao-senado/",
+          "camp": "esquerda",
+          "position": "editoria"
+        }
+      ],
+      "id": "reserva-brb-empresario-fraude-governador-preso-queria-suplente",
+      "latest_source_at": "2026-12-19T21:25:16-03:00",
       "scores": {
         "cobertura": 3.5,
         "destaque": 5,
         "persistencia": 4,
         "peso_voce": 10
       },
-      "score": 5.5,
-      "outlets": [
-        {
-          "name": "Pleno.News",
-          "url": "https://pleno.news/mundo/luigi-mangione-e-condenado-a-35-anos-de-prisao-por-matar-ceo.html",
-          "camp": "direita",
-          "position": "editoria"
-        },
-        {
-          "name": "CNN Brasil",
-          "url": "https://www.cnnbrasil.com.br/internacional/mangione-escapa-da-prisao-perpetua-em-processo-federal-mas-ainda-pode-ser-condenado-a-pena-no-estado/",
-          "camp": "centro",
-          "position": "editoria"
-        }
-      ],
-      "asymmetry": {
-        "flag": false,
-        "note": ""
-      },
-      "latest_source_at": "2026-12-19T15:04:10-03:00",
-      "desdobramento": "Atualização com manchete nova nas últimas 12 horas. Já tinha saído em 2026-12-18-19h."
+      "score": 5.5
     },
     {
-      "id": "navios-mercantes-ataques-acusa-negro-romenia-russia-mar",
+      "id": "mar-membro-acusacoes-russia-romenia-negro-navios-ataques",
       "segment": "internacional",
-      "title": "Romênia acusa Rússia de ataques a navios mercantes no Mar Negro",
+      "title": "As acusações da Romênia, membro da Otan, contra a Rússia após ataques a navios no mar Negro",
       "summary": "Presidente romeno afirma que três navios foram atingidos, em meio à escalada do conflito marítimo entre Rússia e Ucrânia. Segundo ele, ataques fazem parte da guerra híbrida de Moscou no flanco oriental da Otan. A Ucrânia acusou a Rússia de realizar um ataque deliberado com drones contra navios de carga comerciais no Mar Negro, nas proximidades da costa da Romênia, na última sexta-feira (18).",
       "scores": {
         "cobertura": 7.0,
@@ -1111,9 +1548,9 @@
       "score": 5.3,
       "outlets": [
         {
-          "name": "UOL",
-          "url": "https://noticias.uol.com.br/internacional/ultimas-noticias/2026/12/19/presidente-da-romenia-acusa-russia-de-atacar-tres-navios-no-mar-negro.ghtm",
-          "camp": "centro-esquerda",
+          "name": "R7",
+          "url": "https://noticias.r7.com/internacional/ucrania-acusa-russia-de-atacar-navios-comerciais-no-mar-negro-lideres-europeus-condenam-acao-19122026/",
+          "camp": "centro",
           "position": "editoria"
         },
         {
@@ -1123,15 +1560,15 @@
           "position": "editoria"
         },
         {
-          "name": "O Povo",
-          "url": "https://www.opovo.com.br/noticias/mundo/2026/12/19/presidente-da-romenia-condena-ataques-russos-a-navios-mercantes-no-mar-negro.html",
-          "camp": "regional",
+          "name": "Terra",
+          "url": "https://www.terra.com.br/noticias/mundo/as-acusacoes-da-romenia-membro-da-otan-contra-a-russia-apos-ataques-a-navios-no-mar-negro,dfaf435d1a1b7cad5dd56d65eb18a527z0c5du8h.html",
+          "camp": "centro",
           "position": "editoria"
         },
         {
-          "name": "R7",
-          "url": "https://noticias.r7.com/internacional/ucrania-acusa-russia-de-atacar-navios-comerciais-no-mar-negro-lideres-europeus-condenam-acao-19122026/",
-          "camp": "centro",
+          "name": "O Povo",
+          "url": "https://www.opovo.com.br/noticias/mundo/2026/12/19/presidente-da-romenia-condena-ataques-russos-a-navios-mercantes-no-mar-negro.html",
+          "camp": "regional",
           "position": "editoria"
         },
         {
@@ -1145,119 +1582,7 @@
         "flag": false,
         "note": ""
       },
-      "latest_source_at": "2026-12-19T13:41:46-03:00"
-    },
-    {
-      "id": "trafego-controle-adotar-estudam-aereo-inteligencia-artificia",
-      "segment": "internacional",
-      "title": "Estados Unidos estudam adotar inteligência artificial no controle do tráfego aéreo",
-      "summary": "Projeto prevê que a IA assuma parte das tarefas dos controladores; a iniciativa ainda está em fase inicial e é alvo de críticas de parlamentares democratas.",
-      "scores": {
-        "cobertura": 7.0,
-        "destaque": 6,
-        "persistencia": 4,
-        "peso_voce": 3
-      },
-      "score": 5.3,
-      "outlets": [
-        {
-          "name": "Veja",
-          "url": "https://veja.abril.com.br/mundo/estados-unidos-estudam-adotar-inteligencia-artificial-no-controle-do-trafego-aereo/",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "UOL",
-          "url": "https://noticias.uol.com.br/internacional/ultimas-noticias/2026/12/19/faa-quer-usar-inteligencia-artificial-para-controlar-trafego-aereo-nos-eua.ghtm",
-          "camp": "centro-esquerda",
-          "position": "editoria"
-        },
-        {
-          "name": "InfoMoney",
-          "url": "https://www.infomoney.com.br/business/global/chefe-da-aviacao-dos-eua-quer-ia-em-parte-do-controle-de-trafego-aereo/",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "CartaCapital",
-          "url": "https://www.cartacapital.com.br/mundo/eua-estudam-usar-inteligencia-artificial-no-controle-do-trafego-aereo/",
-          "camp": "esquerda",
-          "position": "editoria",
-          "via": "coleta"
-        },
-        {
-          "name": "O Povo",
-          "url": "https://www.opovo.com.br/noticias/mundo/2026/12/19/eua-estudam-adotar-ia-no-controle-do-trafego-aereo-segundo-nyt.html",
-          "camp": "regional",
-          "position": "editoria",
-          "via": "coleta"
-        }
-      ],
-      "asymmetry": {
-        "flag": false,
-        "note": ""
-      },
-      "latest_source_at": "2026-12-19T12:24:33-03:00"
-    },
-    {
-      "title": "Congresso da Colômbia aprova lei fiscal insuficiente para equilibrar contas públicas",
-      "segment": "economia",
-      "summary": "O Congresso da Colômbia aprovou, à meia-noite de sexta-feira (18), um projeto de lei de ajuste fiscal que prevê o aumento da arrecadação tributária e concede poderes extraordinários ao presidente Abelardo de La Espriella para reduzir os gastos públicos. O texto, porém, sofreu mudanças substanciais em relação à proposta original e, na avaliação de especialistas, é insuficiente para reequilibrar as contas públicas do país.",
-      "outlets": [
-        {
-          "name": "Valor Econômico",
-          "url": "https://valor.globo.com/mundo/noticia/2026/12/19/congresso-da-colmbia-aprova-lei-fiscal-insuficiente-para-equilibrar-contas-pblicas.ghtml",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "InfoMoney",
-          "url": "https://www.infomoney.com.br/mundo/congresso-da-colombia-aprova-lei-fiscal-desidratada-e-insuficiente/",
-          "camp": "centro",
-          "position": "editoria"
-        }
-      ],
-      "id": "reserva-aprova-colombia-congresso-contas-equilibrar-fiscal-insuficiente",
-      "latest_source_at": "2026-12-19T15:29:00-03:00",
-      "scores": {
-        "cobertura": 3.5,
-        "destaque": 4,
-        "persistencia": 4,
-        "peso_voce": 10
-      },
-      "score": 5.2
-    },
-    {
-      "id": "gil-sofrido-infancia-racismo-gilberto-professor-relata-ter",
-      "segment": "educacao",
-      "title": "Gilberto Gil relata ter sofrido racismo de professor na infância",
-      "summary": "Ele falou também sobre a repressão na ditadura militar.",
-      "scores": {
-        "cobertura": 3.5,
-        "destaque": 4,
-        "persistencia": 4,
-        "peso_voce": 10
-      },
-      "score": 5.2,
-      "outlets": [
-        {
-          "name": "O Tempo",
-          "url": "https://www.otempo.com.br/entretenimento/2026/12/19/gilberto-gil-conta-que-sofreu-racismo-de-professor-na-infancia",
-          "camp": "regional",
-          "position": "editoria"
-        },
-        {
-          "name": "O Dia",
-          "url": "https://odia.ig.com.br/diversao/celebridades/2026/12/7333311-gilberto-gil-conta-que-foi-alvo-de-racismo-de-professor-na-infancia.html",
-          "camp": "rio",
-          "position": "editoria"
-        }
-      ],
-      "asymmetry": {
-        "flag": false,
-        "note": ""
-      },
-      "latest_source_at": "2026-12-19T14:05:49-03:00"
+      "latest_source_at": "2026-12-19T21:04:56-03:00"
     },
     {
       "title": "Carlos Henrique: de vendedor aos 14 anos a dono de corretora em expansão",
@@ -1272,7 +1597,7 @@
         }
       ],
       "id": "reserva-anos-carlos-corretora-dono-expansao-henrique-vendedor",
-      "latest_source_at": "2026-12-19T13:37:11-03:00",
+      "latest_source_at": "2026-12-19T16:37:11-03:00",
       "scores": {
         "cobertura": 2.0,
         "destaque": 5,
@@ -1282,188 +1607,72 @@
       "score": 5.0
     },
     {
-      "title": "A que serve a escola pública?",
-      "segment": "educacao",
-      "summary": "A Justiça suspendeu o edital com que a Prefeitura de São Paulo que permitiria que entidades educacionais sem fins lucrativos fizessem a gestão de três escolas de ensino fundamental, em regiões periféricas da cidade. Leia-se a ação que o Ministério Público move com a Defensoria, e a resposta é outra: ao servidor municipal. Cabe então perguntar: para que uma criança receba educação pública, seu professor tem de ser funcion.",
-      "outlets": [
-        {
-          "name": "Estadão",
-          "url": "https://www.estadao.com.br/politica/a-que-serve-a-escola-publica/",
-          "camp": "centro",
-          "position": "editoria"
-        }
-      ],
-      "id": "reserva-escola-publica-serve",
-      "latest_source_at": "2026-12-19T12:00:00-03:00",
-      "scores": {
-        "cobertura": 2.0,
-        "destaque": 5,
-        "persistencia": 4,
-        "peso_voce": 10
-      },
-      "score": 5.0
-    },
-    {
-      "title": "Com previsão de 37ºC, cidade do Rio entra em estágio de calor 3; veja as recomendações da prefeitura",
-      "segment": "rio",
-      "summary": "Este estágio é atingido quando há registro de índices de calor (IC) alto, de 36ºC a 40ºC, com previsão de permanência ou aumento por, ao menos, três dias consecutivos.",
-      "outlets": [
-        {
-          "name": "O Globo",
-          "url": "https://oglobo.globo.com/rio/noticia/2026/12/19/com-previsao-de-37oc-cidade-do-rio-entra-em-estagio-de-calor-3-veja-as-recomendacoes-da-prefeitura.ghtml",
-          "camp": "centro",
-          "position": "editoria"
-        }
-      ],
-      "id": "reserva-37oc-calor-cidade-entra-estagio-prefeitura-previsao",
-      "latest_source_at": "2026-12-19T15:01:58-03:00",
-      "scores": {
-        "cobertura": 2.0,
-        "destaque": 5,
-        "persistencia": 4,
-        "peso_voce": 10
-      },
-      "score": 5.0
-    },
-    {
-      "title": "Homem rouba fuzil de PM na Zona Norte do Rio e exibe armamento no meio da rua; vídeo",
-      "segment": "rio",
-      "summary": "Um homem roubou um fuzil de um policial militar na manhã deste sábado em Rocha Miranda, na Zona Norte do Rio. Luizinho, quadro de Bolsonaro barrado e 'after' de deputados com chope e uísque: o que rolou nos bastidores da diplomação do TRE-RJ Faz chuva ou faz.",
-      "outlets": [
-        {
-          "name": "O Globo",
-          "url": "https://oglobo.globo.com/rio/noticia/2026/12/19/homem-rouba-fuzil-de-pm-na-zona-norte-do-rio-e-exibe-armamento-no-meio-da-rua-video.ghtml",
-          "camp": "centro",
-          "position": "editoria"
-        }
-      ],
-      "id": "reserva-armamento-exibe-fuzil-homem-meio-norte-rio",
-      "latest_source_at": "2026-12-19T14:21:43-03:00",
-      "scores": {
-        "cobertura": 2.0,
-        "destaque": 5,
-        "persistencia": 4,
-        "peso_voce": 10
-      },
-      "score": 5.0
-    },
-    {
-      "title": "Mulheres representam 64,9% das vítimas de lesão corporal no Rio de Janeiro, aponta levantamento",
-      "segment": "rio",
-      "summary": "Capital fluminense aparece como o terceiro estado com mais ocorrências de violência contra mulheres no país, somando 104 registros de casos de feminicídio em 2025.",
-      "outlets": [
-        {
-          "name": "CNN Brasil",
-          "url": "https://www.cnnbrasil.com.br/nacional/sudeste/rj/mulheres-representam-649-das-vitimas-de-lesao-corporal-no-rio-de-janeiro-aponta-levantamento/",
-          "camp": "centro",
-          "position": "editoria"
-        }
-      ],
-      "id": "reserva-corporal-janeiro-lesao-levantamento-mulheres-representam-rio",
-      "latest_source_at": "2026-12-19T12:23:28-03:00",
-      "scores": {
-        "cobertura": 2.0,
-        "destaque": 5,
-        "persistencia": 4,
-        "peso_voce": 10
-      },
-      "score": 5.0
-    },
-    {
-      "id": "uso-pesquisa-anthropic-riscos-restringe-claude-evitar-modelo",
-      "segment": "ciencia",
-      "title": "Anthropic restringe uso do Claude para pesquisa de modelos de IA para evitar riscos",
-      "summary": "A empresa bloqueará pesquisas relacionadas ao pré-treinamento de modelos de linguagem.",
+      "id": "venda-armas-quase-bilhoes-aceleram-eua-israel",
+      "segment": "internacional",
+      "title": "EUA aceleram venda de quase US$ 7 bilhões em armas para Israel",
+      "summary": "Washington apressa processo de venda de armas antes do fim da atual legislatura. Departamento de Estado notificou o Congresso americano sobre a negociação. Parlamentares democratas criticam a falta de transparência e consideram a medida prematura.",
       "scores": {
         "cobertura": 5.0,
-        "destaque": 5,
+        "destaque": 4,
         "persistencia": 4,
         "peso_voce": 6
       },
-      "score": 5.0,
+      "score": 4.8,
       "outlets": [
         {
-          "name": "Estadão",
-          "url": "https://www.estadao.com.br/tecmundo/inteligencia-artificial/anthropic-restringe-uso-do-claude-para-pesquisa-de-modelos-de-ia-para-evitar-riscos/",
+          "name": "Portal iG",
+          "url": "https://ultimosegundo.ig.com.br/agencias/dw/2026-12-19/eua-encaminham-venda-de-bilhoes-de-dolares-em-armas-para-israel.html",
           "camp": "centro",
           "position": "editoria"
         },
         {
-          "name": "InfoMoney",
-          "url": "https://www.infomoney.com.br/business/anthropic-restringe-uso-do-claude-para-pesquisa-de-modelos-de-ia-para-evitar-riscos/",
+          "name": "DW Brasil",
+          "url": "https://www.dw.com/pt-br/eua-encaminham-venda-de-bilhões-de-dólares-em-armas-para-israel/a-80266890?maca=bra-rss-br-all-1030-xml-mrss",
+          "camp": "internacional",
+          "position": "editoria"
+        },
+        {
+          "name": "Exame",
+          "url": "https://exame.com/mundo/governo-trump-avanca-em-venda-de-quase-us-7-bilhoes-em-armas-a-israel/",
+          "camp": "centro",
+          "position": "editoria"
+        }
+      ],
+      "asymmetry": {
+        "flag": false,
+        "note": ""
+      },
+      "latest_source_at": "2026-12-19T15:42:53-03:00"
+    },
+    {
+      "id": "feridos-aviv-policiais-marcha-ficam-pro-netanyahu-israelense",
+      "segment": "internacional",
+      "title": "Policiais israelenses ficam feridos em marcha pró-Netanyahu em Tel Aviv",
+      "summary": "Depois de 19 anos no poder, o líder da oposição intensifica os apelos à mobilização.",
+      "scores": {
+        "cobertura": 5.0,
+        "destaque": 4,
+        "persistencia": 4,
+        "peso_voce": 6
+      },
+      "score": 4.8,
+      "outlets": [
+        {
+          "name": "Veja",
+          "url": "https://veja.abril.com.br/mundo/policiais-israelenses-ficam-feridos-em-marcha-pro-netanyahu-em-tel-aviv/",
           "camp": "centro",
           "position": "editoria"
         },
         {
           "name": "Correio do Povo",
-          "url": "https://www.correiodopovo.com.br/jornal-com-tecnologia/anthropic-restringe-uso-do-claude-para-pesquisa-de-modelos-de-ia-para-evitar-riscos-1.1774339",
+          "url": "https://www.correiodopovo.com.br/not%C3%ADcias/mundo/marcha-pro-netanyahu-em-tel-aviv-deixa-ao-menos-29-policiais-israelenses-feridos-1.1774402",
           "camp": "regional",
           "position": "editoria"
-        }
-      ],
-      "asymmetry": {
-        "flag": false,
-        "note": ""
-      },
-      "latest_source_at": "2026-12-19T13:18:00-03:00"
-    },
-    {
-      "title": "Sleeping Giants aciona governo Lula contra anúncios do ChatGPT",
-      "segment": "ciencia",
-      "summary": "O Sleeping Giants Brasil acionou na quinta (17) a Senacon (Secretaria Nacional do Consumidor) contra a OpenAI , dona do ChatGPT.",
-      "outlets": [
-        {
-          "name": "Folha de S.Paulo",
-          "url": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/sleeping-giants-aciona-governo-lula-contra-anuncios-do-chatgpt.shtml",
-          "camp": "centro-esquerda",
-          "position": "editoria"
-        }
-      ],
-      "id": "reserva-aciona-anuncios-chatgpt-giants-lula-sleeping",
-      "latest_source_at": "2026-12-19T15:00:00-03:00",
-      "scores": {
-        "cobertura": 2.0,
-        "destaque": 5,
-        "persistencia": 4,
-        "peso_voce": 10
-      },
-      "score": 5.0
-    },
-    {
-      "id": "equador-provocadas-inundacoes-nino-busca-desaparecidos",
-      "segment": "internacional",
-      "title": "Equador busca desaparecidos após inundações provocadas pelo El Niño",
-      "summary": "Na sexta-feira (18), o povoado de San Vicente voltou a ser o epicentro do desastre, apenas 15 dias depois de ter sido devastado por outra enxurrada que matou seis pessoa. Tempestade atingiu as cidades de San Vicente e Manta, provocando enchentes, deslizamentos e destruição.",
-      "scores": {
-        "cobertura": 6.0,
-        "destaque": 6,
-        "persistencia": 4,
-        "peso_voce": 3
-      },
-      "score": 4.9,
-      "outlets": [
+        },
         {
           "name": "O Povo",
-          "url": "https://www.opovo.com.br/noticias/mundo/2026/12/19/equador-busca-desaparecidos-apos-inundacoes-provocadas-pelo-el-nino.html",
+          "url": "https://www.opovo.com.br/noticias/mundo/2026/12/19/seis-policiais-israelenses-ficam-feridos-em-marcha-pro-netanyahu-em-tel-aviv.html",
           "camp": "regional",
-          "position": "editoria"
-        },
-        {
-          "name": "Jovem Pan",
-          "url": "https://jovempan.com.br/mundo/equador-busca-por-desaparecidos-apos-chuvas-que-ja-deixaram-11-mortos/",
-          "camp": "direita",
-          "position": "editoria"
-        },
-        {
-          "name": "UOL",
-          "url": "https://noticias.uol.com.br/ultimas-noticias/afp/2026/12/19/equador-busca-desaparecidos-apos-inundacoes-provocadas-pelo-el-nino.amp.htm",
-          "camp": "centro-esquerda",
-          "position": "editoria"
-        },
-        {
-          "name": "O Dia",
-          "url": "https://odia.ig.com.br/mundo-e-ciencia/2026/12/7333273-chuvas-no-equador-deixam-11-mortos-e-12-desaparecidos.html",
-          "camp": "rio",
           "position": "editoria"
         }
       ],
@@ -1471,42 +1680,86 @@
         "flag": false,
         "note": ""
       },
-      "latest_source_at": "2026-12-19T15:48:26-03:00"
+      "latest_source_at": "2026-12-19T21:39:21-03:00"
     },
     {
-      "id": "mudanca-nauana-masters-categoria-silva-ouro-consolida-world",
-      "segment": "esportes",
-      "title": "Nauana Silva consolida mudança de categoria com ouro no World Masters de judô",
-      "summary": "A judoca paulista Nauana Silva conquistou a medalha de ouro neste sábado (19) no World Masters, torneio que reúne os melhores do ranking mundial que está acontecendo em Dushanbe, capital do Tajiquistão. Realizando sua melhor temporada da carreira, a judoca Nauana Silva mostrou, neste sábado, que tem tudo para cravar seu nome na história da modalidade no País. A atleta superou a russa Madina Taimazova na final da categoria até 70 quilos, para conquistar o World Masters, competição que reúne os melhores do mundo em Dushanbe, no Tajiquistão.",
+      "id": "aereo-artificial-trafego-estudam-inteligencia-eua-usar-contr",
+      "segment": "internacional",
+      "title": "EUA estudam usar inteligência artificial no controle do tráfego aéreo",
+      "summary": "A iniciativa ainda está em fase inicial e enfrenta críticas de parlamentares democratas. Proposta prevê que profissionais intervenham em situações de emergência ou eventos imprevistos.",
       "scores": {
         "cobertura": 6.0,
-        "destaque": 6,
+        "destaque": 5,
         "persistencia": 4,
         "peso_voce": 3
       },
-      "score": 4.9,
+      "score": 4.7,
       "outlets": [
         {
-          "name": "Meia Hora",
-          "url": "https://www.meiahora.com.br/esportes/2026/12/7333269-nauana-silva-conquista-o-world-masters-de-judo-e-iguala-feito-de-seleto-grupo-de-lendas-do-pais.html",
-          "camp": "rio",
-          "position": "editoria"
-        },
-        {
-          "name": "Estadão",
-          "url": "https://www.estadao.com.br/esportes/nauana-silva-conquista-o-world-masters-de-judo-e-iguala-feito-de-seleto-grupo-de-lendas-do-pais/",
+          "name": "Veja",
+          "url": "https://veja.abril.com.br/mundo/estados-unidos-estudam-adotar-inteligencia-artificial-no-controle-do-trafego-aereo/",
           "camp": "centro",
           "position": "editoria"
         },
         {
-          "name": "Folha de S.Paulo",
-          "url": "https://www1.folha.uol.com.br/esporte/2026/12/nauana-silva-consolida-mudanca-de-categoria-com-ouro-no-world-masters-de-judo.shtml",
-          "camp": "centro-esquerda",
+          "name": "InfoMoney",
+          "url": "https://www.infomoney.com.br/business/global/chefe-da-aviacao-dos-eua-quer-ia-em-parte-do-controle-de-trafego-aereo/",
+          "camp": "centro",
           "position": "editoria"
         },
         {
-          "name": "CNN Brasil",
-          "url": "https://www.cnnbrasil.com.br/esportes/outros-esportes/nauana-silva-vence-russa-e-conquista-ouro-no-world-masters-de-judo/",
+          "name": "Exame",
+          "url": "https://exame.com/mundo/eua-estudam-transferir-a-inteligencia-artificial-funcoes-de-controladores-de-trafego-aereo/",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "CartaCapital",
+          "url": "https://www.cartacapital.com.br/mundo/eua-estudam-usar-inteligencia-artificial-no-controle-do-trafego-aereo/",
+          "camp": "esquerda",
+          "position": "editoria"
+        }
+      ],
+      "asymmetry": {
+        "flag": false,
+        "note": ""
+      },
+      "latest_source_at": "2026-12-19T16:14:11-03:00"
+    },
+    {
+      "id": "estreia-cancela-duna-polemica-figurino-pre-filme-china",
+      "segment": "esportes",
+      "title": "China cancela pré-estreia de filme Duna por polêmica com figurino",
+      "summary": "O ator Timothee Chalamet usou roupa inspirada no Dalai Lama. Autoridades chinesas consideram o monge tibetano um separatista perigoso. Pequim considera o monge tibetano um separatista perigoso.",
+      "scores": {
+        "cobertura": 6.0,
+        "destaque": 5,
+        "persistencia": 4,
+        "peso_voce": 3
+      },
+      "score": 4.7,
+      "outlets": [
+        {
+          "name": "Portal iG",
+          "url": "https://ultimosegundo.ig.com.br/agencias/dw/2026-12-19/pre-estreia-de--duna--e-cancelada-na-china-por-polemica-com-figurino.html",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "Exame",
+          "url": "https://exame.com/pop/china-cancela-estreia-de-duna-3-apos-polemica-e-ameaca-mercado-bilionario/",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "DW Brasil",
+          "url": "https://www.dw.com/pt-br/pré-estreia-de-duna-é-cancelada-na-china-por-polêmica-com-figurino/a-80266753?maca=bra-rss-br-all-1030-xml-mrss",
+          "camp": "internacional",
+          "position": "editoria"
+        },
+        {
+          "name": "Correio Braziliense",
+          "url": "https://www.correiobraziliense.com.br/diversao-e-arte/2026/12/7557293-china-cancela-estreia-de-duna-parte-tres-por-comentario-sobre-dalai-lama.html",
           "camp": "centro",
           "position": "editoria",
           "via": "coleta"
@@ -1516,60 +1769,66 @@
         "flag": false,
         "note": ""
       },
-      "latest_source_at": "2026-12-19T11:52:00-03:00"
+      "latest_source_at": "2026-12-19T13:57:42-03:00"
     },
     {
-      "id": "costa-eua-chines-acusado-narcotrafico-empresario-rica-extrad",
-      "segment": "internacional",
-      "title": "Costa Rica extradita aos EUA empresário chinês acusado de narcotráfico",
-      "summary": "Tam Zhang é suspeito de liderar rede internacional de tráfico de cocaína e lavagem de dinheiro com criptomoedas.",
-      "scores": {
-        "cobertura": 5.0,
-        "destaque": 6,
-        "persistencia": 4,
-        "peso_voce": 3
-      },
-      "score": 4.6,
+      "title": "Auxílio tecnológico de R$ 5 mil é anunciado a servidores da Educação",
+      "segment": "educacao",
+      "summary": "Medida contempla funcionários da Seeduc, Degase e Faetec; dinheiro deve ser usado exclusivamente para compras de computadores e tablets.",
       "outlets": [
         {
-          "name": "UOL",
-          "url": "https://noticias.uol.com.br/ultimas-noticias/afp/2026/12/19/costa-rica-extradita-aos-eua-empresario-chines-acusado-de-narcotrafico.amp.htm",
-          "camp": "centro-esquerda",
+          "name": "O Dia",
+          "url": "https://odia.ig.com.br/rio-de-janeiro/2026/12/7333334-auxilio-tecnologico-de-rs-5-mil-e-anunciado-a-servidores-da-educacao.html",
+          "camp": "rio",
           "position": "editoria"
-        },
+        }
+      ],
+      "id": "reserva-anunciado-auxilio-educacao-mil-servidores-tecnologico",
+      "latest_source_at": "2026-12-19T15:34:43-03:00",
+      "scores": {
+        "cobertura": 2.0,
+        "destaque": 3,
+        "persistencia": 4,
+        "peso_voce": 10
+      },
+      "score": 4.5
+    },
+    {
+      "title": "Médico e professor João Zallio Coelho lança livro sobre equilíbrio e o significado de vencer",
+      "segment": "educacao",
+      "summary": "O médico e professor João Zallio Coelho, que atua em Salvador, lança sua nova obra, Viver Além do Jogo , O Manual, nos formatos e-book e audiolivro.",
+      "outlets": [
         {
-          "name": "O Povo",
-          "url": "https://www.opovo.com.br/noticias/mundo/2026/12/19/costa-rica-extradita-aos-eua-empresario-chines-acusado-de-narcotrafico.html",
+          "name": "A Tarde",
+          "url": "https://atarde.com.br/saude/medico-e-professor-joao-zallio-coelho-lanca-livro-sobre-equilibrio-e-o-significado-de-vencer-1413202",
           "camp": "regional",
           "position": "editoria"
-        },
-        {
-          "name": "CNN Brasil",
-          "url": "https://www.cnnbrasil.com.br/internacional/costa-rica-extradita-empresario-ligado-a-carteis-para-os-eua/",
-          "camp": "centro",
-          "position": "editoria"
         }
       ],
-      "asymmetry": {
-        "flag": false,
-        "note": ""
+      "id": "reserva-coelho-equilibrio-joao-lanca-livro-medico-professor",
+      "latest_source_at": "2026-12-19T11:11:14-03:00",
+      "scores": {
+        "cobertura": 2.0,
+        "destaque": 3,
+        "persistencia": 4,
+        "peso_voce": 10
       },
-      "latest_source_at": "2026-12-19T14:49:07-03:00"
+      "score": 4.5
     },
     {
-      "title": "‘Desde o ano passado na fila’: pacientes relatam falta de informação e doses de vacina contra mpox",
+      "title": "Por que sonhamos? A ciência por trás de uma das experiências humanas mais intrigantes",
       "segment": "ciencia",
-      "summary": "O Ministério da Saúde anunciou nesta sexta-feira, 18, que o Estado de São Paulo recebeu 3 mil doses de vacina contra a mpox. A entrega foi realizada para aumentar o enfrentamento do Estado contra a doença infecciosa. São Paulo, registra mais casos da doença no País (saiba mais abaixo).",
+      "summary": "Quando Adam Haar Horowitz tinha oito anos, estava sentado na arquibancada durante uma partida de futebol de seu irmão quando dois jovens o derrubaram e roubaram seu Game Boy. A experiência lhe provocou pesadelos recorrentes tão intensos que ele passou a temer a hora de dormir.",
       "outlets": [
         {
-          "name": "Estadão",
-          "url": "https://www.estadao.com.br/pulsa/medicina-e-estudos/desde-o-ano-passado-na-fila-pacientes-relatam-falta-de-informacao-e-doses-de-vacina-contra-mpox/",
-          "camp": "centro",
+          "name": "Folha de S.Paulo",
+          "url": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/equilibrio/2026/12/por-que-sonhamos-a-ciencia-por-tras-de-uma-das-experiencias-humanas-mais-intrigantes.shtml",
+          "camp": "centro-esquerda",
           "position": "editoria"
         }
       ],
-      "id": "reserva-ano-desde-doses-falta-fila-informacao-mpox",
-      "latest_source_at": "2026-12-19T11:54:11-03:00",
+      "id": "reserva-ciencia-experiencias-humanas-intrigantes-sonhamos-tras",
+      "latest_source_at": "2026-12-19T18:00:00-03:00",
       "scores": {
         "cobertura": 2.0,
         "destaque": 5,
@@ -1579,10 +1838,10 @@
       "score": 4.1
     },
     {
-      "id": "utilizado-atacante-corinthians-internacional-encaminha-empre",
+      "id": "dados-carta-internacional-abertos-adere",
       "segment": "esportes",
-      "title": "Corinthians encaminha empréstimo de atacante pouco utilizado ao Internacional",
-      "summary": "Centroavante perdeu espaço no elenco alvinegro e vê no futebol gaúcho uma oportunidade para recuperar o protagonismo em 2027.",
+      "title": "Brasil adere à Carta Internacional de Dados Abertos",
+      "summary": "O Brasil aderiu à Carta Internacional de Dados Abertos, iniciativa voltada à ampliação do acesso a registros governamentais e ao fortalecimento das ações de transparência pública.",
       "scores": {
         "cobertura": 5.0,
         "destaque": 4,
@@ -1592,21 +1851,21 @@
       "score": 4.1,
       "outlets": [
         {
-          "name": "O Tempo",
-          "url": "https://www.otempo.com.br/sports/futebol-nacional/2026/12/19/corinthians-encaminha-emprestimo-de-pedro-raul-ao-internacional-para-serie-b",
+          "name": "O Povo",
+          "url": "https://www.opovo.com.br/noticias/brasil/2026/12/19/brasil-adere-a-carta-internacional-de-dados-abertos.html",
           "camp": "regional",
           "position": "editoria"
         },
         {
-          "name": "O Popular",
-          "url": "https://opopular.com.br/esporte/corinthians-empresta-pedro-raul-ex-goias-e-que-foi-sondado-pelo-vila-nova-ao-internacional-1.3493702",
-          "camp": "regional",
+          "name": "Agência Brasil",
+          "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/brasil-adere-carta-internacional-de-dados-abertos",
+          "camp": "estatal",
           "position": "editoria"
         },
         {
-          "name": "CartaCapital",
-          "url": "https://www.cartacapital.com.br/esporte/corinthians-encaminha-emprestimo-de-atacante-pouco-utilizado-ao-internacional/",
-          "camp": "esquerda",
+          "name": "Diário de Pernambuco",
+          "url": "https://www.diariodepernambuco.com.br/amp/brasil/2026/12/11732061-brasil-adere-a-carta-internacional-de-dados-abertos.html",
+          "camp": "regional",
           "position": "editoria"
         }
       ],
@@ -1614,143 +1873,143 @@
         "flag": false,
         "note": ""
       },
-      "latest_source_at": "2026-12-19T15:31:23-03:00"
+      "latest_source_at": "2026-12-19T19:40:54-03:00"
     }
   ],
   "x_trends": [
     {
-      "nome": "Boulos",
-      "volume": 10122,
-      "posicao": 25,
-      "url": "https://x.com/search?q=Boulos",
-      "politico": true,
-      "assunto": "Lula comenta pluralidade do PT após filiação de Erika Hilton e Boulos",
+      "nome": "Cuba",
+      "volume": 205019,
+      "posicao": 19,
+      "url": "https://x.com/search?q=Cuba",
+      "politico": false,
+      "assunto": "Presidente de Cuba ameaça invasão dos EUA com 'inferno na Terra'",
       "hashtag": "",
-      "sobre": "Lula comenta sobre ‘pluralidade’ do PT após filiação de Erika Hilton e Boulos.",
+      "sobre": "Presidente de Cuba promete 'inferno na Terra' se ilha for invadida pelos EUA. O presidente de Cuba , Miguel Díaz-Canel , prometeu neste sábado (19) transformar a ilha em um \"inferno na Terra\" para qualquer eventual agressor.",
       "leitura": "neutro",
       "uso": "Enquadrar o fato como denúncia dos erros e absurdos do governo e das instituições, sem suavizar, e sem afirmar crime sem condenação.",
-      "item_id": null,
-      "apoio_trend": {
-        "title": "Lula comenta sobre ‘pluralidade’ do PT após filiação de Erika Hilton e Boulos",
-        "summary": "",
-        "fonte": {
-          "name": "R7",
-          "url": "https://noticias.r7.com/brasilia/lula-comenta-sobre-pluralidade-do-pt-apos-filiacao-de-erika-hilton-e-boulos-19122026/"
-        }
-      },
-      "sem_materia": false,
-      "fonte": {
-        "name": "R7",
-        "url": "https://noticias.r7.com/brasilia/lula-comenta-sobre-pluralidade-do-pt-apos-filiacao-de-erika-hilton-e-boulos-19122026/"
-      }
-    },
-    {
-      "nome": "Richarlison",
-      "volume": 60450,
-      "posicao": 14,
-      "url": "https://x.com/search?q=Richarlison",
-      "politico": false,
-      "assunto": "Influenciadora expõe supostas investidas de Richarlison",
-      "hashtag": "",
-      "sobre": "Belle Kinzel, influenciadora e ex-cunhada do jogador Richarlison, revelou mensagens do atacante ao longo de vários anos, incluindo durante seu relacionamento com um irmão dele. Em vídeo publicado na sexta-feira (18), ela afirmou que recebeu mensagens do atacante ao longo de vários anos, inclusive durante o período em que namorava um dos irmãos do atleta.",
-      "leitura": "neutro",
-      "uso": "Usar o fato da matéria ligada para abrir o comentário, com o enquadramento do programa, sem repetir o título.",
-      "item_id": null,
-      "apoio_trend": {
-        "title": "Influenciadora, cantora e ex-cunhada de Richarlison: quem é Belle Kinzel, que expôs supostas investidas do jogador",
-        "summary": "A influenciadora Belle Kinzel, de 23 anos, ganhou destaque nas redes sociais após expor supostas tentativas de aproximação do jogador Richarlison, seu ex-cunhado. Em vídeo publicado na sexta-feira (18), ela afirmou que recebeu mensagens do atacante ao longo de vários anos, inclusive durante o período em que namorava um dos irmãos do atleta. Quem é Belle Kinzel? Natural de São Sebastião do Caí, no Rio Grande do Sul, Belle foi criada pela avó. Aos 18 anos, decidiu deixar a cidade onde vivia e se m",
-        "fonte": {
-          "name": "O Globo",
-          "url": "https://oglobo.globo.com/retratos-da-vida/noticia/2026/12/19/influenciadora-cantora-e-ex-cunhada-de-richarlison-quem-e-belle-kinzel-que-expos-supostas-investidas-do-jogador.ghtml"
-        }
-      },
-      "sem_materia": false,
-      "fonte": {
-        "name": "O Globo",
-        "url": "https://oglobo.globo.com/retratos-da-vida/noticia/2026/12/19/influenciadora-cantora-e-ex-cunhada-de-richarlison-quem-e-belle-kinzel-que-expos-supostas-investidas-do-jogador.ghtml"
-      }
-    },
-    {
-      "nome": "Mourinho",
-      "volume": 23565,
-      "posicao": 33,
-      "url": "https://x.com/search?q=Mourinho",
-      "politico": false,
-      "assunto": "Mourinho descarta saída de Endrick do Real Madrid",
-      "hashtag": "",
-      "sobre": "José Mourinho frustrou neste sábado (19) as esperanças de Endrick de deixar o Real Madrid na janela de inverno, afirmando que o apelo público do atacante brasileiro por mais tempo em campo apenas reforçou sua determinação de mantê-lo no clube. Treinador português saiu em defesa do brasileiro e aproveitou a entrevista para mandar um recado sobre o mercado de transferências.",
-      "leitura": "neutro",
-      "uso": "Usar o fato da matéria ligada para abrir o comentário, com o enquadramento do programa, sem repetir o título.",
-      "item_id": "real-manifesta-silencio-madrid-quebra-quero-endrick-deixar",
+      "item_id": "inferno-ilha-presidente-invadida-terra-for-promete-eua",
       "apoio_trend": null,
       "sem_materia": false,
       "fonte": {
-        "name": "Meia Hora",
-        "url": "https://www.meiahora.com.br/esportes/2026/12/7333235-mourinho-critica-o-milan-e-avisa-sobre-endrick-se-a-porta-estava-fechada-agora-mais-ainda.html",
-        "camp": "rio",
-        "position": "editoria"
-      }
-    },
-    {
-      "nome": "Medina",
-      "volume": 27375,
-      "posicao": 21,
-      "url": "https://x.com/search?q=Medina",
-      "politico": false,
-      "assunto": "Gabriel Medina conquista quarto título mundial de surfe",
-      "hashtag": "",
-      "sobre": "Gabriel Medina venceu o australiano Ethan Ewing no Havaí e se tornou tetracampeão mundial, consolidando-se como o segundo maior campeão da história do surfe masculino. Com a vitória, Medina se tornou o segundo maior campeão da história do Mundial de Surfe entre os homens.",
-      "leitura": "neutro",
-      "uso": "Usar o fato da matéria ligada para abrir o comentário, com o enquadramento do programa, sem repetir o título.",
-      "item_id": "gabriel-surfe-tetracampeao-medina-mundial",
-      "apoio_trend": null,
-      "sem_materia": false,
-      "fonte": {
-        "name": "Zero Hora (GZH)",
-        "url": "https://gauchazh.clicrbs.com.br/esportes/noticia/2026/12/gabriel-medina-e-tetracampeao-da-wsl-e-traz-nono-titulo-para-a-brazilian-storm-cmxurwvhv02130189tdjiuzag.html",
+        "name": "O Povo",
+        "url": "https://www.opovo.com.br/noticias/mundo/2026/12/19/presidente-de-cuba-promete-o-inferno-na-terra-a-eventual-agressor-apos-ameacas-de-trump.html",
         "camp": "regional",
         "position": "editoria"
       }
     },
     {
-      "nome": "#IWillAlwaysSaveYouEP1",
-      "volume": 464097,
+      "nome": "Bruna Carvalho",
+      "volume": null,
+      "posicao": 38,
+      "url": "https://x.com/search?q=Bruna%20Carvalho",
+      "politico": false,
+      "assunto": "Repórter do SBT tem celular furtado ao vivo no Centro do Rio",
+      "hashtag": "",
+      "sobre": "Durante entrada ao vivo no Centro do Rio, a repórter Bruna Carvalho teve seu celular furtado por um motociclista, evidenciando problemas de segurança urbana. A repórter Bruna Carvalho, do SBT, teve o celular furtado por um motociclista enquanto participava ao vivo do programa SBT Notícias, neste sábado, no Centro do Rio.",
+      "leitura": "neutro",
+      "uso": "Usar o fato da matéria ligada para abrir o comentário, com o enquadramento do programa, sem repetir o título.",
+      "item_id": "rio-centro-entrada-furtado-sbt-celular-motociclista-reporter",
+      "apoio_trend": null,
+      "sem_materia": false,
+      "fonte": {
+        "name": "Folha de S.Paulo",
+        "url": "https://f5.folha.uol.com.br/voceviu/2026/12/reporter-do-sbt-tem-celular-furtado-durante-entrada-ao-vivo-no-rio-de-janeiro.shtml",
+        "camp": "centro-esquerda",
+        "position": "editoria"
+      }
+    },
+    {
+      "nome": "Brasileirão 2027",
+      "volume": null,
+      "posicao": 5,
+      "url": "https://x.com/search?q=Brasileir%C3%A3o%202027",
+      "politico": false,
+      "assunto": "CBF divulga tabela do Brasileirão 2027 com clássico na primeira rodada",
+      "hashtag": "",
+      "sobre": "*Matéria em atualização A CBF divulgou a tabela do Campeonato Brasileiro de 2027. O torneio, que começa em 27 de janeiro e vai até 1º de dezembro, já terá um clássico nacional entre Vasco e Corinthians na sua primeira rodada.",
+      "leitura": "neutro",
+      "uso": "Comentar o resultado esportivo a partir da matéria ligada, sem puxar outro assunto.",
+      "item_id": "rodada-tabela-brasileirao-nacional-classico-divulga-cbf-2027",
+      "apoio_trend": null,
+      "sem_materia": false,
+      "fonte": {
+        "name": "InfoMoney",
+        "url": "https://www.infomoney.com.br/esportes/cbf-divulga-tabela-completa-do-brasileirao-2027-veja-os-jogos-da-primeira-rodada/",
+        "camp": "centro",
+        "position": "editoria"
+      }
+    },
+    {
+      "nome": "Raphinha",
+      "volume": 90513,
       "posicao": 8,
-      "url": "https://x.com/search?q=%23IWillAlwaysSaveYouEP1",
+      "url": "https://x.com/search?q=Raphinha",
       "politico": false,
-      "assunto": "I Will Always Save You EP1",
-      "hashtag": "#IWillAlwaysSaveYouEP1",
-      "sobre": "O termo apareceu entre os assuntos em alta na coleta do X. A origem do movimento não foi confirmada.",
+      "assunto": "Raphinha marca dois gols em vitória do Barcelona contra Real Sociedad",
+      "hashtag": "",
+      "sobre": "O Barcelona venceu a Real Sociedad por 3 a 0 com dois gols rápidos de Raphinha, consolidando sua liderança no campeonato espanhol. Atual bicampeão espanhol venceu a Real Sociedad por 3 a 0 no Camp Nou e se isola ainda mais na liderança da liga nacional.",
       "leitura": "neutro",
-      "uso": "",
-      "item_id": null,
+      "uso": "Usar o fato da matéria ligada para abrir o comentário, com o enquadramento do programa, sem repetir o título.",
+      "item_id": "marca-dois-barcelona-relampago-raphinha-gols-vitoria",
       "apoio_trend": null,
-      "sem_materia": true,
-      "fonte": null
+      "sem_materia": false,
+      "fonte": {
+        "name": "O Tempo",
+        "url": "https://www.otempo.com.br/sports/futebol-internacional/2026/12/19/raphinha-marca-duas-vezes-e-barcelona-vence-o-real-sociedad-em-ultimo-jogo-do-ano",
+        "camp": "regional",
+        "position": "editoria"
+      }
     },
     {
-      "nome": "#OxytoxinSeriesEP7",
-      "volume": 102078,
-      "posicao": 1,
-      "url": "https://x.com/search?q=%23OxytoxinSeriesEP7",
+      "nome": "Gabriel Medina",
+      "volume": null,
+      "posicao": 13,
+      "url": "https://x.com/search?q=Gabriel%20Medina",
       "politico": false,
-      "assunto": "Oxytoxin Series EP7",
-      "hashtag": "#OxytoxinSeriesEP7",
-      "sobre": "O termo apareceu entre os assuntos em alta na coleta do X. A origem do movimento não foi confirmada.",
+      "assunto": "Pedro Scooby celebra tetracampeonato mundial de Gabriel Medina",
+      "hashtag": "",
+      "sobre": "Pedro Scooby não escondeu a felicidade com o quarto título mundial de Gabriel Medina. Em entrevista na Marina da Glória, no Rio de Janeiro, chamou o amigo de irmão e disse que aquele era o seu dia.",
       "leitura": "neutro",
-      "uso": "",
-      "item_id": null,
+      "uso": "Usar o fato da matéria ligada para abrir o comentário, com o enquadramento do programa, sem repetir o título.",
+      "item_id": "gabriel-comemora-mundial-tetracampeonato-pedro-scooby-medina",
       "apoio_trend": null,
-      "sem_materia": true,
-      "fonte": null
+      "sem_materia": false,
+      "fonte": {
+        "name": "BandNews",
+        "url": "https://www.band.com.br/esportes/mais-esportes/medina-chora-apos-tetra-mundial-de-surfe-eu-acreditei-ate-o-final",
+        "camp": "centro",
+        "position": "editoria"
+      }
     },
     {
-      "nome": "CL PASEO AT CENTRALWORLD",
-      "volume": 230297,
-      "posicao": 35,
-      "url": "https://x.com/search?q=CL%20PASEO%20AT%20CENTRALWORLD",
+      "nome": "Real Sociedad",
+      "volume": 34111,
+      "posicao": 28,
+      "url": "https://x.com/search?q=Real%20Sociedad",
       "politico": false,
-      "assunto": "CL PASEO AT CENTRALWORLD",
+      "assunto": "Raphinha marca dois gols-relâmpago em vitória do Barcelona",
+      "hashtag": "",
+      "sobre": "Com uma vitória de 3 a 0 sobre a Real Sociedad, o Barcelona se isola ainda mais na liderança da liga nacional espanhola. Artilheiro com folga de La Liga , o brasileiro Raphinha marcou dois gols-relâmpago neste sábado na 17ª vitória do Barcelona em 18 rodadas da competição.",
+      "leitura": "neutro",
+      "uso": "Usar o fato da matéria ligada para abrir o comentário, com o enquadramento do programa, sem repetir o título.",
+      "item_id": "marca-dois-barcelona-relampago-raphinha-gols-vitoria",
+      "apoio_trend": null,
+      "sem_materia": false,
+      "fonte": {
+        "name": "O Tempo",
+        "url": "https://www.otempo.com.br/sports/futebol-internacional/2026/12/19/raphinha-marca-duas-vezes-e-barcelona-vence-o-real-sociedad-em-ultimo-jogo-do-ano",
+        "camp": "regional",
+        "position": "editoria"
+      }
+    },
+    {
+      "nome": "Wilson",
+      "volume": 105715,
+      "posicao": 14,
+      "url": "https://x.com/search?q=Wilson",
+      "politico": false,
+      "assunto": "Wilson",
       "hashtag": "",
       "sobre": "O termo apareceu entre os assuntos em alta na coleta do X. A origem do movimento não foi confirmada.",
       "leitura": "neutro",
@@ -1762,8 +2021,8 @@
     },
     {
       "nome": "#TheGrimLoverEP4",
-      "volume": 67703,
-      "posicao": 5,
+      "volume": 96819,
+      "posicao": 18,
       "url": "https://x.com/search?q=%23TheGrimLoverEP4",
       "politico": false,
       "assunto": "The Grim Lover EP4",
@@ -1779,63 +2038,51 @@
   ],
   "x_trends_lista": [
     {
-      "nome": "#OxytoxinSeriesEP7",
-      "volume": 102078,
-      "url": "https://x.com/search?q=%23OxytoxinSeriesEP7",
-      "politico": false
-    },
-    {
-      "nome": "Donnarumma",
-      "volume": 17143,
-      "url": "https://x.com/search?q=Donnarumma",
-      "politico": false
-    },
-    {
-      "nome": "Pedro Raul",
+      "nome": "#LuanSantanaNoSBT",
       "volume": null,
-      "url": "https://x.com/search?q=Pedro%20Raul",
+      "url": "https://x.com/search?q=%23LuanSantanaNoSBT",
       "politico": false
     },
     {
-      "nome": "Gakpo",
+      "nome": "#IncidenteRPG",
+      "volume": 11091,
+      "url": "https://x.com/search?q=%23IncidenteRPG",
+      "politico": false
+    },
+    {
+      "nome": "COMEBACK MALIPE",
       "volume": null,
-      "url": "https://x.com/search?q=Gakpo",
+      "url": "https://x.com/search?q=COMEBACK%20MALIPE",
       "politico": false
     },
     {
-      "nome": "#TheGrimLoverEP4",
-      "volume": 67703,
-      "url": "https://x.com/search?q=%23TheGrimLoverEP4",
-      "politico": false
-    },
-    {
-      "nome": "THE GRIM LOVER CHAPTER 4",
-      "volume": 70083,
-      "url": "https://x.com/search?q=THE%20GRIM%20LOVER%20CHAPTER%204",
-      "politico": false
-    },
-    {
-      "nome": "Solanke",
+      "nome": "SPIN OFF MALIPE",
       "volume": null,
-      "url": "https://x.com/search?q=Solanke",
+      "url": "https://x.com/search?q=SPIN%20OFF%20MALIPE",
       "politico": false
     },
     {
-      "nome": "#IWillAlwaysSaveYouEP1",
-      "volume": 464097,
-      "url": "https://x.com/search?q=%23IWillAlwaysSaveYouEP1",
-      "politico": false
-    },
-    {
-      "nome": "#PremierLeagueNaESPN",
+      "nome": "Brasileirão 2027",
       "volume": null,
-      "url": "https://x.com/search?q=%23PremierLeagueNaESPN",
+      "url": "https://x.com/search?q=Brasileir%C3%A3o%202027",
       "politico": false
     },
     {
-      "nome": "Luiz Araújo",
+      "nome": "#FulfilledToTheLatter",
       "volume": null,
-      "url": "https://x.com/search?q=Luiz%20Ara%C3%BAjo",
+      "url": "https://x.com/search?q=%23FulfilledToTheLatter",
+      "politico": false
+    },
+    {
+      "nome": "Baralhas",
+      "volume": null,
+      "url": "https://x.com/search?q=Baralhas",
+      "politico": false
+    },
+    {
+      "nome": "Raphinha",
+      "volume": 90513,
+      "url": "https://x.com/search?q=Raphinha",
       "politico": false
     },
     {
@@ -1845,117 +2092,129 @@
       "politico": false
     },
     {
-      "nome": "#TheHourOfRevival",
+      "nome": "#GIVEWAYVAWORLDTOUR",
       "volume": null,
-      "url": "https://x.com/search?q=%23TheHourOfRevival",
-      "politico": false
-    },
-    {
-      "nome": "Tottenham",
-      "volume": 25060,
-      "url": "https://x.com/search?q=Tottenham",
-      "politico": false
-    },
-    {
-      "nome": "Richarlison",
-      "volume": 60450,
-      "url": "https://x.com/search?q=Richarlison",
-      "politico": false
-    },
-    {
-      "nome": "Isak",
-      "volume": null,
-      "url": "https://x.com/search?q=Isak",
-      "politico": false
-    },
-    {
-      "nome": "16gb",
-      "volume": null,
-      "url": "https://x.com/search?q=16gb",
-      "politico": false
-    },
-    {
-      "nome": "Ndiaye",
-      "volume": null,
-      "url": "https://x.com/search?q=Ndiaye",
-      "politico": false
-    },
-    {
-      "nome": "Código de Convite",
-      "volume": null,
-      "url": "https://x.com/search?q=C%C3%B3digo%20de%20Convite",
-      "politico": false
-    },
-    {
-      "nome": "Hull City",
-      "volume": 25868,
-      "url": "https://x.com/search?q=Hull%20City",
-      "politico": false
-    },
-    {
-      "nome": "Leipzig",
-      "volume": null,
-      "url": "https://x.com/search?q=Leipzig",
-      "politico": false
-    },
-    {
-      "nome": "Medina",
-      "volume": 27375,
-      "url": "https://x.com/search?q=Medina",
-      "politico": false
-    },
-    {
-      "nome": "Black Clover",
-      "volume": 13139,
-      "url": "https://x.com/search?q=Black%20Clover",
-      "politico": false
-    },
-    {
-      "nome": "Endrick",
-      "volume": 25309,
-      "url": "https://x.com/search?q=Endrick",
-      "politico": false
-    },
-    {
-      "nome": "Ganhei de 5",
-      "volume": null,
-      "url": "https://x.com/search?q=Ganhei%20de%205",
-      "politico": false
-    },
-    {
-      "nome": "Boulos",
-      "volume": 10122,
-      "url": "https://x.com/search?q=Boulos",
-      "politico": true
-    },
-    {
-      "nome": "Tiquinho",
-      "volume": null,
-      "url": "https://x.com/search?q=Tiquinho",
-      "politico": false
-    },
-    {
-      "nome": "Tinsley",
-      "volume": null,
-      "url": "https://x.com/search?q=Tinsley",
-      "politico": false
-    },
-    {
-      "nome": "Kishimoto",
-      "volume": 33932,
-      "url": "https://x.com/search?q=Kishimoto",
-      "politico": false
-    },
-    {
-      "nome": "Cornell",
-      "volume": null,
-      "url": "https://x.com/search?q=Cornell",
+      "url": "https://x.com/search?q=%23GIVEWAYVAWORLDTOUR",
       "politico": false
     },
     {
       "nome": "Amanda",
-      "volume": 67720,
+      "volume": 75025,
       "url": "https://x.com/search?q=Amanda",
+      "politico": false
+    },
+    {
+      "nome": "Cancelo",
+      "volume": 28754,
+      "url": "https://x.com/search?q=Cancelo",
+      "politico": false
+    },
+    {
+      "nome": "Gabriel Medina",
+      "volume": null,
+      "url": "https://x.com/search?q=Gabriel%20Medina",
+      "politico": false
+    },
+    {
+      "nome": "Wilson",
+      "volume": 105715,
+      "url": "https://x.com/search?q=Wilson",
+      "politico": false
+    },
+    {
+      "nome": "Adeyemi",
+      "volume": 19275,
+      "url": "https://x.com/search?q=Adeyemi",
+      "politico": false
+    },
+    {
+      "nome": "Gerard Martin",
+      "volume": 14283,
+      "url": "https://x.com/search?q=Gerard%20Martin",
+      "politico": false
+    },
+    {
+      "nome": "Grenal",
+      "volume": null,
+      "url": "https://x.com/search?q=Grenal",
+      "politico": false
+    },
+    {
+      "nome": "#TheGrimLoverEP4",
+      "volume": 96819,
+      "url": "https://x.com/search?q=%23TheGrimLoverEP4",
+      "politico": false
+    },
+    {
+      "nome": "Cuba",
+      "volume": 205019,
+      "url": "https://x.com/search?q=Cuba",
+      "politico": false
+    },
+    {
+      "nome": "Pablo Maia",
+      "volume": null,
+      "url": "https://x.com/search?q=Pablo%20Maia",
+      "politico": false
+    },
+    {
+      "nome": "Tini",
+      "volume": 39987,
+      "url": "https://x.com/search?q=Tini",
+      "politico": false
+    },
+    {
+      "nome": "Vasco x Corinthians",
+      "volume": null,
+      "url": "https://x.com/search?q=Vasco%20x%20Corinthians",
+      "politico": false
+    },
+    {
+      "nome": "Bobadilla",
+      "volume": null,
+      "url": "https://x.com/search?q=Bobadilla",
+      "politico": false
+    },
+    {
+      "nome": "Eagles",
+      "volume": 28086,
+      "url": "https://x.com/search?q=Eagles",
+      "politico": false
+    },
+    {
+      "nome": "Joan Garcia",
+      "volume": null,
+      "url": "https://x.com/search?q=Joan%20Garcia",
+      "politico": false
+    },
+    {
+      "nome": "KATY NO RIO",
+      "volume": null,
+      "url": "https://x.com/search?q=KATY%20NO%20RIO",
+      "politico": false
+    },
+    {
+      "nome": "Vila Nova",
+      "volume": null,
+      "url": "https://x.com/search?q=Vila%20Nova",
+      "politico": false
+    },
+    {
+      "nome": "Real Sociedad",
+      "volume": 34111,
+      "url": "https://x.com/search?q=Real%20Sociedad",
+      "politico": false
+    },
+    {
+      "nome": "Seahawks",
+      "volume": 20743,
+      "url": "https://x.com/search?q=Seahawks",
+      "politico": false
+    },
+    {
+      "nome": "Jobe",
+      "volume": null,
+      "url": "https://x.com/search?q=Jobe",
       "politico": false
     }
   ],
