@@ -1,187 +1,22 @@
 {
-  "collected_at": "2026-12-20T16:15:24-03:00",
-  "generated": "2026-12-20T16:17:56-03:00",
+  "collected_at": "2026-12-20T22:09:38-03:00",
+  "generated": "2026-12-20T22:12:08-03:00",
   "gerador": "ia",
-  "modelo": "gpt-4.1-mini",
-  "headline": "Lula anuncia Audo Faleiro como novo chanceler e confirma permanência de três ministros; Janja anuncia que posse de Lula terá shows de Ney Matogrosso, Pablo Vittar e Alceu Valença; Lula decide manter Margareth Menezes, Esther Dweck e Luiz Marinho na equipe ministerial",
+  "modelo": "gpt-4.1-mini, gpt-4.1",
+  "headline": "Lula confirma Audo Faleiro no Itamaraty e mantém Esther Dweck, Luiz Marinho e Margareth Menezes em ministérios no novo governo; TSE abre ação contra Flávio Bolsonaro e prefeito de Salvador por redução da frota de ônibus no segundo turno; Homem é encontrado morto após sofrer queda em rapel na região serrana do Rio",
   "top": [
-    "faleiro-chanceler-lula-anuncia-confirma-permanencia-tres-aud",
-    "dweck-manter-margareth-menezes-luiz-ministerial-lula-marinho",
-    "pablo-janja-valenca-vittar-tera-anuncia-lula-matogrosso",
-    "parte-natal-deixa-maioria-hora-consumidores-compras-ultima",
-    "pinheiro-gigante-braathen-lideranca-esqui-amplia-slalom-alta"
+    "escolhe-faleiro-lula-itamaraty-proximo-mandato-audo-comandar",
+    "tse-abre-turno-bolsonaro-reducao-onibus-flavio-salvador",
+    "risco-vacinas-grupos-mpox-pandemia-descarta-lula-garante",
+    "queimadura-show-horrivel-fogos-atingida-sofri-artificio-manu",
+    "queda-montanhista-dedo-deus-rapel-morre"
   ],
   "items": [
     {
-      "id": "faleiro-chanceler-lula-anuncia-confirma-permanencia-tres-aud",
+      "id": "escolhe-faleiro-lula-itamaraty-proximo-mandato-audo-comandar",
       "segment": "politica",
-      "title": "Lula anuncia Audo Faleiro como novo chanceler e confirma permanência de três ministros",
-      "summary": "O presidente Luiz Inácio Lula da Silva escolheu o diplomata Audo Faleiro para comandar o Ministério das Relações Exteriores a partir de janeiro de 2027. O presidente Lula (PT) confirmou neste domingo (20) a substituição do chanceler Mauro Vieira no Ministério das Relações Exteriores pelo diplomata Audo Faleiro , um dos principais formuladores de política externa do Palácio do Planalto. Com as novas definições deste domingo (30), oito integrantes do próximo governo já foram confirmados.",
-      "scores": {
-        "cobertura": 10,
-        "destaque": 8,
-        "persistencia": 4,
-        "peso_voce": 10
-      },
-      "score": 8.3,
-      "outlets": [
-        {
-          "name": "Brasil 247",
-          "url": "https://www.brasil247.com/poder/diplomata-do-povo-faleiro-deve-promover-agenda-de-mudancas-no-itamaraty/",
-          "camp": "esquerda",
-          "position": "editoria"
-        },
-        {
-          "name": "UOL",
-          "url": "https://noticias.uol.com.br/ultimas-noticias/afp/2026/12/20/lula-anuncia-audo-faleiro-como-chanceler.htm",
-          "camp": "centro-esquerda",
-          "position": "editoria"
-        },
-        {
-          "name": "Revista Oeste",
-          "url": "https://revistaoeste.com/politica/lula-escolhe-audo-faleiro-para-comandar-o-itamaraty/",
-          "camp": "direita",
-          "position": "editoria"
-        },
-        {
-          "name": "Estado de Minas",
-          "url": "https://www.em.com.br/politica/2026/12/7557487-quem-e-audo-faleiro-anunciado-por-lula-para-o-itamaraty.html",
-          "camp": "regional",
-          "position": "editoria"
-        },
-        {
-          "name": "Agência Brasil",
-          "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-anuncia-audo-faleiro-no-mre-e-permanencia-de-mais-tres-ministros",
-          "camp": "estatal",
-          "position": "editoria"
-        },
-        {
-          "name": "CNN Brasil",
-          "url": "https://www.cnnbrasil.com.br/politica/lula-confirma-permanencia-de-esther-dweck-margareth-menezes-e-luiz-marinho-no-4o-mandato-e-anuncia-audo-faleiro-no-itamaraty/",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "Poder360",
-          "url": "https://www.poder360.com.br/poder-governo/funcionarios-do-itamaraty-pedem-verba-e-concursos-a-audo-faleiro/",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "SBT News",
-          "url": "https://sbtnews.sbt.com.br/noticia/politica/lula-confirma-mais-quatro-ministros-para-a-proxima-esplanada",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "Correio Braziliense",
-          "url": "https://www.correiobraziliense.com.br/politica/2026/12/7557440-lula-anuncia-novo-chanceler-e-confirma-permanencia-de-tres-ministros.html",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "BandNews",
-          "url": "https://www.band.com.br/politica/lula-confirma-permanencia-de-esther-dweck-no-ministerio-da-gestao",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "Meia Hora",
-          "url": "https://www.meiahora.com.br/geral/2026/12/7333521-lula-anuncia-audo-faleiro-no-mre-e-permanencia-de-mais-tres-ministros.html",
-          "camp": "rio",
-          "position": "editoria"
-        },
-        {
-          "name": "R7",
-          "url": "https://noticias.r7.com/brasilia/lula-confirma-audo-faleiro-no-itamaraty-e-permanencia-de-marinho-dweck-e-margareth-20122026/",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "A Tarde",
-          "url": "https://atarde.com.br/politica/lula-confirma-margareth-menezes-na-cultura-e-mais-tres-ministros-1413252",
-          "camp": "regional",
-          "position": "editoria"
-        },
-        {
-          "name": "Gazeta de Alagoas",
-          "url": "https://www.gazetaweb.com/noticias/brasil/quem-e-audo-faleiro-escolhido-por-lula-para-chefiar-o-itamaraty-no-governo-lula-4-966524",
-          "camp": "regional",
-          "position": "editoria"
-        },
-        {
-          "name": "O Povo",
-          "url": "https://www.opovo.com.br/noticias/mundo/2026/12/20/lula-anuncia-audo-faleiro-como-chanceler.html",
-          "camp": "regional",
-          "position": "editoria"
-        },
-        {
-          "name": "O Tempo",
-          "url": "https://www.otempo.com.br/politica/governo/2026/12/20/lula-confirma-audo-faleiro-no-itamaraty-margareth-menezes-na-cultura-e-luiz-marinho-no-trabalho",
-          "camp": "regional",
-          "position": "editoria"
-        },
-        {
-          "name": "Folha de S.Paulo",
-          "url": "https://www1.folha.uol.com.br/poder/2026/12/lula-confirma-troca-no-itamaraty-e-permanencia-de-mais-3-ministros.shtml",
-          "camp": "centro-esquerda",
-          "position": "editoria",
-          "via": "coleta"
-        },
-        {
-          "name": "CartaCapital",
-          "url": "https://www.cartacapital.com.br/cartaexpressa/lula-confirma-mais-quatro-ministros-em-seu-novo-governo-veja-quem-sao/",
-          "camp": "esquerda",
-          "position": "editoria",
-          "via": "coleta"
-        },
-        {
-          "name": "Veja",
-          "url": "https://veja.abril.com.br/politica/lula-anuncia-permanencia-de-mais-tres-ministros-no-governo/",
-          "camp": "centro",
-          "position": "editoria",
-          "via": "coleta"
-        },
-        {
-          "name": "Tribuna do Norte",
-          "url": "https://tribunadonorte.com.br/politica/lula-anuncia-audo-faleiro-no-mre-e-permanencia-de-mais-tres-ministros/",
-          "camp": "regional",
-          "position": "editoria",
-          "via": "coleta"
-        },
-        {
-          "name": "Folha de Londrina",
-          "url": "https://www.folhadelondrina.com.br/politica/lula-anuncia-permanencia-de-mais-tres-ministros-em-novo-governo-3330508e.html",
-          "camp": "regional",
-          "position": "editoria",
-          "via": "coleta"
-        },
-        {
-          "name": "Portal iG",
-          "url": "https://ultimosegundo.ig.com.br/2026-12-20/lula-confirma-novo-chanceler-e-mantem-tres-ministros.html",
-          "camp": "centro",
-          "position": "editoria",
-          "via": "coleta"
-        },
-        {
-          "name": "CBN",
-          "url": "https://cbn.globo.com/politica/noticia/2026/12/20/lula-anuncia-audo-faleiro-no-itamaraty-e-mantem-mais-tres-ministros-na-nova-gestao.ghtml",
-          "camp": "centro",
-          "position": "editoria",
-          "via": "coleta"
-        }
-      ],
-      "asymmetry": {
-        "flag": false,
-        "note": ""
-      },
-      "latest_source_at": "2026-12-20T16:01:00-03:00"
-    },
-    {
-      "id": "pablo-janja-valenca-vittar-tera-anuncia-lula-matogrosso",
-      "segment": "politica",
-      "title": "Janja anuncia que posse de Lula terá shows de Ney Matogrosso, Pablo Vittar e Alceu Valença",
-      "summary": "A primeira-dama, Rosângela da Silva, a Janja, anunciou neste domingo os nomes dos artistas que se apresentarão nas festividades da posse do presidente Luiz Inácio Lula da Silva (PT), marcada para o próximo dia 5 de janeiro, em Brasília. Dentre as atrações está Ney Matogrosso, Pabllo Vittar, Alceu Valença e Marina Sena. Também estão entre as atrações confirmadas Seu Jorge, Marina Lima, Nando Reis, Zeca Baleiro, Baco Exu do Blues, Luedji Luna, Delacruz, Plebe Rude, Kleber Lucas, BaianaSystem, Rita.",
+      "title": "Lula confirma Audo Faleiro no Itamaraty e mantém Esther Dweck, Luiz Marinho e Margareth Menezes em ministérios no novo governo",
+      "summary": "O presidente Luiz Inácio Lula da Silva anunciou a permanência de Esther Dweck, Luiz Marinho e Margareth Menezes em seus ministérios. Confirmou a escolha do diplomata Audo Faleiro para o Ministério das Relações Exteriores. O anúncio foi feito em transmissão ao vivo com o deputado André Janones.",
       "scores": {
         "cobertura": 10,
         "destaque": 8,
@@ -192,111 +27,46 @@
       "outlets": [
         {
           "name": "O Globo",
-          "url": "https://oglobo.globo.com/politica/noticia/2026/12/20/janja-anuncia-que-posse-de-lula-tera-shows-de-ney-matogrosso-pablo-vittar-e-alceu-valenca.ghtml",
+          "url": "https://oglobo.globo.com/politica/noticia/2026/12/20/lula-confirma-escolha-de-audo-faleiro-no-itamaraty-e-opcao-caseira-para-comando-da-politica-externa-em-novo-governo.ghtml",
           "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "Estadão",
-          "url": "https://www.estadao.com.br/politica/posse-de-lula-tera-shows-de-70-artistas-ney-matogrosso-e-pabllo-vittar-estao-na-lista-veja-npr/",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "Folha de S.Paulo",
-          "url": "https://www1.folha.uol.com.br/poder/2026/12/festival-na-posse-de-lula-tera-ney-matogrosso-pabllo-vittar-alceu-valenca-e-baiana-system.shtml",
-          "camp": "centro-esquerda",
-          "position": "editoria"
-        },
-        {
-          "name": "CartaCapital",
-          "url": "https://www.cartacapital.com.br/cartaexpressa/pablo-vittar-zeca-baleiro-manu-chao-a-lista-de-artistas-que-estarao-na-posse-de-lula/",
-          "camp": "esquerda",
-          "position": "editoria"
-        },
-        {
-          "name": "Gazeta de Alagoas",
-          "url": "https://www.gazetaweb.com/noticias/brasil/janja-anuncia-ney-matogrosso-pabllo-vittar-e-mais-nomes-na-posse-de-lula-966517",
-          "camp": "regional",
           "position": "editoria"
         },
         {
           "name": "Exame",
-          "url": "https://exame.com/brasil/ney-matogrosso-pabllo-vittar-e-seu-jorge-janja-anuncia-novos-shows-para-a-posse-de-lula/",
+          "url": "https://exame.com/brasil/lula-confirma-audo-faleiro-no-itamaraty-e-mantem-marinho-esther-e-margareth/",
           "camp": "centro",
           "position": "editoria"
         },
         {
-          "name": "Diário de Pernambuco",
-          "url": "https://www.diariodepernambuco.com.br/brasil/2026/12/11732078-alceu-valenca-priscila-senna-e-cannibal-sao-anunciados-para-posse-de-lula.html",
+          "name": "ICL Notícias",
+          "url": "https://iclnoticias.com.br/lula-faleiro-itamaraty-confirma-ministerios/",
+          "camp": "esquerda",
+          "position": "editoria"
+        },
+        {
+          "name": "BandNews",
+          "url": "https://www.band.com.br/politica/lula-confirma-permanencia-de-esther-dweck-no-ministerio-da-gestao",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "Correio (Bahia)",
+          "url": "https://www.correio24horas.com.br/brasil/lula-confirma-permanencia-de-margareth-menezes-e-outros-dois-ministros-1226",
           "camp": "regional",
           "position": "editoria"
         },
         {
-          "name": "Poder360",
-          "url": "https://www.poder360.com.br/poder-governo/posse-de-lula-em-2027-tera-mais-de-70-artistas-em-festival/",
+          "name": "Congresso em Foco",
+          "url": "https://www.congressoemfoco.com.br/noticia/132665/lula-confirma-troca-no-mre-e-permanencia-de-marinho-dweck-e-margareth",
           "camp": "centro",
           "position": "editoria"
         },
         {
-          "name": "NSC Total",
-          "url": "https://www.nsctotal.com.br/politica/lulapalooza-ganha-reforco-de-ney-matogrosso-pabllo-vittar-e-outros-famosos-para-posse-de-lula",
+          "name": "O Popular",
+          "url": "https://opopular.com.br/politica/lula-confirma-troca-no-itamaraty-e-permanencia-de-mais-3-ministros-1.3493834",
           "camp": "regional",
           "position": "editoria"
         },
-        {
-          "name": "Valor Econômico",
-          "url": "https://valor.globo.com/politica/noticia/2026/12/20/em-live-de-lula-com-janones-janja-anuncia-novas-atraes-da-posse-presidencial.ghtml",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "CNN Brasil",
-          "url": "https://www.cnnbrasil.com.br/politica/planalto-anuncia-lista-final-de-artistas-que-se-apresentarao-na-posse-de-lula-saiba-quais/",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "SBT News",
-          "url": "https://sbtnews.sbt.com.br/noticia/politica/pabllo-vittar-ney-matogrosso-janja-confirma-mais-nomes-na-posse-de-lula",
-          "camp": "centro",
-          "position": "editoria",
-          "via": "coleta"
-        },
-        {
-          "name": "Estado de Minas",
-          "url": "https://www.em.com.br/politica/2026/12/7557460-festival-na-posse-de-lula-tera-ney-matogrosso-e-pabllo-vittar.html",
-          "camp": "regional",
-          "position": "editoria",
-          "via": "coleta"
-        },
-        {
-          "name": "BHAZ",
-          "url": "https://bhaz.com.br/noticias/brasil/mega-sena-nao-tera-sorteio-neste-domingo-veja-quando-sera-o-proximo/",
-          "camp": "regional",
-          "position": "editoria",
-          "via": "coleta"
-        }
-      ],
-      "asymmetry": {
-        "flag": true,
-        "note": "Teve destaque na esquerda e no centro-esquerda (Folha de S.Paulo, CartaCapital) e não apareceu nos portais de direita da coleta."
-      },
-      "latest_source_at": "2026-12-20T16:01:40-03:00"
-    },
-    {
-      "id": "dweck-manter-margareth-menezes-luiz-ministerial-lula-marinho",
-      "segment": "politica",
-      "title": "Lula decide manter Margareth Menezes, Esther Dweck e Luiz Marinho na equipe ministerial",
-      "summary": "O presidente Luiz Inácio Lula da Silva disse durante live com o deputado federal André Janones (REDE-MG) neste domingo, 20, que Esther Dweck, Luiz Marinho e Margareth Menezes continuam em seus respectivos ministérios, da Gestão e Inovação, do Trabalho e da Cultura. Como o Estadão adiantou, ele resolveu trocar o comando do Itamaraty no seu quarto mandato. Na live, afirmou ainda que estava indicando o embaixador Audo Faleiro como ministro das Relações Exteriores no lugar de Mauro Vieira.",
-      "scores": {
-        "cobertura": 10,
-        "destaque": 8,
-        "persistencia": 4,
-        "peso_voce": 10
-      },
-      "score": 8.3,
-      "outlets": [
         {
           "name": "Gazeta do Povo",
           "url": "https://www.gazetadopovo.com.br/republica/margareth-menezes-esther-dweck-luiz-marinho-permanecem-lula-4/",
@@ -304,8 +74,26 @@
           "position": "editoria"
         },
         {
-          "name": "Estadão",
-          "url": "https://www.estadao.com.br/politica/lula-decide-manter-margareth-menezes-esther-dweck-e-luiz-marinho-na-equipe-ministerial/",
+          "name": "Meia Hora",
+          "url": "https://www.meiahora.com.br/geral/2026/12/7333521-lula-anuncia-audo-faleiro-no-mre-e-permanencia-de-mais-tres-ministros.html",
+          "camp": "rio",
+          "position": "editoria"
+        },
+        {
+          "name": "CartaCapital",
+          "url": "https://www.cartacapital.com.br/cartaexpressa/quem-e-audo-faleiro-o-escolhido-por-lula-para-chefiar-o-itamaraty/",
+          "camp": "esquerda",
+          "position": "editoria"
+        },
+        {
+          "name": "A Tarde",
+          "url": "https://atarde.com.br/politica/lula-confirma-margareth-menezes-na-cultura-e-mais-tres-ministros-1413252",
+          "camp": "regional",
+          "position": "editoria"
+        },
+        {
+          "name": "Portal iG",
+          "url": "https://ultimosegundo.ig.com.br/2026-12-20/lula-confirma-novo-chanceler-e-mantem-tres-ministros.html",
           "camp": "centro",
           "position": "editoria"
         },
@@ -316,36 +104,26 @@
           "position": "editoria"
         },
         {
-          "name": "O Antagonista",
-          "url": "https://oantagonista.com.br/brasil/margareth-menezes-segue-no-ministerio-da-cultura/",
-          "camp": "centro-direita",
-          "position": "editoria",
-          "via": "coleta"
+          "name": "Agência Brasil",
+          "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-anuncia-audo-faleiro-no-mre-e-permanencia-de-mais-tres-ministros",
+          "camp": "estatal",
+          "position": "editoria"
         },
         {
-          "name": "BandNews",
-          "url": "https://www.band.com.br/politica/lula-confirma-permanencia-de-esther-dweck-no-ministerio-da-gestao",
+          "name": "Correio Braziliense",
+          "url": "https://www.correiobraziliense.com.br/politica/2026/12/7557440-lula-anuncia-novo-chanceler-e-confirma-permanencia-de-tres-ministros.html",
           "camp": "centro",
-          "position": "editoria",
-          "via": "coleta"
+          "position": "editoria"
         },
         {
-          "name": "Exame",
-          "url": "https://exame.com/brasil/lula-mantem-luiz-marinho-no-ministerio-do-trabalho-e-emprego/",
+          "name": "CBN",
+          "url": "https://cbn.globo.com/politica/noticia/2026/12/20/lula-anuncia-audo-faleiro-no-itamaraty-e-mantem-mais-tres-ministros-na-nova-gestao.ghtml",
           "camp": "centro",
-          "position": "editoria",
-          "via": "coleta"
+          "position": "editoria"
         },
         {
-          "name": "O Tempo",
-          "url": "https://www.otempo.com.br/politica/governo/2026/12/20/lula-confirma-audo-faleiro-no-itamaraty-margareth-menezes-na-cultura-e-luiz-marinho-no-trabalho",
-          "camp": "regional",
-          "position": "editoria",
-          "via": "coleta"
-        },
-        {
-          "name": "A Tarde",
-          "url": "https://atarde.com.br/politica/lula-confirma-margareth-menezes-na-cultura-e-mais-tres-ministros-1413252",
+          "name": "O Povo",
+          "url": "https://www.opovo.com.br/noticias/mundo/2026/12/20/lula-anuncia-audo-faleiro-como-chanceler.html",
           "camp": "regional",
           "position": "editoria",
           "via": "coleta"
@@ -359,22 +137,8 @@
         },
         {
           "name": "Gazeta de Alagoas",
-          "url": "https://www.gazetaweb.com/noticias/brasil/lula-diz-que-margareth-menezes-esther-dweck-e-luiz-marinho-permanecem-no-governo-966520",
+          "url": "https://www.gazetaweb.com/noticias/brasil/quem-e-audo-faleiro-escolhido-por-lula-para-chefiar-o-itamaraty-no-governo-lula-4-966524",
           "camp": "regional",
-          "position": "editoria",
-          "via": "coleta"
-        },
-        {
-          "name": "Diário de Pernambuco",
-          "url": "https://www.diariodepernambuco.com.br/amp/brasil/2026/12/11732081-lula-diz-que-margareth-menezes-esther-dweck-e-luiz-marinho-permanecem-no-governo.html",
-          "camp": "regional",
-          "position": "editoria",
-          "via": "coleta"
-        },
-        {
-          "name": "Congresso em Foco",
-          "url": "https://www.congressoemfoco.com.br/noticia/132665/lula-confirma-troca-no-mre-e-permanencia-de-marinho-dweck-e-margareth",
-          "camp": "centro",
           "position": "editoria",
           "via": "coleta"
         }
@@ -383,55 +147,303 @@
         "flag": false,
         "note": ""
       },
-      "latest_source_at": "2026-12-20T15:28:10-03:00"
+      "latest_source_at": "2026-12-20T20:57:41-03:00",
+      "desdobramento": "Atualização com manchete nova nas últimas 12 horas. Já tinha saído em 2026-12-18-19h."
     },
     {
-      "id": "parte-natal-deixa-maioria-hora-consumidores-compras-ultima",
-      "segment": "economia",
-      "title": "Maioria dos consumidores deixa parte das compras de Natal para a última hora",
-      "summary": "Pesquisa do Reclame Aqui mostra que 76,7% dos entrevistados ainda não concluíram a lista de presentes. O maior volume de vendas no varejo natalino deve ser registraado na próxima semana. Segundo pesquisa do Reclame Aqui 76,7% das pessoas que pretendem presentear ainda não fecharam a lista de compras, outros 40,9% nem começaram a pesquisar e 35,7% precisam complementar os itens já adquiridos.",
+      "id": "tse-abre-turno-bolsonaro-reducao-onibus-flavio-salvador",
+      "segment": "politica",
+      "title": "TSE abre ação contra Flávio Bolsonaro e prefeito de Salvador por redução da frota de ônibus no segundo turno",
+      "summary": "O Tribunal Superior Eleitoral admitiu ação contra o senador Flávio Bolsonaro e o prefeito de Salvador, Bruno Reis, por suposto abuso de poder político. A ação envolve a redução da frota de ônibus na capital baiana durante o segundo turno das eleições. A medida dificultou o deslocamento dos eleitores aos locais de votação.",
       "scores": {
-        "cobertura": 8.0,
-        "destaque": 6,
+        "cobertura": 10,
+        "destaque": 8,
         "persistencia": 4,
         "peso_voce": 10
       },
-      "score": 7.2,
+      "score": 8.3,
       "outlets": [
         {
-          "name": "Tribuna do Norte",
-          "url": "https://tribunadonorte.com.br/brasil/maioria-dos-consumidores-deixa-compras-de-natal-para-a-ultima-semana-aponta-pesquisa/",
-          "camp": "regional",
-          "position": "editoria"
-        },
-        {
-          "name": "Poder360",
-          "url": "https://www.poder360.com.br/poder-economia/maioria-dos-consumidores-deixa-parte-das-compras-de-natal-para-a-ultima-hora/",
+          "name": "O Globo",
+          "url": "https://oglobo.globo.com/politica/noticia/2026/12/20/corregedor-do-tse-admite-acao-contra-flavio-bolsonaro-e-prefeito-de-salvador-por-reducao-de-frota-de-onibus-no-segundo-turno.ghtml",
           "camp": "centro",
           "position": "editoria"
         },
         {
-          "name": "Agência Brasil",
-          "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/maioria-dos-consumidor-deixa-compras-de-natal-para-ultima-semana",
-          "camp": "estatal",
+          "name": "Estadão",
+          "url": "https://www.estadao.com.br/politica/tse-aceita-acao-contra-flavio-e-prefeito-por-reducao-da-frota-de-onibus-em-salvador-na-eleicao/",
+          "camp": "centro",
           "position": "editoria"
         },
         {
-          "name": "O Dia",
-          "url": "https://odia.ig.com.br/rio-de-janeiro/2026/12/7333490-consumidores-vao-a-feira-da-gloria-no-ultimo-domingo-antes-do-natal.html",
-          "camp": "rio",
+          "name": "Revista Oeste",
+          "url": "https://revistaoeste.com/politica/tse-abre-acao-para-apurar-frota-de-onibus-em-salvador-no-2o-turno/",
+          "camp": "direita",
           "position": "editoria"
         },
         {
-          "name": "CBN",
-          "url": "https://cbn.globo.com/belo-horizonte/noticia/2026/12/20/feira-hippie-atrai-consumidores-em-busca-dos-ultimos-presentes-de-natal-em-belo-horizonte.ghtml",
+          "name": "R7",
+          "url": "https://noticias.r7.com/brasilia/tse-aceita-acao-contra-flavio-bolsonaro-e-prefeito-de-salvador-por-reducao-da-frota-de-onibus-na-eleicao-20122026/",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "InfoMoney",
+          "url": "https://www.infomoney.com.br/politica/tse-admite-acao-contra-flavio-e-prefeito-por-reduzir-onibus-no-2o-turno-em-salvador/",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "Jovem Pan",
+          "url": "https://jovempan.com.br/politica/tse-abre-acao-contra-flavio-e-prefeito-de-salvador-por-falta-de-onibus-no-2o-turno/",
+          "camp": "direita",
+          "position": "editoria"
+        },
+        {
+          "name": "NSC Total",
+          "url": "https://www.nsctotal.com.br/justica/flavio-bolsonaro-pode-ficar-inelegivel-apos-tse-admitir-acao-sobre-caso-dos-onibus-em-salvador",
+          "camp": "regional",
+          "position": "editoria"
+        },
+        {
+          "name": "UOL",
+          "url": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/20/tse-investiga-944-onibus-parados-no-2-turno-em-salvador.ghtm",
+          "camp": "centro-esquerda",
+          "position": "editoria"
+        },
+        {
+          "name": "Valor Econômico",
+          "url": "https://valor.globo.com/politica/noticia/2026/12/20/tse-admite-ao-contra-prefeito-de-salvador-e-flvio-bolsonaro-por-reduo-de-frota-de-nibus-no-2-turno.ghtml",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "ICL Notícias",
+          "url": "https://iclnoticias.com.br/tse-abre-acao-para-apurar-frota-de-onibus-em-salvador-flavio-bolsonaro-e-prefeito-sao-alvos/",
+          "camp": "esquerda",
+          "position": "editoria"
+        },
+        {
+          "name": "Metrópoles",
+          "url": "https://www.metropoles.com/brasil/tse-aciona-flavio-e-prefeito-de-salvador-por-falta-de-onibus-no-2o-turno",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "Poder360",
+          "url": "https://www.poder360.com.br/poder-eleicoes-2026/tse-abre-acao-contra-flavio-e-bruno-reis-por-falta-de-onibus-no-2o-turno/",
+          "camp": "centro",
+          "position": "editoria"
+        }
+      ],
+      "asymmetry": {
+        "flag": false,
+        "note": ""
+      },
+      "latest_source_at": "2026-12-20T20:39:44-03:00",
+      "desdobramento": "Atualização com manchete nova nas últimas 12 horas. Já tinha saído em 2026-12-16-06h."
+    },
+    {
+      "id": "queda-montanhista-dedo-deus-rapel-morre",
+      "segment": "rio",
+      "title": "Homem é encontrado morto após sofrer queda em rapel na região serrana do Rio",
+      "summary": "Montanhista de 52 anos caiu durante rapel no Dedo de Deus, em Teresópolis. Corpo foi localizado após buscas do Corpo de Bombeiros. Acidente ocorreu na Serra dos Órgãos, região serrana do Rio de Janeiro.",
+      "scores": {
+        "cobertura": 10,
+        "destaque": 8,
+        "persistencia": 4,
+        "peso_voce": 10
+      },
+      "score": 8.3,
+      "outlets": [
+        {
+          "name": "SBT News",
+          "url": "https://sbtnews.sbt.com.br/noticia/policia/montanhista-morre-apos-cair-no-dedo-de-deus-na-serra-do-rio",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "Metrópoles",
+          "url": "https://www.metropoles.com/brasil/montanhista-e-encontrado-morto-apos-queda-durante-rapel-em-parque-do-rio",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "ND Mais",
+          "url": "https://ndmais.com.br/esportes/radicais/montanhista-de-52-anos-morre-apos-queda-durante-rapel-em-cartao-postal-do-rj/",
+          "camp": "regional",
+          "position": "editoria"
+        },
+        {
+          "name": "Correio (Bahia)",
+          "url": "https://www.correio24horas.com.br/brasil/montanhista-de-52-anos-morre-apos-sofrer-queda-durante-rapel-no-dedo-de-deus-1226",
+          "camp": "regional",
+          "position": "editoria"
+        },
+        {
+          "name": "O Globo",
+          "url": "https://oglobo.globo.com/rio/noticia/2026/12/20/montanhista-morre-apos-queda-durante-rapel-no-dedo-de-deus-em-teresopolis.ghtml",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "R7",
+          "url": "https://noticias.r7.com/rio-de-janeiro/montanhista-morre-apos-queda-durante-rapel-no-dedo-de-deus-na-serra-dos-orgaos-no-rj-20122026/",
           "camp": "centro",
           "position": "editoria"
         },
         {
           "name": "Meia Hora",
-          "url": "https://www.meiahora.com.br/geral/2026/12/7333530-maioria-dos-consumidores-deixa-compras-de-natal-para-a-ultima-semana.html",
+          "url": "https://www.meiahora.com.br/geral/2026/12/7333592-homem-e-encontrado-morto-apos-sofrer-queda-em-rapel-na-regiao-serrana-do-rio.html",
           "camp": "rio",
+          "position": "editoria"
+        },
+        {
+          "name": "Estadão",
+          "url": "https://www.estadao.com.br/brasil/homem-e-encontrado-morto-apos-sofrer-queda-em-rapel-na-regiao-serrana-do-rio/",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "Jovem Pan",
+          "url": "https://jovempan.com.br/brasil/homem-e-encontrado-morto-apos-sofrer-queda-em-rapel-na-regiao-serrana-do-rio/",
+          "camp": "direita",
+          "position": "editoria"
+        }
+      ],
+      "asymmetry": {
+        "flag": false,
+        "note": ""
+      },
+      "latest_source_at": "2026-12-20T20:40:18-03:00"
+    },
+    {
+      "id": "risco-vacinas-grupos-mpox-pandemia-descarta-lula-garante",
+      "segment": "politica",
+      "title": "Lula descarta pandemia de Mpox e garante vacinas para grupos de risco",
+      "summary": "O presidente Luiz Inácio Lula da Silva afirmou que não faltará vacina contra a Mpox no Brasil. Ele descartou que a doença provoque um cenário semelhante à pandemia de Covid-19. Em meio ao aumento do número de infecções no país, o petista disse que o Ministério da Saúde tenta adquirir mais 100 mil doses do imunizante.",
+      "scores": {
+        "cobertura": 9.3,
+        "destaque": 8,
+        "persistencia": 4,
+        "peso_voce": 10
+      },
+      "score": 8.1,
+      "outlets": [
+        {
+          "name": "UOL",
+          "url": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/20/lula-diz-que-nao-faltara-vacina-contra-a-mpox-e-que-doenca-nao-e-covid.htm",
+          "camp": "centro-esquerda",
+          "position": "editoria"
+        },
+        {
+          "name": "O Globo",
+          "url": "https://oglobo.globo.com/saude/noticia/2026/12/20/lula-descarta-cenario-semelhante-ao-da-covid-19-com-mpox-e-afirma-que-nao-faltara-vacina.ghtml",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "Correio do Povo",
+          "url": "https://www.correiodopovo.com.br/not%C3%ADcias/sa%C3%BAde/lula-descarta-pandemia-de-mpox-e-promete-vacinas-a-grupo-de-risco-1.1774510",
+          "camp": "regional",
+          "position": "editoria"
+        },
+        {
+          "name": "Diário de Pernambuco",
+          "url": "https://www.diariodepernambuco.com.br/amp/brasil/2026/12/11732092-lula-descarta-que-esteja-havendo-uma-pandemia-de-mpox.html",
+          "camp": "regional",
+          "position": "editoria"
+        },
+        {
+          "name": "BandNews",
+          "url": "https://www.band.com.br/nacional/brasil/lula-descarta-pandemia-de-mpox-e-promete-vacinas-para-todo-o-grupo-de-risco",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "InfoMoney",
+          "url": "https://www.infomoney.com.br/politica/lula-descarta-pandemia-de-mpox-e-promete-vacinas-para-grupo-de-risco/",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "Estadão",
+          "url": "https://www.estadao.com.br/brasil/lula-descarta-que-haja-pandemia-de-mpox-e-promete-vacinas-para-todo-o-grupo-de-risco/",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "R7",
+          "url": "https://noticias.r7.com/brasilia/lula-descarta-pandemia-de-mpox-e-promete-vacinas-para-todo-o-grupo-de-risco-20122026/",
+          "camp": "centro",
+          "position": "editoria"
+        }
+      ],
+      "asymmetry": {
+        "flag": false,
+        "note": ""
+      },
+      "latest_source_at": "2026-12-20T17:35:59-03:00"
+    },
+    {
+      "id": "queimadura-show-horrivel-fogos-atingida-sofri-artificio-manu",
+      "segment": "politica",
+      "title": "Manu Bahtidão é atingida por fogos de artifício durante show: 'Sofri uma queimadura horrível'",
+      "summary": "A cantora Manu Bahtidão precisou interromper um show na madrugada deste domingo (20) após ser atingida por fogos de artifício no braço. A artista havia acabado de subir ao palco da festa de aniversário de 71 anos de Nova Olinda do Norte, no interior do Amazonas , quando sofreu o acidente. Manu Bahtidão sofreu queimaduras após um acidente com fogos de artifício durante show em Nova Olinda do Norte, no Amazonas, no sábado, 19.",
+      "scores": {
+        "cobertura": 9.3,
+        "destaque": 8,
+        "persistencia": 4,
+        "peso_voce": 10
+      },
+      "score": 8.1,
+      "outlets": [
+        {
+          "name": "Estadão",
+          "url": "https://www.estadao.com.br/cultura/musica/manu-bahtidao-sofre-queimaduras-apos-acidente-com-fogos-em-show-grata-de-nao-ter-pego-no-rosto/",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "SBT News",
+          "url": "https://sbtnews.sbt.com.br/noticia/brasil/manu-bahtidao-sofre-queimaduras-ao-ser-atingida-por-fogos-durante-show",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "Folha de S.Paulo",
+          "url": "https://f5.folha.uol.com.br/celebridades/2026/12/manu-bahtidao-e-atingida-por-fogos-de-artificio-durante-show-sofri-uma-queimadura-horrivel.shtml",
+          "camp": "centro-esquerda",
+          "position": "editoria"
+        },
+        {
+          "name": "Correio (Bahia)",
+          "url": "https://www.correio24horas.com.br/em-alta/manu-bahtidao-sofre-queimaduras-no-braco-apos-ser-atingida-por-fogos-em-show-e-recebe-medicamento-na-veia-para-aliviar-dor-1226",
+          "camp": "regional",
+          "position": "editoria"
+        },
+        {
+          "name": "O Tempo",
+          "url": "https://www.otempo.com.br/entretenimento/2026/12/20/manu-bahtidao-mostra-queimaduras-apos-ser-atingida-por-fogos-de-artificio-durante-show",
+          "camp": "regional",
+          "position": "editoria"
+        },
+        {
+          "name": "Gazeta de Alagoas",
+          "url": "https://www.gazetaweb.com/noticias/diversao-variedades/manu-bahtidao-sofre-queimaduras-em-show-no-amazonas-966526",
+          "camp": "regional",
+          "position": "editoria"
+        },
+        {
+          "name": "Correio Braziliense",
+          "url": "https://www.correiobraziliense.com.br/diversao-e-arte/2026/12/7557474-manu-bahtidao-e-atingida-por-fogos-de-artificio-durante-show.html",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "CNN Brasil",
+          "url": "https://www.cnnbrasil.com.br/pop/celebridades/manu-bahtidao-sofre-queimaduras-apos-ser-atingida-por-fogos-em-show-no-am/",
+          "camp": "centro",
           "position": "editoria",
           "via": "coleta"
         }
@@ -440,13 +452,233 @@
         "flag": false,
         "note": ""
       },
-      "latest_source_at": "2026-12-20T15:57:41-03:00"
+      "latest_source_at": "2026-12-20T19:36:23-03:00"
     },
     {
-      "id": "pinheiro-gigante-braathen-lideranca-esqui-amplia-slalom-alta",
+      "id": "impacto-bilhoes-adiamento-reforma-tributaria-fiscal-estima-a",
+      "segment": "politica",
+      "title": "Governo estima impacto fiscal de até R$ 11,3 bilhões com adiamento da reforma tributária",
+      "summary": "O governo do presidente Luiz Inácio Lula da Silva estima que o adiamento em dois meses da reforma tributária pode causar impacto fiscal de até R$ 11,3 bilhões em 2027. O acordo para postergar o início da reforma prevê o adiamento de repasses a fundos de compensação. O Sindicato da Indústria de Produtos Farmacêuticos (Sindusfarma) diz aguardar a decisão do Supremo Tribunal Federal (STF) acerca do plano do governo de prorrogar a entrada em vigor da reforma tributária.",
+      "scores": {
+        "cobertura": 8.0,
+        "destaque": 8,
+        "persistencia": 4,
+        "peso_voce": 10
+      },
+      "score": 7.7,
+      "outlets": [
+        {
+          "name": "Folha de S.Paulo",
+          "url": "https://www1.folha.uol.com.br/mercado/2026/12/governo-projeta-impacto-fiscal-de-ate-r-113-bi-com-adiamento-da-reforma-tributaria.shtml",
+          "camp": "centro-esquerda",
+          "position": "editoria"
+        },
+        {
+          "name": "Valor Econômico",
+          "url": "https://valor.globo.com/empresas/noticia/2026/12/20/sindusfarma-aguarda-deciso-do-stf-sobre-adiamento-da-reforma-tributria-e-aponta-dvidas-sobre-regras.ghtml",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "O Globo",
+          "url": "https://oglobo.globo.com/economia/noticia/2026/12/20/adiamento-da-reforma-tributaria-pode-ter-impacto-fiscal-de-ate-r-113-bilhoes-estima-governo.ghtml",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "Correio do Povo",
+          "url": "https://www.correiodopovo.com.br/not%C3%ADcias/pol%C3%ADtica/governo-protocola-acordo-no-stf-para-adiar-inicio-da-reforma-tributaria-em-dois-meses-1.1774523",
+          "camp": "regional",
+          "position": "editoria"
+        },
+        {
+          "name": "R7",
+          "url": "https://noticias.r7.com/brasilia/governo-protocola-acordo-no-stf-para-adiar-inicio-da-reforma-tributaria-em-dois-meses-20122026/",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "Gazeta do Povo",
+          "url": "https://www.gazetadopovo.com.br/republica/o-que-se-sabe-sobre-o-possivel-adiamento-da-reforma-tributaria/",
+          "camp": "direita",
+          "position": "editoria",
+          "via": "coleta"
+        }
+      ],
+      "asymmetry": {
+        "flag": false,
+        "note": ""
+      },
+      "latest_source_at": "2026-12-20T22:02:36-03:00"
+    },
+    {
+      "id": "escandalo-senado-exportacao-nvidia-restricoes-aprova-chips-n",
+      "segment": "internacional",
+      "title": "Senado dos EUA aprova novas restrições à exportação de chips após escândalo da Nvidia",
+      "summary": "O Senado dos Estados Unidos aprovou neste domingo (20) três projetos de lei para reforçar o controle sobre as exportações de chips após o escândalo envolvendo a fabricante Nvidia. As medidas podem provocar uma reação da China e reacender o conflito comercial entre as duas potências. Os três projetos de lei, que também preocupam aliados de Washington que seriam afetados por algumas dessas restrições, precisam passar agora pela Câmara dos Representantes para aprovação definitiva.",
+      "scores": {
+        "cobertura": 8.7,
+        "destaque": 6,
+        "persistencia": 4,
+        "peso_voce": 10
+      },
+      "score": 7.4,
+      "outlets": [
+        {
+          "name": "Folha de S.Paulo",
+          "url": "https://c-level.folha.uol.com.br/ia/2026/12/senado-dos-eua-aprova-novas-restricoes-a-exportacao-de-chips-apos-escandalo-da-nvidia.shtml",
+          "camp": "centro-esquerda",
+          "position": "editoria"
+        },
+        {
+          "name": "Exame",
+          "url": "https://exame.com/mundo/senado-dos-eua-aprova-novas-restricoes-a-exportacao-de-chips-apos-escandalo-da-nvidia/",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "Estadão",
+          "url": "https://www.estadao.com.br/internacional/senado-dos-eua-aprova-mais-restricoes-a-exportacao-de-chips-apos-escandalo-da-nvidia/",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "O Povo",
+          "url": "https://www.opovo.com.br/noticias/mundo/2026/12/20/senado-dos-eua-aprova-mais-restricoes-a-exportacao-de-chips-apos-escandalo-da-nvidia.html",
+          "camp": "regional",
+          "position": "editoria"
+        },
+        {
+          "name": "InfoMoney",
+          "url": "https://www.infomoney.com.br/mundo/senado-dos-eua-aprova-novas-restricoes-a-chips-e-amplia-pressao-sobre-a-china/",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "Poder360",
+          "url": "https://www.poder360.com.br/poder-internacional/senado-dos-eua-aprova-novas-restricoes-a-exportacao-de-chips/",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "CartaCapital",
+          "url": "https://www.cartacapital.com.br/mundo/senado-dos-eua-aprova-mais-restricoes-a-exportacao-de-chips-apos-escandalo-da-nvidia/",
+          "camp": "esquerda",
+          "position": "editoria"
+        }
+      ],
+      "asymmetry": {
+        "flag": true,
+        "note": "Teve destaque na esquerda e no centro-esquerda (Folha de S.Paulo, CartaCapital) e não apareceu nos portais de direita da coleta."
+      },
+      "latest_source_at": "2026-12-20T20:50:15-03:00"
+    },
+    {
+      "id": "baixada-ser-adolescente-morre-fluminense-raio-atingido-iguac",
+      "segment": "rio",
+      "title": "Adolescente morre ao ser atingido por raio em Nova Iguaçu, na Baixada Fluminense",
+      "summary": "Um adolescente de 16 anos morreu após ser atingido por um raio durante partida de futebol em Nova Iguaçu. Outros dois jovens foram atingidos e receberam alta. Bairros da capital e de outras cidades seguem sem luz devido às tempestades.",
+      "scores": {
+        "cobertura": 7.0,
+        "destaque": 6,
+        "persistencia": 4,
+        "peso_voce": 10
+      },
+      "score": 6.8,
+      "outlets": [
+        {
+          "name": "R7",
+          "url": "https://noticias.r7.com/rio-de-janeiro/jovem-de-16-anos-morre-apos-ser-atingido-por-raio-durante-partida-de-futebol-em-nova-iguacu-rj-20122026/",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "SBT News",
+          "url": "https://sbtnews.sbt.com.br/noticia/policia/adolescente-morre-atingido-por-raio-enquanto-jogava-futebol-no-rj",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "O Dia",
+          "url": "https://odia.ig.com.br/nova-iguacu/2026/12/7333538-adolescente-morre-apos-ser-atingido-por-raio-em-nova-iguacu.html",
+          "camp": "rio",
+          "position": "editoria"
+        },
+        {
+          "name": "CNN Brasil",
+          "url": "https://www.cnnbrasil.com.br/nacional/sudeste/rj/chuvas-no-rj-adolescente-morre-ao-ser-atingido-por-raio-em-nova-iguacu-na-baixada-fluminense/",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "UOL",
+          "url": "https://noticias.uol.com.br/cotidiano/ultimas-noticias/2026/12/20/raio-mata-adolescente-durante-partida-de-futebol-na-baixada-fluminense.ghtm",
+          "camp": "centro-esquerda",
+          "position": "editoria"
+        }
+      ],
+      "asymmetry": {
+        "flag": false,
+        "note": ""
+      },
+      "latest_source_at": "2026-12-20T20:46:47-03:00"
+    },
+    {
+      "id": "show-voo-nave-rio-xuxa-maracana-ultimo-turne",
+      "segment": "rio",
+      "title": "Xuxa faz show da turnê 'O Último Voo da Nave' no Maracanã, no Rio",
+      "summary": "O show de Xuxa no Estádio do Maracanã acontece neste domingo. A apresentação revisita várias fases da carreira da cantora com seus sucessos. A chuva e os fortes ventos atrapalharam o início do show de Xuxa no Rio de Janeiro neste domingo, 20.",
+      "scores": {
+        "cobertura": 7.0,
+        "destaque": 6,
+        "persistencia": 4,
+        "peso_voce": 10
+      },
+      "score": 6.8,
+      "outlets": [
+        {
+          "name": "Folha de S.Paulo",
+          "url": "https://f5.folha.uol.com.br/musica/2026/12/nostalgia-e-emocao-marcam-a-despedida-de-xuxa-nos-bastidores-de-o-ultimo-voo-da-nave-no-rio.shtml",
+          "camp": "centro-esquerda",
+          "position": "editoria"
+        },
+        {
+          "name": "Meia Hora",
+          "url": "https://www.meiahora.com.br/geral/2026/12/7333552-xuxa-no-maracana-saiba-como-assistir-a-o-ultimo-voo-da-nave-na-tv-neste-domingo.html",
+          "camp": "rio",
+          "position": "editoria"
+        },
+        {
+          "name": "Estadão",
+          "url": "https://www.estadao.com.br/cultura/musica/xuxa-no-maracana-saiba-como-assistir-a-o-ultimo-voo-da-nave-na-tv-neste-domingo/",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "Diário de Pernambuco",
+          "url": "https://www.diariodepernambuco.com.br/viver/2026/12/11732097-xuxa-faz-show-de-turne-o-ultimo-voo-da-nave-no-rio-neste-domingo-20-veja-como-assistir.html",
+          "camp": "regional",
+          "position": "editoria"
+        },
+        {
+          "name": "Jovem Pan",
+          "url": "https://jovempan.com.br/entretenimento/famosos/xuxa-no-maracana-saiba-como-assistir-a-o-ultimo-voo-da-nave-na-tv-neste-domingo/",
+          "camp": "direita",
+          "position": "editoria",
+          "via": "coleta"
+        }
+      ],
+      "asymmetry": {
+        "flag": false,
+        "note": ""
+      },
+      "latest_source_at": "2026-12-20T19:05:00-03:00"
+    },
+    {
+      "id": "league-lanterna-united-perde-manchester-premier-cai-arsenal",
       "segment": "esportes",
-      "title": "Lucas Pinheiro Braathen vence slalom gigante em Alta Badia e amplia liderança na Copa do Mundo de Esqui",
-      "summary": "Lucas Pinheiro Braathen conquistou a vitória no slalom gigante da etapa de Alta Badia, na Itália. A prova foi disputada sob condições adversas de chuva e nevoeiro. Campeão olímpico em Paris-2024, Lucas Pinheiro Braathen continua dominando a atual edição da Copa do Mundo de Esqui.",
+      "title": "Manchester United perde para o Arsenal e cai para a lanterna da Premier League",
+      "summary": "O Manchester United perdeu mais uma partida da Premier League. Neste domingo, os Red Devils foram derrotados pelo líder Arsenal, por 3 a 2, e caíram para a última posição do Campeonato Inglês após 16 rodadas. O time de Mauricio Pochettino tem 11 pontos conquistados, com somente duas vitórias na competição.",
       "scores": {
         "cobertura": 10,
         "destaque": 8,
@@ -456,15 +688,257 @@
       "score": 6.7,
       "outlets": [
         {
+          "name": "Terra",
+          "url": "https://www.terra.com.br/esportes/futebol/arsenal-x-manchester-united-onde-assistir-ao-vivo-horario-e-escalacoes,c90538fe2e0a32db7892ac7e41f9f3e3qa0dmyzq.html",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "Estadão",
+          "url": "https://www.estadao.com.br/esportes/futebol/arsenal-ganha-com-assistencia-de-brasileiro-e-afunda-united-na-lanterna-na-premier-league/",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "Zero Hora (GZH)",
+          "url": "https://gauchazh.clicrbs.com.br/esportes/noticia/2026/12/manchester-united-perde-para-arsenal-e-cai-para-lanterna-do-campeonato-ingles-cmxw82836025d0189awp8xs82.html",
+          "camp": "regional",
+          "position": "editoria"
+        },
+        {
+          "name": "O Globo",
+          "url": "https://oglobo.globo.com/esportes/futebol-internacional/noticia/2026/12/20/manchester-united-perde-para-o-arsenal-e-cai-para-a-lanterna-da-premier-league.ghtml",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "O Dia",
+          "url": "https://odia.ig.com.br/esporte/2026/12/7333531-united-perde-para-arsenal-e-se-afunda-na-lanterna-do-campeonato-ingles.html",
+          "camp": "rio",
+          "position": "editoria"
+        },
+        {
+          "name": "CNN Brasil",
+          "url": "https://www.cnnbrasil.com.br/esportes/futebol/futebol-internacional/futebol-ingles/lider-arsenal-vence-e-afunda-manchester-united-na-lanterna-da-premier-league/",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "SBT News",
+          "url": "https://sbtnews.sbt.com.br/noticia/mundo/arsenal-x-manchester-united-onde-assistir-horario-e-escalacoes",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "Meia Hora",
+          "url": "https://www.meiahora.com.br/esportes/2026/12/7333536-arsenal-ganha-com-assistencia-de-brasileiro-afunda-united-na-lanterna-e-reabre-folga-no-ingles.html",
+          "camp": "rio",
+          "position": "editoria"
+        },
+        {
+          "name": "Diário de Pernambuco",
+          "url": "https://www.diariodepernambuco.com.br/esportes-dp/internacional/2026/12/11732087-arsenal-vence-jogo-de-cinco-gols-afunda-united-na-lanterna-e-reabre-folga-no-ingles.html",
+          "camp": "regional",
+          "position": "editoria"
+        },
+        {
+          "name": "O Tempo",
+          "url": "https://www.otempo.com.br/sports/futebol-internacional/2026/12/20/arsenal-vence-manchester-united-em-classico-e-afunda-rival-na-lanterna-da-premier-league",
+          "camp": "regional",
+          "position": "editoria"
+        },
+        {
+          "name": "Folha de S.Paulo",
+          "url": "https://www1.folha.uol.com.br/esporte/2026/12/manchester-united-perde-do-arsenal-e-fica-na-lanterna-da-premier-league.shtml",
+          "camp": "centro-esquerda",
+          "position": "editoria"
+        },
+        {
+          "name": "O Povo",
+          "url": "https://www.opovo.com.br/noticias/mundo/2026/12/20/manchester-united-perde-para-arsenal-e-cai-para-lanterna-do-campeonato-ingles.html",
+          "camp": "regional",
+          "position": "editoria"
+        }
+      ],
+      "asymmetry": {
+        "flag": false,
+        "note": ""
+      },
+      "latest_source_at": "2026-12-20T18:35:29-03:00"
+    },
+    {
+      "id": "quinto-feminino-conquista-palmeiras-campeonato-paulista-titu",
+      "segment": "esportes",
+      "title": "Palmeiras conquista o quinto título do Campeonato Paulista Feminino",
+      "summary": "O Palmeiras venceu a Ferroviária por 3 a 1 na final do Campeonato Paulista Feminino. O Palmeiras alcançou o tricampeonato consecutivo do Campeonato Paulista feminino neste domingo (20), com uma vitória por 3 a 1 sobre a Ferroviária, na Fonte Luminosa, em Araraquara. O Palmeiras é tricampeão consecutivo do Paulistão Feminino - o 5º título da sua história (2001, 2022, 2024, 2025 e 2026).",
+      "scores": {
+        "cobertura": 9.3,
+        "destaque": 8,
+        "persistencia": 4,
+        "peso_voce": 3
+      },
+      "score": 6.5,
+      "outlets": [
+        {
+          "name": "O Tempo",
+          "url": "https://www.otempo.com.br/content/gruposada/sempreeditora/otempo/editorias/sports/futebol-feminino/2026/12/20/palmeiras-conquista-quinto-titulo-do-paulista-feminino-e-se-torna-o-maior-campeao-da-competicao.html",
+          "camp": "regional",
+          "position": "editoria"
+        },
+        {
+          "name": "BandNews",
+          "url": "https://www.band.com.br/esportes/futebol/times/palmeiras/palmeiras-vira-contra-a-ferroviaria-e-conquista-o-paulistao-feminino",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "Estadão",
+          "url": "https://www.estadao.com.br/esportes/futebol/palmeiras-conta-com-brilho-de-brena-vira-sobre-a-ferroviaria-e-e-pentacampeao-do-paulistao-feminino/",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "R7",
+          "url": "https://noticias.r7.com/record-news/paulistao-feminino/video/record-news-transmite-a-final-do-paulistao-feminino-entre-ferroviaria-e-palmeiras-20122026/",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "Meia Hora",
+          "url": "https://www.meiahora.com.br/esportes/2026/12/7333563-palmeiras-conta-com-brilho-de-brena-vira-sobre-a-ferroviaria-e-e-penta-do-paulistao-feminino.html",
+          "camp": "rio",
+          "position": "editoria"
+        },
+        {
+          "name": "Veja",
+          "url": "https://veja.abril.com.br/coluna/linha-de-frente/palmeiras-vira-sobre-a-ferroviaria-e-conquista-o-penta-do-paulistao-feminino/",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "Jovem Pan",
+          "url": "https://jovempan.com.br/esportes/futebol/palmeiras-vira-sobre-a-ferroviaria-e-e-penta-do-paulistao-feminino/",
+          "camp": "direita",
+          "position": "editoria"
+        },
+        {
+          "name": "Folha de S.Paulo",
+          "url": "https://www1.folha.uol.com.br/esporte/2026/12/palmeiras-vira-contra-a-ferroviaria-e-chega-ao-penta-do-paulista-feminino.shtml",
+          "camp": "centro-esquerda",
+          "position": "editoria"
+        }
+      ],
+      "asymmetry": {
+        "flag": false,
+        "note": ""
+      },
+      "latest_source_at": "2026-12-20T18:41:46-03:00"
+    },
+    {
+      "id": "presidente-milton-rio-academicos-peracio-fundador-morre-gran",
+      "segment": "rio",
+      "title": "Morre Milton Perácio, fundador e presidente da Acadêmicos do Grande Rio",
+      "summary": "Milton Perácio, fundador da escola de samba Acadêmicos do Grande Rio, morreu aos 77 anos. O velório será realizado na quadra da escola. Ele ajudou a fundar a Grande Rio em 1988.",
+      "scores": {
+        "cobertura": 6.0,
+        "destaque": 5,
+        "persistencia": 4,
+        "peso_voce": 10
+      },
+      "score": 6.3,
+      "outlets": [
+        {
+          "name": "Diário do Rio",
+          "url": "https://diariodorio.com/carnaval/2026/12/20/fundador-da-grande-rio-milton-peracio-morre-aos-77-anos.html",
+          "camp": "rio",
+          "position": "editoria"
+        },
+        {
+          "name": "CartaCapital",
+          "url": "https://www.cartacapital.com.br/cartaexpressa/morre-milton-peracio-fundador-e-presidente-da-academicos-do-grande-rio/",
+          "camp": "esquerda",
+          "position": "editoria"
+        },
+        {
+          "name": "BandNews",
+          "url": "https://www.band.com.br/entretenimento/carnaval/milton-peracio-fundador-e-presidente-da-grande-rio-morre-aos-77-anos",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "ND Mais",
+          "url": "https://ndmais.com.br/obituario/morre-milton-peracio-fundador-grande-rio/",
+          "camp": "regional",
+          "position": "editoria"
+        }
+      ],
+      "asymmetry": {
+        "flag": false,
+        "note": ""
+      },
+      "latest_source_at": "2026-12-20T18:51:15-03:00"
+    },
+    {
+      "id": "rio-supermercado-protesto-termina-mlb-duas-presas",
+      "segment": "rio",
+      "title": "Protesto do MLB em supermercado no Rio termina com duas presas",
+      "summary": "Integrantes do Movimento de Luta nos Bairros ocuparam supermercado Zona Sul em Botafogo. Protesto foi por cestas básicas e contra preços dos alimentos.",
+      "scores": {
+        "cobertura": 6.0,
+        "destaque": 5,
+        "persistencia": 4,
+        "peso_voce": 10
+      },
+      "score": 6.3,
+      "outlets": [
+        {
+          "name": "O Dia",
+          "url": "https://odia.ig.com.br/rio-de-janeiro/2026/12/7333537-protesto-do-mlb-em-supermercado-no-rio-termina-com-duas-presas.html",
+          "camp": "rio",
+          "position": "editoria"
+        },
+        {
+          "name": "Meia Hora",
+          "url": "https://www.meiahora.com.br/geral/2026/12/7333578-manifestacao-em-supermercado-no-rio-termina-em-confusao.html",
+          "camp": "rio",
+          "position": "editoria"
+        },
+        {
+          "name": "SBT News",
+          "url": "https://sbtnews.sbt.com.br/noticia/brasil/protesto-por-cestas-no-rio-termina-com-5-feridos-apos-confusao-com-a-pm",
+          "camp": "centro",
+          "position": "editoria"
+        }
+      ],
+      "asymmetry": {
+        "flag": false,
+        "note": ""
+      },
+      "latest_source_at": "2026-12-20T21:51:27-03:00"
+    },
+    {
+      "id": "braathen-etapa-copa-lucas-vence-mundo-gigante-esqui",
+      "segment": "esportes",
+      "title": "Lucas Pinheiro Braathen vence o slalom gigante na etapa de Alta Badia da Copa do Mundo de Esqui",
+      "summary": "O brasileiro Lucas Pinheiro Braathen conquistou a vitória no slalom gigante em Alta Badia, Itália. Com o resultado, mantém a liderança do ranking da modalidade. Neste domingo (20), o brasileiro Lucas Pinheiro Braathen mostrou mais uma vez que é o nome a ser batido no esqui alpino mundial.",
+      "scores": {
+        "cobertura": 10,
+        "destaque": 6,
+        "persistencia": 4,
+        "peso_voce": 3
+      },
+      "score": 6.2,
+      "outlets": [
+        {
           "name": "Meia Hora",
           "url": "https://www.meiahora.com.br/geral/2026/12/7333520-lucas-pinheiro-braathen-e-campeao-no-slalom-gigante-em-alta-badia.html",
           "camp": "rio",
           "position": "editoria"
         },
         {
-          "name": "Agência Brasil",
-          "url": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/lucas-pinheiro-braathen-e-campeao-no-slalom-gigante-em-alta-badia",
-          "camp": "estatal",
+          "name": "Diário de Pernambuco",
+          "url": "https://www.diariodepernambuco.com.br/esportes-dp/esportes/2026/12/11732076-lucas-pinheiro-supera-chuva-e-nevasca-em-alta-badia-e-soma-4-vitoria-no-slalom-gigante-no-ano.html",
+          "camp": "regional",
           "position": "editoria"
         },
         {
@@ -480,20 +954,14 @@
           "position": "editoria"
         },
         {
-          "name": "Diário de Pernambuco",
-          "url": "https://www.diariodepernambuco.com.br/esportes-dp/esportes/2026/12/11732076-lucas-pinheiro-supera-chuva-e-nevasca-em-alta-badia-e-soma-4-vitoria-no-slalom-gigante-no-ano.html",
-          "camp": "regional",
+          "name": "Exame",
+          "url": "https://exame.com/esporte/lucas-pinheiro-braathen-vence-etapa-da-copa-do-mundo-de-esqui-e-amplia-lideranca/",
+          "camp": "centro",
           "position": "editoria"
         },
         {
-          "name": "O Tempo",
-          "url": "https://www.otempo.com.br/content/gruposada/sempreeditora/otempo/editorias/sports/especializados/2026/12/20/copa-do-mundo-lucas-pinheiro-braathen-vence-slalom-gigante-na-italia.html",
-          "camp": "regional",
-          "position": "editoria"
-        },
-        {
-          "name": "Folha de Londrina",
-          "url": "https://www.folhadelondrina.com.br/esporte/lucas-pinheiro-braathen-e-campeao-no-slalom-gigante-em-alta-badia-3330509e.html",
+          "name": "Gazeta de Alagoas",
+          "url": "https://www.gazetaweb.com/noticias/esportes/nacional/lucas-pinheiro-brilha-e-leva-a-medalha-de-ouro-na-copa-do-mundo-de-esqui-966518",
           "camp": "regional",
           "position": "editoria"
         },
@@ -504,461 +972,163 @@
           "position": "editoria"
         },
         {
-          "name": "Gazeta de Alagoas",
-          "url": "https://www.gazetaweb.com/noticias/esportes/nacional/lucas-pinheiro-brilha-e-leva-a-medalha-de-ouro-na-copa-do-mundo-de-esqui-966518",
+          "name": "Folha de Londrina",
+          "url": "https://www.folhadelondrina.com.br/esporte/lucas-pinheiro-braathen-e-campeao-no-slalom-gigante-em-alta-badia-3330509e.html",
           "camp": "regional",
           "position": "editoria"
         },
         {
-          "name": "Estadão",
-          "url": "https://www.estadao.com.br/esportes/lucas-braathen-supera-chuva-e-nevasca-em-alta-badia-e-soma-4-vitoria-no-slalom-gigante-no-ano/",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "Exame",
-          "url": "https://exame.com/esporte/lucas-pinheiro-braathen-vence-etapa-da-copa-do-mundo-de-esqui-e-amplia-lideranca/",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "CNN Brasil",
-          "url": "https://www.cnnbrasil.com.br/esportes/outros-esportes/lucas-pinheiro-mantem-boa-fase-e-e-ouro-no-slalom-gigante-na-copa-do-mundo-de-esqui/",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "Jovem Pan",
-          "url": "https://jovempan.com.br/esportes/lucas-pinheiro-braathen-e-campeao-no-slalom-gigante-em-alta-badia/",
-          "camp": "direita",
-          "position": "editoria"
-        },
-        {
-          "name": "Folha de S.Paulo",
-          "url": "https://www1.folha.uol.com.br/esporte/2026/12/lucas-pinheiro-braathen-alcanca-sexta-vitoria-na-copa-do-mundo-de-esqui-alpino.shtml",
-          "camp": "centro-esquerda",
-          "position": "editoria"
-        },
-        {
-          "name": "Zero Hora (GZH)",
-          "url": "https://gauchazh.clicrbs.com.br/esportes/noticia/2026/12/lucas-pinheiro-braathen-conquista-sexta-vitoria-na-temporada-e-lidera-copa-do-mundo-de-esqui-alpino-cmxw72q68024o017f92udsgnx.html",
-          "camp": "regional",
-          "position": "editoria"
+          "name": "Agência Brasil",
+          "url": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/lucas-pinheiro-braathen-e-campeao-no-slalom-gigante-em-alta-badia",
+          "camp": "estatal",
+          "position": "editoria",
+          "via": "coleta"
         }
       ],
       "asymmetry": {
         "flag": false,
         "note": ""
       },
-      "latest_source_at": "2026-12-20T15:58:24-03:00"
+      "latest_source_at": "2026-12-20T17:16:11-03:00"
     },
     {
-      "id": "atacante-mamelodi-sales-lesao-sundowns-treino-emergencia-pas",
+      "id": "andre-rescindir-corinthians-liminar-contrato-obtem",
       "segment": "esportes",
-      "title": "Atacante brasileiro Arthur Sales, do Mamelodi Sundowns, passa por cirurgia de emergência após lesão na cabeça em treino",
-      "summary": "O atacante Arthur Sales sofreu um choque de cabeça durante um treino do Mamelodi Sundowns, na África do Sul. Ele foi hospitalizado e passou por cirurgia de emergência na Cidade do Cabo. Em nota oficial, o Mamelodi Sundowns informou que o jogador está sob cuidados médicos no hospital, e pediu privacidade ao atleta neste momento.",
+      "title": "Corinthians e Yuri Alberto fecham acordo para evitar rescisão contratual",
+      "summary": "O Corinthians e o atacante Yuri Alberto chegaram a um acordo para que o jogador cumpra seu contrato até 4 de janeiro. Yuri Alberto deixa o Corinthians após 246 partidas e três títulos conquistados. A diretoria do Corinthians e os representantes do atacante Yuri Alberto fecharam um acordo neste domingo, 20, para evitar a rescisão unilateral do contrato do jogador.",
       "scores": {
-        "cobertura": 10,
+        "cobertura": 8.0,
         "destaque": 8,
         "persistencia": 4,
         "peso_voce": 3
       },
-      "score": 6.7,
+      "score": 6.1,
       "outlets": [
         {
           "name": "Estadão",
-          "url": "https://www.estadao.com.br/esportes/futebol/brasileiro-do-mamelodi-sundowns-sofre-lesao-grave-na-cabeca-e-passa-por-cirurgia-de-emergencia/",
+          "url": "https://www.estadao.com.br/esportes/futebol/corinthians-e-yuri-alberto-fecham-acordo-para-evitar-rescisao-jamais-sairia-pela-porta-dos-fundos/",
           "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "Brasil 247",
-          "url": "https://www.brasil247.com/esporte/arthur-sales-passa-por-cirurgia-de-emergencia-apos-choque-na-cabeca-em-treino/",
-          "camp": "esquerda",
-          "position": "editoria"
-        },
-        {
-          "name": "Correio Braziliense",
-          "url": "https://www.correiobraziliense.com.br/esportes/2026/12/7557443-atacante-brasileiro-do-mamelodi-sundowns-e-hospitalizado-apos-choque-de-cabeca.html",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "SBT News",
-          "url": "https://sbtnews.sbt.com.br/noticia/mundo/arthur-sales-do-mamelodi-sundowns-e-operado-apos-lesao-na-cabeca",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "Meia Hora",
-          "url": "https://www.meiahora.com.br/esportes/2026/12/7333512-brasileiro-do-mamelodi-sundowns-sofre-lesao-grave-na-cabeca-e-passa-por-cirurgia-de-emergencia.html",
-          "camp": "rio",
-          "position": "editoria"
-        },
-        {
-          "name": "Folha de S.Paulo",
-          "url": "https://www1.folha.uol.com.br/esporte/2026/12/brasileiro-do-mamelodi-sundowns-fica-gravemente-ferido-em-treino.shtml",
-          "camp": "centro-esquerda",
-          "position": "editoria"
-        },
-        {
-          "name": "CartaCapital",
-          "url": "https://www.cartacapital.com.br/esporte/jogador-brasileiro-do-mamelodi-sundowns-passa-por-cirurgia-de-emergencia-na-africa-do-sul/",
-          "camp": "esquerda",
-          "position": "editoria"
-        },
-        {
-          "name": "Diário de Pernambuco",
-          "url": "https://www.diariodepernambuco.com.br/esportes-dp/internacional/2026/12/11732083-brasileiro-do-mamelodi-sundowns-sofre-lesao-grave-na-cabeca-e-passa-por-cirurgia-de-emergencia.html",
-          "camp": "regional",
           "position": "editoria"
         },
         {
           "name": "CNN Brasil",
-          "url": "https://www.cnnbrasil.com.br/esportes/futebol/futebol-internacional/brasileiro-do-mamelodi-passa-por-cirurgia-de-emergencia-apos-lesao-na-cabeca/",
+          "url": "https://www.cnnbrasil.com.br/esportes/futebol/corinthians/corinthians-chega-a-acordo-com-yuri-alberto-e-evita-prejuizo-milionario/",
           "camp": "centro",
           "position": "editoria"
         },
-        {
-          "name": "O Globo",
-          "url": "https://oglobo.globo.com/esportes/noticia/2026/12/20/atacante-brasileiro-do-mamelodi-sundowns-e-hospitalizado-apos-sofrer-choque-de-cabeca-em-treino.ghtml",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "Jovem Pan",
-          "url": "https://jovempan.com.br/esportes/futebol/brasileiro-arthur-sales-esta-em-estado-critico-apos-pancada-em-treino-do-mamelodi-sundowns/",
-          "camp": "direita",
-          "position": "editoria"
-        },
-        {
-          "name": "Gazeta de Alagoas",
-          "url": "https://www.gazetaweb.com/noticias/esportes/arthur-sales-do-mamelodi-sundowns-passa-por-cirurgia-de-emergencia-966516",
-          "camp": "regional",
-          "position": "editoria"
-        }
-      ],
-      "asymmetry": {
-        "flag": false,
-        "note": ""
-      },
-      "latest_source_at": "2026-12-20T16:01:22-03:00"
-    },
-    {
-      "id": "league-manchester-united-premier-arsenal-perde-lanterna-cai",
-      "segment": "esportes",
-      "title": "Manchester United perde para Arsenal e cai para a lanterna da Premier League",
-      "summary": "O Manchester United foi derrotado pelo Arsenal por 3 a 2 na 16ª rodada da Premier League. Com o resultado, o time caiu para a última posição do campeonato após 16 rodadas. O Manchester United perdeu mais uma partida da Premier League.",
-      "scores": {
-        "cobertura": 10,
-        "destaque": 8,
-        "persistencia": 4,
-        "peso_voce": 3
-      },
-      "score": 6.7,
-      "outlets": [
         {
           "name": "Metrópoles",
-          "url": "https://www.metropoles.com/esportes/premier-league-arsenal-bate-united-por-3-x-2-e-afunda-o-rival-na-lanterna",
+          "url": "https://www.metropoles.com/esportes/corinthians-chega-a-acordo-com-yuri-alberto-e-evita-prejuizo-milionario",
           "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "Zero Hora (GZH)",
-          "url": "https://gauchazh.clicrbs.com.br/esportes/noticia/2026/12/arsenal-ganha-com-assistencia-de-brasileiro-afunda-united-na-lanterna-e-reabre-folga-no-ingles-cmxw6mxkm024n017ffxstjr53.html",
-          "camp": "regional",
           "position": "editoria"
         },
         {
           "name": "Veja",
-          "url": "https://veja.abril.com.br/esporte/arsenal-x-manchester-united-na-premier-league-onde-assistir-ao-vivo-horario-e-escalacoes/",
+          "url": "https://veja.abril.com.br/esporte/corinthians-anuncia-acordo-com-yuri-alberto-e-diz-ter-evitado-prejuizo-de-r-164-mi/",
           "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "UOL",
-          "url": "https://noticias.uol.com.br/ultimas-noticias/afp/2026/12/20/manchester-united-perde-para-arsenal-e-cai-para-lanterna-do-campeonato-ingles.htm",
-          "camp": "centro-esquerda",
-          "position": "editoria"
-        },
-        {
-          "name": "O Globo",
-          "url": "https://oglobo.globo.com/esportes/futebol-internacional/noticia/2026/12/20/manchester-united-perde-para-o-arsenal-e-cai-para-a-lanterna-da-premier-league.ghtml",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "Estadão",
-          "url": "https://www.estadao.com.br/esportes/futebol/arsenal-ganha-com-assistencia-de-brasileiro-e-afunda-united-na-lanterna-na-premier-league/",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "O Povo",
-          "url": "https://www.opovo.com.br/noticias/mundo/2026/12/20/manchester-united-perde-para-arsenal-e-cai-para-lanterna-do-campeonato-ingles.html",
-          "camp": "regional",
-          "position": "editoria"
-        },
-        {
-          "name": "O Dia",
-          "url": "https://odia.ig.com.br/esporte/2026/12/7333531-united-perde-para-arsenal-e-se-afunda-na-lanterna-do-campeonato-ingles.html",
-          "camp": "rio",
-          "position": "editoria"
-        },
-        {
-          "name": "Terra",
-          "url": "https://www.terra.com.br/esportes/futebol/internacional/em-jogo-de-cinco-gols-arsenal-vence-united-e-afunda-os-red-devils-na-lanterna-do-campeonato-ingles,1eee2cdb195a09b4ab792700578cc4830xws9zr8.html",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "SBT News",
-          "url": "https://sbtnews.sbt.com.br/noticia/mundo/arsenal-x-manchester-united-onde-assistir-horario-e-escalacoes",
-          "camp": "centro",
-          "position": "editoria",
-          "via": "coleta"
-        }
-      ],
-      "asymmetry": {
-        "flag": false,
-        "note": ""
-      },
-      "latest_source_at": "2026-12-20T16:13:56-03:00"
-    },
-    {
-      "id": "chips-nvidia-exportacao-aprova-senado-restricoes-escandalo-e",
-      "segment": "internacional",
-      "title": "Senado dos EUA aprova mais restrições à exportação de chips após escândalo da Nvidia",
-      "summary": "A medida pode provocar reação negativa da China e reacender o conflito comercial entre as duas potências. Se a Câmara dos Representantes não aprovar os textos, o Congresso terá que recomeçar o processo em janeiro, quando terá uma nova composição, de maioria democrata. Medidas ainda precisam passar pela Câmara dos Representantes e podem reacender a disputa comercial entre Estados Unidos e China.",
-      "scores": {
-        "cobertura": 6.0,
-        "destaque": 5,
-        "persistencia": 4,
-        "peso_voce": 10
-      },
-      "score": 6.3,
-      "outlets": [
-        {
-          "name": "O Povo",
-          "url": "https://www.opovo.com.br/noticias/mundo/2026/12/20/senado-dos-eua-aprova-mais-restricoes-a-exportacao-de-chips-apos-escandalo-da-nvidia.html",
-          "camp": "regional",
-          "position": "editoria"
-        },
-        {
-          "name": "CartaCapital",
-          "url": "https://www.cartacapital.com.br/mundo/senado-dos-eua-aprova-mais-restricoes-a-exportacao-de-chips-apos-escandalo-da-nvidia/",
-          "camp": "esquerda",
           "position": "editoria"
         },
         {
           "name": "Jovem Pan",
-          "url": "https://jovempan.com.br/mundo/senado-dos-eua-aprova-mais-restricoes-a-exportacao-de-chips-apos-escandalo-da-nvidia/",
+          "url": "https://jovempan.com.br/esportes/futebol/corinthians-e-yuri-alberto-fecham-acordo-para-evitar-rescisao-jamais-sairia-pelos-fundos/",
           "camp": "direita",
-          "position": "editoria"
-        },
-        {
-          "name": "Exame",
-          "url": "https://exame.com/mundo/senado-dos-eua-aprova-novas-restricoes-a-exportacao-de-chips-apos-escandalo-da-nvidia/",
-          "camp": "centro",
-          "position": "editoria"
-        }
-      ],
-      "asymmetry": {
-        "flag": false,
-        "note": ""
-      },
-      "latest_source_at": "2026-12-20T15:56:18-03:00"
-    },
-    {
-      "id": "exigem-paraguai-mil-resgate-100-sequestrado-criminosos",
-      "segment": "internacional",
-      "title": "Brasileiro é sequestrado no Paraguai e criminosos exigem US$ 100 mil de resgate",
-      "summary": "Dois suspeitos foram presos no Paraguai pelo sequestro de um produtor rural brasileiro. A vítima ficou cerca de 12 horas em cativeiro e os criminosos pediram resgate de US$ 100 mil. Segundo o Ministério Público do Paraguai, o crime ocorreu na madrugada do dia 7.",
-      "scores": {
-        "cobertura": 7.0,
-        "destaque": 6,
-        "persistencia": 4,
-        "peso_voce": 6
-      },
-      "score": 5.9,
-      "outlets": [
-        {
-          "name": "Estadão",
-          "url": "https://www.estadao.com.br/brasil/brasileiro-e-sequestrado-no-paraguai-e-criminosos-exigem-us-100-mil-de-resgate-dois-sao-presos-npr/",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "InfoMoney",
-          "url": "https://www.infomoney.com.br/mundo/brasileiro-e-sequestrado-no-paraguai-e-criminosos-exigem-us-100-mil-de-resgate/",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "Pleno.News",
-          "url": "https://pleno.news/mundo/brasileiro-e-sequestrado-no-paraguai-e-criminosos-exigem-us-100-mil-de-resgate-2-sao-presos.html",
-          "camp": "direita",
-          "position": "editoria"
-        },
-        {
-          "name": "Correio do Povo",
-          "url": "https://www.correiodopovo.com.br/not%C3%ADcias/pol%C3%ADcia/brasileiro-e-sequestrado-no-paraguai-criminosos-pedem-resgate-1.1774483",
-          "camp": "regional",
-          "position": "editoria"
-        }
-      ],
-      "asymmetry": {
-        "flag": false,
-        "note": ""
-      },
-      "latest_source_at": "2026-12-20T15:46:21-03:00"
-    },
-    {
-      "id": "seca-pistolas-operacao-choque-verao-drones-tera-lei",
-      "segment": "seguranca",
-      "title": "Operação Verão da Lei Seca terá pistolas de choque e drones",
-      "summary": "A operação começa na próxima segunda-feira, 21.",
-      "scores": {
-        "cobertura": 5.0,
-        "destaque": 5,
-        "persistencia": 4,
-        "peso_voce": 10
-      },
-      "score": 5.9,
-      "outlets": [
-        {
-          "name": "Diário do Rio",
-          "url": "https://diariodorio.com/seguranca/2026/12/20/lei-seca-tera-drones-e-blitzes-na-ida-e-na-volta-das-praias-do-rio-a-partir-desta-segunda-feira.html",
-          "camp": "rio",
-          "position": "editoria"
-        },
-        {
-          "name": "G1",
-          "url": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/20/operacao-lei-seca-inicia-esquema-especial-de-verao-na-proxima-segunda-feira-21-com-auxilio-de-drones.ghtml",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "O Dia",
-          "url": "https://odia.ig.com.br/rio-de-janeiro/2026/12/7333428-operacao-verao-da-lei-seca-tera-pistolas-de-choque-e-drones.html",
-          "camp": "rio",
-          "position": "editoria"
-        }
-      ],
-      "asymmetry": {
-        "flag": false,
-        "note": ""
-      },
-      "latest_source_at": "2026-12-20T11:55:00-03:00"
-    },
-    {
-      "id": "rio-centro-entrada-furtado-sbt-celular-motociclista-reporter",
-      "segment": "rio",
-      "title": "Repórter do SBT tem celular roubado durante entrada ao vivo no Rio de Janeiro",
-      "summary": "Durante uma entrada ao vivo para o programa SBT Notícias, um motociclista roubou o celular da repórter Bruna Carvalho. O homem chegou a filmar o próprio rosto durante a fuga. A repórter Bruna Carvalho, do SBT , foi furtada durante uma entrada ao vivo para o programa SBT Notícias neste sábado, 19, no Rio de Janeiro.",
-      "scores": {
-        "cobertura": 5.0,
-        "destaque": 5,
-        "persistencia": 4,
-        "peso_voce": 10
-      },
-      "score": 5.9,
-      "outlets": [
-        {
-          "name": "Estadão",
-          "url": "https://www.estadao.com.br/brasil/reporter-do-sbt-e-roubada-durante-entrada-ao-vivo-no-rio-veja-video-npr/",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "Diário de Pernambuco",
-          "url": "https://www.diariodepernambuco.com.br/amp/brasil/2026/12/11732071-reporter-do-sbt-e-furtada-durante-entrada-ao-vivo-no-rio-de-janeiro.html",
-          "camp": "regional",
-          "position": "editoria"
-        },
-        {
-          "name": "Correio Braziliense",
-          "url": "https://www.correiobraziliense.com.br/brasil/2026/12/7557417-reporter-do-sbt-tem-celular-roubado-durante-entrada-ao-vivo-no-rio.html",
-          "camp": "centro",
-          "position": "editoria"
-        }
-      ],
-      "asymmetry": {
-        "flag": false,
-        "note": ""
-      },
-      "latest_source_at": "2026-12-20T11:28:00-03:00",
-      "desdobramento": "Atualização com manchete nova nas últimas 12 horas. Já tinha saído em 2026-12-19-19h."
-    },
-    {
-      "id": "gabriel-comemora-mundial-tetracampeonato-pedro-scooby-medina",
-      "segment": "esportes",
-      "title": "Gabriel Medina conquista tetracampeonato mundial de surfe no Havaí",
-      "summary": "O brasileiro, torcedor declarado do Corinthians , festejava o título em Pipeline, no Havaí, quando recebeu a bandeira. Em uma publicação nos stories do Instagram, Isabella criticou a atitude de quem entregou o objeto ao surfista durante a comemoração.",
-      "scores": {
-        "cobertura": 8.7,
-        "destaque": 6,
-        "persistencia": 4,
-        "peso_voce": 3
-      },
-      "score": 5.8,
-      "outlets": [
-        {
-          "name": "BHAZ",
-          "url": "https://bhaz.com.br/noticias/esportes/bandeira-do-atletico-aparece-em-comemoracao-de-titulo-de-gabriel-medina-e-irrita-esposa-do-atleta/",
-          "camp": "regional",
-          "position": "editoria"
-        },
-        {
-          "name": "Correio (Bahia)",
-          "url": "https://www.correio24horas.com.br/esportes/apos-cinco-anos-gabriel-medina-volta-ao-topo-do-surfe-mundial-e-recebe-trofeu-no-havai-1226",
-          "camp": "regional",
-          "position": "editoria"
-        },
-        {
-          "name": "Pleno.News",
-          "url": "https://pleno.news/esportes/gabriel-medina-conquista-tetracampeonato-mundial-de-surfe-no-havai.html",
-          "camp": "direita",
-          "position": "editoria"
-        },
-        {
-          "name": "Estadão",
-          "url": "https://www.estadao.com.br/esportes/esposa-de-gabriel-medina-critica-entrega-de-bandeira-do-atletico-mg-ao-surfista-corintiano-assista/",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "BandNews",
-          "url": "https://www.band.com.br/esportes/mais-esportes/por-que-gabriel-medina-ergueu-bandeira-do-atletico-mg-apos-o-tetra",
-          "camp": "centro",
           "position": "editoria"
         },
         {
           "name": "Meia Hora",
-          "url": "https://www.meiahora.com.br/esportes/2026/12/7333508-esposa-de-gabriel-medina-critica-entrega-de-bandeira-do-atletico-mg-ao-surfista-corintiano.html",
+          "url": "https://www.meiahora.com.br/esportes/2026/12/7333583-corinthians-e-yuri-alberto-fecham-acordo-para-evitar-rescisao-jamais-sairia-pelos-fundos.html",
           "camp": "rio",
           "position": "editoria"
-        },
-        {
-          "name": "A Tarde",
-          "url": "https://atarde.com.br/esportes/corintiano-medina-celebra-com-bandeira-do-atletico-mg-e-irrita-esposa-1413241",
-          "camp": "regional",
-          "position": "editoria",
-          "via": "coleta"
         }
       ],
       "asymmetry": {
         "flag": false,
         "note": ""
       },
-      "latest_source_at": "2026-12-20T12:55:14-03:00",
-      "desdobramento": "Atualização com manchete nova nas últimas 12 horas. Já tinha saído em 2026-12-19-19h."
+      "latest_source_at": "2026-12-20T22:05:29-03:00",
+      "desdobramento": "Atualização com manchete nova nas últimas 12 horas. Já tinha saído em 2026-12-16-06h."
     },
     {
-      "id": "manter-escondido-decomposicao-casa-mae-idosa-corpo-filho",
+      "id": "invade-caminhao-casa-fica-preso-ferragens-desgovernado-motor",
       "segment": "seguranca",
-      "title": "Filho é preso após manter corpo de mãe idosa em decomposição escondido dentro de casa em SP",
-      "summary": "O corpo da idosa, que tinha Alzheimer, foi encontrado após uma mulher sentir forte cheiro vindo da casa. O filho, de 61 anos, foi preso pela polícia.",
+      "title": "Caminhão desgovernado invade casa e motorista fica preso às ferragens em MG",
+      "summary": "Um caminhão que carregava sal perdeu o controle e percorreu cerca de 800 metros em declive. O motorista ficou preso às ferragens e precisou ser resgatado. Apesar do impacto, nenhum dos quatro moradores do imóvel ficou ferido.",
+      "scores": {
+        "cobertura": 5.0,
+        "destaque": 5,
+        "persistencia": 4,
+        "peso_voce": 10
+      },
+      "score": 5.9,
+      "outlets": [
+        {
+          "name": "O Globo",
+          "url": "https://oglobo.globo.com/brasil/noticia/2026/12/20/caminhao-desgovernado-invade-casa-e-motorista-fica-preso-as-ferragens-em-mg.ghtml",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "O Tempo",
+          "url": "https://www.otempo.com.br/cidades/2026/12/20/video-mostra-momento-em-que-caminhao-desgovernado-atinge-casa-em-mg",
+          "camp": "regional",
+          "position": "editoria"
+        },
+        {
+          "name": "BHAZ",
+          "url": "https://bhaz.com.br/noticias/minas-gerais/video-caminhao-desgovernado-atinge-casa-e-deixa-motorista-preso-as-ferragens-em-eloi-mendes-no-sul-de-minas/",
+          "camp": "regional",
+          "position": "editoria"
+        }
+      ],
+      "asymmetry": {
+        "flag": false,
+        "note": ""
+      },
+      "latest_source_at": "2026-12-20T19:09:59-03:00"
+    },
+    {
+      "id": "regras-cita-internas-matriz-africana-interrupcao-lagoinha-fo",
+      "segment": "educacao",
+      "title": "Igreja Lagoinha cita regras internas após interrupção de música de matriz africana em formatura no RS",
+      "summary": "A Igreja Lagoinha no Rio Grande do Sul citou regimento interno após interromper música de matriz africana em formatura da Escola Estadual Bibiano de Almeida. A cerimônia ocorreu no salão da igreja. A cerimônia foi realizada nesta sexta-feira, no salão da instituição.",
+      "scores": {
+        "cobertura": 5.0,
+        "destaque": 5,
+        "persistencia": 4,
+        "peso_voce": 10
+      },
+      "score": 5.9,
+      "outlets": [
+        {
+          "name": "O Tempo",
+          "url": "https://www.otempo.com.br/brasil/2026/12/20/igreja-da-lagoinha-no-rio-grande-do-sul-barra-musica-de-matriz-africana-em-formatura-e-justifica",
+          "camp": "regional",
+          "position": "editoria"
+        },
+        {
+          "name": "O Povo",
+          "url": "https://www.opovo.com.br/noticias/brasil/2026/12/20/musica-afro-religiosa-e-trocada-em-formatura-no-rs-entenda.html",
+          "camp": "regional",
+          "position": "editoria"
+        },
+        {
+          "name": "O Globo",
+          "url": "https://oglobo.globo.com/brasil/educacao/noticia/2026/12/20/igreja-lagoinha-cita-regras-internas-apos-interrupcao-de-musica-de-matriz-africana-em-formatura-no-rs.ghtml",
+          "camp": "centro",
+          "position": "editoria"
+        }
+      ],
+      "asymmetry": {
+        "flag": false,
+        "note": ""
+      },
+      "latest_source_at": "2026-12-20T20:47:18-03:00"
+    },
+    {
+      "id": "terca-publicas-fechara-reparticoes-economizar-feira-energia-",
+      "segment": "economia",
+      "title": "Irã fechará repartições públicas na terça-feira para economizar energia",
+      "summary": "A decisão ocorre após o país decretar dois feriados nas últimas semanas devido à escassez de gás agravada pela guerra.",
       "scores": {
         "cobertura": 5.0,
         "destaque": 4,
@@ -968,20 +1138,20 @@
       "score": 5.7,
       "outlets": [
         {
-          "name": "NSC Total",
-          "url": "https://www.nsctotal.com.br/seguranca/filho-e-preso-apos-policia-encontrar-corpo-de-mae-idosa-de-84-anos-em-decomposicao-escondido-dentro-de-casa-em-sp",
+          "name": "O Povo",
+          "url": "https://www.opovo.com.br/noticias/mundo/2026/12/20/ira-fechara-reparticoes-publicas-na-terca-feira-para-economizar-energia-diz-tv-estatal.html",
           "camp": "regional",
           "position": "editoria"
         },
         {
-          "name": "Estado de Minas",
-          "url": "https://www.em.com.br/gerais/2026/12/7557400-idosa-de-68-anos-e-encontrada-morta-dentro-de-casa.html",
-          "camp": "regional",
+          "name": "CartaCapital",
+          "url": "https://www.cartacapital.com.br/mundo/ira-fechara-reparticoes-publicas-na-terca-feira-para-economizar-energia-diz-tv-estatal/",
+          "camp": "esquerda",
           "position": "editoria"
         },
         {
-          "name": "ND Mais",
-          "url": "https://ndmais.com.br/seguranca/filho-preso-corpo-mae-idosa-decomposicao-escondido-casa-litoral-sp/",
+          "name": "Correio do Povo",
+          "url": "https://www.correiodopovo.com.br/not%C3%ADcias/mundo/ira-fechara-reparticoes-publicas-na-terca-feira-para-economizar-energia-diz-tv-estatal-1.1774467",
           "camp": "regional",
           "position": "editoria"
         }
@@ -990,7 +1160,7 @@
         "flag": false,
         "note": ""
       },
-      "latest_source_at": "2026-12-20T15:37:12-03:00"
+      "latest_source_at": "2026-12-20T12:27:07-03:00"
     },
     {
       "title": "Acusado de agredir e manter ex-companheira em cárcere privado é preso em Itaguaí (RJ)",
@@ -1021,27 +1191,106 @@
       "score": 5.7
     },
     {
-      "id": "reserva-alvo-ataque-baixada-fluminense-joao-meriti-sao",
-      "segment": "rio",
-      "title": "PM de São Paulo mata esposa a tiros na Baixada Fluminense",
-      "summary": "Casal foi socorrido e levado para uma UPA, mas não resistiu aos ferimentos; os dois deixam um filho de seis anos. Polícia investiga o caso como feminicídio. Um policial militar de São Paulo matou a esposa a tiros e em seguida atentou contra a própria vida, no sábado (19), em Nova Iguaçu, na Baixada Fluminense.",
+      "title": "Polícia identifica adolescente suspeito de roubar celular de repórter do SBT ao vivo no RJ",
+      "segment": "seguranca",
+      "summary": "A Polícia Civil do Rio de Janeiro identificou o adolescente suspeito de roubar o celular de uma repórter do SBT durante uma transmissão ao vivo na capital fluminense. Crime foi transmitido no telejornal SBT Notícias enquanto jornalista fazia participação. Repórter reconheceu o autor do crime.",
+      "outlets": [
+        {
+          "name": "Folha de S.Paulo",
+          "url": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/cotidiano/2026/12/policia-identifica-adolescente-suspeito-de-roubar-celular-de-reporter-do-sbt-ao-vivo-no-rj.shtml",
+          "camp": "centro-esquerda",
+          "position": "editoria"
+        },
+        {
+          "name": "Metrópoles",
+          "url": "https://www.metropoles.com/brasil/rj-policia-civil-identifica-suspeito-de-roubar-celular-de-reporter-ao-vivo",
+          "camp": "centro",
+          "position": "editoria"
+        }
+      ],
+      "id": "reserva-adolescente-celular-identifica-policia-reporter-roubar-sbt",
+      "latest_source_at": "2026-12-20T21:34:00-03:00",
       "scores": {
         "cobertura": 3.5,
         "destaque": 6,
         "persistencia": 4,
         "peso_voce": 10
       },
-      "score": 5.7,
+      "score": 5.7
+    },
+    {
+      "id": "100-mil-sequestrado-exigem-criminosos-paraguai",
+      "segment": "internacional",
+      "title": "Brasileiro é sequestrado no Paraguai e criminosos exigem US$ 100 mil",
+      "summary": "Polícia do país vizinho prendeu dois suspeitos de envolvimento no crime; vítima foi liberada antes do pagamento do resgate pela família.",
+      "scores": {
+        "cobertura": 6.0,
+        "destaque": 5,
+        "persistencia": 4,
+        "peso_voce": 6
+      },
+      "score": 5.4,
       "outlets": [
         {
-          "name": "CNN Brasil",
-          "url": "https://www.cnnbrasil.com.br/nacional/sudeste/rj/pm-de-sao-paulo-mata-esposa-a-tiros-na-baixada-fluminense/",
+          "name": "Meia Hora",
+          "url": "https://www.meiahora.com.br/geral/mundo-e-tecnologia/2026/12/7333587-brasileiro-e-sequestrado-no-paraguai-e-criminosos-pedem-uss-100-mil.html",
+          "camp": "rio",
+          "position": "editoria"
+        },
+        {
+          "name": "Pleno.News",
+          "url": "https://pleno.news/mundo/brasileiro-e-sequestrado-no-paraguai-e-criminosos-exigem-us-100-mil-de-resgate-2-sao-presos.html",
+          "camp": "direita",
+          "position": "editoria"
+        },
+        {
+          "name": "O Dia",
+          "url": "https://odia.ig.com.br/mundo-e-ciencia/2026/12/7333541-brasileiro-e-sequestrado-no-paraguai-e-criminosos-exigem-uss-100-mil.html",
+          "camp": "rio",
+          "position": "editoria"
+        },
+        {
+          "name": "Correio do Povo",
+          "url": "https://www.correiodopovo.com.br/not%C3%ADcias/pol%C3%ADcia/brasileiro-e-sequestrado-no-paraguai-criminosos-pedem-resgate-1.1774483",
+          "camp": "regional",
+          "position": "editoria",
+          "via": "coleta"
+        }
+      ],
+      "asymmetry": {
+        "flag": false,
+        "note": ""
+      },
+      "latest_source_at": "2026-12-20T16:56:05-03:00"
+    },
+    {
+      "id": "starship-spacex-adia-lancamento-abastecimento-vazamento",
+      "segment": "ciencia",
+      "title": "SpaceX adia lançamento da Starship por vazamento durante abastecimento",
+      "summary": "Nova tentativa do 16º voo de teste está marcada para 2ª feira (21.dez), a partir das 18h de Brasília. Segundo Elon Musk, dono da SpaceX, nova tentativa poderá ocorrer nos próximos dias, após reparos no equipamento. Com 124 metros de altura, Starship se prepara para fazer o seu 16o teste de voo desde sua construção, em 2023.",
+      "scores": {
+        "cobertura": 5.0,
+        "destaque": 6,
+        "persistencia": 4,
+        "peso_voce": 6
+      },
+      "score": 5.3,
+      "outlets": [
+        {
+          "name": "Poder360",
+          "url": "https://www.poder360.com.br/poder-internacional/spacex-adia-lancamento-da-starship-por-vazamento-durante-abastecimento/",
           "camp": "centro",
           "position": "editoria"
         },
         {
-          "name": "R7",
-          "url": "https://noticias.r7.com/rio-de-janeiro/policial-militar-de-sao-paulo-mata-esposa-a-tiros-em-nova-iguacu-na-baixada-fluminense-20122026/",
+          "name": "Metrópoles",
+          "url": "https://www.metropoles.com/mundo/spacex-interrompe-lancamento-da-starship-apos-detectar-vazamento-em-foguete",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "Veja",
+          "url": "https://veja.abril.com.br/ciencia/spacex-adia-novo-lancamento-do-maior-foguete-do-mundo-apos-vazamento-de-combustivel/",
           "camp": "centro",
           "position": "editoria"
         }
@@ -1050,14 +1299,13 @@
         "flag": false,
         "note": ""
       },
-      "latest_source_at": "2026-12-20T14:38:48-03:00",
-      "desdobramento": "Atualização com manchete nova nas últimas 12 horas. Já tinha saído em 2026-12-18-19h."
+      "latest_source_at": "2026-12-20T20:38:55-03:00"
     },
     {
-      "id": "opcao-termina-neste-domingo-simples-cancelar-nacional-prazo",
+      "id": "biometria-regras-concessao-inss-beneficios-transicao",
       "segment": "economia",
-      "title": "Prazo para cancelar opção no Simples Nacional termina neste domingo",
-      "summary": "Micro e pequenas empresas optantes pelo Simples Nacional têm até este domingo para cancelar a escolha sobre o pagamento do IBS e da CBS, tributos criados pela Reforma Tributária.",
+      "title": "Biometria no INSS: entenda as regras de transição para a concessão de benefícios",
+      "summary": "Registros feitos na Justiça Eleitoral até o fim deste ano valem durante o próximo exercício na solicitação de pagamentos. Quem pretende solicitar benefícios do Instituto Nacional do Seguro Social (INSS) em 2027 precisará ficar atento às novas regras de identificação biométrica.",
       "scores": {
         "cobertura": 3.5,
         "destaque": 4,
@@ -1067,14 +1315,14 @@
       "score": 5.2,
       "outlets": [
         {
-          "name": "SBT News",
-          "url": "https://sbtnews.sbt.com.br/noticia/economia/simples-nacional-prazo-para-cancelar-opcao-termina-neste-domingo",
+          "name": "Veja",
+          "url": "https://veja.abril.com.br/economia/biometria-no-inss-entenda-as-regras-de-transicao-para-a-concessao-de-beneficios/",
           "camp": "centro",
           "position": "editoria"
         },
         {
           "name": "A Tarde",
-          "url": "https://atarde.com.br/economia/prazo-para-mudar-regime-de-ibs-e-cbs-no-simples-nacional-acaba-hoje-1413244",
+          "url": "https://atarde.com.br/brasil/inss-muda-regras-de-biometria-em-2027-veja-quem-precisara-emitir-nova-identidade-1413264",
           "camp": "regional",
           "position": "editoria"
         }
@@ -1083,107 +1331,13 @@
         "flag": false,
         "note": ""
       },
-      "latest_source_at": "2026-12-20T09:33:47-03:00"
+      "latest_source_at": "2026-12-20T21:56:04-03:00"
     },
     {
-      "title": "Lula anuncia novos ministros e defende aumento real do salário mínimo",
-      "segment": "economia",
-      "summary": "Em live, presidente celebrou a aprovação do fim da escala 6x1 e disse que o governo negociará possíveis dificuldades com empresários.",
-      "outlets": [
-        {
-          "name": "O Dia",
-          "url": "https://odia.ig.com.br/brasil/2026/12/7333487-lula-anuncia-novos-ministros-e-defende-aumento-real-do-salario-minimo.html",
-          "camp": "rio",
-          "position": "editoria"
-        },
-        {
-          "name": "ND Mais",
-          "url": "https://ndmais.com.br/politica/salario-minimo-de-r-970-lula-compara-valor-atual-com-cenario-sem-reajuste-real-em-live-com-janones/",
-          "camp": "regional",
-          "position": "editoria"
-        }
-      ],
-      "id": "reserva-anuncia-aumento-defende-lula-minimo-ministros-novos",
-      "latest_source_at": "2026-12-20T15:18:10-03:00",
-      "scores": {
-        "cobertura": 3.5,
-        "destaque": 4,
-        "persistencia": 4,
-        "peso_voce": 10
-      },
-      "score": 5.2
-    },
-    {
-      "title": "Primeiros sinais de alerta para o Alzheimer podem ser diferentes entre homens e mulheres, diz ciência",
+      "id": "tem-curso-medicina-interior-minas-universidade-enamed-melhor",
       "segment": "educacao",
-      "summary": "Os primeiros sinais de problemas de cognição que indicam se alguém vai desenvolver a doença de Alzheimer podem ser diferentes entre homens e mulheres, revelou um novo estudo de pesquisadores da Universidade de Montreal, no Canadá. Em alerta: fungo 'comedor de cérebros' tem avanço de casos nos EUA Com limitações: por que as bebidas zero álcool não são a alternativa ideal. Os pesquisadores analisaram registros de 763 pessoas com comprometimento cognitivo leve (CCL), das quais 328 desenvolveram Alz.",
-      "outlets": [
-        {
-          "name": "O Globo",
-          "url": "https://oglobo.globo.com/saude/noticia/2026/12/20/primeiros-sinais-de-alerta-para-o-alzheimer-podem-ser-diferentes-entre-homens-e-mulheres-diz-ciencia.ghtml",
-          "camp": "centro",
-          "position": "editoria"
-        }
-      ],
-      "id": "reserva-alerta-alzheimer-ciencia-diferentes-homens-mulheres-podem",
-      "latest_source_at": "2026-12-20T15:52:18-03:00",
-      "scores": {
-        "cobertura": 2.0,
-        "destaque": 5,
-        "persistencia": 4,
-        "peso_voce": 10
-      },
-      "score": 5.0
-    },
-    {
-      "title": "Último ensaio do ano na quadra da Mangueira tem 'Oyá' com lanterna de celular, celebridades e componentes da Portela, veja vídeos",
-      "segment": "educacao",
-      "summary": "Mesmo sob a forte chuva que atingiu a cidade na tarde e noite de sábado (19), a Estação Primeira de Mangueira lotou sua quadra para encerramento dos ensaios de 2026. As atividades retornam no dia 2 de janeiro. A festa contou com a presença de nomes de peso da escola, como a presidente de honra Chininha, artistas, como Regina Casé e Bella Campos, além de ter recebido a bateria da Portela.",
-      "outlets": [
-        {
-          "name": "O Globo",
-          "url": "https://oglobo.globo.com/rio/noticia/2026/12/20/ultimo-ensaio-na-quadra-da-mangueira-de-2026-e-marcado-pela-presenca-de-artistas-e-componentes-da-portela-foi-incrivel.ghtml",
-          "camp": "centro",
-          "position": "editoria"
-        }
-      ],
-      "id": "reserva-ano-celebridades-celular-componentes-ensaio-lanterna-mangueira",
-      "latest_source_at": "2026-12-20T13:33:58-03:00",
-      "scores": {
-        "cobertura": 2.0,
-        "destaque": 5,
-        "persistencia": 4,
-        "peso_voce": 10
-      },
-      "score": 5.0
-    },
-    {
-      "title": "Aplicativo usa inteligência artificial para identificar mosquito da dengue pelo som das asas",
-      "segment": "educacao",
-      "summary": "Pesquisadores do Instituto de Informática da Universidade Federal do Rio Grande do Sul ( UFRGS ) desenvolveram um aplicativo para identificar a presença do mosquito transmissor da dengue pelo som das asas. A ferramenta utiliza inteligência artificial para analisar o áudio captado pelo microfone do celular e estimar a probabilidade de haver um Aedes aegypti no ambiente. A identificação já foi demonstrada em laboratório, mas ainda precisa ser testada em condições reais de uso.",
-      "outlets": [
-        {
-          "name": "Estadão",
-          "url": "https://www.estadao.com.br/pulsa/futuro-e-inovacao/aplicativo-usa-inteligencia-artificial-para-identificar-mosquito-da-dengue-pelo-som-das-asas-nprm/",
-          "camp": "centro",
-          "position": "editoria"
-        }
-      ],
-      "id": "reserva-aplicativo-artificial-asas-dengue-identificar-inteligencia-mosquito",
-      "latest_source_at": "2026-12-20T15:00:00-03:00",
-      "scores": {
-        "cobertura": 2.0,
-        "destaque": 5,
-        "persistencia": 4,
-        "peso_voce": 10
-      },
-      "score": 5.0
-    },
-    {
-      "id": "arrasta-festa-moveis-norte-infantil-zona-tempestade-rio",
-      "segment": "rio",
-      "title": "Tempestade arrasta barraca e móveis em festa infantil na Zona Norte do Rio",
-      "summary": "Um vídeo mostra o momento da tempestade. A tempestade que caiu sobre o Rio de Janeiro neste sábado transformou em desespero a alegria de convidados de uma festa infantil que ocorria na Tijuca, Zona Norte do Rio. A força do vento arrastou mesas, cadeiras e até uma barraca de sorvete no evento, que precisou terminar de forma repentina.",
+      "title": "Universidade do interior de Minas tem o melhor curso de Medicina do País, segundo Enamed",
+      "summary": "O curso de Medicina da universidade do interior de Minas Gerais foi avaliado como o melhor do País pelo Enamed.",
       "scores": {
         "cobertura": 2.0,
         "destaque": 5,
@@ -1193,8 +1347,8 @@
       "score": 5.0,
       "outlets": [
         {
-          "name": "O Globo",
-          "url": "https://oglobo.globo.com/rio/noticia/2026/12/20/tempestade-arrasta-barraca-de-sorvete-mesas-cadeiras-e-acaba-com-festa-infantil-na-zona-norte-do-rio-video.ghtml",
+          "name": "Estadão",
+          "url": "https://www.estadao.com.br/educacao/o-que-fez-universidade-do-interior-de-minas-ter-o-melhor-curso-de-medicina-do-pais-segundo-o-enamed/",
           "camp": "centro",
           "position": "editoria"
         }
@@ -1203,13 +1357,35 @@
         "flag": false,
         "note": ""
       },
-      "latest_source_at": "2026-12-20T15:20:14-03:00"
+      "latest_source_at": "2026-12-20T12:00:00-03:00"
     },
     {
-      "id": "onda-autoridades-protestos-ira-prendem-aniversario-pessoas",
-      "segment": "internacional",
-      "title": "Autoridades do Irã prendem 26 pessoas antes do aniversário de onda de protestos",
-      "summary": "As manifestações começaram com vendedores de celulares em Teerã, motivadas pela crise do custo de vida e desvalorização da moeda. Em 28 de dezembro de 2025, vendedores de celulares no centro de Teerã iniciaram uma manifestação em meio à crise do custo de vida e à desvalorização da moeda nacional.",
+      "title": "Lula descarta cenário semelhante ao da Covid-19 com Mpox e afirma que não faltará vacina",
+      "segment": "ciencia",
+      "summary": "O presidente Luiz Inácio Lula da Silva (PT) afirmou neste domingo que não faltarão vacinas contra a Mpox no Brasil e descartou a possibilidade de a doença provocar um cenário semelhante ao da pandemia de Covid-19. Em meio ao aumento do número de infecções no país, o petista disse que o Ministério da Saúde tenta adquirir mais 100 mil doses do imunizante.",
+      "outlets": [
+        {
+          "name": "O Globo",
+          "url": "https://oglobo.globo.com/saude/noticia/2026/12/20/lula-descarta-cenario-semelhante-ao-da-covid-19-com-mpox-e-afirma-que-nao-faltara-vacina.ghtml",
+          "camp": "centro",
+          "position": "editoria"
+        }
+      ],
+      "id": "reserva-afirma-cenario-covid-descarta-faltara-lula-mpox",
+      "latest_source_at": "2026-12-20T16:16:03-03:00",
+      "scores": {
+        "cobertura": 2.0,
+        "destaque": 5,
+        "persistencia": 4,
+        "peso_voce": 10
+      },
+      "score": 5.0
+    },
+    {
+      "id": "contratacao-araujo-luiz-negocia-junto-gremio-flamengo",
+      "segment": "esportes",
+      "title": "Grêmio negocia contratação de Luiz Araújo junto ao Flamengo",
+      "summary": "O formato da operação seria por empréstimo, o que impediu um avanço imediato após abordagem inicial. O interesse, noticiado inicialmente pelo Zero Hora, foi manifestado pelos gaúchos para a diretoria rubro-negra e para o estafe do jogador, que deu sinal positivo para ter mais protagonismo em outro clube. Luiz Araújo, porém, tem contrato até o fim de 2027, e se não sair no começo da temporada poderá assinar com outra equipe.",
       "scores": {
         "cobertura": 6.0,
         "destaque": 6,
@@ -1219,26 +1395,26 @@
       "score": 4.9,
       "outlets": [
         {
-          "name": "Correio do Povo",
-          "url": "https://www.correiodopovo.com.br/not%C3%ADcias/mundo/autoridades-do-ira-prendem-26-pessoas-antes-de-aniversario-de-onda-de-protestos-1.1774498",
+          "name": "Terra",
+          "url": "https://www.terra.com.br/esportes/futebol/mercado-da-bola/futuro-de-luiz-araujo-no-flamengo-depende-de-papa,953a6461303939f8bc1fdbf67359e37apum57j87.html",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "Zero Hora (GZH)",
+          "url": "https://gauchazh.clicrbs.com.br/esportes/gremio/noticia/2026/12/gremio-anuncia-a-contratacao-de-bruno-rodrigues-cmxvx75g001gi01g93dwmpfaj.html",
           "camp": "regional",
           "position": "editoria"
         },
         {
-          "name": "Jovem Pan",
-          "url": "https://jovempan.com.br/mundo/autoridades-do-ira-prendem-26-pessoas-antes-de-completar-um-ano-de-onda-de-protestos/",
-          "camp": "direita",
+          "name": "O Globo",
+          "url": "https://oglobo.globo.com/blogs/diogo-dantas/coluna/2026/12/gremio-negocia-com-o-flamengo-a-contratacao-de-luiz-araujo.ghtml",
+          "camp": "centro",
           "position": "editoria"
         },
         {
-          "name": "UOL",
-          "url": "https://noticias.uol.com.br/ultimas-noticias/afp/2026/12/20/autoridades-do-ira-prendem-26-pessoas-antes-de-aniversario-de-onda-de-protestos.amp.htm",
-          "camp": "centro-esquerda",
-          "position": "editoria"
-        },
-        {
-          "name": "O Povo",
-          "url": "https://www.opovo.com.br/noticias/mundo/2026/12/20/autoridades-do-ira-prendem-26-pessoas-antes-de-aniversario-de-onda-de-protestos.html",
+          "name": "Correio do Povo",
+          "url": "https://www.correiodopovo.com.br/esportes/gr%C3%AAmio/gremio-negocia-contratacao-de-luiz-araujo-do-flamengo-1.1774514",
           "camp": "regional",
           "position": "editoria"
         }
@@ -1247,31 +1423,37 @@
         "flag": false,
         "note": ""
       },
-      "latest_source_at": "2026-12-20T16:13:20-03:00"
+      "latest_source_at": "2026-12-20T22:02:00-03:00"
     },
     {
-      "id": "permite-tecnologia-apenas-usando-atraves-paredes-roteador-ve",
-      "segment": "ciencia",
-      "title": "Tecnologia permite ver através das paredes usando apenas um roteador wi-fi",
-      "summary": "Após a devastadora avalanche ocorrida no Nepal em 2026 , acreditava-se que houvesse centenas de sobreviventes presos no subsolo.",
+      "id": "pede-retire-tropas-libano-israel-suas-franca",
+      "segment": "internacional",
+      "title": "França pede que Israel retire suas tropas do Líbano",
+      "summary": "Ministro das Relações Exteriores da França condenou expansão de assentamentos na Cisjordânia.",
       "scores": {
-        "cobertura": 3.5,
-        "destaque": 6,
+        "cobertura": 5.0,
+        "destaque": 4,
         "persistencia": 4,
         "peso_voce": 6
       },
       "score": 4.8,
       "outlets": [
         {
-          "name": "G1",
-          "url": "https://g1.globo.com/tecnologia/noticia/2026/12/20/a-tecnologia-que-permite-ver-atraves-das-paredes-usando-apenas-um-roteador-wi-fi.ghtml",
-          "camp": "centro",
+          "name": "O Povo",
+          "url": "https://www.opovo.com.br/noticias/mundo/2026/12/20/franca-pede-a-israel-que-retire-suas-tropas-do-libano.html",
+          "camp": "regional",
           "position": "editoria"
         },
         {
-          "name": "Folha de S.Paulo",
-          "url": "https://www1.folha.uol.com.br/tec/2026/12/a-tecnologia-que-permite-ver-atraves-das-paredes-usando-apenas-um-roteador-wi-fi.shtml",
-          "camp": "centro-esquerda",
+          "name": "CartaCapital",
+          "url": "https://www.cartacapital.com.br/mundo/franca-pede-a-israel-que-retire-suas-tropas-do-libano/",
+          "camp": "esquerda",
+          "position": "editoria"
+        },
+        {
+          "name": "Correio do Povo",
+          "url": "https://www.correiodopovo.com.br/not%C3%ADcias/mundo/franca-pede-que-israel-retire-tropas-do-libano-1.1774529",
+          "camp": "regional",
           "position": "editoria"
         }
       ],
@@ -1279,13 +1461,13 @@
         "flag": false,
         "note": ""
       },
-      "latest_source_at": "2026-12-20T14:14:00-03:00"
+      "latest_source_at": "2026-12-20T18:59:47-03:00"
     },
     {
       "id": "inferno-ilha-presidente-invadida-terra-for-promete-eua",
       "segment": "internacional",
-      "title": "Cuba promete 'inferno na Terra' em caso de invasão dos EUA",
-      "summary": "O governo cubano denunciou ameaças de intervenção dos Estados Unidos contra a ilha. O presidente Miguel Díaz-Canel afirmou que o país está preparado para defender sua soberania diante de uma eventual agressão militar.",
+      "title": "Ditador de Cuba promete ‘inferno na Terra’ em caso de invasão",
+      "summary": "O ditador de Cuba, Miguel Díaz-Canel, afirmou neste sábado, 19, que o país está preparado para transformar seu território em um “inferno na Terra” para eventuais invasores. Por Brasil de Fato O governo de Cuba voltou a denunciar as ameaças de intervenção dos Estados Unidos contra a ilha e afirmou que está preparado para defender sua soberania diante de uma eventual agressão militar. Históricamente em lados ideológicos opostos, Estados Unidos e Cuba voltam ao holofote da tensão geopolítica.",
       "scores": {
         "cobertura": 6.0,
         "destaque": 5,
@@ -1295,27 +1477,27 @@
       "score": 4.7,
       "outlets": [
         {
-          "name": "Correio Braziliense",
-          "url": "https://www.correiobraziliense.com.br/mundo/2026/12/7557421-cuba-promete-inferno-na-terra-frente-a-eventual-invasao-dos-eua.html",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "SBT News",
-          "url": "https://sbtnews.sbt.com.br/noticia/mundo/cuba-ameaca-inferno-na-terra-em-caso-de-invasao-dos-eua",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
           "name": "ICL Notícias",
           "url": "https://iclnoticias.com.br/cuba-invasao-eua-inferno-na-terra/",
           "camp": "esquerda",
           "position": "editoria"
         },
         {
-          "name": "Estado de Minas",
-          "url": "https://www.em.com.br/internacional/2026/12/7557427-cuba-fala-em-inferno-na-terra-em-caso-de-invasao-dos-eua.html",
+          "name": "Revista Oeste",
+          "url": "https://revistaoeste.com/mundo/ditador-de-cuba-promete-inferno-na-terra-em-caso-de-invasao/",
+          "camp": "direita",
+          "position": "editoria"
+        },
+        {
+          "name": "Tribuna do Norte",
+          "url": "https://tribunadonorte.com.br/internacional/presidente-de-cuba-diz-que-fara-inferno-na-terra-em-caso-de-invasao-dos-eua/",
           "camp": "regional",
+          "position": "editoria"
+        },
+        {
+          "name": "Correio Braziliense",
+          "url": "https://www.correiobraziliense.com.br/mundo/2026/12/7557421-cuba-promete-inferno-na-terra-frente-a-eventual-invasao-dos-eua.html",
+          "camp": "centro",
           "position": "editoria"
         }
       ],
@@ -1323,14 +1505,14 @@
         "flag": false,
         "note": ""
       },
-      "latest_source_at": "2026-12-20T13:25:30-03:00",
+      "latest_source_at": "2026-12-20T17:20:05-03:00",
       "desdobramento": "Atualização com manchete nova nas últimas 12 horas. Já tinha saído em 2026-12-19-19h."
     },
     {
-      "id": "relacionado-encontrada-inibir-crescimento-estresse-pode-canc",
+      "id": "mercado-varejistas-sexualizada-tirar-brinquedos-correm",
       "segment": "ciencia",
-      "title": "Substância encontrada em alimentos pode inibir crescimento de câncer relacionado ao estresse",
-      "summary": "Pesquisa pré-clínica indica que um composto natural presente em alimentos pode neutralizar efeitos do estresse crônico no crescimento de tumores. Em alerta: fungo 'comedor de cérebros' tem avanço de casos nos EUA Com limitações: por que as bebidas zero álcool não são a alternativa ideal. Segundo os cientistas, a depressão pode favorecer o crescimento e a disseminação do câncer de mama por meio dos hormônios do estresse.",
+      "title": "Varejistas correm para tirar brinquedos com IA sexualizada do mercado",
+      "summary": "Chatbots integrados a produtos infantis teriam fornecido conselho sobre BDSM e armas de fogo. Segundo especialistas, eles expõem crianças a risco de dependência emocional.",
       "scores": {
         "cobertura": 3.5,
         "destaque": 5,
@@ -1340,15 +1522,15 @@
       "score": 4.5,
       "outlets": [
         {
-          "name": "O Globo",
-          "url": "https://oglobo.globo.com/saude/noticia/2026/12/20/substancia-encontrada-em-alimentos-comuns-pode-inibir-crescimento-do-cancer-relacionado-ao-estresse.ghtml",
-          "camp": "centro",
+          "name": "DW Brasil",
+          "url": "https://www.dw.com/pt-br/varejistas-correm-para-tirar-brinquedos-com-ia-sexualizada-do-mercado/a-80268533?maca=bra-rss-br-all-1030-xml-mrss",
+          "camp": "internacional",
           "position": "editoria"
         },
         {
-          "name": "Correio do Povo",
-          "url": "https://correiodopovo-al.com.br/noticia/2026/12/20/quercetina-pode-frear-cancer-de-mama-ligado-ao-estresse",
-          "camp": "regional",
+          "name": "UOL",
+          "url": "https://noticias.uol.com.br/ultimas-noticias/deutschewelle/2026/12/20/varejistas-correm-para-tirar-brinquedos-com-ia-sexualizada-do-mercado.htm",
+          "camp": "centro-esquerda",
           "position": "editoria"
         }
       ],
@@ -1356,446 +1538,396 @@
         "flag": false,
         "note": ""
       },
-      "latest_source_at": "2026-12-20T14:46:04-03:00"
+      "latest_source_at": "2026-12-20T17:12:00-03:00"
     },
     {
-      "id": "ronaldo-leva-assistencia-saudita-supercopa-final-nassr-crist",
-      "segment": "esportes",
-      "title": "Cristiano Ronaldo leva Al Nassr à final da Supercopa Saudita com assistência decisiva",
-      "summary": "Cristiano Ronaldo deu assistência para o segundo gol na vitória do Al Nassr por 2 a 0 sobre o Al Kholood na semifinal da Supercopa Saudita. A boa atuação do CR7 incluiu um passe para o segundo gol, marcado por Sadio Mané , João Félix, também português, havia aberto o placar. O próprio Ronaldo chegou a marcar aos 33 do segundo tempo, mas o gol foi corretamente anulado por impedimento no início do lance.",
+      "id": "jeffrey-ilha-epstein-estudante-chatgpt-triturados-reconstrui",
+      "segment": "educacao",
+      "title": "Estudante usa ChatGPT para reconstruir documentos triturados de ilha de Jeffrey Epstein",
+      "summary": "Um estudante de ciência da computação da Universidade Stanford, nos Estados Unidos , chamou atenção ao utilizar o ChatGPT para reconstruir documentos que haviam sido triturados e recolhidos pelo FBI na ilha particular de Jeffrey Epstein , em 2019.",
       "scores": {
-        "cobertura": 5.0,
+        "cobertura": 2.0,
         "destaque": 5,
-        "persistencia": 4,
-        "peso_voce": 3
-      },
-      "score": 4.4,
-      "outlets": [
-        {
-          "name": "BandNews",
-          "url": "https://www.band.com.br/nacional/brasil/al-nassr-2-x-0-al-kholood-melhores-momentos-supercopa-saudita",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "Estadão",
-          "url": "https://www.estadao.com.br/esportes/futebol/cristiano-ronaldo-tem-gol-anulado-mas-da-assistencia-e-leva-al-nassr-a-final-da-supercopa-saudita/",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "Zero Hora (GZH)",
-          "url": "https://gauchazh.clicrbs.com.br/esportes/noticia/2026/12/cristiano-ronaldo-tem-gol-anulado-mas-leva-al-nassr-a-final-da-supercopa-saudita-cmxw6a33v02520189ke1t8r6r.html",
-          "camp": "regional",
-          "position": "editoria"
-        }
-      ],
-      "asymmetry": {
-        "flag": false,
-        "note": ""
-      },
-      "latest_source_at": "2026-12-20T15:24:57-03:00"
-    },
-    {
-      "id": "calor-media-sudeste-verao-chuva-previsao-comeca-sul",
-      "segment": "ciencia",
-      "title": "Verão começa com calor acima da média e previsão de mais chuva no Sudeste e Sul",
-      "summary": "Prognóstico de INMET, CPTEC/INPE e Funceme para janeiro, fevereiro e março também indica mais chuva no Sudeste e no Sul.",
-      "scores": {
-        "cobertura": 3.5,
-        "destaque": 4,
         "persistencia": 4,
         "peso_voce": 6
       },
-      "score": 4.3,
+      "score": 4.1,
       "outlets": [
         {
-          "name": "Exame",
-          "url": "https://exame.com/brasil/verao-comeca-nesta-segunda-feira-com-calor-acima-da-media-em-quase-todo-o-pais/",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "BHAZ",
-          "url": "https://bhaz.com.br/noticias/minas-gerais/verao-comeca-nesta-segunda-com-previsao-de-chuva-acima-da-media-em-minas/",
-          "camp": "regional",
+          "name": "Folha de S.Paulo",
+          "url": "https://f5.folha.uol.com.br/voceviu/2026/12/estudante-usa-chatgpt-para-reconstruir-documentos-triturados-de-ilha-de-jeffrey-epstein.shtml",
+          "camp": "centro-esquerda",
           "position": "editoria"
         }
       ],
       "asymmetry": {
-        "flag": false,
-        "note": ""
+        "flag": true,
+        "note": "Teve destaque na esquerda e no centro-esquerda (Folha de S.Paulo, UOL) e não apareceu nos portais de direita da coleta."
       },
-      "latest_source_at": "2026-12-20T11:56:14-03:00",
-      "desdobramento": "Atualização com manchete nova nas últimas 12 horas. Já tinha saído em 2026-12-19-06h."
+      "latest_source_at": "2026-12-20T15:54:46-03:00"
     }
   ],
   "x_trends": [
     {
-      "nome": "Audo Faleiro",
-      "volume": null,
-      "posicao": 47,
-      "url": "https://x.com/search?q=Audo%20Faleiro",
-      "politico": false,
-      "assunto": "Lula nomeia Audo Faleiro como novo ministro das Relações Exteriores",
-      "hashtag": "",
-      "sobre": "O presidente Lula escolheu o diplomata Audo Faleiro para comandar o Itamaraty a partir de janeiro de 2027, marcando mudança na equipe ministerial. O presidente Luiz Inácio Lula da Silva escolheu o diplomata Audo Faleiro para comandar o Ministério das Relações Exteriores a partir de janeiro de 2027.",
-      "leitura": "neutro",
-      "uso": "Enquadrar o fato como denúncia dos erros e absurdos do governo e das instituições, sem suavizar, e sem afirmar crime sem condenação.",
-      "item_id": "faleiro-chanceler-lula-anuncia-confirma-permanencia-tres-aud",
-      "apoio_trend": null,
-      "sem_materia": false,
-      "fonte": {
-        "name": "Brasil 247",
-        "url": "https://www.brasil247.com/poder/diplomata-do-povo-faleiro-deve-promover-agenda-de-mudancas-no-itamaraty/",
-        "camp": "esquerda",
-        "position": "editoria"
-      }
-    },
-    {
       "nome": "Margareth Menezes",
       "volume": null,
-      "posicao": 25,
+      "posicao": 45,
       "url": "https://x.com/search?q=Margareth%20Menezes",
       "politico": false,
-      "assunto": "Lula mantém Margareth Menezes, Esther Dweck e Luiz Marinho em ministérios",
+      "assunto": "Lula confirma Audo Faleiro no Itamaraty e mantém ministros no governo",
       "hashtag": "",
-      "sobre": "O presidente Luiz Inácio Lula da Silva disse durante live com o deputado federal André Janones (REDE-MG) neste domingo, 20, que Esther Dweck, Luiz Marinho e Margareth Menezes continuam em seus respectivos ministérios, da Gestão e Inovação, do Trabalho e da Cultura. Como o Estadão adiantou, ele resolveu trocar o comando do Itamaraty no seu quarto mandato.",
+      "sobre": "O presidente Lula anunciou a permanência de Esther Dweck, Luiz Marinho e Margareth Menezes em seus ministérios e confirmou Audo Faleiro como ministro das Relações Exteriores, reforçando a continuidade administrativa. Confirmou a escolha do diplomata Audo Faleiro para o Ministério das Relações Exteriores.",
       "leitura": "neutro",
       "uso": "Enquadrar o fato como denúncia dos erros e absurdos do governo e das instituições, sem suavizar, e sem afirmar crime sem condenação.",
-      "item_id": "dweck-manter-margareth-menezes-luiz-ministerial-lula-marinho",
-      "apoio_trend": null,
-      "sem_materia": false,
-      "fonte": {
-        "name": "Gazeta do Povo",
-        "url": "https://www.gazetadopovo.com.br/republica/margareth-menezes-esther-dweck-luiz-marinho-permanecem-lula-4/",
-        "camp": "direita",
-        "position": "editoria"
-      }
-    },
-    {
-      "nome": "Ney Matogrosso",
-      "volume": null,
-      "posicao": 18,
-      "url": "https://x.com/search?q=Ney%20Matogrosso",
-      "politico": false,
-      "assunto": "Posse de Lula terá shows de Ney Matogrosso, Pabllo Vittar e Alceu Valença",
-      "hashtag": "",
-      "sobre": "A primeira-dama, Rosângela da Silva, a Janja, anunciou neste domingo os nomes dos artistas que se apresentarão nas festividades da posse do presidente Luiz Inácio Lula da Silva (PT), marcada para o próximo dia 5 de janeiro, em Brasília. Dentre as atrações está Ney Matogrosso, Pabllo Vittar, Alceu Valença e Marina Sena.",
-      "leitura": "neutro",
-      "uso": "Enquadrar o fato como denúncia dos erros e absurdos do governo e das instituições, sem suavizar, e sem afirmar crime sem condenação.",
-      "item_id": "pablo-janja-valenca-vittar-tera-anuncia-lula-matogrosso",
+      "item_id": "escolhe-faleiro-lula-itamaraty-proximo-mandato-audo-comandar",
       "apoio_trend": null,
       "sem_materia": false,
       "fonte": {
         "name": "O Globo",
-        "url": "https://oglobo.globo.com/politica/noticia/2026/12/20/janja-anuncia-que-posse-de-lula-tera-shows-de-ney-matogrosso-pablo-vittar-e-alceu-valenca.ghtml",
+        "url": "https://oglobo.globo.com/politica/noticia/2026/12/20/lula-confirma-escolha-de-audo-faleiro-no-itamaraty-e-opcao-caseira-para-comando-da-politica-externa-em-novo-governo.ghtml",
         "camp": "centro",
         "position": "editoria"
-      }
-    },
-    {
-      "nome": "Arthur Sales",
-      "volume": null,
-      "posicao": 30,
-      "url": "https://x.com/search?q=Arthur%20Sales",
-      "politico": false,
-      "assunto": "Atacante Arthur Sales passa por cirurgia de emergência após lesão na cabeça",
-      "hashtag": "",
-      "sobre": "O jogador brasileiro do Mamelodi Sundowns sofreu um choque durante treino e foi operado na Cidade do Cabo, na África do Sul. Ele foi hospitalizado e passou por cirurgia de emergência na Cidade do Cabo.",
-      "leitura": "neutro",
-      "uso": "Usar o fato da matéria ligada para abrir o comentário, com o enquadramento do programa, sem repetir o título.",
-      "item_id": "atacante-mamelodi-sales-lesao-sundowns-treino-emergencia-pas",
-      "apoio_trend": null,
-      "sem_materia": false,
-      "fonte": {
-        "name": "Estadão",
-        "url": "https://www.estadao.com.br/esportes/futebol/brasileiro-do-mamelodi-sundowns-sofre-lesao-grave-na-cabeca-e-passa-por-cirurgia-de-emergencia/",
-        "camp": "centro",
-        "position": "editoria"
-      }
-    },
-    {
-      "nome": "#ExercitoDoLulaAoVivo",
-      "volume": 17175,
-      "posicao": 4,
-      "url": "https://x.com/search?q=%23ExercitoDoLulaAoVivo",
-      "politico": true,
-      "assunto": "Lula explica não cumprimento a Trump no G20 e defende igualdade entre líderes",
-      "hashtag": "#ExercitoDoLulaAoVivo",
-      "sobre": "Durante transmissão ao vivo, Lula afirmou que não precisa bajular outros chefes de Estado e defendeu relações de igualdade entre países. O presidente Luiz Inácio Lula da Silva (PT) voltou a comentar o episódio em que permaneceu sentado durante a chegada do presidente dos Estados Unidos, Donald Trump, à reunião de cúpula do G20, em Miami.",
-      "leitura": "neutro",
-      "uso": "Enquadrar o fato como denúncia dos erros e absurdos do governo e das instituições, sem suavizar, e sem afirmar crime sem condenação.",
-      "item_id": null,
-      "apoio_trend": {
-        "title": "“Não preciso bajular”, explica Lula após não cumprimentar Trump no G20",
-        "summary": "O presidente Luiz Inácio Lula da Silva (PT) voltou a comentar o episódio em que permaneceu sentado durante a chegada do presidente dos Estados Unidos, Donald Trump, à reunião de cúpula do G20, em Miami. O petista afirmou que não precisa bajular outros chefes de Estado e defendeu uma relação de igualdade entre os líderes mundiais.As declarações foram dadas durante uma transmissão ao vivo com o chamado “Exército do Lula”, na manhã deste domingo, 20, que contou com a participação do deputado federa",
-        "fonte": {
-          "name": "A Tarde",
-          "url": "https://atarde.com.br/politica/nao-preciso-bajular-explica-lula-apos-nao-cumprimentar-trump-no-g20-1413251"
-        }
-      },
-      "sem_materia": false,
-      "fonte": {
-        "name": "A Tarde",
-        "url": "https://atarde.com.br/politica/nao-preciso-bajular-explica-lula-apos-nao-cumprimentar-trump-no-g20-1413251"
-      }
-    },
-    {
-      "nome": "Haddad",
-      "volume": null,
-      "posicao": 24,
-      "url": "https://x.com/search?q=Haddad",
-      "politico": true,
-      "assunto": "Haddad critica PT do Nordeste ao lembrar eleição de 2018",
-      "hashtag": "",
-      "sobre": "Haddad alfineta PT do Nordeste ao lembrar eleição de 2018: \"Não apareceu ninguém\" NSC Total.",
-      "leitura": "neutro",
-      "uso": "Enquadrar o fato como denúncia dos erros e absurdos do governo e das instituições, sem suavizar, e sem afirmar crime sem condenação.",
-      "item_id": null,
-      "apoio_trend": {
-        "title": "Haddad alfineta PT do Nordeste ao lembrar eleição de 2018: \"Não apareceu ninguém\"",
-        "summary": "Haddad alfineta PT do Nordeste ao lembrar eleição de 2018: \"Não apareceu ninguém\" NSC Total",
-        "fonte": {
-          "name": "NSC Total",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPNWd5VnJkcTl4U0k2ekRJTnJsSWlfM0xEb3VQOG1HY2ZIWGpDUDJYWk1QWE9pVTZHVUwydUx4RHdCWnJlZlhkakliTmtVOTNvbWNPNEV3OHhWbVN4UmZITVgxQWJBd0VsOERpM2lSUXliUENYMzBPN0Z6Mzg5M19DVXRzRFYtaWFDLUc0SXdHdHFhMGxpVHpaaDZEd3pQWGlsZThVbG1xN1NMMHpKa2hzSmotaElrZw?oc=5"
-        }
-      },
-      "sem_materia": false,
-      "fonte": {
-        "name": "NSC Total",
-        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPNWd5VnJkcTl4U0k2ekRJTnJsSWlfM0xEb3VQOG1HY2ZIWGpDUDJYWk1QWE9pVTZHVUwydUx4RHdCWnJlZlhkakliTmtVOTNvbWNPNEV3OHhWbVN4UmZITVgxQWJBd0VsOERpM2lSUXliUENYMzBPN0Z6Mzg5M19DVXRzRFYtaWFDLUc0SXdHdHFhMGxpVHpaaDZEd3pQWGlsZThVbG1xN1NMMHpKa2hzSmotaElrZw?oc=5"
       }
     },
     {
       "nome": "Invasão",
       "volume": null,
-      "posicao": 49,
+      "posicao": 47,
       "url": "https://x.com/search?q=Invas%C3%A3o",
       "politico": false,
-      "assunto": "Cuba promete 'inferno na Terra' em caso de invasão dos EUA",
+      "assunto": "Ditador cubano ameaça invasores com 'inferno na Terra'",
       "hashtag": "",
-      "sobre": "O presidente cubano Miguel Díaz-Canel declarou que o país está preparado para defender sua soberania contra ameaças de intervenção militar americana. O governo cubano denunciou ameaças de intervenção dos Estados Unidos contra a ilha.",
+      "sobre": "O ditador de Cuba, Miguel Díaz-Canel, afirmou neste sábado, 19, que o país está preparado para transformar seu território em um “inferno na Terra” para eventuais invasores. Por Brasil de Fato O governo de Cuba voltou a denunciar as ameaças de intervenção dos Estados Unidos contra a ilha e afirmou que está preparado para defender sua soberania diante de uma eventual agressão militar.",
       "leitura": "neutro",
       "uso": "Enquadrar o fato como denúncia dos erros e absurdos do governo e das instituições, sem suavizar, e sem afirmar crime sem condenação.",
       "item_id": "inferno-ilha-presidente-invadida-terra-for-promete-eua",
       "apoio_trend": null,
       "sem_materia": false,
       "fonte": {
-        "name": "Correio Braziliense",
-        "url": "https://www.correiobraziliense.com.br/mundo/2026/12/7557421-cuba-promete-inferno-na-terra-frente-a-eventual-invasao-dos-eua.html",
-        "camp": "centro",
+        "name": "ICL Notícias",
+        "url": "https://iclnoticias.com.br/cuba-invasao-eua-inferno-na-terra/",
+        "camp": "esquerda",
         "position": "editoria"
       }
     },
     {
       "nome": "Mas o Lula",
       "volume": null,
-      "posicao": 27,
+      "posicao": 49,
       "url": "https://x.com/search?q=Mas%20o%20Lula",
       "politico": true,
-      "assunto": "Mas o Lula",
+      "assunto": "Lula critica 'lambeção' entre chefes de Estado após G20",
       "hashtag": "",
-      "sobre": "Dias após implantação, em live com Janones, Lula comemora início da escala 5×2 mas admite dificuldades: ‘Vai haver problemas’.",
+      "sobre": "Durante live, Lula afirmou não ter nada contra Trump, mas criticou a postura de bajulação entre líderes, após sua atitude de não se levantar para o presidente americano na cúpula do G20. O presidente Luiz Inácio Lula da Silva afirmou, neste domingo, 20, que não tem nada contra o presidente dos Estados Unidos , Donald Trump, mas criticou o que chamou de \"lambeção\" entre chefes de Estado.",
       "leitura": "neutro",
       "uso": "Enquadrar o fato como denúncia dos erros e absurdos do governo e das instituições, sem suavizar, e sem afirmar crime sem condenação.",
       "item_id": null,
       "apoio_trend": {
-        "title": "Dias após implantação, em live com Janones, Lula comemora início da escala 5×2 mas admite dificuldades: ‘Vai haver problemas’",
-        "summary": "Lula enalteceu a implantação da escala e disse que o marco é uma \"conquista de todo o povo brasileiro\", porém teceu críticas a quem tentou adiar o fim da escala 6x1 O post Dias após implantação, em live com Janones, Lula comemora início da escala 5×2 mas admite dificuldades: ‘Vai haver problemas’ apareceu primeiro em ND Mais",
+        "title": "Lula, sobre não se levantar para Trump: ‘Não gosto de lambeção’",
+        "summary": "O presidente Luiz Inácio Lula da Silva afirmou, neste domingo, 20, que não tem nada contra o presidente dos Estados Unidos , Donald Trump, mas criticou o que chamou de \"lambeção\" entre chefes de Estado. O petista deu a declaração durante uma live com o deputado federal André Janones (Rede-MG). + Entenda mais sobre Política em Oeste Lula comentou a repercussão da atitude durante a cúpula do G20, realizada na Flórida . O presidente permaneceu sentado quando Trump entrou no plenário do encontro, en",
         "fonte": {
-          "name": "ND Mais",
-          "url": "https://ndmais.com.br/politica/lula-comemora-inicio-da-escala-5x2-mas-admite-dificuldades-vai-haver-problemas/"
+          "name": "Revista Oeste",
+          "url": "https://revistaoeste.com/politica/lula-sobre-nao-se-levantar-para-trump-nao-gosto-de-lambecao/"
         }
       },
       "sem_materia": false,
       "fonte": {
-        "name": "ND Mais",
-        "url": "https://ndmais.com.br/politica/lula-comemora-inicio-da-escala-5x2-mas-admite-dificuldades-vai-haver-problemas/"
+        "name": "Revista Oeste",
+        "url": "https://revistaoeste.com/politica/lula-sobre-nao-se-levantar-para-trump-nao-gosto-de-lambecao/"
+      }
+    },
+    {
+      "nome": "Haddad",
+      "volume": 13290,
+      "posicao": 25,
+      "url": "https://x.com/search?q=Haddad",
+      "politico": true,
+      "assunto": "Haddad",
+      "hashtag": "",
+      "sobre": "Leitores comentam entrevista de Haddad à Folha.",
+      "leitura": "neutro",
+      "uso": "Usar o fato da matéria ligada para abrir o comentário, com o enquadramento do programa, sem repetir o título.",
+      "item_id": null,
+      "apoio_trend": {
+        "title": "Leitores comentam entrevista de Haddad à Folha",
+        "summary": "Ex-ministro",
+        "fonte": {
+          "name": "Folha de S.Paulo",
+          "url": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/paineldoleitor/2026/12/leitores-comentam-entrevista-de-haddad-a-folha.shtml"
+        }
+      },
+      "sem_materia": false,
+      "fonte": {
+        "name": "Folha de S.Paulo",
+        "url": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/paineldoleitor/2026/12/leitores-comentam-entrevista-de-haddad-a-folha.shtml"
+      }
+    },
+    {
+      "nome": "FGTS",
+      "volume": 52948,
+      "posicao": 42,
+      "url": "https://x.com/search?q=FGTS",
+      "politico": false,
+      "assunto": "FGTS",
+      "hashtag": "",
+      "sobre": "O termo apareceu entre os assuntos em alta na coleta do X. A origem do movimento não foi confirmada.",
+      "leitura": "neutro",
+      "uso": "",
+      "item_id": null,
+      "apoio_trend": null,
+      "sem_materia": true,
+      "fonte": null
+    },
+    {
+      "nome": "Yuri Alberto",
+      "volume": null,
+      "posicao": 5,
+      "url": "https://x.com/search?q=Yuri%20Alberto",
+      "politico": false,
+      "assunto": "Corinthians e Yuri Alberto evitam rescisão contratual",
+      "hashtag": "",
+      "sobre": "O atacante Yuri Alberto e o Corinthians chegaram a um acordo para que o jogador cumpra seu contrato até janeiro, encerrando sua passagem após 246 jogos e três títulos. Yuri Alberto deixa o Corinthians após 246 partidas e três títulos conquistados.",
+      "leitura": "neutro",
+      "uso": "Comentar o resultado esportivo a partir da matéria ligada, sem puxar outro assunto.",
+      "item_id": "andre-rescindir-corinthians-liminar-contrato-obtem",
+      "apoio_trend": null,
+      "sem_materia": false,
+      "fonte": {
+        "name": "Estadão",
+        "url": "https://www.estadao.com.br/esportes/futebol/corinthians-e-yuri-alberto-fecham-acordo-para-evitar-rescisao-jamais-sairia-pela-porta-dos-fundos/",
+        "camp": "centro",
+        "position": "editoria"
+      }
+    },
+    {
+      "nome": "Manchester",
+      "volume": 270299,
+      "posicao": 27,
+      "url": "https://x.com/search?q=Manchester",
+      "politico": false,
+      "assunto": "Manchester United cai para lanterna após derrota para Arsenal",
+      "hashtag": "",
+      "sobre": "O Manchester United perdeu para o Arsenal por 3 a 2 e caiu para a última posição na Premier League após 16 rodadas, preocupando torcedores e analistas. Neste domingo, os Red Devils foram derrotados pelo líder Arsenal, por 3 a 2, e caíram para a última posição do Campeonato Inglês após 16 rodadas.",
+      "leitura": "neutro",
+      "uso": "Usar o fato da matéria ligada para abrir o comentário, com o enquadramento do programa, sem repetir o título.",
+      "item_id": "league-lanterna-united-perde-manchester-premier-cai-arsenal",
+      "apoio_trend": null,
+      "sem_materia": false,
+      "fonte": {
+        "name": "Terra",
+        "url": "https://www.terra.com.br/esportes/futebol/arsenal-x-manchester-united-onde-assistir-ao-vivo-horario-e-escalacoes,c90538fe2e0a32db7892ac7e41f9f3e3qa0dmyzq.html",
+        "camp": "centro",
+        "position": "editoria"
+      }
+    },
+    {
+      "nome": "Mbappé",
+      "volume": 116900,
+      "posicao": 30,
+      "url": "https://x.com/search?q=Mbapp%C3%A9",
+      "politico": false,
+      "assunto": "Mbappé marca duas vezes e Real Madrid persegue Barcelona",
+      "hashtag": "",
+      "sobre": "Kylian Mbappé anotou dois gols na vitória do Real Madrid sobre La Coruña, mantendo o clube na disputa pelo título da La Liga contra o Barcelona. Aniversariante do dia, Kylian Mbappé marcou duas vezes na vitória do Real Madrid sobre o La Coruña por 3 a 0 neste domingo no estádio de Riazor pela 18ª rodada de La Liga.",
+      "leitura": "neutro",
+      "uso": "Usar o fato da matéria ligada para abrir o comentário, com o enquadramento do programa, sem repetir o título.",
+      "item_id": null,
+      "apoio_trend": {
+        "title": "Mbappé marca 2 na vitória do Real, que continua na perseguição ao Barcelona em La Liga",
+        "summary": "Aniversariante do dia, Kylian Mbappé marcou duas vezes na vitória do Real Madrid sobre o La Coruña por 3 a 0 neste domingo no estádio de Riazor pela 18ª rodada de La Liga . Com o resultado, o clube da capital chegou aos 43 pontos e se mantém na perseguição ao líder Barcelona , que termina 2026 com 8 pontos a mais. Maior goleador das duas últimas temporadas, o atacante francês de 28 anos também está em uma caçada particular e, com 17 gols, está 7 atrás de Raphinha na atual artilharia. O Real come",
+        "fonte": {
+          "name": "Estadão",
+          "url": "https://www.estadao.com.br/esportes/futebol/mbappe-marca-2-na-vitoria-do-real-que-continua-na-perseguicao-ao-barcelona-em-la-liga/"
+        }
+      },
+      "sem_materia": false,
+      "fonte": {
+        "name": "Estadão",
+        "url": "https://www.estadao.com.br/esportes/futebol/mbappe-marca-2-na-vitoria-do-real-que-continua-na-perseguicao-ao-barcelona-em-la-liga/"
       }
     }
   ],
   "x_trends_lista": [
     {
-      "nome": "Arsenal",
-      "volume": 269240,
-      "url": "https://x.com/search?q=Arsenal",
-      "politico": false
-    },
-    {
-      "nome": "Bruno Fernandes",
-      "volume": 11205,
-      "url": "https://x.com/search?q=Bruno%20Fernandes",
-      "politico": false
-    },
-    {
-      "nome": "Manchester United",
-      "volume": 131134,
-      "url": "https://x.com/search?q=Manchester%20United",
-      "politico": false
-    },
-    {
-      "nome": "#ExercitoDoLulaAoVivo",
-      "volume": 17175,
-      "url": "https://x.com/search?q=%23ExercitoDoLulaAoVivo",
-      "politico": true
-    },
-    {
-      "nome": "Maguire",
-      "volume": 42284,
-      "url": "https://x.com/search?q=Maguire",
-      "politico": false
-    },
-    {
-      "nome": "#PremierLeagueNaESPN",
+      "nome": "#XuxaNoMultishow",
       "volume": null,
-      "url": "https://x.com/search?q=%23PremierLeagueNaESPN",
+      "url": "https://x.com/search?q=%23XuxaNoMultishow",
       "politico": false
     },
     {
-      "nome": "Rashford",
-      "volume": 24970,
-      "url": "https://x.com/search?q=Rashford",
+      "nome": "#RESPECTJIMIN",
+      "volume": 23188,
+      "url": "https://x.com/search?q=%23RESPECTJIMIN",
       "politico": false
     },
     {
-      "nome": "Tzolis",
-      "volume": 36957,
-      "url": "https://x.com/search?q=Tzolis",
+      "nome": "#JUSTICEFORJIMIN",
+      "volume": 22368,
+      "url": "https://x.com/search?q=%23JUSTICEFORJIMIN",
       "politico": false
     },
     {
-      "nome": "#PrepareDoNotDelay",
+      "nome": "#FREEJIMINFROMHYBE",
+      "volume": 17533,
+      "url": "https://x.com/search?q=%23FREEJIMINFROMHYBE",
+      "politico": false
+    },
+    {
+      "nome": "Yuri Alberto",
       "volume": null,
-      "url": "https://x.com/search?q=%23PrepareDoNotDelay",
+      "url": "https://x.com/search?q=Yuri%20Alberto",
       "politico": false
     },
     {
-      "nome": "Konsa",
-      "volume": 11333,
-      "url": "https://x.com/search?q=Konsa",
-      "politico": false
-    },
-    {
-      "nome": "Arteta",
-      "volume": 17297,
-      "url": "https://x.com/search?q=Arteta",
-      "politico": false
-    },
-    {
-      "nome": "Bruno Guimarães",
+      "nome": "#OdeioMuitoADespedida",
       "volume": null,
-      "url": "https://x.com/search?q=Bruno%20Guimar%C3%A3es",
+      "url": "https://x.com/search?q=%23OdeioMuitoADespedida",
       "politico": false
     },
     {
-      "nome": "Ben White",
+      "nome": "Zenit",
       "volume": null,
-      "url": "https://x.com/search?q=Ben%20White",
+      "url": "https://x.com/search?q=Zenit",
       "politico": false
     },
     {
-      "nome": "#btsbestband",
+      "nome": "Ivete",
       "volume": null,
-      "url": "https://x.com/search?q=%23btsbestband",
+      "url": "https://x.com/search?q=Ivete",
       "politico": false
     },
     {
-      "nome": "Dalot",
-      "volume": 15401,
-      "url": "https://x.com/search?q=Dalot",
+      "nome": "Tevez",
+      "volume": 58388,
+      "url": "https://x.com/search?q=Tevez",
       "politico": false
     },
     {
-      "nome": "Gabriel Magalhães",
+      "nome": "Cadu Santoro",
       "volume": null,
-      "url": "https://x.com/search?q=Gabriel%20Magalh%C3%A3es",
+      "url": "https://x.com/search?q=Cadu%20Santoro",
       "politico": false
     },
     {
-      "nome": "#RenovaComAmuzu",
+      "nome": "Bo Nix",
       "volume": null,
-      "url": "https://x.com/search?q=%23RenovaComAmuzu",
+      "url": "https://x.com/search?q=Bo%20Nix",
       "politico": false
     },
     {
-      "nome": "Ney Matogrosso",
+      "nome": "Palermo",
+      "volume": 45865,
+      "url": "https://x.com/search?q=Palermo",
+      "politico": false
+    },
+    {
+      "nome": "Raiders",
+      "volume": 23725,
+      "url": "https://x.com/search?q=Raiders",
+      "politico": false
+    },
+    {
+      "nome": "VALEU NATALINA",
       "volume": null,
-      "url": "https://x.com/search?q=Ney%20Matogrosso",
+      "url": "https://x.com/search?q=VALEU%20NATALINA",
       "politico": false
     },
     {
-      "nome": "Madueke",
-      "volume": 15319,
-      "url": "https://x.com/search?q=Madueke",
+      "nome": "Buffon",
+      "volume": 13761,
+      "url": "https://x.com/search?q=Buffon",
       "politico": false
     },
     {
-      "nome": "O United",
+      "nome": "Grupo City",
       "volume": null,
-      "url": "https://x.com/search?q=O%20United",
+      "url": "https://x.com/search?q=Grupo%20City",
       "politico": false
     },
     {
-      "nome": "Pochettino",
-      "volume": 12974,
-      "url": "https://x.com/search?q=Pochettino",
+      "nome": "TOP CASAIS DO ANO",
+      "volume": null,
+      "url": "https://x.com/search?q=TOP%20CASAIS%20DO%20ANO",
       "politico": false
     },
     {
-      "nome": "Shaw",
-      "volume": 23488,
-      "url": "https://x.com/search?q=Shaw",
+      "nome": "Giggs",
+      "volume": 17054,
+      "url": "https://x.com/search?q=Giggs",
       "politico": false
     },
     {
-      "nome": "Marcel",
-      "volume": 19574,
-      "url": "https://x.com/search?q=Marcel",
+      "nome": "Ed Motta",
+      "volume": null,
+      "url": "https://x.com/search?q=Ed%20Motta",
+      "politico": false
+    },
+    {
+      "nome": "Broncos",
+      "volume": 23118,
+      "url": "https://x.com/search?q=Broncos",
+      "politico": false
+    },
+    {
+      "nome": "Top 1",
+      "volume": 124490,
+      "url": "https://x.com/search?q=Top%201",
+      "politico": false
+    },
+    {
+      "nome": "Bruno Spindel",
+      "volume": null,
+      "url": "https://x.com/search?q=Bruno%20Spindel",
+      "politico": false
+    },
+    {
+      "nome": "Shawn",
+      "volume": 34355,
+      "url": "https://x.com/search?q=Shawn",
+      "politico": false
+    },
+    {
+      "nome": "carol biazin",
+      "volume": null,
+      "url": "https://x.com/search?q=carol%20biazin",
       "politico": false
     },
     {
       "nome": "Haddad",
-      "volume": null,
+      "volume": 13290,
       "url": "https://x.com/search?q=Haddad",
       "politico": true
     },
     {
-      "nome": "Margareth Menezes",
-      "volume": null,
-      "url": "https://x.com/search?q=Margareth%20Menezes",
+      "nome": "Diomande",
+      "volume": 20262,
+      "url": "https://x.com/search?q=Diomande",
       "politico": false
     },
     {
-      "nome": "Invadir",
-      "volume": null,
-      "url": "https://x.com/search?q=Invadir",
+      "nome": "Manchester",
+      "volume": 270299,
+      "url": "https://x.com/search?q=Manchester",
       "politico": false
     },
     {
-      "nome": "Mas o Lula",
-      "volume": null,
-      "url": "https://x.com/search?q=Mas%20o%20Lula",
-      "politico": true
-    },
-    {
-      "nome": "Saliba",
-      "volume": null,
-      "url": "https://x.com/search?q=Saliba",
+      "nome": "Ravens",
+      "volume": 34499,
+      "url": "https://x.com/search?q=Ravens",
       "politico": false
     },
     {
-      "nome": "NONG JUB FIRST KISS",
-      "volume": 38337,
-      "url": "https://x.com/search?q=NONG%20JUB%20FIRST%20KISS",
+      "nome": "Arsenal",
+      "volume": 401792,
+      "url": "https://x.com/search?q=Arsenal",
       "politico": false
     },
     {
-      "nome": "Arthur Sales",
-      "volume": null,
-      "url": "https://x.com/search?q=Arthur%20Sales",
+      "nome": "Mbappé",
+      "volume": 116900,
+      "url": "https://x.com/search?q=Mbapp%C3%A9",
       "politico": false
     }
   ],
-  "portais_na_coleta": 54
+  "portais_na_coleta": 53
 }
