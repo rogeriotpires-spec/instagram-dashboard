@@ -1,47 +1,47 @@
 {
-  "generated": "2026-12-20T05:40:36-03:00",
+  "generated": "2026-12-21T05:40:36-03:00",
   "dias": 7,
   "period": {
-    "start": "2026-12-13",
-    "end": "2026-12-19"
+    "start": "2026-12-14",
+    "end": "2026-12-20"
   },
-  "compare": "2026-12-06 a 2026-12-12",
-  "headline": "Na última semana, 1.704.132 views e 18.214 shares, com queda de 3,1% em views e 31,8% em compartilhamentos.",
+  "compare": "2026-12-07 a 2026-12-13",
+  "headline": "Na última semana, 3.522.721 views, 71.610 shares, 4.223 comentários e 7.589 saves, com crescimento de 93% em views e 156% em shares comparado à semana anterior.",
   "kpis": [
     {
       "label": "Views recebidas pela conta",
-      "value": "1,7 mi",
-      "delta": "−3,1%",
-      "dir": "down"
+      "value": "3,52 mi",
+      "delta": "+93,1%",
+      "dir": "up"
     },
     {
       "label": "Novos seguidores",
-      "value": "1.675",
-      "delta": "−57,9%",
+      "value": "1.690",
+      "delta": "−59,7%",
       "dir": "down"
     },
     {
       "label": "Deixaram de seguir",
-      "value": "376",
-      "delta": "+25,8%",
-      "dir": "down"
-    },
-    {
-      "label": "Compartilhamentos recebidos",
-      "value": "18.214",
-      "delta": "−31,8%",
-      "dir": "down"
-    },
-    {
-      "label": "Comentários recebidos",
-      "value": "4.381",
-      "delta": "+25,4%",
+      "value": "237",
+      "delta": "−44,2%",
       "dir": "up"
     },
     {
-      "label": "Contas com interação por dia",
-      "value": "17.978",
-      "delta": "+12%",
+      "label": "Compartilhamentos recebidos",
+      "value": "71.610",
+      "delta": "+155,7%",
+      "dir": "up"
+    },
+    {
+      "label": "Comentários recebidos",
+      "value": "4.223",
+      "delta": "+9%",
+      "dir": "up"
+    },
+    {
+      "label": "Alcance médio por dia",
+      "value": "291 mil",
+      "delta": "+178,1%",
       "dir": "up"
     }
   ],
@@ -50,60 +50,66 @@
       "title": "O que funcionou",
       "status": "good",
       "status_label": "Repetir",
-      "diagnosis": "O reel \"E se o terremoto que vem provocando rachaduras no STF…\" (DhEBsYyyMyQ) teve 261.923 views e 2.914 compartilhamentos, sendo o destaque da semana. Posts políticos continuam dominando o engajamento.",
+      "diagnosis": "O post 'Prometeram picanha.' (DhLBrKyMrXL) liderou com 1.655.908 views e 51.114 shares. Reels políticos mantiveram mediana de 22.761 views e engajamento consistente.",
       "actions": [
-        "Continue produzindo reels políticos com alta qualidade.",
-        "Invista em temas atuais e polêmicos para manter o interesse.",
-        "Explore formatos de vídeo para maior alcance.",
-        "Mantenha consistência na frequência de publicações."
+        "Mantenha a frequência de 11 publicações semanais, priorizando reels.",
+        "Publique em horários com maior audiência, como 10h e 17h.",
+        "Incentive interações para aumentar comentários e saves.",
+        "Explore temas políticos atuais e opinativos."
       ],
       "posts": [
-        "DhEBsYyyMyQ"
+        "DhLBrKyMrXL",
+        "DhEBsYyyMyQ",
+        "DhK6RGHtxDH"
       ]
     },
     {
       "title": "O que não funcionou",
       "status": "warn",
       "status_label": "Ajustar",
-      "diagnosis": "Houve queda de 31,8% nos compartilhamentos e 7,5% no alcance médio diário. Posts como \"Engraçadinhos?\" (DhF9mF7tlmS) tiveram apenas 1 view, indicando falhas em alguns conteúdos.",
+      "diagnosis": "Posts como 'Engraçadinhos?' (DhF9mF7tlmS) tiveram apenas 3 views, indicando conteúdo pouco atrativo. A queda no número de novos seguidores (-59,7%) merece atenção.",
       "actions": [
-        "Revise a qualidade e relevância dos posts com baixo desempenho.",
-        "Evite publicar conteúdos que não geram interesse.",
-        "Teste novos horários para publicação.",
-        "Analise o feedback do público para ajustes."
+        "Revise conteúdos com baixa performance para entender causas.",
+        "Ajuste temas e formatos que não geram engajamento.",
+        "Invista em estratégias para aumentar seguidores.",
+        "Evite publicar em horários de baixa audiência."
       ],
       "posts": [
-        "DhF9mF7tlmS"
+        "DhF9mF7tlmS",
+        "DhHPgKYt_46",
+        "Dg_Wbmcs7FB"
       ]
     },
     {
-      "title": "Maior aumento de comentários",
+      "title": "Maior mudança: crescimento de shares",
       "status": "good",
       "status_label": "Repetir",
-      "diagnosis": "O post \"Quem precisa de oposição quando tem gente dentro da…\" (Dg4uOr9tlym) teve 533 comentários, contribuindo para o aumento de 25,4% nos comentários totais.",
+      "diagnosis": "Shares cresceram 156%, impulsionados por posts como 'Prometeram picanha.' com 51.114 shares e 'E se o terremoto que vem provocando rachaduras no STF…' (DhEBsYyyMyQ) com 2.956 shares.",
       "actions": [
-        "Estimule debates com perguntas nos posts.",
-        "Responda comentários para aumentar o engajamento.",
-        "Promova discussões em temas relevantes.",
-        "Use enquetes e caixas de perguntas."
+        "Continue explorando temas políticos polêmicos.",
+        "Estimule o compartilhamento com chamadas diretas.",
+        "Aposte em reels com duração média de 79 a 166 segundos.",
+        "Monitore o desempenho dos shares para ajustar conteúdo."
       ],
       "posts": [
-        "Dg4uOr9tlym"
+        "DhLBrKyMrXL",
+        "DhEBsYyyMyQ"
       ]
     },
     {
-      "title": "Maior queda em compartilhamentos",
-      "status": "bad",
-      "status_label": "Atenção",
-      "diagnosis": "Compartilhamentos caíram 31,8%, impactando o alcance. Posts com baixo compartilhamento precisam ser repensados, como \"21 anos depois, a promessa continua de pé…\" (DhHPgKYt_46).",
+      "title": "Maior mudança: aumento de alcance médio",
+      "status": "good",
+      "status_label": "Repetir",
+      "diagnosis": "O alcance médio diário subiu 78%, chegando a 291.400, com destaque para posts em horários como 10h e 17h, que tiveram as maiores medianas de views.",
       "actions": [
-        "Crie chamadas mais fortes para compartilhamento.",
-        "Evite temas que não geram interesse para o público.",
-        "Analise o conteúdo dos posts com baixa performance.",
-        "Teste formatos diferentes para aumentar o compartilhamento."
+        "Publique preferencialmente nos horários de maior alcance.",
+        "Aposte em conteúdo político de alta relevância.",
+        "Mantenha a frequência de posts consistente.",
+        "Use dados de alcance para planejar publicações futuras."
       ],
       "posts": [
-        "DhHPgKYt_46"
+        "DhLBrKyMrXL",
+        "DhEBsYyyMyQ"
       ]
     }
   ]

@@ -1,109 +1,113 @@
 {
-  "generated": "2026-12-20T05:40:36-03:00",
+  "generated": "2026-12-21T05:40:36-03:00",
   "dias": 30,
   "period": {
-    "start": "2026-11-20",
-    "end": "2026-12-19"
+    "start": "2026-11-21",
+    "end": "2026-12-20"
   },
-  "compare": "2026-10-21 a 2026-11-19",
-  "headline": "No último mês, 6.644.935 views e 97.081 shares, queda de 56,7% em views e 69,9% em compartilhamentos.",
+  "compare": "2026-10-22 a 2026-11-20",
+  "headline": "Nos últimos 30 dias, 8.486.754 views, 149.220 shares, 22.149 comentários e 18.118 saves, com queda de 43% em views e 52% em shares em relação ao mês anterior.",
   "kpis": [
     {
       "label": "Views recebidas pela conta",
-      "value": "6,64 mi",
-      "delta": "−56,7%",
+      "value": "8,49 mi",
+      "delta": "−43,1%",
       "dir": "down"
     },
     {
       "label": "Novos seguidores",
-      "value": "8.174",
-      "delta": "−73,4%",
+      "value": "8.295",
+      "delta": "−72,9%",
       "dir": "down"
     },
     {
       "label": "Deixaram de seguir",
-      "value": "1.445",
-      "delta": "−26,4%",
+      "value": "1.382",
+      "delta": "−32,2%",
       "dir": "up"
     },
     {
       "label": "Compartilhamentos recebidos",
-      "value": "97.081",
-      "delta": "−69,9%",
+      "value": "149 mil",
+      "delta": "−51,8%",
       "dir": "down"
     },
     {
       "label": "Comentários recebidos",
-      "value": "22.150",
-      "delta": "−12,9%",
+      "value": "22.149",
+      "delta": "−12,4%",
       "dir": "down"
     },
     {
       "label": "Salvamentos recebidos",
-      "value": "14.014",
-      "delta": "−71,7%",
+      "value": "18.118",
+      "delta": "−62,1%",
       "dir": "down"
     }
   ],
   "cards": [
     {
       "title": "O que funcionou",
-      "status": "good",
-      "status_label": "Repetir",
-      "diagnosis": "O reel \"A capa de Vossa Excelência é igual à minha.\" (DgtByxsNrri) teve 989.267 views e 18.082 compartilhamentos, sendo o destaque absoluto do período. Posts políticos continuam gerando engajamento.",
+      "status": "warn",
+      "status_label": "Ajustar",
+      "diagnosis": "O post 'Prometeram picanha.' (DhLBrKyMrXL) continua sendo o destaque com 1.655.908 views e 51.114 shares. Reels políticos mantêm mediana de 8.514 views, porém em queda.",
       "actions": [
-        "Produza mais reels com temas políticos fortes.",
-        "Invista em conteúdos que gerem muitos compartilhamentos.",
-        "Aposte em vídeos com duração média de 2 minutos.",
-        "Mantenha a frequência de publicações alta."
+        "Analise causas da queda geral em views e shares.",
+        "Aposte em reels com temas políticos fortes e atuais.",
+        "Revise frequência e horários de postagem.",
+        "Incentive mais interações para melhorar alcance."
       ],
       "posts": [
-        "DgtByxsNrri"
+        "DhLBrKyMrXL",
+        "DgtByxsNrri",
+        "DhEBsYyyMyQ"
       ]
     },
     {
       "title": "O que não funcionou",
       "status": "bad",
       "status_label": "Atenção",
-      "diagnosis": "Queda forte de 71,7% em saves e 55,2% no alcance médio diário, indicando perda de interesse geral. Posts como \"Engraçadinhos?\" (DhF9mF7tlmS) tiveram desempenho quase nulo.",
+      "diagnosis": "Queda de 62% em saves e 12% em comentários indica menor engajamento. Posts com baixa performance, como 'Engraçadinhos?' (DhF9mF7tlmS) com 3 views, impactam negativamente.",
       "actions": [
-        "Revise a estratégia de conteúdo para recuperar alcance.",
-        "Aposte em temas mais variados para ampliar o público.",
-        "Reforce chamadas para salvar posts.",
-        "Analise horários e formatos para otimizar alcance."
+        "Evite conteúdos que não geram engajamento.",
+        "Invista em formatos que estimulem saves e comentários.",
+        "Reforce chamadas para ação nos posts.",
+        "Monitore e ajuste conteúdos com baixo desempenho."
       ],
       "posts": [
-        "DhF9mF7tlmS"
+        "DhF9mF7tlmS",
+        "DhHPgKYt_46",
+        "Dgqc7_Wttpl"
       ]
     },
     {
-      "title": "Maior aumento de seguidores",
-      "status": "good",
-      "status_label": "Repetir",
-      "diagnosis": "O post \"Agora sim, ninguém invade minha internet!\" (DgFjjHAt7c_) gerou 32 novos seguidores, mostrando que posts de opinião também atraem público.",
-      "actions": [
-        "Continue postando opiniões relevantes.",
-        "Incentive seguidores a compartilhar o perfil.",
-        "Use legendas que convidem a seguir.",
-        "Promova interações para aumentar seguidores."
-      ],
-      "posts": [
-        "DgFjjHAt7c_"
-      ]
-    },
-    {
-      "title": "Maior queda em compartilhamentos",
+      "title": "Maior mudança: queda em shares",
       "status": "bad",
       "status_label": "Atenção",
-      "diagnosis": "Compartilhamentos caíram 69,9%, impactando a viralização. Posts com baixa performance, como \"Retrospectiva | 07/12\" (Dgqc7_Wttpl), precisam ser repensados.",
+      "diagnosis": "Shares caíram 51,8%, afetando o alcance dos posts. Apesar disso, 'Prometeram picanha.' manteve alto número de compartilhamentos (51.114).",
       "actions": [
-        "Evite conteúdos que não geram compartilhamento.",
-        "Teste novos formatos e temas.",
-        "Use chamadas para ação mais claras.",
-        "Analise o público para entender preferências."
+        "Reforce estratégias para estimular compartilhamentos.",
+        "Explore temas que gerem debate e viralização.",
+        "Aposte em reels com duração e temas que já deram certo.",
+        "Use dados para ajustar horários de publicação."
       ],
       "posts": [
-        "Dgqc7_Wttpl"
+        "DhLBrKyMrXL"
+      ]
+    },
+    {
+      "title": "Maior mudança: queda em novos seguidores",
+      "status": "bad",
+      "status_label": "Atenção",
+      "diagnosis": "Novos seguidores caíram 72,9%, de 30.800 para 8.295 no período, indicando necessidade de ações para atrair público.",
+      "actions": [
+        "Crie campanhas para captação de seguidores.",
+        "Aposte em conteúdos opinativos e de bastidores.",
+        "Use posts de opinião com bons resultados para atrair seguidores.",
+        "Analise concorrentes para identificar oportunidades."
+      ],
+      "posts": [
+        "DhJOTHPNwx_"
       ]
     }
   ]
