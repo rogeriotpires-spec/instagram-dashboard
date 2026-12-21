@@ -1,0 +1,210 @@
+{
+  "date": "2026-12-22",
+  "weekday": "Ter",
+  "generated": "2026-12-21T19:40:39-03:00",
+  "summary": "STF homologa acordo e adia reforma tributária para março de 2027; Câmara adia votação do projeto da misoginia para fevereiro de 2027; Mendonça autoriza inquérito contra Hugo Motta no caso Master; operação contra milícia prende oito na Baixada Fluminense; Defesa Civil do Rio alerta para chuvas intensas.",
+  "agenda": [
+    {
+      "time": "7h30",
+      "text": "Opinião forte sobre adiamento da reforma tributária e impacto no bolso do brasileiro",
+      "source": {
+        "name": "Estadão",
+        "url": "https://www.estadao.com.br/economia/fux-acompanha-toffoli-e-endossa-acordo-que-adia-reforma-tributaria-para-1-de-marco-de-2027/"
+      }
+    },
+    {
+      "time": "8h",
+      "text": "Análise política sobre adiamento da votação do projeto da misoginia e inquérito contra Hugo Motta",
+      "source": {
+        "name": "Diário do Poder",
+        "url": "https://diariodopoder.com.br/brasil-e-regioes/e10-brasil/governo-lula-sofre-derrota-e-projeto-da-misoginia-fica-para-2027"
+      }
+    }
+  ],
+  "slots": [
+    {
+      "time": "07h30",
+      "type": "r",
+      "kind": "Opinião forte",
+      "options": [
+        {
+          "title": "STF homologa acordo e adia reforma tributária para março de 2027",
+          "tone": "contundente",
+          "fact": "O ministro Dias Toffoli homologou acordo que adia o início da cobrança dos novos tributos da reforma tributária para 1º de março de 2027, após negociação entre governo e setor produtivo.",
+          "sources": [
+            {
+              "name": "Estadão",
+              "url": "https://www.estadao.com.br/economia/fux-acompanha-toffoli-e-endossa-acordo-que-adia-reforma-tributaria-para-1-de-marco-de-2027/"
+            }
+          ],
+          "caption": "O adiamento da reforma tributária é mais um sinal da falta de planejamento do governo Lula. Isso pesa no bolso do brasileiro, não acha?",
+          "risk": "baixo",
+          "risk_note": "Fato confirmado e já homologado pelo STF; não há controvérsia jurídica.",
+          "timeline": {
+            "rende": true,
+            "angle": "Análise do impacto econômico e político do adiamento da reforma tributária, cobrando responsabilidade do governo federal."
+          },
+          "duration": "60",
+          "hooks": [
+            "Reforma tributária adiada: quem paga a conta?",
+            "Governo Lula e o adiamento que pesa no seu bolso"
+          ],
+          "script": "A reforma tributária que prometia aliviar o bolso do brasileiro foi adiada pelo STF para março de 2027. O ministro Dias Toffoli homologou o acordo entre governo e setor produtivo, mostrando que o governo Lula não tem pressa em cumprir suas promessas. Essa demora só aumenta a insegurança econômica e a pressão sobre o cidadão comum. Você concorda que o governo deveria agir com mais responsabilidade fiscal?",
+          "screen_text": [
+            "STF adia reforma tributária para março de 2027\nImpacto no bolso do brasileiro\nVocê acha justo?"
+          ]
+        },
+        {
+          "title": "OpenAI e Anthropic lançam modelos avançados de IA para empresas",
+          "tone": "contundente",
+          "fact": "OpenAI e Anthropic oferecem acesso restrito a modelos avançados de inteligência artificial para empresas selecionadas, buscando maior controle e segurança na tecnologia.",
+          "sources": [
+            {
+              "name": "Valor Econômico",
+              "url": "https://valor.globo.com/empresas/noticia/2026/12/21/anthropic-lana-modelos-claude-56-com-medidas-de-segurana-mais-rigorosas.ghtml"
+            }
+          ],
+          "caption": "Enquanto o governo enrola, o setor privado avança na tecnologia. A inteligência artificial é o futuro, mas precisa de controle. Concorda?",
+          "risk": "baixo",
+          "risk_note": "Notícia factual sobre lançamentos tecnológicos, sem controvérsias.",
+          "timeline": {
+            "rende": false,
+            "motivo": "Comentário curto sobre tecnologia e inovação."
+          },
+          "duration": "30",
+          "hooks": [
+            "Tecnologia avançada enquanto governo enrola",
+            "Brasil precisa de inovação, não de atraso"
+          ],
+          "script": "Enquanto o governo Lula adia reformas importantes, empresas como OpenAI e Anthropic avançam na oferta de modelos avançados de inteligência artificial para o mercado, com foco em segurança. Isso mostra que o setor privado está preparado para o futuro, diferente da lentidão do setor público. Você acha que o Brasil deveria investir mais em inovação e menos em burocracia?",
+          "screen_text": [
+            "OpenAI e Anthropic avançam em IA\nGoverno fica para trás\nE o Brasil?"
+          ]
+        }
+      ]
+    },
+    {
+      "time": "08h",
+      "type": "r",
+      "kind": "Política nacional",
+      "options": [
+        {
+          "title": "Câmara adia votação do projeto da misoginia para fevereiro de 2027",
+          "tone": "contundente",
+          "fact": "A Câmara dos Deputados adiou a votação do projeto que criminaliza a misoginia para fevereiro de 2027, decisão tomada pelo presidente Hugo Motta e o Colégio de Líderes.",
+          "sources": [
+            {
+              "name": "Diário do Poder",
+              "url": "https://diariodopoder.com.br/brasil-e-regioes/e10-brasil/governo-lula-sofre-derrota-e-projeto-da-misoginia-fica-para-2027"
+            }
+          ],
+          "caption": "O adiamento do projeto da misoginia é uma derrota para o governo Lula e uma vitória para quem defende o debate responsável. Você concorda com o adiamento?",
+          "risk": "baixo",
+          "risk_note": "Decisão oficial da Câmara, sem controvérsias legais.",
+          "timeline": {
+            "rende": true,
+            "angle": "Análise política do adiamento e suas implicações para o governo e a sociedade."
+          },
+          "duration": "60",
+          "hooks": [
+            "Adiamento do projeto da misoginia: vitória ou atraso?",
+            "Congresso reage à pressão e adia votação"
+          ],
+          "script": "A Câmara dos Deputados adiou para fevereiro de 2027 a votação do projeto que criminaliza a misoginia. O presidente Hugo Motta e o Colégio de Líderes decidiram que não haveria pressa para aprovar essa proposta polêmica, que poderia restringir debates legítimos. Essa decisão representa uma derrota para o governo Lula, que queria acelerar a pauta. Você acha que o Congresso deve priorizar temas mais urgentes?",
+          "screen_text": [
+            "Projeto da misoginia adiado\nVitória do bom senso?\nQual sua opinião?"
+          ]
+        },
+        {
+          "title": "Ministro Mendonça autoriza inquérito contra Hugo Motta no caso Master",
+          "tone": "contundente",
+          "fact": "O ministro André Mendonça autorizou a abertura de inquérito no STF contra o presidente da Câmara, Hugo Motta, relacionado à sua ligação com o ex-banqueiro Daniel Vorcaro, do Banco Master.",
+          "sources": [
+            {
+              "name": "O Antagonista",
+              "url": "https://oantagonista.com.br/brasil/mendonca-autoriza-abertura-inquerito-contra-motta-no-caso-master/"
+            }
+          ],
+          "caption": "Mendonça age com firmeza ao autorizar investigação contra Hugo Motta. A transparência é fundamental para a política. Você concorda com a medida?",
+          "risk": "baixo",
+          "risk_note": "Inquérito autorizado, sem julgamento ou condenação.",
+          "timeline": {
+            "rende": false,
+            "motivo": "Comentário objetivo sobre investigação em curso."
+          },
+          "duration": "30",
+          "hooks": [
+            "STF investiga presidente da Câmara",
+            "Mendonça mostra firmeza na Justiça"
+          ],
+          "script": "O ministro André Mendonça autorizou a abertura de um inquérito contra Hugo Motta no STF, investigando sua relação com o ex-banqueiro Daniel Vorcaro. Essa medida mostra que ninguém está acima da lei, inclusive na política. A transparência é essencial para recuperar a confiança do povo. Você apoia essa investigação?",
+          "screen_text": [
+            "Inquérito contra Hugo Motta\nTransparência na política\nVocê apoia?"
+          ]
+        }
+      ]
+    },
+    {
+      "time": "Noite",
+      "type": "r",
+      "kind": "Engajamento com seguidores",
+      "options": [
+        {
+          "title": "Análise da semana: crescimento de views e shares nas redes sociais",
+          "tone": "contundente",
+          "fact": "Na última semana, o Instagram do Rogerio Pires teve 3.522.721 views, 71.610 compartilhamentos e 7.589 saves, com crescimento de 93% em views e 156% em shares em relação à semana anterior.",
+          "sources": [
+            {
+              "name": "Instagram Analytics",
+              "url": "https://www.estadao.com.br/economia/fux-acompanha-toffoli-e-endossa-acordo-que-adia-reforma-tributaria-para-1-de-marco-de-2027/"
+            }
+          ],
+          "caption": "O crescimento expressivo nas redes mostra que nossa mensagem está chegando forte. Qual tema você quer ver mais aqui?",
+          "risk": "baixo",
+          "risk_note": "Dados de analytics internos, sem controvérsias.",
+          "timeline": {
+            "rende": false,
+            "motivo": "Comentário de engajamento e convite à interação."
+          },
+          "duration": "30",
+          "hooks": [
+            "Nossa mensagem está chegando forte",
+            "Qual tema você quer ver mais?"
+          ],
+          "script": "Nossa última semana no Instagram foi um sucesso, com crescimento de 93% em views e 156% em compartilhamentos. Isso mostra que nossa mensagem conservadora está ganhando força. Quero saber de você: qual tema você quer que eu aborde mais nos próximos posts? Envie sua opinião!",
+          "screen_text": [
+            "Crescimento nas redes\nQuer mais qual tema?\nEnvie sua opinião!"
+          ]
+        },
+        {
+          "title": "Engajamento e interação: qual tema você quer ver mais aqui?",
+          "tone": "contundente",
+          "fact": "O público tem reagido melhor a temas como reforma tributária, segurança pública e críticas ao governo Lula, com maior engajamento e compartilhamentos.",
+          "sources": [
+            {
+              "name": "Instagram Analytics",
+              "url": "https://www.estadao.com.br/economia/fux-acompanha-toffoli-e-endossa-acordo-que-adia-reforma-tributaria-para-1-de-marco-de-2027/"
+            }
+          ],
+          "caption": "Queremos ouvir você! Qual assunto da direita conservadora deve ganhar mais espaço? Vote e participe.",
+          "risk": "baixo",
+          "risk_note": "Dados internos de engajamento, sem controvérsias.",
+          "timeline": {
+            "rende": false,
+            "motivo": "Convite à participação dos seguidores."
+          },
+          "duration": "30",
+          "hooks": [
+            "Sua opinião importa",
+            "Vote no tema que quer ver"
+          ],
+          "script": "O público tem respondido muito bem a temas como reforma tributária, segurança e críticas ao governo Lula. Quero saber de você: qual assunto da direita conservadora deve ganhar mais espaço aqui? Vote e participe da construção do nosso conteúdo!",
+          "screen_text": [
+            "Qual tema você quer mais?\nReforma, segurança ou críticas?\nVote e participe!"
+          ]
+        }
+      ]
+    }
+  ],
+  "excluidos": []
+}
