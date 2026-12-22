@@ -1,47 +1,47 @@
 {
-  "generated": "2026-12-21T05:40:36-03:00",
+  "generated": "2026-12-22T05:40:39-03:00",
   "dias": 30,
   "period": {
-    "start": "2026-11-21",
-    "end": "2026-12-20"
+    "start": "2026-11-22",
+    "end": "2026-12-21"
   },
-  "compare": "2026-10-22 a 2026-11-20",
-  "headline": "Nos últimos 30 dias, 8.486.754 views, 149.220 shares, 22.149 comentários e 18.118 saves, com queda de 43% em views e 52% em shares em relação ao mês anterior.",
+  "compare": "2026-10-23 a 2026-11-21",
+  "headline": "Nos últimos 30 dias até 21/12/2026, 38 posts somaram 8.356.310 views, queda de 44,5% em relação ao mês anterior.",
   "kpis": [
     {
       "label": "Views recebidas pela conta",
-      "value": "8,49 mi",
-      "delta": "−43,1%",
+      "value": "8,36 mi",
+      "delta": "−44,5%",
       "dir": "down"
     },
     {
       "label": "Novos seguidores",
-      "value": "8.295",
-      "delta": "−72,9%",
+      "value": "12.361",
+      "delta": "−60,3%",
       "dir": "down"
     },
     {
       "label": "Deixaram de seguir",
-      "value": "1.382",
-      "delta": "−32,2%",
+      "value": "1.361",
+      "delta": "−34,3%",
       "dir": "up"
     },
     {
       "label": "Compartilhamentos recebidos",
-      "value": "149 mil",
-      "delta": "−51,8%",
+      "value": "141 mil",
+      "delta": "−55,5%",
       "dir": "down"
     },
     {
       "label": "Comentários recebidos",
-      "value": "22.149",
-      "delta": "−12,4%",
+      "value": "21.966",
+      "delta": "−13,3%",
       "dir": "down"
     },
     {
       "label": "Salvamentos recebidos",
-      "value": "18.118",
-      "delta": "−62,1%",
+      "value": "18.023",
+      "delta": "−62,4%",
       "dir": "down"
     }
   ],
@@ -50,64 +50,56 @@
       "title": "O que funcionou",
       "status": "warn",
       "status_label": "Ajustar",
-      "diagnosis": "O post 'Prometeram picanha.' (DhLBrKyMrXL) continua sendo o destaque com 1.655.908 views e 51.114 shares. Reels políticos mantêm mediana de 8.514 views, porém em queda.",
+      "diagnosis": "O reel DhLBrKyMrXL manteve alta performance com 1.724.441 views e 51.975 compartilhamentos, destaque em política.",
       "actions": [
-        "Analise causas da queda geral em views e shares.",
-        "Aposte em reels com temas políticos fortes e atuais.",
-        "Revise frequência e horários de postagem.",
-        "Incentive mais interações para melhorar alcance."
-      ],
-      "posts": [
-        "DhLBrKyMrXL",
-        "DgtByxsNrri",
-        "DhEBsYyyMyQ"
-      ]
-    },
-    {
-      "title": "O que não funcionou",
-      "status": "bad",
-      "status_label": "Atenção",
-      "diagnosis": "Queda de 62% em saves e 12% em comentários indica menor engajamento. Posts com baixa performance, como 'Engraçadinhos?' (DhF9mF7tlmS) com 3 views, impactam negativamente.",
-      "actions": [
-        "Evite conteúdos que não geram engajamento.",
-        "Invista em formatos que estimulem saves e comentários.",
-        "Reforce chamadas para ação nos posts.",
-        "Monitore e ajuste conteúdos com baixo desempenho."
-      ],
-      "posts": [
-        "DhF9mF7tlmS",
-        "DhHPgKYt_46",
-        "Dgqc7_Wttpl"
-      ]
-    },
-    {
-      "title": "Maior mudança: queda em shares",
-      "status": "bad",
-      "status_label": "Atenção",
-      "diagnosis": "Shares caíram 51,8%, afetando o alcance dos posts. Apesar disso, 'Prometeram picanha.' manteve alto número de compartilhamentos (51.114).",
-      "actions": [
-        "Reforce estratégias para estimular compartilhamentos.",
-        "Explore temas que gerem debate e viralização.",
-        "Aposte em reels com duração e temas que já deram certo.",
-        "Use dados para ajustar horários de publicação."
+        "Mantenha foco em temas políticos relevantes.",
+        "Reforce reels com alto engajamento.",
+        "Analise conteúdos que geram saves e compartilhamentos."
       ],
       "posts": [
         "DhLBrKyMrXL"
       ]
     },
     {
-      "title": "Maior mudança: queda em novos seguidores",
+      "title": "O que não funcionou",
       "status": "bad",
       "status_label": "Atenção",
-      "diagnosis": "Novos seguidores caíram 72,9%, de 30.800 para 8.295 no período, indicando necessidade de ações para atrair público.",
+      "diagnosis": "Houve queda de 62,4% nos saves e 55,5% nos compartilhamentos, impactando o alcance e engajamento geral.",
       "actions": [
-        "Crie campanhas para captação de seguidores.",
-        "Aposte em conteúdos opinativos e de bastidores.",
-        "Use posts de opinião com bons resultados para atrair seguidores.",
-        "Analise concorrentes para identificar oportunidades."
+        "Revise conteúdos para aumentar saves.",
+        "Incentive o público a salvar posts importantes.",
+        "Teste novos formatos para compartilhamento."
+      ],
+      "posts": [
+        "DhF9mF7tlmS"
+      ]
+    },
+    {
+      "title": "Maior queda: Novos seguidores",
+      "status": "bad",
+      "status_label": "Atenção",
+      "diagnosis": "Novos seguidores caíram 60,3% para 12.361 em 29 dias, indicando perda de atração recente.",
+      "actions": [
+        "Crie campanhas para atrair seguidores.",
+        "Use chamadas para seguir o perfil em posts.",
+        "Explore temas de opinião para engajamento."
       ],
       "posts": [
         "DhJOTHPNwx_"
+      ]
+    },
+    {
+      "title": "Maior queda: Somas de saves",
+      "status": "bad",
+      "status_label": "Atenção",
+      "diagnosis": "Saves somaram 18.023, queda de 62,4%, prejudicando retenção do público.",
+      "actions": [
+        "Incentive o público a salvar conteúdos.",
+        "Produza posts educativos e opinativos.",
+        "Analise os temas com mais saves para replicar."
+      ],
+      "posts": [
+        "DhLBrKyMrXL"
       ]
     }
   ]

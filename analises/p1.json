@@ -1,18 +1,18 @@
 {
-  "generated": "2026-12-21T05:40:36-03:00",
+  "generated": "2026-12-22T05:40:39-03:00",
   "dias": 1,
   "period": {
-    "start": "2026-12-20",
-    "end": "2026-12-20"
+    "start": "2026-12-21",
+    "end": "2026-12-21"
   },
   "compare": "média dos 7 dias anteriores",
-  "headline": "Em 1 dia, 1.958.131 views, 55.691 shares, 448 comentários e 4.473 saves, com aumento expressivo de views (+703%) e shares (+2040%) em relação à média da semana anterior.",
+  "headline": "Em 21/12/2026, 2 reels somaram 334.936 views, queda de 33,5% em relação à média da semana anterior.",
   "kpis": [
     {
       "label": "Views recebidas pela conta",
-      "value": "1,96 mi",
-      "delta": "+703%",
-      "dir": "up"
+      "value": "335 mil",
+      "delta": "−33,5%",
+      "dir": "down"
     },
     {
       "label": "Novos seguidores",
@@ -28,84 +28,78 @@
     },
     {
       "label": "Compartilhamentos recebidos",
-      "value": "55.691",
-      "delta": "+2040,3%",
-      "dir": "up"
-    },
-    {
-      "label": "Comentários recebidos",
-      "value": "448",
-      "delta": "−28,4%",
+      "value": "3.743",
+      "delta": "−63,4%",
       "dir": "down"
     },
     {
-      "label": "Alcance médio por dia",
-      "value": "1,5 mi",
-      "delta": "+1597,7%",
-      "dir": "up"
+      "label": "Comentários recebidos",
+      "value": "253",
+      "delta": "−58,1%",
+      "dir": "down"
+    },
+    {
+      "label": "Salvamentos recebidos",
+      "value": "571",
+      "delta": "−47,3%",
+      "dir": "down"
     }
   ],
   "cards": [
     {
       "title": "O que funcionou",
-      "status": "good",
-      "status_label": "Repetir",
-      "diagnosis": "O post 'Prometeram picanha.' (DhLBrKyMrXL) atingiu 1.655.908 views e 51.114 shares, impulsionando os números do dia. Os reels tiveram média de 141.033 views, mostrando forte engajamento.",
+      "status": "warn",
+      "status_label": "Ajustar",
+      "diagnosis": "O post DhOCp8xNmDw teve 63.865 views e 1.215 compartilhamentos, mostrando bom engajamento em política. A mediana de views dos reels foi 33.835.",
       "actions": [
-        "Continue investindo em reels com temas políticos fortes.",
-        "Publique em horários próximos às 10h para aproveitar maior audiência.",
-        "Estimule compartilhamentos com chamadas diretas.",
-        "Analise o conteúdo do post de maior sucesso para replicar o formato."
+        "Produza mais reels com temas políticos similares.",
+        "Aposte em formatos que gerem compartilhamentos.",
+        "Monitore o desempenho dos reels para ajustar conteúdos."
       ],
       "posts": [
-        "DhLBrKyMrXL",
-        "DhK6RGHtxDH",
-        "DhL3QqoB39t"
+        "DhOCp8xNmDw"
       ]
     },
     {
       "title": "O que não funcionou",
-      "status": "warn",
-      "status_label": "Ajustar",
-      "diagnosis": "Apesar do alto número de views e shares, os comentários caíram 28,4% e o engajamento em saves, embora alto, precisa ser mantido. O post 'Prometeram picanha.' às 16h teve apenas 5.432 views, indicando queda no desempenho em horários tardios.",
+      "status": "bad",
+      "status_label": "Atenção",
+      "diagnosis": "Houve queda forte em shares (-63,4%), comentários (-58,1%) e saves (-47,3%) comparado à média anterior. O segundo reel teve apenas 3.805 views e 42 compartilhamentos.",
       "actions": [
-        "Evite publicar reels em horários com menor audiência, como 16h.",
-        "Incentive mais comentários com perguntas diretas.",
-        "Explore formatos que aumentem a interação além dos shares.",
-        "Monitore o engajamento dos posts menos performáticos para ajustes."
+        "Evite conteúdos que não gerem engajamento.",
+        "Teste novos formatos para aumentar interação.",
+        "Revise horários de postagem para melhor alcance."
       ],
       "posts": [
-        "DhL3QqoB39t"
+        "DhN8p-mSnTl"
       ]
     },
     {
-      "title": "Maior aumento: views",
-      "status": "good",
-      "status_label": "Repetir",
-      "diagnosis": "O aumento de 703% em views foi puxado pelo post 'Prometeram picanha.' (DhLBrKyMrXL) com 1.655.908 views, muito acima da mediana dos reels do dia (141.033).",
+      "title": "Maior queda: Alcance médio diário",
+      "status": "bad",
+      "status_label": "Atenção",
+      "diagnosis": "O alcance médio diário caiu 37,7% para 181.861, indicando menor exposição dos posts.",
       "actions": [
-        "Continue focando em temas políticos relevantes e atuais.",
-        "Aposte em reels com duração próxima a 79 segundos, que tiveram bom desempenho.",
-        "Mantenha a frequência de 3 reels por dia.",
-        "Use dados de pulo e tempo assistido para otimizar vídeos."
+        "Invista em estratégias para ampliar alcance.",
+        "Use hashtags relevantes e atualizadas.",
+        "Explore parcerias para aumentar visibilidade."
       ],
       "posts": [
-        "DhLBrKyMrXL"
+        "DhOCp8xNmDw"
       ]
     },
     {
-      "title": "Maior aumento: shares",
-      "status": "good",
-      "status_label": "Repetir",
-      "diagnosis": "Os shares cresceram 2040%, com destaque para o mesmo post 'Prometeram picanha.' que teve 51.114 compartilhamentos, mostrando forte viralização.",
+      "title": "Maior queda: Contas com interação média diária",
+      "status": "bad",
+      "status_label": "Atenção",
+      "diagnosis": "Contas interagindo caíram 40,5% para 23.718, mostrando menor engajamento geral.",
       "actions": [
-        "Estimule o compartilhamento com chamadas claras.",
-        "Explore temas que gerem debate e compartilhamento.",
-        "Aposte em reels com temas políticos polêmicos.",
-        "Analise os comentários para identificar gatilhos de compartilhamento."
+        "Incentive comentários e compartilhamentos.",
+        "Faça enquetes e perguntas para estimular interação.",
+        "Responda comentários para aumentar engajamento."
       ],
       "posts": [
-        "DhLBrKyMrXL"
+        "DhOCp8xNmDw"
       ]
     }
   ]
