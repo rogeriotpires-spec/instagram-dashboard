@@ -1,0 +1,210 @@
+{
+  "date": "2026-12-23",
+  "weekday": "Qua",
+  "generated": "2026-12-22T19:40:55-03:00",
+  "summary": "Mendonça autoriza inquérito contra Hugo Motta no caso Master; adiamento da reforma tributária pode custar quase um terço da folga fiscal do governo Lula em 2027; Fux diverge de Gilmar no STF e critica proposta sobre decisões monocráticas; plano da Prefeitura do Rio prevê quadruplicar efetivo da Força Municipal e instalar mais 6 mil câmeras; denúncias contra policiais do Batalhão de Choque por tortura na Operação Contenção no RJ.",
+  "agenda": [
+    {
+      "time": "7h",
+      "text": "Atualização política com análise do inquérito autorizado por Mendonça contra Hugo Motta",
+      "source": {
+        "name": "Diário do Poder",
+        "url": "https://diariodopoder.com.br/brasil-e-regioes/xwk-brasil/mendonca-autoriza-inquerito-para-apurar-relacao-entre-motta-e-vorcaro"
+      }
+    },
+    {
+      "time": "8h",
+      "text": "Comentário político sobre o adiamento da reforma tributária e impacto fiscal para o governo Lula",
+      "source": {
+        "name": "CNN Brasil",
+        "url": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/acordo-por-adiamento-da-reforma-tributaria-segue-valido-ate-que-novo-julgamento-seja-marcado-por-fachin/"
+      }
+    }
+  ],
+  "slots": [
+    {
+      "time": "07h",
+      "type": "r",
+      "kind": "Atualização política",
+      "options": [
+        {
+          "title": "Mendonça autoriza inquérito contra Hugo Motta no caso Master",
+          "tone": "contundente",
+          "fact": "O ministro André Mendonça autorizou a Polícia Federal a investigar o presidente da Câmara, Hugo Motta, por suposta relação com o ex-banqueiro Daniel Vorcaro, envolvendo negociação de R$ 22 milhões para compra de área em João Pessoa.",
+          "sources": [
+            {
+              "name": "Diário do Poder",
+              "url": "https://diariodopoder.com.br/brasil-e-regioes/xwk-brasil/mendonca-autoriza-inquerito-para-apurar-relacao-entre-motta-e-vorcaro"
+            }
+          ],
+          "caption": "Mendonça avança na investigação contra Hugo Motta no STF. O que isso significa para a Câmara? Você concorda?",
+          "risk": "baixo",
+          "risk_note": "Fato confirmado, sem acusações criminais definitivas.",
+          "timeline": {
+            "rende": true,
+            "angle": "Análise do impacto político e institucional da investigação autorizada por Mendonça contra Hugo Motta."
+          },
+          "duration": "30",
+          "hooks": [
+            "Mendonça não recua: inquérito contra Hugo Motta autorizado",
+            "O que a investigação no STF pode mudar na política brasileira?"
+          ],
+          "script": "O ministro André Mendonça autorizou inquérito contra Hugo Motta, presidente da Câmara, por suspeitas ligadas ao Banco Master. A investigação revela a força da Justiça contra possíveis esquemas no Legislativo. Qual o futuro político de Motta diante dessa apuração? Envie sua opinião.",
+          "screen_text": [
+            "Mendonça autoriza inquérito contra Hugo Motta\nInvestigação no STF avança\nQual o impacto para a Câmara?"
+          ]
+        },
+        {
+          "title": "Câmara aprova projeto que cria 48 cargos de desembargador nos TRFs",
+          "tone": "contundente",
+          "fact": "A Câmara dos Deputados aprovou projeto de lei que cria 48 cargos de desembargador nos Tribunais Regionais Federais, com voto contrário do Partido Novo; proposta segue para o Senado.",
+          "sources": [
+            {
+              "name": "Gazeta do Povo",
+              "url": "https://www.gazetadopovo.com.br/republica/senado-aprova-criacao-de-48-cargos-de-desembargador-federal-e-mais-de-1-500-cargos-tecnicos/"
+            }
+          ],
+          "caption": "Mais cargos no Judiciário aprovados pela Câmara. Isso fortalece a justiça ou inchamento da máquina? O que você pensa?",
+          "risk": "baixo",
+          "risk_note": "Projeto aprovado, ainda em tramitação no Senado.",
+          "timeline": {
+            "rende": false,
+            "motivo": "Tema relevante, mas não rende artigo longo."
+          },
+          "duration": "30",
+          "hooks": [
+            "Judiciário cresce: 48 novos cargos aprovados",
+            "Expansão do Judiciário: avanço ou desperdício?"
+          ],
+          "script": "A Câmara aprovou a criação de 48 cargos de desembargador nos TRFs, aumentando a estrutura do Judiciário. A proposta enfrenta críticas por ampliar gastos públicos. Você acha que essa expansão é necessária? Participe do debate.",
+          "screen_text": [
+            "Câmara aprova 48 cargos de desembargador\nMais estrutura no Judiciário\nVocê concorda com a ampliação?"
+          ]
+        }
+      ]
+    },
+    {
+      "time": "08h",
+      "type": "r",
+      "kind": "Comentário político",
+      "options": [
+        {
+          "title": "Adiamento da reforma tributária pode custar quase um terço da folga fiscal do governo Lula em 2027",
+          "tone": "contundente",
+          "fact": "O adiamento da reforma tributária para março de 2027 pode consumir quase um terço da folga fiscal do governo Lula em relação à meta de 2027, com impacto estimado em até R$ 11,3 bilhões nas contas públicas.",
+          "sources": [
+            {
+              "name": "CNN Brasil",
+              "url": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/acordo-por-adiamento-da-reforma-tributaria-segue-valido-ate-que-novo-julgamento-seja-marcado-por-fachin/"
+            }
+          ],
+          "caption": "Adiamento da reforma tributária pesa no orçamento do governo Lula. Isso compromete o futuro fiscal do país? Qual sua opinião?",
+          "risk": "baixo",
+          "risk_note": "Dados oficiais do governo e Congresso.",
+          "timeline": {
+            "rende": true,
+            "angle": "Análise do impacto fiscal do adiamento da reforma tributária e riscos para a gestão Lula."
+          },
+          "duration": "30",
+          "hooks": [
+            "Reforma tributária adiada: prejuízo para o Brasil",
+            "Governo Lula perde espaço fiscal com atraso na reforma"
+          ],
+          "script": "O governo Lula sofre com o adiamento da reforma tributária, que pode consumir quase um terço da folga fiscal prevista para 2027. Essa decisão compromete o equilíbrio das contas públicas e mostra a falta de prioridade do atual governo. Você concorda que a reforma é urgente? Envie seu comentário.",
+          "screen_text": [
+            "Reforma tributária adiada\nImpacto fiscal de R$ 11,3 bilhões\nO governo perde folga orçamentária"
+          ]
+        },
+        {
+          "title": "Fux diverge de Gilmar no STF e critica proposta sobre decisões monocráticas",
+          "tone": "contundente",
+          "fact": "O ministro Luiz Fux divergiu de Gilmar Mendes no STF, criticando proposta que limita decisões monocráticas e defendendo que mudanças sejam feitas por emenda regimental; Fux também criticou a gestão de Alexandre de Moraes no inquérito das fake news.",
+          "sources": [
+            {
+              "name": "Gazeta de Alagoas",
+              "url": "https://www.gazetaweb.com/noticias/politica/fux-diverge-de-gilmar-e-vota-contra-limitar-decisoes-individuais-no-stf-966701"
+            }
+          ],
+          "caption": "STF em conflito interno: Fux e Gilmar divergem sobre decisões monocráticas. Isso fortalece ou enfraquece o Judiciário? Qual seu ponto de vista?",
+          "risk": "baixo",
+          "risk_note": "Discussão interna do STF, sem decisão final.",
+          "timeline": {
+            "rende": true,
+            "angle": "Análise da disputa entre ministros do STF e seus reflexos na atuação do tribunal."
+          },
+          "duration": "30",
+          "hooks": [
+            "Conflito no STF: Fux contra Gilmar",
+            "Decisões monocráticas no STF: até onde vão?"
+          ],
+          "script": "No STF, Fux e Gilmar divergem sobre o limite das decisões monocráticas, com críticas à gestão de Moraes. Essa disputa expõe o ativismo judicial e a falta de limites claros na Corte. Você acha que o STF deve ter mais controle? Participe do debate.",
+          "screen_text": [
+            "Fux diverge de Gilmar no STF\nCríticas a decisões monocráticas\nO STF precisa de limites?"
+          ]
+        }
+      ]
+    },
+    {
+      "time": "Noite",
+      "type": "r",
+      "kind": "Perguntas e respostas",
+      "options": [
+        {
+          "title": "Plano da Prefeitura do Rio prevê quadruplicar efetivo da Força Municipal e instalar mais 6 mil câmeras",
+          "tone": "contundente",
+          "fact": "A Prefeitura do Rio lançou o Plano Estratégico de Resposta, Tecnologia e Ordem (Perto), que prevê quadruplicar o efetivo da Força Municipal e instalar mais de 6 mil câmeras de segurança nos próximos dez anos.",
+          "sources": [
+            {
+              "name": "O Globo",
+              "url": "https://oglobo.globo.com/rio/noticia/2026/12/22/plano-de-seguranca-da-prefeitura-do-rio-preve-quadruplicar-efetivo-da-forca-municipal-e-mais-6-mil-cameras.ghtml"
+            }
+          ],
+          "caption": "Plano ambicioso da Prefeitura do Rio para segurança pública. Você acredita que isso vai melhorar a segurança na cidade? Responda.",
+          "risk": "baixo",
+          "risk_note": "Plano oficial da Prefeitura do Rio, sem execução ainda.",
+          "timeline": {
+            "rende": false,
+            "motivo": "Tema para interação e esclarecimento, não para artigo longo."
+          },
+          "duration": "30",
+          "hooks": [
+            "Rio quer quadruplicar Força Municipal",
+            "Mais câmeras para combater a violência"
+          ],
+          "script": "A Prefeitura do Rio anunciou plano para quadruplicar a Força Municipal e instalar mais 6 mil câmeras, buscando combater a violência. Essa iniciativa mostra compromisso com a segurança pública. Você acha que vai funcionar? Envie sua resposta.",
+          "screen_text": [
+            "Plano de segurança do Rio\nMais efetivo e câmeras\nVai melhorar a segurança?"
+          ]
+        },
+        {
+          "title": "Policiais do Batalhão de Choque são denunciados por tortura na Operação Contenção no RJ",
+          "tone": "contundente",
+          "fact": "Cinco policiais militares do Batalhão de Choque foram denunciados pelo Ministério Público do Rio por tortura contra um homem durante a Operação Contenção, considerada a mais letal da história do estado com 122 mortes.",
+          "sources": [
+            {
+              "name": "Folha de S.Paulo",
+              "url": "https://www1.folha.uol.com.br/cotidiano/2026/12/pms-da-operacao-contencao-viram-reus-por-suspeita-de-tortura-vai-se-acostumando-com-cheiro-de-sangue.shtml"
+            }
+          ],
+          "caption": "Denúncias graves contra PMs do Batalhão de Choque no RJ. Isso reforça a necessidade de controle e transparência? Qual sua opinião?",
+          "risk": "baixo",
+          "risk_note": "Denúncia formal, sem condenação definitiva.",
+          "timeline": {
+            "rende": false,
+            "motivo": "Tema para debate e esclarecimento, não para artigo longo."
+          },
+          "duration": "30",
+          "hooks": [
+            "Denúncia contra PMs do Choque no RJ",
+            "Segurança pública sob pressão no Rio"
+          ],
+          "script": "Cinco policiais do Batalhão de Choque foram denunciados por tortura na Operação Contenção, que teve 122 mortos, a mais letal do RJ. A denúncia reforça a necessidade de fiscalização rigorosa da segurança pública. Você concorda? Envie seu comentário.",
+          "screen_text": [
+            "PMs denunciados por tortura\nOperação Contenção no RJ\nÉ preciso mais controle?"
+          ]
+        }
+      ]
+    }
+  ],
+  "excluidos": []
+}
