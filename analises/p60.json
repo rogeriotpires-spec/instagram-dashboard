@@ -1,47 +1,47 @@
 {
-  "generated": "2026-12-22T05:40:39-03:00",
+  "generated": "2026-12-23T05:40:55-03:00",
   "dias": 60,
   "period": {
-    "start": "2026-10-23",
-    "end": "2026-12-21"
+    "start": "2026-10-24",
+    "end": "2026-12-22"
   },
-  "compare": "2026-08-24 a 2026-10-22",
-  "headline": "Nos últimos 60 dias até 21/12/2026, 80 posts geraram 23.403.731 views, queda de 17,2% em relação ao período anterior.",
+  "compare": "2026-08-25 a 2026-10-23",
+  "headline": "Nos últimos 60 dias, o perfil teve 23.433.517 views, queda de 17,4% em relação ao período anterior.",
   "kpis": [
     {
       "label": "Views recebidas pela conta",
-      "value": "23,4 mi",
-      "delta": "−17,2%",
+      "value": "23,43 mi",
+      "delta": "−17,4%",
       "dir": "down"
     },
     {
       "label": "Novos seguidores",
-      "value": "43.480",
-      "delta": "+137,1%",
+      "value": "43.677",
+      "delta": "+135,5%",
       "dir": "up"
     },
     {
       "label": "Deixaram de seguir",
-      "value": "3.431",
-      "delta": "+357,5%",
+      "value": "3.473",
+      "delta": "+352,8%",
       "dir": "down"
     },
     {
       "label": "Compartilhamentos recebidos",
-      "value": "459 mil",
-      "delta": "−3,2%",
+      "value": "458 mil",
+      "delta": "−4,2%",
       "dir": "down"
     },
     {
       "label": "Comentários recebidos",
-      "value": "47.299",
-      "delta": "+50,4%",
+      "value": "47.359",
+      "delta": "+47,7%",
       "dir": "up"
     },
     {
       "label": "Salvamentos recebidos",
-      "value": "65.938",
-      "delta": "+36,5%",
+      "value": "66.208",
+      "delta": "+35,7%",
       "dir": "up"
     }
   ],
@@ -50,11 +50,12 @@
       "title": "O que funcionou",
       "status": "good",
       "status_label": "Repetir",
-      "diagnosis": "O reel DhLBrKyMrXL teve destaque com 1.724.441 views e 51.975 compartilhamentos. Comentários cresceram 50,4%, indicando maior interação.",
+      "diagnosis": "O reel DhLBrKyMrXL \"Prometeram picanha.\" manteve-se como destaque com 1.727.162 views e 52.024 compartilhamentos.",
       "actions": [
-        "Continue investindo em reels políticos.",
-        "Estimule comentários com perguntas.",
-        "Mantenha frequência de postagens consistente."
+        "Continue produzindo reels políticos de impacto.",
+        "Mantenha a frequência de publicações.",
+        "Explore temas que geram engajamento consistente.",
+        "Aposte em vídeos com duração média entre 70 e 130 segundos."
       ],
       "posts": [
         "DhLBrKyMrXL"
@@ -62,42 +63,48 @@
     },
     {
       "title": "O que não funcionou",
-      "status": "warn",
+      "status": "bad",
       "status_label": "Ajustar",
-      "diagnosis": "O alcance médio diário caiu 30,2%, e contas com interação média diária caíram 7,9%, mostrando necessidade de ajustes.",
+      "diagnosis": "Posts como DhQV4uDNYMu e DhF9mF7tlmS tiveram baixa performance, com quase nenhum engajamento.",
       "actions": [
-        "Revise estratégias para ampliar alcance.",
-        "Use hashtags e parcerias para visibilidade.",
-        "Estimule engajamento com chamadas diretas."
+        "Evite repetir conteúdos que não performam.",
+        "Teste novos formatos e temas.",
+        "Ajuste horários de publicação.",
+        "Analise o público para melhor direcionamento."
       ],
       "posts": [
+        "DhQV4uDNYMu",
         "DhF9mF7tlmS"
       ]
-    },
-    {
-      "title": "Maior aumento: Comentários",
-      "status": "good",
-      "status_label": "Repetir",
-      "diagnosis": "Comentários aumentaram 50,4%, com posts como DhEBsYyyMyQ gerando 297 comentários.",
-      "actions": [
-        "Continue criando conteúdos que geram debate.",
-        "Responda comentários para aumentar engajamento.",
-        "Use temas atuais e polêmicos."
-      ],
-      "posts": []
     },
     {
       "title": "Maior aumento: Novos seguidores",
       "status": "good",
       "status_label": "Repetir",
-      "diagnosis": "Novos seguidores cresceram 137,1%, chegando a 43.480 em 59 dias, mostrando boa atração recente.",
+      "diagnosis": "Novos seguidores cresceram 135,5%, com saldo líquido positivo, impulsionando o crescimento do perfil.",
       "actions": [
-        "Mantenha foco em conteúdos que atraem seguidores.",
-        "Use chamadas para seguir o perfil.",
-        "Explore temas de opinião e política."
+        "Continue investindo em conteúdo que atrai seguidores.",
+        "Interaja com a audiência para fidelização.",
+        "Promova o perfil em outras redes sociais.",
+        "Use chamadas para ação para seguir o perfil."
       ],
       "posts": [
-        "DfBOEyBsDWf"
+        "DhJOTHPNwx_"
+      ]
+    },
+    {
+      "title": "Maior queda: Alcance médio diário",
+      "status": "bad",
+      "status_label": "Atenção",
+      "diagnosis": "Alcance médio diário caiu 29,8%, reduzindo a exposição dos posts.",
+      "actions": [
+        "Invista em estratégias para ampliar alcance.",
+        "Publique em horários de maior audiência.",
+        "Use recursos do Instagram para aumentar visibilidade.",
+        "Monitore o alcance para ajustes contínuos."
+      ],
+      "posts": [
+        "DhLBrKyMrXL"
       ]
     }
   ]

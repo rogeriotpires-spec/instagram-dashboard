@@ -1,47 +1,47 @@
 {
-  "generated": "2026-12-22T05:40:39-03:00",
+  "generated": "2026-12-23T05:40:55-03:00",
   "dias": 90,
   "period": {
-    "start": "2026-09-23",
-    "end": "2026-12-21"
+    "start": "2026-09-24",
+    "end": "2026-12-22"
   },
-  "compare": "2026-06-25 a 2026-09-22",
-  "headline": "Nos últimos 90 dias até 21/12/2026, 150 posts geraram 40.790.529 views, aumento de 84,6% em relação ao trimestre anterior.",
+  "compare": "2026-06-26 a 2026-09-23",
+  "headline": "Nos últimos 90 dias, o perfil acumulou 40.852.735 views, aumento de 81,9% em relação ao trimestre anterior.",
   "kpis": [
     {
       "label": "Views recebidas pela conta",
-      "value": "40,79 mi",
-      "delta": "+84,6%",
+      "value": "40,85 mi",
+      "delta": "+81,9%",
       "dir": "up"
     },
     {
       "label": "Novos seguidores",
-      "value": "56.556",
-      "delta": "+975,2%",
+      "value": "56.319",
+      "delta": "+854,1%",
       "dir": "up"
     },
     {
       "label": "Deixaram de seguir",
-      "value": "3.966",
-      "delta": "+1744,7%",
+      "value": "4.013",
+      "delta": "+1667,8%",
       "dir": "down"
     },
     {
       "label": "Compartilhamentos recebidos",
-      "value": "834 mil",
-      "delta": "+736%",
+      "value": "823 mil",
+      "delta": "+628%",
       "dir": "up"
     },
     {
       "label": "Comentários recebidos",
-      "value": "69.103",
-      "delta": "+616%",
+      "value": "69.620",
+      "delta": "+610,3%",
       "dir": "up"
     },
     {
       "label": "Salvamentos recebidos",
       "value": "102 mil",
-      "delta": "+742,1%",
+      "delta": "+681,3%",
       "dir": "up"
     }
   ],
@@ -50,28 +50,31 @@
       "title": "O que funcionou",
       "status": "good",
       "status_label": "Repetir",
-      "diagnosis": "Posts como DhLBrKyMrXL e Dd8pQedtGZL tiveram alto alcance e seguidores ganhos, com crescimento de 975,2% em novos seguidores.",
+      "diagnosis": "O reel DhLBrKyMrXL \"Prometeram picanha.\" foi o post mais visto com 1.727.162 views, além de outros reels com alta performance.",
       "actions": [
-        "Continue investindo em reels e imagens de opinião.",
-        "Aposte em temas políticos e opinativos.",
-        "Mantenha frequência alta de postagens."
+        "Mantenha a produção de reels políticos relevantes.",
+        "Explore temas que geram debates e compartilhamentos.",
+        "Publique em horários estratégicos para maior alcance.",
+        "Continue investindo em vídeos com duração média de 80 a 130 segundos."
       ],
       "posts": [
         "DhLBrKyMrXL",
-        "Dd8pQedtGZL"
+        "DgtByxsNrri"
       ]
     },
     {
       "title": "O que não funcionou",
-      "status": "warn",
+      "status": "bad",
       "status_label": "Ajustar",
-      "diagnosis": "Alguns reels como DhF9mF7tlmS tiveram desempenho muito baixo, com apenas 3 views, indicando conteúdo pouco atrativo.",
+      "diagnosis": "Posts como DhQV4uDNYMu e DhF9mF7tlmS tiveram baixa performance e engajamento quase nulo.",
       "actions": [
-        "Evite conteúdos que não geram interesse.",
-        "Teste novos formatos e temas.",
-        "Ajuste duração e estilo dos vídeos."
+        "Evite repetir conteúdos que não geram engajamento.",
+        "Teste formatos e temas novos.",
+        "Ajuste horários de publicação.",
+        "Analise o público para melhor direcionamento."
       ],
       "posts": [
+        "DhQV4uDNYMu",
         "DhF9mF7tlmS"
       ]
     },
@@ -79,29 +82,29 @@
       "title": "Maior aumento: Compartilhamentos",
       "status": "good",
       "status_label": "Repetir",
-      "diagnosis": "Compartilhamentos cresceram 736%, impulsionados por posts como DhLBrKyMrXL com 51.975 shares.",
+      "diagnosis": "Compartilhamentos subiram 628%, aumentando a viralização do conteúdo.",
       "actions": [
-        "Incentive compartilhamentos com chamadas claras.",
-        "Use temas polêmicos e atuais.",
-        "Crie conteúdos fáceis de compartilhar."
+        "Continue criando conteúdo que estimule compartilhamentos.",
+        "Use chamadas para ação claras.",
+        "Explore temas polêmicos e atuais.",
+        "Aposte em formatos dinâmicos e interativos."
       ],
       "posts": [
         "DhLBrKyMrXL"
       ]
     },
     {
-      "title": "Maior aumento: Salvamentos",
+      "title": "Maior aumento: Comentários",
       "status": "good",
       "status_label": "Repetir",
-      "diagnosis": "Saves aumentaram 742,1%, mostrando maior retenção do público em posts como DhLBrKyMrXL.",
+      "diagnosis": "Comentários aumentaram 610,3%, indicando maior engajamento da audiência.",
       "actions": [
-        "Produza conteúdos que o público queira salvar.",
-        "Incentive o salvamento com chamadas.",
-        "Explore temas educativos e opinativos."
+        "Estimule debates nas legendas.",
+        "Responda comentários para aumentar interação.",
+        "Crie conteúdo que provoque opiniões.",
+        "Aposte em temas que geram discussões."
       ],
-      "posts": [
-        "DhLBrKyMrXL"
-      ]
+      "posts": []
     }
   ]
 }

@@ -1,17 +1,17 @@
 {
-  "generated": "2026-12-22T05:40:39-03:00",
+  "generated": "2026-12-23T05:40:55-03:00",
   "dias": 1,
   "period": {
-    "start": "2026-12-21",
-    "end": "2026-12-21"
+    "start": "2026-12-22",
+    "end": "2026-12-22"
   },
   "compare": "média dos 7 dias anteriores",
-  "headline": "Em 21/12/2026, 2 reels somaram 334.936 views, queda de 33,5% em relação à média da semana anterior.",
+  "headline": "No dia 22/12/2026, o Instagram teve 420.123 views, queda de 19,8% em relação à média da semana anterior.",
   "kpis": [
     {
       "label": "Views recebidas pela conta",
-      "value": "335 mil",
-      "delta": "−33,5%",
+      "value": "420 mil",
+      "delta": "−19,8%",
       "dir": "down"
     },
     {
@@ -28,78 +28,82 @@
     },
     {
       "label": "Compartilhamentos recebidos",
-      "value": "3.743",
-      "delta": "−63,4%",
+      "value": "2.602",
+      "delta": "−75,2%",
       "dir": "down"
     },
     {
       "label": "Comentários recebidos",
-      "value": "253",
-      "delta": "−58,1%",
-      "dir": "down"
+      "value": "668",
+      "delta": "+10,8%",
+      "dir": "up"
     },
     {
-      "label": "Salvamentos recebidos",
-      "value": "571",
-      "delta": "−47,3%",
+      "label": "Alcance médio por dia",
+      "value": "157 mil",
+      "delta": "−48,8%",
       "dir": "down"
     }
   ],
   "cards": [
     {
       "title": "O que funcionou",
-      "status": "warn",
-      "status_label": "Ajustar",
-      "diagnosis": "O post DhOCp8xNmDw teve 63.865 views e 1.215 compartilhamentos, mostrando bom engajamento em política. A mediana de views dos reels foi 33.835.",
+      "status": "good",
+      "status_label": "Repetir",
+      "diagnosis": "O post DhQKTWFNR82 \"HO-HO-HO!\" alcançou 153.148 views e 453 compartilhamentos, com 283 salvamentos, mostrando bom engajamento no formato reel.",
       "actions": [
-        "Produza mais reels com temas políticos similares.",
-        "Aposte em formatos que gerem compartilhamentos.",
-        "Monitore o desempenho dos reels para ajustar conteúdos."
+        "Continue produzindo reels com temas políticos relevantes.",
+        "Mantenha o horário das postagens pela manhã.",
+        "Explore formatos similares ao post de maior sucesso.",
+        "Acompanhe o desempenho dos reels para ajustes rápidos."
       ],
       "posts": [
-        "DhOCp8xNmDw"
+        "DhQKTWFNR82"
       ]
     },
     {
       "title": "O que não funcionou",
       "status": "bad",
-      "status_label": "Atenção",
-      "diagnosis": "Houve queda forte em shares (-63,4%), comentários (-58,1%) e saves (-47,3%) comparado à média anterior. O segundo reel teve apenas 3.805 views e 42 compartilhamentos.",
+      "status_label": "Ajustar",
+      "diagnosis": "O segundo post do dia, código DhQV4uDNYMu, não gerou views nem engajamento, indicando falha na divulgação ou no conteúdo.",
       "actions": [
-        "Evite conteúdos que não gerem engajamento.",
-        "Teste novos formatos para aumentar interação.",
-        "Revise horários de postagem para melhor alcance."
+        "Revise o conteúdo e formato do post DhQV4uDNYMu.",
+        "Evite publicar posts que não geram engajamento.",
+        "Teste horários diferentes para publicação.",
+        "Analise se o tema ou estilo precisa ser ajustado."
       ],
       "posts": [
-        "DhN8p-mSnTl"
+        "DhQV4uDNYMu"
       ]
     },
     {
       "title": "Maior queda: Alcance médio diário",
       "status": "bad",
       "status_label": "Atenção",
-      "diagnosis": "O alcance médio diário caiu 37,7% para 181.861, indicando menor exposição dos posts.",
+      "diagnosis": "O alcance médio diário caiu 48,8%, para 157.337 contas, impactando a visibilidade geral.",
       "actions": [
-        "Invista em estratégias para ampliar alcance.",
-        "Use hashtags relevantes e atualizadas.",
-        "Explore parcerias para aumentar visibilidade."
+        "Invista em conteúdos que ampliem o alcance.",
+        "Use chamadas para ação para aumentar compartilhamentos.",
+        "Explore parcerias para ampliar público.",
+        "Monitore o alcance diariamente para reação rápida."
       ],
       "posts": [
-        "DhOCp8xNmDw"
+        "DhQKTWFNR82"
       ]
     },
     {
-      "title": "Maior queda: Contas com interação média diária",
+      "title": "Maior queda: Compartilhamentos",
       "status": "bad",
-      "status_label": "Atenção",
-      "diagnosis": "Contas interagindo caíram 40,5% para 23.718, mostrando menor engajamento geral.",
+      "status_label": "Ajustar",
+      "diagnosis": "Compartilhamentos caíram 75,2%, afetando a viralização do conteúdo.",
       "actions": [
-        "Incentive comentários e compartilhamentos.",
-        "Faça enquetes e perguntas para estimular interação.",
-        "Responda comentários para aumentar engajamento."
+        "Crie conteúdos mais compartilháveis, como análises polêmicas.",
+        "Incentive seguidores a compartilhar.",
+        "Use formatos dinâmicos e interativos.",
+        "Avalie temas que geram mais compartilhamentos."
       ],
       "posts": [
-        "DhOCp8xNmDw"
+        "DhQKTWFNR82"
       ]
     }
   ]
