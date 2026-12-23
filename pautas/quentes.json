@@ -1,6 +1,78 @@
 {
   "alerts": [
     {
+      "time": "2026-12-23T17:55:38-03:00",
+      "published": "2026-12-23T16:42:00-03:00",
+      "title": "Polícia desarticula grupo suspeito de planejar ataques em Brasília às vésperas da posse de Lula",
+      "fact": "A Agência Brasileira de Inteligência (Abin) e a Polícia Civil do Distrito Federal desarticularam um grupo formado por 15 homens, entre eles um ex-policial militar e um advogado, suspeito de planejar ataques em Brasília às vésperas da posse de Lula. A operação \"Ante Impetum\" cumpriu mandados de busca e apreensão nesta terça-feira, com foco em pessoas fichadas por violência contra a mulher e colecionadores de armas.",
+      "sources": [
+        {
+          "name": "O Popular",
+          "url": "https://opopular.com.br/cidades/operac-o-contra-grupo-suspeito-de-usar-redes-sociais-para-planejar-ataques-em-brasilia-cumpre-mandados-em-goias-1.3494693"
+        },
+        {
+          "name": "ICL Notícias",
+          "url": "https://iclnoticias.com.br/grupo-suspeito-planejar-atentados-brasilia/"
+        }
+      ],
+      "suggestion": "Roteiro para teleprompter, edição das 19h",
+      "hook": "Grupo suspeito de ataques em Brasília é desarticulado antes da posse de Lula",
+      "script": "A polícia desarticulou um grupo suspeito de planejar ataques em Brasília às vésperas da posse de Lula. São 15 homens, entre eles um ex-policial militar e um advogado, alvos de mandados de busca e apreensão. A operação mostra a importância da inteligência para garantir a segurança da posse. Como a segurança pública pode ser reforçada para evitar esses riscos?",
+      "timeline": {
+        "rende": "alto",
+        "angle": "Segurança reforçada antes da posse de Lula, mostrando ação firme contra ameaças"
+      },
+      "image_prompt": "Crie uma ilustração editorial vertical 4:5 (1080x1350), estilo charge política em HQ / graphic novel, traço de nanquim marcado, hachuras e sombreamento chapado, paleta quente e dessaturada. Aparecem agentes da polícia em ação, cumprindo mandados, com expressões firmes e focadas. Ao fundo, o Congresso Nacional e o Palácio do Planalto em sombras. No alto, texto em letras brancas pesadas: \"Polícia desarticula grupo suspeito de ataques em Brasília\". Em destaque amarelo, \"15 homens\" e \"Antes da posse de Lula\". No rodapé, centralizado, em letras pequenas e discretas: \"Siga\" + ícone do Instagram + \"@rogerrio\" + ícone do X + \"@rogerrioX\". Se não puder retratar essas pessoas, use silhuetas reconhecíveis pelo contexto e mantenha o resto da composição."
+    },
+    {
+      "time": "2026-12-23T17:55:38-03:00",
+      "published": "2026-12-23T15:09:00-03:00",
+      "title": "Prefeitura do Rio sanciona lei que cria taxa para turistas a partir de 2027",
+      "fact": "A Prefeitura do Rio sancionou uma lei que institui uma taxa diária para turistas que visitam a cidade a partir de 2027. A cobrança será de R$ 20 para turistas internacionais e R$ 10 para turistas domésticos, com isenção para menores de 18 anos e moradores do estado do Rio de Janeiro.",
+      "sources": [
+        {
+          "name": "Folha de S.Paulo",
+          "url": "https://www1.folha.uol.com.br/cotidiano/2026/12/prefeito-do-rio-sanciona-lei-que-institui-taxa-de-turismo-a-partir-de-2027.shtml"
+        },
+        {
+          "name": "Meia Hora",
+          "url": "https://www.meiahora.com.br/geral/2026/12/7334268-prefeito-do-rio-sanciona-taxa-do-turismo-na-cidade.html"
+        }
+      ],
+      "suggestion": "Texto para arte e teleprompter, edição das 19h",
+      "hook": "Rio cobra taxa de turistas a partir de 2027 para melhorar serviços",
+      "script": "A Prefeitura do Rio sancionou uma lei que cria uma taxa para turistas a partir de 2027. Turistas internacionais pagarão R$ 20 por dia, e os domésticos, R$ 10. Menores de 18 anos e moradores do estado estão isentos. A medida visa melhorar a infraestrutura e os serviços para visitantes. Você concorda com a taxa para garantir mais qualidade no turismo?",
+      "timeline": {
+        "rende": "médio",
+        "angle": "Medida para fortalecer o turismo e a infraestrutura do Rio de Janeiro"
+      },
+      "image_prompt": "Crie uma ilustração editorial vertical 4:5 (1080x1350), estilo charge política em HQ / graphic novel, traço de nanquim marcado, hachuras e sombreamento chapado, paleta quente e dessaturada. Aparece o Cristo Redentor ao fundo, com turistas carregando malas e pagando a taxa em um guichê. No alto, texto branco pesado: \"Rio cria taxa para turistas em 2027\". Em destaque vermelho, \"R$ 20 para internacionais\" e \"R$ 10 para nacionais\". No rodapé, centralizado, em letras pequenas e discretas: \"Siga\" + ícone do Instagram + \"@rogerrio\" + ícone do X + \"@rogerrioX\". Se não puder retratar essas pessoas, use silhuetas reconhecíveis pelo contexto e mantenha o resto da composição."
+    },
+    {
+      "time": "2026-12-23T17:55:38-03:00",
+      "published": "2026-12-23T15:05:01-03:00",
+      "title": "Lula confirma Rui Costa como ministro de Minas e Energia para o quarto mandato",
+      "fact": "O presidente Luiz Inácio Lula da Silva anunciou Rui Costa como ministro de Minas e Energia para seu quarto mandato. A confirmação ocorreu após reunião oficial e faz parte da escolha de petistas para três dos quatro ministérios sediados no Palácio do Planalto.",
+      "sources": [
+        {
+          "name": "Diário do Poder",
+          "url": "https://diariodopoder.com.br/brasil-e-regioes/e10-brasil/lula-escolhe-rui-costa-para-assumir-ministerio-de-minas-e-energia-em-2027"
+        },
+        {
+          "name": "Agência Brasil",
+          "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-anuncia-rui-costa-no-ministerio-de-minas-e-energia"
+        }
+      ],
+      "suggestion": "Roteiro para teleprompter, edição das 19h",
+      "hook": "Rui Costa é confirmado por Lula para Minas e Energia no novo governo",
+      "script": "O presidente Lula confirmou Rui Costa como ministro de Minas e Energia para seu quarto mandato. A escolha reforça a presença do PT em ministérios estratégicos do Palácio do Planalto. A expectativa é que Rui Costa conduza políticas para garantir energia estável e desenvolvimento. Como você avalia essa escolha para o setor energético?",
+      "timeline": {
+        "rende": "médio",
+        "angle": "Reforço do PT em ministérios estratégicos para o novo governo Lula"
+      },
+      "image_prompt": "Crie uma ilustração editorial vertical 4:5 (1080x1350), estilo charge política em HQ / graphic novel, traço de nanquim marcado, hachuras e sombreamento chapado, paleta quente e dessaturada. Aparece Rui Costa em pose confiante, com o Palácio do Planalto ao fundo. No alto, texto branco pesado: \"Lula confirma Rui Costa em Minas e Energia\". Em destaque amarelo, \"Quarto mandato\". No rodapé, centralizado, em letras pequenas e discretas: \"Siga\" + ícone do Instagram + \"@rogerrio\" + ícone do X + \"@rogerrioX\". Se não puder retratar essas pessoas, use silhuetas reconhecíveis pelo contexto e mantenha o resto da composição."
+    },
+    {
       "time": "2026-12-20T17:55:56-03:00",
       "published": "2026-12-20T15:22:04-03:00",
       "title": "Lula anuncia Audo Faleiro como novo chanceler e confirma permanência de três ministros",
@@ -646,88 +718,6 @@
       "timeline": {
         "rende": "alto",
         "angle": "Trump diz que não tomou partido porque Lula pediu, chama a eleição de desgraça e não responde se reconhece a vitória do petista."
-      }
-    },
-    {
-      "time": "2026-10-29T12:38:26-03:00",
-      "title": "Valdemar diz que ninguém aprovou a carta de Flávio e que Bolsonaro não sabia da saída do país",
-      "fact": "Em Brasília, nesta quinta (29), ao visitar Jair Bolsonaro com autorização de Moraes, o presidente do PL, Valdemar Costa Neto, disse: \"Não gostei. Ninguém aprovou a carta do Flávio\". Sobre a viagem, afirmou: \"Nem o Bolsonaro sabia, ninguém sabia, eu também não sabia\". A carta, divulgada na quarta (28), trazia a expressão \"verdadeiro presidente eleito\", trocada depois por \"líder do Brasil\"; Valdemar disse ainda que o objetivo agora é \"tocar o partido para frente\".",
-      "sources": [
-        {
-          "name": "CNN Brasil",
-          "url": "https://www.cnnbrasil.com.br/politica/ninguem-aprovou-carta-de-flavio-e-bolsonaro-nao-sabia-de-fuga-diz-valdemar/"
-        },
-        {
-          "name": "Gazeta do Povo",
-          "url": "https://www.gazetadopovo.com.br/republica/nao-gostei-reage-presidente-pl-carta-flavio-bolsonaro/"
-        },
-        {
-          "name": "Poder360",
-          "url": "https://www.poder360.com.br/poder-eleicoes-2026/valdemar-diz-que-jair-bolsonaro-nao-sabia-de-fuga-de-flavio/"
-        },
-        {
-          "name": "Jovem Pan",
-          "url": "https://jovempan.com.br/politica/valdemar-diz-ter-desaprovado-carta-de-flavio-bolsonaro-nao-gostei/"
-        }
-      ],
-      "suggestion": "Story com enquete ainda hoje (19h) e reel curto amanhã cedo (8h), com o foco em Bolsonaro, que segundo Valdemar não sabia da saída.",
-      "hook": "Valdemar diz que Bolsonaro não sabia de nada.",
-      "script": "O presidente do PL, Valdemar Costa Neto, saiu da visita a Jair Bolsonaro e foi direto: Bolsonaro não sabia da saída do Flávio do país. Nas palavras dele, ninguém sabia, nem ele. Bolsonaro está em prisão domiciliar, sob as regras impostas por Moraes, e a visita só aconteceu com autorização do ministro. Valdemar diz que agora o partido vai tocar para frente. Você acha que a direita consegue se reorganizar até 2028? Responde aqui nos comentários.",
-      "image_prompt": "Crie uma ilustração editorial vertical 4:5 (1080x1350), estilo charge política em HQ / graphic novel, traço de nanquim marcado, hachuras e sombreamento chapado, paleta quente e dessaturada (ocre, marrom, vermelho). Cena: Valdemar Costa Neto, presidente do PL, diante de microfones de jornalistas na entrada de um condomínio em Brasília, expressão séria, braço levantado em gesto de explicação, fundo escuro com textura e a silhueta do Congresso. No alto, em letras condensadas, brancas e pesadas: \"BOLSONARO NÃO SABIA\". Num quadro amarelo no centro: \"VALDEMAR: NINGUÉM SABIA\". Embaixo, com sublinhado vermelho pincelado: \"E agora, direita?\". Selo \"Imagem ilustrativa\" no canto inferior esquerdo. No rodapé, centralizado, em letras pequenas e discretas, em branco com leve transparência: 'Siga' + ícone do Instagram + '@rogerrio' + ícone do X + '@rogerrioX'. Se não puder retratar essas pessoas, use silhuetas reconhecíveis pelo contexto e mantenha o resto da composição.",
-      "style": "ilustracao",
-      "timeline": {
-        "rende": "alto",
-        "angle": "Bolsonaro, segundo o presidente do PL, não sabia da saída de Flávio, e o partido segue em frente."
-      }
-    },
-    {
-      "time": "2026-10-28T18:23:50-03:00",
-      "title": "Nos EUA, Flávio Bolsonaro se apresenta como líder do Brasil e diz que comandará a oposição de fora do país",
-      "fact": "Em comunicado divulgado nesta quarta (28) por Paulo Figueiredo, Flávio Bolsonaro diz: \"Não fugi do Brasil, eu saí pelo Brasil, saí de um regime de exceção para poder ser o líder que o meu povo merece\", agradece a Donald Trump e Javier Milei e afirma que liderará a oposição do exterior; a primeira versão do texto dizia \"verdadeiro presidente eleito\" e foi trocada por \"líder do Brasil\" cerca de uma hora depois. Em nota, a PF diz que a decisão de Moraes sobre os passaportes não autoriza prisão e que isso, por si só, não caracteriza a condição de foragido; a corporação afirma que investiga as circunstâncias do descumprimento das ordens judiciais. O TSE confirmou a vitória de Lula com 51,79% dos votos.",
-      "sources": [
-        {
-          "name": "Poder360",
-          "url": "https://www.poder360.com.br/poder-eleicoes-2026/nos-eua-flavio-diz-ser-o-verdadeiro-presidente-eleito-do-brasil/"
-        },
-        {
-          "name": "Poder360 (nota da PF)",
-          "url": "https://www.poder360.com.br/poder-justica/decisao-de-moraes-nao-autorizava-prisao-de-flavio-diz-pf/"
-        },
-        {
-          "name": "Gazeta do Povo",
-          "url": "https://www.gazetadopovo.com.br/republica/pf-viagem-flavio-eua-nao-caracteriza-fuga-nem-prisao/"
-        }
-      ],
-      "suggestion": "Story com enquete hoje à noite (20h) e reel de reação amanhã cedo (8h), antes da coletiva marcada em Miami.",
-      "hook": "Flávio falou dos EUA: não fugiu, saiu de um regime de exceção.",
-      "script": "Flávio Bolsonaro falou pela primeira vez de fora do país. Em comunicado, ele diz: não fugi do Brasil, saí de um regime de exceção. Agradece a Trump e a Milei e afirma que vai liderar a oposição do exterior. A própria PF reconhece, em nota, que a ordem de Moraes não autorizava prisão e que ele não é foragido. Ou seja, uma ordem sigilosa, expedida minutos depois da eleição, empurrou um senador para fora do país. Você acha que a oposição pode ser liderada de fora? Responde aqui nos comentários.",
-      "image_prompt": "Crie uma ilustração editorial vertical 4:5 (1080x1350), estilo charge política em HQ / graphic novel, traço de nanquim marcado, hachuras e sombreamento chapado, paleta quente e dessaturada (ocre, marrom, vermelho). Cena: Flávio Bolsonaro, senador, de pé diante de um microfone, expressão firme e serena, gesto de mão aberta, com a silhueta de Miami e bandeiras do Brasil ao fundo, fundo escuro com textura. No alto, em letras condensadas, brancas e pesadas: \"NÃO FUGI DO BRASIL\". Num quadro amarelo no centro: \"PF: ORDEM NÃO AUTORIZAVA PRISÃO\". Embaixo, com sublinhado vermelho pincelado: \"Oposição de fora do país?\". Selo \"Imagem ilustrativa\" no canto inferior esquerdo. No rodapé, à direita, em letras pequenas e discretas: 'Siga' + ícone do Instagram + '@rogerrio' + ícone do X + '@rogerrioX'. Se não puder retratar essas pessoas, use silhuetas reconhecíveis pelo contexto e mantenha o resto da composição.",
-      "timeline": {
-        "rende": "Alto: continuação do assunto dominante do dia, com comunicado novo, nota da PF e público cobrando posição.",
-        "angle": "Flávio rebate de fora do país a ideia de fuga, diz que saiu de um regime de exceção e promete liderar a oposição, enquanto a PF afirma que a ordem de Moraes não autorizava prisão."
-      }
-    },
-    {
-      "time": "2026-10-28T10:05:00-03:00",
-      "title": "Flávio Bolsonaro deixa o Brasil e vai aos EUA com a família depois de Moraes mandar reter o passaporte",
-      "fact": "A Migração argentina informou que Flávio Bolsonaro, a mulher e as duas filhas cruzaram a fronteira em Misiones às 22h50 de terça (27/10) e embarcaram às 23h30 num voo privado para Guayaquil, no Equador, com documentação válida. Aliados da família afirmam que ele seguiu para Miami, e a imprensa americana diz que os EUA vão conceder vistos; Paulo Figueiredo, aliado, diz que haverá coletiva em Miami na quinta (29). Moraes havia determinado a retenção dos passaportes de Flávio, e a PF os cancelou depois que não foram entregues; o senador tem cidadania italiana, documento que a PF não pode cancelar.",
-      "sources": [
-        {
-          "name": "Poder360",
-          "url": "https://www.poder360.com.br/poder-internacional/flavio-cruzou-a-fronteira-e-pegou-aviao-para-o-equador-diz-migracao-argentina/"
-        },
-        {
-          "name": "Gazeta do Povo",
-          "url": "https://www.gazetadopovo.com.br/mundo/argentina-flavio-passagem-equador-eua/"
-        }
-      ],
-      "suggestion": "Reel de reação hoje, entre 12h e 14h, e story com a pergunta ao público no começo da noite.",
-      "hook": "Flávio saiu do Brasil, e agora o que importa é o motivo.",
-      "script": "Flávio Bolsonaro deixou o Brasil com a família. A Migração argentina confirma que eles passaram pela fronteira na noite de terça e seguiram de avião para o Equador. Aliados dizem que o destino é Miami, e que haverá coletiva na quinta. Isso depois de Moraes mandar reter o passaporte dele logo após a eleição. Os aliados falam em perseguição política. Ele ainda tem cidadania italiana, que a PF não pode cancelar. O STF fez de um senador um perseguido? Me diz nos comentários.",
-      "image_prompt": "Crie uma ilustração editorial vertical 4:5 (1080x1350), estilo charge política em HQ / graphic novel, traço de nanquim marcado, hachuras e sombreamento chapado, paleta quente e dessaturada (ocre, marrom, vermelho). Cena: Flávio Bolsonaro, senador, de perfil, expressão séria e firme, ao lado de silhuetas da família, olhando para um aeroporto ao fundo, com um avião no céu ao entardecer, fundo escuro com textura. No alto, em letras condensadas, brancas e pesadas: \"FLÁVIO DEIXOU O BRASIL\". Num quadro amarelo no centro: \"PASSAPORTE RETIDO POR ORDEM DE MORAES\". Embaixo, com sublinhado vermelho pincelado: \"Perseguição ou fuga?\". Selo \"Imagem ilustrativa\" no canto inferior esquerdo. No rodapé, à direita, em letras pequenas e discretas: 'Siga' + ícone do Instagram + '@rogerrio' + ícone do X + '@rogerrioX'. Se não puder retratar essas pessoas, use silhuetas reconhecíveis pelo contexto e mantenha o resto da composição.",
-      "timeline": {
-        "rende": "Alto: assunto dominante do dia, com repercussão nacional e internacional e público cobrando posição.",
-        "angle": "Flávio deixou o Brasil depois de a ordem de Moraes reter o passaporte, e os aliados falam em perseguição política enquanto a coletiva em Miami fica marcada para quinta."
       }
     }
   ]
