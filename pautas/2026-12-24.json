@@ -1,0 +1,210 @@
+{
+  "date": "2026-12-24",
+  "weekday": "Qui",
+  "generated": "2026-12-23T19:40:40-03:00",
+  "summary": "Polícia desarticula grupo suspeito de planejar ataques em Brasília às vésperas da posse de Lula; Prefeitura do Rio cria taxa para turistas a partir de 2027; Lula confirma Rui Costa como ministro de Minas e Energia; indiciamento de Paulo Guedes por pirâmide financeira; alerta de onda de calor no Natal; análise do crescimento do perfil de Rogerio Pires.",
+  "agenda": [
+    {
+      "time": "7h",
+      "text": "Análise das notícias do dia com foco em segurança, política e economia",
+      "source": {
+        "name": "Insumos da pauta",
+        "url": ""
+      }
+    },
+    {
+      "time": "8h",
+      "text": "Comentário sobre política regional e nomeações no governo Lula",
+      "source": {
+        "name": "Insumos da pauta",
+        "url": ""
+      }
+    }
+  ],
+  "slots": [
+    {
+      "time": "07h",
+      "type": "r",
+      "kind": "Análise de notícias",
+      "options": [
+        {
+          "title": "PF desarticula grupo suspeito de planejar ataques em Brasília às vésperas da posse de Lula",
+          "tone": "contundente",
+          "fact": "A Polícia Civil do Distrito Federal e a Abin desarticularam grupo de 15 homens, incluindo ex-PM e advogado, que planejavam ataques em Brasília antes da posse de Lula.",
+          "sources": [
+            {
+              "name": "O Popular",
+              "url": "https://opopular.com.br/cidades/operac-o-contra-grupo-suspeito-de-usar-redes-sociais-para-planejar-ataques-em-brasilia-cumpre-mandados-em-goias-1.3494693"
+            }
+          ],
+          "caption": "Grupo armado com ex-PM e advogado planejava ataques em Brasília. Segurança em risco? Sim ou não?",
+          "risk": "baixo",
+          "risk_note": "Fato confirmado por órgãos oficiais, sem acusações criminais definitivas.",
+          "timeline": {
+            "rende": true,
+            "angle": "Análise da ameaça à segurança pública e falhas do governo Lula em controlar radicalizados."
+          },
+          "duration": "30",
+          "hooks": [
+            "Você confia na segurança da posse de Lula?",
+            "O que o governo deveria fazer para evitar ataques?"
+          ],
+          "script": "A Polícia Civil do DF e a Abin desarticularam um grupo suspeito de planejar ataques em Brasília às vésperas da posse de Lula. São 15 homens, entre eles um ex-policial militar e um advogado, com histórico de violência. Essa ameaça expõe a fragilidade do governo petista em garantir segurança na capital federal. Até quando vamos tolerar esse descaso? Envie sua opinião.",
+          "screen_text": [
+            "Grupo suspeito de ataques em Brasília\nSegurança em risco no governo Lula?"
+          ]
+        },
+        {
+          "title": "Indiciamento de Paulo Guedes por atuar como garoto-propaganda de pirâmide financeira",
+          "tone": "contundente",
+          "fact": "A Polícia Federal indiciou o ex-ministro Paulo Guedes por oferta irregular de valores mobiliários em esquema de pirâmide com criptomoedas.",
+          "sources": [
+            {
+              "name": "Estadão",
+              "url": "https://www.estadao.com.br/politica/blog-do-fausto-macedo/pf-indicia-paulo-guedes-por-atuar-como-garoto-propaganda-de-piramide-financeira-com-criptomoedas/"
+            }
+          ],
+          "caption": "PF indiciou Paulo Guedes por pirâmide financeira. Até quando o governo protege esquemas ilegais?",
+          "risk": "baixo",
+          "risk_note": "Indiciamento formal, sem condenação definitiva.",
+          "timeline": {
+            "rende": true,
+            "angle": "Denúncia grave que expõe a fragilidade moral de figuras ligadas ao governo e seus aliados."
+          },
+          "duration": "30",
+          "hooks": [
+            "Você acha que Paulo Guedes deve responder por isso?",
+            "Como o governo protege esses esquemas?"
+          ],
+          "script": "Paulo Guedes, ex-ministro da Economia, foi indiciado pela Polícia Federal por atuar como garoto-propaganda de pirâmide financeira com criptomoedas. A Operação Iznop revelou esquema ilegal que prometia ganhos fáceis. O que isso diz sobre a credibilidade do governo e seus aliados? Vamos discutir.",
+          "screen_text": [
+            "Paulo Guedes indiciado\nPirâmide financeira com criptomoedas?"
+          ]
+        }
+      ]
+    },
+    {
+      "time": "08h",
+      "type": "r",
+      "kind": "Política regional",
+      "options": [
+        {
+          "title": "Lula confirma Rui Costa como ministro de Minas e Energia para o quarto mandato",
+          "tone": "contundente",
+          "fact": "Lula anunciou Rui Costa para o Ministério de Minas e Energia, reforçando a escolha de petistas para cargos estratégicos no governo.",
+          "sources": [
+            {
+              "name": "Diário do Poder",
+              "url": "https://diariodopoder.com.br/brasil-e-regioes/e10-brasil/lula-escolhe-rui-costa-para-assumir-ministerio-de-minas-e-energia-em-2027"
+            }
+          ],
+          "caption": "Rui Costa confirmado no Ministério de Minas e Energia. Mais do mesmo no governo Lula? O que muda?",
+          "risk": "baixo",
+          "risk_note": "Nomeação oficial, sem controvérsias judiciais.",
+          "timeline": {
+            "rende": true,
+            "angle": "Crítica à manutenção do PT em cargos-chave e os impactos para a economia e energia do país."
+          },
+          "duration": "30",
+          "hooks": [
+            "Você confia na gestão de Rui Costa?",
+            "O que o PT vai fazer pela energia do Brasil?"
+          ],
+          "script": "Lula confirmou Rui Costa como ministro de Minas e Energia para seu quarto mandato. A escolha reforça o domínio petista em áreas estratégicas, que já mostraram incompetência e prejuízos para o país. É hora de cobrar responsabilidade e resultados reais. O que você espera desse governo?",
+          "screen_text": [
+            "Rui Costa no Ministério\nMais do mesmo no governo Lula?"
+          ]
+        },
+        {
+          "title": "Prefeitura do Rio sanciona lei que cria taxa para turistas a partir de 2027",
+          "tone": "contundente",
+          "fact": "O Rio de Janeiro instituiu taxa diária para turistas: R$ 20 para internacionais e R$ 10 para nacionais, isentando menores e moradores do estado.",
+          "sources": [
+            {
+              "name": "Folha de S.Paulo",
+              "url": "https://www1.folha.uol.com.br/cotidiano/2026/12/prefeito-do-rio-sanciona-lei-que-institui-taxa-de-turismo-a-partir-de-2027.shtml"
+            }
+          ],
+          "caption": "Taxa para turistas no Rio a partir de 2027. Mais um imposto que pesa no bolso do cidadão?",
+          "risk": "baixo",
+          "risk_note": "Lei sancionada oficialmente, sem contestação judicial até o momento.",
+          "timeline": {
+            "rende": true,
+            "angle": "Análise do impacto da nova taxa para o turismo e a população carioca, com críticas à gestão municipal."
+          },
+          "duration": "30",
+          "hooks": [
+            "Você acha justo cobrar taxa dos turistas?",
+            "Essa medida ajuda ou atrapalha o Rio?"
+          ],
+          "script": "A Prefeitura do Rio sancionou uma lei que cria uma taxa diária para turistas a partir de 2027: R$ 20 para estrangeiros e R$ 10 para brasileiros. Menores e moradores do estado estão isentos. Essa medida pode afastar visitantes e onerar ainda mais o setor turístico, já fragilizado. O que você acha dessa taxa?",
+          "screen_text": [
+            "Taxa para turistas no Rio\nImpacto no turismo e no bolso?"
+          ]
+        }
+      ]
+    },
+    {
+      "time": "Noite",
+      "type": "r",
+      "kind": "Debate ao vivo",
+      "options": [
+        {
+          "title": "Lula assina indulto de Natal e exclui condenados pelo 8 de Janeiro e integrantes de facções",
+          "tone": "contundente",
+          "fact": "Lula assinou indulto de Natal que exclui condenados pelo 8 de Janeiro, integrantes de facções, presos em segurança máxima e condenados por violência contra a mulher.",
+          "sources": [
+            {
+              "name": "CNN Brasil",
+              "url": "https://www.cnnbrasil.com.br/politica/lula-assina-indulto-de-natal-e-deixa-de-fora-condenados-pelo-8-de-janeiro-e-pessoas-ligadas-ao-crime-organizado/"
+            }
+          ],
+          "caption": "Indulto de Natal de Lula exclui condenados por atos golpistas e facções. Justiça seletiva? O que pensa?",
+          "risk": "baixo",
+          "risk_note": "Decreto oficial publicado, sem controvérsias jurídicas.",
+          "timeline": {
+            "rende": true,
+            "angle": "Discussão sobre a seletividade do indulto e seus reflexos para a segurança e a justiça no país."
+          },
+          "duration": "60",
+          "hooks": [
+            "O indulto protege criminosos ou garante direitos?",
+            "Qual o impacto para a segurança pública?"
+          ],
+          "script": "Lula assinou o indulto de Natal que exclui expressamente condenados pelos atos de 8 de janeiro, integrantes de facções, presos em segurança máxima e condenados por violência contra a mulher. Essa medida mostra a seletividade do governo em aplicar a justiça, protegendo aliados e facilitando a impunidade. Vamos debater os impactos dessa decisão para o país. Você concorda com esse indulto?",
+          "screen_text": [
+            "Indulto de Natal de Lula\nJustiça seletiva ou necessária?"
+          ]
+        },
+        {
+          "title": "Alerta máximo para onda de calor no Natal em 16 estados e no Distrito Federal",
+          "tone": "contundente",
+          "fact": "O Inmet emitiu alerta máximo para onda de calor com temperaturas até 39°C no Natal, afetando 16 estados e o Distrito Federal.",
+          "sources": [
+            {
+              "name": "CartaCapital",
+              "url": "https://www.cartacapital.com.br/sociedade/onda-de-calor-df-e-15-estados-devem-esquentar-5oc-acima-da-media/"
+            }
+          ],
+          "caption": "Onda de calor recorde no Natal. Governo preparado para proteger a população? Você acha que sim?",
+          "risk": "baixo",
+          "risk_note": "Alerta meteorológico oficial, sem riscos jurídicos.",
+          "timeline": {
+            "rende": false,
+            "motivo": "Tema de alerta e impacto social, mas não rende artigo longo."
+          },
+          "duration": "30",
+          "hooks": [
+            "Você sente que o governo protege a população no calor?",
+            "Como enfrentar essa crise climática?"
+          ],
+          "script": "O Instituto Nacional de Meteorologia emitiu alerta máximo para uma onda de calor que vai atingir 16 estados e o Distrito Federal no Natal, com temperaturas chegando a 39 graus. O governo tem a obrigação de proteger a população, especialmente os mais vulneráveis. Será que está preparado? Envie sua opinião.",
+          "screen_text": [
+            "Onda de calor recorde no Natal\nGoverno está preparado?"
+          ]
+        }
+      ]
+    }
+  ],
+  "excluidos": []
+}
