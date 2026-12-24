@@ -1,110 +1,112 @@
 {
-  "generated": "2026-12-23T05:40:55-03:00",
+  "generated": "2026-12-24T05:40:48-03:00",
   "dias": 30,
   "period": {
-    "start": "2026-11-23",
-    "end": "2026-12-22"
+    "start": "2026-11-24",
+    "end": "2026-12-23"
   },
-  "compare": "2026-10-24 a 2026-11-22",
-  "headline": "Nos últimos 30 dias, o perfil acumulou 8.539.857 views, queda de 42,7% em relação ao mês anterior.",
+  "compare": "2026-10-25 a 2026-11-23",
+  "headline": "Nos últimos 30 dias, você teve 8.464.075 views, queda de 41,7% em relação ao mês anterior.",
   "kpis": [
     {
       "label": "Views recebidas pela conta",
-      "value": "8,54 mi",
-      "delta": "−42,7%",
+      "value": "8,46 mi",
+      "delta": "−41,7%",
       "dir": "down"
     },
     {
       "label": "Novos seguidores",
-      "value": "12.600",
-      "delta": "−59,5%",
+      "value": "12.768",
+      "delta": "−58,2%",
       "dir": "down"
     },
     {
       "label": "Deixaram de seguir",
-      "value": "1.369",
-      "delta": "−34,9%",
+      "value": "1.364",
+      "delta": "−35,3%",
       "dir": "up"
     },
     {
       "label": "Compartilhamentos recebidos",
       "value": "142 mil",
-      "delta": "−54,9%",
+      "delta": "−53,9%",
       "dir": "down"
     },
     {
       "label": "Comentários recebidos",
-      "value": "21.964",
-      "delta": "−13,5%",
+      "value": "21.760",
+      "delta": "−10%",
       "dir": "down"
     },
     {
       "label": "Salvamentos recebidos",
-      "value": "18.512",
-      "delta": "−61,2%",
+      "value": "18.508",
+      "delta": "−60,4%",
       "dir": "down"
     }
   ],
   "cards": [
     {
       "title": "O que funcionou",
-      "status": "good",
-      "status_label": "Repetir",
-      "diagnosis": "O reel DhLBrKyMrXL \"Prometeram picanha.\" foi destaque com 1.727.162 views e 52.024 compartilhamentos, mantendo o interesse do público.",
+      "status": "warn",
+      "status_label": "Ajustar",
+      "diagnosis": "O post 'Prometeram picanha.' continua sendo o destaque com 1.728.059 views e 52.029 shares. Reels políticos mantêm boa performance, mas a queda geral indica necessidade de ajustes.",
       "actions": [
-        "Continue investindo em reels políticos impactantes.",
-        "Mantenha frequência de publicações consistente.",
-        "Explore temas que geram compartilhamentos e salvamentos.",
-        "Aposte em vídeos com duração entre 70 e 130 segundos."
+        "Mantenha foco em temas políticos relevantes.",
+        "Aumente a frequência de reels para tentar recuperar alcance.",
+        "Aposte em conteúdos que gerem saves e shares.",
+        "Revise estratégias para evitar quedas em engajamento."
       ],
       "posts": [
-        "DhLBrKyMrXL"
+        "DhLBrKyMrXL",
+        "DhEBsYyyMyQ"
       ]
     },
     {
       "title": "O que não funcionou",
       "status": "bad",
-      "status_label": "Ajustar",
-      "diagnosis": "Queda de 61,2% nos salvamentos e 54,9% nos compartilhamentos indica perda de engajamento em parte do conteúdo.",
+      "status_label": "Atenção",
+      "diagnosis": "Houve queda de 53,9% nos shares e 60,4% nos saves, além de 58,2% menos novos seguidores. Alguns posts tiveram desempenho muito baixo, como 'HO-HO-HO!' e 'Gilmar Mendes acusou o golpe!!' (14h).",
       "actions": [
-        "Revise os temas que não geram engajamento.",
-        "Teste novos formatos e estilos.",
-        "Incentive salvamentos e compartilhamentos nas legendas.",
-        "Analise posts com baixa performance para ajustes."
+        "Revise temas e formatos que não geram engajamento.",
+        "Invista em conteúdos que incentivem salvar e compartilhar.",
+        "Ajuste horários de postagem para maior alcance.",
+        "Faça testes A/B para entender preferências do público."
       ],
       "posts": [
         "DhQV4uDNYMu",
+        "DhTHWvdBVjG",
         "DhF9mF7tlmS"
       ]
     },
     {
-      "title": "Maior queda: Novos seguidores",
+      "title": "Maior queda: saves",
       "status": "bad",
       "status_label": "Atenção",
-      "diagnosis": "Novos seguidores caíram 59,5%, reduzindo o crescimento do perfil.",
+      "diagnosis": "Saves caíram 60,4%, prejudicando o engajamento de longo prazo. O post 'Prometeram picanha.' teve 3.627 saves, mas isso não foi suficiente para manter a média.",
       "actions": [
-        "Crie conteúdo mais atrativo para novos seguidores.",
-        "Use chamadas para ação para seguir o perfil.",
-        "Promova o perfil em outras plataformas.",
-        "Analise o perfil do público para ajustes."
-      ],
-      "posts": [
-        "DhJOTHPNwx_"
-      ]
-    },
-    {
-      "title": "Maior queda: Alcance médio diário",
-      "status": "bad",
-      "status_label": "Atenção",
-      "diagnosis": "Alcance médio diário caiu 19,9%, afetando a exposição dos posts.",
-      "actions": [
-        "Invista em conteúdos que ampliem o alcance.",
-        "Aposte em horários de pico para postagens.",
-        "Use recursos do Instagram para maior visibilidade.",
-        "Monitore o alcance para ajustes rápidos."
+        "Crie conteúdos mais úteis e relevantes para incentivar salvar.",
+        "Use chamadas para ação claras para salvar posts.",
+        "Analise quais temas geram mais saves e foque neles.",
+        "Teste formatos que facilitem o salvamento."
       ],
       "posts": [
         "DhLBrKyMrXL"
+      ]
+    },
+    {
+      "title": "Maior queda: new followers",
+      "status": "bad",
+      "status_label": "Atenção",
+      "diagnosis": "Você ganhou 12.768 seguidores em 29 dias, mas isso representa queda de 58,2% em relação ao período anterior. O post 'Agora, bora buscar os 100 mil?' gerou 19 seguidores, mostrando potencial para melhorar.",
+      "actions": [
+        "Produza mais posts de opinião e engajamento.",
+        "Interaja mais com seguidores para fidelizá-los.",
+        "Promova conteúdos que incentivem seguir o perfil.",
+        "Faça parcerias para ampliar alcance e seguidores."
+      ],
+      "posts": [
+        "DhJOTHPNwx_"
       ]
     }
   ]

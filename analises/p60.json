@@ -1,110 +1,116 @@
 {
-  "generated": "2026-12-23T05:40:55-03:00",
+  "generated": "2026-12-24T05:40:48-03:00",
   "dias": 60,
   "period": {
-    "start": "2026-10-24",
-    "end": "2026-12-22"
+    "start": "2026-10-25",
+    "end": "2026-12-23"
   },
-  "compare": "2026-08-25 a 2026-10-23",
-  "headline": "Nos últimos 60 dias, o perfil teve 23.433.517 views, queda de 17,4% em relação ao período anterior.",
+  "compare": "2026-08-26 a 2026-10-24",
+  "headline": "Nos últimos 60 dias, você teve 22.993.453 views, queda de 20,3% em relação ao período anterior.",
   "kpis": [
     {
       "label": "Views recebidas pela conta",
-      "value": "23,43 mi",
-      "delta": "−17,4%",
+      "value": "22,99 mi",
+      "delta": "−20,3%",
       "dir": "down"
     },
     {
       "label": "Novos seguidores",
-      "value": "43.677",
-      "delta": "+135,5%",
+      "value": "43.309",
+      "delta": "+125,7%",
       "dir": "up"
     },
     {
       "label": "Deixaram de seguir",
       "value": "3.473",
-      "delta": "+352,8%",
+      "delta": "+335,8%",
       "dir": "down"
     },
     {
       "label": "Compartilhamentos recebidos",
-      "value": "458 mil",
-      "delta": "−4,2%",
+      "value": "451 mil",
+      "delta": "−7,5%",
       "dir": "down"
     },
     {
       "label": "Comentários recebidos",
-      "value": "47.359",
-      "delta": "+47,7%",
+      "value": "45.936",
+      "delta": "+36,3%",
       "dir": "up"
     },
     {
-      "label": "Salvamentos recebidos",
-      "value": "66.208",
-      "delta": "+35,7%",
-      "dir": "up"
+      "label": "Alcance médio por dia",
+      "value": "124 mil",
+      "delta": "−31,2%",
+      "dir": "down"
     }
   ],
   "cards": [
     {
       "title": "O que funcionou",
-      "status": "good",
-      "status_label": "Repetir",
-      "diagnosis": "O reel DhLBrKyMrXL \"Prometeram picanha.\" manteve-se como destaque com 1.727.162 views e 52.024 compartilhamentos.",
+      "status": "warn",
+      "status_label": "Ajustar",
+      "diagnosis": "O post 'Prometeram picanha.' segue como o maior destaque com 1.728.059 views e 52.029 shares. Reels políticos continuam sendo o formato principal, com mediana de views de 15.364.",
       "actions": [
-        "Continue produzindo reels políticos de impacto.",
-        "Mantenha a frequência de publicações.",
-        "Explore temas que geram engajamento consistente.",
-        "Aposte em vídeos com duração média entre 70 e 130 segundos."
+        "Mantenha foco em reels políticos.",
+        "Aumente a frequência de posts para tentar reverter queda.",
+        "Explore novos temas dentro da política para diversificar.",
+        "Use dados de engajamento para ajustar conteúdos."
       ],
       "posts": [
-        "DhLBrKyMrXL"
+        "DhLBrKyMrXL",
+        "DgtByxsNrri",
+        "De8Q_S9MAJt"
       ]
     },
     {
       "title": "O que não funcionou",
-      "status": "bad",
+      "status": "warn",
       "status_label": "Ajustar",
-      "diagnosis": "Posts como DhQV4uDNYMu e DhF9mF7tlmS tiveram baixa performance, com quase nenhum engajamento.",
+      "diagnosis": "Apesar de crescimento em comentários (+36,3%) e saves (+30,2%), o alcance médio diário caiu 31,2% e contas com interação 12,5%, indicando que o público está menos exposto ao conteúdo.",
       "actions": [
-        "Evite repetir conteúdos que não performam.",
-        "Teste novos formatos e temas.",
-        "Ajuste horários de publicação.",
-        "Analise o público para melhor direcionamento."
+        "Revise estratégias para aumentar alcance orgânico.",
+        "Invista em interações para melhorar engajamento.",
+        "Teste novos horários e formatos para ampliar alcance.",
+        "Aposte em conteúdos que gerem compartilhamentos."
       ],
       "posts": [
         "DhQV4uDNYMu",
+        "DhTHWvdBVjG",
         "DhF9mF7tlmS"
       ]
     },
     {
-      "title": "Maior aumento: Novos seguidores",
+      "title": "Maior aumento: new followers",
       "status": "good",
       "status_label": "Repetir",
-      "diagnosis": "Novos seguidores cresceram 135,5%, com saldo líquido positivo, impulsionando o crescimento do perfil.",
+      "diagnosis": "Você ganhou 43.309 novos seguidores em 59 dias, aumento de 125,7%, com destaque para posts de opinião como 'Flávio Livre.' com 284 seguidores ganhos.",
       "actions": [
-        "Continue investindo em conteúdo que atrai seguidores.",
-        "Interaja com a audiência para fidelização.",
-        "Promova o perfil em outras redes sociais.",
-        "Use chamadas para ação para seguir o perfil."
+        "Continue produzindo posts de opinião.",
+        "Engaje seguidores com respostas e interações.",
+        "Promova conteúdos que incentivem seguir o perfil.",
+        "Aposte em formatos que gerem identificação."
       ],
       "posts": [
+        "DfBOEyBsDWf",
+        "DgFjjHAt7c_",
         "DhJOTHPNwx_"
       ]
     },
     {
-      "title": "Maior queda: Alcance médio diário",
+      "title": "Maior queda: alcance médio diário",
       "status": "bad",
       "status_label": "Atenção",
-      "diagnosis": "Alcance médio diário caiu 29,8%, reduzindo a exposição dos posts.",
+      "diagnosis": "O alcance médio diário caiu 31,2%, impactando a exposição dos posts. Isso pode limitar o crescimento futuro e engajamento.",
       "actions": [
-        "Invista em estratégias para ampliar alcance.",
-        "Publique em horários de maior audiência.",
-        "Use recursos do Instagram para aumentar visibilidade.",
-        "Monitore o alcance para ajustes contínuos."
+        "Aumente uso de hashtags relevantes.",
+        "Interaja mais com seguidores para ampliar alcance.",
+        "Considere impulsionamento pago para posts estratégicos.",
+        "Ajuste temas para refletir interesses atuais do público."
       ],
       "posts": [
-        "DhLBrKyMrXL"
+        "DhLBrKyMrXL",
+        "DgtByxsNrri"
       ]
     }
   ]

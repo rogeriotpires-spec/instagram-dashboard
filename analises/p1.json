@@ -1,17 +1,17 @@
 {
-  "generated": "2026-12-23T05:40:55-03:00",
+  "generated": "2026-12-24T05:40:48-03:00",
   "dias": 1,
   "period": {
-    "start": "2026-12-22",
-    "end": "2026-12-22"
+    "start": "2026-12-23",
+    "end": "2026-12-23"
   },
   "compare": "média dos 7 dias anteriores",
-  "headline": "No dia 22/12/2026, o Instagram teve 420.123 views, queda de 19,8% em relação à média da semana anterior.",
+  "headline": "No dia 23/12/2026, você teve 122.841 views, queda de 78,5% em relação à média dos 7 dias anteriores.",
   "kpis": [
     {
       "label": "Views recebidas pela conta",
-      "value": "420 mil",
-      "delta": "−19,8%",
+      "value": "123 mil",
+      "delta": "−78,5%",
       "dir": "down"
     },
     {
@@ -28,82 +28,85 @@
     },
     {
       "label": "Compartilhamentos recebidos",
-      "value": "2.602",
-      "delta": "−75,2%",
+      "value": "1.535",
+      "delta": "−85,7%",
       "dir": "down"
     },
     {
       "label": "Comentários recebidos",
-      "value": "668",
-      "delta": "+10,8%",
-      "dir": "up"
+      "value": "228",
+      "delta": "−66,6%",
+      "dir": "down"
     },
     {
       "label": "Alcance médio por dia",
-      "value": "157 mil",
-      "delta": "−48,8%",
+      "value": "45.877",
+      "delta": "−85,9%",
       "dir": "down"
     }
   ],
   "cards": [
     {
       "title": "O que funcionou",
-      "status": "good",
-      "status_label": "Repetir",
-      "diagnosis": "O post DhQKTWFNR82 \"HO-HO-HO!\" alcançou 153.148 views e 453 compartilhamentos, com 283 salvamentos, mostrando bom engajamento no formato reel.",
+      "status": "warn",
+      "status_label": "Ajustar",
+      "diagnosis": "O post 'Gilmar Mendes acusou o golpe!!' às 18h gerou 15.296 views, 241 shares e 58 saves, mostrando bom engajamento apesar da queda geral. O outro post do mesmo tema às 14h teve desempenho muito baixo, indicando necessidade de ajuste no horário ou formato.",
       "actions": [
-        "Continue produzindo reels com temas políticos relevantes.",
-        "Mantenha o horário das postagens pela manhã.",
-        "Explore formatos similares ao post de maior sucesso.",
-        "Acompanhe o desempenho dos reels para ajustes rápidos."
+        "Analise horários de postagem para evitar baixa visibilidade.",
+        "Invista em conteúdos semelhantes ao post das 18h.",
+        "Teste variações no formato do reel para aumentar retenção.",
+        "Monitore desempenho em tempo real para ajustes rápidos."
       ],
       "posts": [
-        "DhQKTWFNR82"
+        "DhTiyk_BilW",
+        "DhTHWvdBVjG"
       ]
     },
     {
       "title": "O que não funcionou",
       "status": "bad",
-      "status_label": "Ajustar",
-      "diagnosis": "O segundo post do dia, código DhQV4uDNYMu, não gerou views nem engajamento, indicando falha na divulgação ou no conteúdo.",
+      "status_label": "Atenção",
+      "diagnosis": "Houve queda severa em todos os indicadores: shares caíram 85,7%, saves 80,6%, comments 66,6%, alcance médio 85,9% e contas com interação 78,5%. O post das 14h teve praticamente zero alcance e engajamento.",
       "actions": [
-        "Revise o conteúdo e formato do post DhQV4uDNYMu.",
-        "Evite publicar posts que não geram engajamento.",
-        "Teste horários diferentes para publicação.",
-        "Analise se o tema ou estilo precisa ser ajustado."
+        "Evite postar em horários de baixa audiência.",
+        "Revise conteúdo para garantir relevância e apelo.",
+        "Aumente frequência de posts para manter engajamento.",
+        "Use chamadas mais fortes para ação nos reels."
       ],
       "posts": [
-        "DhQV4uDNYMu"
+        "DhTHWvdBVjG"
       ]
     },
     {
-      "title": "Maior queda: Alcance médio diário",
+      "title": "Maior queda: alcance médio diário",
       "status": "bad",
       "status_label": "Atenção",
-      "diagnosis": "O alcance médio diário caiu 48,8%, para 157.337 contas, impactando a visibilidade geral.",
+      "diagnosis": "O alcance médio diário caiu 85,9%, impactando diretamente views e engajamento. Isso indica que o conteúdo não está sendo entregue para o público esperado.",
       "actions": [
-        "Invista em conteúdos que ampliem o alcance.",
-        "Use chamadas para ação para aumentar compartilhamentos.",
-        "Explore parcerias para ampliar público.",
-        "Monitore o alcance diariamente para reação rápida."
+        "Reforce uso de hashtags relevantes.",
+        "Interaja mais com seguidores para aumentar alcance orgânico.",
+        "Considere impulsionamento pago para posts estratégicos.",
+        "Ajuste temas para refletir interesses atuais do público."
       ],
       "posts": [
-        "DhQKTWFNR82"
+        "DhTiyk_BilW",
+        "DhTHWvdBVjG"
       ]
     },
     {
-      "title": "Maior queda: Compartilhamentos",
+      "title": "Maior queda: shares",
       "status": "bad",
-      "status_label": "Ajustar",
-      "diagnosis": "Compartilhamentos caíram 75,2%, afetando a viralização do conteúdo.",
+      "status_label": "Atenção",
+      "diagnosis": "Compartilhamentos caíram 85,7%, prejudicando a viralização do conteúdo. O post mais compartilhado teve 241 shares, mas o outro não gerou nenhum.",
       "actions": [
-        "Crie conteúdos mais compartilháveis, como análises polêmicas.",
-        "Incentive seguidores a compartilhar.",
-        "Use formatos dinâmicos e interativos.",
-        "Avalie temas que geram mais compartilhamentos."
+        "Crie conteúdos com apelo emocional ou informativo forte.",
+        "Inclua chamadas claras para compartilhar.",
+        "Analise concorrentes para identificar formatos virais.",
+        "Teste formatos interativos para aumentar compartilhamentos."
       ],
       "posts": [
-        "DhQKTWFNR82"
+        "DhTiyk_BilW",
+        "DhTHWvdBVjG"
       ]
     }
   ]
