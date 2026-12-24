@@ -1,6 +1,77 @@
 {
   "alerts": [
     {
+      "time": "2026-12-24T17:55:38-03:00",
+      "published": "2026-12-24T15:21:38-03:00",
+      "title": "PGR pede que Fachin reassuma relatoria do caso Master no STF e alerta para risco de anulação das investigações",
+      "fact": "O procurador-geral da República, Paulo Gonet, solicitou que o presidente do STF, Edson Fachin, retire a relatoria do caso Banco Master do ministro André Mendonça. A PGR defende que Fachin assuma definitivamente o caso e alerta para risco de anulação das apurações por questionamentos sobre a imparcialidade do atual relator. O pedido reforça a crise interna no STF e pode impactar processos importantes.",
+      "sources": [
+        {
+          "name": "Portal iG",
+          "url": "https://ultimosegundo.ig.com.br/politica/2026-12-24/caso-master--pgr-pede-que-fachin-reassuma-processos-no-stf.html"
+        },
+        {
+          "name": "Jovem Pan",
+          "url": "https://jovempan.com.br/politica/pgr-pede-que-fachin-reassuma-imediatamente-supervisao-de-todos-os-processos-do-caso-master/"
+        }
+      ],
+      "suggestion": "Roteiro para teleprompter, edição das 20h",
+      "hook": "PGR pede que Fachin reassuma o caso Master no STF para evitar anulação das investigações. O que isso significa para a Justiça?",
+      "script": "A Procuradoria-Geral da República pediu que Edson Fachin reassuma a relatoria do caso Banco Master no STF, retirando do ministro André Mendonça. A PGR alerta para o risco de anulação das investigações por dúvidas sobre a imparcialidade do atual relator. Essa movimentação expõe a crise interna do Supremo e pode afetar processos decisivos. Como isso impacta a segurança jurídica do país? Vamos acompanhar.",
+      "timeline": {
+        "rende": "alto",
+        "angle": "Enfraquecimento da imparcialidade no STF pode comprometer investigações cruciais, reforçando a necessidade de vigilância da direita conservadora sobre o Judiciário."
+      },
+      "image_prompt": "Crie uma ilustração editorial vertical 4:5 (1080x1350), estilo charge política em HQ / graphic novel, traço de nanquim marcado, hachuras e sombreamento chapado, paleta quente e dessaturada. Aparecem Edson Fachin e André Mendonça, ambos ministros do STF, em pose de debate, Fachin com expressão séria e Mendonça com olhar desconfiado. Fundo com o prédio do STF ao entardecer. No alto, texto branco e pesado: \"PGR pede que Fachin reassuma caso Master\". Em quadro vermelho no meio: \"Risco de anulação das investigações\". Embaixo, frase forte sublinhada em vermelho: \"Justiça em xeque no STF\". No rodapé, centralizado, em letras pequenas e discretas: \"Siga\" + ícone do Instagram + \"@rogerrio\" + ícone do X + \"@rogerrioX\". Se não puder retratar essas pessoas, use silhuetas reconhecíveis pelo contexto e mantenha o resto da composição."
+    },
+    {
+      "time": "2026-12-24T17:55:38-03:00",
+      "published": "2026-12-24T16:41:00-03:00",
+      "title": "Moraes reduz penas de mais 57 condenados pelos atos do 8 de Janeiro",
+      "fact": "O ministro Alexandre de Moraes reduziu as penas de 57 condenados pelos ataques de 8 de janeiro de 2023, incluindo Aildo Francisco Lima, que invadiu o STF e sentou na cadeira do ministro. A decisão ocorre em meio a críticas sobre a atuação do STF e o tratamento dado a esses condenados.",
+      "sources": [
+        {
+          "name": "A Tarde",
+          "url": "https://atarde.com.br/politica/moraes-reduz-penas-de-mais-57-condenados-pelo-8-de-janeiro-1413774"
+        },
+        {
+          "name": "Exame",
+          "url": "https://exame.com/brasil/moraes-reduz-penas-de-mais-57-condenados-pelo-8-de-janeiro-na-vespera-de-natal/"
+        }
+      ],
+      "suggestion": "Roteiro para teleprompter, edição das 20h",
+      "hook": "Moraes reduz penas de condenados pelo 8 de janeiro, incluindo invasores do STF. O que isso revela sobre a Justiça?",
+      "script": "O ministro Alexandre de Moraes reduziu as penas de 57 condenados pelos ataques de 8 de janeiro de 2023, entre eles Aildo Francisco Lima, que invadiu o STF e sentou na cadeira do ministro. Essa decisão levanta questionamentos sobre a firmeza da Justiça diante de atos golpistas. Como a direita deve reagir a essa postura do Supremo?",
+      "timeline": {
+        "rende": "alto",
+        "angle": "Decisão do STF mostra fragilidade no combate a atos golpistas, tema sensível para a direita conservadora que defende ordem e respeito à lei."
+      },
+      "image_prompt": "Crie uma ilustração editorial vertical 4:5 (1080x1350), estilo charge política em HQ / graphic novel, traço de nanquim marcado, hachuras e sombreamento chapado, paleta quente e dessaturada. Aparece Alexandre de Moraes com expressão decidida, ao fundo a fachada do STF. No alto, texto branco e pesado: \"Moraes reduz penas do 8 de Janeiro\". Em quadro amarelo: \"57 condenados beneficiados\". Embaixo, frase forte sublinhada em vermelho: \"Justiça branda com golpistas?\". No rodapé, centralizado, em letras pequenas e discretas: \"Siga\" + ícone do Instagram + \"@rogerrio\" + ícone do X + \"@rogerrioX\". Se não puder retratar essas pessoas, use silhuetas reconhecíveis pelo contexto e mantenha o resto da composição."
+    },
+    {
+      "time": "2026-12-24T17:55:38-03:00",
+      "published": "2026-12-24T16:34:00-03:00",
+      "title": "Bolsa Família terá novo calendário de pagamentos em 2027",
+      "fact": "O governo anunciou que o Bolsa Família terá novo calendário de pagamentos a partir de março de 2027, concentrando os depósitos em quatro dias úteis por mês. Haverá período de transição em janeiro e fevereiro, e a organização seguirá pelo final do NIS para agilizar o acesso dos beneficiários.",
+      "sources": [
+        {
+          "name": "Gazeta de Alagoas",
+          "url": "https://www.gazetaweb.com/noticias/brasil/bolsa-familia-governo-divulga-calendario-de-pagamentos-em-2027-967306"
+        },
+        {
+          "name": "Jovem Pan",
+          "url": "https://jovempan.com.br/politica/bolsa-familia-tera-novo-calendario-de-pagamentos-em-2027-confira-as-mudancas/"
+        }
+      ],
+      "suggestion": "Texto para redes sociais e stories, manhã do dia seguinte",
+      "hook": "Bolsa Família terá calendário novo em 2027 para agilizar pagamentos. Veja o que muda para os beneficiários.",
+      "script": "O governo vai concentrar os pagamentos do Bolsa Família em quatro dias úteis por mês a partir de março de 2027, com período de transição nos dois primeiros meses do ano. A mudança mantém a organização pelo final do NIS, facilitando o acesso dos beneficiários. Essa medida busca dar mais eficiência ao programa social, beneficiando milhões de famílias brasileiras. Você já sabe quando vai receber?",
+      "timeline": {
+        "rende": "médio",
+        "angle": "Apresentar a mudança como avanço na organização do programa social, alinhado à gestão eficiente defendida pela direita."
+      }
+    },
+    {
       "time": "2026-12-23T17:55:38-03:00",
       "published": "2026-12-23T16:42:00-03:00",
       "title": "Polícia desarticula grupo suspeito de planejar ataques em Brasília às vésperas da posse de Lula",
@@ -636,88 +707,6 @@
       "timeline": {
         "rende": "medio",
         "angle": "Defesa de Flávio pede ao STF a saída de Moraes do inquérito e cita informação do Santander juntada antes do pedido da PF."
-      }
-    },
-    {
-      "time": "2026-11-02T17:55:28-03:00",
-      "title": "PF investiga ex-agente israelense por papel na saída de Flávio Bolsonaro do Brasil e avalia pedir bloqueio de bens",
-      "fact": "A Polícia Federal apura se um ex-integrante do serviço de inteligência de Israel, identificado como Menachem Booky Halevy, ajudou no trajeto de Flávio Bolsonaro até a Argentina; a reportagem do Fantástico, exibida neste domingo (1º), diz que ele cruzou a fronteira numa van sete minutos antes do veículo ligado a Flávio. A CNN Brasil, citando fontes anônimas de órgãos do governo, diz que a PF avalia pedir ao STF o bloqueio de bens do senador. As próprias reportagens ressalvam que não há prova de que o israelense tenha organizado a saída. Flávio, que apareceu num culto na Flórida, diz que não saiu do Brasil, saiu pelo Brasil.",
-      "sources": [
-        {
-          "name": "CNN Brasil",
-          "url": "https://www.cnnbrasil.com.br/blogs/elijonasmaia/politica/vans-ex-agente-da-mossad-e-jato-estrangeiro-os-detalhes-da-fuga-de-flavio/"
-        },
-        {
-          "name": "Diário Carioca (reportagem do Fantástico)",
-          "url": "https://www.diariocarioca.com/2026/11/02/politica/ex-agente-mossad-investigado-ajuda-flavio-bolsonaro-fuga/"
-        },
-        {
-          "name": "O Hoje",
-          "url": "https://ohoje.com/2026/11/02/flavio-bolsonaro-aparece-em-culto-evangelico-na-florida-em-primeira-aparicao-publica-apos-deixar-o-brasil/"
-        }
-      ],
-      "suggestion": "Story com enquete hoje às 19h30 e reel curto amanhã às 8h, com foco na falta de prova e na resposta de Flávio.",
-      "hook": "Sem prova, a narrativa da fuga já tem ex-agente e bloqueio de bens.",
-      "script": "A narrativa da fuga ganhou um personagem novo: um ex-agente israelense que a PF investiga. Mas as próprias reportagens admitem que não há prova de que ele organizou nada. Flávio responde que não saiu do Brasil, saiu pelo Brasil, e que a decisão contra ele foi tomada com base em mentiras. Agora falam em bloquear os bens de um senador que nem foi condenado. Você acha isso proporcional? Responde aqui nos comentários.",
-      "timeline": {
-        "rende": "alto",
-        "angle": "PF investiga ex-agente israelense na saída de Flávio, mas reportagens admitem que não há prova de que ele organizou a viagem."
-      }
-    },
-    {
-      "time": "2026-10-30T18:23:05-03:00",
-      "title": "Michelle diz que Bolsonaro defende união da direita e rejeita a busca por culpados pela derrota de Flávio",
-      "fact": "Nesta sexta (30), em redes sociais, a senadora eleita Michelle Bolsonaro (PL-DF) escreveu: \"O meu marido ressalta que é momento de união e não de procurar culpados\". Ela disse que Jair Bolsonaro, proibido de usar redes, agradece o empenho dos apoiadores na campanha de Flávio e sente respeito e gratidão por Tarcísio de Freitas, Damares Alves, Nikolas Ferreira e Silas Malafaia, que ela diz estarem sendo atacados. A mensagem vem um dia depois de Valdemar Costa Neto dizer que não gostou da carta de Flávio.",
-      "sources": [
-        {
-          "name": "Gazeta do Povo",
-          "url": "https://www.gazetadopovo.com.br/eleicoes/2026/bolsonaro-defende-uniao-e-rejeita-busca-por-culpados-pela-derrota-de-flavio-diz-michelle/"
-        },
-        {
-          "name": "Jovem Pan",
-          "url": "https://jovempan.com.br/politica/michelle-publica-mensagem-e-diz-que-bolsonaro-defende-uniao-entre-aliados/"
-        }
-      ],
-      "suggestion": "Story com enquete hoje às 19h30 e reel curto amanhã às 8h, com foco na mensagem de união atribuída a Bolsonaro.",
-      "hook": "Bolsonaro pede união da direita, diz Michelle.",
-      "script": "Jair Bolsonaro mandou um recado à direita por meio de Michelle: é momento de união, não de procurar culpados. Segundo ela, ele agradece o sacrifício de cada apoiador na campanha de Flávio e tem respeito e gratidão por Tarcísio, Damares, Nikolas e Malafaia. Michelle pediu que ninguém caia em enganação de quem semeia ódio e divisão. A direita saiu de 48% dos votos e não vai se dividir agora. Você concorda com o pedido de união? Responde aqui nos comentários.",
-      "image_prompt": "Crie uma ilustração editorial vertical 4:5 (1080x1350), estilo charge política em HQ / graphic novel, traço de nanquim marcado, hachuras e sombreamento chapado, paleta quente e dessaturada (ocre, marrom, vermelho). Cena: Michelle Bolsonaro, senadora eleita, de pé diante de um microfone e de um celular erguido, expressão firme e serena, gesto de mão aberta pedindo calma; atrás dela, silhuetas de apoiadores lado a lado com bandeiras do Brasil, fundo escuro com textura e a silhueta do Congresso. No alto, em letras condensadas, brancas e pesadas: \"BOLSONARO PEDE UNIÃO\". Num quadro amarelo no centro: \"MOMENTO DE UNIÃO, NÃO DE PROCURAR CULPADOS\". Num quadro vermelho: \"RECADO VIA MICHELLE\". Embaixo, com sublinhado vermelho pincelado: \"A direita vai ouvir?\". Selo \"Imagem ilustrativa\" no canto inferior esquerdo. No rodapé, centralizado, em letras pequenas e discretas, em branco com leve transparência: 'Siga' + ícone do Instagram + '@rogerrio' + ícone do X + '@rogerrioX'. Se não puder retratar essas pessoas, use silhuetas reconhecíveis pelo contexto e mantenha o resto da composição.",
-      "style": "ilustracao",
-      "timeline": {
-        "rende": "alto",
-        "angle": "Michelle diz que Bolsonaro pede união da direita e rejeita a busca por culpados pela derrota de Flávio."
-      }
-    },
-    {
-      "time": "2026-10-29T18:25:23-03:00",
-      "title": "Trump diz que não tomou partido na eleição do Brasil porque Lula pediu e chama a votação de \"desgraça\"",
-      "fact": "Nesta quinta (29), a jornalistas, Donald Trump disse que Lula lhe pediu para não tomar partido na eleição brasileira e que ele atendeu. Trump afirmou que a eleição foi uma desgraça e uma vergonha para o Brasil, disse que \"o mercado despencou\" e que vai conversar com Lula. Perguntado se reconhece a vitória do petista, não respondeu, e sobre Flávio Bolsonaro disse que ele e a família foram \"tratados de forma muito injusta\".",
-      "sources": [
-        {
-          "name": "Poder360",
-          "url": "https://www.poder360.com.br/poder-eleicoes-2026/lula-me-pediu-para-nao-tomar-lado-nas-eleicoes-no-brasil-diz-trump/"
-        },
-        {
-          "name": "Jovem Pan",
-          "url": "https://jovempan.com.br/mundo/trump-diz-que-nao-tomou-partido-na-eleicao-do-brasil-porque-lula-pediu/"
-        },
-        {
-          "name": "InfoMoney",
-          "url": "https://www.infomoney.com.br/politica/trump-diz-que-conversara-com-lula-e-que-petista-pediu-para-nao-interferir-na-disputa/"
-        },
-        {
-          "name": "CNN Brasil",
-          "url": "https://www.cnnbrasil.com.br/blogs/debora-bergamasco/politica/lula-nao-vai-procurar-mas-aceitara-falar-com-trump/"
-        }
-      ],
-      "suggestion": "Reel curto hoje às 20h ou story com enquete às 19h30, antes de Lula e Trump conversarem.",
-      "hook": "Trump diz que a eleição brasileira foi uma desgraça.",
-      "script": "O presidente dos Estados Unidos, Donald Trump, disse hoje que a eleição brasileira foi uma desgraça e uma vergonha para o Brasil. Ele afirmou que o mercado despencou e que só não tomou partido porque Lula pediu. Perguntado se reconhece a vitória do petista, Trump não respondeu. Disse apenas que vai conversar com Lula. E falou que Flávio Bolsonaro e a família foram tratados de forma muito injusta. Você acha que Trump vai reconhecer o resultado? Responde aqui nos comentários.",
-      "image_prompt": "Crie uma ilustração editorial vertical 4:5 (1080x1350), estilo charge política em HQ / graphic novel, traço de nanquim marcado, hachuras e sombreamento chapado, paleta quente e dessaturada (ocre, marrom, vermelho). Cena: Donald Trump, presidente dos Estados Unidos, de terno escuro e gravata vermelha, diante de microfones de jornalistas ao ar livre, expressão séria, dedo em riste, fundo escuro com textura e a silhueta da Casa Branca. No alto, em letras condensadas, brancas e pesadas: \"TRUMP: ELEIÇÃO FOI UMA DESGRAÇA\". Num quadro amarelo no centro: \"LULA PEDIU PARA EU NÃO TOMAR PARTIDO\". Num quadro vermelho: \"MERCADO DESPENCOU\". Embaixo, com sublinhado vermelho pincelado: \"Ele vai reconhecer o resultado?\". Selo \"Imagem ilustrativa\" no canto inferior esquerdo. No rodapé, à direita, em letras pequenas e discretas, em branco com leve transparência: 'Siga' + ícone do Instagram + '@rogerrio' + ícone do X + '@rogerrioX'. Se não puder retratar essas pessoas, use silhuetas reconhecíveis pelo contexto e mantenha o resto da composição.",
-      "style": "ilustracao",
-      "timeline": {
-        "rende": "alto",
-        "angle": "Trump diz que não tomou partido porque Lula pediu, chama a eleição de desgraça e não responde se reconhece a vitória do petista."
       }
     }
   ]
