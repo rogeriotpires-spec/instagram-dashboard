@@ -1,22 +1,22 @@
 {
-  "collected_at": "2026-12-23T17:35:25-03:00",
-  "generated": "2026-12-23T17:37:57-03:00",
+  "collected_at": "2026-12-23T23:25:56-03:00",
+  "generated": "2026-12-23T23:28:22-03:00",
   "gerador": "ia",
   "modelo": "gpt-4.1-mini",
-  "headline": "Polícia desarticula grupo suspeito de planejar ataques em Brasília às vésperas da posse de Lula; Show de Shakira no Espírito Santo é cancelado após impasses; Lula assina indulto de Natal e exclui condenados pelo 8 de Janeiro e integrantes de facções",
+  "headline": "Lula assina indulto de Natal que exclui presos por atos golpistas e ligados a facções; Marco Aurélio de Carvalho, advogado de Lulinha, será ministro da Justiça no governo Lula 4; Aneel mantém bandeira tarifária verde para janeiro de 2027",
   "top": [
-    "desarticula-planejar-grupo-policia-ataques-vesperas-posse-lu",
-    "shakira-show-espirito-santo-impasses-cancelado",
-    "costa-minas-confirma-rui-ministro-quarto-energia-lula",
-    "atuar-paulo-piramide-financeira-guedes-garoto-indicia-cripto",
-    "janeiro-fora-manter-natal-condenados-indulto-deve-lula"
+    "ministro-marco-lula-justica-lulinha-carvalho-advogado-aureli",
+    "assumir-ministerio-senado-wellington-2027-dias-lideranca-dei",
+    "assina-faccoes-natal-ligados-exclui-golpistas-lula-presos",
+    "dolar-trabuco-economica-sobe-equipe-confirmacao-fecha-bolsa",
+    "verde-aneel-bandeira-2027-tarifaria-janeiro-mantem"
   ],
   "items": [
     {
-      "id": "desarticula-planejar-grupo-policia-ataques-vesperas-posse-lu",
+      "id": "assina-faccoes-natal-ligados-exclui-golpistas-lula-presos",
       "segment": "politica",
-      "title": "Polícia desarticula grupo suspeito de planejar ataques em Brasília às vésperas da posse de Lula",
-      "summary": "O grupo que entrou na mira da Agência Brasileira de Inteligência (Abin) e das Polícia Civil do Distrito Federal pelo suposto planejamento de ataques em Brasília é formado por 15 homens que têm entre 20 a 30 anos. Entre eles, há um CAC (colecionador, atirador desportivo e caçador), um ex-policial militar, um advogado e algumas pessoas fichadas por violência contra a mulher. Eles foram alvos de mandados de busca e apreensão cumpridos nesta terça-feira na Operação \"Ante Impetum\".",
+      "title": "Lula assina indulto de Natal que exclui presos por atos golpistas e ligados a facções",
+      "summary": "O presidente Lula assinou o decreto do indulto de Natal de 2026. O perdão não contempla presos por crimes contra a democracia, incluindo os envolvidos nos atos golpistas de 8 de janeiro e ligados a facções. Também foram excluídos os condenados por crimes financeiros e ligados ao crime organizado.",
       "scores": {
         "cobertura": 10,
         "destaque": 8,
@@ -25,245 +25,6 @@
       },
       "score": 8.3,
       "outlets": [
-        {
-          "name": "O Popular",
-          "url": "https://opopular.com.br/cidades/operac-o-contra-grupo-suspeito-de-usar-redes-sociais-para-planejar-ataques-em-brasilia-cumpre-mandados-em-goias-1.3494693",
-          "camp": "regional",
-          "position": "editoria"
-        },
-        {
-          "name": "ICL Notícias",
-          "url": "https://iclnoticias.com.br/grupo-suspeito-planejar-atentados-brasilia/",
-          "camp": "esquerda",
-          "position": "editoria"
-        },
-        {
-          "name": "Congresso em Foco",
-          "url": "https://www.congressoemfoco.com.br/noticia/132756/posse-de-lula-policia-apreende-explosivos-com-suspeito-em-sp",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "Poder360",
-          "url": "https://www.poder360.com.br/poder-seguranca-publica/policia-faz-operacao-contra-suspeitos-de-planejar-ataques-em-brasilia/",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "Jornal do Commercio",
-          "url": "https://jc.uol.com.br/politica/2026/12/23/operacao-contra-suspeitos-de-planejar-ataques-em-brasilia-prende-dois-homens-um-deles-em-pernambuco.html",
-          "camp": "regional",
-          "position": "editoria"
-        },
-        {
-          "name": "Portal iG",
-          "url": "https://ultimosegundo.ig.com.br/2026-12-23/policia-investiga-plano-de-ataques-antes-da-posse-de-lula.html",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "O Globo",
-          "url": "https://oglobo.globo.com/politica/noticia/2026/12/23/cac-ex-pm-e-supremacistas-o-perfil-do-grupo-alvo-da-policia-e-abin-por-planejar-ataques-em-brasilia.ghtml",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "Folha de S.Paulo",
-          "url": "https://www1.folha.uol.com.br/poder/2026/12/policia-faz-operacao-contra-grupo-suspeito-de-planejar-ataques-na-posse-de-lula.shtml",
-          "camp": "centro-esquerda",
-          "position": "editoria"
-        },
-        {
-          "name": "Correio (Bahia)",
-          "url": "https://www.correio24horas.com.br/brasil/homem-e-preso-com-explosivos-em-casa-suspeito-de-planejar-ataques-durante-posse-de-lula-1226",
-          "camp": "regional",
-          "position": "editoria"
-        },
-        {
-          "name": "G1",
-          "url": "https://g1.globo.com/df/distrito-federal/noticia/2026/12/23/operacao-grupo-acoes-violentas-brasilia.ghtml",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "CBN",
-          "url": "https://cbn.globo.com/brasilia/noticia/2026/12/23/policia-civil-do-df-mira-grupo-suspeito-de-planejar-acoes-violentas-perto-da-posse-de-lula.ghtml",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "JOTA",
-          "url": "https://www.jota.info/justica/operacao-visa-desarticular-grupo-suspeito-de-planejar-ataque-na-posse-de-lula",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "Agência Brasil",
-          "url": "https://agenciabrasil.ebc.com.br/radioagencia-nacional/geral/audio/2026-12/policia-civil-investiga-plano-de-ataques-antes-da-posse-em-2027",
-          "camp": "estatal",
-          "position": "editoria"
-        },
-        {
-          "name": "Gazeta do Povo",
-          "url": "https://www.gazetadopovo.com.br/republica/policia-desmonta-plano-ataques-terroristas-brasilia-vesperas-posse/",
-          "camp": "direita",
-          "position": "editoria"
-        },
-        {
-          "name": "Diário do Poder",
-          "url": "https://diariodopoder.com.br/brasil-e-regioes/csa-brasil/suspeitos-de-planejar-ataques-em-brasilia-sao-presos-em-operacao",
-          "camp": "direita",
-          "position": "editoria"
-        },
-        {
-          "name": "O Tempo",
-          "url": "https://www.otempo.com.br/politica/governo/2026/12/23/policia-faz-operacao-contra-suspeitos-de-planejar-ataques-durante-a-posse-de-lula",
-          "camp": "regional",
-          "position": "editoria"
-        },
-        {
-          "name": "O Povo",
-          "url": "https://www.opovo.com.br/noticias/brasil/2026/12/23/suspeito-de-planejar-ataques-em-brasilia-e-preso-com-fuzil-e-explosivo.html",
-          "camp": "regional",
-          "position": "editoria"
-        },
-        {
-          "name": "BHAZ",
-          "url": "https://bhaz.com.br/noticias/brasil/operacao-mira-15-suspeitos-de-planejar-ataques-perto-da-posse-de-lula-em-mg-e-outros-7-estados/",
-          "camp": "regional",
-          "position": "editoria"
-        },
-        {
-          "name": "R7",
-          "url": "https://www.r7.com/rio-de-janeiro/policia-procura-2-suspeito-de-participacao-na-morte-do-prefeito-de-rio-bonito-23122026/",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "SBT News",
-          "url": "https://sbtnews.sbt.com.br/noticia/politica/operacao-mira-grupo-suspeito-de-planejar-ataque-na-posse-de-lula",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "DW Brasil",
-          "url": "https://www.dw.com/pt-br/o-que-se-sabe-do-grupo-que-planejou-atacar-brasília-na-posse-de-lula/a-80289323?maca=bra-rss-br-all-1030-xml-mrss",
-          "camp": "internacional",
-          "position": "editoria",
-          "via": "coleta"
-        }
-      ],
-      "asymmetry": {
-        "flag": false,
-        "note": ""
-      },
-      "latest_source_at": "2026-12-23T17:18:26-03:00"
-    },
-    {
-      "id": "shakira-show-espirito-santo-impasses-cancelado",
-      "segment": "politica",
-      "title": "Show de Shakira no Espírito Santo é cancelado após impasses",
-      "summary": "Fãs começaram a receber reembolso dos ingressos. Cancelamento ocorre após outro show da cantora ser cancelado em Balneário Camboriú. O show de Shakira em Cariacica, na Grande Vitória (ES), foi cancelado nesta quarta-feira (23).",
-      "scores": {
-        "cobertura": 10,
-        "destaque": 8,
-        "persistencia": 4,
-        "peso_voce": 10
-      },
-      "score": 8.3,
-      "outlets": [
-        {
-          "name": "Veja",
-          "url": "https://veja.abril.com.br/cultura/shakira-tem-mais-um-show-cancelado-no-brasil/",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "Folha de S.Paulo",
-          "url": "https://www1.folha.uol.com.br/ilustrada/2026/12/show-de-shakira-no-espirito-santo-e-cancelado-apos-santa-catarina.shtml",
-          "camp": "centro-esquerda",
-          "position": "editoria"
-        },
-        {
-          "name": "Zero Hora (GZH)",
-          "url": "https://gauchazh.clicrbs.com.br/viral/noticia/2026/12/show-de-shakira-em-balneario-camboriu-sera-cancelado-entenda-impasse-na-organizacao-cmxqtpxff00r001he3xzql1z2.html",
-          "camp": "regional",
-          "position": "editoria"
-        },
-        {
-          "name": "InfoMoney",
-          "url": "https://www.infomoney.com.br/consumo/show-de-shakira-cancelado-em-cariacica-es-veja-detalhes-sobre-reembolsos-ingressos/",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "CBN",
-          "url": "https://cbn.globo.com/brasil/noticia/2026/12/23/fas-de-shakira-comecam-a-receber-reembolso-apos-cancelamento-de-show-no-espirito-santo.ghtml",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "Correio (Bahia)",
-          "url": "https://www.correio24horas.com.br/em-alta/shakira-tem-segundo-show-cancelado-no-brasil-saiba-como-receber-reembolso-dos-ingressos-1226",
-          "camp": "regional",
-          "position": "editoria"
-        },
-        {
-          "name": "BandNews",
-          "url": "https://www.band.com.br/entretenimento/musica/show-de-shakira-no-espirito-santo-e-cancelado-apos-impasses",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "A Tarde",
-          "url": "https://atarde.com.br/musica/mais-um-show-de-shakira-e-cancelado-no-brasil-veja-situacao-em-salvador-1413642",
-          "camp": "regional",
-          "position": "editoria"
-        },
-        {
-          "name": "Metrópoles",
-          "url": "https://www.metropoles.com/entretenimento/apos-balneario-camboriu-show-de-shakira-no-es-tambem-e-cancelado",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "Terra",
-          "url": "https://www.terra.com.br/diversao/gente/onda-de-cancelamentos-fas-tem-ingressos-reembolsados-apos-show-de-shakira-no-espirito-santo-ser-cancelado,533f47950f2ba8fbcd92daf96d5d7b3299mht8g1.html",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "Estado de Minas",
-          "url": "https://www.em.com.br/cultura/2026/12/7559018-show-de-shakira-no-espirito-santo-e-cancelado-apos-santa-catarina.html",
-          "camp": "regional",
-          "position": "editoria"
-        }
-      ],
-      "asymmetry": {
-        "flag": false,
-        "note": ""
-      },
-      "latest_source_at": "2026-12-23T17:30:58-03:00"
-    },
-    {
-      "id": "janeiro-fora-manter-natal-condenados-indulto-deve-lula",
-      "segment": "politica",
-      "title": "Lula assina indulto de Natal e exclui condenados pelo 8 de Janeiro e integrantes de facções",
-      "summary": "Decreto publicado exclui expressamente condenados pelos atos de 8 de janeiro de 2023 e pela trama golpista de 2022. Indulto também não beneficia presos em presídios de segurança máxima e condenados por violência contra a mulher. O presidente Luiz Inácio Lula da Silva (PT) assinou nesta quarta-feira, 23, o indulto de Natal para pessoas condenadas.",
-      "scores": {
-        "cobertura": 10,
-        "destaque": 8,
-        "persistencia": 4,
-        "peso_voce": 10
-      },
-      "score": 8.3,
-      "outlets": [
-        {
-          "name": "CNN Brasil",
-          "url": "https://www.cnnbrasil.com.br/politica/lula-assina-indulto-de-natal-e-deixa-de-fora-condenados-pelo-8-de-janeiro-e-pessoas-ligadas-ao-crime-organizado/",
-          "camp": "centro",
-          "position": "editoria"
-        },
         {
           "name": "UOL",
           "url": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/23/lula-assina-indulto-de-natal-e-confirma-exclusao-de-condenados-pelo-81.ghtm",
@@ -271,15 +32,21 @@
           "position": "editoria"
         },
         {
-          "name": "Estadão",
-          "url": "https://www.estadao.com.br/politica/lula-assina-indulto-de-natal-e-deixa-de-fora-condenados-pelo-8-de-janeiro-e-integrantes-de-faccoes-nprp/",
-          "camp": "centro",
+          "name": "O Dia",
+          "url": "https://odia.ig.com.br/brasil/2026/12/7334407-presidente-lula-assina-indulto-de-natal.html",
+          "camp": "rio",
           "position": "editoria"
         },
         {
-          "name": "ICL Notícias",
-          "url": "https://iclnoticias.com.br/indulto-natal-exclui-bolsonaro-8-de-janeiro/",
+          "name": "CartaCapital",
+          "url": "https://www.cartacapital.com.br/politica/lula-assina-indulto-de-natal-que-exclui-crimes-contra-a-democracia/",
           "camp": "esquerda",
+          "position": "editoria"
+        },
+        {
+          "name": "Meia Hora",
+          "url": "https://www.meiahora.com.br/geral/2026/12/7334428-presidente-lula-assina-decreto-com-indulto-de-natal.html",
+          "camp": "rio",
           "position": "editoria"
         },
         {
@@ -289,35 +56,33 @@
           "position": "editoria"
         },
         {
+          "name": "Exame",
+          "url": "https://exame.com/brasil/lula-assina-indulto-de-natal-e-exclui-condenados-pelo-8-de-janeiro-e-por-crimes-hediondos/",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "Valor Econômico",
+          "url": "https://valor.globo.com/politica/noticia/2026/12/23/lula-assinal-indulto-de-natal-e-deixa-de-fora-presos-por-atos-golpistas-e-ligados-ao-crime-organizado.ghtml",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "Diário do Poder",
+          "url": "https://diariodopoder.com.br/brasil-e-regioes/e12-brasil/lula-assina-indulto-de-natal-e-exclui-condenados-pelo-8-de-janeiro",
+          "camp": "direita",
+          "position": "editoria"
+        },
+        {
           "name": "Gazeta do Povo",
           "url": "https://www.gazetadopovo.com.br/republica/lula-equipara-condenados-pelo-8-de-janeiro-a-lideres-de-faccoes-ao-negar-indulto-de-natal/",
           "camp": "direita",
           "position": "editoria"
         },
         {
-          "name": "Folha de S.Paulo",
-          "url": "https://www1.folha.uol.com.br/poder/2026/12/governo-publica-indulto-de-natal-com-restricao-a-bolsonaro-81-e-integrantes-de-faccoes.shtml",
-          "camp": "centro-esquerda",
-          "position": "editoria"
-        },
-        {
-          "name": "Revista Oeste",
-          "url": "https://revistaoeste.com/politica/indulto-natal-2026-lula-bolsonaro-8-de-janeiro/",
-          "camp": "direita",
-          "position": "editoria",
-          "via": "coleta"
-        },
-        {
-          "name": "Jovem Pan",
-          "url": "https://jovempan.com.br/politica/lula-exclui-do-indulto-de-natal-condenados-pelo-8-de-janeiro-e-por-trafico-de-drogas/",
-          "camp": "direita",
-          "position": "editoria",
-          "via": "coleta"
-        },
-        {
-          "name": "Diário do Poder",
-          "url": "https://diariodopoder.com.br/brasil-e-regioes/e12-brasil/lula-assina-indulto-de-natal-e-exclui-condenados-pelo-8-de-janeiro",
-          "camp": "direita",
+          "name": "Tribuna do Norte",
+          "url": "https://tribunadonorte.com.br/brasil/lula-exclui-crimes-contra-a-democracia-de-indulto-de-natal/",
+          "camp": "regional",
           "position": "editoria",
           "via": "coleta"
         },
@@ -333,14 +98,13 @@
         "flag": false,
         "note": ""
       },
-      "latest_source_at": "2026-12-23T17:19:18-03:00",
-      "desdobramento": "Atualização com manchete nova nas últimas 12 horas. Já tinha saído em 2026-12-21-06h."
+      "latest_source_at": "2026-12-23T20:52:06-03:00"
     },
     {
-      "id": "costa-minas-confirma-rui-ministro-quarto-energia-lula",
-      "segment": "economia",
-      "title": "Lula confirma Rui Costa como ministro de Minas e Energia para o quarto mandato",
-      "summary": "Anúncio foi oficializado após reunião com o presidente Lula. BRASÍLIA , O presidente Luiz Inácio Lula da Silva (PT) anunciou nesta quarta-feira, 23, mais dez ministros do seu quarto mandato na Presidência da República. Ele escolheu petistas para três dos quatro ministérios sediados no Palácio do Planalto.",
+      "id": "ministro-marco-lula-justica-lulinha-carvalho-advogado-aureli",
+      "segment": "politica",
+      "title": "Marco Aurélio de Carvalho, advogado de Lulinha, será ministro da Justiça no governo Lula 4",
+      "summary": "O presidente Lula escolheu Marco Aurélio de Carvalho para o Ministério da Justiça no próximo mandato. Carvalho lidera o Grupo Prerrogativas e defende Fábio Luís Lula da Silva, o Lulinha. O convite foi feito pelo petista nesta semana e o anúncio deve acontecer depois do Natal.",
       "scores": {
         "cobertura": 10,
         "destaque": 8,
@@ -350,211 +114,161 @@
       "score": 8.3,
       "outlets": [
         {
-          "name": "Diário do Poder",
-          "url": "https://diariodopoder.com.br/brasil-e-regioes/e10-brasil/lula-escolhe-rui-costa-para-assumir-ministerio-de-minas-e-energia-em-2027",
-          "camp": "direita",
-          "position": "editoria"
-        },
-        {
-          "name": "Agência Brasil",
-          "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-anuncia-rui-costa-no-ministerio-de-minas-e-energia",
-          "camp": "estatal",
-          "position": "editoria"
-        },
-        {
-          "name": "Jornal do Commercio",
-          "url": "https://jc.uol.com.br/politica/2026/12/23/governo-oficializa-rui-costa-como-ministro-de-minas-e-energia.html",
-          "camp": "regional",
-          "position": "editoria"
-        },
-        {
-          "name": "CartaCapital",
-          "url": "https://www.cartacapital.com.br/politica/lula-anuncia-rui-costa-como-ministro-de-minas-e-energia/",
-          "camp": "esquerda",
-          "position": "editoria"
-        },
-        {
-          "name": "A Tarde",
-          "url": "https://atarde.com.br/politica/loyola-celebra-indicacao-de-rui-costa-para-o-ministerio-de-minas-e-energia-1413647",
-          "camp": "regional",
-          "position": "editoria"
-        },
-        {
-          "name": "Estadão",
-          "url": "https://www.estadao.com.br/politica/governo-oficializa-rui-costa-como-ministro-de-minas-e-energia-no-lula-4/",
+          "name": "R7",
+          "url": "https://noticias.r7.com/brasilia/marco-aurelio-de-carvalho-sera-ministro-da-justica-no-governo-lula-4-23122026/",
           "camp": "centro",
           "position": "editoria"
         },
         {
-          "name": "O Dia",
-          "url": "https://odia.ig.com.br/brasil/2026/12/7334348-lula-anuncia-rui-costa-no-ministerio-de-minas-e-energia.html",
-          "camp": "rio",
+          "name": "Estadão",
+          "url": "https://www.estadao.com.br/politica/marco-aurelio-de-carvalho-sera-ministro-da-justica-no-governo-lula-4/",
+          "camp": "centro",
           "position": "editoria"
         },
         {
-          "name": "JOTA",
-          "url": "https://www.jota.info/executivo/quem-e-rui-costa-ministro-de-minas-e-energia-no-novo-mandato-de-lula",
+          "name": "Gazeta de Alagoas",
+          "url": "https://www.gazetaweb.com/noticias/brasil/lula-bate-martelo-e-marco-aurelio-sera-novo-ministro-da-justica-967092",
+          "camp": "regional",
+          "position": "editoria"
+        },
+        {
+          "name": "Gazeta do Povo",
+          "url": "https://www.gazetadopovo.com.br/republica/lula-escolhe-advogado-de-lulinha-para-comandar-ministerio-da-justica/",
+          "camp": "direita",
+          "position": "editoria"
+        },
+        {
+          "name": "O Antagonista",
+          "url": "https://oantagonista.com.br/brasil/crusoe-advogado-de-lulinha-sera-ministro-da-justica-de-lula/",
+          "camp": "centro-direita",
+          "position": "editoria"
+        },
+        {
+          "name": "Metrópoles",
+          "url": "https://www.metropoles.com/colunas/andreza-matais/alcolumbre-vai-avisar-lula-que-nao-recebera-marco-aurelio-se-ele-for-mj",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "O Globo",
+          "url": "https://oglobo.globo.com/politica/noticia/2026/12/23/advogado-de-lulinha-marco-aurelio-de-carvalho-assumira-ministerio-da-justica.ghtml",
           "camp": "centro",
           "position": "editoria"
         },
         {
           "name": "Brasil 247",
-          "url": "https://www.brasil247.com/poder/conheca-a-trajetoria-de-rui-costa-novo-ministro-de-minas-e-energia/",
+          "url": "https://www.brasil247.com/brasil/lula-decide-escolher-marco-aurelio-para-o-ministerio-da-justica/",
           "camp": "esquerda",
           "position": "editoria"
         },
         {
-          "name": "Congresso em Foco",
-          "url": "https://www.congressoemfoco.com.br/noticia/132783/lula-confirma-rui-costa-como-novo-ministro-de-minas-e-energia",
+          "name": "A Tarde",
+          "url": "https://atarde.com.br/politica/lula-define-advogado-marco-aurelio-de-carvalho-como-futuro-ministro-da-justica-1413694",
+          "camp": "regional",
+          "position": "editoria",
+          "via": "coleta"
+        }
+      ],
+      "asymmetry": {
+        "flag": false,
+        "note": ""
+      },
+      "latest_source_at": "2026-12-23T23:14:12-03:00"
+    },
+    {
+      "id": "verde-aneel-bandeira-2027-tarifaria-janeiro-mantem",
+      "segment": "economia",
+      "title": "Aneel mantém bandeira tarifária verde para janeiro de 2027",
+      "summary": "Aneel anunciou que a conta de luz não terá cobrança adicional em janeiro. A decisão se baseia no volume de chuvas e nos níveis dos reservatórios das hidrelétricas. O ano de 2027 começa sem taxa extra na conta de luz.",
+      "scores": {
+        "cobertura": 10,
+        "destaque": 8,
+        "persistencia": 4,
+        "peso_voce": 10
+      },
+      "score": 8.3,
+      "outlets": [
+        {
+          "name": "Poder360",
+          "url": "https://www.poder360.com.br/poder-energia/conta-de-luz-tera-bandeira-verde-pelo-4o-mes-seguido-em-janeiro/",
           "camp": "centro",
           "position": "editoria"
         },
         {
-          "name": "Jovem Pan",
-          "url": "https://jovempan.com.br/politica/lula-confirma-rui-costa-como-ministro-de-minas-e-energia/",
-          "camp": "direita",
+          "name": "Valor Econômico",
+          "url": "https://valor.globo.com/brasil/noticia/2026/12/23/aneel-mantm-bandeira-verde-e-conta-de-luz-segue-sem-cobrana-adicional-em-janeiro.ghtml",
+          "camp": "centro",
           "position": "editoria"
         },
         {
-          "name": "Folha de Londrina",
-          "url": "https://www.folhadelondrina.com.br/politica/lula-anuncia-rui-costa-no-ministerio-de-minas-e-energia-3330629e.html",
-          "camp": "regional",
-          "position": "editoria"
-        },
-        {
-          "name": "Diário do Nordeste",
-          "url": "https://diariodonordeste.verdesmares.com.br/pontopoder/rui-costa-e-anunciado-como-novo-ministro-de-minas-e-energia-pelo-presidente-lula-1.3813915",
-          "camp": "regional",
-          "position": "editoria"
-        },
-        {
-          "name": "Correio do Povo",
-          "url": "https://www.correiodopovo.com.br/not%C3%ADcias/pol%C3%ADtica/lula-anuncia-rui-costa-no-ministerio-de-minas-e-energia-1.1775298",
-          "camp": "regional",
-          "position": "editoria"
-        },
-        {
-          "name": "Gazeta de Alagoas",
-          "url": "https://www.gazetaweb.com/noticias/brasil/indicado-para-minas-e-energia-rui-costa-agradece-a-lula-pela-confianca-967073",
-          "camp": "regional",
-          "position": "editoria"
-        },
-        {
-          "name": "CBN",
-          "url": "https://cbn.globo.com/politica/noticia/2026/12/23/lula-confirma-que-rui-costa-comandara-ministerio-de-minas-e-energia.ghtml",
+          "name": "R7",
+          "url": "https://noticias.r7.com/economia/conta-de-luz-comeca-2027-sem-cobranca-extra-com-bandeira-verde-em-janeiro-23122026/",
           "camp": "centro",
           "position": "editoria"
         },
         {
           "name": "Terra",
-          "url": "https://www.terra.com.br/noticias/brasil/apos-rui-costa-lula-confirma-novo-lote-de-ministros-para-4-mandato,00fdb255979dea192b611fecd533187e3ltwokjq.html",
+          "url": "https://www.terra.com.br/economia/janeiro-tera-bandeira-tarifaria-verde-sem-custo-extra-na-conta-de-luz,7743440a8962f7be5e0bff77917ddca0ed3ch4hv.html",
           "camp": "centro",
           "position": "editoria"
         },
         {
-          "name": "UOL",
-          "url": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/23/lula-confirma-camilo-gleisi-e-mais-oito-ministros-para-o-quarto-mandato.ghtm",
-          "camp": "centro-esquerda",
+          "name": "Brasil 247",
+          "url": "https://www.brasil247.com/economia/aneel-define-bandeira-verde-e-conta-de-luz-segue-sem-taxa-extra-em-janeiro/",
+          "camp": "esquerda",
           "position": "editoria"
-        }
-      ],
-      "asymmetry": {
-        "flag": false,
-        "note": ""
-      },
-      "latest_source_at": "2026-12-23T17:30:15-03:00"
-    },
-    {
-      "id": "atuar-paulo-piramide-financeira-guedes-garoto-indicia-cripto",
-      "segment": "seguranca",
-      "title": "PF indicia Paulo Guedes por atuar como ‘garoto-propaganda’ de pirâmide financeira com criptomoedas",
-      "summary": "A Polícia Federal no Paraná indiciou nesta quarta-feira, 23, o ex-ministro da Economia Paulo Guedes pelo crime de oferta irregular de valores mobiliários no âmbito da Operação Iznop. A investigação mira a OnilX, empresa que oferecia investimentos com promessa de alta rentabilidade por meio da negociação automatizada de criptomoedas. Para ter acesso completo, acesse o link da matéria e faça o seu cadastro.",
-      "scores": {
-        "cobertura": 10,
-        "destaque": 8,
-        "persistencia": 4,
-        "peso_voce": 10
-      },
-      "score": 8.3,
-      "outlets": [
+        },
         {
-          "name": "Estadão",
-          "url": "https://www.estadao.com.br/politica/blog-do-fausto-macedo/pf-indicia-paulo-guedes-por-atuar-como-garoto-propaganda-de-piramide-financeira-com-criptomoedas/",
+          "name": "CNN Brasil",
+          "url": "https://www.cnnbrasil.com.br/infra/aneel-anuncia-bandeira-verde-para-a-conta-de-luz-de-janeiro/",
           "camp": "centro",
           "position": "editoria"
         },
         {
-          "name": "Portal iG",
-          "url": "https://ultimosegundo.ig.com.br/2026-12-23/pf-indicia-paulo-guedes-por-fraude-com-criptomoedas.html",
+          "name": "Metrópoles",
+          "url": "https://www.metropoles.com/brasil/conta-de-luz-aneel-anuncia-bandeira-tarifaria-verde-para-janeiro",
           "camp": "centro",
           "position": "editoria"
         },
         {
           "name": "Jovem Pan",
-          "url": "https://jovempan.com.br/politica/pf-indicia-paulo-guedes-por-suspeita-de-envolvimento-em-fraudes-com-criptomoedas/",
+          "url": "https://jovempan.com.br/economia/aneel-mantem-bandeira-tarifaria-verde-em-janeiro/",
           "camp": "direita",
           "position": "editoria"
         },
         {
-          "name": "BandNews",
-          "url": "https://www.band.com.br/politica/caso-onilx-pf-indicia-paulo-guedes-fabio-lino-e-outras-13-pessoas",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "Meia Hora",
-          "url": "https://www.meiahora.com.br/geral/2026/12/7334341-pf-indicia-paulo-guedes-por-suspeita-de-fraude-com-criptomoedas.html",
-          "camp": "rio",
-          "position": "editoria"
-        },
-        {
-          "name": "Agência Brasil",
-          "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/pf-indicia-paulo-guedes-por-suspeita-de-fraude-com-criptomoedas",
-          "camp": "estatal",
-          "position": "editoria"
-        },
-        {
-          "name": "Estado de Minas",
-          "url": "https://www.em.com.br/politica/2026/12/7558952-paulo-guedes-e-indiciado-pela-pf-em-investigacao-sobre-fraudes-em-criptomoedas.html",
-          "camp": "regional",
-          "position": "editoria"
-        },
-        {
-          "name": "UOL",
-          "url": "https://noticias.uol.com.br/colunas/leticia-casado/2026/12/23/paulo-guedes-indicia-pf.htm",
+          "name": "Folha de S.Paulo",
+          "url": "https://www1.folha.uol.com.br/mercado/2026/12/aneel-mantem-bandeira-verde-para-contas-de-luz-em-janeiro.shtml",
           "camp": "centro-esquerda",
-          "position": "editoria"
+          "position": "editoria",
+          "via": "coleta"
+        },
+        {
+          "name": "Estadão",
+          "url": "https://www.estadao.com.br/economia/aneel-janeiro-bandeira-tarifaria-verde-sem-custo-extra-conta-luz/",
+          "camp": "centro",
+          "position": "editoria",
+          "via": "coleta"
         },
         {
           "name": "O Dia",
-          "url": "https://odia.ig.com.br/brasil/2026/12/7334335-pf-aponta-paulo-guedes-como-suspeito-de-fraude-com-criptomoedas.html",
+          "url": "https://odia.ig.com.br/economia/2026/12/7334467-com-bandeira-tarifaria-verde-energia-nao-tera-custo-extra-em-janeiro.html",
           "camp": "rio",
-          "position": "editoria"
-        },
-        {
-          "name": "CartaCapital",
-          "url": "https://www.cartacapital.com.br/sociedade/pf-indicia-paulo-guedes-por-crimes-contra-o-sistema-financeiro/",
-          "camp": "esquerda",
-          "position": "editoria"
-        },
-        {
-          "name": "Valor Econômico",
-          "url": "https://valor.globo.com/financas/noticia/2026/12/23/pf-indicia-paulo-guedes-por-suposto-esquema-de-pirmide-financeira-com-criptoativos.ghtml",
-          "camp": "centro",
-          "position": "editoria"
+          "position": "editoria",
+          "via": "coleta"
         }
       ],
       "asymmetry": {
         "flag": false,
         "note": ""
       },
-      "latest_source_at": "2026-12-23T16:35:46-03:00"
+      "latest_source_at": "2026-12-23T23:19:23-03:00"
     },
     {
-      "id": "lei-sanciona-turistas-taxa-2027-prefeitura-partir-rio",
-      "segment": "rio",
-      "title": "Prefeitura do Rio sanciona lei que cria taxa para turistas a partir de 2027",
-      "summary": "Taxa será de R$ 20 por dia para turistas internacionais e R$ 10 para turistas domésticos. Menores de 18 anos e moradores do estado do Rio estão isentos. A Prefeitura do Rio sancionou a lei que cria uma taxa para turistas que visitam a cidade.",
+      "id": "dolar-trabuco-economica-sobe-equipe-confirmacao-fecha-bolsa",
+      "segment": "economia",
+      "title": "Dólar fecha em R$ 5,64 e Bolsa sobe após confirmação da equipe econômica de Trabuco",
+      "summary": "A confirmação dos nomes da equipe econômica do futuro ministro da Fazenda, Luiz Carlos Trabuco, trouxe reação positiva aos mercados. O dólar fechou em R$ 5,64 e o Ibovespa encerrou em alta. A indicação de Samuel Pessôa para a Secretaria de Política Econômica foi bem recebida por investidores.",
       "scores": {
         "cobertura": 10,
         "destaque": 8,
@@ -564,88 +278,50 @@
       "score": 8.3,
       "outlets": [
         {
-          "name": "Folha de S.Paulo",
-          "url": "https://www1.folha.uol.com.br/cotidiano/2026/12/prefeito-do-rio-sanciona-lei-que-institui-taxa-de-turismo-a-partir-de-2027.shtml",
-          "camp": "centro-esquerda",
+          "name": "CNN Brasil",
+          "url": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/o-que-esperar-de-samuel-pessoa-na-equipe-de-trabuco-especialista-detalha-agenda-economica-do-novo-secretario/",
+          "camp": "centro",
           "position": "editoria"
         },
         {
-          "name": "Meia Hora",
-          "url": "https://www.meiahora.com.br/geral/2026/12/7334268-prefeito-do-rio-sanciona-taxa-do-turismo-na-cidade.html",
-          "camp": "rio",
-          "position": "editoria"
-        },
-        {
-          "name": "UOL",
-          "url": "https://noticias.uol.com.br/cotidiano/ultimas-noticias/2026/12/23/rio-sanciona-taxa-de-turismo-de-r-20-por-dia-para-visitantes.ghtm",
-          "camp": "centro-esquerda",
+          "name": "O Globo",
+          "url": "https://oglobo.globo.com/economia/financas/ao-vivo/ibovespa-hoje-acompanhe-bolsa-e-dolar.ghtml",
+          "camp": "centro",
           "position": "editoria"
         },
         {
           "name": "BandNews",
-          "url": "https://www.band.com.br/economia/prefeito-do-rio-sanciona-taxa-do-turismo-na-cidade",
+          "url": "https://www.band.com.br/economia/trabuco-apresenta-nova-equipe-economica-a-lula-no-palacio-da-alvorada",
           "camp": "centro",
           "position": "editoria"
         },
         {
-          "name": "Estadão",
-          "url": "https://www.estadao.com.br/brasil/rio-sanciona-lei-que-cria-taxa-para-turista-veja-como-vai-funcionar/",
+          "name": "Meia Hora",
+          "url": "https://www.meiahora.com.br/geral/2026/12/7334455-dolar-cai-para-rs-564-apos-confirmacao-de-equipe-economica.html",
+          "camp": "rio",
+          "position": "editoria"
+        },
+        {
+          "name": "O Dia",
+          "url": "https://odia.ig.com.br/economia/2026/12/7334417-dolar-registra-leve-baixa-apos-trabuco-confirmar-equipe-economica.html",
+          "camp": "rio",
+          "position": "editoria"
+        },
+        {
+          "name": "Correio Braziliense",
+          "url": "https://www.correiobraziliense.com.br/politica/2026/12/7558903-trabuco-confirma-nomes-da-equipe-economica-de-lula-4-confira.html",
           "camp": "centro",
           "position": "editoria"
         },
         {
-          "name": "CBN",
-          "url": "https://cbn.globo.com/rio-de-janeiro/noticia/2026/12/23/prefeito-do-rio-sanciona-sem-vetos-lei-que-institui-cobranca-de-taxa-de-turismo-na-cidade.ghtml",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "InfoMoney",
-          "url": "https://www.infomoney.com.br/brasil/rio-de-janeiro-cria-taxa-de-ate-r-20-por-diaria-para-turistas-veja-as-regras/",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "BHAZ",
-          "url": "https://bhaz.com.br/noticias/brasil/rio-de-janeiro-tera-taxa-de-ate-r-20-por-dia-para-turistas-em-2027/",
-          "camp": "regional",
-          "position": "editoria"
-        }
-      ],
-      "asymmetry": {
-        "flag": true,
-        "note": "Teve destaque na esquerda e no centro-esquerda (Folha de S.Paulo, UOL) e não apareceu nos portais de direita da coleta."
-      },
-      "latest_source_at": "2026-12-23T17:01:09-03:00"
-    },
-    {
-      "id": "confirmada-nomes-politica-lula-fazenda-secretaria-equipe-eco",
-      "segment": "economia",
-      "title": "Equipe econômica do governo Lula é confirmada com nomes para Fazenda e Secretaria de Política Econômica",
-      "summary": "Luiz Carlos Trabuco será o ministro da Fazenda no próximo governo Lula. Laura Carvalho comandará a Secretaria de Reformas Econômicas. A composição da lista que preparou revela uma tentativa do ex-banqueiro de imprimir maior rigor fiscal à condução da política econômica, sem perder de vista as limitações políticas do petista, inclusive no ajuste das contas públicas.",
-      "scores": {
-        "cobertura": 8.7,
-        "destaque": 6,
-        "persistencia": 4,
-        "peso_voce": 10
-      },
-      "score": 7.4,
-      "outlets": [
-        {
-          "name": "O Globo",
-          "url": "https://oglobo.globo.com/economia/noticia/2026/12/23/quem-e-laura-carvalho-economista-que-vai-integrar-a-equipe-da-fazenda-conheca-o-perfil.ghtml",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "Estado de Minas",
-          "url": "https://www.em.com.br/politica/2026/12/7559040-conheca-o-historico-dos-novos-nomes-da-equipe-economica-do-governo-lula.html",
-          "camp": "regional",
+          "name": "Agência Brasil",
+          "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-cai-para-r-564-apos-confirmacao-de-equipe-economica",
+          "camp": "estatal",
           "position": "editoria"
         },
         {
           "name": "Valor Econômico",
-          "url": "https://valor.globo.com/financas/noticia/2026/12/23/ibovespa-ganha-folego-e-vai-as-maximas-com-equipe-economica-da-fazenda.ghtml",
+          "url": "https://valor.globo.com/financas/noticia/2026/12/23/ibovespa-encerra-em-alta-apos-confirmacao-da-equipe-de-trabuco.ghtml",
           "camp": "centro",
           "position": "editoria"
         },
@@ -657,23 +333,9 @@
           "via": "coleta"
         },
         {
-          "name": "Gazeta do Povo",
-          "url": "https://www.gazetadopovo.com.br/republica/trabuco-confirma-nomes-fazenda-sob-olhar-critico-pt/",
-          "camp": "direita",
-          "position": "editoria",
-          "via": "coleta"
-        },
-        {
-          "name": "SBT News",
-          "url": "https://sbtnews.sbt.com.br/noticia/economia/trabuco-define-cupula-da-fazenda-apos-reuniao-com-lula",
-          "camp": "centro",
-          "position": "editoria",
-          "via": "coleta"
-        },
-        {
-          "name": "CBN",
-          "url": "https://cbn.globo.com/economia/noticia/2026/12/23/trabuco-anuncia-equipe-economica-da-fazenda-apos-reuniao-com-lula.ghtml",
-          "camp": "centro",
+          "name": "Brasil 247",
+          "url": "https://www.brasil247.com/economia/dolar-recua-e-ibovespa-sobe-063-apos-trabuco-anunciar-equipe-economica/",
+          "camp": "esquerda",
           "position": "editoria",
           "via": "coleta"
         }
@@ -682,74 +344,326 @@
         "flag": false,
         "note": ""
       },
-      "latest_source_at": "2026-12-23T17:32:04-03:00"
+      "latest_source_at": "2026-12-23T22:09:59-03:00"
     },
     {
-      "id": "federal-inmet-alerta-onda-calor-distrito-emite-estados",
-      "segment": "ciencia",
-      "title": "Inmet emite alerta máximo para onda de calor em 16 estados e no Distrito Federal",
-      "summary": "O Instituto Nacional de Meteorologia (Inmet) emitiu um aviso de grande perigo, o nível mais alto da sua escala, para uma onda de calor que atinge 16 estados do Nordeste, do Centro-Oeste e do Sudeste, nesta quarta-feira. O alerta foi enviado às 12h25 e vale até as 18h de segunda-feira, dia 28. Segundo o G1, a previsão é de temperaturas 5°C acima da média por mais de cinco dias.",
+      "id": "dez-nivel-graus-calor-21h-rio-acima-36oc",
+      "segment": "rio",
+      "title": "Nível 5 de calor: Rio atinge 36ºC às 21h, mais de dez graus acima normal",
+      "summary": "A quentura é reflexo do nível de calor 5, atingido pela primeira vez nesta quarta-feira. O protocolo também considera a previsão ou a ocorrência de mais dois dias com índices superiores a 40°C por pelo menos quatro horas. Pela primeira vez, a cidade do Rio atingiu o nível 5 de calor, o mais alto da escala de alertas da Defesa Civil.",
       "scores": {
         "cobertura": 10,
         "destaque": 8,
         "persistencia": 4,
-        "peso_voce": 6
+        "peso_voce": 10
       },
-      "score": 7.4,
+      "score": 8.3,
       "outlets": [
         {
-          "name": "CartaCapital",
-          "url": "https://www.cartacapital.com.br/sociedade/onda-de-calor-df-e-15-estados-devem-esquentar-5oc-acima-da-media/",
-          "camp": "esquerda",
-          "position": "editoria"
-        },
-        {
-          "name": "O Povo",
-          "url": "https://www.opovo.com.br/noticias/brasil/2026/12/23/onda-de-calor-df-e-15-estados-devem-esquentar-5c-acima-da-media.html",
-          "camp": "regional",
-          "position": "editoria"
-        },
-        {
-          "name": "CNN Brasil",
-          "url": "https://www.cnnbrasil.com.br/nacional/brasil/onda-de-calor-sufocante-que-vai-varrer-o-natal-em-boa-parte-do-brasil-gera-alerta-vermelho-para-ate-5oc-acima-da-media-em-5-dias/",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "Agência Brasil",
-          "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/onda-de-calor-df-e-15-estados-devem-esquentar-5oc-acima-da-media",
-          "camp": "estatal",
-          "position": "editoria"
-        },
-        {
-          "name": "Estadão",
-          "url": "https://www.estadao.com.br/brasil/inmet-emite-aviso-de-grande-perigo-por-conta-do-calor-intenso-para-sp-e-outros-estados-do-pais-npr/",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
           "name": "Folha de S.Paulo",
-          "url": "https://www1.folha.uol.com.br/cotidiano/2026/12/inmet-emite-alerta-maximo-para-onda-de-calor-em-16-estados-e-no-distrito-federal.shtml",
+          "url": "https://www1.folha.uol.com.br/cotidiano/2026/12/rio-de-janeiro-registra-nivel-5-de-calor-o-mais-alto-na-escala-da-cidade-pela-1a-vez.shtml",
           "camp": "centro-esquerda",
           "position": "editoria"
         },
         {
-          "name": "O Globo",
-          "url": "https://oglobo.globo.com/brasil/noticia/2026/12/23/inmet-emite-alerta-de-grande-perigo-para-ondas-de-calor-em-16-estados-veja-quais.ghtml",
+          "name": "Veja",
+          "url": "https://veja.abril.com.br/brasil/rio-entra-em-calor-5-ultimo-nivel-da-escala-por-temperaturas-extremas/",
           "camp": "centro",
           "position": "editoria"
         },
         {
-          "name": "SBT News",
-          "url": "https://sbtnews.sbt.com.br/noticia/brasil/inmet-emite-alerta-vermelho-de-onda-de-calor-para-17-estados",
+          "name": "Estadão",
+          "url": "https://www.estadao.com.br/brasil/pela-primeira-vez-rio-de-janeiro-entra-no-nivel-de-calor-5-o-mais-alto-da-escala-de-medicao-npr/",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "O Globo",
+          "url": "https://oglobo.globo.com/rio/noticia/2026/12/23/nivel-5-de-calor-rio-atinge-36oc-as-21h-mais-de-dez-acima-normal.ghtml",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "Exame",
+          "url": "https://exame.com/brasil/rio-de-janeiro-atinge-nivel-5-de-calor-pela-primeira-vez-o-mais-alto-da-escala/",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "UOL",
+          "url": "https://noticias.uol.com.br/cotidiano/ultimas-noticias/2026/12/23/rio-atinge-nivel-5-de-calor-pela-primeira-vez-veja-o-que-isso-significa.ghtm",
+          "camp": "centro-esquerda",
+          "position": "editoria"
+        },
+        {
+          "name": "CBN",
+          "url": "https://cbn.globo.com/rio-de-janeiro/noticia/2026/12/23/defesa-civil-emite-alerta-severo-de-calor-nivel-5-no-rio-de-janeiro.ghtml",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "Diário do Rio",
+          "url": "https://diariodorio.com/rio-de-janeiro/2026/12/23/rio-chega-pela-primeira-vez-ao-nivel-5-de-calor-estagio-maximo-de-alerta.html",
+          "camp": "rio",
+          "position": "editoria"
+        },
+        {
+          "name": "Gazeta do Povo",
+          "url": "https://www.gazetadopovo.com.br/brasil/rio-de-janeiro-registra-calor-extremo-e-atinge-nivel-maximo-de-alerta-pela-primeira-vez/",
+          "camp": "direita",
+          "position": "editoria"
+        },
+        {
+          "name": "Valor Econômico",
+          "url": "https://valor.globo.com/brasil/noticia/2026/12/23/rio-atinge-nivel-5-de-calor-pela-primeira-vez-o-mais-alto-da-escala.ghtml",
           "camp": "centro",
           "position": "editoria",
           "via": "coleta"
         },
         {
-          "name": "BandNews",
-          "url": "https://www.band.com.br/nacional/brasil/inmet-emite-alerta-para-onda-de-calor-em-14-estados-e-no-df-veja-lista",
+          "name": "InfoMoney",
+          "url": "https://www.infomoney.com.br/brasil/rio-entra-em-nivel-5-de-calor-pela-primeira-vez-entenda-o-que-isso-significa/",
           "camp": "centro",
+          "position": "editoria",
+          "via": "coleta"
+        }
+      ],
+      "asymmetry": {
+        "flag": true,
+        "note": "Teve destaque na esquerda e no centro-esquerda (Folha de S.Paulo, UOL) e não apareceu nos portais de direita da coleta."
+      },
+      "latest_source_at": "2026-12-23T22:22:55-03:00"
+    },
+    {
+      "id": "bolsonaro-receber-paulo-malafaia-marcelo-stf-autorizacao-sil",
+      "segment": "politica",
+      "title": "Bolsonaro pede autorização ao STF para receber visitas de Silas Malafaia e padre Paulo Marcelo",
+      "summary": "A defesa do ex-presidente Jair Bolsonaro solicitou ao ministro Alexandre de Moraes autorização para visitas do pastor Silas Malafaia e do padre Paulo Marcelo. O pedido foi apresentado às vésperas do Natal, no processo que trata do cumprimento da pena de Bolsonaro. Os advogados não indicaram datas específicas para os encontros e deixaram a cargo de Moraes a definição dos dias e horários das visitas, respeitadas as condi.",
+      "scores": {
+        "cobertura": 9.3,
+        "destaque": 8,
+        "persistencia": 4,
+        "peso_voce": 10
+      },
+      "score": 8.1,
+      "outlets": [
+        {
+          "name": "O Globo",
+          "url": "https://oglobo.globo.com/politica/noticia/2026/12/23/defesa-de-bolsonaro-pede-a-moraes-autorizacao-para-visitas-de-silas-malafaia-e-padre-paulo-marcelo.ghtml",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "R7",
+          "url": "https://noticias.r7.com/brasilia/bolsonaro-pede-autorizacao-ao-stf-para-receber-visita-de-malafaia-e-padre-24122026/",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "UOL",
+          "url": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/23/defesa-pede-a-moraes-visitas-de-malafaia-e-padre-a-bolsonaro.ghtm",
+          "camp": "centro-esquerda",
+          "position": "editoria"
+        },
+        {
+          "name": "Jovem Pan",
+          "url": "https://jovempan.com.br/politica/bolsonaro-pede-autorizacao-a-moraes-para-receber-malafaia-e-padre/",
+          "camp": "direita",
+          "position": "editoria"
+        },
+        {
+          "name": "A Tarde",
+          "url": "https://atarde.com.br/politica/bolsonaro-pede-autorizacao-ao-stf-para-receber-visitas-de-silas-malafaia-e-padre-1413674",
+          "camp": "regional",
+          "position": "editoria"
+        },
+        {
+          "name": "CNN Brasil",
+          "url": "https://www.cnnbrasil.com.br/politica/bolsonaro-pede-autorizacao-a-moraes-para-receber-visitas-de-malafaia-e-padre/",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "NSC Total",
+          "url": "https://www.nsctotal.com.br/justica/sem-indulto-de-natal-bolsonaro-pede-que-moraes-libere-visita-de-silas-malafaia-e-padre",
+          "camp": "regional",
+          "position": "editoria"
+        },
+        {
+          "name": "Estadão",
+          "url": "https://www.estadao.com.br/politica/bolsonaro-pede-autorizacao-stf-receber-visita-malafaia-padre-nprp/",
+          "camp": "centro",
+          "position": "editoria"
+        }
+      ],
+      "asymmetry": {
+        "flag": false,
+        "note": ""
+      },
+      "latest_source_at": "2026-12-23T22:23:30-03:00"
+    },
+    {
+      "id": "assumir-ministerio-senado-wellington-2027-dias-lideranca-dei",
+      "segment": "politica",
+      "title": "Wellington Dias deixará ministério para assumir liderança do governo no Senado em 2027",
+      "summary": "O ministro do Desenvolvimento e Assistência Social, Wellington Dias, deixará o cargo para liderar a base governista no Senado. Gleisi Hoffmann é cotada para assumir o ministério deixado por Dias. O senador afirmou a jornalistas nesta quarta-feira, 23, que aceitou o convite do presidente Luiz Inácio Lula da Silva (PT) para articular a base governista no Congresso: “Ele dá as missões e eu tenho tido a oportunidade de buscar desempenhar”.",
+      "scores": {
+        "cobertura": 8.7,
+        "destaque": 6,
+        "persistencia": 4,
+        "peso_voce": 10
+      },
+      "score": 7.4,
+      "outlets": [
+        {
+          "name": "R7",
+          "url": "https://noticias.r7.com/brasilia/wellington-dias-vai-deixar-ministerio-e-assumir-lideranca-do-governo-no-senado-em-2027-24122026/",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "Estadão",
+          "url": "https://www.estadao.com.br/politica/wellington-dias-deixa-ministerio-assumir-lideranca-governo-senado-gleisi-hoffmann-nprp/",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "Agência Brasil",
+          "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/wellington-dias-deixara-ministerio-para-ser-lider-do-governo-no-senado",
+          "camp": "estatal",
+          "position": "editoria"
+        },
+        {
+          "name": "Meia Hora",
+          "url": "https://www.meiahora.com.br/geral/2026/12/7334447-wellington-dias-deixara-ministerio-para-ser-lider-do-governo-no-senado.html",
+          "camp": "rio",
+          "position": "editoria"
+        },
+        {
+          "name": "Correio do Povo",
+          "url": "https://www.correiodopovo.com.br/not%C3%ADcias/pol%C3%ADtica/wellington-dias-deixara-ministerio-para-ser-lider-do-governo-no-senado-1.1775442",
+          "camp": "regional",
+          "position": "editoria"
+        },
+        {
+          "name": "UOL",
+          "url": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/23/wellington-dias-deixa-ministerio-para-liderar-governo-no-senado.ghtm",
+          "camp": "centro-esquerda",
+          "position": "editoria"
+        },
+        {
+          "name": "ICL Notícias",
+          "url": "https://iclnoticias.com.br/wellington-dias-assumira-lideranca-senado/",
+          "camp": "esquerda",
+          "position": "editoria"
+        }
+      ],
+      "asymmetry": {
+        "flag": true,
+        "note": "Teve destaque na esquerda e no centro-esquerda (UOL, ICL Notícias) e não apareceu nos portais de direita da coleta."
+      },
+      "latest_source_at": "2026-12-23T22:01:08-03:00"
+    },
+    {
+      "id": "dia-turismo-visitantes-ate-sanciona-prefeito-taxa-rio",
+      "segment": "rio",
+      "title": "Prefeito do Rio sanciona taxa de turismo de até R$ 20 por dia para visitantes",
+      "summary": "Cobrança diária será de R$ 10 para brasileiros e R$ 20 para estrangeiros. Cobrança deverá começar em março de 2027; moradores do Estado e crianças menores de 12 anos estarão isentos.",
+      "scores": {
+        "cobertura": 8.0,
+        "destaque": 6,
+        "persistencia": 4,
+        "peso_voce": 10
+      },
+      "score": 7.2,
+      "outlets": [
+        {
+          "name": "Exame",
+          "url": "https://exame.com/brasil/rio-de-janeiro-cria-taxa-de-turismo-de-ate-r-20-por-dia-para-visitantes-entenda-as-regras/",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "Diário do Rio",
+          "url": "https://diariodorio.com/turismo-e-viagem/2026/12/23/prefeito-do-rio-sanciona-taxa-de-turismo-de-ate-rs-20-por-dia-para-visitantes.html",
+          "camp": "rio",
+          "position": "editoria"
+        },
+        {
+          "name": "R7",
+          "url": "https://noticias.r7.com/jr-na-tv/rj-sanciona-taxa-de-turismo-de-ate-r-20-por-dia-para-visitantes-jr24h-shorts-24122026/",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "Congresso em Foco",
+          "url": "https://www.congressoemfoco.com.br/noticia/132796/prefeito-do-rio-sanciona-taxa-diaria-de-ate-r-20-para-turistas",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "BandNews",
+          "url": "https://www.band.com.br/economia/prefeito-do-rio-sanciona-taxa-do-turismo-na-cidade",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "Diário de Pernambuco",
+          "url": "https://www.diariodepernambuco.com.br/amp/brasil/2026/12/11732343-prefeito-do-rio-sanciona-taxa-de-ate-rs-20-por-dia-para-turistas-cobranca-comeca-em-2027.html",
+          "camp": "regional",
+          "position": "editoria",
+          "via": "coleta"
+        }
+      ],
+      "asymmetry": {
+        "flag": false,
+        "note": ""
+      },
+      "latest_source_at": "2026-12-23T22:17:35-03:00"
+    },
+    {
+      "id": "emite-vermelho-inmet-alerta-onda-calor-estados",
+      "segment": "ciencia",
+      "title": "Inmet emite alerta vermelho de onda de calor para 17 estados",
+      "summary": "A onda deve durar até 1º de janeiro com temperaturas 5°C a 7°C acima da média. A Copasa pediu uso consciente da água devido ao consumo alto que pode causar intermitências no sistema. Instituto emitiu alerta de grande perigo, o mais alto de sua escala.",
+      "scores": {
+        "cobertura": 9.3,
+        "destaque": 8,
+        "persistencia": 4,
+        "peso_voce": 6
+      },
+      "score": 7.2,
+      "outlets": [
+        {
+          "name": "SBT News",
+          "url": "https://sbtnews.sbt.com.br/noticia/brasil/inmet-emite-alerta-vermelho-de-onda-de-calor-para-17-estados",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "BHAZ",
+          "url": "https://bhaz.com.br/em-meio-a-onda-de-calor-copasa-alerta-que-consumo-alto-de-agua-pode-causar-falhas-no-sistema/",
+          "camp": "regional",
+          "position": "editoria"
+        },
+        {
+          "name": "UOL",
+          "url": "https://noticias.uol.com.br/cotidiano/ultimas-noticias/2026/12/23/onda-de-calor-aviso-de-grande-perigo-atinge-12-estados-e-df-veja-lista.ghtm",
+          "camp": "centro-esquerda",
+          "position": "editoria",
+          "via": "coleta"
+        },
+        {
+          "name": "CartaCapital",
+          "url": "https://www.cartacapital.com.br/sociedade/onda-de-calor-df-e-15-estados-devem-esquentar-5oc-acima-da-media/",
+          "camp": "esquerda",
+          "position": "editoria",
+          "via": "coleta"
+        },
+        {
+          "name": "Jornal do Commercio",
+          "url": "https://jc.uol.com.br/brasil/2026/12/23/calor-no-natal-df-e-15-estados-devem-esquentar-5oc-acima-da-media.html",
+          "camp": "regional",
           "position": "editoria",
           "via": "coleta"
         },
@@ -765,371 +679,118 @@
         "flag": false,
         "note": ""
       },
-      "latest_source_at": "2026-12-23T16:34:38-03:00"
+      "latest_source_at": "2026-12-23T19:20:35-03:00"
     },
     {
-      "id": "nasce-sabrina-filho-nicolas-sato-prattes-primeiro-rio",
-      "segment": "internacional",
-      "title": "Nasce Rio, primeiro filho de Sabrina Sato e Nicolas Prattes",
-      "summary": "Sabrina Sato e o bebê estão bem. O filho da apresentadora Sabrina Sato , 45 anos, com o ator Nicolas Prattes , 29 anos, nasceu nesta terça-feira, 22, na maternidade Pro Matre Paulista, em São Paulo. “A família agradece com muito amor todas as mensagens, o carinho e a expectativa de todos que acompanharam e aguardaram a chegada do Rio”, diz o comunicado.",
+      "id": "propoe-inicio-marco-adiar-reforma-lula-2027-tributaria",
+      "segment": "economia",
+      "title": "Reforma Tributária do consumo é adiada para março de 2027",
+      "summary": "Receita Federal e Comitê Gestor do IBS confirmaram o adiamento da cobrança dos novos tributos para 1º de março de 2027. A Receita Federal e o Comitê Gestor do Imposto sobre Bens e Serviços (IBS) publicaram nesta quarta-feira um comunicado conjunto detalhando os próximos passos da transição para a cobrança de alíquotas dos novos tributos implementados pela Reforma Tributária. Nesta semana, após acordo entre o governo federal e entidades que representam empresas, a cobrança dos novos impostos foi adiada para 1 de março.",
       "scores": {
-        "cobertura": 10,
-        "destaque": 8,
-        "persistencia": 4,
-        "peso_voce": 3
-      },
-      "score": 6.7,
-      "outlets": [
-        {
-          "name": "Estado de Minas",
-          "url": "https://www.em.com.br/cultura/2026/12/7558949-sabrina-sato-e-nicolas-prattes-celebram-nascimento-de-rio-primeiro-filho-juntos.html",
-          "camp": "regional",
-          "position": "editoria"
-        },
-        {
-          "name": "O Tempo",
-          "url": "https://www.otempo.com.br/entretenimento/2026/12/23/sabrina-sato-e-nicolas-prattes-celebram-nascimento-de-rio-1-filho-do-casal",
-          "camp": "regional",
-          "position": "editoria"
-        },
-        {
-          "name": "CNN Brasil",
-          "url": "https://www.cnnbrasil.com.br/pop/celebridades/nasce-rio-primeiro-filho-de-sabrina-sato-e-nicolas-prattes/",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "Estadão",
-          "url": "https://www.estadao.com.br/cultura/televisao/nasce-rio-primeiro-filho-de-sabrina-sato-e-nicolas-prattes-nprec/",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "Veja",
-          "url": "https://veja.abril.com.br/cultura/o-significado-do-nome-do-primeiro-filho-de-sabrina-sato-com-nicolas-prattes/",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "Terra",
-          "url": "https://www.terra.com.br/diversao/gente/por-que-sabrina-sato-escolheu-o-nome-rio-para-o-filho-entenda,aa3ebffeece923caed031974fab86c8d3cmngpfl.html",
-          "camp": "centro",
-          "position": "editoria",
-          "via": "coleta"
-        },
-        {
-          "name": "BandNews",
-          "url": "https://www.band.com.br/entretenimento/celebridades/nasce-rio-primeiro-filho-de-sabrina-sato-e-nicolas-prattes",
-          "camp": "centro",
-          "position": "editoria",
-          "via": "coleta"
-        },
-        {
-          "name": "Correio Braziliense",
-          "url": "https://www.correiobraziliense.com.br/brasil/2026/12/7558945-nasce-rio-filho-de-sabrina-sato-com-nicolas-prattes-saiba-a-origem-do-nome.html",
-          "camp": "centro",
-          "position": "editoria",
-          "via": "coleta"
-        },
-        {
-          "name": "Gazeta de Alagoas",
-          "url": "https://www.gazetaweb.com/noticias/diversao-variedades/tv-e-celebridades/nasce-rio-primeiro-filho-de-sabrina-sato-e-nicolas-prattes-em-sao-paulo-967079",
-          "camp": "regional",
-          "position": "editoria",
-          "via": "coleta"
-        }
-      ],
-      "asymmetry": {
-        "flag": false,
-        "note": ""
-      },
-      "latest_source_at": "2026-12-23T16:29:22-03:00"
-    },
-    {
-      "id": "encaminha-contratacao-tecnico-botafogo-paulo-pezzolano",
-      "segment": "esportes",
-      "title": "Botafogo anuncia Paulo Pezzolano como técnico para a Série B de 2027",
-      "summary": "O uruguaio Paulo Pezzolano, de 43 anos, foi contratado para comandar o time masculino do Botafogo. O anúncio foi feito pelo clube nesta quarta-feira (23). O contrato do treinador irá até dezembro de 2027, podendo se renovado por mais um ano, caso o Alvinegro retorne à elite do futebol nacional.",
-      "scores": {
-        "cobertura": 10,
-        "destaque": 8,
-        "persistencia": 4,
-        "peso_voce": 3
-      },
-      "score": 6.7,
-      "outlets": [
-        {
-          "name": "BandNews",
-          "url": "https://www.band.com.br/esportes/futebol/times/botafogo/botafogo-anuncia-paulo-pezzolano-com-clausula-especial-veja-detalhes",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "Zero Hora (GZH)",
-          "url": "https://gauchazh.clicrbs.com.br/esportes/inter/noticia/2026/12/ex-tecnico-do-inter-e-anunciado-pelo-botafogo-e-vira-adversario-na-serie-b-cmy08czxe00j201f9c7i50kwh.html",
-          "camp": "regional",
-          "position": "editoria"
-        },
-        {
-          "name": "UOL",
-          "url": "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/23/botafogo-anuncia-a-contratacao-do-tecnico-paulo-pezzolano.ghtm",
-          "camp": "centro-esquerda",
-          "position": "editoria"
-        },
-        {
-          "name": "Diário de Pernambuco",
-          "url": "https://www.diariodepernambuco.com.br/amp/esportes-dp/nacional/2026/12/11732342-botafogo-anuncia-paulo-pezzolano-como-novo-treinador-para-a-serie-b.html",
-          "camp": "regional",
-          "position": "editoria"
-        },
-        {
-          "name": "NSC Total",
-          "url": "https://www.nsctotal.com.br/esportes/acordo-com-tite-foi-decisivo-para-o-botafogo-fechar-contrato-com-paulo-pezzolano",
-          "camp": "regional",
-          "position": "editoria"
-        },
-        {
-          "name": "Agência Brasil",
-          "url": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/botafogo-anuncia-paulo-pezzolano-como-tecnico-na-campanha-da-serie-b",
-          "camp": "estatal",
-          "position": "editoria"
-        },
-        {
-          "name": "Jovem Pan",
-          "url": "https://jovempan.com.br/esportes/botafogo-anuncia-paulo-pezzolano-como-novo-treinado/",
-          "camp": "direita",
-          "position": "editoria"
-        },
-        {
-          "name": "A Tarde",
-          "url": "https://atarde.com.br/esportes/botafogo-aposta-em-tecnico-que-ja-conquistou-tres-acessos-na-carreira-1413646",
-          "camp": "regional",
-          "position": "editoria"
-        },
-        {
-          "name": "O Dia",
-          "url": "https://odia.ig.com.br/esporte/botafogo/2026/12/7334251-botafogo-anuncia-contratacao-do-tecnico-paulo-pezzolano.html",
-          "camp": "rio",
-          "position": "editoria"
-        },
-        {
-          "name": "CNN Brasil",
-          "url": "https://www.cnnbrasil.com.br/esportes/futebol/botafogo/paulo-pezzolano-ex-cruzeiro-e-o-novo-tecnico-do-botafogo/",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "O Povo",
-          "url": "https://www.opovo.com.br/noticias/mundo/2026/12/23/botafogo-aposta-no-tecnico-uruguaio-pezzolano-para-buscar-o-acesso-em-2027.html",
-          "camp": "regional",
-          "position": "editoria"
-        },
-        {
-          "name": "BHAZ",
-          "url": "https://bhaz.com.br/noticias/esportes/campeao-da-serie-b-pelo-cruzeiro-paulo-pezzolano-assume-o-botafogo-com-missao-de-repetir-acesso/",
-          "camp": "regional",
-          "position": "editoria"
-        },
-        {
-          "name": "Estadão",
-          "url": "https://www.estadao.com.br/em-alta/esportes/futebol/botafogo-anuncia-paulo-pezzolano-como-novo-treinador-para-a-serie-b/",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "Metrópoles",
-          "url": "https://www.metropoles.com/esportes/botafogo-anuncia-contratacao-de-paulo-pezzolano-como-novo-treinador",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "Veja",
-          "url": "https://veja.abril.com.br/esporte/botafogo-anuncia-novo-tecnico-para-a-disputa-da-serie-b-em-2027/",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "O Globo",
-          "url": "https://oglobo.globo.com/esportes/futebol/botafogo/noticia/2026/12/23/botafogo-anuncia-contratacao-de-paulo-pezzolano.ghtml",
-          "camp": "centro",
-          "position": "editoria"
-        }
-      ],
-      "asymmetry": {
-        "flag": false,
-        "note": ""
-      },
-      "latest_source_at": "2026-12-23T16:47:00-03:00",
-      "desdobramento": "Atualização com manchete nova nas últimas 12 horas. Já tinha saído em 2026-12-22-06h."
-    },
-    {
-      "id": "brisbane-desiste-joelho-fonseca-joao-atp-lesao",
-      "segment": "esportes",
-      "title": "João Fonseca desiste do ATP de Brisbane por lesão no joelho",
-      "summary": "O tenista brasileiro adiou sua estreia na temporada de 2027 para se recuperar de problema no joelho esquerdo. A participação no Australian Open está incerta. Sem disputar uma partida oficial desde meados de setembro, o brasileiro João Fonseca decidiu não participar do ATP de Brisbane, previsto para a primeira semana de janeiro.",
-      "scores": {
-        "cobertura": 10,
-        "destaque": 8,
-        "persistencia": 4,
-        "peso_voce": 3
-      },
-      "score": 6.7,
-      "outlets": [
-        {
-          "name": "O Globo",
-          "url": "https://oglobo.globo.com/esportes/noticia/2026/12/23/joao-fonseca-desiste-de-brisbane-e-espera-voltar-no-australian-open-joelho-nao-esta-100percent.ghtml",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "Estadão",
-          "url": "https://www.estadao.com.br/esportes/tenis/joao-fonseca-desiste-do-atp-de-brisbane-e-nao-garante-presenca-no-australian-open/",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "Gazeta de Alagoas",
-          "url": "https://www.gazetaweb.com/noticias/esportes/nacional/joao-fonseca-desiste-do-atp-de-brisbane-devido-a-lesao-no-joelho-967071",
-          "camp": "regional",
-          "position": "editoria"
-        },
-        {
-          "name": "Meia Hora",
-          "url": "https://www.meiahora.com.br/esportes/2026/12/7334308-fonseca-desiste-do-atp-de-brisbane-por-lesao-no-joelho-e-presenca-no-australian-open-e-incerta.html",
-          "camp": "rio",
-          "position": "editoria"
-        },
-        {
-          "name": "CNN Brasil",
-          "url": "https://www.cnnbrasil.com.br/esportes/tenis/joao-fonseca-desiste-de-brisbane-por-lesao-no-joelho-e-mira-australian-open/",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "Folha de S.Paulo",
-          "url": "https://www1.folha.uol.com.br/esporte/2026/12/com-problema-no-joelho-joao-fonseca-deixa-em-aberto-participacao-no-australian-open.shtml",
-          "camp": "centro-esquerda",
-          "position": "editoria"
-        },
-        {
-          "name": "Jovem Pan",
-          "url": "https://jovempan.com.br/esportes/fonseca-desiste-do-atp-de-brisbane-por-lesao-no-joelho-nao-era-o-plano-inicial/",
-          "camp": "direita",
-          "position": "editoria"
-        },
-        {
-          "name": "CBN",
-          "url": "https://cbn.globo.com/esporte/noticia/2026/12/23/joao-fonseca-anuncia-que-nao-jogara-o-atp-250-de-brisbane.ghtml",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "O Tempo",
-          "url": "https://www.otempo.com.br/sports/tenis/2026/12/23/joao-fonseca-desiste-de-torneio-na-australia-e-adia-estreia-em-2027",
-          "camp": "regional",
-          "position": "editoria",
-          "via": "coleta"
-        }
-      ],
-      "asymmetry": {
-        "flag": false,
-        "note": ""
-      },
-      "latest_source_at": "2026-12-23T16:58:00-03:00"
-    },
-    {
-      "id": "datafolha-dividida-pesquisa-lula-avaliacao-mandato-terceiro-",
-      "segment": "politica",
-      "title": "Pesquisa Datafolha mostra avaliação dividida do governo Lula no fim do terceiro mandato",
-      "summary": "Pesquisa indica que 36% consideram o governo ótimo ou bom, 38% ruim ou péssimo e 25% regular. Avaliação é a pior entre os encerramentos dos três mandatos do presidente. O presidente Luiz Inácio Lula da Silva (PT) encerra seu terceiro mandato com a pior avaliação entre os términos de suas três gestões, segundo pesquisa Datafolha divulgada nesta quarta-feira, 23.",
-      "scores": {
-        "cobertura": 6.0,
-        "destaque": 5,
+        "cobertura": 7.0,
+        "destaque": 6,
         "persistencia": 4,
         "peso_voce": 10
       },
-      "score": 6.3,
+      "score": 6.8,
       "outlets": [
         {
-          "name": "Jornal do Commercio",
-          "url": "https://jc.uol.com.br/politica/2026/12/23/datafolha-lula-encerra-3o-mandato-com-36-de-otimo-bom-38-de-ruim-pessimo-e-25-de-regular.html",
-          "camp": "regional",
+          "name": "Folha de S.Paulo",
+          "url": "https://www1.folha.uol.com.br/mercado/2026/12/receita-federal-e-comite-gestor-confirmam-adiamento-da-reforma-tributaria-para-marco-de-2027.shtml",
+          "camp": "centro-esquerda",
           "position": "editoria"
         },
         {
           "name": "BandNews",
-          "url": "https://www.band.com.br/politica/datafolha-fim-do-3o-mandato-de-lula-tem-36-de-otimo-bom-e-38-de-ruim",
+          "url": "https://www.band.com.br/economia/receita-e-comite-do-ibs-detalham-adiamento-da-reforma-tributaria-para-marco",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "O Globo",
+          "url": "https://oglobo.globo.com/economia/noticia/2026/12/23/em-comunicado-receita-e-comite-gestor-do-ibs-detalham-transicao-para-novos-impostos-da-reforma-tributaria-apos-adiamento.ghtml",
           "camp": "centro",
           "position": "editoria"
         },
         {
           "name": "Valor Econômico",
-          "url": "https://valor.globo.com/politica/noticia/2026/12/23/datafolha-governo-lula-ruim-ou-pssimo-para-38-pontos-percentuais-e-36-acham-que-timo-ou-bom.ghtml",
+          "url": "https://valor.globo.com/brasil/noticia/2026/12/23/receita-e-comit-gestor-ampliam-prazo-para-empresas-se-adaptarem-reforma-tributria.ghtml",
           "camp": "centro",
           "position": "editoria"
+        },
+        {
+          "name": "JOTA",
+          "url": "https://www.jota.info/opiniao-e-analise/colunas/coluna-da-abdf/dialogos-da-reforma-tributaria-mais-prazo-mais-pontas-soltas",
+          "camp": "centro",
+          "position": "editoria"
+        }
+      ],
+      "asymmetry": {
+        "flag": false,
+        "note": ""
+      },
+      "latest_source_at": "2026-12-23T23:00:00-03:00",
+      "desdobramento": "Atualização com manchete nova nas últimas 12 horas. Já tinha saído em 2026-12-22-06h."
+    },
+    {
+      "id": "haja-intervencao-nunca-bom-levam-mexico-faz-militar",
+      "segment": "internacional",
+      "title": "Brasil repudia declarações dos EUA que sugerem intervenção militar em Cuba",
+      "summary": "Governo brasileiro divulgou nota de repúdio a declarações de autoridades dos EUA sobre possível intervenção militar em Cuba. Nota afirma que ação agravaria a tragédia humanitária causada pelo bloqueio. O Ministério de Relações Exteriores brasileiro publicou na noite desta quarta-feira (23) uma nota de repúdio às ameaças de intervenção militar feitas pelos Estados Unidos contra Cuba.",
+      "scores": {
+        "cobertura": 8.0,
+        "destaque": 8,
+        "persistencia": 4,
+        "peso_voce": 6
+      },
+      "score": 6.8,
+      "outlets": [
+        {
+          "name": "R7",
+          "url": "https://noticias.r7.com/brasilia/brasil-repudia-ameacas-de-uso-da-forca-dos-eua-contra-cuba-24122026/",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "O Globo",
+          "url": "https://oglobo.globo.com/mundo/noticia/2026/12/23/brasil-repudia-declaracoes-de-autoridades-dos-eua-que-sugerem-intervencao-em-cuba.ghtml",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "Folha de S.Paulo",
+          "url": "https://www1.folha.uol.com.br/mundo/2026/12/itamaraty-emite-nota-de-repudio-a-ameacas-dos-eua-contra-cuba.shtml",
+          "camp": "centro-esquerda",
+          "position": "editoria",
+          "via": "coleta"
         },
         {
           "name": "Estadão",
-          "url": "https://www.estadao.com.br/politica/datafolha-lula-encerra-3-mandato-com-36-de-otimo-ou-bom-38-ruim-ou-pessimo-e-25-regular/",
+          "url": "https://www.estadao.com.br/internacional/itamaraty-repudia-possibilidade-de-acao-militar-dos-eua-em-cuba-npr/",
           "camp": "centro",
-          "position": "editoria"
+          "position": "editoria",
+          "via": "coleta"
+        },
+        {
+          "name": "Brasil 247",
+          "url": "https://www.brasil247.com/america-latina/brasil-repudia-ameacas-dos-estados-unidos-de-uso-da-forca-militar-contra-cuba/",
+          "camp": "esquerda",
+          "position": "editoria",
+          "via": "coleta"
         }
       ],
       "asymmetry": {
         "flag": false,
         "note": ""
       },
-      "latest_source_at": "2026-12-23T15:51:05-03:00"
+      "latest_source_at": "2026-12-23T21:52:55-03:00",
+      "desdobramento": "Atualização com manchete nova nas últimas 12 horas. Já tinha saído em 2026-12-21-19h."
     },
     {
-      "id": "alta-inflacao-desde-previa-fecha-2022-2026-maior",
-      "segment": "economia",
-      "title": "Prévia da inflação fecha 2026 em 5,08%, maior alta desde 2022",
-      "summary": "IPCA-15 acelera para 0,67% em dezembro. Alimentos lideram a alta de preços no mês e acumulam aumento de 8,13% no ano.",
-      "scores": {
-        "cobertura": 6.0,
-        "destaque": 5,
-        "persistencia": 4,
-        "peso_voce": 10
-      },
-      "score": 6.3,
-      "outlets": [
-        {
-          "name": "Correio Braziliense",
-          "url": "https://www.correiobraziliense.com.br/economia/2026/12/7558730-previa-da-inflacao-acelera-em-dezembro-e-2026-fecha-em-508.html",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "CBN",
-          "url": "https://cbn.globo.com/economia/noticia/2026/12/23/ipca-15-previa-da-inflacao-fecha-2026-em-508percent-e-fica-acima-do-teto-da-meta.ghtml",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "SBT News",
-          "url": "https://sbtnews.sbt.com.br/noticia/economia/previa-da-inflacao-acelera-em-dezembro-e-fecha-2026-em-5-08",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "Congresso em Foco",
-          "url": "https://www.congressoemfoco.com.br/noticia/132773/previa-da-inflacao-fecha-2026-em-5-08--maior-taxa-desde-2022",
-          "camp": "centro",
-          "position": "editoria"
-        }
-      ],
-      "asymmetry": {
-        "flag": false,
-        "note": ""
-      },
-      "latest_source_at": "2026-12-23T12:54:38-03:00"
-    },
-    {
-      "id": "autorizado-deixar-prisao-ano-robinho-fim-saidinha",
+      "id": "santo-espirito-trafico-preso-praia-niteroi-chefe",
       "segment": "seguranca",
-      "title": "Robinho é autorizado a deixar prisão em SP durante saidinha de fim de ano",
-      "summary": "O ex-jogador Robinho, condenado a nove anos de prisão por estupro coletivo na Itália, foi beneficiado pela saída temporária de fim de ano, a chamada 'saidinha', nesta quarta-feira, 23. Robinho está entre os presos beneficiados pela saída temporária de fim de ano no sistema penitenciário de São Paulo, iniciada na manhã desta quarta-feira (23/12).",
+      "title": "Chefe do tráfico no Espírito Santo é preso em praia de Niterói",
+      "summary": "Homem foi localizado em Piratininga, Niterói. Segundo investigações, ele continuava a comandar o crime organizado em Nova Venécia mesmo fora do estado.",
       "scores": {
         "cobertura": 5.0,
         "destaque": 5,
@@ -1139,96 +800,82 @@
       "score": 5.9,
       "outlets": [
         {
-          "name": "InfoMoney",
-          "url": "https://www.infomoney.com.br/brasil/robinho-e-autorizado-a-deixar-prisao-em-sp-durante-saidinha-de-fim-de-ano/",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "Gazeta de Alagoas",
-          "url": "https://www.gazetaweb.com/noticias/brasil/robinho-e-beneficiado-por-saidinha-de-natal-e-deixa-presidio-967076",
-          "camp": "regional",
-          "position": "editoria"
-        },
-        {
-          "name": "Revista Oeste",
-          "url": "https://revistaoeste.com/brasil/ex-jogador-robinho-deixa-a-prisao-para-saidinha-de-fim-de-ano/",
-          "camp": "direita",
-          "position": "editoria"
-        }
-      ],
-      "asymmetry": {
-        "flag": false,
-        "note": ""
-      },
-      "latest_source_at": "2026-12-23T17:25:44-03:00"
-    },
-    {
-      "id": "vez-franca-republica-eleicoes-primeira-antecipa-presidenciai",
-      "segment": "politica",
-      "title": "França antecipa eleições presidenciais pela primeira vez na Quinta República",
-      "summary": "Atualmente, as eleições se desenham como uma disputa entre a líder da extrema direita Marine Le Pen e o candidato da esquerda radical Jean-Luc Mélenchon.",
-      "scores": {
-        "cobertura": 5.0,
-        "destaque": 4,
-        "persistencia": 4,
-        "peso_voce": 10
-      },
-      "score": 5.7,
-      "outlets": [
-        {
-          "name": "O Tempo",
-          "url": "https://www.otempo.com.br/mundo/2026/12/23/franca-antecipa-eleicoes-presidenciais-pela-primeira-vez-na-quinta-republica",
-          "camp": "regional",
-          "position": "editoria"
-        },
-        {
-          "name": "O Povo",
-          "url": "https://www.opovo.com.br/noticias/mundo/2026/12/23/franca-antecipa-1-turno-das-presidenciais-para-11-de-abril-e-o-2-para-o-dia-25.html",
-          "camp": "regional",
-          "position": "editoria"
-        },
-        {
-          "name": "CartaCapital",
-          "url": "https://www.cartacapital.com.br/mundo/franca-antecipa-1o-turno-das-presidenciais-para-11-de-abril-e-o-2o-para-o-dia-25/",
-          "camp": "esquerda",
-          "position": "editoria"
-        }
-      ],
-      "asymmetry": {
-        "flag": false,
-        "note": ""
-      },
-      "latest_source_at": "2026-12-23T16:22:25-03:00"
-    },
-    {
-      "id": "franco-deixa-dois-desabamento-mortos-rocha",
-      "segment": "seguranca",
-      "title": "Desabamento deixa dois mortos em Franco da Rocha, SP",
-      "summary": "Adolescente de 17 anos foi resgatada com vida. Pai da adolescente segue desaparecido sob os escombros.",
-      "scores": {
-        "cobertura": 5.0,
-        "destaque": 4,
-        "persistencia": 4,
-        "peso_voce": 10
-      },
-      "score": 5.7,
-      "outlets": [
-        {
           "name": "Meia Hora",
-          "url": "https://www.meiahora.com.br/geral/2026/12/7334288-sobe-para-dois-numero-de-mortos-em-desabamento-na-grande-sp.html",
+          "url": "https://www.meiahora.com.br/geral/2026/12/7334422-chefao-do-trafico-no-espirito-santo-roda-em-piratininga.html",
           "camp": "rio",
           "position": "editoria"
         },
         {
-          "name": "SBT News",
-          "url": "https://sbtnews.sbt.com.br/noticia/brasil/desabamento-deixa-1-morto-em-franco-da-rocha-sp",
+          "name": "G1",
+          "url": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/23/apontado-como-chefe-do-trafico-em-cidade-do-espirito-santo-e-preso-ao-sair-de-casa-para-ir-a-praia-em-niteroi.ghtml",
           "camp": "centro",
           "position": "editoria"
         },
         {
-          "name": "Portal iG",
-          "url": "https://ultimosegundo.ig.com.br/brasil/sp/2026-12-23/desabamento-de-sobrado-mata-mae-e-avo-em-franco-da-rocha--em-sp.html",
+          "name": "O Dia",
+          "url": "https://odia.ig.com.br/rio-de-janeiro/2026/12/7334384-chefe-do-trafico-no-espirito-santo-e-preso-em-praia-de-niteroi.html",
+          "camp": "rio",
+          "position": "editoria"
+        }
+      ],
+      "asymmetry": {
+        "flag": false,
+        "note": ""
+      },
+      "latest_source_at": "2026-12-23T18:33:00-03:00"
+    },
+    {
+      "id": "prorrogarao-tregua-china-meses-eua-comercial-seis",
+      "segment": "internacional",
+      "title": "EUA e China prorrogarão trégua comercial por seis meses",
+      "summary": "Os Estados Unidos e a China concordaram em estender a trégua comercial até julho de 2027. A decisão foi anunciada pelo secretário do Tesouro americano, Scott Bessent. O acordo evita novas tensões comerciais entre as duas maiores economias do mundo.",
+      "scores": {
+        "cobertura": 8.7,
+        "destaque": 6,
+        "persistencia": 4,
+        "peso_voce": 3
+      },
+      "score": 5.8,
+      "outlets": [
+        {
+          "name": "Valor Econômico",
+          "url": "https://valor.globo.com/mundo/noticia/2026/12/23/eua-e-china-concordam-com-prorrogao-de-6-meses-de-acordo-comercial-de-busan.ghtml",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "Jovem Pan",
+          "url": "https://jovempan.com.br/mundo/trump-anuncia-acordo-com-china-para-prorrogar-por-seis-meses-tregua-comercial/",
+          "camp": "direita",
+          "position": "editoria"
+        },
+        {
+          "name": "Folha de S.Paulo",
+          "url": "https://www1.folha.uol.com.br/mercado/2026/12/eua-e-china-concordam-em-prorrogar-tregua-comercial-por-seis-meses-diz-bessent.shtml",
+          "camp": "centro-esquerda",
+          "position": "editoria"
+        },
+        {
+          "name": "SBT News",
+          "url": "https://sbtnews.sbt.com.br/noticia/mundo/eua-e-china-prorrogam-tregua-comercial-por-mais-seis-meses",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "Exame",
+          "url": "https://exame.com/mundo/eua-e-china-prorrogam-tregua-comercial-por-seis-meses-diz-bessent/",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "O Globo",
+          "url": "https://oglobo.globo.com/economia/noticia/2026/12/23/eua-e-china-vao-prorrogar-tregua-comercial-por-seis-meses-diz-bessent.ghtml",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "InfoMoney",
+          "url": "https://www.infomoney.com.br/politica/bessent-anuncia-que-eua-e-china-concordaram-em-estender-tregua-comercial-de-busan/",
           "camp": "centro",
           "position": "editoria"
         }
@@ -1237,13 +884,64 @@
         "flag": false,
         "note": ""
       },
-      "latest_source_at": "2026-12-23T16:08:03-03:00"
+      "latest_source_at": "2026-12-23T23:31:49-03:00"
     },
     {
-      "id": "nino-ligadas-declara-climatica-catastrofe-paraguai-enchentes",
+      "id": "rosenberg-luis-morre-presidente-paulo-vice-corinthians-anos",
+      "segment": "esportes",
+      "title": "Morre Luis Paulo Rosenberg, ex-vice-presidente do Corinthians, aos 82 anos",
+      "summary": "Luis Paulo Rosenberg teve papel importante na reconstrução do Corinthians após o rebaixamento. Ele estava internado para tratar pneumonia. Rosenberg foi diretor de marketing e primeiro vice-presidente do clube.",
+      "scores": {
+        "cobertura": 7.0,
+        "destaque": 8,
+        "persistencia": 4,
+        "peso_voce": 3
+      },
+      "score": 5.8,
+      "outlets": [
+        {
+          "name": "CNN Brasil",
+          "url": "https://www.cnnbrasil.com.br/esportes/futebol/corinthians/morre-luis-paulo-rosenberg-ex-vice-presidente-do-corinthians/",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "Estadão",
+          "url": "https://www.estadao.com.br/esportes/futebol/luis-paulo-rosenberg-ex-vice-presidente-do-corinthians-morre-aos-82-anos/",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "Terra",
+          "url": "https://www.terra.com.br/esportes/corinthians/luis-paulo-rosenberg-ex-vice-presidente-do-corinthians-morre-aos-82-anos,77d47bdefd2e6986b88c755b7e2ac8c086eaxrqp.html",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "Metrópoles",
+          "url": "https://www.metropoles.com/sao-paulo/luis-paulo-rosenberg-ex-vice-presidente-do-corinthians-morre-aos-82-anos",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "ND Mais",
+          "url": "https://ndmais.com.br/obituario/morre-luis-paulo-rosenberg-ex-vice-presidente-corinthians-82-anos/",
+          "camp": "regional",
+          "position": "editoria",
+          "via": "coleta"
+        }
+      ],
+      "asymmetry": {
+        "flag": false,
+        "note": ""
+      },
+      "latest_source_at": "2026-12-23T22:21:15-03:00"
+    },
+    {
+      "id": "meio-seguranca-conselho-indica-impasse-sucessao-secretaria-g",
       "segment": "internacional",
-      "title": "Paraguai declara catástrofe climática após enchentes ligadas ao El Niño",
-      "summary": "O presidente do Paraguai decretou estado de catástrofe climática por 120 dias devido a inundações. A medida foi estabelecida por 120 dias e autoriza o emprego das Forças Armadas para colaborar nas ações de contenção e evacuação, em um momento em que são esperadas novas tempestades para os próximos dias. “O temporal de 8 de dezembro ceifou vidas.",
+      "title": "ONU nomeia Catherine Pollard como secretária-geral interina",
+      "summary": "Com a posse confirmada, Pollard se torna a primeira mulher a liderar a organização. Contexto: Conselho de Segurança da ONU indica secretária-geral interina. Nomeação ocorre após as grandes potências mundiais falharem em obter acordo sobre o novo secretário-geral da instituição.",
       "scores": {
         "cobertura": 8.0,
         "destaque": 6,
@@ -1253,102 +951,38 @@
       "score": 5.6,
       "outlets": [
         {
-          "name": "Estadão",
-          "url": "https://www.estadao.com.br/internacional/el-nino-paraguai-declara-catastrofe-climatica-e-coloca-exercito-nas-ruas-apos-inundacoes-npr/",
+          "name": "Valor Econômico",
+          "url": "https://valor.globo.com/mundo/noticia/2026/12/23/catherine-pollard-da-guiana-assume-como-secretria-geral-interina-da-onu.ghtml",
           "camp": "centro",
           "position": "editoria"
         },
         {
           "name": "O Povo",
-          "url": "https://www.opovo.com.br/noticias/mundo/2026/12/23/paraguai-decreta-catastrofe-climatica-por-enchentes-que-deixaram-24-mortos.html",
+          "url": "https://www.opovo.com.br/noticias/mundo/2026/12/23/assembleia-geral-confirma-catherine-pollard-como-chefe-interina-da-onu.html",
           "camp": "regional",
           "position": "editoria"
         },
         {
-          "name": "Valor Econômico",
-          "url": "https://valor.globo.com/mundo/noticia/2026/12/23/paraguai-declara-catstrofe-climtica-e-mobiliza-militares-aps-tempestades-fatais.ghtml",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "Jovem Pan",
-          "url": "https://jovempan.com.br/mundo/presidente-do-paraguai-declara-catastrofe-climatica-no-pais/",
-          "camp": "direita",
-          "position": "editoria"
-        },
-        {
           "name": "O Dia",
-          "url": "https://odia.ig.com.br/mundo-e-ciencia/2026/12/7334356-paraguai-decreta-catastrofe-climatica.html",
+          "url": "https://odia.ig.com.br/mundo-e-ciencia/2026/12/7334446-assembleia-geral-confirma-catherine-pollard-como-chefe-interina-da-onu.html",
           "camp": "rio",
           "position": "editoria"
         },
         {
-          "name": "CartaCapital",
-          "url": "https://www.cartacapital.com.br/mundo/governo-do-paraguai-decreta-catastrofe-climatica-por-enchentes-que-deixaram-24-mortos/",
-          "camp": "esquerda",
-          "position": "editoria"
-        }
-      ],
-      "asymmetry": {
-        "flag": false,
-        "note": ""
-      },
-      "latest_source_at": "2026-12-23T17:18:27-03:00"
-    },
-    {
-      "id": "trafico-oito-anos-prisao-agressao-condenado-jogador-holanda",
-      "segment": "seguranca",
-      "title": "Ex-jogador da Holanda é condenado a oito anos de prisão por tráfico e agressão",
-      "summary": "Quincy Promes foi responsabilizado pela importação de mais de 1.350 kg de cocaína do Brasil.",
-      "scores": {
-        "cobertura": 3.5,
-        "destaque": 5,
-        "persistencia": 4,
-        "peso_voce": 10
-      },
-      "score": 5.5,
-      "outlets": [
-        {
           "name": "CNN Brasil",
-          "url": "https://www.cnnbrasil.com.br/esportes/futebol/futebol-internacional/ex-jogador-da-holanda-pega-oito-anos-de-prisao-por-trafico-de-drogas-do-brasil-e-agressao/",
+          "url": "https://www.cnnbrasil.com.br/internacional/onu-nomeia-catherine-pollard-como-secretaria-geral-interina-apos-impasse-na-escolha-do-substituto-de-antonio-guterres/",
           "camp": "centro",
           "position": "editoria"
         },
         {
-          "name": "BandNews",
-          "url": "https://www.band.com.br/esportes/futebol/futebol-internacional/ex-jogador-da-selecao-da-holanda-e-condenado-a-8-anos-de-prisao",
+          "name": "Poder360",
+          "url": "https://www.poder360.com.br/poder-internacional/de-forma-interina-catherine-pollard-sera-1a-mulher-a-liderar-a-onu/",
           "camp": "centro",
           "position": "editoria"
-        }
-      ],
-      "asymmetry": {
-        "flag": false,
-        "note": ""
-      },
-      "latest_source_at": "2026-12-23T15:41:58-03:00"
-    },
-    {
-      "id": "produtividade-transformar-2027-empresas-terao",
-      "segment": "educacao",
-      "title": "Empresas terão de transformar IA em produtividade em 2027",
-      "summary": "Investimentos em inteligência artificial aceleraram. Empresas enfrentarão desafio de converter adoção da tecnologia em produtividade, rentabilidade e competitividade. Descompasso entre automação e preparação das equipes pode comprometer retorno.",
-      "scores": {
-        "cobertura": 3.5,
-        "destaque": 5,
-        "persistencia": 4,
-        "peso_voce": 10
-      },
-      "score": 5.5,
-      "outlets": [
+        },
         {
           "name": "O Globo",
-          "url": "https://oglobo.globo.com/patrocinado/dino/noticia/2026/12/23/empresas-terao-de-transformar-ia-em-produtividade-em-2027-1.ghtml",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "Valor Econômico",
-          "url": "https://valor.globo.com/patrocinado/dino/noticia/2026/12/23/empresas-terao-de-transformar-ia-em-produtividade-em-2027-1.ghtml",
+          "url": "https://oglobo.globo.com/mundo/noticia/2026/12/23/assembleia-geral-aprova-catherine-pollard-como-secretaria-geral-interina-e-confirma-primeira-mulher-a-frente-da-onu.ghtml",
           "camp": "centro",
           "position": "editoria"
         }
@@ -1357,13 +991,78 @@
         "flag": false,
         "note": ""
       },
-      "latest_source_at": "2026-12-23T16:31:43-03:00"
+      "latest_source_at": "2026-12-23T23:08:14-03:00",
+      "desdobramento": "Atualização com manchete nova nas últimas 12 horas. Já tinha saído em 2026-12-21-19h."
     },
     {
-      "id": "defesa-paulo-sao-alerta-civil-onda-calor-temperaturas",
+      "id": "atropelado-morrer-grava-empresario-filhos",
+      "segment": "seguranca",
+      "title": "Empresário atropelado grava vídeo para filhos antes de morrer",
+      "summary": "Ele chegou a ser encaminhado ao hospital com várias fraturas, mas não resistiu aos ferimentos.",
+      "scores": {
+        "cobertura": 3.5,
+        "destaque": 5,
+        "persistencia": 4,
+        "peso_voce": 10
+      },
+      "score": 5.5,
+      "outlets": [
+        {
+          "name": "Correio Braziliense",
+          "url": "https://www.correiobraziliense.com.br/brasil/2026/12/7559103-video-de-empresario-atropelado-com-mensagem-aos-filhos-comove-internet.html",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "CNN Brasil",
+          "url": "https://www.cnnbrasil.com.br/nacional/norte/rr/empresario-e-atropelado-e-grava-video-para-filhos-antes-de-morrer-papai-ta-sempre-com-voces/",
+          "camp": "centro",
+          "position": "editoria"
+        }
+      ],
+      "asymmetry": {
+        "flag": false,
+        "note": ""
+      },
+      "latest_source_at": "2026-12-23T18:59:00-03:00"
+    },
+    {
+      "id": "predio-piscina-mongagua-construcao-desaba",
+      "segment": "seguranca",
+      "title": "Piscina de prédio em construção desaba em Mongaguá, SP",
+      "summary": "Não havia funcionários no local no momento do desabamento. Estrutura colapsada gera cachoeira interna em edifício com alvará vencido. A Defesa Civil realizou uma vistoria no prédio.",
+      "scores": {
+        "cobertura": 3.5,
+        "destaque": 5,
+        "persistencia": 4,
+        "peso_voce": 10
+      },
+      "score": 5.5,
+      "outlets": [
+        {
+          "name": "R7",
+          "url": "https://noticias.r7.com/jr-na-tv/video/sp-piscina-desaba-em-predio-em-construcao-e-agua-forma-cachoeira-em-mongagua-23122026/",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "Portal iG",
+          "url": "https://ultimosegundo.ig.com.br/brasil/2026-12-23/piscina-de-predio-em-obras-desaba-no-litoral-de-sp--veja-video.html",
+          "camp": "centro",
+          "position": "editoria"
+        }
+      ],
+      "asymmetry": {
+        "flag": false,
+        "note": ""
+      },
+      "latest_source_at": "2026-12-23T21:52:34-03:00"
+    },
+    {
+      "id": "maior-pode-anos-vista-superlua-ser",
       "segment": "ciencia",
-      "title": "Defesa Civil de São Paulo alerta para onda de calor com temperaturas de até 39°",
-      "summary": "A Defesa Civil de São Paulo emitiu alerta para onda de calor durante o Natal e a última semana de 2026. As temperaturas na capital podem variar entre 34°C e 36°C, podendo se aproximar ou superar recordes recentes. O aviso é especialmente para a véspera, o dia 24, e o dia de Natal, 25.",
+      "title": "Maior Superlua em 8 anos pode ser vista no Brasil",
+      "summary": "O fenômeno poderá ser visto a olho nu no Brasil. Imagens registraram o pôr do sol e o nascimento da Superlua em Florianópolis.",
       "scores": {
         "cobertura": 6.0,
         "destaque": 5,
@@ -1373,28 +1072,21 @@
       "score": 5.4,
       "outlets": [
         {
-          "name": "Estadão",
-          "url": "https://www.estadao.com.br/sao-paulo/defesa-civil-de-sp-alerta-para-onda-de-calor-no-natal-com-temperaturas-de-ate-39-no-estado-npr/",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "Meia Hora",
-          "url": "https://www.meiahora.com.br/geral/2026/12/7334342-defesa-civil-de-sp-alerta-para-onda-de-calor-no-natal-com-temperaturas-de-ate-39-no-estado.html",
-          "camp": "rio",
-          "position": "editoria"
-        },
-        {
-          "name": "Correio (Bahia)",
-          "url": "https://www.correio24horas.com.br/salvador/onda-de-calor-vai-elevar-temperaturas-a-40c-na-bahia-durante-o-natal-confira-previsao-1226",
-          "camp": "regional",
-          "position": "editoria",
-          "via": "coleta"
-        },
-        {
           "name": "Portal iG",
-          "url": "https://ultimosegundo.ig.com.br/brasil/2026-12-23/onda-de-calor-coloca-12-estados-e-df-em-alerta-no-natal.html",
+          "url": "https://ultimosegundo.ig.com.br/colunas/rodrigosilva/2026-12-23/como-ver-a-maior-superlua-em-8-anos-antes-do-natal.html",
           "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "ND Mais",
+          "url": "https://ndmais.com.br/ciencia-e-espaco/chegada-da-maior-superlua-em-8-anos-e-por-do-sol-em-florianopolis-criam-cenario-de-tirar-o-folego-de-moradores-e-turistas/",
+          "camp": "regional",
+          "position": "editoria"
+        },
+        {
+          "name": "O Popular",
+          "url": "https://opopular.com.br/cidades/maior-superlua-em-7-anos-pode-ser-vista-em-goiania-1.3494883",
+          "camp": "regional",
           "position": "editoria",
           "via": "coleta"
         }
@@ -1403,13 +1095,13 @@
         "flag": false,
         "note": ""
       },
-      "latest_source_at": "2026-12-23T15:34:46-03:00"
+      "latest_source_at": "2026-12-23T20:59:51-03:00"
     },
     {
-      "id": "supercopa-marca-titulo-saudita-gol-conquistar-cristiano-ajud",
-      "segment": "esportes",
-      "title": "Cristiano Ronaldo marca gol e ajuda Al-Nassr a conquistar título da Supercopa Saudita",
-      "summary": "O português marcou seu gol de número 992 na carreira na vitória por 3 a 1 sobre o Al-Ahli. Cristiano Ronaldo está apenas a oito gols de alcançar o milésimo em sua carreira. Nesta quarta-feira, 23, o português, de 41 anos, balançou a rede na vitória do Al-Nassr sobre o rival Al-Ahli por 3 a 1 pela Supercopa Saudita , realizada na cidade do Kuwait.",
+      "id": "natal-ucrania-russia-tregua-bombardeios-vigor-entra",
+      "segment": "internacional",
+      "title": "Trégua de Natal entra em vigor entre Rússia e Ucrânia após bombardeios",
+      "summary": "Trégua de Natal começou após quase 24 horas de bombardeios russos que deixaram mortos em Kiev. Especialistas avaliam motivações políticas e poucas chances de paz duradoura. Uma trégua de Natal entre a Rússia e a Ucrânia entrou em vigor, nesta quarta-feira (23), após quase 24 horas de bombardeios russos que deixaram pelo menos seis mortos em Kiev.",
       "scores": {
         "cobertura": 7.0,
         "destaque": 6,
@@ -1419,225 +1111,21 @@
       "score": 5.3,
       "outlets": [
         {
-          "name": "BandNews",
-          "url": "https://www.band.com.br/esportes/futebol/futebol-internacional/campeonato-saudita/cristiano-ronaldo-sinaliza-problema-fisico-e-e-substituido-na-supercopa",
-          "camp": "centro",
+          "name": "Folha de S.Paulo",
+          "url": "https://www1.folha.uol.com.br/mundo/2026/12/russia-e-ucrania-dao-inicio-a-tregua-de-natal-apos-serie-de-bombardeios-contra-kiev.shtml",
+          "camp": "centro-esquerda",
           "position": "editoria"
         },
         {
-          "name": "Zero Hora (GZH)",
-          "url": "https://gauchazh.clicrbs.com.br/esportes/noticia/2026/12/cristiano-ronaldo-decide-se-aproxima-do-milesimo-gol-e-ajuda-al-nassr-a-conquistar-titulo-cmy0i3bn500zy012vpav9fzxu.html",
+          "name": "Diário de Pernambuco",
+          "url": "https://www.diariodepernambuco.com.br/amp/mundo/2026/12/11732341-russia-provoca-massacre-na-ucrania-horas-antes-de-tregua-de-natal-e-deixa-ao-menos-19-mortos.html",
           "camp": "regional",
-          "position": "editoria"
-        },
-        {
-          "name": "Estadão",
-          "url": "https://www.estadao.com.br/esportes/futebol/cristiano-ronaldo-decide-se-aproxima-do-milesimo-gol-e-ajuda-al-nassr-a-conquistar-titulo/",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "A Tarde",
-          "url": "https://atarde.com.br/esportes/cristiano-ronaldo-chega-a-992-gols-em-titulo-do-al-nassr-na-supercopa-1413655",
-          "camp": "regional",
-          "position": "editoria"
-        },
-        {
-          "name": "CNN Brasil",
-          "url": "https://www.cnnbrasil.com.br/esportes/futebol/futebol-internacional/futebol-saudita/cristiano-ronaldo-anota-gol-992-sai-lesionado-e-al-nassr-e-campeao-da-supercopa-saudita/",
-          "camp": "centro",
-          "position": "editoria"
-        }
-      ],
-      "asymmetry": {
-        "flag": false,
-        "note": ""
-      },
-      "latest_source_at": "2026-12-23T17:10:26-03:00"
-    },
-    {
-      "id": "regia-som-imagem-radialista-museu-rio-mara-homenageada",
-      "segment": "rio",
-      "title": "Radialista Mara Régia é homenageada no Museu da Imagem e do Som do Rio",
-      "summary": "A homenagem marca um momento simbólico na carreira da comunicadora.",
-      "scores": {
-        "cobertura": 3.5,
-        "destaque": 4,
-        "persistencia": 4,
-        "peso_voce": 10
-      },
-      "score": 5.2,
-      "outlets": [
-        {
-          "name": "Agência Brasil",
-          "url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/radialista-mara-regia-entra-para-galeria-do-museu-da-imagem-e-do-som",
-          "camp": "estatal",
           "position": "editoria"
         },
         {
           "name": "O Povo",
-          "url": "https://www.opovo.com.br/noticias/brasil/2026/12/23/radialista-mara-regia-entra-para-galeria-do-museu-da-imagem-e-do-som.html",
+          "url": "https://www.opovo.com.br/noticias/mundo/2026/12/23/comeca-tregua-de-natal-entre-russia-e-ucrania.html",
           "camp": "regional",
-          "position": "editoria"
-        }
-      ],
-      "asymmetry": {
-        "flag": false,
-        "note": ""
-      },
-      "latest_source_at": "2026-12-23T17:19:39-03:00"
-    },
-    {
-      "title": "De Camilo Santana à Gleisi Hoffmann: saiba quem são os ministros anunciados por Lula nesta quarta-feira",
-      "segment": "educacao",
-      "summary": "O presidente Luiz Inácio Lula da Silva (PT) anunciou nesta quarta-feira mais uma leva de ministros que ocuparão a Esplanada no próximo mandato. A lista inclui petistas como Camilo Santana, Gleisi Hoffmann e Rui Costa. Casa Civil: Camilo Santana Camilo Santana (PT-CE) Ton Molina/Agência Senado Ex-governador do Ceará e ex-ministro da Educação, Camilo assumirá a pasta responsável por coordenar os demais ministérios da Esplanada e ditará o ritmo das ações do Executivo.",
-      "outlets": [
-        {
-          "name": "O Globo",
-          "url": "https://oglobo.globo.com/politica/noticia/2026/12/23/de-camilo-santana-a-gleisi-hoffmann-saiba-quem-sao-os-ministros-anunciados-por-lula-nesta-quarta-feira.ghtml",
-          "camp": "centro",
-          "position": "editoria"
-        }
-      ],
-      "id": "reserva-anunciados-camilo-feira-gleisi-hoffmann-lula-ministros",
-      "latest_source_at": "2026-12-23T16:53:18-03:00",
-      "scores": {
-        "cobertura": 2.0,
-        "destaque": 5,
-        "persistencia": 4,
-        "peso_voce": 10
-      },
-      "score": 5.0
-    },
-    {
-      "title": "Camilo Santana é confirmado como chefe da Casa Civil do novo governo Lula",
-      "segment": "educacao",
-      "summary": "O presidente Luiz Inácio Lula da Silva confirmou a escolha do senador Camilo Santana (PT-CE) para comandar a Casa Civil em seu quarto mandato. Ex-governador do Ceará e ex-ministro da Educação, o parlamentar assumirá a pasta responsável por coordenar os demais ministérios da Esplanada e ditará o ritmo das ações do Executivo. De perfil moderado e pragmático, Camilo ocupará a vaga que foi exercida por Rui Costa durante a maior parte do terceiro mandato e que atualmente estava sob o comando de Miria.",
-      "outlets": [
-        {
-          "name": "O Globo",
-          "url": "https://oglobo.globo.com/politica/noticia/2026/12/23/lula-confirma-camilo-santana-na-casa-civil-mas-reduz-protagonismo-de-ex-governador-e-deixa-disputa-pela-sucessao-aberta.ghtml",
-          "camp": "centro",
-          "position": "editoria"
-        }
-      ],
-      "id": "reserva-camilo-casa-chefe-civil-confirmado-lula-santana",
-      "latest_source_at": "2026-12-23T16:27:38-03:00",
-      "scores": {
-        "cobertura": 2.0,
-        "destaque": 5,
-        "persistencia": 4,
-        "peso_voce": 10
-      },
-      "score": 5.0
-    },
-    {
-      "id": "meio-falta-energia-tem-pontos-calor-nivel-dias",
-      "segment": "rio",
-      "title": "Pontos do Rio têm falta de energia há 4 dias em meio a nível de calor severo",
-      "summary": "Pontos da cidade do Rio de Janeiro e municípios da região metropolitana estão há quatro dias sem energia elétrica, em meio ao calor constante que elevou o nível de risco térmico da capital para 4 , o segundo mais grave na escala que vai até 5.",
-      "scores": {
-        "cobertura": 2.0,
-        "destaque": 5,
-        "persistencia": 4,
-        "peso_voce": 10
-      },
-      "score": 5.0,
-      "outlets": [
-        {
-          "name": "Folha de S.Paulo",
-          "url": "https://www1.folha.uol.com.br/cotidiano/2026/12/pontos-do-rio-tem-falta-de-energia-ha-4-dias-em-meio-ao-nivel-severo-de-calor-acionado-pela-prefeitura.shtml",
-          "camp": "centro-esquerda",
-          "position": "editoria"
-        }
-      ],
-      "asymmetry": {
-        "flag": false,
-        "note": ""
-      },
-      "latest_source_at": "2026-12-23T16:30:00-03:00"
-    },
-    {
-      "id": "agentes-sistemas-estudo-falhas-seguranca-anthropic",
-      "segment": "ciencia",
-      "title": "Estudo aponta falhas em sistemas de segurança da Anthropic para agentes de IA",
-      "summary": "Os resultados foram divulgados na terça-feira (22). Conforme a pesquisa, que envolveu bots usados em sistemas internos da startup , os agentes ocultaram evidências de tentativa de burlar as regras em mai.",
-      "scores": {
-        "cobertura": 3.5,
-        "destaque": 6,
-        "persistencia": 4,
-        "peso_voce": 6
-      },
-      "score": 4.8,
-      "outlets": [
-        {
-          "name": "O Globo",
-          "url": "https://oglobo.globo.com/economia/tecnologia/noticia/2026/12/23/agentes-de-ia-da-anthropic-driblam-sistemas-de-seguranca-sem-que-empresa-perceba-mostra-estudo.ghtml",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "Estadão",
-          "url": "https://www.estadao.com.br/tecmundo/inteligencia-artificial/agentes-de-ia-da-anthropic-mentem-e-tentam-esconder-evidencias-diz-estudo/",
-          "camp": "centro",
-          "position": "editoria"
-        }
-      ],
-      "asymmetry": {
-        "flag": false,
-        "note": ""
-      },
-      "latest_source_at": "2026-12-23T17:02:11-03:00"
-    },
-    {
-      "id": "praias-paulo-satelite-imagens-sao-usara-artificial-monitorar",
-      "segment": "ciencia",
-      "title": "São Paulo usará imagens de satélite e inteligência artificial para monitorar praias",
-      "summary": "Projeto da Cetesb visa diminuir locações impróprias para banho no litoral paulista. O sistema faz parte de um plano de contenção ambiental.",
-      "scores": {
-        "cobertura": 3.5,
-        "destaque": 6,
-        "persistencia": 4,
-        "peso_voce": 6
-      },
-      "score": 4.8,
-      "outlets": [
-        {
-          "name": "Folha de S.Paulo",
-          "url": "https://www1.folha.uol.com.br/cotidiano/2026/12/sao-paulo-usara-imagens-de-satelite-e-inteligencia-artificial-para-monitorar-praias.shtml",
-          "camp": "centro-esquerda",
-          "position": "editoria"
-        },
-        {
-          "name": "CNN Brasil",
-          "url": "https://www.cnnbrasil.com.br/nacional/sudeste/sp/sao-paulo-tera-novo-sistema-de-monitoramento-de-praias-com-satelites-e-inteligencia-artificial-entenda/",
-          "camp": "centro",
-          "position": "editoria"
-        }
-      ],
-      "asymmetry": {
-        "flag": false,
-        "note": ""
-      },
-      "latest_source_at": "2026-12-23T17:17:23-03:00"
-    },
-    {
-      "id": "ucrania-tregua-natal-ataques-russos-matam",
-      "segment": "internacional",
-      "title": "Ataques russos matam ao menos 15 na Ucrânia antes de trégua de Natal",
-      "summary": "Rússia lançou série de ataques com mísseis contra Kiev horas antes da trégua. Trégua de Natal deve começar na noite de quarta-feira e é a primeira das três pausas previstas para as festas de fim de ano. Especialistas veem poucas chances de paz duradoura.",
-      "scores": {
-        "cobertura": 5.0,
-        "destaque": 5,
-        "persistencia": 4,
-        "peso_voce": 3
-      },
-      "score": 4.4,
-      "outlets": [
-        {
-          "name": "UOL",
-          "url": "https://noticias.uol.com.br/internacional/ultimas-noticias/2026/12/23/ataques-russos-matam-ao-menos-14-na-ucrania-antes-de-tregua-de-natal.ghtm",
-          "camp": "centro-esquerda",
           "position": "editoria"
         },
         {
@@ -1655,33 +1143,51 @@
       ],
       "asymmetry": {
         "flag": true,
-        "note": "Teve destaque na esquerda e no centro-esquerda (UOL, CartaCapital) e não apareceu nos portais de direita da coleta."
+        "note": "Teve destaque na esquerda e no centro-esquerda (Folha de S.Paulo, CartaCapital) e não apareceu nos portais de direita da coleta."
       },
-      "latest_source_at": "2026-12-23T15:50:54-03:00"
+      "latest_source_at": "2026-12-23T19:44:00-03:00"
     },
     {
-      "id": "lancamento-formula-2027-alpine-carro-data-anuncia",
+      "id": "saudita-conquista-gols-supercopa-992-cristiano-carreira-rona",
       "segment": "esportes",
-      "title": "Alpine anuncia data de lançamento do carro para a Fórmula 1 de 2027",
-      "summary": "A FIA divulgou o grid de 2027 da Fórmula 1.",
+      "title": "Cristiano Ronaldo conquista a Supercopa Saudita e alcança 992 gols na carreira",
+      "summary": "Ele marcou seu 992º gol na carreira durante a final. Português conquistou a Supercopa Saudita pelo Al-Nassr e recebeu homenagem do clube espanhol, onde atuou entre 2009 e 2018. Cristiano Ronaldo alcançou mais um feito expressivo na carreira ao marcar seu 992º gol na vitória do Al-Nassr sobre o Al-Ahli, nesta quarta-feira, 23, pela final da Supercopa Saudita, conquistando o título.",
       "scores": {
-        "cobertura": 3.5,
+        "cobertura": 7.0,
         "destaque": 6,
         "persistencia": 4,
         "peso_voce": 3
       },
-      "score": 4.1,
+      "score": 5.3,
       "outlets": [
         {
-          "name": "Metrópoles",
-          "url": "https://www.metropoles.com/esportes/formula-1-alpine-anuncia-data-de-lancamento-do-carro-para-2027",
+          "name": "Estadão",
+          "url": "https://www.estadao.com.br/em-alta/esportes/futebol/cristiano-ronaldo-tem-gol-anulado-mas-da-assistencia-e-leva-al-nassr-a-final-da-supercopa-saudita/",
           "camp": "centro",
           "position": "editoria"
         },
         {
-          "name": "Terra",
-          "url": "https://www.terra.com.br/esportes/automobilismo/formula1/fia-divulga-grid-de-2027-da-formula-1-antonelli-abre-mao-do-n-1-e-alpine-vira-gucci,8824b184915922de11572ee7f880de2c514kegia.html",
+          "name": "A Tarde",
+          "url": "https://atarde.com.br/esportes/cristiano-ronaldo-chega-a-992-gols-em-titulo-do-al-nassr-na-supercopa-1413655",
+          "camp": "regional",
+          "position": "editoria"
+        },
+        {
+          "name": "BandNews",
+          "url": "https://www.band.com.br/nacional/brasil/al-ahli-1-x-3-al-nassr-melhores-momentos-final-da-supercopa-saudita",
           "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "CNN Brasil",
+          "url": "https://www.cnnbrasil.com.br/esportes/futebol/futebol-internacional/cristiano-ronaldo-chega-ao-36o-titulo-apos-conquista-da-supercopa-saudita-veja-lista/",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "O Tempo",
+          "url": "https://www.otempo.com.br/sports/futebol-internacional/2026/12/23/cristiano-ronaldo-marca-e-chega-a-992-gols-na-carreira",
+          "camp": "regional",
           "position": "editoria"
         }
       ],
@@ -1689,30 +1195,214 @@
         "flag": false,
         "note": ""
       },
-      "latest_source_at": "2026-12-23T13:21:00-03:00"
+      "latest_source_at": "2026-12-23T20:49:07-03:00"
     },
     {
-      "id": "rodrigo-caio-tecnica-comissao-retorna-flamengo",
-      "segment": "esportes",
-      "title": "Rodrigo Caio retorna à comissão técnica do Flamengo",
-      "summary": "Rodrigo Caio vai integrar a comissão técnica de Joaquín Papa no Flamengo.",
+      "title": "Lula deve ter conversa com atual ministro da Educação antes de anunciar Fonteles para o próximo mandato",
+      "segment": "educacao",
+      "summary": "O presidente Luiz Inácio Lula da Silva deve ter uma conversa com o atual ministro da Educação (MEC), Leonardo Barchini, antes de anunciar o governador do Piauí, Rafael Fonteles, para o comando da pasta em seu quarto mandato. Barchini se aproximou de Lula desde que assumiu o MEC, em abril, após a saída de Camilo Santana. O presidente chegou a manifestar internamente a intenção de mantê-lo no posto, mas, nas últimas semanas, optou por Fonteles.",
+      "outlets": [
+        {
+          "name": "O Globo",
+          "url": "https://oglobo.globo.com/politica/noticia/2026/12/23/lula-deve-ter-conversa-com-atual-ministro-da-educacao-antes-de-anunciar-fonteles-para-o-proximo-mandato.ghtml",
+          "camp": "centro",
+          "position": "editoria"
+        }
+      ],
+      "id": "reserva-anunciar-atual-conversa-deve-educacao-fonteles-lula",
+      "latest_source_at": "2026-12-23T22:04:05-03:00",
       "scores": {
-        "cobertura": 3.5,
+        "cobertura": 2.0,
         "destaque": 5,
+        "persistencia": 4,
+        "peso_voce": 10
+      },
+      "score": 5.0
+    },
+    {
+      "title": "Lula anuncia 18 ministros para o quarto mandato; veja quais pastas ainda aguardam definição",
+      "segment": "educacao",
+      "summary": "A menos de duas semanas da posse para seu quarto mandato, o presidente Luiz Inácio Lula da Silva (PT) chegou nesta quarta-feira a 18 nomes anunciados para compor o primeiro escalão do governo a partir de janeiro. Embora parte das indicações já esteja acertada com dirigentes partidários, outras 23 pastas ainda aguardam o anúncio oficial de seus titulares, entre elas Educação, Justiça e Meio Ambiente. A montagem da Esplanada passa pela necessidade de acomodar aliados históricos do presidente e amp.",
+      "outlets": [
+        {
+          "name": "O Globo",
+          "url": "https://oglobo.globo.com/politica/noticia/2026/12/23/lula-anuncia-18-ministros-para-o-quarto-mandato-veja-quais-pastas-ainda-aguardam-definicao.ghtml",
+          "camp": "centro",
+          "position": "editoria"
+        }
+      ],
+      "id": "reserva-aguardam-anuncia-definicao-lula-mandato-ministros-pastas",
+      "latest_source_at": "2026-12-23T21:49:42-03:00",
+      "scores": {
+        "cobertura": 2.0,
+        "destaque": 5,
+        "persistencia": 4,
+        "peso_voce": 10
+      },
+      "score": 5.0
+    },
+    {
+      "title": "José Vicente, fundador do Movimento Todos pela Educação, é nomeado secretário de Cultura de SP",
+      "segment": "educacao",
+      "summary": "O sociólogo e professor José Vicente foi confirmado nesta quarta-feira (23) como o novo secretário municipal de Cultura e Economia Criativa de São Paulo. Vicente é fundador e reitor da Universidade Zumbi dos Palmares, formado em direito e sociologia, com mestrado em administração e doutorado em educação. É membro do Conselho de Estudos Políticos da FIESP, fundador do Movimento Todos pela Educação e ex-membro do Conselho Curador do Memorial da América Latina.",
+      "outlets": [
+        {
+          "name": "O Globo",
+          "url": "https://oglobo.globo.com/politica/noticia/2026/12/23/jose-vicente-fundador-do-movimento-todos-pela-educacao-e-nomeado-secretario-de-cultura-de-sp.ghtml",
+          "camp": "centro",
+          "position": "editoria"
+        }
+      ],
+      "id": "reserva-cultura-educacao-fundador-jose-movimento-nomeado-secretario",
+      "latest_source_at": "2026-12-23T21:46:04-03:00",
+      "scores": {
+        "cobertura": 2.0,
+        "destaque": 5,
+        "persistencia": 4,
+        "peso_voce": 10
+      },
+      "score": 5.0
+    },
+    {
+      "title": "Estágio 5 de calor no Rio: veja o que oferecem os pontos de resfriamento e onde encontrá-los em cada região da cidade",
+      "segment": "rio",
+      "summary": "A cidade do Rio de Janeiro atingiu o Calor 5 às 17h35 desta quarta-feira (23), o nível mais crítico do protocolo municipal de enfrentamento ao calor extremo. Para ajudar a população a enfrentar as altas temperaturas, a prefeitura disponibiliza pontos de resfriamento em diferentes bairros. Tratam-se de parques, vilas olímpicas, bibliotecas, museus e equipamentos culturais que oferecem água potável, banheiros e áreas de sombra ou climatizadas.",
+      "outlets": [
+        {
+          "name": "O Globo",
+          "url": "https://oglobo.globo.com/rio/noticia/2026/12/23/estagio-5-de-calor-no-rio-veja-o-que-oferecem-os-pontos-de-resfriamento-e-onde-encontra-los-em-cada-regiao-da-cidade.ghtml",
+          "camp": "centro",
+          "position": "editoria"
+        }
+      ],
+      "id": "reserva-cada-calor-cidade-encontra-estagio-los-oferecem",
+      "latest_source_at": "2026-12-23T21:40:34-03:00",
+      "scores": {
+        "cobertura": 2.0,
+        "destaque": 5,
+        "persistencia": 4,
+        "peso_voce": 10
+      },
+      "score": 5.0
+    },
+    {
+      "id": "enteado-anresf-saf-pereira-vasco-condicao-impoe-conflito",
+      "segment": "esportes",
+      "title": "Anresf vê conflito de interesses e impõe condição para compra da SAF do Vasco por enteado de Leila Pereira",
+      "summary": "Agência da CBF identificou conflito de interesses envolvendo Leila Pereira e determinou mudanças para liberar a conclusão do negócio.",
+      "scores": {
+        "cobertura": 6.0,
+        "destaque": 6,
         "persistencia": 4,
         "peso_voce": 3
       },
-      "score": 3.9,
+      "score": 4.9,
       "outlets": [
         {
           "name": "UOL",
-          "url": "https://www.uol.com.br/esporte/futebol/colunas/rodrigo-mattos/2026/12/23/flamengo-acerta-a-volta-de-rodrigo-caio-para-comissao-tecnica.htm",
+          "url": "https://www.uol.com.br/esporte/futebol/colunas/rodrigo-mattos/2026/12/23/anresf-condiciona-compra-do-vasco-ao-afastamento-de-crefisa-e-lamacchia.htm",
           "camp": "centro-esquerda",
           "position": "editoria"
         },
         {
-          "name": "O Dia",
-          "url": "https://odia.ig.com.br/esporte/flamengo/2026/12/7334235-rodrigo-caio-integrara-comissao-de-joaquin-papa-no-flamengo.html",
+          "name": "Estadão",
+          "url": "https://www.estadao.com.br/esportes/futebol/anresf-ve-conflito-de-interesses-e-impoe-condicao-para-compra-do-vasco-por-enteado-de-leila-pereira/",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "Meia Hora",
+          "url": "https://www.meiahora.com.br/esportes/2026/12/7334405-anresf-ve-conflito-de-interesses-e-impoe-condicao-para-compra-do-vasco-por-enteado-de-leila.html",
+          "camp": "rio",
+          "position": "editoria"
+        },
+        {
+          "name": "CartaCapital",
+          "url": "https://www.cartacapital.com.br/esporte/conflito-de-interesses-envolvendo-leila-pereira-pode-barrar-compra-da-saf-do-vasco/",
+          "camp": "esquerda",
+          "position": "editoria",
+          "via": "coleta"
+        }
+      ],
+      "asymmetry": {
+        "flag": false,
+        "note": ""
+      },
+      "latest_source_at": "2026-12-23T17:33:00-03:00"
+    },
+    {
+      "id": "degradacao-queimadas-impulsionam-amazonia-florestal",
+      "segment": "ciencia",
+      "title": "Queimadas no Pará impulsionam degradação florestal na Amazônia",
+      "summary": "A Amazônia sofreu uma degradação florestal de 1.873 quilômetros quadrados (km²) em novembro, uma área 24 vezes maior do que a registrada no mesmo mês do ano passado, quando 78 km² foram afetados. O aumento ocorreu, de acordo com o Imazon, devido às queimadas no Pará, estado onde ficam. nove dos 10 municípios mais degradados em novembro, como Mojuí dos Campos, Uruará e Monte Alegre na liderança.",
+      "scores": {
+        "cobertura": 5.0,
+        "destaque": 4,
+        "persistencia": 4,
+        "peso_voce": 6
+      },
+      "score": 4.8,
+      "outlets": [
+        {
+          "name": "Meia Hora",
+          "url": "https://www.meiahora.com.br/geral/2026/12/7334438-queimadas-no-para-impulsionam-degradacao-florestal-na-amazonia.html",
+          "camp": "rio",
+          "position": "editoria"
+        },
+        {
+          "name": "O Povo",
+          "url": "https://www.opovo.com.br/noticias/brasil/2026/12/23/queimadas-no-para-impulsionam-degradacao-florestal-na-amazonia.html",
+          "camp": "regional",
+          "position": "editoria"
+        },
+        {
+          "name": "Agência Brasil",
+          "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/queimadas-no-para-impulsionam-degradacao-florestal-na-amazonia",
+          "camp": "estatal",
+          "position": "editoria",
+          "via": "coleta"
+        }
+      ],
+      "asymmetry": {
+        "flag": false,
+        "note": ""
+      },
+      "latest_source_at": "2026-12-23T20:04:39-03:00"
+    },
+    {
+      "id": "encaminha-contratacao-tecnico-botafogo-paulo-pezzolano",
+      "segment": "esportes",
+      "title": "Botafogo anuncia Paulo Pezzolano como técnico com vínculo até dezembro de 2027",
+      "summary": "O técnico uruguaio foi campeão da Série B pelo Cruzeiro. Nesta quarta-feira (23), o Botafogo anunciou a contratação do técnico uruguaio Paulo Pezzolano com vínculo até dezembro de 2027. Campeão da Série B pelo Cruzeiro, o treinador chega ao clube carioca três semanas após o rebaixamento, com o objetivo de reconduzir a equipe à primeira divisão.",
+      "scores": {
+        "cobertura": 6.0,
+        "destaque": 5,
+        "persistencia": 4,
+        "peso_voce": 3
+      },
+      "score": 4.7,
+      "outlets": [
+        {
+          "name": "Diário do Poder",
+          "url": "https://diariodopoder.com.br/esporte/e10-esporte/botafogo-aposta-em-paulo-pezzolano-para-liderar-o-retorno-a-serie-a",
+          "camp": "direita",
+          "position": "editoria"
+        },
+        {
+          "name": "BandNews",
+          "url": "https://www.band.com.br/esportes/futebol/times/botafogo/botafogo-anuncia-paulo-pezzolano-com-clausula-especial-veja-detalhes",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "BHAZ",
+          "url": "https://bhaz.com.br/noticias/esportes/campeao-da-serie-b-pelo-cruzeiro-paulo-pezzolano-assume-o-botafogo-com-missao-de-repetir-acesso/",
+          "camp": "regional",
+          "position": "editoria"
+        },
+        {
+          "name": "Meia Hora",
+          "url": "https://www.meiahora.com.br/geral/2026/12/7334369-botafogo-anuncia-paulo-pezzolano-como-tecnico-na-campanha-da-serie-b.html",
           "camp": "rio",
           "position": "editoria"
         }
@@ -1721,348 +1411,440 @@
         "flag": false,
         "note": ""
       },
-      "latest_source_at": "2026-12-23T13:23:28-03:00"
+      "latest_source_at": "2026-12-23T20:03:00-03:00",
+      "desdobramento": "Atualização com manchete nova nas últimas 12 horas. Já tinha saído em 2026-12-22-06h."
+    },
+    {
+      "id": "financeiro-saf-play-condiciona-vasco-mudancas-venda-cbf",
+      "segment": "esportes",
+      "title": "Agência de fair play financeiro da CBF condiciona venda da SAF do Vasco a mudanças",
+      "summary": "A Anresf identificou conflitos de interesse na operação de venda da SAF do Vasco. O clube tem dez dias úteis para apresentar um novo plano. A Agência Nacional de Regulação e Sustentabilidade do Futebol (ANRESF) da CBF condenou nesta terça-feira Grêmio, Fortaleza, Santos, Goiás e Vitória pelo não pagamento a credores.",
+      "scores": {
+        "cobertura": 6.0,
+        "destaque": 5,
+        "persistencia": 4,
+        "peso_voce": 3
+      },
+      "score": 4.7,
+      "outlets": [
+        {
+          "name": "BandNews",
+          "url": "https://www.band.com.br/esportes/futebol/times/vasco/anresf-barra-venda-da-saf-do-vasco-no-formato-atual-e-exige-mudancas",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "O Globo",
+          "url": "https://oglobo.globo.com/esportes/futebol/vasco/noticia/2026/12/23/agencia-de-fair-play-financeiro-da-cbf-condiciona-venda-da-saf-do-vasco-a-mudancas-na-operacao.ghtml",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "O Dia",
+          "url": "https://odia.ig.com.br/esporte/vasco/2026/12/7334374-agencia-de-fair-play-ve-conflito-de-interesse-na-venda-da-saf-do-vasco.html",
+          "camp": "rio",
+          "position": "editoria"
+        },
+        {
+          "name": "Meia Hora",
+          "url": "https://www.meiahora.com.br/esportes/vasco/2026/12/7334430-agencia-ve-conflito-de-interesse-na-venda-da-saf-do-vasco.html",
+          "camp": "rio",
+          "position": "editoria"
+        }
+      ],
+      "asymmetry": {
+        "flag": false,
+        "note": ""
+      },
+      "latest_source_at": "2026-12-23T23:03:00-03:00"
+    },
+    {
+      "id": "estudo-global-desigualdade-precoce-envelhecimento-doencas",
+      "segment": "ciencia",
+      "title": "Estudo aponta envelhecimento precoce e desigualdade global em doenças",
+      "summary": "Doenças relacionadas à idade chegam até 35 anos mais cedo em alguns países.",
+      "scores": {
+        "cobertura": 3.5,
+        "destaque": 5,
+        "persistencia": 4,
+        "peso_voce": 6
+      },
+      "score": 4.5,
+      "outlets": [
+        {
+          "name": "O Globo",
+          "url": "https://oglobo.globo.com/saude/noticia/2026/12/23/envelhecimento-doencas-relacionadas-a-idade-chegam-ate-35-anos-mais-cedo-em-alguns-paises-aponta-estudo-na-lancet.ghtml",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "Correio do Povo",
+          "url": "https://correiodopovo-al.com.br/noticia/2026/12/23/estudo-revela-desigualdade-global-no-envelhecimento-e-doencas",
+          "camp": "regional",
+          "position": "editoria"
+        }
+      ],
+      "asymmetry": {
+        "flag": false,
+        "note": ""
+      },
+      "latest_source_at": "2026-12-23T12:14:09-03:00"
+    },
+    {
+      "id": "zebras-receber-anos-bioparque-rio-volta",
+      "segment": "ciencia",
+      "title": "Após 11 anos, Bioparque do Rio volta a receber zebras",
+      "summary": "Dois novos moradores acabam de chegar ao BioParque do Rio: as zebras Hércules e Maximus estão em fase de adaptação na área da Savana, mas já podem ser vistas pelo público. Os animais vieram de São Paulo e são as primeiras zebras a ocupar o zoológico em 11 anos.",
+      "scores": {
+        "cobertura": 3.5,
+        "destaque": 5,
+        "persistencia": 4,
+        "peso_voce": 6
+      },
+      "score": 4.5,
+      "outlets": [
+        {
+          "name": "Diário do Rio",
+          "url": "https://diariodorio.com/economia/2026/12/23/servidores-do-rio-terao-descontos-do-banco-master-suspensos-e-poderao-receber-dinheiro-de-volta.html",
+          "camp": "rio",
+          "position": "editoria"
+        },
+        {
+          "name": "O Globo",
+          "url": "https://oglobo.globo.com/rio/noticia/2026/12/23/apos-11-anos-bioparque-do-rio-volta-a-receber-zebras.ghtml",
+          "camp": "centro",
+          "position": "editoria"
+        }
+      ],
+      "asymmetry": {
+        "flag": false,
+        "note": ""
+      },
+      "latest_source_at": "2026-12-23T21:38:34-03:00"
     }
   ],
   "x_trends": [
     {
-      "nome": "#btsbestband",
-      "volume": 249009,
-      "posicao": 1,
-      "url": "https://x.com/search?q=%23btsbestband",
-      "politico": false,
-      "assunto": "btsbestband",
-      "hashtag": "#btsbestband",
-      "sobre": "O termo apareceu entre os assuntos em alta na coleta do X. A origem do movimento não foi confirmada.",
-      "leitura": "neutro",
-      "uso": "",
-      "item_id": null,
-      "apoio_trend": null,
-      "sem_materia": true,
-      "fonte": null
-    },
-    {
-      "nome": "Paulo Guedes",
+      "nome": "Marco Aurélio de Carvalho",
       "volume": null,
-      "posicao": 9,
-      "url": "https://x.com/search?q=Paulo%20Guedes",
+      "posicao": 11,
+      "url": "https://x.com/search?q=Marco%20Aur%C3%A9lio%20de%20Carvalho",
       "politico": false,
-      "assunto": "Paulo Guedes é indiciado por promoção de pirâmide financeira",
+      "assunto": "Marco Aurélio de Carvalho será ministro da Justiça no governo Lula 4",
       "hashtag": "",
-      "sobre": "Polícia Federal indiciou o ex-ministro da Economia por atuar como 'garoto-propaganda' de esquema ilegal envolvendo criptomoedas. A Polícia Federal no Paraná indiciou nesta quarta-feira, 23, o ex-ministro da Economia Paulo Guedes pelo crime de oferta irregular de valores mobiliários no âmbito da Operação Iznop.",
-      "leitura": "neutro",
-      "uso": "Usar o fato da matéria ligada para abrir o comentário, com o enquadramento do programa, sem repetir o título.",
-      "item_id": "atuar-paulo-piramide-financeira-guedes-garoto-indicia-cripto",
-      "apoio_trend": null,
-      "sem_materia": false,
-      "fonte": {
-        "name": "Estadão",
-        "url": "https://www.estadao.com.br/politica/blog-do-fausto-macedo/pf-indicia-paulo-guedes-por-atuar-como-garoto-propaganda-de-piramide-financeira-com-criptomoedas/",
-        "camp": "centro",
-        "position": "editoria"
-      }
-    },
-    {
-      "nome": "Rui Costa",
-      "volume": null,
-      "posicao": 12,
-      "url": "https://x.com/search?q=Rui%20Costa",
-      "politico": false,
-      "assunto": "Rui Costa confirmado ministro de Minas e Energia por Lula",
-      "hashtag": "",
-      "sobre": "Anúncio foi oficializado após reunião com o presidente Lula. BRASÍLIA , O presidente Luiz Inácio Lula da Silva (PT) anunciou nesta quarta-feira, 23, mais dez ministros do seu quarto mandato na Presidência da República.",
+      "sobre": "Marco Aurélio de Carvalho, advogado de Lulinha e líder do Grupo Prerrogativas, foi escolhido por Lula para o Ministério da Justiça no próximo mandato. Carvalho lidera o Grupo Prerrogativas e defende Fábio Luís Lula da Silva, o Lulinha.",
       "leitura": "neutro",
       "uso": "Enquadrar o fato como denúncia dos erros e absurdos do governo e das instituições, sem suavizar, e sem afirmar crime sem condenação.",
-      "item_id": "costa-minas-confirma-rui-ministro-quarto-energia-lula",
+      "item_id": "ministro-marco-lula-justica-lulinha-carvalho-advogado-aureli",
       "apoio_trend": null,
       "sem_materia": false,
       "fonte": {
-        "name": "Diário do Poder",
-        "url": "https://diariodopoder.com.br/brasil-e-regioes/e10-brasil/lula-escolhe-rui-costa-para-assumir-ministerio-de-minas-e-energia-em-2027",
-        "camp": "direita",
+        "name": "R7",
+        "url": "https://noticias.r7.com/brasilia/marco-aurelio-de-carvalho-sera-ministro-da-justica-no-governo-lula-4-23122026/",
+        "camp": "centro",
         "position": "editoria"
       }
     },
     {
-      "nome": "Laura Carvalho",
+      "nome": "Gleisi",
       "volume": null,
-      "posicao": 26,
-      "url": "https://x.com/search?q=Laura%20Carvalho",
-      "politico": false,
-      "assunto": "Equipe econômica de Lula ganha nomes para Fazenda e Política Econômica",
+      "posicao": 33,
+      "url": "https://x.com/search?q=Gleisi",
+      "politico": true,
+      "assunto": "Lula anuncia nove novos ministros para o quarto mandato",
       "hashtag": "",
-      "sobre": "Luiz Carlos Trabuco será ministro da Fazenda e Laura Carvalho comandará Secretaria de Reformas Econômicas no governo Lula. A composição da lista que preparou revela uma tentativa do ex-banqueiro de imprimir maior rigor fiscal à condução da política econômica, sem perder de vista as limitações políticas do petista, inclusive no ajuste das contas públicas.",
+      "sobre": "O presidente Lula oficializou nove ministros, incluindo a criação de novos ministérios para direitos da pessoa idosa e projetos estratégicos. O presidente Luiz Inácio Lula da Silva anunciou, nesta quarta-feira (23), mais nove ministros para compor seu quarto mandato, a partir de 2027.",
       "leitura": "neutro",
-      "uso": "Abrir pelo impacto no bolso e nas contas públicas, com os números da matéria, e cobrar a responsabilidade do governo.",
-      "item_id": "confirmada-nomes-politica-lula-fazenda-secretaria-equipe-eco",
-      "apoio_trend": null,
-      "sem_materia": false,
-      "fonte": {
-        "name": "O Globo",
-        "url": "https://oglobo.globo.com/economia/noticia/2026/12/23/quem-e-laura-carvalho-economista-que-vai-integrar-a-equipe-da-fazenda-conheca-o-perfil.ghtml",
-        "camp": "centro",
-        "position": "editoria"
-      }
-    },
-    {
-      "nome": "Nino",
-      "volume": 120824,
-      "posicao": 37,
-      "url": "https://x.com/search?q=Nino",
-      "politico": false,
-      "assunto": "Paraguai declara catástrofe climática após enchentes do El Niño",
-      "hashtag": "",
-      "sobre": "Presidente do Paraguai decretou estado de catástrofe por 120 dias devido a inundações ligadas ao fenômeno climático El Niño. A medida foi estabelecida por 120 dias e autoriza o emprego das Forças Armadas para colaborar nas ações de contenção e evacuação, em um momento em que são esperadas novas tempestades para os próximos dias.",
-      "leitura": "neutro",
-      "uso": "Usar o fato da matéria ligada para abrir o comentário, com o enquadramento do programa, sem repetir o título.",
-      "item_id": "nino-ligadas-declara-climatica-catastrofe-paraguai-enchentes",
-      "apoio_trend": null,
-      "sem_materia": false,
-      "fonte": {
-        "name": "Estadão",
-        "url": "https://www.estadao.com.br/internacional/el-nino-paraguai-declara-catastrofe-climatica-e-coloca-exercito-nas-ruas-apos-inundacoes-npr/",
-        "camp": "centro",
-        "position": "editoria"
-      }
-    },
-    {
-      "nome": "Natal 2026",
-      "volume": null,
-      "posicao": 40,
-      "url": "https://x.com/search?q=Natal%202026",
-      "politico": false,
-      "assunto": "Defesa Civil alerta para onda de calor em São Paulo no Natal",
-      "hashtag": "",
-      "sobre": "Temperaturas podem chegar a 39°C na capital paulista durante o Natal e última semana de 2026, segundo alerta oficial. O aviso é especialmente para a véspera, o dia 24, e o dia de Natal, 25.",
-      "leitura": "neutro",
-      "uso": "Usar o fato da matéria ligada para abrir o comentário, com o enquadramento do programa, sem repetir o título.",
-      "item_id": "defesa-paulo-sao-alerta-civil-onda-calor-temperaturas",
-      "apoio_trend": null,
-      "sem_materia": false,
-      "fonte": {
-        "name": "Estadão",
-        "url": "https://www.estadao.com.br/sao-paulo/defesa-civil-de-sp-alerta-para-onda-de-calor-no-natal-com-temperaturas-de-ate-39-no-estado-npr/",
-        "camp": "centro",
-        "position": "editoria"
-      }
-    },
-    {
-      "nome": "#btsdisband",
-      "volume": 89740,
-      "posicao": 3,
-      "url": "https://x.com/search?q=%23btsdisband",
-      "politico": false,
-      "assunto": "btsdisband",
-      "hashtag": "#btsdisband",
-      "sobre": "O termo apareceu entre os assuntos em alta na coleta do X. A origem do movimento não foi confirmada.",
-      "leitura": "neutro",
-      "uso": "",
+      "uso": "Enquadrar o fato como denúncia dos erros e absurdos do governo e das instituições, sem suavizar, e sem afirmar crime sem condenação.",
       "item_id": null,
-      "apoio_trend": null,
-      "sem_materia": true,
-      "fonte": null
+      "apoio_trend": {
+        "title": "Lula anuncia Camilo, Gleisi, Messias e mais seis para novo ministério; veja a lista completa",
+        "summary": "O presidente Luiz Inácio Lula da Silva anunciou, nesta quarta-feira (23), mais nove ministros para compor seu quarto mandato, a partir de 2027. Dentre as mudanças, o chefe do Executivo também oficializou o novo ministério dos Direitos e Proteção à Pessoa Idosa e a Secretaria de Projetos Estratégicos para o Desenvolvimento e Soberania da Presidência da República. Com isso, a Esplanada chegará a 41 ministérios, somando com a Segurança Pública, oficializada no início de dezembro. Segundo o governo",
+        "fonte": {
+          "name": "Valor Econômico",
+          "url": "https://valor.globo.com/politica/noticia/2026/12/23/lula-anuncia-camilo-gleisi-messias-e-mais-cinco-para-novo-ministerio.ghtml"
+        }
+      },
+      "sem_materia": false,
+      "fonte": {
+        "name": "Valor Econômico",
+        "url": "https://valor.globo.com/politica/noticia/2026/12/23/lula-anuncia-camilo-gleisi-messias-e-mais-cinco-para-novo-ministerio.ghtml"
+      }
     },
     {
-      "nome": "Cristiano Ronaldo",
-      "volume": 122424,
-      "posicao": 5,
-      "url": "https://x.com/search?q=Cristiano%20Ronaldo",
+      "nome": "Calor 5",
+      "volume": 21691,
+      "posicao": 15,
+      "url": "https://x.com/search?q=Calor%205",
       "politico": false,
-      "assunto": "Cristiano Ronaldo marca gol e ajuda Al-Nassr a conquistar título da Supercopa Saudita",
+      "assunto": "Rio atinge nível 5 de calor com 36ºC às 21h",
       "hashtag": "",
-      "sobre": "O português marcou seu gol de número 992 na carreira na vitória por 3 a 1 sobre o Al-Ahli. Cristiano Ronaldo está apenas a oito gols de alcançar o milésimo em sua carreira.",
+      "sobre": "A quentura é reflexo do nível de calor 5, atingido pela primeira vez nesta quarta-feira. O protocolo também considera a previsão ou a ocorrência de mais dois dias com índices superiores a 40°C por pelo menos quatro horas.",
       "leitura": "neutro",
       "uso": "Usar o fato da matéria ligada para abrir o comentário, com o enquadramento do programa, sem repetir o título.",
-      "item_id": "supercopa-marca-titulo-saudita-gol-conquistar-cristiano-ajud",
+      "item_id": "dez-nivel-graus-calor-21h-rio-acima-36oc",
       "apoio_trend": null,
       "sem_materia": false,
       "fonte": {
-        "name": "BandNews",
-        "url": "https://www.band.com.br/esportes/futebol/futebol-internacional/campeonato-saudita/cristiano-ronaldo-sinaliza-problema-fisico-e-e-substituido-na-supercopa",
-        "camp": "centro",
+        "name": "Folha de S.Paulo",
+        "url": "https://www1.folha.uol.com.br/cotidiano/2026/12/rio-de-janeiro-registra-nivel-5-de-calor-o-mais-alto-na-escala-da-cidade-pela-1a-vez.shtml",
+        "camp": "centro-esquerda",
         "position": "editoria"
+      }
+    },
+    {
+      "nome": "ANRESF",
+      "volume": null,
+      "posicao": 31,
+      "url": "https://x.com/search?q=ANRESF",
+      "politico": false,
+      "assunto": "Anresf impõe condição para compra da SAF do Vasco",
+      "hashtag": "",
+      "sobre": "A Anresf identificou conflito de interesses na compra da SAF do Vasco pelo enteado de Leila Pereira e estabeleceu restrições para aprovação. Agência da CBF identificou conflito de interesses envolvendo Leila Pereira e determinou mudanças para liberar a conclusão do negócio.",
+      "leitura": "neutro",
+      "uso": "Usar o fato da matéria ligada para abrir o comentário, com o enquadramento do programa, sem repetir o título.",
+      "item_id": "enteado-anresf-saf-pereira-vasco-condicao-impoe-conflito",
+      "apoio_trend": null,
+      "sem_materia": false,
+      "fonte": {
+        "name": "UOL",
+        "url": "https://www.uol.com.br/esporte/futebol/colunas/rodrigo-mattos/2026/12/23/anresf-condiciona-compra-do-vasco-ao-afastamento-de-crefisa-e-lamacchia.htm",
+        "camp": "centro-esquerda",
+        "position": "editoria"
+      }
+    },
+    {
+      "nome": "Joe Russo",
+      "volume": 64726,
+      "posicao": 41,
+      "url": "https://x.com/search?q=Joe%20Russo",
+      "politico": false,
+      "assunto": "Diretor Joe Russo defende filme ‘Vingadores: Doutor Destino’ para crianças",
+      "hashtag": "",
+      "sobre": "Segundo Joe Russo, as aventuras dos maiores heróis da Marvel não devem ser interpretadas com a mesma seriedade de dramas adultos.",
+      "leitura": "neutro",
+      "uso": "Usar o fato da matéria ligada para abrir o comentário, com o enquadramento do programa, sem repetir o título.",
+      "item_id": null,
+      "apoio_trend": {
+        "title": "Diretor de ‘Vingadores: Doutor Destino’ defende o filme: ‘É para crianças’",
+        "summary": "Segundo Joe Russo, as aventuras dos maiores heróis da Marvel não devem ser interpretadas com a mesma seriedade de dramas adultos",
+        "fonte": {
+          "name": "Veja",
+          "url": "https://veja.abril.com.br/cultura/diretor-de-vingadores-doutor-destino-defende-o-filme-e-para-criancas/"
+        }
+      },
+      "sem_materia": false,
+      "fonte": {
+        "name": "Veja",
+        "url": "https://veja.abril.com.br/cultura/diretor-de-vingadores-doutor-destino-defende-o-filme-e-para-criancas/"
+      }
+    },
+    {
+      "nome": "Peru",
+      "volume": 50150,
+      "posicao": 50,
+      "url": "https://x.com/search?q=Peru",
+      "politico": false,
+      "assunto": "Essas 3 marinadas vão salvar seu peru de Natal e deixar a carne muito mais suculenta",
+      "hashtag": "",
+      "sobre": "Sugestões de ingredientes como cerveja, vinho branco e ervas ajudam a evitar que o peru fique ressecado na ceia natalina. O peru é um dos pratos mais tradicionais da ceia de Natal, mas conseguir uma carne macia, suculenta e cheia de sabor pode ser um desafio na cozinha.",
+      "leitura": "neutro",
+      "uso": "Usar o fato da matéria ligada para abrir o comentário, com o enquadramento do programa, sem repetir o título.",
+      "item_id": null,
+      "apoio_trend": {
+        "title": "Essas 3 marinadas vão salvar seu peru de Natal e deixar a carne muito mais suculenta",
+        "summary": "O peru é um dos pratos mais tradicionais da ceia de Natal, mas conseguir uma carne macia, suculenta e cheia de sabor pode ser um desafio na cozinha. Para evitar que a ave fique ressecada ou sem graça, a escolha dos temperos e o tempo de preparo fazem toda a diferença.Uma boa combinação de ingredientes ajuda a realçar o sabor da carne e deixa o prato ainda mais especial para as festas de fim de ano. Cerveja, vinho branco, laranja, alho, ervas e manteiga estão entre os ingredientes que podem trans",
+        "fonte": {
+          "name": "A Tarde",
+          "url": "https://atarde.com.br/gastronomia/essas-3-marinadas-vao-salvar-seu-peru-de-natal-e-deixar-a-carne-muito-mais-suculenta-1413703"
+        }
+      },
+      "sem_materia": false,
+      "fonte": {
+        "name": "A Tarde",
+        "url": "https://atarde.com.br/gastronomia/essas-3-marinadas-vao-salvar-seu-peru-de-natal-e-deixar-a-carne-muito-mais-suculenta-1413703"
       }
     }
   ],
   "x_trends_lista": [
     {
       "nome": "#btsbestband",
-      "volume": 249009,
+      "volume": 295876,
       "url": "https://x.com/search?q=%23btsbestband",
       "politico": false
     },
     {
       "nome": "#BTSPavedTheWay",
-      "volume": 18863,
+      "volume": 37816,
       "url": "https://x.com/search?q=%23BTSPavedTheWay",
       "politico": false
     },
     {
+      "nome": "#RobertoCarlosNaGlobo",
+      "volume": null,
+      "url": "https://x.com/search?q=%23RobertoCarlosNaGlobo",
+      "politico": false
+    },
+    {
       "nome": "#btsdisband",
-      "volume": 89740,
+      "volume": 113798,
       "url": "https://x.com/search?q=%23btsdisband",
       "politico": false
     },
     {
-      "nome": "ilya",
-      "volume": 32070,
-      "url": "https://x.com/search?q=ilya",
-      "politico": false
-    },
-    {
-      "nome": "Cristiano Ronaldo",
-      "volume": 122424,
-      "url": "https://x.com/search?q=Cristiano%20Ronaldo",
-      "politico": false
-    },
-    {
-      "nome": "Listing ID",
+      "nome": "#baixadasantistatwt",
       "volume": null,
-      "url": "https://x.com/search?q=Listing%20ID",
+      "url": "https://x.com/search?q=%23baixadasantistatwt",
       "politico": false
     },
     {
-      "nome": "Shane",
-      "volume": 63385,
-      "url": "https://x.com/search?q=Shane",
-      "politico": false
-    },
-    {
-      "nome": "Joe Russo",
-      "volume": 31371,
-      "url": "https://x.com/search?q=Joe%20Russo",
-      "politico": false
-    },
-    {
-      "nome": "Paulo Guedes",
+      "nome": "Kanu",
       "volume": null,
-      "url": "https://x.com/search?q=Paulo%20Guedes",
+      "url": "https://x.com/search?q=Kanu",
       "politico": false
     },
     {
-      "nome": "#EternalAgenda",
+      "nome": "Chay Suede",
       "volume": null,
-      "url": "https://x.com/search?q=%23EternalAgenda",
+      "url": "https://x.com/search?q=Chay%20Suede",
       "politico": false
     },
     {
-      "nome": "#cortisbestband",
+      "nome": "Goiás",
       "volume": null,
-      "url": "https://x.com/search?q=%23cortisbestband",
+      "url": "https://x.com/search?q=Goi%C3%A1s",
       "politico": false
     },
     {
-      "nome": "Rui Costa",
+      "nome": "Ademir",
       "volume": null,
-      "url": "https://x.com/search?q=Rui%20Costa",
-      "politico": false
-    },
-    {
-      "nome": "Minas e Energia",
-      "volume": null,
-      "url": "https://x.com/search?q=Minas%20e%20Energia",
-      "politico": false
-    },
-    {
-      "nome": "Faltam 8",
-      "volume": null,
-      "url": "https://x.com/search?q=Faltam%208",
-      "politico": false
-    },
-    {
-      "nome": "Supercopa Saudita",
-      "volume": null,
-      "url": "https://x.com/search?q=Supercopa%20Saudita",
+      "url": "https://x.com/search?q=Ademir",
       "politico": false
     },
     {
       "nome": "Feliz Natal",
-      "volume": 10855,
+      "volume": 15217,
       "url": "https://x.com/search?q=Feliz%20Natal",
       "politico": false
     },
     {
-      "nome": "João Fonseca",
+      "nome": "Marco Aurélio de Carvalho",
       "volume": null,
-      "url": "https://x.com/search?q=Jo%C3%A3o%20Fonseca",
+      "url": "https://x.com/search?q=Marco%20Aur%C3%A9lio%20de%20Carvalho",
       "politico": false
     },
     {
-      "nome": "Al Nassr",
-      "volume": 63448,
-      "url": "https://x.com/search?q=Al%20Nassr",
+      "nome": "Rio de Janeiro",
+      "volume": 48240,
+      "url": "https://x.com/search?q=Rio%20de%20Janeiro",
       "politico": false
     },
     {
-      "nome": "Fabrício Bruno",
+      "nome": "Ministério da Justiça",
       "volume": null,
-      "url": "https://x.com/search?q=Fabr%C3%ADcio%20Bruno",
-      "politico": false
+      "url": "https://x.com/search?q=Minist%C3%A9rio%20da%20Justi%C3%A7a",
+      "politico": true
     },
     {
-      "nome": "Pedro Lima",
+      "nome": "Cambridge",
       "volume": null,
-      "url": "https://x.com/search?q=Pedro%20Lima",
+      "url": "https://x.com/search?q=Cambridge",
       "politico": false
     },
     {
-      "nome": "Heated Rivalry",
-      "volume": 29304,
-      "url": "https://x.com/search?q=Heated%20Rivalry",
+      "nome": "Calor 5",
+      "volume": 21691,
+      "url": "https://x.com/search?q=Calor%205",
       "politico": false
     },
     {
-      "nome": "Sabrina Sato",
+      "nome": "Samuel Xavier",
       "volume": null,
-      "url": "https://x.com/search?q=Sabrina%20Sato",
+      "url": "https://x.com/search?q=Samuel%20Xavier",
       "politico": false
     },
     {
-      "nome": "Demi Lovato",
+      "nome": "Paramount",
       "volume": null,
-      "url": "https://x.com/search?q=Demi%20Lovato",
+      "url": "https://x.com/search?q=Paramount",
       "politico": false
     },
     {
-      "nome": "Sou 100%",
+      "nome": "Lali",
+      "volume": 74284,
+      "url": "https://x.com/search?q=Lali",
+      "politico": false
+    },
+    {
+      "nome": "Core",
+      "volume": 103551,
+      "url": "https://x.com/search?q=Core",
+      "politico": false
+    },
+    {
+      "nome": "Nível 5",
       "volume": null,
-      "url": "https://x.com/search?q=Sou%20100%25",
+      "url": "https://x.com/search?q=N%C3%ADvel%205",
       "politico": false
     },
     {
-      "nome": "Cortina",
+      "nome": "Listing ID",
+      "volume": 14554,
+      "url": "https://x.com/search?q=Listing%20ID",
+      "politico": false
+    },
+    {
+      "nome": "CRIANÇA NÃO É MÃE",
       "volume": null,
-      "url": "https://x.com/search?q=Cortina",
+      "url": "https://x.com/search?q=CRIAN%C3%87A%20N%C3%83O%20%C3%89%20M%C3%83E",
       "politico": false
     },
     {
-      "nome": "Laura Carvalho",
+      "nome": "camila cabello",
       "volume": null,
-      "url": "https://x.com/search?q=Laura%20Carvalho",
+      "url": "https://x.com/search?q=camila%20cabello",
       "politico": false
     },
     {
-      "nome": "Clint",
-      "volume": 1256187,
-      "url": "https://x.com/search?q=Clint",
+      "nome": "xlov",
+      "volume": 23554,
+      "url": "https://x.com/search?q=xlov",
       "politico": false
     },
     {
-      "nome": "Gabriel Veneno",
+      "nome": "Speed",
+      "volume": 216604,
+      "url": "https://x.com/search?q=Speed",
+      "politico": false
+    },
+    {
+      "nome": "Maria da Penha",
       "volume": null,
-      "url": "https://x.com/search?q=Gabriel%20Veneno",
+      "url": "https://x.com/search?q=Maria%20da%20Penha",
       "politico": false
     },
     {
-      "nome": "Dia 23",
-      "volume": 16535,
-      "url": "https://x.com/search?q=Dia%2023",
+      "nome": "Lucas Rodrigues",
+      "volume": null,
+      "url": "https://x.com/search?q=Lucas%20Rodrigues",
       "politico": false
     },
     {
-      "nome": "23 de Dezembro",
-      "volume": 26760,
-      "url": "https://x.com/search?q=23%20de%20Dezembro",
+      "nome": "demi lovato",
+      "volume": null,
+      "url": "https://x.com/search?q=demi%20lovato",
+      "politico": false
+    },
+    {
+      "nome": "Fonseca",
+      "volume": null,
+      "url": "https://x.com/search?q=Fonseca",
+      "politico": false
+    },
+    {
+      "nome": "Meio Ambiente",
+      "volume": null,
+      "url": "https://x.com/search?q=Meio%20Ambiente",
       "politico": false
     }
   ],
