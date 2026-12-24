@@ -1,0 +1,210 @@
+{
+  "date": "2026-12-25",
+  "weekday": "Sex",
+  "generated": "2026-12-24T19:40:39-03:00",
+  "summary": "PGR pede que Fachin reassuma relatoria do caso Master no STF; Moraes reduz penas de 57 condenados pelo 8 de Janeiro; Lula oficializa salário mínimo de R$ 1.743 para 2027; análise do crescimento recorde nas redes sociais de Rogerio Pires.",
+  "agenda": [
+    {
+      "time": "7h",
+      "text": "Resumo da semana com análise do crescimento recorde nas redes sociais",
+      "source": {
+        "name": "Jovem Pan",
+        "url": "https://jovempan.com.br/politica/pgr-pede-que-fachin-reassuma-imediatamente-supervisao-de-todos-os-processos-do-caso-master/"
+      }
+    },
+    {
+      "time": "8h",
+      "text": "Opinião pessoal sobre os desdobramentos do caso Banco Master e o reajuste do salário mínimo",
+      "source": {
+        "name": "Veja",
+        "url": "https://veja.abril.com.br/economia/governo-confirma-aumento-do-salario-minimo-para-r-1-743-em-2027/"
+      }
+    }
+  ],
+  "slots": [
+    {
+      "time": "07h",
+      "type": "r",
+      "kind": "Resumo da semana",
+      "options": [
+        {
+          "title": "PGR pede que Fachin reassuma relatoria do caso Master no STF e alerta para risco de anulação das investigações",
+          "tone": "contundente",
+          "fact": "O procurador-geral da República, Paulo Gonet, solicitou que o presidente do STF, Edson Fachin, retire a relatoria do caso Banco Master do ministro André Mendonça, alertando para risco de anulação das investigações.",
+          "sources": [
+            {
+              "name": "Portal iG",
+              "url": "https://ultimosegundo.ig.com.br/politica/2026-12-24/caso-master--pgr-pede-que-fachin-reassuma-processos-no-stf.html"
+            }
+          ],
+          "caption": "PGR denuncia parcialidade no STF e cobra Fachin no caso Master. O que isso revela sobre o Judiciário?",
+          "risk": "baixo",
+          "risk_note": "Fato confirmado por manifestação oficial da PGR, sem acusações criminais.",
+          "timeline": {
+            "rende": true,
+            "angle": "Análise do impacto da crise no STF e suas consequências para o combate à corrupção."
+          },
+          "duration": "30",
+          "hooks": [
+            "Você sabe o que está em jogo no caso Master?",
+            "STF sob fogo: Fachin ou Mendonça na relatoria?"
+          ],
+          "script": "O procurador-geral da República pediu que Fachin reassuma a relatoria do caso Banco Master no STF, denunciando riscos de anulação das investigações por parcialidade. Isso expõe o ativismo do Supremo e a fragilidade das instituições. Vamos destrinchar o que está por trás dessa crise e o que ela significa para o combate à corrupção no Brasil. Você concorda que o STF está fora de controle? Envie sua opinião.",
+          "screen_text": [
+            "PGR pede Fachin no caso Master\nRisco de anulação das investigações\nCrise no STF exposta"
+          ]
+        },
+        {
+          "title": "Semana de crescimento recorde nas redes sociais de Rogerio Pires",
+          "tone": "contundente",
+          "fact": "Na semana de 17 a 23/12/2026, o Instagram de Rogerio Pires alcançou 3.955.479 views, aumento de 293,5% em relação à semana anterior, com destaque para o reel 'Prometeram picanha.' que teve mais de 1,7 milhão de views e 52 mil compartilhamentos.",
+          "sources": [
+            {
+              "name": "Jovem Pan",
+              "url": "https://jovempan.com.br/politica/pgr-pede-que-fachin-reassuma-imediatamente-supervisao-de-todos-os-processos-do-caso-master/"
+            }
+          ],
+          "caption": "Crescimento recorde nas redes mostra força da direita conservadora. Quer ver mais análise assim?",
+          "risk": "baixo",
+          "risk_note": "Dados oficiais das redes sociais do Rogerio Pires, sem controvérsias.",
+          "timeline": {
+            "rende": false,
+            "motivo": "Resumo de desempenho semanal, não artigo longo."
+          },
+          "duration": "20",
+          "hooks": [
+            "Quer entender o que fez essa semana bombar?",
+            "Quer mais conteúdo que gera engajamento?"
+          ],
+          "script": "A semana de 17 a 23 de dezembro foi histórica para nossas redes: quase 4 milhões de views, um salto de quase 300%. O destaque foi o reel 'Prometeram picanha.', que viralizou com mais de 1,7 milhão de visualizações e 52 mil compartilhamentos. Isso mostra que a mensagem conservadora está forte e ganhando espaço. Quer que eu traga mais análises e conteúdos assim? Mande sua opinião.",
+          "screen_text": [
+            "Crescimento recorde nas redes\nQuase 4 milhões de views\nDireita conservadora em alta"
+          ]
+        }
+      ]
+    },
+    {
+      "time": "08h",
+      "type": "r",
+      "kind": "Opinião pessoal",
+      "options": [
+        {
+          "title": "Lula oficializa salário mínimo de R$ 1.743 para 2027 com reajuste de 7,53%",
+          "tone": "contundente",
+          "fact": "O presidente Lula assinou decreto que fixa o salário mínimo em R$ 1.743 a partir de 1º de janeiro de 2027, com reajuste de 7,53%, valor que ainda não cobre a inflação real e mantém o arrocho salarial.",
+          "sources": [
+            {
+              "name": "Veja",
+              "url": "https://veja.abril.com.br/economia/governo-confirma-aumento-do-salario-minimo-para-r-1-743-em-2027/"
+            }
+          ],
+          "caption": "Reajuste do salário mínimo fica abaixo do necessário para recuperar poder de compra. O que você acha disso?",
+          "risk": "baixo",
+          "risk_note": "Fato oficial, sem opinião jurídica ou acusação.",
+          "timeline": {
+            "rende": true,
+            "angle": "Análise crítica do governo Lula e impacto para os trabalhadores."
+          },
+          "duration": "45",
+          "hooks": [
+            "Salário mínimo: avanço ou ilusão?",
+            "Quer saber o que o governo não conta?"
+          ],
+          "script": "Lula oficializou o salário mínimo para 2027 em R$ 1.743, com reajuste de 7,53%. Parece aumento, mas na prática o valor ainda está defasado frente à inflação real. O governo petista tenta vender como vitória, mas o trabalhador sabe que o arrocho continua. É hora de cobrar políticas que realmente valorizem o salário e o emprego. O que você pensa sobre isso? Envie sua opinião.",
+          "screen_text": [
+            "Salário mínimo 2027\nReajuste de 7,53%\nArrocho salarial persiste"
+          ]
+        },
+        {
+          "title": "PGR alerta para risco de anulação das investigações no caso Master e cobra Fachin",
+          "tone": "contundente",
+          "fact": "A PGR alertou para risco de anulação das investigações do caso Banco Master por suspeita de parcialidade do ministro André Mendonça e pediu que Fachin reassuma a relatoria, expondo a crise do STF.",
+          "sources": [
+            {
+              "name": "R7",
+              "url": "https://noticias.r7.com/brasilia/citacao-a-lava-jato-e-risco-de-anulacao-entenda-pedido-de-gonet-para-mendonca-deixar-caso-master-24122026/"
+            }
+          ],
+          "caption": "STF em crise: PGR denuncia parcialidade e ameaça investigações. Como isso afeta o Brasil?",
+          "risk": "baixo",
+          "risk_note": "Fato oficial da PGR, sem acusações criminais.",
+          "timeline": {
+            "rende": true,
+            "angle": "Comentário sobre o ativismo do STF e suas consequências para a justiça."
+          },
+          "duration": "40",
+          "hooks": [
+            "STF: justiça ou ativismo?",
+            "Quer entender o que está em jogo?"
+          ],
+          "script": "A Procuradoria-Geral da República denunciou que a relatoria do caso Banco Master, sob André Mendonça, pode levar à anulação das investigações por suspeita de parcialidade. Pediu que Fachin reassuma o caso. Essa crise no STF expõe o ativismo judicial que ameaça a segurança jurídica e o combate à corrupção. É hora de refletir sobre o papel do Supremo e a necessidade de respeito às instituições. Qual sua opinião sobre isso?",
+          "screen_text": [
+            "PGR denuncia parcialidade\nCaso Master no STF\nCrise institucional exposta"
+          ]
+        }
+      ]
+    },
+    {
+      "time": "Noite",
+      "type": "r",
+      "kind": "Interação com seguidores",
+      "options": [
+        {
+          "title": "Moraes reduz penas de mais 57 condenados pelos atos do 8 de Janeiro",
+          "tone": "contundente",
+          "fact": "O ministro Alexandre de Moraes reduziu as penas de 57 condenados pelos ataques de 8 de janeiro de 2023, incluindo Aildo Francisco Lima, que invadiu o STF e sentou na cadeira do ministro, gerando indignação entre conservadores.",
+          "sources": [
+            {
+              "name": "A Tarde",
+              "url": "https://atarde.com.br/politica/moraes-reduz-penas-de-mais-57-condenados-pelo-8-de-janeiro-1413774"
+            }
+          ],
+          "caption": "Redução de penas para golpistas do 8 de Janeiro revolta a direita. Qual sua opinião sobre essa decisão?",
+          "risk": "baixo",
+          "risk_note": "Decisão oficial do STF, sem acusações criminais.",
+          "timeline": {
+            "rende": true,
+            "angle": "Discussão sobre impunidade e segurança pública."
+          },
+          "duration": "30",
+          "hooks": [
+            "Redução de penas: justiça ou impunidade?",
+            "Quer que eu leia sua opinião ao vivo?"
+          ],
+          "script": "O ministro Alexandre de Moraes reduziu as penas de 57 condenados pelos atos golpistas de 8 de janeiro, incluindo o invasor que sentou na cadeira do STF. Essa decisão gera revolta entre conservadores que veem impunidade e enfraquecimento da lei. Quero saber sua opinião: essa redução é justa ou um absurdo? Participe enviando sua mensagem.",
+          "screen_text": [
+            "Penas reduzidas\nGolpistas do 8 de Janeiro\nImpunidade em debate"
+          ]
+        },
+        {
+          "title": "Bolsa Família terá novo calendário de pagamentos em 2027",
+          "tone": "sóbrio",
+          "fact": "O Bolsa Família terá novo calendário de pagamentos a partir de março de 2027, concentrando os depósitos em quatro dias úteis por mês, com período de transição em janeiro e fevereiro.",
+          "sources": [
+            {
+              "name": "Jovem Pan",
+              "url": "https://jovempan.com.br/politica/bolsa-familia-tera-novo-calendario-de-pagamentos-em-2027-confira-as-mudancas/"
+            }
+          ],
+          "caption": "Novo calendário do Bolsa Família visa organização, mas traz mudanças para beneficiários. O que você acha?",
+          "risk": "baixo",
+          "risk_note": "Informação oficial do governo, sem controvérsias.",
+          "timeline": {
+            "rende": false,
+            "motivo": "Informação prática, não análise longa."
+          },
+          "duration": "20",
+          "hooks": [
+            "Você sabe como vai funcionar?",
+            "Quer que eu explique as mudanças?"
+          ],
+          "script": "O Bolsa Família terá um novo calendário de pagamentos em 2027, concentrando os depósitos em quatro dias úteis por mês para agilizar o acesso. Haverá transição nos primeiros meses. Essa mudança pode facilitar a gestão, mas também traz desafios para os beneficiários. Quero saber o que você pensa sobre isso. Envie sua opinião.",
+          "screen_text": [
+            "Bolsa Família 2027\nNovo calendário\nMudanças para beneficiários"
+          ]
+        }
+      ]
+    }
+  ],
+  "excluidos": []
+}
