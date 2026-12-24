@@ -1,6 +1,31 @@
 {
-  "atualizado": "2026-12-24T11:34:45.918433+00:00",
+  "atualizado": "2026-12-24T18:49:50.800797+00:00",
   "items": [
+    {
+      "titulo_original": "U.S. and Brazil end diplomatic standoff with deal on ambassador visas",
+      "veiculo": "The Washington Post",
+      "pais": "Estados Unidos",
+      "tema": "Relações exteriores",
+      "publicado_em": "2026-12-24T15:47:51+00:00",
+      "url": "https://www.washingtonpost.com/world/2026/12/24/us-brazil-end-diplomatic-standoff-with-deal-ambassador-visas/",
+      "titulo": "EUA e Brasil encerram impasse diplomático com acordo sobre vistos de embaixadores",
+      "resumo": "EUA e Brasil encerram impasse diplomático sobre vistos de embaixadores, resolvendo uma disputa que tensionava as relações entre os dois maiores países das Américas.",
+      "fontes_resumo": [
+        {
+          "name": "The Washington Post",
+          "url": "https://www.washingtonpost.com/world/2026/12/24/us-brazil-end-diplomatic-standoff-with-deal-ambassador-visas/"
+        }
+      ]
+    },
+    {
+      "titulo_original": "Brasil vive una Navidad con fenómenos climáticos extremos y una ola de calor sofocante en Río de Janeiro",
+      "veiculo": "La Nación",
+      "pais": "Argentina",
+      "tema": "Meio ambiente",
+      "publicado_em": "2026-12-24T15:11:00+00:00",
+      "url": "https://www.lanacion.com.ar/el-mundo/brasil-vive-una-navidad-con-fenomenos-climaticos-extremos-y-una-ola-de-calor-sofocante-en-rio-de-nid24122026/",
+      "titulo": "Brasil vive um Natal com fenômenos climáticos extremos e uma onda de calor sufocante no Rio de Janeiro"
+    },
     {
       "titulo_original": "La policía de Brasil desarticula un grupo que pretendía atentar durante la toma de posesión de Lula el 5 de enero",
       "veiculo": "El País",
@@ -119,15 +144,6 @@
       "publicado_em": "2026-12-23T15:16:44+00:00",
       "url": "https://www.lefigaro.fr/international/bresil-une-operation-de-police-menee-contre-un-reseau-soupconne-de-planifier-des-attaques-a-brasilia-20261223",
       "titulo": "Brasil: operação policial contra rede suspeita de planejar ataques em Brasília"
-    },
-    {
-      "titulo_original": "An uncontacted tribe has emerged from the Amazon in Brazil. What should happen now?",
-      "veiculo": "BBC",
-      "pais": "Reino Unido",
-      "tema": "Meio ambiente",
-      "publicado_em": "2026-12-23T00:36:26+00:00",
-      "url": "https://www.bbc.com/news/articles/cq1kk74exxmdo",
-      "titulo": "Uma tribo não contatada emergiu da Amazônia no Brasil. O que deve acontecer agora?"
     }
   ],
   "cards": [
@@ -162,6 +178,34 @@
         {
           "name": "La Nación",
           "url": "https://www.lanacion.com.ar/usa/what-to-know-about-the-key-brazilian-ministers-shaping-lulas-next-cabinet-nid23122026/"
+        }
+      ]
+    },
+    {
+      "id": "brasil-no-exterior-bd40509b71897715",
+      "segment": "brasil-no-exterior",
+      "title": "EUA e Brasil encerram impasse diplomático com acordo sobre vistos de embaixadores",
+      "summary": "EUA e Brasil encerram impasse diplomático sobre vistos de embaixadores, resolvendo uma disputa que tensionava as relações entre os dois maiores países das Américas.",
+      "scores": {
+        "cobertura": 2.0,
+        "destaque": 5,
+        "persistencia": 4,
+        "peso_voce": 6
+      },
+      "score": 4.1,
+      "outlets": [
+        {
+          "name": "The Washington Post",
+          "url": "https://www.washingtonpost.com/world/2026/12/24/us-brazil-end-diplomatic-standoff-with-deal-ambassador-visas/",
+          "camp": "internacional",
+          "pais": "Estados Unidos"
+        }
+      ],
+      "latest_source_at": "2026-12-24T15:47:51+00:00",
+      "fontes_resumo": [
+        {
+          "name": "The Washington Post",
+          "url": "https://www.washingtonpost.com/world/2026/12/24/us-brazil-end-diplomatic-standoff-with-deal-ambassador-visas/"
         }
       ]
     }
@@ -1609,6 +1653,34 @@
           {
             "name": "La Nación",
             "url": "https://www.lanacion.com.ar/usa/what-to-know-about-the-key-brazilian-ministers-shaping-lulas-next-cabinet-nid23122026/"
+          }
+        ]
+      },
+      {
+        "id": "brasil-no-exterior-bd40509b71897715",
+        "segment": "brasil-no-exterior",
+        "title": "EUA e Brasil encerram impasse diplomático com acordo sobre vistos de embaixadores",
+        "summary": "EUA e Brasil encerram impasse diplomático sobre vistos de embaixadores, resolvendo uma disputa que tensionava as relações entre os dois maiores países das Américas.",
+        "scores": {
+          "cobertura": 2.0,
+          "destaque": 5,
+          "persistencia": 4,
+          "peso_voce": 6
+        },
+        "score": 4.1,
+        "outlets": [
+          {
+            "name": "The Washington Post",
+            "url": "https://www.washingtonpost.com/world/2026/12/24/us-brazil-end-diplomatic-standoff-with-deal-ambassador-visas/",
+            "camp": "internacional",
+            "pais": "Estados Unidos"
+          }
+        ],
+        "latest_source_at": "2026-12-24T15:47:51+00:00",
+        "fontes_resumo": [
+          {
+            "name": "The Washington Post",
+            "url": "https://www.washingtonpost.com/world/2026/12/24/us-brazil-end-diplomatic-standoff-with-deal-ambassador-visas/"
           }
         ]
       }
