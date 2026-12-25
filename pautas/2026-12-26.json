@@ -1,0 +1,141 @@
+{
+  "date": "2026-12-26",
+  "weekday": "Sáb",
+  "generated": "2026-12-25T19:40:38-03:00",
+  "summary": "PGR pede que Fachin reassuma relatoria do caso Master no STF; avaliação negativa do Congresso sobe para 32%; Rei Charles alerta para riscos da inteligência artificial; São Paulo registra Natal mais quente da história; moradores do Rio sofrem com falta de água e luz em onda de calor.",
+  "agenda": [
+    {
+      "time": "8h",
+      "text": "Roteiro de teleprompter sobre política e opinião com foco no pedido da PGR para Fachin reassumir relatoria do caso Master e avaliação negativa do Congresso",
+      "source": {
+        "name": "Jovem Pan",
+        "url": "https://jovempan.com.br/politica/fachin-analisa-pedido-da-pgr-para-tirar-mendonca-da-relatoria-do-caso-master/"
+      }
+    }
+  ],
+  "slots": [
+    {
+      "time": "08h",
+      "type": "r",
+      "kind": "Política e opinião",
+      "options": [
+        {
+          "title": "PGR pede que Fachin exclua quatro ministros do novo sorteio do caso Master e reassuma relatoria",
+          "tone": "contundente",
+          "fact": "A Procuradoria-Geral da República solicitou que o presidente do STF, Edson Fachin, exclua Mendonça, Moraes, Kassio e Toffoli do novo sorteio da relatoria do caso Banco Master e reassuma a supervisão das investigações.",
+          "sources": [
+            {
+              "name": "Jovem Pan",
+              "url": "https://jovempan.com.br/politica/fachin-analisa-pedido-da-pgr-para-tirar-mendonca-da-relatoria-do-caso-master/"
+            }
+          ],
+          "caption": "PGR cobra Fachin para evitar que STF manche investigações do caso Master. Qual o futuro do Supremo?",
+          "risk": "baixo",
+          "risk_note": "Pedido formal da PGR e resposta oficial de Fachin; assunto jurídico em análise.",
+          "timeline": {
+            "rende": true,
+            "angle": "Análise do impacto do pedido da PGR na crise do STF e na condução do caso Master."
+          },
+          "duration": "60",
+          "hooks": [
+            "PGR desafia STF no caso Master",
+            "Fachin vai reassumir relatoria?"
+          ],
+          "script": "A Procuradoria-Geral da República pediu que o presidente do STF, Edson Fachin, exclua quatro ministros do novo sorteio da relatoria do caso Banco Master e reassuma a supervisão das investigações. Fachin afirmou que analisará o pedido com rigor jurídico e serenidade. Essa movimentação expõe a crise no Supremo e a parcialidade que ameaça a Justiça. O que isso revela sobre o ativismo do STF e sua interferência política? Envie sua opinião.",
+          "screen_text": [
+            "PGR pede que Fachin reassuma relatoria do caso Master\nSTF em crise: justiça ou ativismo?"
+          ]
+        },
+        {
+          "title": "Avaliação negativa do Congresso sobe para 32%, segundo Datafolha",
+          "tone": "contundente",
+          "fact": "Pesquisa Datafolha aponta que 32% dos brasileiros avaliam como ruim ou péssima a atuação do Congresso Nacional, aumento em relação ao índice anterior de 26%.",
+          "sources": [
+            {
+              "name": "Folha de S.Paulo",
+              "url": "https://www1.folha.uol.com.br/poder/2026/12/datafolha-avaliacao-negativa-do-congresso-sobe-de-26-para-32.shtml"
+            }
+          ],
+          "caption": "Congresso sofre rejeição crescente e perde confiança do povo. Como reverter essa crise?",
+          "risk": "baixo",
+          "risk_note": "Pesquisa oficial Datafolha, dados públicos.",
+          "timeline": {
+            "rende": false,
+            "motivo": "Notícia curta e direta, sem necessidade de artigo longo."
+          },
+          "duration": "30",
+          "hooks": [
+            "Congresso perde apoio popular",
+            "O que esperar do Legislativo?"
+          ],
+          "script": "A avaliação negativa do Congresso Nacional subiu para 32%, segundo pesquisa Datafolha. O povo está cansado da ineficiência e dos escândalos. O Legislativo precisa se renovar e se aproximar dos interesses reais da população. Qual sua opinião sobre o Congresso atual?",
+          "screen_text": [
+            "Avaliação negativa do Congresso sobe para 32%\nPovo rejeita o Legislativo"
+          ]
+        }
+      ]
+    },
+    {
+      "time": "Noite",
+      "type": "r",
+      "kind": "Conteúdo leve",
+      "options": [
+        {
+          "title": "São Paulo registra Natal mais quente da história, com máxima de 36,6 ºC",
+          "tone": "sóbrio",
+          "fact": "São Paulo teve o Natal mais quente desde 1943, com temperatura máxima de 36,6 ºC registrada na estação do Mirante de Santana.",
+          "sources": [
+            {
+              "name": "O Globo",
+              "url": "https://oglobo.globo.com/brasil/noticia/2026/12/25/sao-paulo-tem-o-natal-mais-quente-em-83-anos-com-maxima-de-366-oc.ghtml"
+            }
+          ],
+          "caption": "Calor recorde em SP no Natal. Como a população enfrenta essa onda de calor?",
+          "risk": "baixo",
+          "risk_note": "Dados meteorológicos oficiais, sem controvérsias.",
+          "timeline": {
+            "rende": false,
+            "motivo": "Notícia factual e pontual, sem necessidade de análise extensa."
+          },
+          "duration": "30",
+          "hooks": [
+            "Natal de calor recorde em SP",
+            "Como enfrentar o calor intenso?"
+          ],
+          "script": "São Paulo registrou o Natal mais quente da história, com máxima de 36,6 graus na estação do Mirante de Santana. O calor intenso desafia a população e aumenta o consumo de água e energia. Como você está lidando com essa onda de calor? Envie sua experiência.",
+          "screen_text": [
+            "Natal mais quente em SP desde 1943\nCalor extremo desafia a cidade"
+          ]
+        },
+        {
+          "title": "Moradores do Rio sofrem com falta de água e luz durante o Natal sob onda de calor",
+          "tone": "emocional",
+          "fact": "Interrupções no fornecimento de água e energia atingem bairros do Rio, Baixada Fluminense e Niterói, agravando o sofrimento da população durante a forte onda de calor.",
+          "sources": [
+            {
+              "name": "Brasil 247",
+              "url": "https://www.brasil247.com/brasil/moradores-do-rj-sofrem-com-falta-de-agua-e-luz-durante-o-natal-sob-onda-de-calor/"
+            }
+          ],
+          "caption": "Falta de água e luz no Rio em meio à onda de calor. Quem sofre mais com essa negligência?",
+          "risk": "baixo",
+          "risk_note": "Relato factual de problemas urbanos, sem acusações diretas.",
+          "timeline": {
+            "rende": false,
+            "motivo": "Notícia pontual, foco em relato humano."
+          },
+          "duration": "30",
+          "hooks": [
+            "Rio enfrenta apagões no calor",
+            "Quem paga o preço da negligência?"
+          ],
+          "script": "O Natal no Rio foi marcado por falta de água e energia em vários bairros, agravando o sofrimento da população diante da onda de calor. A precariedade dos serviços públicos expõe a falência da gestão e a urgência de soluções. Você conhece alguém afetado? Conte sua história.",
+          "screen_text": [
+            "Falta de água e luz no Rio no Natal\nPopulação sofre com onda de calor"
+          ]
+        }
+      ]
+    }
+  ],
+  "excluidos": []
+}
