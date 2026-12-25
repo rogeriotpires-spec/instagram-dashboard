@@ -1,17 +1,17 @@
 {
-  "generated": "2026-12-24T05:40:48-03:00",
+  "generated": "2026-12-25T05:40:36-03:00",
   "dias": 1,
   "period": {
-    "start": "2026-12-23",
-    "end": "2026-12-23"
+    "start": "2026-12-24",
+    "end": "2026-12-24"
   },
   "compare": "média dos 7 dias anteriores",
-  "headline": "No dia 23/12/2026, você teve 122.841 views, queda de 78,5% em relação à média dos 7 dias anteriores.",
+  "headline": "No dia 24/12, o Instagram teve 127.398 views, queda de 77,5% em relação à média da semana anterior.",
   "kpis": [
     {
       "label": "Views recebidas pela conta",
-      "value": "123 mil",
-      "delta": "−78,5%",
+      "value": "127 mil",
+      "delta": "−77,5%",
       "dir": "down"
     },
     {
@@ -28,20 +28,20 @@
     },
     {
       "label": "Compartilhamentos recebidos",
-      "value": "1.535",
-      "delta": "−85,7%",
+      "value": "1.143",
+      "delta": "−89,3%",
       "dir": "down"
     },
     {
       "label": "Comentários recebidos",
-      "value": "228",
-      "delta": "−66,6%",
+      "value": "301",
+      "delta": "−53,3%",
       "dir": "down"
     },
     {
       "label": "Alcance médio por dia",
-      "value": "45.877",
-      "delta": "−85,9%",
+      "value": "31.622",
+      "delta": "−90,3%",
       "dir": "down"
     }
   ],
@@ -50,63 +50,62 @@
       "title": "O que funcionou",
       "status": "warn",
       "status_label": "Ajustar",
-      "diagnosis": "O post 'Gilmar Mendes acusou o golpe!!' às 18h gerou 15.296 views, 241 shares e 58 saves, mostrando bom engajamento apesar da queda geral. O outro post do mesmo tema às 14h teve desempenho muito baixo, indicando necessidade de ajuste no horário ou formato.",
+      "diagnosis": "Os dois reels publicados tiveram mediana de 6.316 views, com destaque para o post DhVtAfENyHK que alcançou 10.298 views e 194 compartilhamentos. Apesar da queda geral, o conteúdo político ainda atrai engajamento.",
       "actions": [
-        "Analise horários de postagem para evitar baixa visibilidade.",
-        "Invista em conteúdos semelhantes ao post das 18h.",
-        "Teste variações no formato do reel para aumentar retenção.",
-        "Monitore desempenho em tempo real para ajustes rápidos."
+        "Continue investindo em reels com temas políticos relevantes.",
+        "Aposte em horários com maior audiência, como 14h.",
+        "Explore formatos que gerem mais compartilhamentos.",
+        "Analise o conteúdo dos reels para entender o que gerou mais comentários."
       ],
       "posts": [
-        "DhTiyk_BilW",
-        "DhTHWvdBVjG"
+        "DhVtAfENyHK",
+        "DhWlqihMOAs"
       ]
     },
     {
       "title": "O que não funcionou",
       "status": "bad",
       "status_label": "Atenção",
-      "diagnosis": "Houve queda severa em todos os indicadores: shares caíram 85,7%, saves 80,6%, comments 66,6%, alcance médio 85,9% e contas com interação 78,5%. O post das 14h teve praticamente zero alcance e engajamento.",
+      "diagnosis": "Houve queda acentuada no alcance médio diário (-90,3%) e nas interações (-77,6%). Shares caíram 89,3% e saves 81,4%, indicando menor engajamento geral no dia.",
       "actions": [
-        "Evite postar em horários de baixa audiência.",
-        "Revise conteúdo para garantir relevância e apelo.",
-        "Aumente frequência de posts para manter engajamento.",
-        "Use chamadas mais fortes para ação nos reels."
+        "Evite publicar em dias com menor alcance esperado.",
+        "Revise a estratégia para aumentar o alcance e engajamento.",
+        "Teste diferentes horários e formatos para melhorar a performance.",
+        "Incentive a interação com chamadas para ação mais claras."
       ],
       "posts": [
-        "DhTHWvdBVjG"
+        "DhVtAfENyHK",
+        "DhWlqihMOAs"
       ]
     },
     {
-      "title": "Maior queda: alcance médio diário",
+      "title": "Maior queda: Alcance médio diário",
       "status": "bad",
       "status_label": "Atenção",
-      "diagnosis": "O alcance médio diário caiu 85,9%, impactando diretamente views e engajamento. Isso indica que o conteúdo não está sendo entregue para o público esperado.",
+      "diagnosis": "O alcance médio diário caiu 90,3%, impactando diretamente as views e interações. Isso reflete menor exposição dos posts no feed e reels.",
       "actions": [
-        "Reforce uso de hashtags relevantes.",
-        "Interaja mais com seguidores para aumentar alcance orgânico.",
-        "Considere impulsionamento pago para posts estratégicos.",
-        "Ajuste temas para refletir interesses atuais do público."
+        "Analise o algoritmo e ajuste a frequência de postagens.",
+        "Invista em conteúdos que gerem mais compartilhamento para ampliar alcance.",
+        "Utilize hashtags e parcerias para aumentar visibilidade.",
+        "Monitore o desempenho para identificar padrões de queda."
       ],
       "posts": [
-        "DhTiyk_BilW",
-        "DhTHWvdBVjG"
+        "DhVtAfENyHK"
       ]
     },
     {
-      "title": "Maior queda: shares",
+      "title": "Maior queda: Shares",
       "status": "bad",
       "status_label": "Atenção",
-      "diagnosis": "Compartilhamentos caíram 85,7%, prejudicando a viralização do conteúdo. O post mais compartilhado teve 241 shares, mas o outro não gerou nenhum.",
+      "diagnosis": "Compartilhamentos caíram 89,3%, prejudicando a viralização dos conteúdos. O post com mais shares teve 194, mas isso não foi suficiente para compensar a queda geral.",
       "actions": [
-        "Crie conteúdos com apelo emocional ou informativo forte.",
-        "Inclua chamadas claras para compartilhar.",
-        "Analise concorrentes para identificar formatos virais.",
-        "Teste formatos interativos para aumentar compartilhamentos."
+        "Crie conteúdos mais compartilháveis e impactantes.",
+        "Inclua chamadas para compartilhar nos vídeos.",
+        "Explore temas atuais e polêmicos para estimular o compartilhamento.",
+        "Avalie o timing das postagens para maximizar o alcance."
       ],
       "posts": [
-        "DhTiyk_BilW",
-        "DhTHWvdBVjG"
+        "DhVtAfENyHK"
       ]
     }
   ]

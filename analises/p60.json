@@ -1,47 +1,47 @@
 {
-  "generated": "2026-12-24T05:40:48-03:00",
+  "generated": "2026-12-25T05:40:36-03:00",
   "dias": 60,
   "period": {
-    "start": "2026-10-25",
-    "end": "2026-12-23"
+    "start": "2026-10-26",
+    "end": "2026-12-24"
   },
-  "compare": "2026-08-26 a 2026-10-24",
-  "headline": "Nos últimos 60 dias, você teve 22.993.453 views, queda de 20,3% em relação ao período anterior.",
+  "compare": "2026-08-27 a 2026-10-25",
+  "headline": "Nos últimos 60 dias, o perfil teve 18.744.628 views, queda de 43,5% comparado ao período anterior.",
   "kpis": [
     {
       "label": "Views recebidas pela conta",
-      "value": "22,99 mi",
-      "delta": "−20,3%",
+      "value": "18,74 mi",
+      "delta": "−43,5%",
       "dir": "down"
     },
     {
       "label": "Novos seguidores",
-      "value": "43.309",
-      "delta": "+125,7%",
+      "value": "37.716",
+      "delta": "+51%",
       "dir": "up"
     },
     {
       "label": "Deixaram de seguir",
-      "value": "3.473",
-      "delta": "+335,8%",
+      "value": "3.296",
+      "delta": "+220,9%",
       "dir": "down"
     },
     {
       "label": "Compartilhamentos recebidos",
-      "value": "451 mil",
-      "delta": "−7,5%",
+      "value": "383 mil",
+      "delta": "−31,2%",
       "dir": "down"
     },
     {
       "label": "Comentários recebidos",
-      "value": "45.936",
-      "delta": "+36,3%",
-      "dir": "up"
+      "value": "34.881",
+      "delta": "−22,6%",
+      "dir": "down"
     },
     {
-      "label": "Alcance médio por dia",
-      "value": "124 mil",
-      "delta": "−31,2%",
+      "label": "Contas com interação por dia",
+      "value": "21.175",
+      "delta": "−36,8%",
       "dir": "down"
     }
   ],
@@ -50,67 +50,64 @@
       "title": "O que funcionou",
       "status": "warn",
       "status_label": "Ajustar",
-      "diagnosis": "O post 'Prometeram picanha.' segue como o maior destaque com 1.728.059 views e 52.029 shares. Reels políticos continuam sendo o formato principal, com mediana de views de 15.364.",
+      "diagnosis": "Reels como DhLBrKyMrXL (1.728.366 views) e DgtByxsNrri (1.075.868 views) mantiveram bom desempenho, mas a mediana geral caiu para 15.047 views.",
       "actions": [
-        "Mantenha foco em reels políticos.",
-        "Aumente a frequência de posts para tentar reverter queda.",
-        "Explore novos temas dentro da política para diversificar.",
-        "Use dados de engajamento para ajustar conteúdos."
+        "Mantenha a produção de reels políticos de impacto.",
+        "Aposte em temas que gerem engajamento e compartilhamentos.",
+        "Ajuste a frequência para evitar queda de interesse.",
+        "Explore formatos variados para diversificar o conteúdo."
       ],
       "posts": [
         "DhLBrKyMrXL",
-        "DgtByxsNrri",
-        "De8Q_S9MAJt"
+        "DgtByxsNrri"
       ]
     },
     {
       "title": "O que não funcionou",
-      "status": "warn",
-      "status_label": "Ajustar",
-      "diagnosis": "Apesar de crescimento em comentários (+36,3%) e saves (+30,2%), o alcance médio diário caiu 31,2% e contas com interação 12,5%, indicando que o público está menos exposto ao conteúdo.",
+      "status": "bad",
+      "status_label": "Atenção",
+      "diagnosis": "O alcance médio diário caiu 36,1% e as contas com interação caíram 36,8%. Houve aumento de 220,9% em contas perdidas, o que preocupa.",
       "actions": [
-        "Revise estratégias para aumentar alcance orgânico.",
-        "Invista em interações para melhorar engajamento.",
-        "Teste novos horários e formatos para ampliar alcance.",
-        "Aposte em conteúdos que gerem compartilhamentos."
+        "Revise a estratégia para recuperar alcance e engajamento.",
+        "Incentive a interação com conteúdos mais atrativos.",
+        "Analise o motivo do aumento de contas perdidas.",
+        "Teste novos formatos e horários para melhorar o desempenho."
       ],
       "posts": [
-        "DhQV4uDNYMu",
-        "DhTHWvdBVjG",
-        "DhF9mF7tlmS"
+        "DhLBrKyMrXL",
+        "DgtByxsNrri"
       ]
     },
     {
-      "title": "Maior aumento: new followers",
+      "title": "Maior queda: Alcance médio diário",
+      "status": "bad",
+      "status_label": "Atenção",
+      "diagnosis": "O alcance médio diário caiu 36,1%, impactando diretamente as views e interações.",
+      "actions": [
+        "Invista em conteúdos que ampliem o alcance.",
+        "Use hashtags e parcerias para aumentar visibilidade.",
+        "Aposte em reels com temas atuais e polêmicos.",
+        "Monitore o desempenho para ajustar a estratégia."
+      ],
+      "posts": [
+        "DhLBrKyMrXL"
+      ]
+    },
+    {
+      "title": "Maior aumento: Novos seguidores",
       "status": "good",
       "status_label": "Repetir",
-      "diagnosis": "Você ganhou 43.309 novos seguidores em 59 dias, aumento de 125,7%, com destaque para posts de opinião como 'Flávio Livre.' com 284 seguidores ganhos.",
+      "diagnosis": "Houve aumento de 51% em novos seguidores, indicando que alguns conteúdos continuam atraindo público.",
       "actions": [
-        "Continue produzindo posts de opinião.",
-        "Engaje seguidores com respostas e interações.",
-        "Promova conteúdos que incentivem seguir o perfil.",
-        "Aposte em formatos que gerem identificação."
+        "Continue produzindo conteúdos que gerem seguidores.",
+        "Use chamadas para seguir o perfil.",
+        "Explore temas de opinião e bastidores para atrair seguidores.",
+        "Analise os posts que geraram mais seguidores para replicar."
       ],
       "posts": [
         "DfBOEyBsDWf",
         "DgFjjHAt7c_",
         "DhJOTHPNwx_"
-      ]
-    },
-    {
-      "title": "Maior queda: alcance médio diário",
-      "status": "bad",
-      "status_label": "Atenção",
-      "diagnosis": "O alcance médio diário caiu 31,2%, impactando a exposição dos posts. Isso pode limitar o crescimento futuro e engajamento.",
-      "actions": [
-        "Aumente uso de hashtags relevantes.",
-        "Interaja mais com seguidores para ampliar alcance.",
-        "Considere impulsionamento pago para posts estratégicos.",
-        "Ajuste temas para refletir interesses atuais do público."
-      ],
-      "posts": [
-        "DhLBrKyMrXL",
-        "DgtByxsNrri"
       ]
     }
   ]
