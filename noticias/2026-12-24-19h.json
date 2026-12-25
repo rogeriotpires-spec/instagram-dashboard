@@ -1,22 +1,22 @@
 {
-  "collected_at": "2026-12-24T17:34:34-03:00",
-  "generated": "2026-12-24T17:36:49-03:00",
+  "collected_at": "2026-12-24T23:25:56-03:00",
+  "generated": "2026-12-24T23:28:18-03:00",
   "gerador": "ia",
-  "modelo": "gpt-4.1-mini",
-  "headline": "PGR pede que Fachin reassuma relatoria do caso Master no STF e alerta para risco de anulação das investigações; Moraes reduz penas de mais 57 condenados pelos atos do 8 de Janeiro; Lula oficializa salário mínimo de R$ 1.743 para 2027 com reajuste de 7,53%",
+  "modelo": "gpt-4.1-mini, gpt-4.1",
+  "headline": "PGR pede que Fachin reassuma relatoria do caso Master no STF; Lula celebra fim das bets e da escala 6x1, admite alta no custo de vida e promete comida mais barata; Moraes reduz penas de mais 57 condenados pelos atos de 8 de janeiro",
   "top": [
-    "alerta-anulacao-stf-master-fachin-reassuma-investigacoes-ped",
+    "pgr-pede-master-relatoria-reassuma-caso-stf-fachin",
     "quebrou-dom-atos-reduz-golpistas-moraes-relogio-lei",
-    "minimo-lula-oficializa-reajuste-2027-743-salario",
-    "prefeito-policia-assassinato-rio-participar-prende-suspeito-",
-    "obra-decreta-provocou-rocha-franco-prisao-desabamento-justic"
+    "aeroporto-voos-cancelamentos-atrasos-vespera-tumulto-natal-p",
+    "casa-franco-obra-prisao-lado-desabou-rocha-decreta",
+    "santarem-qualidade-fumaca-baixa-registrar-volta"
   ],
   "items": [
     {
-      "id": "alerta-anulacao-stf-master-fachin-reassuma-investigacoes-ped",
+      "id": "pgr-pede-master-relatoria-reassuma-caso-stf-fachin",
       "segment": "politica",
-      "title": "PGR pede que Fachin reassuma relatoria do caso Master no STF e alerta para risco de anulação das investigações",
-      "summary": "O procurador-geral da República, Paulo Gonet, solicitou que o presidente do STF, Edson Fachin, retire a relatoria do caso Banco Master do ministro André Mendonça. Em manifestação de 21 páginas encaminhada à Corte, a Procuradoria-Geral da República (PGR) defende que Fachin assuma definitivamente o caso e alerta para o risco de que as apurações sejam anuladas por questionamentos sobre a imparcialidade do atual relat. Em meio à crise interna do Supremo Tribunal Federal (STF) provocada pelos desdobramentos das investigações sobre o Banco Master, o presidente da Corte, Edson Fachin, afirmou nesta quinta-feira que a defesa da instituição não pode ser confundida com blindagem.",
+      "title": "PGR pede que Fachin reassuma relatoria do caso Master no STF",
+      "summary": "O procurador-geral da República, Paulo Gonet, solicitou que o presidente do STF, Edson Fachin, retire a relatoria do caso Banco Master do ministro André Mendonça. Caso o pedido não seja atendido, sugeriu novo sorteio com exclusão de quatro ministros. Em manifestação de 21 páginas encaminhada à Corte, a Procuradoria-Geral da República (PGR) defende que Fachin assuma definitivamente o caso e alerta para o risco de que as apurações sejam anuladas por questionamentos sobre a imparcialidade do atual relat.",
       "scores": {
         "cobertura": 10,
         "destaque": 8,
@@ -26,80 +26,8 @@
       "score": 8.3,
       "outlets": [
         {
-          "name": "Portal iG",
-          "url": "https://ultimosegundo.ig.com.br/politica/2026-12-24/caso-master--pgr-pede-que-fachin-reassuma-processos-no-stf.html",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "R7",
-          "url": "https://noticias.r7.com/brasilia/citacao-a-lava-jato-e-risco-de-anulacao-entenda-pedido-de-gonet-para-mendonca-deixar-caso-master-24122026/",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "Jovem Pan",
-          "url": "https://jovempan.com.br/politica/pgr-pede-que-fachin-reassuma-imediatamente-supervisao-de-todos-os-processos-do-caso-master/",
-          "camp": "direita",
-          "position": "editoria"
-        },
-        {
-          "name": "CNN Brasil",
-          "url": "https://www.cnnbrasil.com.br/politica/pgr-pede-que-fachin-retome-relatoria-e-supervisao-do-caso-master/",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "Folha de S.Paulo",
-          "url": "https://www1.folha.uol.com.br/poder/2026/12/pgr-pede-que-fachin-assuma-caso-master-ou-que-novo-sorteio-seja-feito.shtml",
-          "camp": "centro-esquerda",
-          "position": "editoria"
-        },
-        {
-          "name": "Diário do Poder",
-          "url": "https://diariodopoder.com.br/brasil-e-regioes/e10-brasil/gonet-pede-que-fachin-retome-comando-do-banco-master",
-          "camp": "direita",
-          "position": "editoria"
-        },
-        {
-          "name": "CartaCapital",
-          "url": "https://www.cartacapital.com.br/justica/gonet-pede-que-fachin-reassuma-a-relatoria-do-caso-master-no-lugar-de-mendonca/",
-          "camp": "esquerda",
-          "position": "editoria"
-        },
-        {
-          "name": "A Tarde",
-          "url": "https://atarde.com.br/politica/caso-master-pgr-pede-que-fachin-reassuma-investigacao-no-stf-1413767",
-          "camp": "regional",
-          "position": "editoria"
-        },
-        {
-          "name": "Congresso em Foco",
-          "url": "https://www.congressoemfoco.com.br/noticia/132800/gonet-pede-que-fachin-assuma-em-definitivo-a-relatoria-do-caso-master",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "Valor Econômico",
-          "url": "https://valor.globo.com/politica/noticia/2026/12/24/gonet-pede-que-fachin-reassuma-investigacoes-do-caso-master.ghtml",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "Jornal do Commercio",
-          "url": "https://jc.uol.com.br/politica/2026/12/24/stf-gonet-pede-que-mendonca-deixe-caso-master.html",
-          "camp": "regional",
-          "position": "editoria"
-        },
-        {
-          "name": "Veja",
-          "url": "https://veja.abril.com.br/politica/pgr-pede-que-fachin-reassuma-relatoria-de-processos-do-caso-master/",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "Estadão",
-          "url": "https://www.estadao.com.br/politica/blog-do-fausto-macedo/gonet-ve-risco-de-anulacao-das-investigacoes-cita-lava-jato-e-pede-saida-de-mendonca-do-caso-master/",
+          "name": "CBN",
+          "url": "https://cbn.globo.com/politica/noticia/2026/12/24/gonet-pede-que-fachin-reassuma-relatoria-de-processos-relacionados-ao-caso-master-no-stf.ghtml",
           "camp": "centro",
           "position": "editoria"
         },
@@ -116,21 +44,15 @@
           "position": "editoria"
         },
         {
-          "name": "O Dia",
-          "url": "https://odia.ig.com.br/brasil/2026/12/7334600-gonet-pede-que-mendonca-deixe-caso-master.html",
-          "camp": "rio",
-          "position": "editoria"
-        },
-        {
-          "name": "BandNews",
-          "url": "https://www.band.com.br/politica/pgr-pede-que-relatoria-do-caso-master-saia-de-mendonca-e-volte-para-fachin",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
           "name": "Correio do Povo",
           "url": "https://www.correiodopovo.com.br/not%C3%ADcias/pol%C3%ADtica/pgr-pede-afastamento-de-mendonca-da-relatoria-do-caso-master-1.1775564",
           "camp": "regional",
+          "position": "editoria"
+        },
+        {
+          "name": "Portal iG",
+          "url": "https://ultimosegundo.ig.com.br/politica/2026-12-24/caso-master--pgr-pede-que-fachin-reassuma-processos-no-stf.html",
+          "camp": "centro",
           "position": "editoria"
         },
         {
@@ -140,15 +62,33 @@
           "position": "editoria"
         },
         {
-          "name": "CBN",
-          "url": "https://cbn.globo.com/politica/noticia/2026/12/24/gonet-pede-que-fachin-reassuma-relatoria-de-processos-relacionados-ao-caso-master-no-stf.ghtml",
+          "name": "Estadão",
+          "url": "https://www.estadao.com.br/politica/blog-do-fausto-macedo/pedido-de-gonet-para-mendonca-deixar-caso-master-e-inedito-entenda-os-proximos-passos/",
           "camp": "centro",
           "position": "editoria"
         },
         {
-          "name": "Gazeta de Alagoas",
-          "url": "https://www.gazetaweb.com/noticias/brasil/lava-jato-crise-com-a-pf-e-mira-enviesada-os-recados-de-gonet-ao-pedir-saida-de-andre-mendonca-do-caso-master-967320",
-          "camp": "regional",
+          "name": "Veja",
+          "url": "https://veja.abril.com.br/politica/pgr-pede-que-fachin-reassuma-relatoria-de-processos-do-caso-master/",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "Pleno.News",
+          "url": "https://pleno.news/brasil/politica-nacional/pgr-quer-que-edson-fachin-volte-a-ser-relator-do-caso-master.html",
+          "camp": "direita",
+          "position": "editoria"
+        },
+        {
+          "name": "Agência Brasil",
+          "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/pgr-pede-que-fachin-reassuma-relatoria-do-caso-master",
+          "camp": "estatal",
+          "position": "editoria"
+        },
+        {
+          "name": "BandNews",
+          "url": "https://www.band.com.br/politica/pgr-pede-que-relatoria-do-caso-master-saia-de-mendonca-e-volte-para-fachin",
+          "camp": "centro",
           "position": "editoria"
         },
         {
@@ -158,16 +98,75 @@
           "position": "editoria"
         },
         {
-          "name": "ICL Notícias",
-          "url": "https://iclnoticias.com.br/gonet-quer-fachin-de-volta-master/",
+          "name": "Jornal do Commercio",
+          "url": "https://jc.uol.com.br/politica/2026/12/24/stf-gonet-pede-que-mendonca-deixe-caso-master.html",
+          "camp": "regional",
+          "position": "editoria"
+        },
+        {
+          "name": "Diário do Poder",
+          "url": "https://diariodopoder.com.br/brasil-e-regioes/e10-brasil/gonet-pede-que-fachin-retome-comando-do-banco-master",
+          "camp": "direita",
+          "position": "editoria"
+        },
+        {
+          "name": "O Dia",
+          "url": "https://odia.ig.com.br/brasil/2026/12/7334600-gonet-pede-que-mendonca-deixe-caso-master.html",
+          "camp": "rio",
+          "position": "editoria"
+        },
+        {
+          "name": "CartaCapital",
+          "url": "https://www.cartacapital.com.br/justica/gonet-pede-que-fachin-reassuma-a-relatoria-do-caso-master-no-lugar-de-mendonca/",
           "camp": "esquerda",
-          "position": "editoria",
-          "via": "coleta"
+          "position": "editoria"
+        },
+        {
+          "name": "Meia Hora",
+          "url": "https://www.meiahora.com.br/geral/2026/12/7334632-pgr-pede-que-fachin-reassuma-relatoria-do-caso-master.html",
+          "camp": "rio",
+          "position": "editoria"
+        },
+        {
+          "name": "O Tempo",
+          "url": "https://www.otempo.com.br/politica/judiciario/2026/12/24/pgr-pede-que-fachin-reassuma-relatoria-do-master-ou-faca-novo-sorteio",
+          "camp": "regional",
+          "position": "editoria"
+        },
+        {
+          "name": "A Tarde",
+          "url": "https://atarde.com.br/politica/caso-master-pgr-pede-que-fachin-reassuma-investigacao-no-stf-1413767",
+          "camp": "regional",
+          "position": "editoria"
+        },
+        {
+          "name": "Congresso em Foco",
+          "url": "https://www.congressoemfoco.com.br/noticia/132800/gonet-pede-que-fachin-assuma-em-definitivo-a-relatoria-do-caso-master",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "Diário de Pernambuco",
+          "url": "https://www.diariodepernambuco.com.br/brasil/2026/12/11732423-gonet-quer-tirar-caso-master-de-mendonca-e-aponta-risco-de-investigacao-ser-anulada.html",
+          "camp": "regional",
+          "position": "editoria"
         },
         {
           "name": "Gazeta do Povo",
           "url": "https://www.gazetadopovo.com.br/republica/gonet-fachin-retire-novamente-mendonca-relatoria-caso-master/",
           "camp": "direita",
+          "position": "editoria"
+        },
+        {
+          "name": "Valor Econômico",
+          "url": "https://valor.globo.com/politica/noticia/2026/12/24/gonet-pede-que-fachin-reassuma-investigacoes-do-caso-master.ghtml",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "R7",
+          "url": "https://noticias.r7.com/jr-na-tv/video/pgr-pede-que-fachin-assuma-relatoria-de-acoes-do-caso-banco-master-no-stf-25122026/",
+          "camp": "centro",
           "position": "editoria",
           "via": "coleta"
         }
@@ -176,13 +175,13 @@
         "flag": false,
         "note": ""
       },
-      "latest_source_at": "2026-12-24T17:23:20-03:00"
+      "latest_source_at": "2026-12-24T22:12:22-03:00"
     },
     {
-      "id": "quebrou-dom-atos-reduz-golpistas-moraes-relogio-lei",
+      "id": "escala-promete-admite-bets-barata-fim-alta-6x1",
       "segment": "politica",
-      "title": "Moraes reduz penas de mais 57 condenados pelos atos do 8 de Janeiro",
-      "summary": "O ministro Alexandre de Moraes, do STF, reduziu as penas de 57 condenados pelos ataques de 8 de janeiro de 2023. Entre os beneficiados está Aildo Francisco Lima, conhecido por sentar na cadeira do ministro durante a invasão do STF. Entre os beneficiados está Aildo Francisco Lima, que fez uma transmissão ao vivo nas redes sociais sentado na cadeira do próprio ministro durante a invasão à sede da Corte.",
+      "title": "Lula celebra fim das bets e da escala 6x1, admite alta no custo de vida e promete comida mais barata",
+      "summary": "BRASÍLIA , O presidente Luiz Inácio Lula da Silva aproveitou o pronunciamento de Natal nesta quinta-feira, 24, para celebrar a proibição das Bets pelo seu governo e o fim da escala 6x1, temas que já tinha explorado na campanha eleitoral. No discurso, o petista admitiu que o custo de vida está alto, mas prometeu que o preço dos alimentos vai cair no próximo ano com redução de impostos. “Sei que o custo de vida ainda está alto, mas já adotamos medidas importantes para aliviar o orçamento das famíl.",
       "scores": {
         "cobertura": 10,
         "destaque": 8,
@@ -192,8 +191,137 @@
       "score": 8.3,
       "outlets": [
         {
-          "name": "A Tarde",
-          "url": "https://atarde.com.br/politica/moraes-reduz-penas-de-mais-57-condenados-pelo-8-de-janeiro-1413774",
+          "name": "CBN",
+          "url": "https://cbn.globo.com/politica/noticia/2026/12/24/em-pronunciamento-de-natal-lula-promete-comida-mais-barata-e-enfrentamento-ao-trafico-e-roubos.ghtml",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "ND Mais",
+          "url": "https://ndmais.com.br/politica/lula-exalta-fim-da-escala-6x1-e-proibicao-das-bets-admite-custo-de-vida-alto-e-sus-demorado-em-discurso-de-natal/",
+          "camp": "regional",
+          "position": "editoria"
+        },
+        {
+          "name": "O Dia",
+          "url": "https://odia.ig.com.br/brasil/2026/12/7334655-em-pronunciamento-lula-celebra-fim-da-escala-6x1-e-fim-das-bets.html",
+          "camp": "rio",
+          "position": "editoria"
+        },
+        {
+          "name": "Estadão",
+          "url": "https://www.estadao.com.br/politica/lula-celebra-fim-das-bets-e-da-escala-6x1-e-promete-comida-mais-barata-em-pronunciamento-de-natal/",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "Correio do Povo",
+          "url": "https://www.correiodopovo.com.br/not%C3%ADcias/pol%C3%ADtica/em-pronunciamento-lula-celebra-fim-da-escala-6x1-e-das-bets-1.1775613",
+          "camp": "regional",
+          "position": "editoria"
+        },
+        {
+          "name": "Jovem Pan",
+          "url": "https://jovempan.com.br/politica/em-pronunciamento-de-natal-lula-promete-tarifa-zero-e-celebra-fim-da-6x1-mas-admite-custo-de-vida-alto/",
+          "camp": "direita",
+          "position": "editoria"
+        },
+        {
+          "name": "CNN Brasil",
+          "url": "https://www.cnnbrasil.com.br/politica/analise-lula-admite-dificuldades-e-promete-avancos-no-novo-mandato/",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "Folha de S.Paulo",
+          "url": "https://www1.folha.uol.com.br/mercado/2026/12/lula-promete-tarifa-zero-em-2027-diz-que-nao-deixara-bets-voltarem-e-admite-alta-do-custo-de-vida.shtml",
+          "camp": "centro-esquerda",
+          "position": "editoria",
+          "via": "coleta"
+        },
+        {
+          "name": "UOL",
+          "url": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/24/lula-pronunciamento-natal.ghtm",
+          "camp": "centro-esquerda",
+          "position": "editoria",
+          "via": "coleta"
+        },
+        {
+          "name": "Poder360",
+          "url": "https://www.poder360.com.br/poder-governo/leia-e-assista-a-integra-do-pronunciamento-de-natal-de-lula/",
+          "camp": "centro",
+          "position": "editoria",
+          "via": "coleta"
+        },
+        {
+          "name": "Metrópoles",
+          "url": "https://www.metropoles.com/brasil/pronunciamento-natal-lula",
+          "camp": "centro",
+          "position": "editoria",
+          "via": "coleta"
+        },
+        {
+          "name": "CartaCapital",
+          "url": "https://www.cartacapital.com.br/politica/lula-promete-tarifa-zero-em-2027-e-admite-peso-do-custo-de-vida-em-pronunciamento-de-natal/",
+          "camp": "esquerda",
+          "position": "editoria",
+          "via": "coleta"
+        },
+        {
+          "name": "SBT News",
+          "url": "https://sbtnews.sbt.com.br/noticia/politica/lula-promete-impedir-volta-do-pesadelo-das-bets-em-discurso-de-natal",
+          "camp": "centro",
+          "position": "editoria",
+          "via": "coleta"
+        },
+        {
+          "name": "Gazeta de Alagoas",
+          "url": "https://www.gazetaweb.com/noticias/politica/na-tv-lula-faz-balanco-do-ano-e-destaca-fim-da-6x1-e-proibicao-das-bets-967360",
+          "camp": "regional",
+          "position": "editoria",
+          "via": "coleta"
+        }
+      ],
+      "asymmetry": {
+        "flag": false,
+        "note": ""
+      },
+      "latest_source_at": "2026-12-24T22:04:31-03:00"
+    },
+    {
+      "id": "quebrou-dom-atos-reduz-golpistas-moraes-relogio-lei",
+      "segment": "politica",
+      "title": "Moraes reduz penas de mais 57 condenados pelos atos de 8 de janeiro",
+      "summary": "O ministro Alexandre de Moraes, do STF, reduziu as penas de 57 condenados pelos ataques às sedes dos Três Poderes em 8 de janeiro de 2023. Entre os beneficiados está Aildo Francisco Lima, que se sentou na cadeira do ministro durante a invasão. O ministro Alexandre de Moraes, do Supremo Tribunal Federal (STF), reduziu nesta quinta-feira, véspera de Natal, as penas de mais 57 condenados pelos atos golpistas de 8 de janeiro de 2023.",
+      "scores": {
+        "cobertura": 10,
+        "destaque": 8,
+        "persistencia": 4,
+        "peso_voce": 10
+      },
+      "score": 8.3,
+      "outlets": [
+        {
+          "name": "O Globo",
+          "url": "https://oglobo.globo.com/politica/noticia/2026/12/24/moraes-reduz-penas-de-mais-57-condenados-pelo-8-de-janeiro-incluindo-homem-que-se-sentou-em-sua-cadeira-no-stf.ghtml",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "Agência Brasil",
+          "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/mais-57-condenados-pelos-atos-golpistas-tem-pena-reduzida",
+          "camp": "estatal",
+          "position": "editoria"
+        },
+        {
+          "name": "Correio do Povo",
+          "url": "https://www.correiodopovo.com.br/not%C3%ADcias/pol%C3%ADtica/moraes-reduz-pena-de-57-condenados-pelo-8-de-janeiro-1.1775583",
+          "camp": "regional",
+          "position": "editoria"
+        },
+        {
+          "name": "ND Mais",
+          "url": "https://ndmais.com.br/politica/alexandre-de-moraes-revisa-penas-de-mais-57-condenados-pelos-atos-de-8-de-janeiro-e-chega-a-337-casos/",
           "camp": "regional",
           "position": "editoria"
         },
@@ -204,39 +332,27 @@
           "position": "editoria"
         },
         {
-          "name": "InfoMoney",
-          "url": "https://www.infomoney.com.br/brasil/moraes-reduz-pena-de-mais-57-condenados-em-atos-de-8-de-janeiro-336-se-beneficiaram/",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "O Globo",
-          "url": "https://oglobo.globo.com/politica/noticia/2026/12/24/moraes-reduz-penas-de-mais-57-condenados-pelo-8-de-janeiro-incluindo-homem-que-se-sentou-em-sua-cadeira-no-stf.ghtml",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
           "name": "Estadão",
           "url": "https://www.estadao.com.br/politica/moraes-reduz-pena-de-mais-57-condenados-em-atos-do-8-de-janeiro-336-ja-foram-beneficiados/",
           "camp": "centro",
           "position": "editoria"
         },
         {
-          "name": "Poder360",
-          "url": "https://www.poder360.com.br/poder-justica/moraes-reduz-penas-de-mais-57-condenados-pelo-8-de-janeiro/",
+          "name": "A Tarde",
+          "url": "https://atarde.com.br/politica/moraes-reduz-penas-de-mais-57-condenados-pelo-8-de-janeiro-1413774",
+          "camp": "regional",
+          "position": "editoria"
+        },
+        {
+          "name": "InfoMoney",
+          "url": "https://www.infomoney.com.br/brasil/moraes-reduz-pena-de-mais-57-condenados-em-atos-de-8-de-janeiro-336-se-beneficiaram/",
           "camp": "centro",
           "position": "editoria"
         },
         {
-          "name": "Valor Econômico",
-          "url": "https://valor.globo.com/politica/noticia/2026/12/24/moraes-reduz-pena-de-condenado-que-fez-live-da-sua-cadeira-no-stf-no-8-de-janeiro.ghtml",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "CBN",
-          "url": "https://cbn.globo.com/politica/noticia/2026/12/24/moraes-assina-mais-de-57-decisoes-para-reduzir-penas-de-condenados-do-801.ghtml",
-          "camp": "centro",
+          "name": "Gazeta do Povo",
+          "url": "https://www.gazetadopovo.com.br/republica/moraes-reduz-pena-mais-57-condenados-atos-8-1/",
+          "camp": "direita",
           "position": "editoria"
         },
         {
@@ -246,101 +362,21 @@
           "position": "editoria"
         },
         {
-          "name": "R7",
-          "url": "https://noticias.r7.com/brasilia/moraes-reduz-penas-de-mais-57-condenados-pelo-8-de-janeiro-as-vesperas-do-natal-24122026/",
+          "name": "Pleno.News",
+          "url": "https://pleno.news/brasil/politica-nacional/moraes-reduz-pena-de-mais-57-condenados-de-8-de-janeiro.html",
+          "camp": "direita",
+          "position": "editoria"
+        },
+        {
+          "name": "Poder360",
+          "url": "https://www.poder360.com.br/poder-justica/moraes-reduz-penas-de-mais-57-condenados-pelo-8-de-janeiro/",
           "camp": "centro",
-          "position": "editoria"
-        }
-      ],
-      "asymmetry": {
-        "flag": false,
-        "note": ""
-      },
-      "latest_source_at": "2026-12-24T17:31:29-03:00",
-      "desdobramento": "Atualização com manchete nova nas últimas 12 horas. Já tinha saído em 2026-12-22-06h."
-    },
-    {
-      "id": "minimo-lula-oficializa-reajuste-2027-743-salario",
-      "segment": "economia",
-      "title": "Lula oficializa salário mínimo de R$ 1.743 para 2027 com reajuste de 7,53%",
-      "summary": "O presidente Luiz Inácio Lula da Silva assinou decreto que fixa o salário mínimo em R$ 1.743 a partir de 1º de janeiro de 2027. O aumento de R$ 122, equivalente a 7,53%, foi estabelecido em decreto publicado em edição extra do Diário Oficial da União (DOU) na noite de quarta-feira. Desafios: Nova equipe econômica já 'nasce voando', avalia ex-ministro da Fazenda PIS/Pasep 2027: calculadora do GLOBO mostra se você pode receber e qual valor a ser pago, confira.",
-      "scores": {
-        "cobertura": 10,
-        "destaque": 8,
-        "persistencia": 4,
-        "peso_voce": 10
-      },
-      "score": 8.3,
-      "outlets": [
-        {
-          "name": "Veja",
-          "url": "https://veja.abril.com.br/economia/governo-confirma-aumento-do-salario-minimo-para-r-1-743-em-2027/",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "O Popular",
-          "url": "https://opopular.com.br/economia/lula-publica-decreto-com-novo-valor-do-salario-minimo-de-r-1-743-em-2027-1.3494958",
-          "camp": "regional",
-          "position": "editoria"
-        },
-        {
-          "name": "A Tarde",
-          "url": "https://atarde.com.br/economia/lula-oficializa-aumento-e-salario-minimo-vai-a-r-1743-em-2027-1413736",
-          "camp": "regional",
-          "position": "editoria"
-        },
-        {
-          "name": "O Globo",
-          "url": "https://oglobo.globo.com/economia/noticia/2026/12/24/lula-oficializa-salario-minimo-de-r-1743-em-2027-veja-o-que-muda-com-o-reajuste-e-o-fim-da-escala-6x1.ghtml",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "UOL",
-          "url": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/24/salario-minimo-tera-dois-valores-por-hora-em-2027-veja-quais.ghtm",
-          "camp": "centro-esquerda",
-          "position": "editoria"
-        },
-        {
-          "name": "Congresso em Foco",
-          "url": "https://www.congressoemfoco.com.br/noticia/132799/governo-publica-decreto-com-novo-salario-minimo-de-r-1-743-para-2027",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "CBN",
-          "url": "https://cbn.globo.com/economia/noticia/2026/12/24/salario-minimo-vai-subir-para-r-1743-a-partir-de-1o-de-janeiro-de-2027.ghtml",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "Jornal do Commercio",
-          "url": "https://jc.uol.com.br/economia/2026/12/24/governo-publica-decreto-que-fixa-salario-minimo-de-r-1-743-para-2027.html",
-          "camp": "regional",
-          "position": "editoria"
-        },
-        {
-          "name": "Correio do Povo",
-          "url": "https://www.correiodopovo.com.br/not%C3%ADcias/economia/decreto-que-fixa-salario-minimo-em-r-1743-e-publicado-1.1775520",
-          "camp": "regional",
-          "position": "editoria"
+          "position": "editoria",
+          "via": "coleta"
         },
         {
           "name": "Valor Econômico",
-          "url": "https://valor.globo.com/brasil/noticia/2026/12/24/lula-assina-decreto-que-fixa-novo-salario-minimo-veja-valor.ghtml",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "NSC Total",
-          "url": "https://www.nsctotal.com.br/politica/novo-salario-minimo-de-r-1-743-tera-dois-valores-por-hora-em-2027-com-o-fim-da-escala-6x1",
-          "camp": "regional",
-          "position": "editoria"
-        },
-        {
-          "name": "Correio Braziliense",
-          "url": "https://www.correiobraziliense.com.br/economia/2026/12/7559288-decreto-de-lula-confirma-o-minimo-em-2027-confira-valor-por-dia-e-hora.html",
+          "url": "https://valor.globo.com/politica/noticia/2026/12/24/moraes-reduz-pena-de-condenado-que-fez-live-da-sua-cadeira-no-stf-no-8-de-janeiro.ghtml",
           "camp": "centro",
           "position": "editoria",
           "via": "coleta"
@@ -350,13 +386,14 @@
         "flag": false,
         "note": ""
       },
-      "latest_source_at": "2026-12-24T17:08:42-03:00"
+      "latest_source_at": "2026-12-24T22:24:33-03:00",
+      "desdobramento": "Atualização com manchete nova nas últimas 12 horas. Já tinha saído em 2026-12-22-06h."
     },
     {
-      "id": "obra-decreta-provocou-rocha-franco-prisao-desabamento-justic",
+      "id": "aeroporto-voos-cancelamentos-atrasos-vespera-tumulto-natal-p",
       "segment": "seguranca",
-      "title": "Justiça decreta prisão de responsável por obra que provocou desabamento em Franco da Rocha (SP)",
-      "summary": "Obra irregular ao lado de imóvel provocou deslizamento que matou três pessoas. Polícia Civil investiga as circunstâncias do desabamento. A Polícia Civil de São Paulo pediu a prisão preventiva de um homem de 66 anos que seria o responsável por uma obra no terreno vizinho à casa que desabou e matou três pessoas da mesma família em Franco da Rocha, na Grande São Paulo, nesta semana.",
+      "title": "Cancelamentos e atrasos de voos provocam tumulto no Aeroporto de Guarulhos na véspera de Natal",
+      "summary": "Condições meteorológicas adversas causaram cancelamentos e desvios de voos em Guarulhos. Passageiros enfrentaram filas, aglomerações e dificuldades para remarcar viagens. As companhias Gol e Latam informaram que os transtornos começaram na noite de quarta-feira (23).",
       "scores": {
         "cobertura": 10,
         "destaque": 8,
@@ -366,38 +403,136 @@
       "score": 8.3,
       "outlets": [
         {
+          "name": "A Tarde",
+          "url": "https://atarde.com.br/brasil/voos-cancelados-e-atrasos-geram-revolta-no-aeroporto-de-guarulhos-1413789",
+          "camp": "regional",
+          "position": "editoria"
+        },
+        {
+          "name": "Poder360",
+          "url": "https://www.poder360.com.br/poder-brasil/mau-tempo-cancela-e-desvia-voos-em-guarulhos-na-vespera-de-natal/",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "Estadão",
+          "url": "https://www.estadao.com.br/sao-paulo/vou-passar-o-natal-no-aeroporto-diz-passageiro-prejudicado-por-caos-em-guarulhos/",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "O Povo",
+          "url": "https://www.opovo.com.br/noticias/brasil/2026/12/24/voos-cancelados-causam-impacto-no-aeroporto-internacional-de-guarulhos.html",
+          "camp": "regional",
+          "position": "editoria"
+        },
+        {
+          "name": "Veja",
+          "url": "https://veja.abril.com.br/brasil/voos-cancelados-causam-impacto-no-aeroporto-internacional-de-guarulhos/",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "SBT News",
+          "url": "https://sbtnews.sbt.com.br/noticia/mundo/tempestades-nos-eua-atrasam-mais-de-3-mil-voos-na-vespera-de-natal",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "Metrópoles",
+          "url": "https://www.metropoles.com/sao-paulo/aeroporto-de-guarulhos-tem-tumulto-e-filas-de-espera-na-vespera-de-natal",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "ICL Notícias",
+          "url": "https://iclnoticias.com.br/cancelamentos-voos-guarulhos-vespera-natal/",
+          "camp": "esquerda",
+          "position": "editoria"
+        },
+        {
+          "name": "Agência Brasil",
+          "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/voos-cancelados-causam-impacto-no-aeroporto-internacional-de-guarulhos",
+          "camp": "estatal",
+          "position": "editoria"
+        },
+        {
+          "name": "Correio Braziliense",
+          "url": "https://www.correiobraziliense.com.br/brasil/2026/12/7559396-cancelamentos-de-voos-deixam-guarulhos-lotado-e-revoltam-passageiros.html",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "Portal iG",
+          "url": "https://ultimosegundo.ig.com.br/brasil/sp/2026-12-24/voos-em-guarulhos-sao-cancelados-por-mau-tempo.html",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "UOL",
+          "url": "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/12/24/cancelamentos-e-atrasos-de-voos-provocam-tumulto-no-aeroporto-de-guarulhos-na-vespera-de-natal.htm",
+          "camp": "centro-esquerda",
+          "position": "editoria"
+        },
+        {
+          "name": "Meia Hora",
+          "url": "https://www.meiahora.com.br/geral/2026/12/7334603-cancelamentos-e-atrasos-de-voos-provocam-tumulto-no-aeroporto-de-guarulhos-na-vespera-de-natal.html",
+          "camp": "rio",
+          "position": "editoria"
+        },
+        {
+          "name": "Valor Econômico",
+          "url": "https://valor.globo.com/empresas/noticia/2026/12/24/atrasos-e-cancelamentos-de-voos-provocam-tumulto-em-guarulhos-na-vspera-de-natal.ghtml",
+          "camp": "centro",
+          "position": "editoria"
+        }
+      ],
+      "asymmetry": {
+        "flag": true,
+        "note": "Teve destaque na esquerda e no centro-esquerda (ICL Notícias, UOL) e não apareceu nos portais de direita da coleta."
+      },
+      "latest_source_at": "2026-12-24T21:26:01-03:00"
+    },
+    {
+      "id": "casa-franco-obra-prisao-lado-desabou-rocha-decreta",
+      "segment": "seguranca",
+      "title": "Justiça decreta prisão de responsável por obra ao lado de casa que desabou em Franco da Rocha (SP)",
+      "summary": "A Justiça decretou a prisão preventiva de um homem de 66 anos responsável por uma obra irregular no terreno vizinho à casa que desabou em Franco da Rocha. O desabamento matou três pessoas da mesma família. Saiba mais: Deslizamento de terra atinge imóvel e deixa quatro pessoas soterradas em Franco da Rocha (SP) As informações iniciais dão conta que as alterações feitas em um imóvel vizinho teriam causado o desabamento da casa onde uma família dormia.",
+      "scores": {
+        "cobertura": 10,
+        "destaque": 8,
+        "persistencia": 4,
+        "peso_voce": 10
+      },
+      "score": 8.3,
+      "outlets": [
+        {
+          "name": "Pleno.News",
+          "url": "https://pleno.news/brasil/cidades/policia-de-sp-pede-prisao-apos-desabamento-em-franco-da-rocha.html",
+          "camp": "direita",
+          "position": "editoria"
+        },
+        {
           "name": "Correio Braziliense",
           "url": "https://www.correiobraziliense.com.br/brasil/2026/12/7559403-justica-decreta-prisao-de-responsavel-por-obra-vizinha-a-imovel-que-desabou-em-sp.html",
           "camp": "centro",
           "position": "editoria"
         },
         {
-          "name": "CBN",
-          "url": "https://cbn.globo.com/sao-paulo/noticia/2026/12/24/pericia-atua-em-area-de-deslizamento-que-matou-tres-pessoas-em-franco-da-rocha-sp.ghtml",
+          "name": "SBT News",
+          "url": "https://sbtnews.sbt.com.br/noticia/brasil/policia-pede-prisao-de-homem-apos-desabamento-em-franco-da-rocha",
           "camp": "centro",
           "position": "editoria"
         },
         {
-          "name": "O Povo",
-          "url": "https://www.opovo.com.br/noticias/brasil/2026/12/24/justica-decreta-prisao-de-responsavel-por-obra-ao-lado-de-desabamento.html",
-          "camp": "regional",
+          "name": "R7",
+          "url": "https://noticias.r7.com/jr-24h/boletim-jr-24h/video/justica-decreta-prisao-de-responsavel-por-obra-ao-lado-de-casa-que-desabou-em-franco-da-rocha-sp-24122026/",
+          "camp": "centro",
           "position": "editoria"
         },
         {
           "name": "BandNews",
           "url": "https://www.band.com.br/nacional/sp/justica-decreta-prisao-de-responsavel-por-obra-irregular-em-sp-apos-3-mortes",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "Agência Brasil",
-          "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/justica-decreta-prisao-de-responsavel-por-obra-ao-lado-de-desabamento",
-          "camp": "estatal",
-          "position": "editoria"
-        },
-        {
-          "name": "SBT News",
-          "url": "https://sbtnews.sbt.com.br/noticia/brasil/policia-pede-prisao-de-homem-apos-desabamento-em-franco-da-rocha",
           "camp": "centro",
           "position": "editoria"
         },
@@ -408,152 +543,95 @@
           "position": "editoria"
         },
         {
-          "name": "UOL",
-          "url": "https://noticias.uol.com.br/cotidiano/ultimas-noticias/2026/12/24/policia-pede-prisao-de-responsavel-por-obra-ao-lado-de-casa-que-caiu.ghtm",
-          "camp": "centro-esquerda",
+          "name": "CBN",
+          "url": "https://cbn.globo.com/sao-paulo/noticia/2026/12/24/policia-pede-prisao-de-ex-vereador-responsavel-por-obra-ao-lado-de-casa-que-desabou-e-matou-tres-pessoas-em-franco-da-rocha.ghtml",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "Diário do Nordeste",
+          "url": "https://diariodonordeste.verdesmares.com.br/ultima-hora/pais/policia-pede-prisao-de-responsavel-por-obra-que-levou-a-desabamento-da-casa-do-vizinho-em-sp-1.3814150",
+          "camp": "regional",
           "position": "editoria"
         },
         {
           "name": "Meia Hora",
-          "url": "https://www.meiahora.com.br/geral/2026/12/7334531-policia-pede-prisao-de-responsavel-por-obra-que-provocou-deslizamento-de-terra-e-matou-3-em-sp.html",
+          "url": "https://www.meiahora.com.br/geral/2026/12/7334642-policia-pede-prisao-de-responsavel-por-desabamento-em-sp.html",
           "camp": "rio",
           "position": "editoria"
-        },
-        {
-          "name": "Jovem Pan",
-          "url": "https://jovempan.com.br/brasil/bombeiros-encerram-buscas-apos-desabamento-com-tres-mortos-em-franco-da-rocha/",
-          "camp": "direita",
-          "position": "editoria",
-          "via": "coleta"
         }
       ],
       "asymmetry": {
         "flag": false,
         "note": ""
       },
-      "latest_source_at": "2026-12-24T16:20:57-03:00"
+      "latest_source_at": "2026-12-24T20:35:05-03:00"
     },
     {
-      "id": "prefeito-policia-assassinato-rio-participar-prende-suspeito-",
-      "segment": "seguranca",
-      "title": "Polícia prende segundo suspeito de participar do assassinato do prefeito de Rio Bonito (RJ)",
-      "summary": "Segundo suspeito foi preso pela Polícia Civil do Rio de Janeiro. Ele se entregou em delegacia de Campos dos Goytacazes. A reportagem tenta identificar a defesa de Silva.",
+      "id": "santarem-qualidade-fumaca-baixa-registrar-volta",
+      "segment": "educacao",
+      "title": "Santarém volta a registrar fumaça e baixa qualidade do ar",
+      "summary": "A cidade de Santarém, no oeste do Pará, voltou a registrar alta concentração de fumaça devido a incêndios florestais recorrentes. Eventos de Natal e Ano-Novo foram cancelados na região. De acordo com o painel de acompanhamento da qualidade do ar da Universidade Federal do Oeste do Pará (Ufopa), FioAres Ar , durante a maior parte do dia a cidade manteve o nível roxo na escala de classificação, equivalente a muito prejudicial à saúde.",
       "scores": {
-        "cobertura": 9.3,
+        "cobertura": 10,
         "destaque": 8,
         "persistencia": 4,
         "peso_voce": 10
       },
-      "score": 8.1,
+      "score": 8.3,
       "outlets": [
         {
-          "name": "G1",
-          "url": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/24/policia-prende-investigado-pela-execucao-do-prefeito-de-rio-bonito.ghtml",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "Estado de Minas",
-          "url": "https://www.em.com.br/nacional/2026/12/7559234-segundo-suspeito-de-matar-prefeito-de-rio-bonito-rj-e-preso.html",
+          "name": "O Povo",
+          "url": "https://www.opovo.com.br/noticias/brasil/2026/12/24/santarem-volta-a-registrar-fumaca-e-baixa-qualidade-do-ar.html",
           "camp": "regional",
           "position": "editoria"
         },
         {
-          "name": "Folha de S.Paulo",
-          "url": "https://www1.folha.uol.com.br/cotidiano/2026/12/policia-prende-segundo-suspeito-de-participar-do-assassinato-do-prefeito-de-rio-bonito-rj.shtml",
-          "camp": "centro-esquerda",
+          "name": "Meia Hora",
+          "url": "https://www.meiahora.com.br/geral/2026/12/7334622-santarem-volta-a-registrar-fumaca-e-baixa-qualidade-do-ar.html",
+          "camp": "rio",
+          "position": "editoria"
+        },
+        {
+          "name": "Tribuna do Norte",
+          "url": "https://tribunadonorte.com.br/brasil/santarem-no-para-volta-a-registrar-muita-fumaca-e-baixa-qualidade-do-ar/",
+          "camp": "regional",
+          "position": "editoria"
+        },
+        {
+          "name": "Diário de Pernambuco",
+          "url": "https://www.diariodepernambuco.com.br/brasil/2026/12/11732438-santarem-volta-a-registrar-fumaca-e-baixa-qualidade-do-ar.html",
+          "camp": "regional",
+          "position": "editoria"
+        },
+        {
+          "name": "Agência Brasil",
+          "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/santarem-volta-registrar-muita-fumaca-e-baixa-qualidade-do-ar",
+          "camp": "estatal",
+          "position": "editoria"
+        },
+        {
+          "name": "Correio do Povo",
+          "url": "https://www.correiodopovo.com.br/not%C3%ADcias/cidades/santarem-volta-a-registrar-fumaca-e-baixa-qualidade-do-ar-1.1775590",
+          "camp": "regional",
           "position": "editoria"
         },
         {
           "name": "R7",
-          "url": "https://record.r7.com/cidade-alerta-rj/video/policia-identifica-2-suspeito-envolvido-na-morte-do-prefeito-de-rio-bonito-24122026/",
+          "url": "https://noticias.r7.com/jr-na-tv/video/santarem-pa-volta-a-registrar-qualidade-do-ar-pessima-por-causa-da-fumaca-24122026/",
           "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "Valor Econômico",
-          "url": "https://valor.globo.com/politica/noticia/2026/12/24/polcia-prende-segundo-suspeito-de-participar-do-assassinato-do-prefeito-de-rio-bonito-rj.ghtml",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "O Globo",
-          "url": "https://oglobo.globo.com/rio/noticia/2026/12/24/policia-civil-prende-segundo-suspeito-de-participar-do-assassinato-do-prefeito-de-rio-bonito.ghtml",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "CBN",
-          "url": "https://cbn.globo.com/rio-de-janeiro/noticia/2026/12/24/segundo-suspeito-de-matar-prefeito-de-rio-bonito-e-preso-pela-policia-civil-do-rj.ghtml",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "Metrópoles",
-          "url": "https://www.metropoles.com/colunas/mirelle-pinheiro/segundo-suspeito-da-execucao-do-prefeito-de-rio-bonito-e-preso-no-rj",
-          "camp": "centro",
-          "position": "editoria"
-        }
-      ],
-      "asymmetry": {
-        "flag": true,
-        "note": "Teve destaque na esquerda e no centro-esquerda (UOL, Folha de S.Paulo) e não apareceu nos portais de direita da coleta."
-      },
-      "latest_source_at": "2026-12-24T17:19:13-03:00"
-    },
-    {
-      "id": "tumulto-atrasos-natal-voos-vespera-provocam-guarulhos-cancel",
-      "segment": "seguranca",
-      "title": "Atrasos e cancelamentos de voos provocam tumulto no Aeroporto de Guarulhos na véspera de Natal",
-      "summary": "Operação do aeroporto foi afetada por condições meteorológicas. Passageiros enfrentaram filas, aglomerações e longas esperas. Atrasos e cancelamentos de voos provocaram tumulto no Aeroporto Internacional de São Paulo, em Guarulhos , nesta quinta-feira (24), véspera de Natal , em meio ao aumento da movimentação de passageiros para as festas de fim de ano.",
-      "scores": {
-        "cobertura": 8.7,
-        "destaque": 8,
-        "persistencia": 4,
-        "peso_voce": 10
-      },
-      "score": 7.9,
-      "outlets": [
-        {
-          "name": "ICL Notícias",
-          "url": "https://iclnoticias.com.br/cancelamentos-voos-guarulhos-vespera-natal/",
-          "camp": "esquerda",
-          "position": "editoria"
-        },
-        {
-          "name": "CNN Brasil",
-          "url": "https://www.cnnbrasil.com.br/nacional/sudeste/sp/natal-no-aeroporto-de-guarulhos-comeca-com-cancelamentos-overbooking-e-revolta-de-passageiros/",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "Jovem Pan",
-          "url": "https://jovempan.com.br/brasil/atrasos-e-cancelamentos-de-voos-lotam-aeroporto-de-guarulhos-na-vespera-de-natal/",
-          "camp": "direita",
           "position": "editoria"
         },
         {
           "name": "Folha de S.Paulo",
-          "url": "https://www1.folha.uol.com.br/cotidiano/2026/12/atrasos-e-cancelamentos-de-voos-provocam-tumulto-em-guarulhos-na-vespera-de-natal.shtml",
+          "url": "https://www1.folha.uol.com.br/ambiente/2026/12/nuvem-de-fumaca-encobre-santarem-pa-e-poe-a-cidade-em-emergencia.shtml",
           "camp": "centro-esquerda",
-          "position": "editoria"
-        },
-        {
-          "name": "Estadão",
-          "url": "https://www.estadao.com.br/sao-paulo/cancelamento-e-atrasos-de-voos-em-guarulhos-deixa-aeroporto-lotado-na-vespera-de-natal-npr/",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "R7",
-          "url": "https://noticias.r7.com/sao-paulo/cancelamentos-e-atrasos-de-voos-provocam-tumulto-no-aeroporto-de-guarulhos-na-vespera-de-natal-24122026/",
-          "camp": "centro",
           "position": "editoria",
           "via": "coleta"
         },
         {
           "name": "SBT News",
-          "url": "https://sbtnews.sbt.com.br/noticia/brasil/aeroporto-de-guarulhos-registra-14-voos-alternados-e-seis-cancelamentos",
+          "url": "https://sbtnews.sbt.com.br/noticia/brasil/santarem-volta-a-registrar-fumaca-e-baixa-qualidade-do-ar",
           "camp": "centro",
           "position": "editoria",
           "via": "coleta"
@@ -563,13 +641,13 @@
         "flag": false,
         "note": ""
       },
-      "latest_source_at": "2026-12-24T16:59:00-03:00"
+      "latest_source_at": "2026-12-24T20:49:40-03:00"
     },
     {
       "id": "familia-bolsa-2027-aumentar-vai",
       "segment": "economia",
-      "title": "Bolsa Família terá novo calendário de pagamentos em 2027",
-      "summary": "Pagamentos do Bolsa Família serão concentrados em quatro dias úteis por mês a partir de março. Haverá período de transição em janeiro e fevereiro. O novo modelo mantém a organização pelo final do NIS para agilizar o acesso.",
+      "title": "Bolsa Família terá pagamentos em apenas quatro dias úteis por mês a partir de março",
+      "summary": "Em 2027, o governo vai precisar de menos dias para fazer os pagamentos a todos os beneficiários do programa Bolsa Família. Em 2026, os repasses foram feitos ao longo de dez dias úteis. No ano que vem, estarão concentrados em apenas quatro dias úteis.",
       "scores": {
         "cobertura": 10,
         "destaque": 6,
@@ -579,9 +657,15 @@
       "score": 7.8,
       "outlets": [
         {
-          "name": "Gazeta de Alagoas",
-          "url": "https://www.gazetaweb.com/noticias/brasil/bolsa-familia-governo-divulga-calendario-de-pagamentos-em-2027-967306",
-          "camp": "regional",
+          "name": "BandNews",
+          "url": "https://www.band.com.br/economia/governo-divulga-calendario-do-bolsa-familia-veja-datas",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "SBT News",
+          "url": "https://sbtnews.sbt.com.br/noticia/brasil/bolsa-familia-governo-divulga-calendario-de-pagamento-2027",
+          "camp": "centro",
           "position": "editoria"
         },
         {
@@ -591,26 +675,8 @@
           "position": "editoria"
         },
         {
-          "name": "Jovem Pan",
-          "url": "https://jovempan.com.br/politica/bolsa-familia-tera-novo-calendario-de-pagamentos-em-2027-confira-as-mudancas/",
-          "camp": "direita",
-          "position": "editoria"
-        },
-        {
-          "name": "ND Mais",
-          "url": "https://ndmais.com.br/economia/novo-calendario-bolsa-familia-4-dias-uteis-2027-transicao/",
-          "camp": "regional",
-          "position": "editoria"
-        },
-        {
-          "name": "Diário de Pernambuco",
-          "url": "https://www.diariodepernambuco.com.br/brasil/2026/12/11732429-bolsa-familia-tera-novo-calendario-de-pagamentos-em-2027-veja-o-que-muda.html",
-          "camp": "regional",
-          "position": "editoria"
-        },
-        {
-          "name": "Veja",
-          "url": "https://veja.abril.com.br/brasil/bolsa-familia-reduz-calendario-de-pagamentos-para-quatro-dias-uteis-a-partir-de-marco-em-2027/",
+          "name": "R7",
+          "url": "https://noticias.r7.com/paraiba/portal-correio/bolsa-familia-tera-novo-calendario-em-2027-com-pagamento-feito-em-quatro-dias-veja-as-datas-24122026/",
           "camp": "centro",
           "position": "editoria"
         },
@@ -621,114 +687,50 @@
           "position": "editoria"
         },
         {
+          "name": "Veja",
+          "url": "https://veja.abril.com.br/brasil/bolsa-familia-reduz-calendario-de-pagamentos-para-quatro-dias-uteis-a-partir-de-marco-em-2027/",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "Agência Brasil",
+          "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-divulga-datas-de-pagamento-do-bolsa-familia-2027-veja-datas",
+          "camp": "estatal",
+          "position": "editoria"
+        },
+        {
+          "name": "Diário de Pernambuco",
+          "url": "https://www.diariodepernambuco.com.br/brasil/2026/12/11732429-bolsa-familia-tera-novo-calendario-de-pagamentos-em-2027-veja-o-que-muda.html",
+          "camp": "regional",
+          "position": "editoria",
+          "via": "coleta"
+        },
+        {
+          "name": "Tribuna do Norte",
+          "url": "https://tribunadonorte.com.br/brasil/governo-divulga-datas-de-pagamento-do-bolsa-familia-2027-veja-datas/",
+          "camp": "regional",
+          "position": "editoria",
+          "via": "coleta"
+        },
+        {
           "name": "Correio do Povo",
           "url": "https://www.correiodopovo.com.br/not%C3%ADcias/economia/bolsa-familia-tera-pagamentos-em-apenas-quatro-dias-uteis-por-mes-a-partir-de-marco-1.1775569",
           "camp": "regional",
           "position": "editoria"
-        },
-        {
-          "name": "SBT News",
-          "url": "https://sbtnews.sbt.com.br/noticia/brasil/bolsa-familia-governo-divulga-calendario-de-pagamento-2027",
-          "camp": "centro",
-          "position": "editoria",
-          "via": "coleta"
-        },
-        {
-          "name": "BandNews",
-          "url": "https://www.band.com.br/economia/governo-divulga-calendario-do-bolsa-familia-veja-datas",
-          "camp": "centro",
-          "position": "editoria",
-          "via": "coleta"
         }
       ],
       "asymmetry": {
         "flag": false,
         "note": ""
       },
-      "latest_source_at": "2026-12-24T17:05:52-03:00",
+      "latest_source_at": "2026-12-24T18:51:25-03:00",
       "desdobramento": "Atualização com manchete nova nas últimas 12 horas. Já tinha saído em 2026-12-21-19h."
     },
     {
-      "id": "temperaturas-calor-natal-predomina-parte-onda-grande-media",
-      "segment": "rio",
-      "title": "Onda de calor predomina em grande parte do Brasil durante o Natal, com temperaturas acima da média",
-      "summary": "O Instituto Nacional de Meteorologia informa que as temperaturas podem ficar até 5°C acima da média histórica. O calor deve predominar em grande parte do Brasil durante o feriado de Natal. No Rio de Janeiro, os termômetros podem chegar a 40°C nesta quinta-feira, 24.",
-      "scores": {
-        "cobertura": 10,
-        "destaque": 6,
-        "persistencia": 4,
-        "peso_voce": 10
-      },
-      "score": 7.8,
-      "outlets": [
-        {
-          "name": "Meia Hora",
-          "url": "https://www.meiahora.com.br/geral/2026/12/7334520-rio-40c-onda-de-calor-marca-vespera-de-natal.html",
-          "camp": "rio",
-          "position": "editoria"
-        },
-        {
-          "name": "CartaCapital",
-          "url": "https://www.cartacapital.com.br/sociedade/onda-de-calor-predomina-em-grande-parte-do-pais-neste-natal/",
-          "camp": "esquerda",
-          "position": "editoria"
-        },
-        {
-          "name": "O Dia",
-          "url": "https://odia.ig.com.br/brasil/2026/12/7334569-onda-de-calor-atinge-maior-parte-do-pais-durante-o-natal-aponta-inmet.html",
-          "camp": "rio",
-          "position": "editoria"
-        },
-        {
-          "name": "Revista Oeste",
-          "url": "https://revistaoeste.com/brasil/calor-deve-predominar-em-grande-parte-do-brasil-durante-o-natal/",
-          "camp": "direita",
-          "position": "editoria"
-        },
-        {
-          "name": "O Popular",
-          "url": "https://stories.opopular.com.br/web-stories/onda-de-calor-deixa-goias-em-alerta-de-grande-perigo/",
-          "camp": "regional",
-          "position": "editoria"
-        },
-        {
-          "name": "Diário do Nordeste",
-          "url": "https://diariodonordeste.verdesmares.com.br/ceara/tempo-quente-abafado-ou-seco-funceme-alerta-sobre-onda-de-calor-no-ceara-neste-natal-1.3814132",
-          "camp": "regional",
-          "position": "editoria"
-        },
-        {
-          "name": "Portal iG",
-          "url": "https://ultimosegundo.ig.com.br/2026-12-24/onda-de-calor-predomina-em-grande-parte-do-pais-neste-natal.html",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "Veja",
-          "url": "https://veja.abril.com.br/agenda-verde/onda-de-calor-no-natal-temperaturas-podem-superar-os-40c-e-ficar-ate-7c-acima-da-media/",
-          "camp": "centro",
-          "position": "editoria",
-          "via": "coleta"
-        },
-        {
-          "name": "O Povo",
-          "url": "https://www.opovo.com.br/noticias/brasil/2026/12/24/onda-de-calor-predomina-em-grande-parte-do-pais-neste-natal.html",
-          "camp": "regional",
-          "position": "editoria",
-          "via": "coleta"
-        }
-      ],
-      "asymmetry": {
-        "flag": false,
-        "note": ""
-      },
-      "latest_source_at": "2026-12-24T16:21:08-03:00"
-    },
-    {
-      "id": "decreto-publica-regulamenta-paternidade-salario",
+      "id": "fixa-decreto-valor-salario-lula-minimo-assina",
       "segment": "economia",
-      "title": "Governo publica decreto que regulamenta salário-paternidade",
-      "summary": "A partir de 1º de janeiro, o trabalhador que se tornar pai poderá se ausentar do trabalho por dez dias. A Presidência da República publicou o decreto 13.213/2026, que regulamenta a Lei 15.371/2026, a qual amplia o período de licença-paternidade e institui o salário-paternidade, pela Previdência Social. Atualmente, a licença tem duração de apenas cinco dias.",
+      "title": "Lula assina decreto que fixa novo salário mínimo; veja valor",
+      "summary": "O presidente Luiz Inácio Lula da Silva (PT) assinou um decreto que fixa o salário mínimo em R$ 1.743 a partir de 1º de janeiro de 2027. O valor representa um aumento de R$ 122 em relação ao piso atual, de R$ 1.621, uma alta de 7,53%. O decreto foi publicado na quarta-feira (23) e estabelece também o valor diário do mínimo em R$ 58,10.",
       "scores": {
         "cobertura": 10,
         "destaque": 5,
@@ -738,14 +740,38 @@
       "score": 7.5,
       "outlets": [
         {
-          "name": "SBT News",
-          "url": "https://sbtnews.sbt.com.br/noticia/brasil/governo-publica-decreto-que-regulamenta-salario-paternidade-licenca-vai-a-10-dias",
+          "name": "NSC Total",
+          "url": "https://www.nsctotal.com.br/politica/novo-salario-minimo-de-r-1-743-tera-dois-valores-por-hora-em-2027-com-o-fim-da-escala-6x1",
+          "camp": "regional",
+          "position": "editoria"
+        },
+        {
+          "name": "Congresso em Foco",
+          "url": "https://www.congressoemfoco.com.br/noticia/132799/governo-publica-decreto-com-novo-salario-minimo-de-r-1-743-para-2027",
           "camp": "centro",
           "position": "editoria"
         },
         {
-          "name": "Diário de Pernambuco",
-          "url": "https://www.diariodepernambuco.com.br/brasil/2026/12/11732430-governo-publica-decreto-que-regulamenta-salario-paternidade.html",
+          "name": "Correio (Bahia)",
+          "url": "https://www.correio24horas.com.br/brasil/decreto-confirma-salario-minimo-de-r-1743-a-partir-de-janeiro-1226",
+          "camp": "regional",
+          "position": "editoria"
+        },
+        {
+          "name": "O Popular",
+          "url": "https://opopular.com.br/economia/lula-publica-decreto-com-novo-valor-do-salario-minimo-de-r-1-743-em-2027-1.3494958",
+          "camp": "regional",
+          "position": "editoria"
+        },
+        {
+          "name": "Valor Econômico",
+          "url": "https://valor.globo.com/brasil/noticia/2026/12/24/lula-assina-decreto-que-fixa-novo-salario-minimo-veja-valor.ghtml",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "O Tempo",
+          "url": "https://www.otempo.com.br/economia/2026/12/24/decreto-regulamenta-salario-paternidade-que-tem-inicio-no-dia-1-de-janeiro",
           "camp": "regional",
           "position": "editoria"
         },
@@ -756,258 +782,97 @@
           "position": "editoria"
         },
         {
-          "name": "Agência Brasil",
-          "url": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/governo-publica-decreto-que-regulamenta-salario-paternidade",
-          "camp": "estatal",
+          "name": "Correio do Povo",
+          "url": "https://www.correiodopovo.com.br/not%C3%ADcias/economia/decreto-que-fixa-salario-minimo-em-r-1743-e-publicado-1.1775520",
+          "camp": "regional",
           "position": "editoria"
         },
         {
-          "name": "NSC Total",
-          "url": "https://www.nsctotal.com.br/economia/novo-salario-paternidade-do-inss-comeca-a-valer-em-janeiro-com-licenca-em-dobro-e-inclui-ate-pais-desempregados",
-          "camp": "regional",
+          "name": "Veja",
+          "url": "https://veja.abril.com.br/economia/governo-confirma-aumento-do-salario-minimo-para-r-1-743-em-2027/",
+          "camp": "centro",
           "position": "editoria"
         },
         {
           "name": "Jornal do Commercio",
           "url": "https://jc.uol.com.br/economia/2026/12/24/governo-publica-decreto-que-fixa-salario-minimo-de-r-1-743-para-2027.html",
           "camp": "regional",
-          "position": "editoria",
-          "via": "coleta"
+          "position": "editoria"
         },
         {
-          "name": "Congresso em Foco",
-          "url": "https://www.congressoemfoco.com.br/noticia/132799/governo-publica-decreto-com-novo-salario-minimo-de-r-1-743-para-2027",
-          "camp": "centro",
-          "position": "editoria",
-          "via": "coleta"
-        },
-        {
-          "name": "CBN",
-          "url": "https://cbn.globo.com/economia/noticia/2026/12/24/salario-minimo-vai-subir-para-r-1743-a-partir-de-1o-de-janeiro-de-2027.ghtml",
-          "camp": "centro",
-          "position": "editoria",
-          "via": "coleta"
+          "name": "Pleno.News",
+          "url": "https://pleno.news/economia/decreto-que-fixa-salario-minimo-em-r-1-743-e-publicado.html",
+          "camp": "direita",
+          "position": "editoria"
         }
       ],
       "asymmetry": {
         "flag": false,
         "note": ""
       },
-      "latest_source_at": "2026-12-24T17:29:12-03:00"
+      "latest_source_at": "2026-12-24T21:46:26-03:00"
     },
     {
-      "id": "inteligencia-mundo-artificial-uso-impacto",
-      "segment": "ciencia",
-      "title": "Uso e impacto da inteligência artificial no Brasil e no mundo",
-      "summary": "Comparação de valores lidera a lista de tarefas direcionadas às ferramentas de inteligência artificial. A inteligência artificial (IA) tem preocupado uma das maiores estrelas do OnlyFans.",
+      "id": "transporte-promete-semana-zero-fins-tarifa-lula-2027",
+      "segment": "politica",
+      "title": "Lula promete tarifa zero no transporte público aos fins de semana em 2027",
+      "summary": "O presidente Luiz Inácio Lula da Silva anunciou a implementação da tarifa zero nos fins de semana em todo o transporte público a partir de 2027. Ele também destacou o fim da escala 6x1 e a proibição das bets. O presidente Luiz Inácio Lula da Silva ( PT ) destacou, em pronunciamento de Natal veiculado nesta quinta-feira (24), o fim da escala 6x1 e a proibição das bets , mas reconheceu que o brasileiro é afetado pela alta do custo de vida.",
       "scores": {
-        "cobertura": 10,
-        "destaque": 8,
+        "cobertura": 8.0,
+        "destaque": 6,
         "persistencia": 4,
-        "peso_voce": 6
+        "peso_voce": 10
       },
-      "score": 7.4,
+      "score": 7.2,
       "outlets": [
         {
-          "name": "Zero Hora (GZH)",
-          "url": "https://gauchazh.clicrbs.com.br/colunistas/rafael-martins/noticia/2026/12/pl-da-inteligencia-artificial-o-que-esta-em-jogo-para-o-brasil-cmy1qr9iv00rh01f9auvj4dfp.html",
-          "camp": "regional",
+          "name": "Folha de S.Paulo",
+          "url": "https://www1.folha.uol.com.br/mercado/2026/12/lula-promete-tarifa-zero-em-2027-diz-que-nao-deixara-bets-voltarem-e-admite-alta-do-custo-de-vida.shtml",
+          "camp": "centro-esquerda",
           "position": "editoria"
         },
         {
-          "name": "Jovem Pan",
-          "url": "https://jovempan.com.br/colunistas/jesualdo-junior/quando-a-inteligencia-artificial-escapa-do-controle-humano/",
-          "camp": "direita",
+          "name": "CartaCapital",
+          "url": "https://www.cartacapital.com.br/politica/lula-promete-tarifa-zero-em-2027-e-admite-peso-do-custo-de-vida-em-pronunciamento-de-natal/",
+          "camp": "esquerda",
           "position": "editoria"
         },
         {
-          "name": "Estadão",
-          "url": "https://www.estadao.com.br/em-alta/tecmundo/francisco-forbes/o-freio-de-mao-do-brasil-na-corrida-da-inteligencia-artificial/",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "O Dia",
-          "url": "https://odia.ig.com.br/marica/2026/12/7334548-marica-entrega-oculos-com-inteligencia-artificial.html",
-          "camp": "rio",
-          "position": "editoria"
-        },
-        {
-          "name": "O Tempo",
-          "url": "https://www.otempo.com.br/politica/2026/12/24/univasf-e-flextronics-firmam-parceria-para-pesquisa-em-inteligencia-artificial",
-          "camp": "regional",
-          "position": "editoria"
-        },
-        {
-          "name": "O Globo",
-          "url": "https://oglobo.globo.com/patrocinado/dino/noticia/2026/12/24/inteligencia-artificial-avanca-na-cobranca-de-condominios-1.ghtml",
+          "name": "Valor Econômico",
+          "url": "https://valor.globo.com/politica/noticia/2026/12/24/em-pronunciamento-de-natal-lula-promete-tarifa-zero-no-transporte-publico-e-reducao-do-preco-dos-alimentos.ghtml",
           "camp": "centro",
           "position": "editoria"
         },
         {
           "name": "Veja",
-          "url": "https://veja.abril.com.br/coluna/mundialista/argentina-virara-polo-de-inteligencia-artificial-depende-de-acreditar-em-milei/",
+          "url": "https://veja.abril.com.br/brasil/lula-aponta-seguranca-e-custo-como-desafios-promete-tarifa-zero-no-transporte/",
           "camp": "centro",
           "position": "editoria"
         },
         {
-          "name": "A Tarde",
-          "url": "https://atarde.com.br/brasil/musa-do-onlyfans-perde-35-da-renda-e-culpa-inteligencia-artificial-1413766",
-          "camp": "regional",
+          "name": "Congresso em Foco",
+          "url": "https://www.congressoemfoco.com.br/noticia/132801/no-natal-lula-promete-tarifa-zero-no-transporte-aos-finais-de-semana",
+          "camp": "centro",
           "position": "editoria"
         },
         {
-          "name": "R7",
-          "url": "https://noticias.r7.com/record-news/conexao-record-news/video/uso-de-inteligencia-artificial-para-ajuda-nas-compras-cresce-24122026/",
+          "name": "CNN Brasil",
+          "url": "https://www.cnnbrasil.com.br/politica/lula-promete-tarifa-zero-no-transporte-publico-aos-fins-de-semana-em-2027/",
           "camp": "centro",
           "position": "editoria"
         }
       ],
       "asymmetry": {
-        "flag": false,
-        "note": ""
+        "flag": true,
+        "note": "Teve destaque na esquerda e no centro-esquerda (Folha de S.Paulo, CartaCapital) e não apareceu nos portais de direita da coleta."
       },
-      "latest_source_at": "2026-12-24T15:42:19-03:00",
-      "desdobramento": "Atualização com manchete nova nas últimas 12 horas. Já tinha saído em 2026-12-21-19h."
+      "latest_source_at": "2026-12-24T21:16:26-03:00"
     },
     {
-      "id": "covid-fiocruz-variante-espalha",
-      "segment": "ciencia",
-      "title": "Nova variante da covid-19 se espalha pelo Brasil, segundo Fiocruz",
-      "summary": "Linhagem PJ.2.1 do vírus Sars-CoV-2 já é predominante no país. Variante está presente em todos os estados das regiões Sul, Sudeste e Centro-Oeste, além do Distrito Federal e outros estados. Avanço coincide com aumento de casos graves em 13 estados.",
-      "scores": {
-        "cobertura": 10,
-        "destaque": 8,
-        "persistencia": 4,
-        "peso_voce": 6
-      },
-      "score": 7.4,
-      "outlets": [
-        {
-          "name": "Terra",
-          "url": "https://www.terra.com.br/noticias/brasil/nova-variante-da-covid-19-ja-esta-em-todo-o-brasil-alerta-fiocruz,931b3cafaf4be62708b6b65122c171d6he9eoe1p.html",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "BandNews",
-          "url": "https://www.band.com.br/saude/covid-19-casos-graves-aumentam-em-13-estados-aponta-fiocruz",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "Jovem Pan",
-          "url": "https://jovempan.com.br/saude/nova-variante-de-covid-19-se-espalha-pelo-brasil-diz-fiocruz/",
-          "camp": "direita",
-          "position": "editoria"
-        },
-        {
-          "name": "Valor Econômico",
-          "url": "https://valor.globo.com/brasil/noticia/2026/12/24/nova-variante-da-covid-19-j-est-presente-em-todo-o-brasil-segundo-fiocruz.ghtml",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "O Dia",
-          "url": "https://odia.ig.com.br/brasil/2026/12/7334599-nova-variante-da-covid-se-espalha-pelo-pais-afirma-fiocruz.html",
-          "camp": "rio",
-          "position": "editoria"
-        },
-        {
-          "name": "Brasil 247",
-          "url": "https://www.brasil247.com/saude/fiocruz-detecta-avanco-da-variante-pj-2-1-da-covid-19-em-todo-o-territorio-nacional/",
-          "camp": "esquerda",
-          "position": "editoria"
-        },
-        {
-          "name": "Estadão",
-          "url": "https://www.estadao.com.br/brasil/nova-variante-da-covid-se-espalha-no-brasil-segundo-fiocruz-numero-de-casos-cresce-no-pais/",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "Jornal do Commercio",
-          "url": "https://jc.uol.com.br/saude-e-bem-estar/2026/12/24/nova-variante-da-covid-se-espalha-no-brasil-segundo-fiocruz-numero-de-casos-cresce-no-pais.html",
-          "camp": "regional",
-          "position": "editoria",
-          "via": "coleta"
-        },
-        {
-          "name": "Correio do Povo",
-          "url": "https://www.correiodopovo.com.br/not%C3%ADcias/sa%C3%BAde/nova-variante-da-covid-19-e-predominante-no-brasil-diz-fiocruz-1.1775567",
-          "camp": "regional",
-          "position": "editoria",
-          "via": "coleta"
-        }
-      ],
-      "asymmetry": {
-        "flag": false,
-        "note": ""
-      },
-      "latest_source_at": "2026-12-24T17:20:03-03:00"
-    },
-    {
-      "id": "covid-vacina-idosos-estao-gestantes-atrasada",
-      "segment": "politica",
-      "title": "Mais de 95% dos idosos e gestantes estão com a vacina da Covid atrasada",
-      "summary": "O Ministério da Saúde informou que 95% dos idosos e gestantes não estão com a vacinação contra a Covid-19 em dia. Além disso, 90% das crianças com menos de 2 anos não receberam nenhuma dose do imunizante. O órgão pede que o público procure a imunização.",
-      "scores": {
-        "cobertura": 8.0,
-        "destaque": 5,
-        "persistencia": 4,
-        "peso_voce": 10
-      },
-      "score": 6.9,
-      "outlets": [
-        {
-          "name": "O Povo",
-          "url": "https://www.opovo.com.br/noticias/saude/2026/12/24/cerca-de-95-dos-idosos-e-gestantes-estao-com-vacina-da-covid-atrasada.html",
-          "camp": "regional",
-          "position": "editoria"
-        },
-        {
-          "name": "Exame",
-          "url": "https://exame.com/saude/covid-19-avanca-e-mais-de-95-dos-idosos-e-gestantes-estao-com-vacina-atrasada/",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "CartaCapital",
-          "url": "https://www.cartacapital.com.br/saude/cerca-de-95-dos-idosos-e-gestantes-estao-com-vacina-da-covid-atrasada/",
-          "camp": "esquerda",
-          "position": "editoria"
-        },
-        {
-          "name": "Agência Brasil",
-          "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/cerca-de-95-dos-idosos-e-gestantes-estao-com-vacina-da-covid-atrasada",
-          "camp": "estatal",
-          "position": "editoria"
-        },
-        {
-          "name": "SBT News",
-          "url": "https://sbtnews.sbt.com.br/noticia/brasil/covid-19-mais-de-95-de-idosos-e-gestantes-estao-sem-vacina-em-dia",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "NSC Total",
-          "url": "https://www.nsctotal.com.br/saude/mais-de-95-dos-idosos-e-gestantes-estao-com-vacinacao-contra-covid-19-atrasada-no-brasil-mesmo-com-alta-de-casos",
-          "camp": "regional",
-          "position": "editoria",
-          "via": "coleta"
-        }
-      ],
-      "asymmetry": {
-        "flag": false,
-        "note": ""
-      },
-      "latest_source_at": "2026-12-24T16:53:42-03:00"
-    },
-    {
-      "id": "causar-onibus-paulo-feridos-dois-bebado-motorista-preso",
-      "segment": "seguranca",
-      "title": "Motorista de ônibus bêbado é preso após causar acidente com dois feridos em São Paulo",
-      "summary": "Um motorista de ônibus do transporte público de São Paulo foi preso em flagrante ao dirigir embriagado e bater em diversos veículos, postes e atingir pedestres na avenida do Cursino, na zona sul de São Paulo, na tarde desta quarta-feira (23). Homem foi submetido ao teste com etilômetro que comprovou embriaguez. Motorista perdeu controle do veículo e bateu em vários veículos.",
+      "id": "propoe-200-lei-retirar-100-projeto-notas-circulacao",
+      "segment": "economia",
+      "title": "Projeto de lei propõe retirar de circulação notas de R$ 50, R$ 100 e R$ 200",
+      "summary": "Projeto de lei apresentado à Câmara prevê retirada gradual das cédulas de R$ 50, R$ 100 e R$ 200. A proposta estabelece cronograma para interromper emissão e recolhimento das notas. A proposta, que tem como objetivo combater a movimentaçã.",
       "scores": {
         "cobertura": 7.0,
         "destaque": 6,
@@ -1017,104 +882,33 @@
       "score": 6.8,
       "outlets": [
         {
-          "name": "Brasil 247",
-          "url": "https://www.brasil247.com/brasil/motorista-de-onibus-bebado-vai-preso-apos-provocar-batidas-e-ferir-dois-em-sao-paulo/",
-          "camp": "esquerda",
-          "position": "editoria"
-        },
-        {
-          "name": "Metrópoles",
-          "url": "https://www.metropoles.com/sao-paulo/motorista-de-onibus-bebado-e-preso-por-causar-acidente-com-2-feridos-em-sp",
+          "name": "CNN Brasil",
+          "url": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/notas-de-r-50-r-100-e-r-200-podem-sair-de-circulacao-entenda-a-proposta/",
           "camp": "centro",
           "position": "editoria"
         },
         {
-          "name": "Gazeta de Alagoas",
-          "url": "https://www.gazetaweb.com/noticias/brasil/motorista-de-onibus-bebado-e-preso-por-causar-acidente-com-2-feridos-967296",
+          "name": "Pleno.News",
+          "url": "https://pleno.news/brasil/politica-nacional/pt-quer-tirar-de-circulacao-notas-de-r-50-r-100-e-r-200.html",
+          "camp": "direita",
+          "position": "editoria"
+        },
+        {
+          "name": "Diário do Nordeste",
+          "url": "https://diariodonordeste.verdesmares.com.br/negocios/projeto-na-camara-quer-tirar-de-circulacao-notas-de-r-50-r-100-e-r-200-no-brasil-1.3814146",
           "camp": "regional",
           "position": "editoria"
         },
         {
-          "name": "Folha de S.Paulo",
-          "url": "https://www1.folha.uol.com.br/cotidiano/2026/12/motorista-de-onibus-e-preso-por-embriaguez-apos-causar-acidentes-em-serie-na-zona-sul-de-sp.shtml",
-          "camp": "centro-esquerda",
-          "position": "editoria"
-        },
-        {
-          "name": "O Tempo",
-          "url": "https://www.otempo.com.br/cidades/2026/12/24/acidente-no-anel-rodoviario-de-bh-deixa-dois-feridos",
-          "camp": "regional",
-          "position": "editoria",
-          "via": "coleta"
-        }
-      ],
-      "asymmetry": {
-        "flag": true,
-        "note": "Teve destaque na esquerda e no centro-esquerda (Brasil 247, Folha de S.Paulo) e não apareceu nos portais de direita da coleta."
-      },
-      "latest_source_at": "2026-12-24T17:25:19-03:00"
-    },
-    {
-      "id": "afirma-chips-trump-restringe-exportacao-lei-vetara-nao",
-      "segment": "internacional",
-      "title": "Trump afirma que não vetará projeto de lei que restringe exportação de chips",
-      "summary": "A China se opõe às novas restrições e afirma que o projeto prejudica as relações bilaterais. Pequim promete resposta firme contra medidas aprovadas no Congresso dos EUA que ampliam barreiras tecnológicas. O presidente americano, Donald Trump, afirmou nesta quinta-feira, 24, que assinará o projeto de lei que endurece as restrições ao acesso da China a chips de IA americanos.",
-      "scores": {
-        "cobertura": 9.3,
-        "destaque": 8,
-        "persistencia": 4,
-        "peso_voce": 3
-      },
-      "score": 6.5,
-      "outlets": [
-        {
-          "name": "UOL",
-          "url": "https://noticias.uol.com.br/ultimas-noticias/afp/2026/12/24/trump-afirma-que-nao-vetara-projeto-de-lei-que-restringe-exportacao-de-chips.amp.htm",
-          "camp": "centro-esquerda",
-          "position": "editoria"
-        },
-        {
-          "name": "Brasil 247",
-          "url": "https://www.brasil247.com/mundo/trump-afirma-que-sancionara-projeto-que-restringe-envio-de-semicondutores-para-a-china/",
-          "camp": "esquerda",
-          "position": "editoria"
-        },
-        {
-          "name": "CartaCapital",
-          "url": "https://www.cartacapital.com.br/mundo/trump-afirma-que-nao-vetara-projeto-de-lei-que-restringe-exportacao-de-chips/",
-          "camp": "esquerda",
-          "position": "editoria"
-        },
-        {
-          "name": "O Antagonista",
-          "url": "https://oantagonista.com.br/mundo/trump-diz-que-assinara-lei-que-restringe-acesso-da-china-a-chips-de-ia-dos-eua/",
-          "camp": "centro-direita",
-          "position": "editoria"
-        },
-        {
-          "name": "O Povo",
-          "url": "https://www.opovo.com.br/noticias/mundo/2026/12/24/trump-afirma-que-nao-vetara-projeto-de-lei-que-restringe-exportacao-de-chips.html",
-          "camp": "regional",
-          "position": "editoria"
-        },
-        {
-          "name": "Folha de S.Paulo",
-          "url": "https://c-level.folha.uol.com.br/ia/2026/12/trump-diz-que-sancionara-novas-restricoes-a-exportacao-de-chips.shtml",
-          "camp": "centro-esquerda",
-          "position": "editoria",
-          "via": "coleta"
-        },
-        {
-          "name": "Exame",
-          "url": "https://exame.com/mundo/trump-diz-que-sancionara-lei-que-restringe-venda-de-chips-de-ia-a-china/",
+          "name": "O Globo",
+          "url": "https://oglobo.globo.com/economia/noticia/2026/12/24/projeto-na-camara-propoe-retirar-de-circulacao-notas-de-r-50-r-100-e-r-200-entenda.ghtml",
           "camp": "centro",
-          "position": "editoria",
-          "via": "coleta"
+          "position": "editoria"
         },
         {
-          "name": "Veja",
-          "url": "https://veja.abril.com.br/mundo/china-diz-que-projeto-de-lei-americano-sobre-chips-prejudica-relacoes-bilaterais/",
-          "camp": "centro",
+          "name": "Diário do Poder",
+          "url": "https://diariodopoder.com.br/brasil-e-regioes/e10-brasil/projeto-de-deputado-do-pt-preve-fim-de-tres-cedulas-no-brasil",
+          "camp": "direita",
           "position": "editoria",
           "via": "coleta"
         }
@@ -1123,107 +917,43 @@
         "flag": false,
         "note": ""
       },
-      "latest_source_at": "2026-12-24T17:22:42-03:00"
+      "latest_source_at": "2026-12-24T16:35:57-03:00"
     },
     {
-      "id": "haja-intervencao-nunca-bom-levam-mexico-faz-militar",
-      "segment": "internacional",
-      "title": "Brasil repudia ameaças dos EUA contra Cuba e critica paralisia da ONU",
-      "summary": "A nota do Itamaraty afirma que a medida representa ameaça à paz e à segurança na América Latina e no Caribe. EUA fazem treinamentos militares no Caribe, em proximidades do território cubano; governo brasileiro diz que situação ameaça a paz e a segurança na região. O governo brasileiro repudiou as recentes ameaças dos Estados Unidos contra Cuba.",
-      "scores": {
-        "cobertura": 8.7,
-        "destaque": 6,
-        "persistencia": 4,
-        "peso_voce": 6
-      },
-      "score": 6.5,
-      "outlets": [
-        {
-          "name": "ICL Notícias",
-          "url": "https://iclnoticias.com.br/governo-brasileiro-repudia-ameacas-eua-a-cuba/",
-          "camp": "esquerda",
-          "position": "editoria"
-        },
-        {
-          "name": "Correio do Povo",
-          "url": "https://www.correiodopovo.com.br/not%C3%ADcias/mundo/governo-brasileiro-repudia-declaracoes-dos-eua-contra-cuba-1.1775542",
-          "camp": "regional",
-          "position": "editoria"
-        },
-        {
-          "name": "Poder360",
-          "url": "https://www.poder360.com.br/poder-governo/brasil-repudia-ameacas-dos-eua-contra-cuba-e-critica-paralisia-da-onu/",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "Agência Brasil",
-          "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/governo-brasileiro-repudia-declaracoes-dos-eua-contra-cuba",
-          "camp": "estatal",
-          "position": "editoria"
-        },
-        {
-          "name": "CartaCapital",
-          "url": "https://www.cartacapital.com.br/mundo/governo-brasileiro-repudia-declaracoes-dos-eua-contra-cuba/",
-          "camp": "esquerda",
-          "position": "editoria"
-        },
-        {
-          "name": "O Povo",
-          "url": "https://www.opovo.com.br/noticias/mundo/2026/12/24/governo-brasileiro-repudia-declaracoes-dos-eua-contra-cuba.html",
-          "camp": "regional",
-          "position": "editoria"
-        },
-        {
-          "name": "Jornal do Commercio",
-          "url": "https://jc.uol.com.br/politica/2026/12/24/itamaraty-repudia-possibilidade-de-acao-militar-dos-eua-em-cuba.html",
-          "camp": "regional",
-          "position": "editoria",
-          "via": "coleta"
-        }
-      ],
-      "asymmetry": {
-        "flag": true,
-        "note": "Teve destaque na esquerda e no centro-esquerda (ICL Notícias, CartaCapital) e não apareceu nos portais de direita da coleta."
-      },
-      "latest_source_at": "2026-12-24T15:59:36-03:00",
-      "desdobramento": "Atualização com manchete nova nas últimas 12 horas. Já tinha saído em 2026-12-23-19h."
-    },
-    {
-      "id": "galeao-partes-cocaina-intimas-estomago-prende-capsulas-mulhe",
+      "id": "montam-moradores-protestam-barricadas-luz-benfica-falta",
       "segment": "seguranca",
-      "title": "PF prende mulher com 75 cápsulas de cocaína no estômago e nas partes íntimas no Galeão",
-      "summary": "A Polícia Federal prendeu uma mulher que tentava embarcar para Paris com 75 cápsulas de cocaína ingeridas e inseridas nas partes íntimas. Ela tentou embarcar para Paris, na França, no Aeroporto Internacional Tom Jobim, o Galeão. Em meio a calor extremo, Rio chega a mais de 41 mil imóveis sem luz na véspera de Natal Nível 5 de calor: Rio atinge 36ºC às 21h, mais de dez graus acima normal A mulher tem 30 anos e é natural de São Paulo.",
+      "title": "Moradores protestam contra falta de luz e montam barricadas em Benfica",
+      "summary": "Moradores da Região Metropolitana do Rio enfrentam falta de energia elétrica na véspera de Natal. A falta de luz causou prejuízos na ceia de Natal em São João de Meriti, na Baixada Fluminense. Um dos municípios afetados é São João de Meriti, na Baixada Fluminense, onde foi registrada uma queda de luz pouco antes das 20h.",
       "scores": {
-        "cobertura": 6.0,
+        "cobertura": 7.0,
         "destaque": 6,
         "persistencia": 4,
         "peso_voce": 10
       },
-      "score": 6.5,
+      "score": 6.8,
       "outlets": [
         {
-          "name": "O Dia",
-          "url": "https://odia.ig.com.br/rio-de-janeiro/2026/12/7334577-pf-prende-mulher-com-cocaina-no-estomago-e-nas-partes-intimas.html",
-          "camp": "rio",
-          "position": "editoria"
-        },
-        {
-          "name": "R7",
-          "url": "https://noticias.r7.com/rio-de-janeiro/mulher-e-presa-pela-pf-no-galeao-com-75-capsulas-de-cocaina-no-estomago-e-nas-partes-intimas-24122026/",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
           "name": "O Globo",
-          "url": "https://oglobo.globo.com/rio/noticia/2026/12/24/pf-prende-mulher-que-embarcaria-para-paris-com-75-capsulas-de-cocaina-no-estomago-e-nas-partes-intimas.ghtml",
+          "url": "https://oglobo.globo.com/rio/noticia/2026/12/24/sem-luz-na-vespera-de-natal-moradores-da-regiao-metropolitana-do-rio-relatam-faltam-de-energia-eletrica-e-prejuizos-na-ceia.ghtml",
           "camp": "centro",
           "position": "editoria"
         },
         {
-          "name": "Diário do Rio",
-          "url": "https://diariodorio.com/seguranca/2026/12/24/passageira-com-destino-a-paris-engole-capsulas-de-cocaina-e-presa-no-galeao-e-vai-parar-no-hospital.html",
+          "name": "O Dia",
+          "url": "https://odia.ig.com.br/rio-de-janeiro/2026/12/7334610-moradores-protestam-contra-falta-de-energia-com-barricadas-em-chamas.html",
           "camp": "rio",
+          "position": "editoria"
+        },
+        {
+          "name": "Meia Hora",
+          "url": "https://www.meiahora.com.br/geral/2026/12/7334638-moradores-protestam-contra-falta-de-luz-e-montam-barricadas-em-benfica.html",
+          "camp": "rio",
+          "position": "editoria"
+        },
+        {
+          "name": "G1",
+          "url": "https://g1.globo.com/rj/norte-fluminense/noticia/2026/12/24/na-vespera-de-natal-moradores-enfrentam-falta-dagua-em-miracema-e-santo-antonio-de-padua.ghtml",
+          "camp": "centro",
           "position": "editoria"
         }
       ],
@@ -1231,43 +961,31 @@
         "flag": false,
         "note": ""
       },
-      "latest_source_at": "2026-12-24T16:43:34-03:00"
+      "latest_source_at": "2026-12-24T21:14:21-03:00"
     },
     {
-      "id": "possivel-trump-proximas-acao-militar-semanas-decidira-cuba",
+      "id": "decidira-possivel-acao-militar-cuba-trump-semanas-proximas",
       "segment": "internacional",
-      "title": "Trump diz que decidirá nas próximas semanas sobre possível ação militar em Cuba",
-      "summary": "O presidente dos Estados Unidos afirmou que avaliará a necessidade de uma ação militar em Cuba nas próximas semanas. Declaração ocorre após exercícios militares no Caribe e novas sanções contra Havana. “Não sabemos, mas, nas próximas semanas, vamos decidir”, disse Trump por telefone à NBC News na véspera de Natal, acrescentando que “ninguém sabe” se algum tipo de envolvimento militar dos EUA em Cuba poderia.",
+      "title": "Trump diz que decidirá ‘nas próximas semanas’ sobre possível ação militar em Cuba",
+      "summary": "O presidente dos Estados Unidos, Donald Trump, afirmou nesta quinta-feira que seu governo avaliará, nas próximas semanas, a necessidade de uma ação militar em Cuba. “Não sabemos, mas, nas próximas semanas, vamos decidir”, disse Trump por telefone à NBC News na véspera de Natal, acrescentando que “ninguém sabe” se algum tipo de envolvimento militar dos EUA em Cuba poderia. Ao separar o caso cubano do venezuelano, presidente dos EUA admite que uma intervenção na ilha não traria ganho evidente, mas mantém a pressão sobre Havana.",
       "scores": {
-        "cobertura": 8.7,
+        "cobertura": 10,
         "destaque": 8,
         "persistencia": 4,
         "peso_voce": 3
       },
-      "score": 6.3,
+      "score": 6.7,
       "outlets": [
         {
-          "name": "Estadão",
-          "url": "https://www.estadao.com.br/internacional/trump-diz-que-decidira-em-algumas-semanas-sobre-uma-possivel-acao-militar-contra-cuba-npr/",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "O Povo",
-          "url": "https://www.opovo.com.br/noticias/mundo/2026/12/24/trump-diz-que-vai-decidir-nas-proximas-semanas-sobre-possivel-acao-militar-em-cuba-entrevista-com-nbc-news.html",
-          "camp": "regional",
-          "position": "editoria"
-        },
-        {
-          "name": "O Globo",
-          "url": "https://oglobo.globo.com/mundo/noticia/2026/12/24/trump-diz-que-decidira-nas-proximas-semanas-sobre-possivel-acao-militar-em-cuba.ghtml",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "Folha de S.Paulo",
-          "url": "https://www1.folha.uol.com.br/mundo/2026/12/trump-diz-que-decidira-nas-proximas-semanas-sobre-possivel-acao-militar-em-cuba.shtml",
+          "name": "UOL",
+          "url": "https://noticias.uol.com.br/internacional/ultimas-noticias/2026/12/24/trump-preve-decisao-sobre-acao-militar-em-cuba-em-duas-semanas.ghtm",
           "camp": "centro-esquerda",
+          "position": "editoria"
+        },
+        {
+          "name": "Poder360",
+          "url": "https://www.poder360.com.br/poder-internacional/trump-diz-que-decidira-sobre-acao-contra-cuba-nas-proximas-semanas/",
+          "camp": "centro",
           "position": "editoria"
         },
         {
@@ -1280,12 +998,142 @@
           "name": "CNN Brasil",
           "url": "https://www.cnnbrasil.com.br/internacional/cuba-nao-tem-petroleo-diz-trump-que-ve-menos-ganho-na-ilha-mas-avalia-acao-militar/",
           "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "Pleno.News",
+          "url": "https://pleno.news/mundo/trump-afirma-que-decidira-nas-proximas-semanas-sobre-cuba.html",
+          "camp": "direita",
+          "position": "editoria"
+        },
+        {
+          "name": "Portal iG",
+          "url": "https://ultimosegundo.ig.com.br/agencias/dw/2026-12-24/trump-diz-que-tomara-decisao-sobre-acao-em-cuba-nas-proximas-semanas.html",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "O Povo",
+          "url": "https://www.opovo.com.br/noticias/mundo/2026/12/24/trump-diz-que-vai-decidir-nas-proximas-semanas-sobre-possivel-acao-militar-em-cuba-entrevista-com-nbc-news.html",
+          "camp": "regional",
+          "position": "editoria"
+        },
+        {
+          "name": "Folha de S.Paulo",
+          "url": "https://www1.folha.uol.com.br/mundo/2026/12/trump-diz-que-decidira-nas-proximas-semanas-sobre-possivel-acao-militar-em-cuba.shtml",
+          "camp": "centro-esquerda",
+          "position": "editoria"
+        },
+        {
+          "name": "O Globo",
+          "url": "https://oglobo.globo.com/mundo/noticia/2026/12/24/trump-diz-que-decidira-nas-proximas-semanas-sobre-possivel-acao-militar-em-cuba.ghtml",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "Estadão",
+          "url": "https://www.estadao.com.br/internacional/trump-diz-que-decidira-em-algumas-semanas-sobre-uma-possivel-acao-militar-contra-cuba-npr/",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "Veja",
+          "url": "https://veja.abril.com.br/mundo/o-que-diz-donald-trump-sobre-uma-acao-militar-em-cuba/",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "CBN",
+          "url": "https://cbn.globo.com/mundo/noticia/2026/12/24/trump-diz-que-vai-avaliar-nas-proximas-semanas-se-adotara-medidas-militares-contra-cuba.ghtml",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "DW Brasil",
+          "url": "https://www.dw.com/pt-br/trump-diz-que-tomará-decisão-sobre-ação-em-cuba-nas-próximas-semanas/a-80293441?maca=bra-rss-br-all-1030-xml-mrss",
+          "camp": "internacional",
+          "position": "editoria"
+        },
+        {
+          "name": "O Tempo",
+          "url": "https://www.otempo.com.br/mundo/2026/12/24/trump-vai-decidir-nas-proximas-semanas-se-fara-acao-militar-em-cuba",
+          "camp": "regional",
+          "position": "editoria"
+        }
+      ],
+      "asymmetry": {
+        "flag": false,
+        "note": ""
+      },
+      "latest_source_at": "2026-12-24T21:20:01-03:00"
+    },
+    {
+      "id": "pede-mundo-papa-missa-lamenta-leao-vaticano-paz",
+      "segment": "internacional",
+      "title": "Papa Leão 14 pede paz e lamenta 'fios emaranhados' do mundo em Missa do Galo no Vaticano",
+      "summary": "O papa Leão 14 celebrou a Missa do Galo na Basílica de São Pedro, no Vaticano. Em sua homilia, comparou as tensões atuais às da Guerra Fria. Ele pediu paz e destacou que o caminho da vida está na caridade.",
+      "scores": {
+        "cobertura": 10,
+        "destaque": 8,
+        "persistencia": 4,
+        "peso_voce": 3
+      },
+      "score": 6.7,
+      "outlets": [
+        {
+          "name": "Folha de S.Paulo",
+          "url": "https://www1.folha.uol.com.br/mundo/2026/12/papa-leao-14-pede-paz-e-lamenta-fios-emaranhados-do-mundo-em-missa-do-galo-no-vaticano.shtml",
+          "camp": "centro-esquerda",
+          "position": "editoria"
+        },
+        {
+          "name": "Veja",
+          "url": "https://veja.abril.com.br/mundo/papa-leao-14-pede-paz-e-lamenta-emaranhados-do-mundo-na-missa-do-galo/",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "Estado de Minas",
+          "url": "https://www.em.com.br/internacional/2026/12/7559470-papa-leao-14-pede-paz-e-lamenta-fios-emaranhados-do-mundo-em-missa-do-galo-no-vaticano.html",
+          "camp": "regional",
+          "position": "editoria"
+        },
+        {
+          "name": "Metrópoles",
+          "url": "https://www.metropoles.com/mundo/na-missa-do-galo-papa-leao-xiv-diz-que-caminho-da-vida-esta-na-caridade",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "Gazeta de Alagoas",
+          "url": "https://www.gazetaweb.com/noticias/mundo/na-missa-do-galo-papa-leao-xiv-diz-que-caminho-da-vida-esta-na-caridade-967362",
+          "camp": "regional",
+          "position": "editoria"
+        },
+        {
+          "name": "CNN Brasil",
+          "url": "https://www.cnnbrasil.com.br/internacional/na-vespera-do-natal-papa-leao-pede-unidade-em-um-mundo-complicado/",
+          "camp": "centro",
           "position": "editoria",
           "via": "coleta"
         },
         {
-          "name": "Jornal do Commercio",
-          "url": "https://jc.uol.com.br/politica/2026/12/24/itamaraty-repudia-possibilidade-de-acao-militar-dos-eua-em-cuba.html",
+          "name": "O Dia",
+          "url": "https://odia.ig.com.br/mundo-e-ciencia/2026/12/7334652-papa-pede-que-paz-do-natal-se-espalhe-pelo-mundo.html",
+          "camp": "rio",
+          "position": "editoria",
+          "via": "coleta"
+        },
+        {
+          "name": "O Povo",
+          "url": "https://www.opovo.com.br/noticias/mundo/2026/12/24/na-missa-do-galo-papa-fala-sobre-desejo-de-paz-no-mundo.html",
+          "camp": "regional",
+          "position": "editoria",
+          "via": "coleta"
+        },
+        {
+          "name": "Diário de Pernambuco",
+          "url": "https://www.diariodepernambuco.com.br/mundo/2026/12/11732442-papa-leao-14-preside-santa-missa-na-basilica-de-sao-pedro-na-vespera-de-natal.html",
           "camp": "regional",
           "position": "editoria",
           "via": "coleta"
@@ -1295,13 +1143,151 @@
         "flag": false,
         "note": ""
       },
-      "latest_source_at": "2026-12-24T17:18:00-03:00"
+      "latest_source_at": "2026-12-24T20:15:08-03:00"
     },
     {
-      "id": "irma-fica-noiva-shawn-rio-janeiro-mendes",
-      "segment": "rio",
-      "title": "Irmã de Shawn Mendes fica noiva no Rio de Janeiro",
-      "summary": "Aaliya compartilhou registros de pedido de casamento na Cidade Maravilhosa em publicação nas redes sociais, nesta quinta-feira (24). Te amo, B”, escreveu Aaliyah na legenda da sequência de fotos, que mostram o pedido. Em um dos cliques, Chihiro, cachorrinha de Bruna, também aparece.",
+      "id": "mundo-papa-natal-paz-reza-espalhe",
+      "segment": "internacional",
+      "title": "Papa reza para que a 'paz do Natal' se espalhe pelo mundo",
+      "summary": "Na Missa do Galo, o papa Leão XIV pediu que a paz do Natal cresça e se espalhe pelo mundo. O pedido ocorre enquanto vigora cessar-fogo na Ucrânia e cristãos nos territórios palestinos celebram o Natal após anos de guerra. Pontífice celebrou a Missa do Galo na Basílica de São Pedro, no Vaticano.",
+      "scores": {
+        "cobertura": 9.3,
+        "destaque": 8,
+        "persistencia": 4,
+        "peso_voce": 3
+      },
+      "score": 6.5,
+      "outlets": [
+        {
+          "name": "CNN Brasil",
+          "url": "https://www.cnnbrasil.com.br/internacional/na-vespera-do-natal-papa-leao-pede-unidade-em-um-mundo-complicado/",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "O Dia",
+          "url": "https://odia.ig.com.br/mundo-e-ciencia/2026/12/7334652-papa-pede-que-paz-do-natal-se-espalhe-pelo-mundo.html",
+          "camp": "rio",
+          "position": "editoria"
+        },
+        {
+          "name": "Portal iG",
+          "url": "https://ultimosegundo.ig.com.br/agencias/dw/2026-12-24/papa-reza-para-que-a--paz-do-natal--se-espalhe-pelo-mundo.html",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "O Povo",
+          "url": "https://www.opovo.com.br/noticias/mundo/2026/12/24/na-missa-do-galo-papa-diz-esperar-que-paz-do-natal-cresca-e-se-espalhe.html",
+          "camp": "regional",
+          "position": "editoria"
+        },
+        {
+          "name": "DW Brasil",
+          "url": "https://www.dw.com/pt-br/papa-reza-para-que-a-paz-do-natal-se-espalhe-pelo-mundo/a-80293607?maca=bra-rss-br-all-1030-xml-mrss",
+          "camp": "internacional",
+          "position": "editoria"
+        }
+      ],
+      "asymmetry": {
+        "flag": false,
+        "note": ""
+      },
+      "latest_source_at": "2026-12-24T21:17:25-03:00"
+    },
+    {
+      "id": "banco-japao-demanda-influenciar-pressiona-altas-pode-juros",
+      "segment": "internacional",
+      "title": "Banco do Japão diz que demanda por IA pressiona inflação e pode influenciar altas de juros",
+      "summary": "Kazuo Ueda aponta reflexos da tecnologia nos preços e alerta para riscos no sistema financeiro. Núcleo do PCE acelera para 3,41% em 12 meses nos EUA, enquanto ata chilena reforça preocupação com preços, segundo relatórios do BTG.",
+      "scores": {
+        "cobertura": 6.0,
+        "destaque": 6,
+        "persistencia": 4,
+        "peso_voce": 10
+      },
+      "score": 6.5,
+      "outlets": [
+        {
+          "name": "Brasil 247",
+          "url": "https://www.brasil247.com/economia/ia-pressiona-inflacao-e-afeta-juros-diz-presidente-do-banco-do-japao/",
+          "camp": "esquerda",
+          "position": "editoria"
+        },
+        {
+          "name": "Folha de S.Paulo",
+          "url": "https://c-level.folha.uol.com.br/ia/2026/12/banco-do-japao-diz-que-demanda-por-ia-pressiona-inflacao-e-pode-influenciar-altas-de-juros.shtml",
+          "camp": "centro-esquerda",
+          "position": "editoria"
+        },
+        {
+          "name": "Exame",
+          "url": "https://exame.com/invest/mercados/inflacao-de-servicos-pressiona-o-fed-e-chile-deve-subir-juros-de-novo-em-janeiro/",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "UOL",
+          "url": "https://economia.uol.com.br/noticias/reuters/2026/12/24/banco-do-japao-destaca-ia-como-fator-chave-para-cronograma-de-altas-de-juros.htm",
+          "camp": "centro-esquerda",
+          "position": "editoria"
+        }
+      ],
+      "asymmetry": {
+        "flag": true,
+        "note": "Teve destaque na esquerda e no centro-esquerda (Brasil 247, Folha de S.Paulo, UOL) e não apareceu nos portais de direita da coleta."
+      },
+      "latest_source_at": "2026-12-24T20:15:20-03:00"
+    },
+    {
+      "id": "prende-bonito-assassinato-prefeito-rio-policia-suspeito-part",
+      "segment": "seguranca",
+      "title": "Polícia prende segundo suspeito de participar do assassinato do prefeito de Rio Bonito (RJ)",
+      "summary": "Leonardo Costa da Silva, conhecido como Léo Burunga, se entregou em delegacia de Campos dos Goytacazes. Ele é o segundo suspeito preso pela morte do prefeito Marcos Abrahão, do União Brasil. A Polícia Civil prendeu ontem o segundo suspeito de participar do assassinato de Marcos Abrahão (União Brasil), que era prefeito de Rio Bonito, na região metropolitana do Rio de Janeiro.",
+      "scores": {
+        "cobertura": 6.0,
+        "destaque": 6,
+        "persistencia": 4,
+        "peso_voce": 10
+      },
+      "score": 6.5,
+      "outlets": [
+        {
+          "name": "Folha de S.Paulo",
+          "url": "https://www1.folha.uol.com.br/cotidiano/2026/12/policia-prende-segundo-suspeito-de-participar-do-assassinato-do-prefeito-de-rio-bonito-rj.shtml",
+          "camp": "centro-esquerda",
+          "position": "editoria"
+        },
+        {
+          "name": "Valor Econômico",
+          "url": "https://valor.globo.com/politica/noticia/2026/12/24/polcia-prende-segundo-suspeito-de-participar-do-assassinato-do-prefeito-de-rio-bonito-rj.ghtml",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "Metrópoles",
+          "url": "https://www.metropoles.com/colunas/mirelle-pinheiro/segundo-suspeito-da-execucao-do-prefeito-de-rio-bonito-e-preso-no-rj",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "R7",
+          "url": "https://noticias.r7.com/rio-de-janeiro/policia-prende-2-envolvido-no-assassinato-do-prefeito-de-rio-bonito-rj-24122026/",
+          "camp": "centro",
+          "position": "editoria"
+        }
+      ],
+      "asymmetry": {
+        "flag": false,
+        "note": ""
+      },
+      "latest_source_at": "2026-12-24T17:19:13-03:00"
+    },
+    {
+      "id": "petrobras-mil-atinge-180-topo-antecipa-plataforma-producao",
+      "segment": "economia",
+      "title": "Plataforma P-79 da Petrobras atinge 180 mil bpd e antecipa topo de produção em 2 meses",
+      "summary": "A Petrobras informou nesta quinta-feira (24) que a plataforma P-79, instalada no campo de Búzios, no pré-sal da Bacia de Santos, atingiu na véspera a marca de 180 mil barris de petróleo por dia, correspondente à capacidade nominal da unidade. De acordo com o comunicado da estatal, o topo de produção foi alcançado com a entrada em operação do 4º poço produtor, pouco mais de sete meses após a produção do primeiro óleo. O resultado, afirmou a Petrobras, antecipa em mais de dois meses o prazo previs.",
       "scores": {
         "cobertura": 6.0,
         "destaque": 5,
@@ -1311,27 +1297,71 @@
       "score": 6.3,
       "outlets": [
         {
-          "name": "BandNews",
-          "url": "https://www.band.com.br/entretenimento/celebridades/irma-de-shawn-mendes-fica-noiva-durante-viagem-ao-rio-de-janeiro",
-          "camp": "centro",
+          "name": "Agência Brasil",
+          "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/plataforma-p-79-atinge-topo-de-producao-180-mil-barris",
+          "camp": "estatal",
           "position": "editoria"
         },
         {
           "name": "O Dia",
-          "url": "https://odia.ig.com.br/diversao/celebridades/2026/12/7334605-irma-de-shawn-mendes-fica-noiva-no-rio-de-janeiro.html",
+          "url": "https://odia.ig.com.br/economia/2026/12/7334623-plataforma-p-79-atinge-topo-de-producao-diaria-de-180-mil-barris.html",
           "camp": "rio",
           "position": "editoria"
         },
         {
-          "name": "Diário do Nordeste",
-          "url": "https://diariodonordeste.verdesmares.com.br/entretenimento/zoeira/irma-do-cantor-shawn-mendes-diz-sim-em-solo-brasileiro-e-fica-noiva-no-rj-1.3814180",
+          "name": "Meia Hora",
+          "url": "https://www.meiahora.com.br/geral/2026/12/7334624-plataforma-p-79-atinge-topo-de-producao-diaria-de-180-mil-barris.html",
+          "camp": "rio",
+          "position": "editoria"
+        },
+        {
+          "name": "Valor Econômico",
+          "url": "https://valor.globo.com/empresas/noticia/2026/12/24/plataforma-p-79-da-petrobras-atinge-180-mil-bpd-e-antecipa-topo-de-producao-em-2-meses.ghtml",
+          "camp": "centro",
+          "position": "editoria"
+        }
+      ],
+      "asymmetry": {
+        "flag": false,
+        "note": ""
+      },
+      "latest_source_at": "2026-12-24T18:43:12-03:00"
+    },
+    {
+      "id": "onda-temperaturas-podem-chegar-marca-natal-calor-rio",
+      "segment": "rio",
+      "title": "Onda de calor marca Natal no Brasil, e temperaturas podem chegar a 40°C no Rio",
+      "summary": "Fenômeno deve persistir até o primeiro dia de 2027, mesmo com a chegada de uma frente fria ao sul do país. Quem se acostumou com as temperaturas mais amenas e os dias de chuva que marcaram os últimos meses em Londrina , e talvez até sonhasse com um Natal mais fresco, como nos filmes americanos , se enganou. A onda de calor extremo que atinge o país neste fim de ano bateu recordes de temperatura e transformou a véspera de Natal londrinense em um verdadeiro forno.",
+      "scores": {
+        "cobertura": 6.0,
+        "destaque": 5,
+        "persistencia": 4,
+        "peso_voce": 10
+      },
+      "score": 6.3,
+      "outlets": [
+        {
+          "name": "ICL Notícias",
+          "url": "https://iclnoticias.com.br/onda-de-calor-marca-natal-no-brasil/",
+          "camp": "esquerda",
+          "position": "editoria"
+        },
+        {
+          "name": "Portal iG",
+          "url": "https://ultimosegundo.ig.com.br/2026-12-24/onda-de-calor-predomina-em-grande-parte-do-pais-neste-natal.html",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "Folha de Londrina",
+          "url": "https://www.folhadelondrina.com.br/geral/onda-de-calor-transforma-vespera-de-natal-em-forno-em-londrina-3330652e.html",
           "camp": "regional",
           "position": "editoria"
         },
         {
-          "name": "A Tarde",
-          "url": "https://atarde.com.br/entretenimento/conheca-a-irma-de-shawn-mendes-que-foi-pedida-em-casamento-no-brasil-1413729",
-          "camp": "regional",
+          "name": "Veja",
+          "url": "https://veja.abril.com.br/agenda-verde/onda-de-calor-no-natal-temperaturas-podem-superar-os-40c-e-ficar-ate-7c-acima-da-media/",
+          "camp": "centro",
           "position": "editoria",
           "via": "coleta"
         }
@@ -1340,13 +1370,71 @@
         "flag": false,
         "note": ""
       },
-      "latest_source_at": "2026-12-24T16:32:25-03:00"
+      "latest_source_at": "2026-12-24T17:34:44-03:00"
     },
     {
-      "id": "calor-vez-rio-primeira-janeiro-historia-registra-nivel",
+      "id": "treno-vespera-natal-papai-noel-troca-calor-ventilador",
+      "segment": "ciencia",
+      "title": "Papai Noel troca o trenó pelo ventilador: BH terá véspera de Natal com calor de 35°C",
+      "summary": "Temperaturas podem chegar a 40°C em algumas regiões de Minas Gerais; calor intenso deve persistir até sábado (27). Homem aparece com dificuldades, enquanto visitantes tentam ajudá-lo; Defesa Civil de Santa Catarina alerta para temperaturas muito elevadas entre esta quinta-feira (24), véspera de Natal, e sábado (26), em todas as regiões do estado. Nem mesmo o Papai Noel escapou das altas temperaturas que atingem Santa Catarina.",
+      "scores": {
+        "cobertura": 8.0,
+        "destaque": 6,
+        "persistencia": 4,
+        "peso_voce": 6
+      },
+      "score": 6.3,
+      "outlets": [
+        {
+          "name": "CNN Brasil",
+          "url": "https://www.cnnbrasil.com.br/nacional/sul/sc/papai-noel-passa-mal-de-calor-durante-evento-de-natal-em-sc-recebe-ajuda-de-visitantes-e-precisa-de-cadeira-de-rodas/",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "A Tarde",
+          "url": "https://atarde.com.br/brasil/calor-extremo-faz-papai-noel-passar-mal-durante-festa-de-natal-1413795",
+          "camp": "regional",
+          "position": "editoria"
+        },
+        {
+          "name": "BHAZ",
+          "url": "https://bhaz.com.br/noticias/bh/papai-noel-troca-o-treno-pelo-ventilador-vespera-de-natal-em-bh-sera-de-muito-calor/",
+          "camp": "regional",
+          "position": "editoria"
+        },
+        {
+          "name": "BandNews",
+          "url": "https://www.band.com.br/nacional/brasil/rastreamento-global-acompanha-viagem-do-papai-noel-na-vespera-de-natal",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "UOL",
+          "url": "https://noticias.uol.com.br/cotidiano/ultimas-noticias/2026/12/24/natal-tera-calor-de-ate-42c-no-rio-e-risco-de-temporais-em-sp-e-no-sul.ghtm",
+          "camp": "centro-esquerda",
+          "position": "editoria",
+          "via": "coleta"
+        },
+        {
+          "name": "Portal iG",
+          "url": "https://ultimosegundo.ig.com.br/brasil/sp/2026-12-24/sp-bate-recorde-de-calor-e-pode-ter-sensacao-de-40c-no-natal.html",
+          "camp": "centro",
+          "position": "editoria",
+          "via": "coleta"
+        }
+      ],
+      "asymmetry": {
+        "flag": false,
+        "note": ""
+      },
+      "latest_source_at": "2026-12-24T20:06:08-03:00"
+    },
+    {
+      "id": "vespera-atinge-5oc-natal-janeiro-rio",
       "segment": "rio",
-      "title": "Rio de Janeiro registra nível 5 de calor pela primeira vez na história",
-      "summary": "Cidade atingiu nível 5 de calor às 17h35 da última quarta-feira. Sensação térmica pode chegar a 44°C no Natal. Alerta segue em vigor com previsão de temperaturas extremas.",
+      "title": "Rio de Janeiro atinge 40,5ºC na véspera de Natal",
+      "summary": "A temperatura máxima de 40,5ºC foi registrada na estação de Guaratiba, zona Oeste do Rio, às 12h40. O índice de calor chegou a 44,8ºC, mantendo o município no nível máximo de calor 5. Segundo o Sistema Alerta Rio, serviço de meteorologia da prefeitura, a marca foi atingida às 12h40, na estação de Guaratiba, na zona Oeste.",
       "scores": {
         "cobertura": 5.0,
         "destaque": 6,
@@ -1357,255 +1445,77 @@
       "outlets": [
         {
           "name": "Estadão",
-          "url": "https://www.estadao.com.br/brasil/sensacao-termica-no-rio-pode-chegar-a-44c-no-natal-e-sp-deve-registrar-novo-recorde-de-calor-npr/",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "CNN Brasil",
-          "url": "https://www.cnnbrasil.com.br/nacional/sudeste/rj/em-alerta-para-o-nivel-de-calor-5-rio-de-janeiro-tem-previsao-de-40oc-e-sensacao-termica-de-44oc-no-natal/",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "Portal iG",
-          "url": "https://ultimosegundo.ig.com.br/2026-12-24/rio-de-janeiro-pode-chegar-a-40c-hoje--com-sensacao-de-44c.html",
-          "camp": "centro",
-          "position": "editoria"
-        }
-      ],
-      "asymmetry": {
-        "flag": false,
-        "note": ""
-      },
-      "latest_source_at": "2026-12-24T16:10:12-03:00"
-    },
-    {
-      "id": "reforcada-lula-seguranca-inteligentes-revistas-cameras-janei",
-      "segment": "politica",
-      "title": "Segurança para a posse de Lula em 5 de janeiro é reforçada com câmeras inteligentes e revistas",
-      "summary": "O plano de segurança para a posse do presidente Luiz Inácio Lula da Silva envolve 22 órgãos e está em fase final de elaboração. As agências envolvidas atribuem à eficácia do planejamento a operação que mirou, nesta quarta-feira, 23, um grupo suspeito de preparar ataques terroristas na capital federal em algum período próximo à posse. Os 15 alvos investigados eram de 14 municípios de oito Estados.",
-      "scores": {
-        "cobertura": 5.0,
-        "destaque": 5,
-        "persistencia": 4,
-        "peso_voce": 10
-      },
-      "score": 5.9,
-      "outlets": [
-        {
-          "name": "ICL Notícias",
-          "url": "https://iclnoticias.com.br/planalto-seguranca-posse-lula-garantida/",
-          "camp": "esquerda",
-          "position": "editoria"
-        },
-        {
-          "name": "Diário de Pernambuco",
-          "url": "https://www.diariodepernambuco.com.br/brasil/2026/12/11732436-pt-e-governo-do-df-reforcam-seguranca-da-posse-de-lula-apos-descoberta-de-plano-de-ataques.html",
-          "camp": "regional",
-          "position": "editoria"
-        },
-        {
-          "name": "Estadão",
-          "url": "https://www.estadao.com.br/politica/cameras-inteligentes-vao-reforcar-seguranca-na-posse-e-publico-passara-por-3-linhas-de-revista/",
-          "camp": "centro",
-          "position": "editoria"
-        }
-      ],
-      "asymmetry": {
-        "flag": false,
-        "note": ""
-      },
-      "latest_source_at": "2026-12-24T16:47:54-03:00"
-    },
-    {
-      "id": "natal-bairros-acumulo-vespera-rio-lixo-janeiro-afeta",
-      "segment": "rio",
-      "title": "Acúmulo de lixo afeta bairros do Rio de Janeiro na véspera de Natal",
-      "summary": "Irregularidade na coleta de lixo provoca acúmulo em ruas e calçadas, principalmente na Zona Norte. Moradores relatam problemas desde segunda-feira. Comlurb prevê normalização do serviço até o fim de janeiro.",
-      "scores": {
-        "cobertura": 5.0,
-        "destaque": 5,
-        "persistencia": 4,
-        "peso_voce": 10
-      },
-      "score": 5.9,
-      "outlets": [
-        {
-          "name": "CBN",
-          "url": "https://cbn.globo.com/rio-de-janeiro/noticia/2026/12/24/acumulo-de-lixo-afeta-bairros-da-zona-norte-e-da-zona-sul-do-rio-comlurb-preve-normalizacao-ate-o-fim-de-janeiro.ghtml",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "G1",
-          "url": "https://g1.globo.com/rj/rio-de-janeiro/video/acumulo-de-lixo-afeta-bairros-do-rio-na-vespera-de-natal-coleta-deve-ser-normalizada-ate-15361414.ghtml",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "ICL Notícias",
-          "url": "https://iclnoticias.com.br/falta-coleta-ruas-rj-cobertas-lixo/",
-          "camp": "esquerda",
-          "position": "editoria"
-        }
-      ],
-      "asymmetry": {
-        "flag": false,
-        "note": ""
-      },
-      "latest_source_at": "2026-12-24T16:49:02-03:00"
-    },
-    {
-      "id": "alvejante-recolher-cabelo-manda-esmaltes-leave-anvisa",
-      "segment": "ciencia",
-      "title": "Anvisa manda recolher esmaltes, alvejante e leave-in de cabelo",
-      "summary": "A medida foi publicada no Diário Oficial da União. A Agência Nacional de Vigilância Sanitária (Anvisa) determinou o imediato recolhimento de todos os lotes de um alvejante, um esmalte e um finalizador para cabelos fabricados ou já distribuídos para venda. Motivadas por irregularidades sanitárias e de rotulagem, as medidas preventivas constam de três resoluções da Gerência-Geral de Inspeção e Fiscalização Sanitária, publicadas no Diário Oficial da União desta quinta-feira (24).",
-      "scores": {
-        "cobertura": 7.0,
-        "destaque": 6,
-        "persistencia": 4,
-        "peso_voce": 6
-      },
-      "score": 5.9,
-      "outlets": [
-        {
-          "name": "UOL",
-          "url": "https://noticias.uol.com.br/saude/ultimas-noticias/redacao/2026/12/24/anvisa-recolhe-esmaltes-e-percarbonato-e-proibe-leave-in.ghtm",
-          "camp": "centro-esquerda",
-          "position": "editoria"
-        },
-        {
-          "name": "Portal iG",
-          "url": "https://ultimosegundo.ig.com.br/brasil/2026-12-24/anvisa-manda-recolher-produtos-para-roupas--esmaltes-e-leave-in.html",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "O Povo",
-          "url": "https://www.opovo.com.br/noticias/saude/2026/12/24/anvisa-manda-recolher-alvejante-esmaltes-e-finalizador-de-cabelo.html",
-          "camp": "regional",
-          "position": "editoria"
-        },
-        {
-          "name": "O Dia",
-          "url": "https://odia.ig.com.br/brasil/2026/12/7334604-anvisa-manda-recolher-alvejante-esmaltes-e-finalizador-de-cabelo.html",
-          "camp": "rio",
-          "position": "editoria"
-        },
-        {
-          "name": "Agência Brasil",
-          "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/anvisa-manda-recolher-alvejante-esmaltes-e-finalizador-de-cabelo",
-          "camp": "estatal",
-          "position": "editoria",
-          "via": "coleta"
-        }
-      ],
-      "asymmetry": {
-        "flag": false,
-        "note": ""
-      },
-      "latest_source_at": "2026-12-24T16:19:48-03:00"
-    },
-    {
-      "id": "historico-mamute-anos-encontra-700-menina-pre-mil",
-      "segment": "ciencia",
-      "title": "Menina de 12 anos encontra dente de mamute pré-histórico de 700 mil anos",
-      "summary": "Uma menina de 12 anos descobriu um dente de mamute pré-histórico em uma praia na Inglaterra. O dente apresenta ranhuras que indicam ser de um mamute-da-estepe, espécie ancestral do mamute-lanoso.",
-      "scores": {
-        "cobertura": 6.0,
-        "destaque": 6,
-        "persistencia": 4,
-        "peso_voce": 6
-      },
-      "score": 5.6,
-      "outlets": [
-        {
-          "name": "BandNews",
-          "url": "https://www.band.com.br/internacional/menina-de-12-anos-encontra-dente-de-mamute-de-700-mil-anos-em-praia",
+          "url": "https://www.estadao.com.br/brasil/rio-de-janeiro-atinge-405c-de-temperatura-na-vespera-de-natal-npr/",
           "camp": "centro",
           "position": "editoria"
         },
         {
           "name": "Zero Hora (GZH)",
-          "url": "https://gauchazh.clicrbs.com.br/viral/noticia/2026/12/menina-descobre-dente-de-mamute-de-700-mil-anos-em-uma-praia-na-inglaterra-cmy1uqi1500q801brqw83s5z3.html",
+          "url": "https://gauchazh.clicrbs.com.br/ambiente/noticia/2026/12/temperatura-maxima-beira-os-40oc-no-rio-de-janeiro-na-vespera-do-natal-cmy20zmzl00r301br1iqrubcd.html",
           "camp": "regional",
           "position": "editoria"
         },
         {
           "name": "Metrópoles",
-          "url": "https://www.metropoles.com/ciencia/menina-de-12-anos-vai-a-praia-e-acha-fossil-que-pode-ser-dente-de-mamute",
+          "url": "https://www.metropoles.com/brasil/rio-de-janeiro-tem-temperatura-maxima-de-394oc-nesta-vespera-de-natal",
           "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "UOL",
-          "url": "https://noticias.uol.com.br/internacional/ultimas-noticias/2026/12/24/menina-de-12-anos-descobre-dente-de-mamute-pre-historico-de-700-mil-anos.ghtm",
-          "camp": "centro-esquerda",
-          "position": "editoria"
+          "position": "editoria",
+          "via": "coleta"
         }
       ],
       "asymmetry": {
         "flag": false,
         "note": ""
       },
-      "latest_source_at": "2026-12-24T15:59:40-03:00"
+      "latest_source_at": "2026-12-24T19:27:16-03:00"
     },
     {
-      "id": "meio-indefinidos-ambiente-lula-educacao-mandato-ministerio-s",
-      "segment": "educacao",
-      "title": "Educação e Meio Ambiente seguem indefinidos no ministério de Lula para o quarto mandato",
-      "summary": "Lula já anunciou 18 ministros para o novo governo. Outros anúncios devem ocorrer após o Natal. O presidente embarcou na quarta-feira 23 para São Paulo para passar o feriado com a família.",
+      "id": "gestantes-vacina-idosos-atrasada-covid-estao-cerca",
+      "segment": "ciencia",
+      "title": "Cerca de 95% dos idosos e gestantes estão com vacina da covid atrasada",
+      "summary": "O Ministério da Saúde informou, nesta quinta-feira (24), que 95% dos idosos e gestantes não estão com a vacinação contra a covid-19 em dia. Além disso, 90% das crianças com menos de 2 anos de idade não receberam nenhuma dose do imunizante. Segundo a pasta, esses são alguns dos públicos vulneráveis para o agravamento da doença.",
       "scores": {
-        "cobertura": 3.5,
+        "cobertura": 8.0,
         "destaque": 5,
         "persistencia": 4,
-        "peso_voce": 10
+        "peso_voce": 6
       },
-      "score": 5.5,
+      "score": 6.0,
       "outlets": [
         {
+          "name": "Exame",
+          "url": "https://exame.com/saude/covid-19-avanca-e-mais-de-95-dos-idosos-e-gestantes-estao-com-vacina-atrasada/",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "NSC Total",
+          "url": "https://www.nsctotal.com.br/saude/mais-de-95-dos-idosos-e-gestantes-estao-com-vacinacao-contra-covid-19-atrasada-no-brasil-mesmo-com-alta-de-casos",
+          "camp": "regional",
+          "position": "editoria"
+        },
+        {
           "name": "CartaCapital",
-          "url": "https://www.cartacapital.com.br/cartaexpressa/lula-ja-anunciou-18-ministros-para-4o-mandato-educacao-e-meio-ambiente-seguem-indefinidos/",
+          "url": "https://www.cartacapital.com.br/saude/cerca-de-95-dos-idosos-e-gestantes-estao-com-vacina-da-covid-atrasada/",
           "camp": "esquerda",
           "position": "editoria"
         },
         {
-          "name": "UOL",
-          "url": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/24/educacao-meio-ambiente-e-centrao-sao-entraves-para-lula-fechar-ministerios.ghtm",
-          "camp": "centro-esquerda",
-          "position": "editoria"
-        }
-      ],
-      "asymmetry": {
-        "flag": true,
-        "note": "Teve destaque na esquerda e no centro-esquerda (CartaCapital, UOL) e não apareceu nos portais de direita da coleta."
-      },
-      "latest_source_at": "2026-12-24T13:09:58-03:00"
-    },
-    {
-      "id": "reprodutivo-anos-maes-planejamento-alta-recomenda-ibge-regis",
-      "segment": "educacao",
-      "title": "IBGE registra alta de mães com mais de 30 anos e recomenda planejamento reprodutivo",
-      "summary": "Dados mostram que 39,6% dos nascimentos são de mães com mais de 30 anos. O planejamento reprodutivo é recomendado para quem deseja ter filhos. Com a chegada de um novo ano, muitas pessoas estabelecem metas profissionais, financeiras e pessoais.",
-      "scores": {
-        "cobertura": 3.5,
-        "destaque": 5,
-        "persistencia": 4,
-        "peso_voce": 10
-      },
-      "score": 5.5,
-      "outlets": [
-        {
-          "name": "Valor Econômico",
-          "url": "https://valor.globo.com/patrocinado/dino/noticia/2026/12/24/ibge-registra-alta-de-maes-30-anos-e-recomenda-planejamento-1.ghtml",
-          "camp": "centro",
+          "name": "Meia Hora",
+          "url": "https://www.meiahora.com.br/geral/2026/12/7334596-cerca-de-95-dos-idosos-e-gestantes-estao-com-vacina-da-covid-atrasada.html",
+          "camp": "rio",
           "position": "editoria"
         },
         {
-          "name": "O Globo",
-          "url": "https://oglobo.globo.com/patrocinado/dino/noticia/2026/12/24/ibge-registra-alta-de-maes-30-anos-e-recomenda-planejamento-1.ghtml",
-          "camp": "centro",
+          "name": "Agência Brasil",
+          "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/cerca-de-95-dos-idosos-e-gestantes-estao-com-vacina-da-covid-atrasada",
+          "camp": "estatal",
+          "position": "editoria"
+        },
+        {
+          "name": "Gazeta de Alagoas",
+          "url": "https://www.gazetaweb.com/noticias/ciencia-e-saude/cerca-de-95-dos-idosos-e-gestantes-estao-com-vacina-da-covid-atrasada-967329",
+          "camp": "regional",
           "position": "editoria"
         }
       ],
@@ -1613,13 +1523,126 @@
         "flag": false,
         "note": ""
       },
-      "latest_source_at": "2026-12-24T14:11:58-03:00"
+      "latest_source_at": "2026-12-24T16:53:42-03:00"
     },
     {
-      "id": "agentes-pausa-fazem-virtual-openai-modelo-casamento",
+      "id": "prorrogarao-tregua-china-meses-eua-comercial-seis",
+      "segment": "internacional",
+      "title": "EUA e China prorrogam trégua comercial por seis meses",
+      "summary": "Apesar da prorrogação, restrições dos EUA a chips avançados podem provocar retaliação chinesa. As bolsas de Nova York fecharam em alta nesta quinta-feira (24), estendendo os ganhos da véspera, em sessão encurtada e com liquidez reduzida por conta do feriado de Natal. As negociações receberam o impulso da queda dos preços do petróleo e do acordo entre os Estados Unidos e a China para dar continuidade à trégua comercial entre os dois países.",
+      "scores": {
+        "cobertura": 8.0,
+        "destaque": 6,
+        "persistencia": 4,
+        "peso_voce": 3
+      },
+      "score": 5.6,
+      "outlets": [
+        {
+          "name": "O Globo",
+          "url": "https://oglobo.globo.com/economia/noticia/2026/12/24/trump-diz-que-vai-sancionar-lei-que-aumenta-restricoes-tecnologicas-a-china-mas-ve-risco-de-guerra-comercial-em-grande-escala.ghtml",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "Estadão",
+          "url": "https://www.estadao.com.br/einvestidor/cenarios-e-mercado/bolsas-de-ny-fecham-em-alta-com-rali-de-natal-e-tregua-comercial-entre-eua-e-china/",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "Pleno.News",
+          "url": "https://pleno.news/mundo/politica-internacional/eua-e-china-prorrogam-tregua-comercial-por-6-meses.html",
+          "camp": "direita",
+          "position": "editoria"
+        },
+        {
+          "name": "Veja",
+          "url": "https://veja.abril.com.br/mundo/eua-e-china-prorrogam-tregua-comercial-por-seis-meses-em-meio-a-novas-tensoes/",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "Portal iG",
+          "url": "https://ultimosegundo.ig.com.br/agencias/dw/2026-12-24/china-e-estados-unidos-prorrogam-tregua-em-guerra-comercial.html",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "DW Brasil",
+          "url": "https://www.dw.com/pt-br/china-e-estados-unidos-prorrogam-trégua-em-guerra-comercial/a-80292961?maca=bra-rss-br-all-1030-xml-mrss",
+          "camp": "internacional",
+          "position": "editoria"
+        }
+      ],
+      "asymmetry": {
+        "flag": false,
+        "note": ""
+      },
+      "latest_source_at": "2026-12-24T23:33:13-03:00",
+      "desdobramento": "Atualização com manchete nova nas últimas 12 horas. Já tinha saído em 2026-12-23-19h."
+    },
+    {
+      "id": "quita-dividas-corinthians-recebe-milhoes-aporte-parte",
+      "segment": "esportes",
+      "title": "Corinthians recebe aporte de R$ 40 milhões da XP e quita parte de dívidas",
+      "summary": "O aporte foi usado para pagar salários, 13º e parcelas tributárias. Apesar disso, o clube ainda acumula débitos com jogadores e outras modalidades. O Corinthians recebeu nesta quinta-feira, 24, por condução do presidente eleito, Sérgio Janikian , aporte de R$ 40 milhões da XP Investimentos para o pagamento de compromissos financeiros atrasados, cujas quitações estavam previstas para antes do Natal.",
+      "scores": {
+        "cobertura": 8.0,
+        "destaque": 6,
+        "persistencia": 4,
+        "peso_voce": 3
+      },
+      "score": 5.6,
+      "outlets": [
+        {
+          "name": "Estadão",
+          "url": "https://www.estadao.com.br/esportes/futebol/corinthians-recebe-aporte-40-milhoes-reais-xp-quita-parte-dividas-npres/",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "Zero Hora (GZH)",
+          "url": "https://gauchazh.clicrbs.com.br/esportes/noticia/2026/12/corinthians-recebe-aporte-de-r-40-milhoes-da-xp-e-quita-parte-de-dividas-mas-debitos-seguem-cmy28lv8801bg017mdq4w3ijs.html",
+          "camp": "regional",
+          "position": "editoria"
+        },
+        {
+          "name": "Meia Hora",
+          "url": "https://www.meiahora.com.br/esportes/2026/12/7334653-corinthians-recebe-aporte-de-rs-40-milhoes-da-xp-e-quita-parte-de-dividas-mas-debitos-seguem.html",
+          "camp": "rio",
+          "position": "editoria"
+        },
+        {
+          "name": "Veja",
+          "url": "https://veja.abril.com.br/esporte/corinthians-recebe-r-40-milhoes-da-xp-paga-salarios-13o-e-parte-de-acordo-com-a-uniao/",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "BandNews",
+          "url": "https://www.band.com.br/esportes/futebol/times/corinthians/corinthians-recebe-r-40-milhoes-da-xp-e-paga-salarios-e-13o",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "Diário do Poder",
+          "url": "https://diariodopoder.com.br/esporte/e12-esporte/fifa-derruba-transfer-bans-do-corinthians-clube-segue-impedido-de-contratar",
+          "camp": "direita",
+          "position": "editoria"
+        }
+      ],
+      "asymmetry": {
+        "flag": false,
+        "note": ""
+      },
+      "latest_source_at": "2026-12-24T22:18:12-03:00"
+    },
+    {
+      "id": "astronautas-dias-vespera-critica-caminhada-espacial-natal-is",
       "segment": "ciencia",
-      "title": "OpenAI suspende teste após agentes de IA organizarem casamento virtual",
-      "summary": "A OpenAI suspendeu um teste interno de modelo experimental de inteligência artificial. A empresa afirmou não ter identificado atividade maliciosa.",
+      "title": "Astronautas realizam caminhada espacial na véspera de Natal, dias após falha crítica em um sistema da ISS",
+      "summary": "Caminhada espacial será realizada por Anil Menon, astronauta da Nasa, e Joshua Kutryk, representante da Agência Espacial Canadense na noite desta quinta-feira (24). Dois astronautas realizaram, nesta quinta-feira (24), véspera do Natal, uma caminhada espacial de mais de seis horas para substituir uma bomba de climatização avariada na Estação Espacial Internacional (ISS, na sigla em inglês). Conexão emperrada impediu a dupla de concluir a preparação para trocar bomba de refrigeração; nova tentativa está prevista para sábado, 26.",
       "scores": {
         "cobertura": 5.0,
         "destaque": 6,
@@ -1629,123 +1652,53 @@
       "score": 5.3,
       "outlets": [
         {
+          "name": "Exame",
+          "url": "https://exame.com/ciencia/falha-na-refrigeracao-leva-astronautas-a-reparo-fora-da-estacao-espacial-no-natal/",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "CNN Brasil",
+          "url": "https://www.cnnbrasil.com.br/ciencia/astronautas-realizam-caminhada-espacial-na-vespera-de-natal-dias-apos-falha-critica-em-um-sistema-da-iss/",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
           "name": "Folha de S.Paulo",
-          "url": "https://c-level.folha.uol.com.br/ia/2026/12/openai-retomara-uso-de-modelo-de-ia-cujos-agentes-organizaram-casamento-virtual.shtml",
+          "url": "https://www1.folha.uol.com.br/ciencia/2026/12/astronautas-tentam-consertar-bomba-de-climatizacao-na-estacao-espacial.shtml",
           "camp": "centro-esquerda",
           "position": "editoria"
-        },
-        {
-          "name": "Poder360",
-          "url": "https://www.poder360.com.br/poder-tech/agentes-de-ia-da-openai-treinam-filha-e-simulam-casamento-virtual/",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "Zero Hora (GZH)",
-          "url": "https://gauchazh.clicrbs.com.br/viral/noticia/2026/12/openai-suspende-teste-apos-descobrir-que-agentes-de-sua-ia-organizaram-casamento-virtual-cmxx1x7ze027b01898injfjj5.html",
-          "camp": "regional",
-          "position": "editoria"
         }
       ],
       "asymmetry": {
         "flag": false,
         "note": ""
       },
-      "latest_source_at": "2026-12-24T16:45:00-03:00",
-      "desdobramento": "Atualização com manchete nova nas últimas 12 horas. Já tinha saído em 2026-12-21-06h."
+      "latest_source_at": "2026-12-24T19:54:00-03:00"
     },
     {
-      "id": "berlin-natal-estadio-cantar-musicas-lotam-torcedores-union",
-      "segment": "esportes",
-      "title": "Torcedores do Union Berlin lotam estádio para cantar músicas de Natal",
-      "summary": "Cerca de 28,5 mil torcedores do Union Berlin se reuniram no estádio para celebrar o Natal cantando músicas tradicionais. As arquibancadas estão lotadas, cachecóis vermelhos e brancos são erguidos pelo público e o estádio está tomado pelo canto dos torcedores. Na noite de 23 de dezembro, 28.500 pessoas ocuparam o estádio do clube, em Berlim, para participar de uma tradição que começou há 24 anos e se espalhou por toda a Alemanha. 'Salve, simpatia': atitude de Vini Jr. com fãs miri.",
+      "id": "alemanha-150-adolescente-bala-trem-quilometros-surfa",
+      "segment": "educacao",
+      "title": "Adolescente \"surfa\" em trem-bala por 150 quilômetros na Alemanha",
+      "summary": "Menor de 17 anos viajou de Hamburgo a Hannover agarrado ao engate de um trem de alta velocidade.",
       "scores": {
-        "cobertura": 7.0,
-        "destaque": 6,
+        "cobertura": 3.5,
+        "destaque": 4,
         "persistencia": 4,
-        "peso_voce": 3
+        "peso_voce": 10
       },
-      "score": 5.3,
+      "score": 5.2,
       "outlets": [
         {
-          "name": "O Globo",
-          "url": "https://oglobo.globo.com/esportes/epoca/noticia/2026/12/24/torcedores-seguem-tradicao-de-duas-decadas-e-lotam-estadio-de-futebol-para-cantar-musicas-de-natal-na-alemanha.ghtml",
+          "name": "Portal iG",
+          "url": "https://ultimosegundo.ig.com.br/agencias/dw/2026-12-24/adolescente--surfa--em-trem-bala-por-150-quilometros-na-alemanha.html",
           "camp": "centro",
           "position": "editoria"
         },
         {
-          "name": "A Tarde",
-          "url": "https://atarde.com.br/esportes/conheca-o-time-que-reune-torcedores-para-cantar-musicas-de-natal-1413765",
-          "camp": "regional",
-          "position": "editoria"
-        },
-        {
-          "name": "CNN Brasil",
-          "url": "https://www.cnnbrasil.com.br/esportes/futebol/gremio/reforco-do-gremio-posta-foto-de-natal-com-roupa-vermelha-e-torcedores-reclamam-comecou-errado/",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "Correio (Bahia)",
-          "url": "https://www.correio24horas.com.br/esportes/jogador-de-time-brasileiro-apaga-foto-de-natal-com-roupa-da-cor-do-rival-apos-criticas-de-torcedores-1226",
-          "camp": "regional",
-          "position": "editoria"
-        },
-        {
-          "name": "O Povo",
-          "url": "https://www.opovo.com.br/noticias/mundo/2026/12/24/estadio-do-union-berlin-se-transforma-em-um-gigantesco-coral-de-natal.html",
-          "camp": "regional",
-          "position": "editoria",
-          "via": "coleta"
-        }
-      ],
-      "asymmetry": {
-        "flag": false,
-        "note": ""
-      },
-      "latest_source_at": "2026-12-24T17:17:39-03:00"
-    },
-    {
-      "id": "festa-conquistar-medina-maresias-recebido-tetracampeonato-mu",
-      "segment": "esportes",
-      "title": "Gabriel Medina é recebido com festa em Maresias após conquistar o tetracampeonato mundial de surfe",
-      "summary": "Após título da WSL, maior goofy da história foi recepcionado por multidão em sua terra natal e desfilou em carro aberto. Gabriel Medina teve uma recepção especial ao voltar para casa nesta quinta feira (24), depois de conquistar o tetracampeonato mundial de surfe.",
-      "scores": {
-        "cobertura": 7.0,
-        "destaque": 6,
-        "persistencia": 4,
-        "peso_voce": 3
-      },
-      "score": 5.3,
-      "outlets": [
-        {
-          "name": "O Dia",
-          "url": "https://odia.ig.com.br/esporte/2026/12/7334567-tetracampeao-gabriel-medina-e-recebido-com-festa-em-maresias.html",
-          "camp": "rio",
-          "position": "editoria"
-        },
-        {
-          "name": "Meia Hora",
-          "url": "https://www.meiahora.com.br/esportes/2026/12/7334554-medina-e-recebido-com-festa-em-maresias-apos-ganhar-tetra-mundial-de-surfe-o-campeao-voltou.html",
-          "camp": "rio",
-          "position": "editoria"
-        },
-        {
-          "name": "CartaCapital",
-          "url": "https://www.cartacapital.com.br/esporte/gabriel-medina-e-recebido-com-festa-em-sua-cidade-natal-o-campeao-voltou/",
-          "camp": "esquerda",
-          "position": "editoria"
-        },
-        {
-          "name": "CNN Brasil",
-          "url": "https://www.cnnbrasil.com.br/esportes/outros-esportes/gabriel-medina-e-recebido-com-festa-em-maresias-apos-tetra-no-surfe-o-campeao-voltou/",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "Diário de Pernambuco",
-          "url": "https://www.diariodepernambuco.com.br/esportes-dp/esportes/2026/12/11732432-medina-e-recebido-com-festa-em-maresias-apos-ganhar-tetra-mundial-de-surfe-o-campeao-voltou.html",
-          "camp": "regional",
+          "name": "DW Brasil",
+          "url": "https://www.dw.com/pt-br/adolescente-surfa-em-trem-bala-por-150-quilômetros-na-alemanha/a-80293186?maca=bra-rss-br-all-1030-xml-mrss",
+          "camp": "internacional",
           "position": "editoria"
         }
       ],
@@ -1753,7 +1706,7 @@
         "flag": false,
         "note": ""
       },
-      "latest_source_at": "2026-12-24T15:54:47-03:00"
+      "latest_source_at": "2026-12-24T14:42:27-03:00"
     },
     {
       "title": "Patins, skate e bicicleta: saiba onde fazer aulas no Rio de Janeiro",
@@ -1778,90 +1731,115 @@
       "score": 5.0
     },
     {
-      "id": "trabzonspor-tottenham-deixa-turquia-richarlison-anunciado",
-      "segment": "esportes",
-      "title": "Richarlison deixa Tottenham e é anunciado pelo Trabzonspor da Turquia",
-      "summary": "O atacante brasileiro Richarlison foi anunciado como reforço do Trabzonspor, da Turquia. Richarlison chegou a negociar com o Vasco antes da transferência para a Turquia. O Brasil viveu uma grande expectativa pelo retorno de Richarlison ao futebol brasileiro - mas, por enquanto, isso não vai acontecer.",
+      "id": "manter-glicemia-cuidados-festas-fim-controle-ano",
+      "segment": "ciencia",
+      "title": "Cuidados para manter a glicemia sob controle nas festas de fim de ano",
+      "summary": "Mudanças na alimentação, horários das refeições e rotina de exercícios podem favorecer oscilações da glicemia em pessoas com diabetes. Panetone, rabanada, sobremesas e bebidas alcoólicas fazem parte das tradicionais comemorações de dezembro.",
       "scores": {
-        "cobertura": 7.0,
+        "cobertura": 5.0,
         "destaque": 5,
         "persistencia": 4,
-        "peso_voce": 3
+        "peso_voce": 6
       },
       "score": 5.0,
       "outlets": [
         {
-          "name": "Meia Hora",
-          "url": "https://www.meiahora.com.br/esportes/2026/12/7334534-trabzonspor-anuncia-a-contratacao-do-atacante-brasileiro-richarlison.html",
-          "camp": "rio",
+          "name": "R7",
+          "url": "https://noticias.r7.com/portal-edicase/tem-diabetes-veja-cuidados-para-manter-a-glicemia-sob-controle-nas-festas-de-fim-de-ano-24122026/",
+          "camp": "centro",
           "position": "editoria"
         },
         {
-          "name": "Correio do Povo",
-          "url": "https://www.correiodopovo.com.br/esportes/imprensa-inglesa-anuncia-acordo-entre-tottenham-e-trabzonspor-por-richarlison-1.1775501",
-          "camp": "regional",
+          "name": "CartaCapital",
+          "url": "https://www.cartacapital.com.br/bem-estar/tem-diabetes-veja-cuidados-para-manter-a-glicemia-sob-controle-nas-festas-de-fim-de-ano/",
+          "camp": "esquerda",
           "position": "editoria"
         },
         {
-          "name": "A Tarde",
-          "url": "https://atarde.com.br/esportes/alvo-do-vasco-richarlison-deixa-tottenham-e-vai-para-a-turquia-1413732",
+          "name": "Zero Hora (GZH)",
+          "url": "https://gauchazh.clicrbs.com.br/viral/noticia/2026/12/tem-diabetes-veja-cuidados-para-manter-a-glicemia-sob-controle-nas-festas-de-fim-de-ano-cmy23vu6j01b9017meh4qggc8.html",
           "camp": "regional",
           "position": "editoria"
-        },
-        {
-          "name": "NSC Total",
-          "url": "https://www.nsctotal.com.br/esportes/ex-selecao-brasileira-e-alvo-do-vasco-richarlison-e-anunciado-em-novo-clube",
-          "camp": "regional",
-          "position": "editoria"
-        },
-        {
-          "name": "O Tempo",
-          "url": "https://www.otempo.com.br/sports/america/2026/12/24/atacante-campeao-brasileiro-pelo-cruzeiro-e-anunciado-pelo-america",
-          "camp": "regional",
-          "position": "editoria",
-          "via": "coleta"
         }
       ],
       "asymmetry": {
         "flag": false,
         "note": ""
       },
-      "latest_source_at": "2026-12-24T15:30:20-03:00"
+      "latest_source_at": "2026-12-24T19:49:52-03:00"
     },
     {
-      "id": "prorrogarao-tregua-china-meses-eua-comercial-seis",
-      "segment": "internacional",
-      "title": "China e Estados Unidos prorrogam trégua em guerra comercial",
-      "summary": "Os países anunciaram prorrogação da trégua comercial por mais seis meses, até julho de 2027. A China espera diálogo com os EUA sobre chips e legislação americana. As bolsas de Nova York fecharam em alta nesta quinta-feira (24), estendendo os ganhos da véspera, em sessão encurtada e com liquidez reduzida por conta do feriado de Natal.",
+      "id": "ondas-desastres-silenciosos-pesquisadora-sao-calor-alerta",
+      "segment": "rio",
+      "title": "Ondas de calor são desastres silenciosos, alerta pesquisadora",
+      "summary": "Longe da praia, o vendedor ambulante Selmir Cerqueira sente no corpo os efeitos da onda de calor extremo que atinge o Rio de Janeiro e parte do país nesta véspera de Natal (24). Em uma das esquinas do centro da cidade, ele improvisa uma lona para ter sombra ao lado da barraquinha na qual vende alguns alimentos e bebidas.",
+      "scores": {
+        "cobertura": 5.0,
+        "destaque": 4,
+        "persistencia": 4,
+        "peso_voce": 6
+      },
+      "score": 4.8,
+      "outlets": [
+        {
+          "name": "Agência Brasil",
+          "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/ondas-de-calor-sao-desastres-silenciosos-alerta-pesquisadora",
+          "camp": "estatal",
+          "position": "editoria"
+        },
+        {
+          "name": "O Povo",
+          "url": "https://www.opovo.com.br/noticias/brasil/2026/12/24/ondas-de-calor-sao-desastres-silenciosos-alerta-pesquisadora.html",
+          "camp": "regional",
+          "position": "editoria"
+        },
+        {
+          "name": "Meia Hora",
+          "url": "https://www.meiahora.com.br/geral/2026/12/7334615-ondas-de-calor-sao-desastres-silenciosos-alerta-pesquisadora.html",
+          "camp": "rio",
+          "position": "editoria"
+        }
+      ],
+      "asymmetry": {
+        "flag": false,
+        "note": ""
+      },
+      "latest_source_at": "2026-12-24T17:04:48-03:00"
+    },
+    {
+      "id": "divulga-temporada-numeros-pilotos-formula-2027",
+      "segment": "esportes",
+      "title": "Fórmula 1 divulga números dos pilotos para a temporada de 2027",
+      "summary": "Após cinco anos, não haverá carro com o número 1, que só pode ser usado pelo campeão da edição anterior. Gabriel Bortoleto mantém seu número e Rafael Câmara poderá usar seu número original. A contratação depende apenas de mais um aval.",
       "scores": {
         "cobertura": 6.0,
-        "destaque": 6,
+        "destaque": 5,
         "persistencia": 4,
         "peso_voce": 3
       },
-      "score": 4.9,
+      "score": 4.7,
       "outlets": [
         {
-          "name": "DW Brasil",
-          "url": "https://www.dw.com/pt-br/china-e-estados-unidos-prorrogam-trégua-em-guerra-comercial/a-80292961?maca=bra-rss-br-all-1030-xml-mrss",
-          "camp": "internacional",
+          "name": "Tribuna do Norte",
+          "url": "https://tribunadonorte.com.br/esportes/f1-divulga-numeros-para-2027-antonelli-abre-mao-do-no-1-e-camara-pode-usar-seu-original/",
+          "camp": "regional",
           "position": "editoria"
         },
         {
           "name": "Estadão",
-          "url": "https://www.estadao.com.br/einvestidor/cenarios-e-mercado/bolsas-de-ny-fecham-em-alta-com-rali-de-natal-e-tregua-comercial-entre-eua-e-china/",
+          "url": "https://www.estadao.com.br/esportes/velocidade/f1-divulga-numeros-pilotos-2027-veja-lista-calendario-completo-npres/",
           "camp": "centro",
           "position": "editoria"
         },
         {
-          "name": "Portal iG",
-          "url": "https://ultimosegundo.ig.com.br/agencias/dw/2026-12-24/china-e-estados-unidos-prorrogam-tregua-em-guerra-comercial.html",
-          "camp": "centro",
+          "name": "Meia Hora",
+          "url": "https://www.meiahora.com.br/esportes/2026/12/7334616-f1-divulga-numeros-para-2027-antonelli-abre-mao-do-n-1-e-camara-pode-usar-seu-original.html",
+          "camp": "rio",
           "position": "editoria"
         },
         {
-          "name": "R7",
-          "url": "https://noticias.r7.com/internacional/china-pede-dialogo-com-eua-sobre-chips-e-confirma-extensao-da-tregua-comercial-ate-julho-de-2027-24122026/",
+          "name": "BandNews",
+          "url": "https://www.band.com.br/esportes/velocidade/formula-1/formula-1-veja-os-numeros-dos-pilotos-para-a-temporada-de-2027",
           "camp": "centro",
           "position": "editoria"
         }
@@ -1870,14 +1848,57 @@
         "flag": false,
         "note": ""
       },
-      "latest_source_at": "2026-12-24T16:28:26-03:00",
-      "desdobramento": "Atualização com manchete nova nas últimas 12 horas. Já tinha saído em 2026-12-23-19h."
+      "latest_source_at": "2026-12-24T17:37:50-03:00"
     },
     {
-      "id": "bans-corinthians-ameacavam-transfer-retira-fifa-rebaixamento",
+      "id": "musicas-lotam-estadios-cantar-natalinas-alemaes-torcedores",
       "segment": "esportes",
-      "title": "Fifa retira transfer bans que ameaçavam rebaixamento do Corinthians",
-      "summary": "Mesmo com punições importantes suspensas, o Timão ainda está impedido de registrar novos atletas por outras duas dívidas na Fifa. Clube quita dívidas e evita perder pontos, mas segue impedido de registrar atletas por duas pendências.",
+      "title": "Torcedores alemães lotam estádios para cantar músicas natalinas",
+      "summary": "Em vez de futebol e gols, velas e cantigas como \"O Tannenbaum\". Torcedores alemães se reúnem aos milhares em estádios para celebrar o Natal, em tradição iniciada pelo time Union Berlin,.",
+      "scores": {
+        "cobertura": 6.0,
+        "destaque": 5,
+        "persistencia": 4,
+        "peso_voce": 3
+      },
+      "score": 4.7,
+      "outlets": [
+        {
+          "name": "UOL",
+          "url": "https://noticias.uol.com.br/ultimas-noticias/deutschewelle/2026/12/24/torcedores-alemaes-lotam-estadios-para-cantar-musicas-natalinas.amp.htm",
+          "camp": "centro-esquerda",
+          "position": "editoria"
+        },
+        {
+          "name": "A Tarde",
+          "url": "https://atarde.com.br/esportes/conheca-o-time-que-reune-torcedores-para-cantar-musicas-de-natal-1413765",
+          "camp": "regional",
+          "position": "editoria"
+        },
+        {
+          "name": "Portal iG",
+          "url": "https://ultimosegundo.ig.com.br/agencias/dw/2026-12-24/torcedores-alemaes-lotam-estadios-para-cantar-musicas-natalinas.html",
+          "camp": "centro",
+          "position": "editoria"
+        },
+        {
+          "name": "DW Brasil",
+          "url": "https://www.dw.com/pt-br/torcedores-alemães-lotam-estádios-para-cantar-músicas-natalinas/a-80293439?maca=bra-rss-br-all-1030-xml-mrss",
+          "camp": "internacional",
+          "position": "editoria"
+        }
+      ],
+      "asymmetry": {
+        "flag": false,
+        "note": ""
+      },
+      "latest_source_at": "2026-12-24T18:03:34-03:00"
+    },
+    {
+      "id": "landim-sampaoli-flamengo-filipe-irritacao-luis",
+      "segment": "esportes",
+      "title": "Landim revela irritação de Sampaoli com Filipe Luís no Flamengo",
+      "summary": "Antes de ser treinador, Filipe Luís era visto como um técnico dentro de campo. Em entrevista à ESPN , o ex-presidente do clube rubro-negro, Rodolfo Landim , revelou que o argentino ficou irritado com a postura do antigo lateral de orientar seus companheiros em campo. A discussão ocorreu em 2023, justamente em seu último ano como profissional, quando ele já.",
       "scores": {
         "cobertura": 5.0,
         "destaque": 6,
@@ -1887,21 +1908,21 @@
       "score": 4.6,
       "outlets": [
         {
-          "name": "CNN Brasil",
-          "url": "https://www.cnnbrasil.com.br/esportes/futebol/corinthians/fifa-derruba-transfer-bans-cruciais-do-corinthians-e-evita-rebaixamento/",
+          "name": "Terra",
+          "url": "https://www.terra.com.br/esportes/flamengo/landim-revela-treta-entre-jorge-sampaoli-e-filipe-luis-no-flamengo,c9615bfe663fba1c19c1d2f710b39f4eqqjz4uje.html",
           "camp": "centro",
           "position": "editoria"
         },
         {
-          "name": "Correio Braziliense",
-          "url": "https://www.correiobraziliense.com.br/esportes/2026/12/7559322-fifa-retira-transfer-bans-que-ameacavam-corinthians-de-rebaixamento.html",
+          "name": "Estadão",
+          "url": "https://www.estadao.com.br/esportes/futebol/flamengo-sampaoli-se-irritou-filipe-luis-jeito-tecnico-revela-landim-npres/",
           "camp": "centro",
           "position": "editoria"
         },
         {
-          "name": "Poder360",
-          "url": "https://www.poder360.com.br/poder-sportsmkt/fifa-retira-6-punicoes-e-afasta-rebaixamento-do-corinthians/",
-          "camp": "centro",
+          "name": "Meia Hora",
+          "url": "https://www.meiahora.com.br/esportes/flamengo/2026/12/7334575-landim-relembra-irritacao-de-sampaoli-com-filipe-luis-no-flamengo.html",
+          "camp": "rio",
           "position": "editoria"
         }
       ],
@@ -1909,216 +1930,61 @@
         "flag": false,
         "note": ""
       },
-      "latest_source_at": "2026-12-24T17:00:49-03:00"
-    },
-    {
-      "id": "natal-ucrania-russia-tregua-bombardeios-vigor-entra",
-      "segment": "internacional",
-      "title": "Trégua de Natal entre Rússia e Ucrânia entra em vigor",
-      "summary": "A trégua começou na quarta-feira e deve durar até sexta-feira. Rússia e Ucrânia trocam 273 corpos no início da trégua.",
-      "scores": {
-        "cobertura": 5.0,
-        "destaque": 5,
-        "persistencia": 4,
-        "peso_voce": 3
-      },
-      "score": 4.4,
-      "outlets": [
-        {
-          "name": "O Povo",
-          "url": "https://www.opovo.com.br/noticias/mundo/2026/12/24/tregua-de-natal-representa-momentos-de-alivio-no-sul-da-ucrania.html",
-          "camp": "regional",
-          "position": "editoria"
-        },
-        {
-          "name": "CartaCapital",
-          "url": "https://www.cartacapital.com.br/mundo/tregua-de-natal-entra-em-vigor-entre-russia-e-ucrania/",
-          "camp": "esquerda",
-          "position": "editoria"
-        },
-        {
-          "name": "UOL",
-          "url": "https://noticias.uol.com.br/internacional/ultimas-noticias/2026/12/24/russia-e-ucrania-trocam-273-corpos-no-inicio-da-tregua-de-natal.ghtm",
-          "camp": "centro-esquerda",
-          "position": "editoria"
-        }
-      ],
-      "asymmetry": {
-        "flag": true,
-        "note": "Teve destaque na esquerda e no centro-esquerda (CartaCapital, UOL) e não apareceu nos portais de direita da coleta."
-      },
-      "latest_source_at": "2026-12-24T17:19:57-03:00",
-      "desdobramento": "Atualização com manchete nova nas últimas 12 horas. Já tinha saído em 2026-12-23-19h."
-    },
-    {
-      "id": "viaja-anos-alemanha-trem-adolescente-engate-agarrado-bala",
-      "segment": "esportes",
-      "title": "Adolescente de 17 anos viaja 150 km agarrado ao engate de trem-bala na Alemanha",
-      "summary": "O jovem percorreu o trajeto entre Hamburgo e Hannover na parte externa do trem de alta velocidade. Ele viajou sobre o mecanismo de engate que conecta dois vagões do trem ICE. O episódio ocorreu na quarta-feira (23).",
-      "scores": {
-        "cobertura": 5.0,
-        "destaque": 5,
-        "persistencia": 4,
-        "peso_voce": 3
-      },
-      "score": 4.4,
-      "outlets": [
-        {
-          "name": "DW Brasil",
-          "url": "https://www.dw.com/pt-br/adolescente-surfa-em-trem-bala-por-150-quilômetros-na-alemanha/a-80293186?maca=bra-rss-br-all-1030-xml-mrss",
-          "camp": "internacional",
-          "position": "editoria"
-        },
-        {
-          "name": "Portal iG",
-          "url": "https://ultimosegundo.ig.com.br/agencias/dw/2026-12-24/adolescente--surfa--em-trem-bala-por-150-quilometros-na-alemanha.html",
-          "camp": "centro",
-          "position": "editoria"
-        },
-        {
-          "name": "Revista Oeste",
-          "url": "https://revistaoeste.com/mundo/adolescente-surfa-150-km-em-trem-bala-na-alemanha/",
-          "camp": "direita",
-          "position": "editoria"
-        }
-      ],
-      "asymmetry": {
-        "flag": false,
-        "note": ""
-      },
-      "latest_source_at": "2026-12-24T17:07:13-03:00"
+      "latest_source_at": "2026-12-24T21:29:19-03:00"
     }
   ],
   "x_trends": [
     {
-      "nome": "Pará",
-      "volume": 2653405,
-      "posicao": 15,
-      "url": "https://x.com/search?q=Par%C3%A1",
-      "politico": false,
-      "assunto": "PGR solicita que Fachin reassuma relatoria do caso Master no STF",
+      "nome": "Gonet",
+      "volume": 18620,
+      "posicao": 21,
+      "url": "https://x.com/search?q=Gonet",
+      "politico": true,
+      "assunto": "Leonardo Sakamoto: Gonet quer Mendonça fora do Master. Investigá-lo pode ser próximo passo",
       "hashtag": "",
-      "sobre": "O procurador-geral da República pediu que o presidente do STF retire a relatoria do caso Banco Master do ministro André Mendonça, alertando para risco de anulação das investigações. Em manifestação de 21 páginas encaminhada à Corte, a Procuradoria-Geral da República (PGR) defende que Fachin assuma definitivamente o caso e alerta para o risco de que as apurações sejam anuladas por questionamentos sobre a imparcialidade do atual relat.",
+      "sobre": "Investigá-lo pode ser próximo passo UOL Notícias.",
       "leitura": "neutro",
-      "uso": "Cobrar o que o fato revela sobre o alcance do Judiciário e das instituições, com o que está na matéria.",
-      "item_id": "alerta-anulacao-stf-master-fachin-reassuma-investigacoes-ped",
+      "uso": "Usar o fato da matéria ligada para abrir o comentário, com o enquadramento do programa, sem repetir o título.",
+      "item_id": null,
+      "apoio_trend": {
+        "title": "Leonardo Sakamoto: Gonet quer Mendonça fora do Master. Investigá-lo pode ser próximo passo",
+        "summary": "Leonardo Sakamoto: Gonet quer Mendonça fora do Master. Investigá-lo pode ser próximo passo UOL Notícias",
+        "fonte": {
+          "name": "UOL",
+          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOMXBvTFh0RzhXOUR0M2loaHB6Qk55TU9BbHJtYVRWSHk0S3h0TVFyMjJSQ0JueWlBNmhsMVdOclo2ZzRaYk1uVjhuQWhDaTdBNjRVZmdVeHMyYUVlOEVIRzZhYUNYQXlWakhiazlsYm5YejlyU0R4R2ZvSGNGTFJVMVVKTE51d3N0Qmpid0RFQTV1Q25sOG54aXRwREVTUGQ2cTBQSW1pV1F1TUdaRHRTWjV3Rjg4UnlGMGtweW1kTUs5UFJtc2pzUWZZMlgwV0d0LUQzSzlB?oc=5"
+        }
+      },
+      "sem_materia": false,
+      "fonte": {
+        "name": "UOL",
+        "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOMXBvTFh0RzhXOUR0M2loaHB6Qk55TU9BbHJtYVRWSHk0S3h0TVFyMjJSQ0JueWlBNmhsMVdOclo2ZzRaYk1uVjhuQWhDaTdBNjRVZmdVeHMyYUVlOEVIRzZhYUNYQXlWakhiazlsYm5YejlyU0R4R2ZvSGNGTFJVMVVKTE51d3N0Qmpid0RFQTV1Q25sOG54aXRwREVTUGQ2cTBQSW1pV1F1TUdaRHRTWjV3Rjg4UnlGMGtweW1kTUs5UFJtc2pzUWZZMlgwV0d0LUQzSzlB?oc=5"
+      }
+    },
+    {
+      "nome": "noel",
+      "volume": 516479,
+      "posicao": 2,
+      "url": "https://x.com/search?q=noel",
+      "politico": false,
+      "assunto": "Calor intenso na véspera de Natal em Belo Horizonte e Minas Gerais",
+      "hashtag": "",
+      "sobre": "Temperaturas podem chegar a 40°C em algumas regiões de Minas Gerais; calor intenso deve persistir até sábado (27). Homem aparece com dificuldades, enquanto visitantes tentam ajudá-lo; Defesa Civil de Santa Catarina alerta para temperaturas muito elevadas entre esta quinta-feira (24), véspera de Natal, e sábado (26), em todas as regiões do estado.",
+      "leitura": "neutro",
+      "uso": "Usar o fato da matéria ligada para abrir o comentário, com o enquadramento do programa, sem repetir o título.",
+      "item_id": "treno-vespera-natal-papai-noel-troca-calor-ventilador",
       "apoio_trend": null,
       "sem_materia": false,
       "fonte": {
-        "name": "Portal iG",
-        "url": "https://ultimosegundo.ig.com.br/politica/2026-12-24/caso-master--pgr-pede-que-fachin-reassuma-processos-no-stf.html",
+        "name": "CNN Brasil",
+        "url": "https://www.cnnbrasil.com.br/nacional/sul/sc/papai-noel-passa-mal-de-calor-durante-evento-de-natal-em-sc-recebe-ajuda-de-visitantes-e-precisa-de-cadeira-de-rodas/",
         "camp": "centro",
         "position": "editoria"
       }
     },
     {
-      "nome": "Gonet",
-      "volume": null,
-      "posicao": 4,
-      "url": "https://x.com/search?q=Gonet",
-      "politico": true,
-      "assunto": "Pedido de Gonet para Mendonça deixar caso Master no STF",
-      "hashtag": "",
-      "sobre": "Citação à Lava Jato e risco de anulação: entenda pedido de Gonet para Mendonça deixar caso Master.",
-      "leitura": "neutro",
-      "uso": "Usar o fato da matéria ligada para abrir o comentário, com o enquadramento do programa, sem repetir o título.",
-      "item_id": null,
-      "apoio_trend": {
-        "title": "Citação à Lava Jato e risco de anulação: entenda pedido de Gonet para Mendonça deixar caso Master",
-        "summary": "",
-        "fonte": {
-          "name": "R7",
-          "url": "https://noticias.r7.com/brasilia/citacao-a-lava-jato-e-risco-de-anulacao-entenda-pedido-de-gonet-para-mendonca-deixar-caso-master-24122026/"
-        }
-      },
-      "sem_materia": false,
-      "fonte": {
-        "name": "R7",
-        "url": "https://noticias.r7.com/brasilia/citacao-a-lava-jato-e-risco-de-anulacao-entenda-pedido-de-gonet-para-mendonca-deixar-caso-master-24122026/"
-      }
-    },
-    {
-      "nome": "Santa",
-      "volume": 773767,
-      "posicao": 34,
-      "url": "https://x.com/search?q=Santa",
-      "politico": false,
-      "assunto": "Ministério da Agricultura conclui erradicação da doença de Newcastle em SC",
-      "hashtag": "",
-      "sobre": "Após mais de 3,8 mil inspeções, focos da doença em perus de corte foram controlados em Santa Catarina.",
-      "leitura": "neutro",
-      "uso": "Usar o fato da matéria ligada para abrir o comentário, com o enquadramento do programa, sem repetir o título.",
-      "item_id": null,
-      "apoio_trend": {
-        "title": "Ministéria da Agricultura conclui erradicação da doença de Newcastle em Santa Catarina",
-        "summary": "Investigação confirmou que os cinco focos registrados em perus de corte ficaram restritos aos estabelecimentos identificados; mais de 3,8 mil inspeções foram realizadas",
-        "fonte": {
-          "name": "CNN Brasil",
-          "url": "https://www.cnnbrasil.com.br/agro/ministeria-da-agricultura-conclui-erradicacao-da-doenca-de-newcastle-em-santa-catarina/"
-        }
-      },
-      "sem_materia": false,
-      "fonte": {
-        "name": "CNN Brasil",
-        "url": "https://www.cnnbrasil.com.br/agro/ministeria-da-agricultura-conclui-erradicacao-da-doenca-de-newcastle-em-santa-catarina/"
-      }
-    },
-    {
-      "nome": "Grinch",
-      "volume": 53795,
-      "posicao": 8,
-      "url": "https://x.com/search?q=Grinch",
-      "politico": false,
-      "assunto": "Menina de 6 anos viraliza vestida de Grinch em shopping de BH",
-      "hashtag": "",
-      "sobre": "Alice Vasconcelos Santos chamou atenção ao visitar Papai Noel fantasiada de Grinch, atraindo fila para fotos. Alice Vasconcelos Santos foi fantasiada a um shopping da capital mineira e chegou a atrair uma fila de pessoas interessadas em tirar fotos.",
-      "leitura": "neutro",
-      "uso": "Usar o fato da matéria ligada para abrir o comentário, com o enquadramento do programa, sem repetir o título.",
-      "item_id": null,
-      "apoio_trend": {
-        "title": "Menina de 6 anos viraliza ao visitar Papai Noel vestida de Grinch em BH",
-        "summary": "Alice Vasconcelos Santos foi fantasiada a um shopping da capital mineira e chegou a atrair uma fila de pessoas interessadas em tirar fotos",
-        "fonte": {
-          "name": "Metrópoles",
-          "url": "https://www.metropoles.com/minas-gerais/menina-de-6-anos-viraliza-ao-visitar-papai-noel-vestida-de-grinch-em-bh"
-        }
-      },
-      "sem_materia": false,
-      "fonte": {
-        "name": "Metrópoles",
-        "url": "https://www.metropoles.com/minas-gerais/menina-de-6-anos-viraliza-ao-visitar-papai-noel-vestida-de-grinch-em-bh"
-      }
-    },
-    {
-      "nome": "Peru",
-      "volume": 65349,
-      "posicao": 10,
-      "url": "https://x.com/search?q=Peru",
-      "politico": false,
-      "assunto": "Número de mortos em deslizamento no sul do Peru sobe para 64",
-      "hashtag": "",
-      "sobre": "Uma imagem feita por drone mostra o local de um deslizamento de terra mortal que cobriu partes de uma rodovia em San Gaban, Peru , em 23 de dezembro de 2026.",
-      "leitura": "neutro",
-      "uso": "Enquadrar o fato como denúncia dos erros e absurdos do governo e das instituições, sem suavizar, e sem afirmar crime sem condenação.",
-      "item_id": null,
-      "apoio_trend": {
-        "title": "Número de mortos em deslizamento de terra no sul do Peru sobe para 64",
-        "summary": "Uma imagem feita por drone mostra o local de um deslizamento de terra mortal que cobriu partes de uma rodovia em San Gaban, Peru , em 23 de dezembro de 2026. REUTERS/Paolo Pena \" data-large-file=\" />O novo número divulgado pelo Ministério Público local surge após as autoridades terem confirmado, na quarta-feira, 54 mortes The post Número de mortos em deslizamento de te",
-        "fonte": {
-          "name": "InfoMoney",
-          "url": "https://www.infomoney.com.br/mundo/numero-de-mortos-em-deslizamento-de-terra-no-sul-do-peru-sobe-para-64/"
-        }
-      },
-      "sem_materia": false,
-      "fonte": {
-        "name": "InfoMoney",
-        "url": "https://www.infomoney.com.br/mundo/numero-de-mortos-em-deslizamento-de-terra-no-sul-do-peru-sobe-para-64/"
-      }
-    },
-    {
       "nome": "Christmas",
-      "volume": 7583401,
-      "posicao": 2,
+      "volume": 9953245,
+      "posicao": 3,
       "url": "https://x.com/search?q=Christmas",
       "politico": false,
       "assunto": "Christmas",
@@ -2132,177 +1998,222 @@
       "fonte": null
     },
     {
-      "nome": "QUENTE",
-      "volume": 57700,
-      "posicao": 38,
-      "url": "https://x.com/search?q=QUENTE",
+      "nome": "Missa",
+      "volume": null,
+      "posicao": 28,
+      "url": "https://x.com/search?q=Missa",
       "politico": false,
-      "assunto": "Funceme alerta para onda de calor no Ceará neste Natal",
+      "assunto": "Papa Leão 14 pede paz em Missa do Galo no Vaticano",
       "hashtag": "",
-      "sobre": "Tempo quente, abafado ou seco: Funceme alerta sobre onda de calor no Ceará neste Natal Diário do Nordeste.",
+      "sobre": "Durante a celebração na Basílica de São Pedro, o Papa comparou as tensões atuais às da Guerra Fria e destacou a importância da caridade para a paz mundial. O papa Leão 14 celebrou a Missa do Galo na Basílica de São Pedro, no Vaticano.",
       "leitura": "neutro",
       "uso": "Usar o fato da matéria ligada para abrir o comentário, com o enquadramento do programa, sem repetir o título.",
-      "item_id": null,
-      "apoio_trend": {
-        "title": "Tempo quente, abafado ou seco: Funceme alerta sobre onda de calor no Ceará neste Natal",
-        "summary": "Tempo quente, abafado ou seco: Funceme alerta sobre onda de calor no Ceará neste Natal Diário do Nordeste",
-        "fonte": {
-          "name": "Diário do Nordeste",
-          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNTlJkcVlHckhIV3p4cnVwWUh5UjVLbXRxblNWbWpsMkFpc3Y2R0M3UDhwQjRPVWpxS0xZUmVtTnVURE91ZlJRaGVaVHU4UUZlWFJyQ19VamwxRVk0MVUwQ01Ccm9ucERtcEkzOTJZdmJKT0hYdDFRWkg2MV9qLVNOZ1JpY0YwZVNWb3k5NnRiUkVpUnJjNGtkZVVMMEstODAybnJIUTBMMjlScENMbDJHR1hwRUtRbUptUldLOVg4TlozZEltUkVITVgzQ01Id0RwYnh6ZGotdXljbTU5?oc=5"
-        }
-      },
+      "item_id": "pede-mundo-papa-missa-lamenta-leao-vaticano-paz",
+      "apoio_trend": null,
       "sem_materia": false,
       "fonte": {
-        "name": "Diário do Nordeste",
-        "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNTlJkcVlHckhIV3p4cnVwWUh5UjVLbXRxblNWbWpsMkFpc3Y2R0M3UDhwQjRPVWpxS0xZUmVtTnVURE91ZlJRaGVaVHU4UUZlWFJyQ19VamwxRVk0MVUwQ01Ccm9ucERtcEkzOTJZdmJKT0hYdDFRWkg2MV9qLVNOZ1JpY0YwZVNWb3k5NnRiUkVpUnJjNGtkZVVMMEstODAybnJIUTBMMjlScENMbDJHR1hwRUtRbUptUldLOVg4TlozZEltUkVITVgzQ01Id0RwYnh6ZGotdXljbTU5?oc=5"
+        "name": "Folha de S.Paulo",
+        "url": "https://www1.folha.uol.com.br/mundo/2026/12/papa-leao-14-pede-paz-e-lamenta-fios-emaranhados-do-mundo-em-missa-do-galo-no-vaticano.shtml",
+        "camp": "centro-esquerda",
+        "position": "editoria"
       }
     },
     {
-      "nome": "Noel",
-      "volume": 384110,
-      "posicao": 3,
-      "url": "https://x.com/search?q=Noel",
+      "nome": "Ano Novo",
+      "volume": 72428,
+      "posicao": 36,
+      "url": "https://x.com/search?q=Ano%20Novo",
       "politico": false,
-      "assunto": "Papai Noel vem de bermuda! Rio chega a 40,5°C na véspera de Natal, e calorão continua no feriado",
+      "assunto": "Santarém enfrenta baixa qualidade do ar por fumaça e cancela eventos",
       "hashtag": "",
-      "sobre": "Papai Noel vem de bermuda! Rio chega a 40,5°C na véspera de Natal, e calorão continua no feriado Diário do Rio.",
+      "sobre": "Devido a incêndios florestais, Santarém registra alta concentração de fumaça, levando ao cancelamento de eventos de Natal e Ano-Novo na região. A cidade de Santarém, no oeste do Pará, voltou a registrar alta concentração de fumaça devido a incêndios florestais recorrentes.",
+      "leitura": "neutro",
+      "uso": "Usar o fato da matéria ligada para abrir o comentário, com o enquadramento do programa, sem repetir o título.",
+      "item_id": "santarem-qualidade-fumaca-baixa-registrar-volta",
+      "apoio_trend": null,
+      "sem_materia": false,
+      "fonte": {
+        "name": "O Povo",
+        "url": "https://www.opovo.com.br/noticias/brasil/2026/12/24/santarem-volta-a-registrar-fumaca-e-baixa-qualidade-do-ar.html",
+        "camp": "regional",
+        "position": "editoria"
+      }
+    },
+    {
+      "nome": "Jake Paul",
+      "volume": 114292,
+      "posicao": 12,
+      "url": "https://x.com/search?q=Jake%20Paul",
+      "politico": false,
+      "assunto": "Jake Paul é nocauteado em luta de boxe em Dubai",
+      "hashtag": "",
+      "sobre": "A véspera de Natal (nesta quinta-feira, 24), reservou um grande evento de lutas em Dubai, nos.",
       "leitura": "neutro",
       "uso": "Usar o fato da matéria ligada para abrir o comentário, com o enquadramento do programa, sem repetir o título.",
       "item_id": null,
       "apoio_trend": {
-        "title": "Papai Noel vem de bermuda! Rio chega a 40,5°C na véspera de Natal, e calorão continua no feriado",
-        "summary": "Papai Noel vem de bermuda! Rio chega a 40,5°C na véspera de Natal, e calorão continua no feriado Diário do Rio",
+        "title": "Jake Paul é nocauteado por Cédric Doumbé em luta de boxe em Dubai",
+        "summary": "A véspera de Natal (nesta quinta-feira, 24), reservou um grande evento de lutas em Dubai, nos ...",
         "fonte": {
-          "name": "Diário do Rio",
-          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQTHdUczBiQzZ3Y0ZWbzdZMHZYQ2RsMXJ5LXZYX0pCNDY0RndlNXdQUGxrMGNRLW5iRUd4bEFJNjBRTkdON2JqOHlwSGtmV0ltNVVBZ19sRWxFUkx2cHlLSTVqTmN1ZWFYZlI1Q0JTcURkeWlwNzdYVm1UUXJjZnoyT3dMX1N0cWE2U1IxZ0hkMGFQREwyVXA5OFZ4VHIySmVEVDdwSW1lMHo2VEJRcV9iSmlfeE1BRE5RSHM4WVNNTEFyaGhJMGZRQ3lKUnJJMS1pQ1RZdFAzUXNER2ZFRUY2ZTNR?oc=5"
+          "name": "Terra",
+          "url": "https://www.terra.com.br/esportes/lutas/jake-paul-e-nocauteado-por-cedric-doumbe-em-luta-de-boxe-em-dubai,b710d6ea3bb798848cfdfd445e5faa00yzxlsgxk.html"
         }
       },
       "sem_materia": false,
       "fonte": {
-        "name": "Diário do Rio",
-        "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQTHdUczBiQzZ3Y0ZWbzdZMHZYQ2RsMXJ5LXZYX0pCNDY0RndlNXdQUGxrMGNRLW5iRUd4bEFJNjBRTkdON2JqOHlwSGtmV0ltNVVBZ19sRWxFUkx2cHlLSTVqTmN1ZWFYZlI1Q0JTcURkeWlwNzdYVm1UUXJjZnoyT3dMX1N0cWE2U1IxZ0hkMGFQREwyVXA5OFZ4VHIySmVEVDdwSW1lMHo2VEJRcV9iSmlfeE1BRE5RSHM4WVNNTEFyaGhJMGZRQ3lKUnJJMS1pQ1RZdFAzUXNER2ZFRUY2ZTNR?oc=5"
+        "name": "Terra",
+        "url": "https://www.terra.com.br/esportes/lutas/jake-paul-e-nocauteado-por-cedric-doumbe-em-luta-de-boxe-em-dubai,b710d6ea3bb798848cfdfd445e5faa00yzxlsgxk.html"
+      }
+    },
+    {
+      "nome": "Santa",
+      "volume": 946692,
+      "posicao": 29,
+      "url": "https://x.com/search?q=Santa",
+      "politico": false,
+      "assunto": "Dia de Santa Anastácia: oração especial para o Natal",
+      "hashtag": "",
+      "sobre": "No mesmo dia do nascimento de Jesus Cristo, a Igreja Católica celebra Santa Anastácia, com orações específicas para pedidos durante o Natal. No mesmo dia em que os cristãos comemoram o nascimento de Jesus Cristo, a Igreja Católica também.",
+      "leitura": "neutro",
+      "uso": "Usar o fato da matéria ligada para abrir o comentário, com o enquadramento do programa, sem repetir o título.",
+      "item_id": null,
+      "apoio_trend": {
+        "title": "Dia de Santa Anastácia: confira oração para fazer seus pedidos no Natal",
+        "summary": "No mesmo dia em que os cristãos comemoram o nascimento de Jesus Cristo, a Igreja Católica também ...",
+        "fonte": {
+          "name": "Terra",
+          "url": "https://www.terra.com.br/vida-e-estilo/dia-de-santa-anastacia-confira-oracao-para-fazer-seus-pedidos-no-natal,9262a16c44376bb048315216dc7ea28906cuqmcw.html"
+        }
+      },
+      "sem_materia": false,
+      "fonte": {
+        "name": "Terra",
+        "url": "https://www.terra.com.br/vida-e-estilo/dia-de-santa-anastacia-confira-oracao-para-fazer-seus-pedidos-no-natal,9262a16c44376bb048315216dc7ea28906cuqmcw.html"
+      }
+    },
+    {
+      "nome": "Boas Festas",
+      "volume": 14761,
+      "posicao": 42,
+      "url": "https://x.com/search?q=Boas%20Festas",
+      "politico": false,
+      "assunto": "Cuidados para controlar glicemia nas festas de fim de ano",
+      "hashtag": "",
+      "sobre": "Especialistas alertam sobre a importância de manter alimentação, horários e exercícios para evitar oscilações da glicemia em pessoas com diabetes durante as festas. Mudanças na alimentação, horários das refeições e rotina de exercícios podem favorecer oscilações da glicemia em pessoas com diabetes.",
+      "leitura": "neutro",
+      "uso": "Usar o fato da matéria ligada para abrir o comentário, com o enquadramento do programa, sem repetir o título.",
+      "item_id": "manter-glicemia-cuidados-festas-fim-controle-ano",
+      "apoio_trend": null,
+      "sem_materia": false,
+      "fonte": {
+        "name": "R7",
+        "url": "https://noticias.r7.com/portal-edicase/tem-diabetes-veja-cuidados-para-manter-a-glicemia-sob-controle-nas-festas-de-fim-de-ano-24122026/",
+        "camp": "centro",
+        "position": "editoria"
       }
     }
   ],
   "x_trends_lista": [
     {
       "nome": "Feliz Natal",
-      "volume": 143856,
+      "volume": 329144,
       "url": "https://x.com/search?q=Feliz%20Natal",
       "politico": false
     },
     {
+      "nome": "noel",
+      "volume": 516479,
+      "url": "https://x.com/search?q=noel",
+      "politico": false
+    },
+    {
       "nome": "Christmas",
-      "volume": 7583401,
+      "volume": 9953245,
       "url": "https://x.com/search?q=Christmas",
       "politico": false
     },
     {
-      "nome": "Noel",
-      "volume": 384110,
-      "url": "https://x.com/search?q=Noel",
+      "nome": "Roupa Nova",
+      "volume": null,
+      "url": "https://x.com/search?q=Roupa%20Nova",
       "politico": false
     },
     {
-      "nome": "Gonet",
-      "volume": null,
-      "url": "https://x.com/search?q=Gonet",
-      "politico": true
-    },
-    {
-      "nome": "#LUSTTheseriesEP2",
-      "volume": 33944,
-      "url": "https://x.com/search?q=%23LUSTTheseriesEP2",
-      "politico": false
-    },
-    {
-      "nome": "Mailton",
-      "volume": null,
-      "url": "https://x.com/search?q=Mailton",
-      "politico": false
-    },
-    {
-      "nome": "Melk",
-      "volume": null,
-      "url": "https://x.com/search?q=Melk",
+      "nome": "Jesus",
+      "volume": 632761,
+      "url": "https://x.com/search?q=Jesus",
       "politico": false
     },
     {
       "nome": "Grinch",
-      "volume": 53795,
+      "volume": 68245,
       "url": "https://x.com/search?q=Grinch",
       "politico": false
     },
     {
-      "nome": "#baixadasantistatwt",
+      "nome": "Fábio Jr",
       "volume": null,
-      "url": "https://x.com/search?q=%23baixadasantistatwt",
-      "politico": false
-    },
-    {
-      "nome": "Peru",
-      "volume": 65349,
-      "url": "https://x.com/search?q=Peru",
-      "politico": false
-    },
-    {
-      "nome": "#stayselcaday",
-      "volume": null,
-      "url": "https://x.com/search?q=%23stayselcaday",
-      "politico": false
-    },
-    {
-      "nome": "Macallan",
-      "volume": null,
-      "url": "https://x.com/search?q=Macallan",
-      "politico": false
-    },
-    {
-      "nome": "#TimelyBlessedness",
-      "volume": null,
-      "url": "https://x.com/search?q=%23TimelyBlessedness",
+      "url": "https://x.com/search?q=F%C3%A1bio%20Jr",
       "politico": false
     },
     {
       "nome": "Feliz Navidad",
-      "volume": 315885,
+      "volume": 542392,
       "url": "https://x.com/search?q=Feliz%20Navidad",
       "politico": false
     },
     {
-      "nome": "Pará",
-      "volume": 2653405,
-      "url": "https://x.com/search?q=Par%C3%A1",
-      "politico": false
-    },
-    {
-      "nome": "Léo Lins",
+      "nome": "Fiz 1",
       "volume": null,
-      "url": "https://x.com/search?q=L%C3%A9o%20Lins",
+      "url": "https://x.com/search?q=Fiz%201",
       "politico": false
     },
     {
-      "nome": "#LeeKnowSoloDebut",
+      "nome": "Jamal",
+      "volume": 29813,
+      "url": "https://x.com/search?q=Jamal",
+      "politico": false
+    },
+    {
+      "nome": "#AvenidaBrasil2",
       "volume": null,
-      "url": "https://x.com/search?q=%23LeeKnowSoloDebut",
+      "url": "https://x.com/search?q=%23AvenidaBrasil2",
       "politico": false
     },
     {
-      "nome": "Kitty",
-      "volume": 127341,
-      "url": "https://x.com/search?q=Kitty",
+      "nome": "Jake Paul",
+      "volume": 114292,
+      "url": "https://x.com/search?q=Jake%20Paul",
       "politico": false
     },
     {
-      "nome": "LEE KNOW TRACKLIST FOR KNOW",
+      "nome": "#PreparationIsUrgent",
       "volume": null,
-      "url": "https://x.com/search?q=LEE%20KNOW%20TRACKLIST%20FOR%20KNOW",
+      "url": "https://x.com/search?q=%23PreparationIsUrgent",
       "politico": false
     },
     {
-      "nome": "Lucas Ramon",
+      "nome": "#LoungeDasBlogueiras",
       "volume": null,
-      "url": "https://x.com/search?q=Lucas%20Ramon",
+      "url": "https://x.com/search?q=%23LoungeDasBlogueiras",
+      "politico": false
+    },
+    {
+      "nome": "Gula Gula",
+      "volume": null,
+      "url": "https://x.com/search?q=Gula%20Gula",
+      "politico": false
+    },
+    {
+      "nome": "Fiz 2",
+      "volume": null,
+      "url": "https://x.com/search?q=Fiz%202",
+      "politico": false
+    },
+    {
+      "nome": "Chester",
+      "volume": 16526,
+      "url": "https://x.com/search?q=Chester",
       "politico": false
     },
     {
@@ -2312,57 +2223,75 @@
       "politico": false
     },
     {
-      "nome": "fonseca",
-      "volume": 14074,
-      "url": "https://x.com/search?q=fonseca",
-      "politico": false
-    },
-    {
-      "nome": "Pastel",
-      "volume": 22470,
-      "url": "https://x.com/search?q=Pastel",
-      "politico": false
-    },
-    {
-      "nome": "NO LONGER A LITTLE BOY",
-      "volume": 32647,
-      "url": "https://x.com/search?q=NO%20LONGER%20A%20LITTLE%20BOY",
-      "politico": false
-    },
-    {
-      "nome": "Michaela",
-      "volume": 12459,
-      "url": "https://x.com/search?q=Michaela",
-      "politico": false
-    },
-    {
-      "nome": "Sea of Stars",
+      "nome": "Gramado",
       "volume": null,
-      "url": "https://x.com/search?q=Sea%20of%20Stars",
+      "url": "https://x.com/search?q=Gramado",
       "politico": false
     },
     {
-      "nome": "Akin",
-      "volume": 35910,
-      "url": "https://x.com/search?q=Akin",
+      "nome": "Ben 10",
+      "volume": 12762,
+      "url": "https://x.com/search?q=Ben%2010",
       "politico": false
     },
     {
-      "nome": "Chester",
-      "volume": 13409,
-      "url": "https://x.com/search?q=Chester",
+      "nome": "Gonet",
+      "volume": 18620,
+      "url": "https://x.com/search?q=Gonet",
+      "politico": true
+    },
+    {
+      "nome": "Palestina",
+      "volume": 43824,
+      "url": "https://x.com/search?q=Palestina",
       "politico": false
     },
     {
-      "nome": "Pedro Lima",
+      "nome": "Texans",
+      "volume": 16158,
+      "url": "https://x.com/search?q=Texans",
+      "politico": false
+    },
+    {
+      "nome": "Heineken",
       "volume": null,
-      "url": "https://x.com/search?q=Pedro%20Lima",
+      "url": "https://x.com/search?q=Heineken",
       "politico": false
     },
     {
-      "nome": "Abner",
+      "nome": "Merry Xmas",
+      "volume": 193906,
+      "url": "https://x.com/search?q=Merry%20Xmas",
+      "politico": false
+    },
+    {
+      "nome": "Beats",
+      "volume": 62914,
+      "url": "https://x.com/search?q=Beats",
+      "politico": false
+    },
+    {
+      "nome": "Rabanada",
+      "volume": 12014,
+      "url": "https://x.com/search?q=Rabanada",
+      "politico": false
+    },
+    {
+      "nome": "Missa",
       "volume": null,
-      "url": "https://x.com/search?q=Abner",
+      "url": "https://x.com/search?q=Missa",
+      "politico": false
+    },
+    {
+      "nome": "Santa",
+      "volume": 946692,
+      "url": "https://x.com/search?q=Santa",
+      "politico": false
+    },
+    {
+      "nome": "Natais",
+      "volume": null,
+      "url": "https://x.com/search?q=Natais",
       "politico": false
     }
   ],
