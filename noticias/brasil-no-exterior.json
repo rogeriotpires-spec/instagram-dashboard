@@ -1,6 +1,15 @@
 {
-  "atualizado": "2026-12-24T18:49:50.800797+00:00",
+  "atualizado": "2026-12-25T00:18:46.550793+00:00",
   "items": [
+    {
+      "titulo_original": "Brazil Amazon lakes are drying amid El Niño-fueled drought, researchers say",
+      "veiculo": "Reuters",
+      "pais": "Reino Unido",
+      "tema": "Meio ambiente",
+      "publicado_em": "2026-12-24T21:14:25+00:00",
+      "url": "https://www.reuters.com/business/environment/brazil-amazon-lakes-are-drying-amid-el-nio-fueled-drought-researchers-say-2026-12-24/",
+      "titulo": "Lagos da Amazônia brasileira estão secando em meio à seca causada pelo El Niño, dizem pesquisadores"
+    },
     {
       "titulo_original": "U.S. and Brazil end diplomatic standoff with deal on ambassador visas",
       "veiculo": "The Washington Post",
@@ -24,7 +33,14 @@
       "tema": "Meio ambiente",
       "publicado_em": "2026-12-24T15:11:00+00:00",
       "url": "https://www.lanacion.com.ar/el-mundo/brasil-vive-una-navidad-con-fenomenos-climaticos-extremos-y-una-ola-de-calor-sofocante-en-rio-de-nid24122026/",
-      "titulo": "Brasil vive um Natal com fenômenos climáticos extremos e uma onda de calor sufocante no Rio de Janeiro"
+      "titulo": "Brasil vive um Natal com fenômenos climáticos extremos e uma onda de calor sufocante no Rio de Janeiro",
+      "resumo": "Autoridades do Rio de Janeiro suspenderam todas as atividades ao ar livre que representem risco à saúde devido a uma onda de calor sufocante durante um Natal com fenômenos climáticos extremos.",
+      "fontes_resumo": [
+        {
+          "name": "La Nación",
+          "url": "https://www.lanacion.com.ar/el-mundo/brasil-vive-una-navidad-con-fenomenos-climaticos-extremos-y-una-ola-de-calor-sofocante-en-rio-de-nid24122026/"
+        }
+      ]
     },
     {
       "titulo_original": "La policía de Brasil desarticula un grupo que pretendía atentar durante la toma de posesión de Lula el 5 de enero",
@@ -135,15 +151,6 @@
       "publicado_em": "2026-12-23T16:40:33+00:00",
       "url": "https://www.bloomberg.com/news/articles/2026-12-23/brazil-police-accuse-ex-minister-guedes-of-crimes-tied-to-crypto",
       "titulo": "Polícia do Brasil acusa ex-ministro Guedes de crimes ligados a criptomoedas"
-    },
-    {
-      "titulo_original": "Brésil : une opération de police menée contre un réseau soupçonné de planifier des attaques à Brasília",
-      "veiculo": "Le Figaro",
-      "pais": "França",
-      "tema": "Segurança pública",
-      "publicado_em": "2026-12-23T15:16:44+00:00",
-      "url": "https://www.lefigaro.fr/international/bresil-une-operation-de-police-menee-contre-un-reseau-soupconne-de-planifier-des-attaques-a-brasilia-20261223",
-      "titulo": "Brasil: operação policial contra rede suspeita de planejar ataques em Brasília"
     }
   ],
   "cards": [
@@ -206,6 +213,34 @@
         {
           "name": "The Washington Post",
           "url": "https://www.washingtonpost.com/world/2026/12/24/us-brazil-end-diplomatic-standoff-with-deal-ambassador-visas/"
+        }
+      ]
+    },
+    {
+      "id": "brasil-no-exterior-f5b2b2429f1bd027",
+      "segment": "brasil-no-exterior",
+      "title": "Brasil vive um Natal com fenômenos climáticos extremos e uma onda de calor sufocante no Rio de Janeiro",
+      "summary": "Autoridades do Rio de Janeiro suspenderam todas as atividades ao ar livre que representem risco à saúde devido a uma onda de calor sufocante durante um Natal com fenômenos climáticos extremos.",
+      "scores": {
+        "cobertura": 2.0,
+        "destaque": 5,
+        "persistencia": 4,
+        "peso_voce": 6
+      },
+      "score": 4.1,
+      "outlets": [
+        {
+          "name": "La Nación",
+          "url": "https://www.lanacion.com.ar/el-mundo/brasil-vive-una-navidad-con-fenomenos-climaticos-extremos-y-una-ola-de-calor-sofocante-en-rio-de-nid24122026/",
+          "camp": "internacional",
+          "pais": "Argentina"
+        }
+      ],
+      "latest_source_at": "2026-12-24T15:11:00+00:00",
+      "fontes_resumo": [
+        {
+          "name": "La Nación",
+          "url": "https://www.lanacion.com.ar/el-mundo/brasil-vive-una-navidad-con-fenomenos-climaticos-extremos-y-una-ola-de-calor-sofocante-en-rio-de-nid24122026/"
         }
       ]
     }
@@ -1681,6 +1716,98 @@
           {
             "name": "The Washington Post",
             "url": "https://www.washingtonpost.com/world/2026/12/24/us-brazil-end-diplomatic-standoff-with-deal-ambassador-visas/"
+          }
+        ]
+      }
+    ],
+    "2026-12-24-19h": [
+      {
+        "id": "brasil-no-exterior-624021eee0a1d34e",
+        "segment": "brasil-no-exterior",
+        "title": "O que saber sobre os principais ministros brasileiros que estão moldando o próximo gabinete de Lula",
+        "summary": "O Brasil anunciou cinco nomeações-chave para o gabinete que delineiam as prioridades políticas da próxima administração de Lula.",
+        "scores": {
+          "cobertura": 3.5,
+          "destaque": 6,
+          "persistencia": 4,
+          "peso_voce": 10
+        },
+        "score": 5.7,
+        "outlets": [
+          {
+            "name": "La Nación",
+            "url": "https://www.lanacion.com.ar/usa/what-to-know-about-the-key-brazilian-ministers-shaping-lulas-next-cabinet-nid23122026/",
+            "camp": "internacional",
+            "pais": "Argentina"
+          },
+          {
+            "name": "Associated Press",
+            "url": "https://apnews.com/article/brazil-lula-cabinet-trabuco-alckmin-santana-costa-5b020411dcbc43422a86ef2f425bb062",
+            "camp": "internacional",
+            "pais": "Estados Unidos"
+          }
+        ],
+        "latest_source_at": "2026-12-23T22:30:00+00:00",
+        "fontes_resumo": [
+          {
+            "name": "La Nación",
+            "url": "https://www.lanacion.com.ar/usa/what-to-know-about-the-key-brazilian-ministers-shaping-lulas-next-cabinet-nid23122026/"
+          }
+        ]
+      },
+      {
+        "id": "brasil-no-exterior-bd40509b71897715",
+        "segment": "brasil-no-exterior",
+        "title": "EUA e Brasil encerram impasse diplomático com acordo sobre vistos de embaixadores",
+        "summary": "EUA e Brasil encerram impasse diplomático sobre vistos de embaixadores, resolvendo uma disputa que tensionava as relações entre os dois maiores países das Américas.",
+        "scores": {
+          "cobertura": 2.0,
+          "destaque": 5,
+          "persistencia": 4,
+          "peso_voce": 6
+        },
+        "score": 4.1,
+        "outlets": [
+          {
+            "name": "The Washington Post",
+            "url": "https://www.washingtonpost.com/world/2026/12/24/us-brazil-end-diplomatic-standoff-with-deal-ambassador-visas/",
+            "camp": "internacional",
+            "pais": "Estados Unidos"
+          }
+        ],
+        "latest_source_at": "2026-12-24T15:47:51+00:00",
+        "fontes_resumo": [
+          {
+            "name": "The Washington Post",
+            "url": "https://www.washingtonpost.com/world/2026/12/24/us-brazil-end-diplomatic-standoff-with-deal-ambassador-visas/"
+          }
+        ]
+      },
+      {
+        "id": "brasil-no-exterior-f5b2b2429f1bd027",
+        "segment": "brasil-no-exterior",
+        "title": "Brasil vive um Natal com fenômenos climáticos extremos e uma onda de calor sufocante no Rio de Janeiro",
+        "summary": "Autoridades do Rio de Janeiro suspenderam todas as atividades ao ar livre que representem risco à saúde devido a uma onda de calor sufocante durante um Natal com fenômenos climáticos extremos.",
+        "scores": {
+          "cobertura": 2.0,
+          "destaque": 5,
+          "persistencia": 4,
+          "peso_voce": 6
+        },
+        "score": 4.1,
+        "outlets": [
+          {
+            "name": "La Nación",
+            "url": "https://www.lanacion.com.ar/el-mundo/brasil-vive-una-navidad-con-fenomenos-climaticos-extremos-y-una-ola-de-calor-sofocante-en-rio-de-nid24122026/",
+            "camp": "internacional",
+            "pais": "Argentina"
+          }
+        ],
+        "latest_source_at": "2026-12-24T15:11:00+00:00",
+        "fontes_resumo": [
+          {
+            "name": "La Nación",
+            "url": "https://www.lanacion.com.ar/el-mundo/brasil-vive-una-navidad-con-fenomenos-climaticos-extremos-y-una-ola-de-calor-sofocante-en-rio-de-nid24122026/"
           }
         ]
       }
