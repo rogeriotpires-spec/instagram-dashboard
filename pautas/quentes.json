@@ -1,6 +1,73 @@
 {
   "alerts": [
     {
+      "time": "2026-12-26T17:55:36-03:00",
+      "published": "2026-12-26T15:02:36-03:00",
+      "title": "Justiça determina que Light restabeleça energia no Rio com multa diária de R$ 500 mil",
+      "fact": "Devido ao calor extremo no Rio de Janeiro, a Justiça concedeu liminar obrigando a Light a restabelecer o fornecimento de energia em até 24 horas. Caso a concessionária descumpra a decisão, será aplicada multa diária de R$ 500 mil. A medida visa proteger os consumidores diante do nível máximo de calor registrado na cidade.",
+      "sources": [
+        {
+          "name": "Agência Brasil",
+          "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/acao-manda-restabelecer-fornecimento-de-energia-consumidores-no-rio"
+        },
+        {
+          "name": "Poder360",
+          "url": "https://www.poder360.com.br/poder-justica/justica-manda-restabelecer-energia-a-consumidores-no-rio/"
+        }
+      ],
+      "suggestion": "Roteiro para teleprompter, edição das 20h",
+      "hook": "Justiça pressiona Light a agir rápido para garantir energia no Rio em meio à onda de calor.",
+      "script": "A Justiça do Rio determinou que a Light restabeleça o fornecimento de energia em até 24 horas, sob pena de multa diária de R$ 500 mil. A decisão vem diante do calor extremo que atinge a cidade, com nível 5, o mais alto da escala municipal. A população não pode ficar à mercê da falta de energia em um momento tão crítico. Você acha que a Light vai cumprir a ordem a tempo?",
+      "timeline": {
+        "rende": "alto",
+        "angle": "Enquadramento favorável à atuação da Justiça para proteger consumidores no Rio diante da crise de energia."
+      },
+      "image_prompt": "Crie uma ilustração editorial vertical 4:5 (1080x1350), estilo charge política em HQ / graphic novel, traço de nanquim marcado, hachuras e sombreamento chapado, paleta quente e dessaturada. Aparecem um juiz com expressão firme e um técnico da Light preocupado, ao fundo postes e fios de energia com faíscas. No alto, texto branco e pesado: \"Justiça manda Light restabelecer energia no Rio\". Em quadro vermelho, no meio: \"Multa diária de R$ 500 mil\". No rodapé, centralizado, em letras pequenas e discretas: \"Siga\" + ícone do Instagram + \"@rogerrio\" + ícone do X + \"@rogerrioX\". Se não puder retratar essas pessoas, use silhuetas reconhecíveis pelo contexto e mantenha o resto da composição."
+    },
+    {
+      "time": "2026-12-26T17:55:36-03:00",
+      "published": "2026-12-26T16:02:09-03:00",
+      "title": "Lar de idosos que pegou fogo e matou 14 em SC corre risco de desabamento",
+      "fact": "Após o incêndio que matou 14 idosos em Santa Catarina, a estrutura do lar de idosos está ameaçada de desabamento. A prefeitura e a polícia têm 24 horas para prestar informações sobre o caso, enquanto o Ministério Público acompanha a assistência aos sobreviventes. Cilindros de oxigênio podem ter agravado a propagação do fogo.",
+      "sources": [
+        {
+          "name": "BandNews",
+          "url": "https://www.band.com.br/nacional/sc/lar-de-idosos-que-pegou-fogo-e-matou-14-em-sc-corre-risco-de-desabamento"
+        },
+        {
+          "name": "ND Mais",
+          "url": "https://ndmais.com.br/seguranca/lar-de-idosos-que-pegou-fogo-e-matou-14-pessoas-quebra-silencio-e-se-pronuncia-sobre-tragedia-imensa-dor/"
+        }
+      ],
+      "suggestion": "Roteiro para teleprompter, edição das 20h",
+      "hook": "Tragédia em lar de idosos em SC expõe riscos estruturais e falhas na segurança.",
+      "script": "O lar de idosos que sofreu um incêndio fatal em Santa Catarina, deixando 14 mortos, agora corre risco de desabamento. Autoridades locais têm 24 horas para prestar esclarecimentos sobre o caso. Equipamentos como cilindros de oxigênio podem ter contribuído para a propagação do fogo. É hora de cobrar rigor na fiscalização para evitar novas tragédias. Como evitar que situações assim se repitam?",
+      "timeline": {
+        "rende": "alto",
+        "angle": "Enquadramento que destaca a necessidade de responsabilidade e fiscalização para proteger idosos e evitar tragédias."
+      },
+      "image_prompt": "Crie uma ilustração editorial vertical 4:5 (1080x1350), estilo charge política em HQ / graphic novel, traço de nanquim marcado, hachuras e sombreamento chapado, paleta quente e dessaturada. Aparecem bombeiros e policiais em frente a um prédio com sinais de risco de desabamento, com fumaça ao fundo. No alto, texto branco e pesado: \"Lar de idosos em SC corre risco de desabamento\". Em quadro amarelo, no meio: \"14 mortos no incêndio\". No rodapé, centralizado, em letras pequenas e discretas: \"Siga\" + ícone do Instagram + \"@rogerrio\" + ícone do X + \"@rogerrioX\". Se não puder retratar essas pessoas, use silhuetas reconhecíveis pelo contexto e mantenha o resto da composição."
+    },
+    {
+      "time": "2026-12-26T17:55:36-03:00",
+      "published": "2026-12-26T15:20:36-03:00",
+      "title": "Perdão de dívidas do MEI beneficiará cerca de 4 milhões em 2027",
+      "fact": "O governo anunciou o perdão de dívidas para microempreendedores individuais (MEI), que zerará débitos acumulados até 2026. A medida deve beneficiar aproximadamente 4 milhões de contribuintes, facilitando a regularização fiscal e incentivando a formalização e o empreendedorismo no país.",
+      "sources": [
+        {
+          "name": "InfoMoney",
+          "url": "https://www.infomoney.com.br/minhas-financas/perdao-de-dividas-do-mei-veja-quais-debitos-serao-zerados-em-2027/"
+        }
+      ],
+      "suggestion": "Post para redes sociais e texto para stories, manhã de domingo",
+      "hook": "Perdão de dívidas do MEI é alívio para milhões e estímulo à economia formal.",
+      "script": "O governo vai zerar as dívidas acumuladas pelos microempreendedores individuais até 2026. Cerca de 4 milhões de MEIs serão beneficiados com essa medida que facilita a regularização fiscal e incentiva o empreendedorismo. Uma iniciativa que fortalece a economia e valoriza quem trabalha duro para crescer. Você conhece algum MEI que vai aproveitar essa oportunidade?",
+      "timeline": {
+        "rende": "médio",
+        "angle": "Apresentar a medida como avanço para o empreendedorismo e a economia formal, alinhado à agenda da direita conservadora."
+      }
+    },
+    {
       "time": "2026-12-24T17:55:38-03:00",
       "published": "2026-12-24T15:21:38-03:00",
       "title": "PGR pede que Fachin reassuma relatoria do caso Master no STF e alerta para risco de anulação das investigações",
@@ -638,75 +705,6 @@
       "timeline": {
         "rende": "médio",
         "angle": "economia e política fiscal com foco na responsabilidade e articulação"
-      }
-    },
-    {
-      "time": "2026-11-29T23:14:47-03:00",
-      "published": "2026-11-29T23:01:02-03:00",
-      "title": "Inmet emite alerta de perigo para chuvas intensas no Rio de Janeiro",
-      "fact": "O Instituto Nacional de Meteorologia (Inmet) emitiu aviso de perigo para chuvas intensas no Rio de Janeiro, São Paulo e Minas Gerais. A previsão indica volumes entre 50 e 100 milímetros por dia, com risco de alagamentos, deslizamentos de encostas e transbordamentos de rios. A população deve ficar atenta e tomar precauções diante do cenário de chuvas fortes.",
-      "sources": [
-        {
-          "name": "Jovem Pan",
-          "url": "https://jovempan.com.br/brasil/inmet-emite-aviso-de-perigo-para-chuvas-intensas-em-sp-mg-e-rj/"
-        },
-        {
-          "name": "Meia Hora",
-          "url": "https://www.meiahora.com.br/geral/2026/11/7326957-inmet-emite-alerta-de-perigo-para-chuvas-intensas-em-sao-paulo-minas-gerais-e-rio-de-janeiro.html"
-        }
-      ],
-      "suggestion": "slide para redes sociais, publicação imediata",
-      "hook": "Alerta de chuvas intensas no Rio de Janeiro: prepare-se para o risco de alagamentos e deslizamentos",
-      "script": "O Inmet emitiu um alerta de perigo para chuvas intensas no Rio de Janeiro, com previsão de até 100 milímetros por dia. O risco de alagamentos e deslizamentos de encostas exige atenção redobrada da população. Você já está preparado para enfrentar essa situação? Compartilhe essa informação e fique seguro.",
-      "timeline": {
-        "rende": "alto",
-        "angle": "alerta de segurança pública e prevenção de desastres naturais"
-      },
-      "image_prompt": "Crie uma ilustração editorial vertical 4:5 (1080x1350), estilo charge política em HQ / graphic novel, traço de nanquim marcado, hachuras e sombreamento chapado, paleta quente e dessaturada. Apresente um personagem público do governo estadual do Rio de Janeiro em pose de alerta, expressão séria, apontando para um mapa do estado com áreas destacadas em vermelho indicando risco de chuva intensa. Fundo com textura escura e elementos simbólicos do Rio, como o Cristo Redentor ao fundo. Texto no alto em letras brancas: \"Alerta de Chuvas Intensas no RJ\". Em quadro amarelo, número \"50 a 100 mm/dia\". No rodapé, centralizado, em letras pequenas e discretas: \"Siga\" + ícone do Instagram + \"@rogerrio\" + ícone do X + \"@rogerrioX\". Se não puder retratar essas pessoas, use silhuetas reconhecíveis pelo contexto e mantenha o resto da composição."
-    },
-    {
-      "time": "2026-11-05T22:10:38-03:00",
-      "published": "2026-11-05T20:53:00-03:00",
-      "title": "Lula chama Flávio Bolsonaro de \"pé-frio\" em live com Janones e diz que ele terá de voltar ao Brasil",
-      "fact": "Em live no YouTube com o deputado André Janones, nesta quinta-feira (5), Lula ironizou a ida de Flávio Bolsonaro aos Estados Unidos e a ligou à derrota republicana nas eleições legislativas americanas: \"Chegou nos EUA, o Trump perdeu\". O presidente também disse que Flávio \"vai ter que voltar pro Brasil pra responder os processos que tem\" e prometeu expor ações do senador e de um advogado. Flávio não havia respondido até a publicação das matérias.",
-      "sources": [
-        {
-          "name": "Metrópoles",
-          "url": "https://metropoles.com/brasil/em-live-lula-chama-flavio-de-pe-frio-chegou-nos-eua-o-trump-perdeu"
-        },
-        {
-          "name": "O Tempo",
-          "url": "https://www.otempo.com.br/politica/governo/2026/11/5/lula-sobre-flavio-bolsonaro-vai-ter-que-voltar-pro-brasil-pra-responder-os-processos-que-tem"
-        }
-      ],
-      "suggestion": "Story com enquete hoje à noite e reel curto amanhã às 8h, com a reação ao tom de deboche do presidente.",
-      "hook": "O presidente passou a live inteira zombando de Flávio. Era esse o assunto do país?",
-      "script": "Lula abriu uma live com o Janones para zombar de Flávio Bolsonaro. Chamou o senador de pé-frio e disse que, quando ele chegou aos Estados Unidos, o Trump perdeu. Um presidente da República, em vez de falar de preço, de segurança e de emprego, gasta a noite fazendo piada com o principal adversário. E ainda promete expor ações do senador. Você acha que isso é postura de presidente? Responde aqui nos comentários.",
-      "timeline": {
-        "rende": "medio",
-        "angle": "Lula usa live com Janones para ironizar Flávio Bolsonaro, chamado de pé-frio, e diz que ele terá de voltar ao Brasil."
-      }
-    },
-    {
-      "time": "2026-11-03T15:41:52-03:00",
-      "title": "Defesa de Flávio pede ao STF a devolução dos passaportes e o afastamento de Moraes do inquérito",
-      "fact": "A defesa de Flávio Bolsonaro recorreu ao STF para derrubar as medidas cautelares de Alexandre de Moraes e enviou ao presidente da corte, Edson Fachin, pedido de impedimento ou suspeição do ministro, com transferência do caso para André Mendonça. Os advogados afirmam que o Santander informou que Flávio não era titular nem usuário de contas das empresas do grupo Alcazar e que a informação foi juntada ao processo mais de dez horas antes do pedido da PF. Os recursos tramitam sob sigilo e não há decisão.",
-      "sources": [
-        {
-          "name": "O Tempo",
-          "url": "https://www.otempo.com.br/politica/congresso/2026/11/2/flavio-bolsonaro-recorre-ao-stf-contra-apreensao-de-passaportes"
-        },
-        {
-          "name": "Imirante",
-          "url": "https://imirante.com/noticias/brasil/2026/11/03/ipolitica-flavio-bolsonaro-pede-devolucao-passaportes-afastamento-moraes-investigacao"
-        }
-      ],
-      "suggestion": "Reel curto hoje às 19h30 e story com enquete em seguida, com foco no documento do Santander e no pedido de imparcialidade.",
-      "hook": "O banco disse que Flávio não era dono das contas. Isso chegou à decisão de Moraes?",
-      "script": "O Santander informou ao STF que Flávio Bolsonaro não era titular nem usuário das contas das empresas Alcazar. Segundo a defesa, essa informação já estava no processo mais de dez horas antes de a PF pedir o cancelamento do passaporte. Agora os advogados pedem que Moraes saia do caso e que a investigação vá para André Mendonça. É um pedido de imparcialidade, e quem decide é o presidente do STF. Você acha que Moraes deveria deixar esse inquérito? Responde aqui nos comentários.",
-      "timeline": {
-        "rende": "medio",
-        "angle": "Defesa de Flávio pede ao STF a saída de Moraes do inquérito e cita informação do Santander juntada antes do pedido da PF."
       }
     }
   ]
