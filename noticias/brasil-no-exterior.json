@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-26T20:10:19.398295+00:00",
+  "atualizado": "2026-12-26T23:42:43.391835+00:00",
   "items": [
     {
       "titulo_original": "Un incendio en un geriátrico de Brasil dejó al menos 14 muertos y 8 heridos en plena Navidad",
@@ -35,6 +35,15 @@
         }
       ],
       "outras_fontes": [
+        {
+          "titulo_original": "Un incendio en una residencia de ancianos deja 14 muertos en el sur de Brasil",
+          "veiculo": "El País",
+          "pais": "Espanha",
+          "tema": "Meio ambiente",
+          "publicado_em": "2026-12-26T19:08:43+00:00",
+          "url": "https://elpais.com/america/2026-12-26/un-incendio-en-una-residencia-de-ancianos-deja-14-muertos-en-el-sur-de-brasil.html",
+          "titulo": "Um incêndio em uma residência de idosos deixa 14 mortos no sul do Brasil"
+        },
         {
           "titulo_original": "Incendio en residencia de ancianos deja 14 muertos en Brasil; rescatan a 10 personas con vida",
           "veiculo": "El Universal",
@@ -107,15 +116,6 @@
       "publicado_em": "2026-12-25T21:00:27+00:00",
       "url": "https://www.clarin.com/mundo/brasil-lula-da-silva-reconoce-elevado-costo-vida-desafio-inseguridad_0_re8chfKrmK.html",
       "titulo": "Brasil: Lula da Silva reconhece o elevado custo de vida e o desafio da insegurança"
-    },
-    {
-      "titulo_original": "Brazil Amazon lakes are drying amid El Niño-fueled drought, researchers say",
-      "veiculo": "Reuters",
-      "pais": "Reino Unido",
-      "tema": "Meio ambiente",
-      "publicado_em": "2026-12-24T21:14:25+00:00",
-      "url": "https://www.reuters.com/business/environment/brazil-amazon-lakes-are-drying-amid-el-nio-fueled-drought-researchers-say-2026-12-24/",
-      "titulo": "Lagos da Amazônia brasileira estão secando em meio à seca causada pelo El Niño, dizem pesquisadores"
     }
   ],
   "cards": [
@@ -125,16 +125,22 @@
       "title": "Pelo menos 14 mortos e oito feridos em incêndio em residência de idosos no sul do Brasil",
       "summary": "Um incêndio em uma residência de idosos em Porto Belo, sul do Brasil, causou pelo menos 14 mortes e oito feridos; os bombeiros controlaram as chamas e continuam buscas entre os escombros.",
       "scores": {
-        "cobertura": 7.0,
+        "cobertura": 8.0,
         "destaque": 8,
         "persistencia": 4,
         "peso_voce": 6
       },
-      "score": 6.5,
+      "score": 6.8,
       "outlets": [
         {
           "name": "El Mundo",
           "url": "https://www.elmundo.es/internacional/2026/12/26/6b2f8f75e9cf4a4e218b45a5.html",
+          "camp": "internacional",
+          "pais": "Espanha"
+        },
+        {
+          "name": "El País",
+          "url": "https://elpais.com/america/2026-12-26/un-incendio-en-una-residencia-de-ancianos-deja-14-muertos-en-el-sur-de-brasil.html",
           "camp": "internacional",
           "pais": "Espanha"
         },
@@ -163,7 +169,7 @@
           "pais": "Argentina"
         }
       ],
-      "latest_source_at": "2026-12-26T14:57:28+00:00",
+      "latest_source_at": "2026-12-26T19:08:43+00:00",
       "fontes_resumo": [
         {
           "name": "El Mundo",
@@ -1982,16 +1988,22 @@
         "title": "Pelo menos 14 mortos e oito feridos em incêndio em residência de idosos no sul do Brasil",
         "summary": "Um incêndio em uma residência de idosos em Porto Belo, sul do Brasil, causou pelo menos 14 mortes e oito feridos; os bombeiros controlaram as chamas e continuam buscas entre os escombros.",
         "scores": {
-          "cobertura": 7.0,
+          "cobertura": 8.0,
           "destaque": 8,
           "persistencia": 4,
           "peso_voce": 6
         },
-        "score": 6.5,
+        "score": 6.8,
         "outlets": [
           {
             "name": "El Mundo",
             "url": "https://www.elmundo.es/internacional/2026/12/26/6b2f8f75e9cf4a4e218b45a5.html",
+            "camp": "internacional",
+            "pais": "Espanha"
+          },
+          {
+            "name": "El País",
+            "url": "https://elpais.com/america/2026-12-26/un-incendio-en-una-residencia-de-ancianos-deja-14-muertos-en-el-sur-de-brasil.html",
             "camp": "internacional",
             "pais": "Espanha"
           },
@@ -2020,7 +2032,7 @@
             "pais": "Argentina"
           }
         ],
-        "latest_source_at": "2026-12-26T14:57:28+00:00",
+        "latest_source_at": "2026-12-26T19:08:43+00:00",
         "fontes_resumo": [
           {
             "name": "El Mundo",
