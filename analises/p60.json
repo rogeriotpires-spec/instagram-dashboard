@@ -1,47 +1,47 @@
 {
-  "generated": "2026-12-25T05:40:36-03:00",
+  "generated": "2026-12-26T05:40:36-03:00",
   "dias": 60,
   "period": {
-    "start": "2026-10-26",
-    "end": "2026-12-24"
+    "start": "2026-10-27",
+    "end": "2026-12-25"
   },
-  "compare": "2026-08-27 a 2026-10-25",
-  "headline": "Nos últimos 60 dias, o perfil teve 18.744.628 views, queda de 43,5% comparado ao período anterior.",
+  "compare": "2026-08-28 a 2026-10-26",
+  "headline": "Nos últimos 60 dias, o perfil teve 16.521.226 views, queda de 53% em relação ao período anterior.",
   "kpis": [
     {
       "label": "Views recebidas pela conta",
-      "value": "18,74 mi",
-      "delta": "−43,5%",
+      "value": "16,52 mi",
+      "delta": "−53%",
       "dir": "down"
     },
     {
       "label": "Novos seguidores",
-      "value": "37.716",
-      "delta": "+51%",
-      "dir": "up"
+      "value": "28.358",
+      "delta": "−17,8%",
+      "dir": "down"
     },
     {
       "label": "Deixaram de seguir",
-      "value": "3.296",
-      "delta": "+220,9%",
+      "value": "3.090",
+      "delta": "+146,4%",
       "dir": "down"
     },
     {
       "label": "Compartilhamentos recebidos",
-      "value": "383 mil",
-      "delta": "−31,2%",
+      "value": "357 mil",
+      "delta": "−38,9%",
       "dir": "down"
     },
     {
       "label": "Comentários recebidos",
-      "value": "34.881",
-      "delta": "−22,6%",
+      "value": "33.933",
+      "delta": "−26,4%",
       "dir": "down"
     },
     {
-      "label": "Contas com interação por dia",
-      "value": "21.175",
-      "delta": "−36,8%",
+      "label": "Alcance médio por dia",
+      "value": "105 mil",
+      "delta": "−47,5%",
       "dir": "down"
     }
   ],
@@ -50,64 +50,61 @@
       "title": "O que funcionou",
       "status": "warn",
       "status_label": "Ajustar",
-      "diagnosis": "Reels como DhLBrKyMrXL (1.728.366 views) e DgtByxsNrri (1.075.868 views) mantiveram bom desempenho, mas a mediana geral caiu para 15.047 views.",
+      "diagnosis": "Reels continuam com mediana de 15.375 views, mas houve queda no alcance médio diário (-47,5%). Destaque para 'Prometeram picanha.' com 1.728.557 views.",
       "actions": [
-        "Mantenha a produção de reels políticos de impacto.",
-        "Aposte em temas que gerem engajamento e compartilhamentos.",
-        "Ajuste a frequência para evitar queda de interesse.",
-        "Explore formatos variados para diversificar o conteúdo."
-      ],
-      "posts": [
-        "DhLBrKyMrXL",
-        "DgtByxsNrri"
-      ]
-    },
-    {
-      "title": "O que não funcionou",
-      "status": "bad",
-      "status_label": "Atenção",
-      "diagnosis": "O alcance médio diário caiu 36,1% e as contas com interação caíram 36,8%. Houve aumento de 220,9% em contas perdidas, o que preocupa.",
-      "actions": [
-        "Revise a estratégia para recuperar alcance e engajamento.",
-        "Incentive a interação com conteúdos mais atrativos.",
-        "Analise o motivo do aumento de contas perdidas.",
-        "Teste novos formatos e horários para melhorar o desempenho."
-      ],
-      "posts": [
-        "DhLBrKyMrXL",
-        "DgtByxsNrri"
-      ]
-    },
-    {
-      "title": "Maior queda: Alcance médio diário",
-      "status": "bad",
-      "status_label": "Atenção",
-      "diagnosis": "O alcance médio diário caiu 36,1%, impactando diretamente as views e interações.",
-      "actions": [
-        "Invista em conteúdos que ampliem o alcance.",
-        "Use hashtags e parcerias para aumentar visibilidade.",
-        "Aposte em reels com temas atuais e polêmicos.",
-        "Monitore o desempenho para ajustar a estratégia."
+        "Manter foco em reels com temas políticos.",
+        "Ajustar frequência para melhorar alcance.",
+        "Investir em conteúdos que gerem compartilhamentos.",
+        "Monitorar horários de postagem."
       ],
       "posts": [
         "DhLBrKyMrXL"
       ]
     },
     {
-      "title": "Maior aumento: Novos seguidores",
-      "status": "good",
-      "status_label": "Repetir",
-      "diagnosis": "Houve aumento de 51% em novos seguidores, indicando que alguns conteúdos continuam atraindo público.",
+      "title": "O que não funcionou",
+      "status": "bad",
+      "status_label": "Ajustar",
+      "diagnosis": "Queda de 44,4% nas contas com interação média diária e aumento de 146,4% em seguidores perdidos. Posts com zero views indicam falhas.",
       "actions": [
-        "Continue produzindo conteúdos que gerem seguidores.",
-        "Use chamadas para seguir o perfil.",
-        "Explore temas de opinião e bastidores para atrair seguidores.",
-        "Analise os posts que geraram mais seguidores para replicar."
+        "Revisar conteúdo para evitar perda de seguidores.",
+        "Corrigir problemas técnicos em posts com zero views.",
+        "Aumentar engajamento para reduzir perdas.",
+        "Analisar feedbacks negativos para ajustes."
       ],
       "posts": [
-        "DfBOEyBsDWf",
-        "DgFjjHAt7c_",
-        "DhJOTHPNwx_"
+        "DhQV4uDNYMu",
+        "DhTHWvdBVjG"
+      ]
+    },
+    {
+      "title": "Maior queda: Views",
+      "status": "bad",
+      "status_label": "Ajustar",
+      "diagnosis": "Views caíram 53%, impactando todas as métricas de engajamento e alcance.",
+      "actions": [
+        "Criar conteúdos mais atrativos e atuais.",
+        "Aumentar frequência de posts nos horários de pico.",
+        "Investir em reels com maior potencial viral.",
+        "Analisar concorrentes para identificar tendências."
+      ],
+      "posts": [
+        "DhLBrKyMrXL"
+      ]
+    },
+    {
+      "title": "Maior crescimento: Compartilhamentos",
+      "status": "warn",
+      "status_label": "Ajustar",
+      "diagnosis": "Compartilhamentos caíram 38,9%, mas mediana de 236 por reel indica potencial para recuperação.",
+      "actions": [
+        "Incentivar compartilhamentos com chamadas diretas.",
+        "Criar conteúdos que provoquem reações.",
+        "Apostar em temas polêmicos e atuais.",
+        "Monitorar posts com maior compartilhamento."
+      ],
+      "posts": [
+        "DhLBrKyMrXL"
       ]
     }
   ]

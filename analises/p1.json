@@ -1,17 +1,17 @@
 {
-  "generated": "2026-12-25T05:40:36-03:00",
+  "generated": "2026-12-26T05:40:36-03:00",
   "dias": 1,
   "period": {
-    "start": "2026-12-24",
-    "end": "2026-12-24"
+    "start": "2026-12-25",
+    "end": "2026-12-25"
   },
   "compare": "média dos 7 dias anteriores",
-  "headline": "No dia 24/12, o Instagram teve 127.398 views, queda de 77,5% em relação à média da semana anterior.",
+  "headline": "No dia 25/12, o Instagram teve 101.224 views, queda de 81,1% em relação à média da semana anterior.",
   "kpis": [
     {
       "label": "Views recebidas pela conta",
-      "value": "127 mil",
-      "delta": "−77,5%",
+      "value": "101 mil",
+      "delta": "−81,1%",
       "dir": "down"
     },
     {
@@ -28,84 +28,82 @@
     },
     {
       "label": "Compartilhamentos recebidos",
-      "value": "1.143",
-      "delta": "−89,3%",
+      "value": "1.554",
+      "delta": "−85%",
       "dir": "down"
     },
     {
       "label": "Comentários recebidos",
-      "value": "301",
-      "delta": "−53,3%",
+      "value": "113",
+      "delta": "−81,5%",
       "dir": "down"
     },
     {
       "label": "Alcance médio por dia",
-      "value": "31.622",
-      "delta": "−90,3%",
+      "value": "38.102",
+      "delta": "−87,8%",
       "dir": "down"
     }
   ],
   "cards": [
     {
       "title": "O que funcionou",
-      "status": "warn",
+      "status": "bad",
       "status_label": "Ajustar",
-      "diagnosis": "Os dois reels publicados tiveram mediana de 6.316 views, com destaque para o post DhVtAfENyHK que alcançou 10.298 views e 194 compartilhamentos. Apesar da queda geral, o conteúdo político ainda atrai engajamento.",
+      "diagnosis": "Houve apenas 1 publicação, um reel com 1.359 views, 14 compartilhamentos e 5 comentários. O alcance médio diário caiu 87,8%.",
       "actions": [
-        "Continue investindo em reels com temas políticos relevantes.",
-        "Aposte em horários com maior audiência, como 14h.",
-        "Explore formatos que gerem mais compartilhamentos.",
-        "Analise o conteúdo dos reels para entender o que gerou mais comentários."
+        "Aumentar a frequência de posts no dia para melhorar o alcance.",
+        "Investir em conteúdos mais engajadores para aumentar compartilhamentos e comentários.",
+        "Analisar horários de postagem para otimizar alcance.",
+        "Evitar dias com baixa atividade sem publicações relevantes."
       ],
       "posts": [
-        "DhVtAfENyHK",
-        "DhWlqihMOAs"
+        "DhX-MnntgvZ"
       ]
     },
     {
       "title": "O que não funcionou",
       "status": "bad",
-      "status_label": "Atenção",
-      "diagnosis": "Houve queda acentuada no alcance médio diário (-90,3%) e nas interações (-77,6%). Shares caíram 89,3% e saves 81,4%, indicando menor engajamento geral no dia.",
+      "status_label": "Ajustar",
+      "diagnosis": "Queda forte em todas as métricas: shares -85%, comments -81,5%, saves -81,6%, alcance médio -87,8%. O único post teve engajamento baixo para o histórico.",
       "actions": [
-        "Evite publicar em dias com menor alcance esperado.",
-        "Revise a estratégia para aumentar o alcance e engajamento.",
-        "Teste diferentes horários e formatos para melhorar a performance.",
-        "Incentive a interação com chamadas para ação mais claras."
+        "Revisar conteúdo para evitar temas pouco atrativos em datas especiais.",
+        "Planejar posts antecipados para datas comemorativas.",
+        "Monitorar concorrentes para entender tendências.",
+        "Testar formatos diferentes para aumentar interesse."
       ],
       "posts": [
-        "DhVtAfENyHK",
-        "DhWlqihMOAs"
+        "DhX-MnntgvZ"
       ]
     },
     {
       "title": "Maior queda: Alcance médio diário",
       "status": "bad",
-      "status_label": "Atenção",
-      "diagnosis": "O alcance médio diário caiu 90,3%, impactando diretamente as views e interações. Isso reflete menor exposição dos posts no feed e reels.",
+      "status_label": "Ajustar",
+      "diagnosis": "O alcance médio diário caiu 87,8% no dia 25/12 comparado à média da semana anterior, indicando menor exposição do conteúdo.",
       "actions": [
-        "Analise o algoritmo e ajuste a frequência de postagens.",
-        "Invista em conteúdos que gerem mais compartilhamento para ampliar alcance.",
-        "Utilize hashtags e parcerias para aumentar visibilidade.",
-        "Monitore o desempenho para identificar padrões de queda."
+        "Publicar em horários de pico para maximizar alcance.",
+        "Usar chamadas mais fortes nos posts para atrair atenção.",
+        "Aumentar interações para impulsionar alcance orgânico.",
+        "Investir em reels com maior potencial de viralização."
       ],
       "posts": [
-        "DhVtAfENyHK"
+        "DhX-MnntgvZ"
       ]
     },
     {
-      "title": "Maior queda: Shares",
+      "title": "Maior queda: Compartilhamentos",
       "status": "bad",
-      "status_label": "Atenção",
-      "diagnosis": "Compartilhamentos caíram 89,3%, prejudicando a viralização dos conteúdos. O post com mais shares teve 194, mas isso não foi suficiente para compensar a queda geral.",
+      "status_label": "Ajustar",
+      "diagnosis": "Compartilhamentos caíram 85%, impactando diretamente o alcance e engajamento geral do perfil.",
       "actions": [
-        "Crie conteúdos mais compartilháveis e impactantes.",
-        "Inclua chamadas para compartilhar nos vídeos.",
-        "Explore temas atuais e polêmicos para estimular o compartilhamento.",
-        "Avalie o timing das postagens para maximizar o alcance."
+        "Criar conteúdos que incentivem o compartilhamento, como enquetes e perguntas.",
+        "Apostar em temas atuais e polêmicos para estimular debates.",
+        "Usar chamadas para ação claras para compartilhar.",
+        "Analisar posts com maior compartilhamento para replicar estratégias."
       ],
       "posts": [
-        "DhVtAfENyHK"
+        "DhX-MnntgvZ"
       ]
     }
   ]

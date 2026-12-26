@@ -1,47 +1,47 @@
 {
-  "generated": "2026-12-25T05:40:36-03:00",
+  "generated": "2026-12-26T05:40:36-03:00",
   "dias": 30,
   "period": {
-    "start": "2026-11-25",
-    "end": "2026-12-24"
+    "start": "2026-11-26",
+    "end": "2026-12-25"
   },
-  "compare": "2026-10-26 a 2026-11-24",
-  "headline": "Nos últimos 30 dias, o perfil acumulou 8.292.495 views, queda de 20,7% em relação ao mês anterior.",
+  "compare": "2026-10-27 a 2026-11-25",
+  "headline": "Nos últimos 30 dias, o perfil acumulou 8.148.123 views, leve queda de 2,7% em relação ao mês anterior.",
   "kpis": [
     {
       "label": "Views recebidas pela conta",
-      "value": "8,29 mi",
-      "delta": "−20,7%",
+      "value": "8,15 mi",
+      "delta": "−2,7%",
       "dir": "down"
     },
     {
       "label": "Novos seguidores",
-      "value": "12.629",
-      "delta": "−49,7%",
+      "value": "12.633",
+      "delta": "−19,7%",
       "dir": "down"
     },
     {
       "label": "Deixaram de seguir",
-      "value": "1.375",
-      "delta": "−28,4%",
+      "value": "1.356",
+      "delta": "−21,8%",
       "dir": "up"
     },
     {
       "label": "Compartilhamentos recebidos",
-      "value": "135 mil",
-      "delta": "−45,8%",
+      "value": "132 mil",
+      "delta": "−41,1%",
       "dir": "down"
     },
     {
       "label": "Comentários recebidos",
-      "value": "20.433",
-      "delta": "+41,4%",
+      "value": "18.355",
+      "delta": "+17,8%",
       "dir": "up"
     },
     {
       "label": "Salvamentos recebidos",
-      "value": "17.533",
-      "delta": "−49,6%",
+      "value": "17.009",
+      "delta": "−40,7%",
       "dir": "down"
     }
   ],
@@ -50,62 +50,61 @@
       "title": "O que funcionou",
       "status": "warn",
       "status_label": "Ajustar",
-      "diagnosis": "Apesar da queda geral, reels como DhLBrKyMrXL (1.728.366 views) e DgtByxsNrri (1.075.868 views) mantiveram bom desempenho, especialmente em política.",
+      "diagnosis": "Os reels mantêm boa mediana de 11.368 views, com destaque para 'Prometeram picanha.' com 1.728.557 views e 52.034 compartilhamentos.",
       "actions": [
-        "Mantenha a produção de reels políticos de alta qualidade.",
-        "Aposte em temas que gerem comentários e salvamentos.",
-        "Ajuste a frequência para evitar saturação.",
-        "Explore formatos variados para manter o interesse."
-      ],
-      "posts": [
-        "DhLBrKyMrXL",
-        "DgtByxsNrri"
-      ]
-    },
-    {
-      "title": "O que não funcionou",
-      "status": "bad",
-      "status_label": "Atenção",
-      "diagnosis": "Shares caíram 45,8% e saves 49,6%, indicando menor engajamento e viralização. Novos seguidores caíram quase 50%.",
-      "actions": [
-        "Revise estratégias para aumentar compartilhamentos e salvamentos.",
-        "Incentive a interação com perguntas e chamadas para ação.",
-        "Invista em conteúdos que gerem mais seguidores.",
-        "Analise o público para ajustar temas e formatos."
-      ],
-      "posts": [
-        "DhLBrKyMrXL",
-        "DgtByxsNrri"
-      ]
-    },
-    {
-      "title": "Maior queda: Shares",
-      "status": "bad",
-      "status_label": "Atenção",
-      "diagnosis": "Compartilhamentos caíram 45,8%, prejudicando a ampliação do alcance dos posts.",
-      "actions": [
-        "Crie conteúdos mais compartilháveis e atuais.",
-        "Use chamadas para compartilhar nos vídeos.",
-        "Explore parcerias para aumentar a visibilidade.",
-        "Monitore os temas que geram mais shares."
+        "Manter a produção constante de reels.",
+        "Apostar em temas políticos relevantes.",
+        "Aprimorar chamadas para ação para aumentar engajamento.",
+        "Analisar posts com melhor desempenho para replicar."
       ],
       "posts": [
         "DhLBrKyMrXL"
       ]
     },
     {
-      "title": "Maior queda: Novos seguidores",
-      "status": "bad",
-      "status_label": "Atenção",
-      "diagnosis": "Novos seguidores caíram 49,7%, o que pode afetar o crescimento do perfil a médio prazo.",
+      "title": "O que não funcionou",
+      "status": "warn",
+      "status_label": "Ajustar",
+      "diagnosis": "Compartilhamentos e saves caíram mais de 40%, indicando menor engajamento em conteúdos recentes.",
       "actions": [
-        "Invista em conteúdos que incentivem o follow.",
-        "Use chamadas para seguir o perfil.",
-        "Explore temas de opinião e bastidores para atrair seguidores.",
-        "Analise os posts que geraram mais seguidores para replicar."
+        "Criar conteúdos que incentivem mais compartilhamentos e saves.",
+        "Testar formatos diferentes para aumentar interesse.",
+        "Revisar temas que não estão engajando.",
+        "Focar em conteúdos que geram ação do público."
       ],
       "posts": [
-        "DhJOTHPNwx_"
+        "DhQV4uDNYMu",
+        "DhTHWvdBVjG"
+      ]
+    },
+    {
+      "title": "Maior queda: Compartilhamentos",
+      "status": "warn",
+      "status_label": "Ajustar",
+      "diagnosis": "Compartilhamentos caíram 41,1% no período, impactando o alcance e viralização dos posts.",
+      "actions": [
+        "Incluir chamadas para compartilhamento nos posts.",
+        "Apostar em temas que geram debate e compartilhamento.",
+        "Monitorar posts com maior compartilhamento para entender o que funciona.",
+        "Incentivar seguidores a compartilhar conteúdos."
+      ],
+      "posts": [
+        "DhLBrKyMrXL"
+      ]
+    },
+    {
+      "title": "Maior crescimento: Comentários",
+      "status": "good",
+      "status_label": "Repetir",
+      "diagnosis": "Comentários cresceram 17,8%, com posts como 'E se o terremoto que vem provocando rachaduras no STF...' gerando 301 comentários.",
+      "actions": [
+        "Estimular debates nos comentários.",
+        "Responder comentários para aumentar engajamento.",
+        "Criar posts que provoquem opiniões.",
+        "Aproveitar temas polêmicos para gerar interação."
+      ],
+      "posts": [
+        "DhEBsYyyMyQ"
       ]
     }
   ]
