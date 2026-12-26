@@ -1,0 +1,144 @@
+{
+  "date": "2026-12-27",
+  "weekday": "Dom",
+  "generated": "2026-12-26T19:40:39-03:00",
+  "summary": "Polícia identifica oito idosos mortos no incêndio em casa de repouso em SC; Fachin determina que Mendonça se manifeste sobre pedido da PGR para afastá-lo da relatoria do Master; Lula confirma Kassab no Ministério das Cidades e Fátima Bezerra no Ministério das Mulheres; Justiça manda Light restabelecer energia no RJ com multa diária; calor extremo persiste no Rio e São Paulo.",
+  "agenda": [],
+  "slots": [
+    {
+      "time": "08h",
+      "type": "r",
+      "kind": "Análise semanal",
+      "options": [
+        {
+          "title": "Semana de crescimento recorde nas redes sociais de Rogerio Pires",
+          "tone": "contundente",
+          "fact": "Na semana de 19 a 25/12, o perfil do Rogerio Pires teve 3.427.775 views, aumento de 132,9% em relação à semana anterior, com destaque para o post 'Prometeram picanha.' que alcançou 1.728.557 views e 52.034 compartilhamentos.",
+          "sources": [
+            {
+              "name": "Instagram Insights",
+              "url": "https://noticias.r7.com/brasilia/lula-lamenta-morte-de-14-idosos-em-incendio-em-casa-de-repouso-em-sc-26122026/"
+            }
+          ],
+          "caption": "O crescimento expressivo reforça a força do nosso conteúdo. Como você avalia essa evolução?",
+          "risk": "baixo",
+          "risk_note": "Dados oficiais do perfil, sem controvérsias.",
+          "timeline": {
+            "rende": true,
+            "angle": "Análise do desempenho do perfil e estratégias para manter o crescimento nas redes sociais."
+          },
+          "duration": "60",
+          "hooks": [
+            "Quer saber como crescemos tanto?",
+            "Descubra o segredo do nosso sucesso nas redes!"
+          ],
+          "script": "O Instagram do Rogerio Pires cresceu 132,9% em views na última semana, com destaque para o post 'Prometeram picanha.' que viralizou com mais de 1,7 milhão de views e 52 mil compartilhamentos. Isso mostra que a mensagem conservadora e crítica ao governo Lula está ganhando força. Vamos analisar o que funcionou e o que precisa melhorar para continuar crescendo. Você tem sugestões? Envie suas ideias.",
+          "screen_text": [
+            "Semana recorde no Instagram",
+            "3,4 milhões de views",
+            "'Prometeram picanha.' com 1,7 milhão",
+            "Como manter o crescimento?"
+          ]
+        },
+        {
+          "title": "PGR pede que Fachin determine manifestação de Mendonça sobre relatoria do caso Master",
+          "tone": "contundente",
+          "fact": "Edson Fachin deu cinco dias para que André Mendonça se manifeste sobre o pedido da PGR para afastá-lo da relatoria do caso Banco Master, prazo que começa a contar em 7 de janeiro de 2027 após o recesso do STF.",
+          "sources": [
+            {
+              "name": "CartaCapital",
+              "url": "https://www.cartacapital.com.br/justica/fachin-da-5-dias-para-mendonca-se-manifestar-sobre-pedido-de-mudanca-de-relatoria-do-caso-master/"
+            }
+          ],
+          "caption": "O Judiciário segue no jogo de empurra-empurra, enquanto a investigação do Master fica paralisada. Qual sua opinião sobre essa demora?",
+          "risk": "baixo",
+          "risk_note": "Informação oficial do STF, sem acusações definitivas.",
+          "timeline": {
+            "rende": false,
+            "motivo": "Comentário sobre a morosidade do STF e o impacto na investigação do caso Master."
+          },
+          "duration": "30",
+          "hooks": [
+            "STF enrola no caso Master",
+            "Até quando essa morosidade?"
+          ],
+          "script": "O ministro Edson Fachin deu cinco dias para que André Mendonça se manifeste sobre o pedido da PGR para afastá-lo da relatoria do caso Master. O prazo começa a contar só em 7 de janeiro, após o recesso do STF. Essa demora mostra o ativismo seletivo e a morosidade do Supremo, que atrasa a apuração de casos importantes. O que você acha dessa postura do STF? Envie sua opinião.",
+          "screen_text": [
+            "Fachin dá 5 dias para Mendonça",
+            "Manifestar-se sobre relatoria do Master",
+            "Prazo começa em 7 de janeiro",
+            "STF adia investigação"
+          ]
+        }
+      ]
+    },
+    {
+      "time": "Noite",
+      "type": "r",
+      "kind": "Bastidores e pessoal",
+      "options": [
+        {
+          "title": "Justiça determina que Light restabeleça energia no Rio e fixa multa diária de R$ 500 mil",
+          "tone": "contundente",
+          "fact": "A Justiça do Rio deu prazo de 24 horas para que a Light restabeleça o fornecimento de energia, sob pena de multa diária de R$ 500 mil, diante do calor extremo que atinge a cidade e a população sofre com falta de luz.",
+          "sources": [
+            {
+              "name": "Agência Brasil",
+              "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/acao-manda-restabelecer-fornecimento-de-energia-consumidores-no-rio"
+            }
+          ],
+          "caption": "A população do Rio não pode mais ser refém da incompetência da Light. Você acha que a multa vai resolver?",
+          "risk": "baixo",
+          "risk_note": "Decisão judicial oficial, sem controvérsias.",
+          "timeline": {
+            "rende": false,
+            "motivo": "Comentário sobre a crise de energia no Rio e a resposta judicial para proteger os consumidores."
+          },
+          "duration": "30",
+          "hooks": [
+            "Light sob pressão judicial",
+            "Vai resolver o problema da energia?"
+          ],
+          "script": "A Justiça mandou a Light restabelecer a energia no Rio em até 24 horas, sob pena de multa diária de R$ 500 mil. O calor extremo castiga a população, que sofre com falta de luz e água. Essa decisão mostra que a pressão judicial é necessária para enfrentar a incompetência das concessionárias. Você acha que essa multa vai fazer a Light agir? Mande sua opinião.",
+          "screen_text": [
+            "Justiça cobra Light no Rio",
+            "Energia deve ser restabelecida em 24h",
+            "Multa diária de R$ 500 mil",
+            "População sofre com calor e apagões"
+          ]
+        },
+        {
+          "title": "Lula confirma Kassab no Ministério das Cidades e Fátima Bezerra no Ministério das Mulheres",
+          "tone": "contundente",
+          "fact": "O presidente Lula anunciou Gilberto Kassab para o Ministério das Cidades e a governadora Fátima Bezerra para o Ministério das Mulheres, mantendo a equipe ministerial com nomes ligados ao PT e aliados, adiando a formação completa para o Ano-Novo.",
+          "sources": [
+            {
+              "name": "Veja",
+              "url": "https://veja.abril.com.br/brasil/lula-anuncia-fatima-bezerra-governadora-do-rn-como-ministra-das-mulheres/"
+            }
+          ],
+          "caption": "Mais do mesmo no governo Lula: PT e aliados dominam ministérios estratégicos. Qual sua avaliação dessa escolha?",
+          "risk": "baixo",
+          "risk_note": "Anúncio oficial do governo, sem acusações.",
+          "timeline": {
+            "rende": false,
+            "motivo": "Crítica às escolhas ministeriais do governo Lula e seus impactos para o país."
+          },
+          "duration": "30",
+          "hooks": [
+            "Governo Lula reforça aliados",
+            "Qual o impacto para o Brasil?"
+          ],
+          "script": "Lula confirmou Gilberto Kassab no Ministério das Cidades e Fátima Bezerra no Ministério das Mulheres. A equipe segue com nomes do PT e aliados, sem surpresa para quem conhece o governo. Essa escolha reforça a continuidade da política que não resolve os problemas do país. O que você acha dessas nomeações? Envie sua opinião.",
+          "screen_text": [
+            "Lula confirma Kassab e Fátima",
+            "Ministérios das Cidades e Mulheres",
+            "PT e aliados mantêm controle",
+            "Mais do mesmo no governo"
+          ]
+        }
+      ]
+    }
+  ],
+  "excluidos": []
+}
