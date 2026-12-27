@@ -1,76 +1,77 @@
 {
-  "generated": "2026-12-26T05:40:36-03:00",
+  "generated": "2026-12-27T05:40:41-03:00",
   "dias": 30,
   "period": {
-    "start": "2026-11-26",
-    "end": "2026-12-25"
+    "start": "2026-11-27",
+    "end": "2026-12-26"
   },
-  "compare": "2026-10-27 a 2026-11-25",
-  "headline": "Nos últimos 30 dias, o perfil acumulou 8.148.123 views, leve queda de 2,7% em relação ao mês anterior.",
+  "compare": "2026-10-28 a 2026-11-26",
+  "headline": "Nos últimos 30 dias, com 41 posts (40 reels e 1 imagem), as views cresceram 6,7% e os comentários 16,7%, mas shares e saves caíram cerca de 40%.",
   "kpis": [
     {
       "label": "Views recebidas pela conta",
-      "value": "8,15 mi",
-      "delta": "−2,7%",
-      "dir": "down"
+      "value": "8,27 mi",
+      "delta": "+6,7%",
+      "dir": "up"
     },
     {
       "label": "Novos seguidores",
-      "value": "12.633",
-      "delta": "−19,7%",
+      "value": "12.719",
+      "delta": "−5,8%",
       "dir": "down"
     },
     {
       "label": "Deixaram de seguir",
-      "value": "1.356",
-      "delta": "−21,8%",
+      "value": "1.337",
+      "delta": "−19,3%",
       "dir": "up"
     },
     {
       "label": "Compartilhamentos recebidos",
       "value": "132 mil",
-      "delta": "−41,1%",
+      "delta": "−39,5%",
       "dir": "down"
     },
     {
       "label": "Comentários recebidos",
-      "value": "18.355",
-      "delta": "+17,8%",
+      "value": "18.359",
+      "delta": "+16,7%",
       "dir": "up"
     },
     {
       "label": "Salvamentos recebidos",
-      "value": "17.009",
-      "delta": "−40,7%",
+      "value": "17.071",
+      "delta": "−36,7%",
       "dir": "down"
     }
   ],
   "cards": [
     {
       "title": "O que funcionou",
-      "status": "warn",
-      "status_label": "Ajustar",
-      "diagnosis": "Os reels mantêm boa mediana de 11.368 views, com destaque para 'Prometeram picanha.' com 1.728.557 views e 52.034 compartilhamentos.",
+      "status": "good",
+      "status_label": "Repetir",
+      "diagnosis": "O conteúdo político em reels mantém boa performance, com mediana de views em 10.046,5 e destaque para 'Prometeram picanha.' com 1.728.714 views e 52.043 shares.",
       "actions": [
-        "Manter a produção constante de reels.",
-        "Apostar em temas políticos relevantes.",
-        "Aprimorar chamadas para ação para aumentar engajamento.",
-        "Analisar posts com melhor desempenho para replicar."
+        "Continue investindo em reels políticos.",
+        "Explore temas que geram comentários e engajamento.",
+        "Mantenha frequência de publicações consistente.",
+        "Aposte em reels com duração entre 70 e 130 segundos."
       ],
       "posts": [
-        "DhLBrKyMrXL"
+        "DhLBrKyMrXL",
+        "DhEBsYyyMyQ"
       ]
     },
     {
       "title": "O que não funcionou",
       "status": "warn",
       "status_label": "Ajustar",
-      "diagnosis": "Compartilhamentos e saves caíram mais de 40%, indicando menor engajamento em conteúdos recentes.",
+      "diagnosis": "Shares e saves caíram 39,5% e 36,7%, indicando menor compartilhamento e salvamento. Alguns reels tiveram desempenho muito baixo, como 'HO-HO-HO!' com 0 views.",
       "actions": [
-        "Criar conteúdos que incentivem mais compartilhamentos e saves.",
-        "Testar formatos diferentes para aumentar interesse.",
-        "Revisar temas que não estão engajando.",
-        "Focar em conteúdos que geram ação do público."
+        "Revise os conteúdos que não geraram engajamento.",
+        "Incentive o compartilhamento e salvamento nos posts.",
+        "Teste formatos e temas diferentes para melhorar o desempenho.",
+        "Evite publicar conteúdos com baixa aceitação."
       ],
       "posts": [
         "DhQV4uDNYMu",
@@ -78,33 +79,31 @@
       ]
     },
     {
-      "title": "Maior queda: Compartilhamentos",
-      "status": "warn",
-      "status_label": "Ajustar",
-      "diagnosis": "Compartilhamentos caíram 41,1% no período, impactando o alcance e viralização dos posts.",
-      "actions": [
-        "Incluir chamadas para compartilhamento nos posts.",
-        "Apostar em temas que geram debate e compartilhamento.",
-        "Monitorar posts com maior compartilhamento para entender o que funciona.",
-        "Incentivar seguidores a compartilhar conteúdos."
-      ],
-      "posts": [
-        "DhLBrKyMrXL"
-      ]
-    },
-    {
-      "title": "Maior crescimento: Comentários",
+      "title": "Maior alta: comentários",
       "status": "good",
       "status_label": "Repetir",
-      "diagnosis": "Comentários cresceram 17,8%, com posts como 'E se o terremoto que vem provocando rachaduras no STF...' gerando 301 comentários.",
+      "diagnosis": "Os comentários subiram 16,7%, com destaque para reels como 'Quando Dino derruba a decisão de Mendonça, Gilmar defende.' com 85 comentários.",
       "actions": [
-        "Estimular debates nos comentários.",
-        "Responder comentários para aumentar engajamento.",
-        "Criar posts que provoquem opiniões.",
-        "Aproveitar temas polêmicos para gerar interação."
+        "Estimule debates e perguntas nos posts.",
+        "Responda comentários para aumentar a interação.",
+        "Use temas polêmicos para gerar discussão.",
+        "Monitore os comentários para ajustar a pauta."
+      ],
+      "posts": []
+    },
+    {
+      "title": "Maior queda: shares",
+      "status": "warn",
+      "status_label": "Ajustar",
+      "diagnosis": "A queda de 39,5% nos shares indica que o conteúdo não está sendo amplamente compartilhado, prejudicando a viralização.",
+      "actions": [
+        "Crie conteúdos mais compartilháveis e atuais.",
+        "Use chamadas para ação para estimular o compartilhamento.",
+        "Analise os horários de publicação para otimizar o alcance.",
+        "Teste formatos que gerem mais engajamento social."
       ],
       "posts": [
-        "DhEBsYyyMyQ"
+        "DhQV4uDNYMu"
       ]
     }
   ]
