@@ -1,0 +1,193 @@
+{
+  "date": "2026-12-28",
+  "weekday": "Seg",
+  "generated": "2026-12-27T19:40:37-03:00",
+  "summary": "PF prende advogado investigado por incitar assassinato de Lula; Operação Tatuí encontra garrafas enterradas em Copacabana; Lula confirma Kassab no Ministério das Cidades e Fátima Bezerra no Ministério das Mulheres; Exército dos EUA reposiciona aviões-tanque na Flórida próximo a Cuba.",
+  "agenda": [],
+  "slots": [
+    {
+      "time": "07h",
+      "type": "r",
+      "kind": "Política atual",
+      "options": [
+        {
+          "title": "PF prende advogado investigado por incitar assassinato de Lula nas redes sociais",
+          "tone": "contundente",
+          "fact": "A Polícia Federal prendeu em Minas Gerais um advogado investigado por incitar atentado contra o presidente Lula e seus apoiadores nas redes sociais.",
+          "sources": [
+            {
+              "name": "Jovem Pan",
+              "url": "https://jovempan.com.br/politica/pf-prende-advogado-investigado-por-incitar-assassinato-de-lula-nas-redes-sociais/"
+            }
+          ],
+          "caption": "Advogado preso por incitar violência contra Lula mostra o perigo do discurso de ódio. Você concorda com essa ação da PF?",
+          "risk": "baixo",
+          "risk_note": "Fato confirmado pela PF, sem acusações criminais definitivas.",
+          "timeline": {
+            "rende": false,
+            "motivo": "Notícia curta para reel informativo."
+          },
+          "duration": "30",
+          "hooks": [
+            "Advogado preso por incitar violência contra Lula",
+            "Ação da PF contra discurso de ódio"
+          ],
+          "script": "A Polícia Federal prendeu um advogado em Minas Gerais por incitar atentado contra o presidente Lula nas redes sociais. Essa prisão mostra que o combate à violência e ao discurso de ódio é fundamental para a segurança do país. O que você pensa sobre essa ação das autoridades? Envie sua opinião.",
+          "screen_text": [
+            "PF prende advogado por incitar assassinato de Lula\nAção da Polícia Federal\nVocê concorda?"
+          ]
+        },
+        {
+          "title": "Exército dos EUA reposiciona aviões-tanque na Flórida perto de Cuba",
+          "tone": "contundente",
+          "fact": "As Forças Armadas dos Estados Unidos reposicionaram aviões-tanque na Flórida, próximo a Cuba, em meio a planos para possível intervenção na região.",
+          "sources": [
+            {
+              "name": "O Povo",
+              "url": "https://www.opovo.com.br/noticias/mundo/2026/12/26/exercito-dos-eua-reposiciona-avioes-tanque-na-florida-perto-de-cuba.html"
+            }
+          ],
+          "caption": "EUA se preparam para possível intervenção perto de Cuba. O que isso significa para a segurança hemisférica?",
+          "risk": "baixo",
+          "risk_note": "Fato confirmado por veículos de imprensa, sem especulações.",
+          "timeline": {
+            "rende": false,
+            "motivo": "Notícia internacional para reel informativo."
+          },
+          "duration": "30",
+          "hooks": [
+            "EUA reforçam presença militar perto de Cuba",
+            "Possível intervenção americana no Caribe"
+          ],
+          "script": "Os Estados Unidos reposicionaram aviões-tanque na Flórida, próximo a Cuba, em um movimento que indica preparação para possível intervenção na região. Essa ação reforça a presença militar americana no hemisfério e preocupa aliados e adversários. Qual o impacto disso para a segurança regional? Envie sua opinião.",
+          "screen_text": [
+            "EUA reposicionam aviões-tanque\nPróximo a Cuba\nQual o impacto?"
+          ]
+        }
+      ]
+    },
+    {
+      "time": "08h",
+      "type": "r",
+      "kind": "Análise política",
+      "options": [
+        {
+          "title": "Lula confirma Kassab no Ministério das Cidades e Fátima Bezerra no Ministério das Mulheres",
+          "tone": "contundente",
+          "fact": "O presidente Lula anunciou Gilberto Kassab para o Ministério das Cidades e Fátima Bezerra para o Ministério das Mulheres, mantendo nomes ligados ao PT e aliados no governo.",
+          "sources": [
+            {
+              "name": "O Globo",
+              "url": "https://oglobo.globo.com/politica/noticia/2026/12/26/com-passagens-pelas-gestoes-dilma-temer-e-tarcisio-kassab-e-escolhido-por-lula-e-sera-ministro-das-cidades.ghtml"
+            }
+          ],
+          "caption": "Lula mantém PT e aliados no governo com Kassab e Bezerra. O que isso revela sobre o futuro do país?",
+          "risk": "baixo",
+          "risk_note": "Anúncio oficial do governo, sem controvérsias jurídicas.",
+          "timeline": {
+            "rende": true,
+            "angle": "Análise do impacto político da escolha de Kassab e Bezerra para ministérios estratégicos no governo Lula."
+          },
+          "duration": "60",
+          "hooks": [
+            "Kassab volta ao governo Lula para ampliar PSD",
+            "Bezerra mantém PT no Ministério das Mulheres"
+          ],
+          "script": "O presidente Lula confirmou Gilberto Kassab no Ministério das Cidades e Fátima Bezerra no Ministério das Mulheres. Kassab, presidente do PSD, retorna ao governo para fortalecer a influência do partido nas prefeituras em 2028. Bezerra, ligada ao PT, mantém a linha petista no ministério das Mulheres. Essa escolha reforça o compromisso do governo com a velha política e a aliança com partidos aliados. Como isso afetará a gestão pública e as eleições futuras? Vamos analisar.",
+          "screen_text": [
+            "Lula confirma Kassab e Bezerra\nMinistérios estratégicos\nO que muda?"
+          ]
+        },
+        {
+          "title": "Operação Tatuí encontra garrafas e engradados enterrados na areia de Copacabana",
+          "tone": "contundente",
+          "fact": "A Operação Tatuí retirou 387 garrafas e engradados enterrados na areia da praia de Copacabana, reforçando a fiscalização contra comércio irregular.",
+          "sources": [
+            {
+              "name": "CNN Brasil",
+              "url": "https://www.cnnbrasil.com.br/nacional/sudeste/rj/operacao-tatui-agentes-acham-garrafas-e-engradados-enterrados-na-areia-de-copacabana-show-encontro-de-natal-ocorre-neste-sabado/"
+            }
+          ],
+          "caption": "Fiscalização em Copacabana combate comércio irregular com Operação Tatuí. Você acha que a segurança pública está avançando?",
+          "risk": "baixo",
+          "risk_note": "Fato confirmado pela operação policial, sem polêmicas.",
+          "timeline": {
+            "rende": false,
+            "motivo": "Notícia local para reel informativo."
+          },
+          "duration": "30",
+          "hooks": [
+            "Combate ao comércio irregular em Copacabana",
+            "Operação Tatuí reforça fiscalização na praia"
+          ],
+          "script": "Na Operação Tatuí, agentes retiraram 387 garrafas e engradados enterrados na areia da praia de Copacabana. A ação reforça o combate ao comércio irregular e a proteção dos frequentadores da praia. Essa fiscalização é essencial para manter a ordem e a segurança no Rio. Você acha que a segurança pública está avançando? Comente.",
+          "screen_text": [
+            "Operação Tatuí em Copacabana\n387 garrafas retiradas\nSegurança em foco"
+          ]
+        }
+      ]
+    },
+    {
+      "time": "Noite",
+      "type": "r",
+      "kind": "Debate político",
+      "options": [
+        {
+          "title": "PF prende advogado investigado por incitar assassinato de Lula nas redes sociais",
+          "tone": "contundente",
+          "fact": "A Polícia Federal prendeu um advogado em Minas Gerais suspeito de incitar atentado contra Lula, mostrando a gravidade do discurso de ódio nas redes.",
+          "sources": [
+            {
+              "name": "Poder360",
+              "url": "https://www.poder360.com.br/poder-seguranca-publica/pf-prende-advogado-em-mg-por-incitar-violencia-contra-lula/"
+            }
+          ],
+          "caption": "Discurso de ódio nas redes sociais não pode ser tolerado. A prisão do advogado é um alerta. Qual sua opinião?",
+          "risk": "baixo",
+          "risk_note": "Fato confirmado, sem acusações criminais definitivas.",
+          "timeline": {
+            "rende": false,
+            "motivo": "Debate para reel curto com chamada à participação."
+          },
+          "duration": "30",
+          "hooks": [
+            "Combate ao discurso de ódio nas redes",
+            "Prisão de advogado por incitação"
+          ],
+          "script": "A prisão do advogado que incitou atentado contra Lula nas redes sociais mostra que o discurso de ódio tem consequências. A segurança do país depende do combate a essas ameaças. Como você vê essa ação da PF? Participe do debate e envie sua opinião.",
+          "screen_text": [
+            "Advogado preso por incitar violência\nDiscurso de ódio tem limites\nQual sua opinião?"
+          ]
+        },
+        {
+          "title": "Lula confirma Kassab no Ministério das Cidades e Fátima Bezerra no Ministério das Mulheres",
+          "tone": "contundente",
+          "fact": "Lula mantém aliados no governo com Kassab e Bezerra, reforçando o PT e o PSD no comando de ministérios estratégicos.",
+          "sources": [
+            {
+              "name": "Gazeta do Povo",
+              "url": "https://www.gazetadopovo.com.br/republica/gilberto-kassab-e-confirmado-como-ministro-das-cidades-no-governo-lula/"
+            }
+          ],
+          "caption": "A escolha de Kassab e Bezerra mostra a continuidade do governo petista. Isso é bom para o Brasil? Debate aberto.",
+          "risk": "baixo",
+          "risk_note": "Anúncio oficial, sem controvérsias jurídicas.",
+          "timeline": {
+            "rende": true,
+            "angle": "Debate sobre o impacto político das escolhas ministeriais no governo Lula."
+          },
+          "duration": "60",
+          "hooks": [
+            "Ministérios reforçam aliança PT-PSD",
+            "Debate sobre futuro do governo Lula"
+          ],
+          "script": "O anúncio de Kassab e Bezerra para ministérios estratégicos reforça a aliança do PT com o PSD e mantém a velha política no governo Lula. Essa continuidade preocupa quem espera mudanças reais. Você acha que o Brasil vai avançar com essa equipe? Vamos debater.",
+          "screen_text": [
+            "Kassab e Bezerra no governo Lula\nContinuidade ou mudança?\nO que você pensa?"
+          ]
+        }
+      ]
+    }
+  ],
+  "excluidos": []
+}
