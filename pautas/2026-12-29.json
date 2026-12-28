@@ -1,0 +1,228 @@
+{
+  "date": "2026-12-29",
+  "weekday": "Ter",
+  "generated": "2026-12-28T19:40:46-03:00",
+  "summary": "Governo Lula condena ataque dos EUA a Cuba e fala em violação do direito internacional; Incêndio criminoso no Méier, Rio, mata dois bombeiros; Mercado eleva projeção de inflação para 5,21% em 2026 e reduz expectativa para PIB; Fachin propõe limitar decisões individuais no STF; Moraes nega visita de Silas Malafaia a Bolsonaro e autoriza padre; Lula termina mandato com 49% de aprovação e 47% de desaprovação.",
+  "agenda": [
+    {
+      "time": "7h30",
+      "text": "Opinião forte sobre o ataque dos EUA a Cuba e a postura do governo Lula",
+      "source": {
+        "name": "CartaCapital",
+        "url": "https://www.cartacapital.com.br/politica/governo-lula-condena-ataque-a-cuba-cobra-o-fim-do-embargo-e-diz-que-trump-viola-o-direito-internacional/"
+      }
+    },
+    {
+      "time": "8h",
+      "text": "Análise política nacional: Fachin propõe limitar decisões individuais no STF após guerra de liminares",
+      "source": {
+        "name": "CartaCapital",
+        "url": "https://www.cartacapital.com.br/justica/fachin-quer-impedir-que-ministros-do-stf-derrubem-decisoes-de-colegas-apos-guerra-de-liminares-no-caso-deltan/"
+      }
+    }
+  ],
+  "slots": [
+    {
+      "time": "07h30",
+      "type": "r",
+      "kind": "Opinião forte",
+      "options": [
+        {
+          "title": "Governo Lula condena ataque dos EUA a Cuba e fala em violação do direito internacional",
+          "tone": "contundente",
+          "fact": "O Itamaraty classificou o ataque americano a Cuba como flagrante violação do direito internacional e da Carta das Nações Unidas, rejeitando qualquer tentativa de ingerência em assuntos internos mediante o uso da força.",
+          "sources": [
+            {
+              "name": "CartaCapital",
+              "url": "https://www.cartacapital.com.br/politica/governo-lula-condena-ataque-a-cuba-cobra-o-fim-do-embargo-e-diz-que-trump-viola-o-direito-internacional/"
+            }
+          ],
+          "caption": "O governo Lula denuncia o ataque americano a Cuba, mas ignora que a soberania regional precisa ser defendida com firmeza. Concorda?",
+          "risk": "baixo",
+          "risk_note": "Fato confirmado por fonte oficial; não há acusação de crime.",
+          "timeline": {
+            "rende": true,
+            "angle": "Análise crítica do posicionamento do governo Lula diante do ataque dos EUA a Cuba, destacando a hipocrisia e a necessidade de postura firme da direita conservadora."
+          },
+          "duration": "60",
+          "hooks": [
+            "Ataque dos EUA a Cuba é violação ou defesa da soberania?",
+            "Lula apoia inimigos do Brasil? Saiba a verdade."
+          ],
+          "script": "O governo Lula condena o ataque dos EUA a Cuba como violação do direito internacional, mas ignora que a verdadeira ameaça vem do regime comunista e da ingerência petista. Trump age para proteger a soberania das Américas, enquanto Lula se alia aos inimigos do Brasil. É hora de defender nossa pátria com firmeza. Você concorda com essa visão? Envie sua opinião.",
+          "screen_text": [
+            "Governo Lula condena ataque dos EUA a Cuba",
+            "Mas ignora ameaça comunista e ingerência petista",
+            "Trump protege soberania das Américas",
+            "E você, concorda com essa visão?"
+          ]
+        },
+        {
+          "title": "Incêndio criminoso no Méier, Rio, mata dois bombeiros; suspeito preso",
+          "tone": "contundente",
+          "fact": "Homem invadiu loja no Méier, ateou fogo para furtar objetos e causou a morte de dois bombeiros; ele já tinha mais de 40 passagens pela polícia.",
+          "sources": [
+            {
+              "name": "O Globo",
+              "url": "https://oglobo.globo.com/rio/noticia/2026/12/28/preso-por-incendio-que-matou-bombeiros-ja-foi-preso-cinco-vezes-e-escalava-predios-para-furtar.ghtml"
+            }
+          ],
+          "caption": "Criminoso reincidente provoca tragédia no Rio e mata dois heróis. Segurança pública precisa ser prioridade. Concorda?",
+          "risk": "baixo",
+          "risk_note": "Fato confirmado por fontes policiais; não há acusações judiciais pendentes.",
+          "timeline": {
+            "rende": false,
+            "motivo": "Tema para comentário rápido e denúncia da insegurança pública no Rio."
+          },
+          "duration": "30",
+          "hooks": [
+            "Criminosos matam quem protege a população. Até quando?",
+            "Segurança no Rio: o que falta para mudar?"
+          ],
+          "script": "Dois bombeiros morreram no Méier após criminoso atear fogo em loja para furtar. O suspeito, com dezenas de passagens, mostra o descaso com a segurança pública no Rio. É urgente endurecer as leis e apoiar quem protege a população. Você acha que o governo está fazendo o suficiente?",
+          "screen_text": [
+            "Incêndio criminoso mata dois bombeiros no Méier",
+            "Suspeito tem mais de 40 passagens",
+            "Segurança pública no Rio em risco",
+            "O governo está fazendo o suficiente?"
+          ]
+        }
+      ]
+    },
+    {
+      "time": "08h",
+      "type": "r",
+      "kind": "Política nacional",
+      "options": [
+        {
+          "title": "Fachin propõe impedir que ministros do STF derrubem decisões de colegas após guerra de liminares",
+          "tone": "contundente",
+          "fact": "O presidente do STF, Edson Fachin, encaminhou proposta para alterar o Regimento Interno e fortalecer a colegialidade, buscando evitar conflitos entre ministros após guerra de liminares.",
+          "sources": [
+            {
+              "name": "CartaCapital",
+              "url": "https://www.cartacapital.com.br/justica/fachin-quer-impedir-que-ministros-do-stf-derrubem-decisoes-de-colegas-apos-guerra-de-liminares-no-caso-deltan/"
+            }
+          ],
+          "caption": "Fachin tenta controlar o STF e evitar exposição das disputas internas. STF precisa de limites claros? Opine.",
+          "risk": "baixo",
+          "risk_note": "Fato oficial do STF; proposta em debate.",
+          "timeline": {
+            "rende": true,
+            "angle": "Análise do ativismo judicial e da tentativa de Fachin de controlar o STF, com críticas à falta de colegialidade e à politização da Corte."
+          },
+          "duration": "60",
+          "hooks": [
+            "STF: controle ou ativismo? O que você pensa?",
+            "Fachin tenta frear ministros, mas o problema é maior."
+          ],
+          "script": "Após guerra de liminares que expôs o ativismo e a falta de colegialidade no STF, Fachin propõe limitar decisões individuais para preservar a imagem da Corte. Mas o problema é o ativismo e a politização do tribunal, que precisa ser enfrentado com firmeza. O STF virou um palco político e ameaça a democracia. Você acha que essa proposta resolve o problema?",
+          "screen_text": [
+            "Fachin quer limitar decisões individuais no STF",
+            "Ativismo judicial ameaça a democracia",
+            "STF virou palco político",
+            "Essa proposta resolve o problema?"
+          ]
+        },
+        {
+          "title": "Moraes nega visita de Silas Malafaia a Bolsonaro, mas autoriza a de padre",
+          "tone": "contundente",
+          "fact": "Ministro Alexandre de Moraes negou pedido para visita do pastor Silas Malafaia a Bolsonaro, alegando finalidade político-partidária, mas autorizou visita de padre Paulo Marcelo.",
+          "sources": [
+            {
+              "name": "Metrópoles",
+              "url": "https://www.metropoles.com/colunas/manoela-alcantara/moraes-nega-visita-de-silas-malafaia-a-bolsonaro-mas-autoriza-a-de-padre"
+            }
+          ],
+          "caption": "Moraes mostra perseguição política ao negar visita de Malafaia a Bolsonaro. STF age como partido? O que acha?",
+          "risk": "baixo",
+          "risk_note": "Decisão oficial do STF; não há acusação de ilegalidade.",
+          "timeline": {
+            "rende": false,
+            "motivo": "Comentário rápido sobre perseguição política e ativismo judicial."
+          },
+          "duration": "30",
+          "hooks": [
+            "STF: justiça ou perseguição política?",
+            "Liberdade religiosa ameaçada pelo STF?"
+          ],
+          "script": "O ministro Moraes negou a visita do pastor Silas Malafaia a Bolsonaro, mas autorizou a de um padre. Essa seletividade mostra o viés político do STF, que age como partido contra a direita. É hora de denunciar essa perseguição e defender a liberdade. Você concorda que o STF extrapola seus limites?",
+          "screen_text": [
+            "Moraes nega visita de Malafaia a Bolsonaro",
+            "Autoriza visita de padre",
+            "STF age com viés político",
+            "Você concorda com essa perseguição?"
+          ]
+        }
+      ]
+    },
+    {
+      "time": "Noite",
+      "type": "r",
+      "kind": "Engajamento com seguidores",
+      "options": [
+        {
+          "title": "Lula 3 termina com 49% de aprovação e 47% de desaprovação, mostra pesquisa Nexus",
+          "tone": "contundente",
+          "fact": "Pesquisa Nexus revela que o terceiro mandato de Lula termina com 49% de aprovação e 47% de desaprovação, com metade dos brasileiros considerando a economia ruim ou péssima.",
+          "sources": [
+            {
+              "name": "Exame",
+              "url": "https://exame.com/brasil/lula-termina-3o-mandato-com-aprovacao-de-49-e-desaprovacao-de-47-diz-nexus/"
+            }
+          ],
+          "caption": "Lula termina mandato com aprovação apertada e economia em crise. Você aprova ou reprova o governo?",
+          "risk": "baixo",
+          "risk_note": "Pesquisa oficial; dados públicos.",
+          "timeline": {
+            "rende": false,
+            "motivo": "Post para engajamento e debate com seguidores."
+          },
+          "duration": "30",
+          "hooks": [
+            "Lula: sucesso ou fracasso? Diga o que pensa.",
+            "Economia em crise: quem é o culpado?"
+          ],
+          "script": "A pesquisa Nexus mostra que Lula termina seu terceiro mandato com 49% de aprovação e 47% de desaprovação. Metade dos brasileiros considera a economia ruim ou péssima. O que você acha? O governo entregou resultados ou fracassou? Responda e compartilhe sua opinião.",
+          "screen_text": [
+            "Lula termina mandato com 49% de aprovação",
+            "47% desaprovam governo",
+            "Economia segue ruim para metade do país",
+            "Você aprova ou reprova?"
+          ]
+        },
+        {
+          "title": "Mercado eleva projeção de inflação para 5,21% em 2026 e reduz expectativa para PIB",
+          "tone": "contundente",
+          "fact": "Pesquisa Focus do Banco Central aponta alta na projeção da inflação para 5,21% em 2026 e redução da expectativa de crescimento do PIB para 1,67%.",
+          "sources": [
+            {
+              "name": "Poder360",
+              "url": "https://www.poder360.com.br/poder-economia/mercado-eleva-projecao-de-inflacao-para-521-em-2026/"
+            }
+          ],
+          "caption": "Inflação sobe e PIB cai: resultado da política econômica do governo Lula. Você sente no bolso?",
+          "risk": "baixo",
+          "risk_note": "Dados oficiais do Banco Central e pesquisa Focus.",
+          "timeline": {
+            "rende": false,
+            "motivo": "Post para debate econômico e engajamento."
+          },
+          "duration": "30",
+          "hooks": [
+            "Inflação alta: culpa de quem?",
+            "Economia em baixa: o que fazer?"
+          ],
+          "script": "O mercado financeiro elevou a projeção da inflação para 5,21% em 2026 e reduziu a expectativa para o PIB para 1,67%. A política econômica do governo Lula não entrega resultados e o brasileiro sente no bolso. Você percebe a alta dos preços? Comente e compartilhe.",
+          "screen_text": [
+            "Inflação prevista em 5,21% para 2026",
+            "PIB projetado em 1,67%",
+            "Política econômica do governo falha",
+            "Você sente no bolso?"
+          ]
+        }
+      ]
+    }
+  ],
+  "excluidos": []
+}
