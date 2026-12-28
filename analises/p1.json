@@ -1,17 +1,17 @@
 {
-  "generated": "2026-12-27T05:40:41-03:00",
+  "generated": "2026-12-28T05:40:38-03:00",
   "dias": 1,
   "period": {
-    "start": "2026-12-26",
-    "end": "2026-12-26"
+    "start": "2026-12-27",
+    "end": "2026-12-27"
   },
   "compare": "média dos 7 dias anteriores",
-  "headline": "No dia 26/12/2026, sem publicações, houve queda de 40,8% nas views e 86,7% nos shares em relação à média da semana anterior.",
+  "headline": "Em 27/12/2026, foram 395.930 views, 2.711 shares, 607 comentários e 636 saves, com queda de 17,8% em views e 71,9% em shares comparado à média da semana anterior.",
   "kpis": [
     {
       "label": "Views recebidas pela conta",
-      "value": "290 mil",
-      "delta": "−40,8%",
+      "value": "396 mil",
+      "delta": "−17,8%",
       "dir": "down"
     },
     {
@@ -28,75 +28,83 @@
     },
     {
       "label": "Compartilhamentos recebidos",
-      "value": "1.372",
-      "delta": "−86,7%",
+      "value": "2.711",
+      "delta": "−71,9%",
       "dir": "down"
     },
     {
       "label": "Comentários recebidos",
-      "value": "566",
-      "delta": "−3,2%",
-      "dir": "down"
+      "value": "607",
+      "delta": "+64,9%",
+      "dir": "up"
     },
     {
       "label": "Alcance médio por dia",
-      "value": "24.825",
-      "delta": "−91,4%",
+      "value": "97.893",
+      "delta": "−65,5%",
       "dir": "down"
     }
   ],
   "cards": [
     {
       "title": "O que funcionou",
-      "status": "bad",
-      "status_label": "Atenção",
-      "diagnosis": "Sem publicações no dia, não houve engajamento nem alcance. A ausência de conteúdo impactou negativamente todos os indicadores, com alcance médio diário caindo 91,4%.",
+      "status": "good",
+      "status_label": "Repetir",
+      "diagnosis": "O post 'Seu chope de sexta vai ficar mais caro.' teve 94.137 views, 1.133 shares, 68 comentários e 304 saves, demonstrando forte engajamento e alcance.",
       "actions": [
-        "Planeje publicações diárias para evitar quedas bruscas.",
-        "Use formatos que gerem mais engajamento, como reels.",
-        "Monitore o calendário para evitar dias sem posts.",
-        "Reforce a divulgação em outras redes para manter o alcance."
+        "Produza mais reels com temas políticos atuais.",
+        "Aposte em horários próximos ao meio-dia para postagens.",
+        "Explore temas que gerem comentários, como política econômica.",
+        "Monitore o desempenho dos reels para replicar formatos eficazes."
       ],
-      "posts": []
+      "posts": [
+        "DhdPeQ8tSFr"
+      ]
     },
     {
       "title": "O que não funcionou",
       "status": "bad",
-      "status_label": "Atenção",
-      "diagnosis": "A falta total de posts no dia 26/12/2026 resultou em queda severa de shares (-86,7%) e saves (-66,6%). Isso indica perda de oportunidade de interação com o público.",
+      "status_label": "Ajustar",
+      "diagnosis": "O post 'Lula, o PT passou mais de 16 anos no comando do Brasil.' teve apenas 114 views e nenhum share ou comentário, indicando baixo interesse.",
       "actions": [
-        "Evite pausas longas na publicação.",
-        "Teste conteúdos de alta performance para retomar o engajamento.",
-        "Analise motivos da ausência de posts para corrigir processos.",
-        "Reforce a comunicação com seguidores para manter interesse."
+        "Revise o conteúdo para torná-lo mais atraente.",
+        "Evite postar em horários de baixa audiência (exemplo: 7h).",
+        "Teste formatos diferentes para temas semelhantes.",
+        "Use chamadas mais impactantes para aumentar o alcance."
       ],
-      "posts": []
-    },
-    {
-      "title": "Maior queda: alcance médio diário",
-      "status": "bad",
-      "status_label": "Atenção",
-      "diagnosis": "O alcance médio diário caiu 91,4% no dia 26/12/2026, refletindo a ausência de publicações e a consequente redução da visibilidade do perfil.",
-      "actions": [
-        "Publique conteúdos em horários de maior audiência.",
-        "Use chamadas para ação para aumentar o alcance.",
-        "Explore temas atuais para atrair mais visualizações.",
-        "Aposte em reels, que tiveram boa performance recente."
-      ],
-      "posts": []
+      "posts": [
+        "DhcqOoftPH_"
+      ]
     },
     {
       "title": "Maior queda: shares",
       "status": "bad",
-      "status_label": "Atenção",
-      "diagnosis": "Os shares caíram 86,7% no dia 26/12/2026, impactando a viralização dos conteúdos. A falta de posts no dia é o principal fator para essa queda.",
+      "status_label": "Ajustar",
+      "diagnosis": "Houve queda de 71,9% em shares no dia, impactando o alcance e viralização do conteúdo.",
       "actions": [
-        "Incentive o compartilhamento nos posts futuros.",
-        "Crie conteúdos que gerem debate e compartilhamento.",
-        "Use legendas que estimulem o engajamento.",
-        "Acompanhe os temas que mais geram shares para replicar."
+        "Incentive o compartilhamento com chamadas diretas.",
+        "Crie conteúdos que provoquem reação e debate.",
+        "Analise o perfil do público para ajustar temas.",
+        "Utilize recursos interativos para aumentar o engajamento."
       ],
-      "posts": []
+      "posts": [
+        "DhdPeQ8tSFr"
+      ]
+    },
+    {
+      "title": "Maior alta: comentários",
+      "status": "good",
+      "status_label": "Repetir",
+      "diagnosis": "Comentários aumentaram 64,9%, puxados pelo post sobre o aumento do chope, que gerou 68 comentários.",
+      "actions": [
+        "Estimule perguntas e debates nos posts.",
+        "Responda comentários para aumentar a interação.",
+        "Use temas polêmicos para fomentar discussões.",
+        "Inclua chamadas para ação que incentivem comentários."
+      ],
+      "posts": [
+        "DhdPeQ8tSFr"
+      ]
     }
   ]
 }

@@ -1,48 +1,48 @@
 {
-  "generated": "2026-12-27T05:40:41-03:00",
+  "generated": "2026-12-28T05:40:38-03:00",
   "dias": 7,
   "period": {
-    "start": "2026-12-20",
-    "end": "2026-12-26"
+    "start": "2026-12-21",
+    "end": "2026-12-27"
   },
-  "compare": "2026-12-13 a 2026-12-19",
-  "headline": "Na semana de 20 a 26/12/2026, com 12 reels publicados, as views quase dobraram (+97,4%) e shares triplicaram (+271,4%) em relação à semana anterior.",
+  "compare": "2026-12-14 a 2026-12-20",
+  "headline": "Na semana de 21 a 27/12/2026, o Instagram teve 1.803.718 views, 14.665 shares, 2.736 comentários e 2.985 saves, com queda de 48,9% em views e 79,5% em shares em relação à semana anterior.",
   "kpis": [
     {
       "label": "Views recebidas pela conta",
-      "value": "3,37 mi",
-      "delta": "+97,4%",
-      "dir": "up"
+      "value": "1,8 mi",
+      "delta": "−48,9%",
+      "dir": "down"
     },
     {
       "label": "Novos seguidores",
-      "value": "6.032",
-      "delta": "+205,4%",
-      "dir": "up"
+      "value": "1.375",
+      "delta": "−78,8%",
+      "dir": "down"
     },
     {
       "label": "Deixaram de seguir",
-      "value": "233",
-      "delta": "−43,9%",
+      "value": "248",
+      "delta": "−6,8%",
       "dir": "up"
     },
     {
       "label": "Compartilhamentos recebidos",
-      "value": "67.644",
-      "delta": "+271,4%",
-      "dir": "up"
+      "value": "14.665",
+      "delta": "−79,5%",
+      "dir": "down"
     },
     {
       "label": "Comentários recebidos",
-      "value": "2.577",
-      "delta": "−41,2%",
+      "value": "2.736",
+      "delta": "−35,2%",
       "dir": "down"
     },
     {
       "label": "Alcance médio por dia",
-      "value": "284 mil",
-      "delta": "+221,2%",
-      "dir": "up"
+      "value": "83.067",
+      "delta": "−71,5%",
+      "dir": "down"
     }
   ],
   "cards": [
@@ -50,28 +50,28 @@
       "title": "O que funcionou",
       "status": "good",
       "status_label": "Repetir",
-      "diagnosis": "Os reels tiveram excelente desempenho, com mediana de views em 27.195 e destaque para o post 'Prometeram picanha.' com 1.728.714 views e 52.043 shares. O alcance médio diário subiu 221,2%.",
+      "diagnosis": "O post 'HO-HO-HO!' alcançou 173.866 views e 501 shares, sendo o mais visto da semana, e 'Quando Dino derruba a decisão de Mendonça, Gilmar defende.' teve 97.809 views e 1.902 shares.",
       "actions": [
-        "Continue focando em reels com temas políticos.",
-        "Publique em horários de maior audiência, como 9h e 10h.",
-        "Explore formatos semelhantes ao post de maior sucesso.",
-        "Estimule compartilhamentos com chamadas diretas."
+        "Continue investindo em reels com temas políticos atuais.",
+        "Publique em horários de maior audiência, como manhã e meio-dia.",
+        "Explore temas que gerem compartilhamentos, como decisões judiciais.",
+        "Aposte em vídeos com duração média entre 80 a 150 segundos."
       ],
       "posts": [
-        "DhLBrKyMrXL",
-        "DhK6RGHtxDH"
+        "DhQKTWFNR82",
+        "DhOCp8xNmDw"
       ]
     },
     {
       "title": "O que não funcionou",
-      "status": "warn",
+      "status": "bad",
       "status_label": "Ajustar",
-      "diagnosis": "Apesar do aumento nas views e shares, os comentários caíram 41,2% e saves 94,5%, indicando menor engajamento qualitativo. Alguns reels tiveram quase zero views, como 'HO-HO-HO!' (DhQV4uDNYMu).",
+      "diagnosis": "Posts como 'HO-HO-HO!' (DhQV4uDNYMu) e 'Gilmar Mendes acusou o golpe!!' (DhTHWvdBVjG) tiveram 0 e 1 views respectivamente, indicando problemas de distribuição ou engajamento.",
       "actions": [
-        "Analise os motivos dos posts com baixa performance.",
-        "Ajuste a duração dos reels para evitar abandono precoce.",
-        "Incentive comentários com perguntas e interações.",
-        "Evite publicar conteúdos que não geram interesse."
+        "Revise a estratégia de publicação para evitar posts com baixa visibilidade.",
+        "Teste novos formatos e horários para esses conteúdos.",
+        "Analise possíveis problemas técnicos ou de conteúdo.",
+        "Evite repetir temas que não geram interesse."
       ],
       "posts": [
         "DhQV4uDNYMu",
@@ -79,33 +79,31 @@
       ]
     },
     {
-      "title": "Maior alta: shares",
-      "status": "good",
-      "status_label": "Repetir",
-      "diagnosis": "Os shares subiram 271,4%, impulsionados pelo conteúdo político e reels virais, como 'Prometeram picanha.' com 52.043 compartilhamentos.",
+      "title": "Maior queda: novos seguidores",
+      "status": "bad",
+      "status_label": "Ajustar",
+      "diagnosis": "Novos seguidores caíram 78,8%, com média diária de 6 seguidores contra 29 na semana anterior.",
       "actions": [
-        "Mantenha foco em temas políticos atuais.",
-        "Use reels para maximizar o alcance e compartilhamento.",
-        "Crie conteúdos que provoquem reações e debates.",
-        "Monitore os shares para identificar padrões de sucesso."
+        "Crie conteúdos que incentivem o follow, como chamadas diretas.",
+        "Realize interações nos stories para aumentar a conexão.",
+        "Utilize enquetes e perguntas para engajar o público.",
+        "Promova colaborações para alcançar novos seguidores."
       ],
-      "posts": [
-        "DhLBrKyMrXL"
-      ]
+      "posts": []
     },
     {
-      "title": "Maior alta: alcance médio diário",
-      "status": "good",
-      "status_label": "Repetir",
-      "diagnosis": "O alcance médio diário cresceu 221,2%, chegando a 284.052, refletindo a maior frequência e qualidade dos reels publicados.",
+      "title": "Maior alta: comentários",
+      "status": "warn",
+      "status_label": "Atenção",
+      "diagnosis": "Comentários caíram 35,2%, mas posts como 'Quando Dino derruba a decisão de Mendonça, Gilmar defende.' ainda geraram 85 comentários, mostrando potencial para engajamento.",
       "actions": [
-        "Publique consistentemente em horários de pico.",
-        "Aposte em temas que geram maior alcance, como política.",
-        "Use chamadas para ação para aumentar o alcance.",
-        "Acompanhe o desempenho para ajustar a estratégia."
+        "Estimule debates nos posts para aumentar comentários.",
+        "Responda aos comentários para manter a interação.",
+        "Use temas polêmicos para fomentar discussões.",
+        "Inclua chamadas para ação que incentivem comentários."
       ],
       "posts": [
-        "DhLBrKyMrXL"
+        "DhOCp8xNmDw"
       ]
     }
   ]

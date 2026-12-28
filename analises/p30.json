@@ -1,48 +1,48 @@
 {
-  "generated": "2026-12-27T05:40:41-03:00",
+  "generated": "2026-12-28T05:40:38-03:00",
   "dias": 30,
   "period": {
-    "start": "2026-11-27",
-    "end": "2026-12-26"
+    "start": "2026-11-28",
+    "end": "2026-12-27"
   },
-  "compare": "2026-10-28 a 2026-11-26",
-  "headline": "Nos últimos 30 dias, com 41 posts (40 reels e 1 imagem), as views cresceram 6,7% e os comentários 16,7%, mas shares e saves caíram cerca de 40%.",
+  "compare": "2026-10-29 a 2026-11-27",
+  "headline": "No período de 28/11 a 27/12/2026, foram 8.452.035 views, 132.350 shares, 18.121 comentários e 17.210 saves, com aumento de 26,5% em views e 23,9% em novos seguidores em relação ao mês anterior.",
   "kpis": [
     {
       "label": "Views recebidas pela conta",
-      "value": "8,27 mi",
-      "delta": "+6,7%",
+      "value": "8,45 mi",
+      "delta": "+26,5%",
       "dir": "up"
     },
     {
       "label": "Novos seguidores",
-      "value": "12.719",
-      "delta": "−5,8%",
-      "dir": "down"
+      "value": "12.734",
+      "delta": "+23,9%",
+      "dir": "up"
     },
     {
       "label": "Deixaram de seguir",
-      "value": "1.337",
-      "delta": "−19,3%",
+      "value": "1.330",
+      "delta": "−17,2%",
       "dir": "up"
     },
     {
       "label": "Compartilhamentos recebidos",
       "value": "132 mil",
-      "delta": "−39,5%",
+      "delta": "−33,6%",
       "dir": "down"
     },
     {
       "label": "Comentários recebidos",
-      "value": "18.359",
-      "delta": "+16,7%",
+      "value": "18.121",
+      "delta": "+13,4%",
       "dir": "up"
     },
     {
-      "label": "Salvamentos recebidos",
-      "value": "17.071",
-      "delta": "−36,7%",
-      "dir": "down"
+      "label": "Alcance médio por dia",
+      "value": "116 mil",
+      "delta": "+70,2%",
+      "dir": "up"
     }
   ],
   "cards": [
@@ -50,28 +50,28 @@
       "title": "O que funcionou",
       "status": "good",
       "status_label": "Repetir",
-      "diagnosis": "O conteúdo político em reels mantém boa performance, com mediana de views em 10.046,5 e destaque para 'Prometeram picanha.' com 1.728.714 views e 52.043 shares.",
+      "diagnosis": "O post 'Prometeram picanha.' teve 1.728.831 views, 52.044 shares e 3.606 saves, sendo o destaque do mês. Outros posts como 'A capa de Vossa Excelência é igual à minha.' também tiveram bom desempenho.",
       "actions": [
-        "Continue investindo em reels políticos.",
-        "Explore temas que geram comentários e engajamento.",
-        "Mantenha frequência de publicações consistente.",
-        "Aposte em reels com duração entre 70 e 130 segundos."
+        "Mantenha a produção de reels com temas políticos relevantes.",
+        "Invista em conteúdos que gerem compartilhamentos em massa.",
+        "Publique em horários de pico para maximizar alcance.",
+        "Explore formatos que gerem saves e compartilhamentos."
       ],
       "posts": [
         "DhLBrKyMrXL",
-        "DhEBsYyyMyQ"
+        "DgtByxsNrri"
       ]
     },
     {
       "title": "O que não funcionou",
-      "status": "warn",
+      "status": "bad",
       "status_label": "Ajustar",
-      "diagnosis": "Shares e saves caíram 39,5% e 36,7%, indicando menor compartilhamento e salvamento. Alguns reels tiveram desempenho muito baixo, como 'HO-HO-HO!' com 0 views.",
+      "diagnosis": "Posts como 'HO-HO-HO!' (DhQV4uDNYMu) e 'Gilmar Mendes acusou o golpe!!' (DhTHWvdBVjG) tiveram quase nenhum alcance, impactando negativamente os shares e saves.",
       "actions": [
-        "Revise os conteúdos que não geraram engajamento.",
-        "Incentive o compartilhamento e salvamento nos posts.",
-        "Teste formatos e temas diferentes para melhorar o desempenho.",
-        "Evite publicar conteúdos com baixa aceitação."
+        "Revise o conteúdo e formato desses posts.",
+        "Evite repetir temas que não geram engajamento.",
+        "Teste novos horários e formatos para esses temas.",
+        "Analise a segmentação do público para melhor direcionamento."
       ],
       "posts": [
         "DhQV4uDNYMu",
@@ -79,31 +79,33 @@
       ]
     },
     {
-      "title": "Maior alta: comentários",
+      "title": "Maior mudança positiva: views",
       "status": "good",
       "status_label": "Repetir",
-      "diagnosis": "Os comentários subiram 16,7%, com destaque para reels como 'Quando Dino derruba a decisão de Mendonça, Gilmar defende.' com 85 comentários.",
+      "diagnosis": "Views aumentaram 26,5%, impulsionadas por posts com alto alcance e engajamento, como 'Prometeram picanha.' com mais de 1,7 milhão de views.",
       "actions": [
-        "Estimule debates e perguntas nos posts.",
-        "Responda comentários para aumentar a interação.",
-        "Use temas polêmicos para gerar discussão.",
-        "Monitore os comentários para ajustar a pauta."
-      ],
-      "posts": []
-    },
-    {
-      "title": "Maior queda: shares",
-      "status": "warn",
-      "status_label": "Ajustar",
-      "diagnosis": "A queda de 39,5% nos shares indica que o conteúdo não está sendo amplamente compartilhado, prejudicando a viralização.",
-      "actions": [
-        "Crie conteúdos mais compartilháveis e atuais.",
-        "Use chamadas para ação para estimular o compartilhamento.",
-        "Analise os horários de publicação para otimizar o alcance.",
-        "Teste formatos que gerem mais engajamento social."
+        "Continue investindo em temas políticos atuais e polêmicos.",
+        "Aposte em reels com duração entre 70 a 130 segundos.",
+        "Use chamadas que incentivem o compartilhamento.",
+        "Monitore os horários de maior audiência para postagens."
       ],
       "posts": [
-        "DhQV4uDNYMu"
+        "DhLBrKyMrXL"
+      ]
+    },
+    {
+      "title": "Maior mudança negativa: shares",
+      "status": "bad",
+      "status_label": "Ajustar",
+      "diagnosis": "Shares caíram 33,6%, indicando menor viralização, mesmo com aumento de views e seguidores.",
+      "actions": [
+        "Crie conteúdos mais compartilháveis e interativos.",
+        "Use chamadas diretas para incentivar o compartilhamento.",
+        "Explore formatos que gerem emoção e debate.",
+        "Analise o público para ajustar temas e formatos."
+      ],
+      "posts": [
+        "DhLBrKyMrXL"
       ]
     }
   ]

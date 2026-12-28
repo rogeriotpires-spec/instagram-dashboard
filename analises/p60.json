@@ -1,47 +1,47 @@
 {
-  "generated": "2026-12-27T05:40:41-03:00",
+  "generated": "2026-12-28T05:40:38-03:00",
   "dias": 60,
   "period": {
-    "start": "2026-10-28",
-    "end": "2026-12-26"
+    "start": "2026-10-29",
+    "end": "2026-12-27"
   },
-  "compare": "2026-08-29 a 2026-10-27",
-  "headline": "Em 60 dias, com 72 posts, as views caíram 55,3% e os comentários 26,8%, mas o alcance médio diário manteve-se em 100.169 contas.",
+  "compare": "2026-08-30 a 2026-10-28",
+  "headline": "Entre 29/10 e 27/12/2026, o perfil teve 15.133.756 views, 331.627 shares, 34.102 comentários e 40.174 saves, com queda de 59,1% em views e 42,7% em novos seguidores comparado ao período anterior.",
   "kpis": [
     {
       "label": "Views recebidas pela conta",
-      "value": "16,01 mi",
-      "delta": "−55,3%",
+      "value": "15,13 mi",
+      "delta": "−59,1%",
       "dir": "down"
     },
     {
       "label": "Novos seguidores",
-      "value": "26.224",
-      "delta": "−28,8%",
+      "value": "23.013",
+      "delta": "−42,7%",
       "dir": "down"
     },
     {
       "label": "Deixaram de seguir",
-      "value": "2.993",
-      "delta": "+115%",
+      "value": "2.937",
+      "delta": "+96,8%",
       "dir": "down"
     },
     {
       "label": "Compartilhamentos recebidos",
-      "value": "351 mil",
-      "delta": "−40,7%",
+      "value": "332 mil",
+      "delta": "−45,9%",
       "dir": "down"
     },
     {
       "label": "Comentários recebidos",
-      "value": "34.088",
-      "delta": "−26,8%",
+      "value": "34.102",
+      "delta": "−27,7%",
       "dir": "down"
     },
     {
       "label": "Alcance médio por dia",
-      "value": "100 mil",
-      "delta": "−51,3%",
+      "value": "92.226",
+      "delta": "−57,1%",
       "dir": "down"
     }
   ],
@@ -49,28 +49,29 @@
     {
       "title": "O que funcionou",
       "status": "warn",
-      "status_label": "Ajustar",
-      "diagnosis": "Apesar da queda nas views e comentários, o alcance médio diário se manteve razoável, indicando que o conteúdo ainda atinge público significativo.",
+      "status_label": "Atenção",
+      "diagnosis": "Posts como 'Prometeram picanha.' e 'Engraçadinhos?' ainda geram bom alcance e engajamento, apesar da queda geral.",
       "actions": [
-        "Reforce a qualidade e relevância dos reels.",
-        "Aposte em temas que gerem mais engajamento e compartilhamento.",
-        "Aumente a frequência de posts para recuperar audiência.",
-        "Monitore os conteúdos que mantêm o alcance."
+        "Mantenha a produção dos melhores conteúdos.",
+        "Aposte em temas políticos que gerem debate.",
+        "Ajuste a frequência para evitar saturação.",
+        "Monitore o desempenho para identificar tendências."
       ],
       "posts": [
-        "DhLBrKyMrXL"
+        "DhLBrKyMrXL",
+        "Df-_XyhsPuG"
       ]
     },
     {
       "title": "O que não funcionou",
       "status": "bad",
-      "status_label": "Atenção",
-      "diagnosis": "Queda expressiva de 55,3% nas views e 26,8% nos comentários, com posts de baixa performance como 'HO-HO-HO!' com 0 views, indicam perda de interesse do público.",
+      "status_label": "Ajustar",
+      "diagnosis": "Houve queda significativa em views (-59,1%) e interações, com posts como 'HO-HO-HO!' e 'Gilmar Mendes acusou o golpe!!' com quase nenhum alcance.",
       "actions": [
-        "Evite conteúdos que não geram engajamento.",
-        "Analise o timing e temas para melhorar a aceitação.",
-        "Invista em reels com alto potencial viral.",
-        "Faça testes A/B para identificar o que funciona."
+        "Revise a estratégia de conteúdo e formatos.",
+        "Teste novos horários e temas para recuperar alcance.",
+        "Evite repetir posts com baixo desempenho.",
+        "Inove para reconquistar o público."
       ],
       "posts": [
         "DhQV4uDNYMu",
@@ -78,32 +79,34 @@
       ]
     },
     {
-      "title": "Maior queda: views",
+      "title": "Maior queda: alcance médio diário",
       "status": "bad",
-      "status_label": "Atenção",
-      "diagnosis": "A redução de 55,3% nas views compromete a visibilidade do perfil, refletindo menor interesse e engajamento do público.",
+      "status_label": "Ajustar",
+      "diagnosis": "Alcance médio diário caiu 57,1%, impactando a visibilidade dos posts.",
       "actions": [
-        "Revise a estratégia de conteúdo e frequência.",
-        "Use temas atuais e polêmicos para atrair atenção.",
-        "Aposte em formatos que gerem maior retenção.",
-        "Incentive o compartilhamento para ampliar alcance."
+        "Invista em conteúdos que gerem mais compartilhamentos e saves.",
+        "Use chamadas para ação que incentivem o engajamento.",
+        "Explore formatos variados para ampliar o alcance.",
+        "Aposte em colaborações para aumentar a audiência."
       ],
       "posts": [
         "DhLBrKyMrXL"
       ]
     },
     {
-      "title": "Maior queda: new followers",
+      "title": "Maior alta: comentários",
       "status": "warn",
-      "status_label": "Ajustar",
-      "diagnosis": "Os novos seguidores caíram 28,8%, afetando o crescimento do perfil. A perda de 1150% nos lost followers indica instabilidade na base.",
+      "status_label": "Atenção",
+      "diagnosis": "Comentários caíram 27,7%, mas posts como 'Engraçadinhos?' ainda geram muitos comentários (735).",
       "actions": [
-        "Crie conteúdos que incentivem seguir o perfil.",
-        "Interaja com seguidores para fidelizá-los.",
-        "Use chamadas para ação para seguir o perfil.",
-        "Analise o perfil do público para ajustar a comunicação."
+        "Estimule debates e perguntas nos posts.",
+        "Responda comentários para aumentar a interação.",
+        "Use temas polêmicos para fomentar discussões.",
+        "Inclua chamadas para ação que incentivem comentários."
       ],
-      "posts": []
+      "posts": [
+        "Df-_XyhsPuG"
+      ]
     }
   ]
 }
