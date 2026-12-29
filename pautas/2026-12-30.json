@@ -1,0 +1,154 @@
+{
+  "date": "2026-12-30",
+  "weekday": "Qua",
+  "generated": "2026-12-29T19:40:38-03:00",
+  "summary": "Moraes veta visita de Silas Malafaia a Bolsonaro por finalidade política; Lula repudia ataque dos EUA a Cuba e cobra reação da ONU; China condena ataque dos EUA a Cuba e Lula critica ação como inaceitável; análise da queda de engajamento nas redes sociais de Rogerio Pires.",
+  "agenda": [
+    {
+      "time": "7h",
+      "text": "Atualização política sobre veto de Moraes à visita de Silas Malafaia a Bolsonaro",
+      "source": {
+        "name": "Revista Oeste",
+        "url": "https://revistaoeste.com/politica/moraes-proibe-malafaia-de-visitar-bolsonaro-na-prisao-domiciliar/"
+      }
+    },
+    {
+      "time": "8h",
+      "text": "Comentário político sobre ataque dos EUA a Cuba e reação de Lula e China",
+      "source": {
+        "name": "Gazeta do Povo",
+        "url": "https://www.gazetadopovo.com.br/republica/lula-sobe-o-tom-e-cobra-reacao-urgente-da-onu-sobre-ataque-dos-eua-contra-cuba/"
+      }
+    }
+  ],
+  "slots": [
+    {
+      "time": "07h",
+      "type": "r",
+      "kind": "Atualização política",
+      "options": [
+        {
+          "title": "Moraes veta visita de Silas Malafaia a Bolsonaro por finalidade política",
+          "tone": "contundente",
+          "fact": "O ministro Alexandre de Moraes, do STF, negou pedido para que o pastor Silas Malafaia visitasse o ex-presidente Jair Bolsonaro na prisão domiciliar, alegando finalidade político-partidária.",
+          "sources": [
+            {
+              "name": "Revista Oeste",
+              "url": "https://revistaoeste.com/politica/moraes-proibe-malafaia-de-visitar-bolsonaro-na-prisao-domiciliar/"
+            }
+          ],
+          "caption": "Moraes usa STF para cercear apoio a Bolsonaro. Até quando essa perseguição vai durar?",
+          "risk": "baixo",
+          "risk_note": "Decisão judicial formal, sem ilegalidade comprovada.",
+          "timeline": {
+            "rende": false,
+            "motivo": "Notícia curta para atualização rápida."
+          },
+          "duration": "30",
+          "hooks": [
+            "Moraes barra visita a Bolsonaro",
+            "STF persegue a direita"
+          ],
+          "script": "Moraes veta visita do pastor Silas Malafaia a Bolsonaro na prisão domiciliar. O ministro do STF alega que a visita teria finalidade político-partidária. Malafaia criticou a decisão e rebateu os filhos de Bolsonaro nas redes sociais. Essa é mais uma demonstração do ativismo judicial que persegue a direita e tenta isolar o ex-presidente. Até quando essa perseguição vai durar? Envie sua opinião.",
+          "screen_text": [
+            "Moraes veta visita de Malafaia a Bolsonaro\nSTF cerceia apoio político\nAté quando?"
+          ]
+        },
+        {
+          "title": "Incêndio criminoso no Méier, Rio, mata dois bombeiros; suspeito preso",
+          "tone": "contundente",
+          "fact": "Homem invadiu loja no Méier, ateou fogo para furtar objetos e causou a morte de dois bombeiros; ele já tinha mais de 40 passagens pela polícia.",
+          "sources": [
+            {
+              "name": "BandNews",
+              "url": "https://www.band.com.br/politica/moraes-barra-visita-de-pastor-silas-malafaia-a-jair-bolsonaro"
+            }
+          ],
+          "caption": "Incêndio criminoso no Méier mata dois bombeiros. Segurança pública em alerta. O que fazer?",
+          "risk": "baixo",
+          "risk_note": "Fato confirmado pela polícia, sem acusações judiciais pendentes.",
+          "timeline": {
+            "rende": false,
+            "motivo": "Notícia de segurança pública para atualização."
+          },
+          "duration": "30",
+          "hooks": [
+            "Incêndio criminoso no Méier",
+            "Violência cresce no Rio"
+          ],
+          "script": "Dois bombeiros morreram em incêndio criminoso no Méier, Rio de Janeiro. O suspeito, com mais de 40 passagens pela polícia, ateou fogo para furtar uma loja. A segurança pública está em alerta diante da violência crescente. É hora de cobrar ações efetivas das autoridades para proteger quem protege a população. Você concorda? Envie sua opinião.",
+          "screen_text": [
+            "Incêndio criminoso mata bombeiros\nSuspeito preso no Méier\nSegurança em risco"
+          ]
+        }
+      ]
+    },
+    {
+      "time": "08h",
+      "type": "r",
+      "kind": "Comentário político",
+      "options": [
+        {
+          "title": "Lula repudia ataque dos EUA a Cuba e cobra reação da ONU",
+          "tone": "contundente",
+          "fact": "O presidente Lula classificou como inaceitável o ataque militar dos EUA a Cuba e cobrou reação urgente do Conselho de Segurança da ONU diante da paralisia internacional.",
+          "sources": [
+            {
+              "name": "Gazeta do Povo",
+              "url": "https://www.gazetadopovo.com.br/republica/lula-sobe-o-tom-e-cobra-reacao-urgente-da-onu-sobre-ataque-dos-eua-contra-cuba/"
+            }
+          ],
+          "caption": "Lula critica ataque dos EUA e cobra ONU. Paralisia internacional favorece agressor. Qual sua opinião?",
+          "risk": "baixo",
+          "risk_note": "Posição oficial do presidente, sem acusações criminais.",
+          "timeline": {
+            "rende": true,
+            "angle": "Análise da postura de Lula e da crise internacional gerada pelo ataque dos EUA a Cuba."
+          },
+          "duration": "60",
+          "hooks": [
+            "Lula critica EUA por ataque a Cuba",
+            "ONU paralisada diante da crise"
+          ],
+          "script": "O presidente Lula classificou o ataque dos Estados Unidos a Cuba como inaceitável e cobrou uma reação urgente do Conselho de Segurança da ONU, que permanece paralisado. Essa paralisia só beneficia quem deseja dividir o mundo em zonas de influência. A China também condenou o ataque, chamando-o de uso arbitrário da força. Enquanto isso, o governo brasileiro apoia a reunião de emergência da ONU. Essa crise expõe a fragilidade das instituições internacionais e a postura dúbia do governo Lula, que critica os EUA mas mantém alianças questionáveis. Qual sua opinião sobre essa postura? Envie sua mensagem.",
+          "screen_text": [
+            "Lula repudia ataque dos EUA a Cuba\nCobra reação da ONU\nCrise internacional"
+          ]
+        },
+        {
+          "title": "China condena ataque dos EUA a Cuba e Lula critica ação como inaceitável",
+          "tone": "contundente",
+          "fact": "O ministro das Relações Exteriores da China classificou o ataque dos EUA a Cuba como uso arbitrário da força, apoiando a defesa da soberania cubana, enquanto Lula criticou a ação como inaceitável.",
+          "sources": [
+            {
+              "name": "Estadão",
+              "url": "https://www.estadao.com.br/internacional/china-chama-ataque-dos-eua-a-cuba-de-uso-arbitrario-da-forca-npr/"
+            }
+          ],
+          "caption": "China e Lula condenam ataque dos EUA a Cuba. Defesa da soberania em xeque. O que pensa você?",
+          "risk": "baixo",
+          "risk_note": "Posições oficiais de governos, sem acusações criminais.",
+          "timeline": {
+            "rende": true,
+            "angle": "Análise da postura da China e do governo Lula diante do ataque dos EUA a Cuba."
+          },
+          "duration": "60",
+          "hooks": [
+            "China condena ataque a Cuba",
+            "Lula critica ação dos EUA"
+          ],
+          "script": "A China condenou o ataque militar dos Estados Unidos contra Cuba como uso arbitrário da força e declarou apoio à defesa da soberania cubana. O presidente Lula também criticou a ação como inaceitável e denunciou a paralisia da ONU. Essa convergência expõe a fragilidade das instituições internacionais e a postura dúbia do governo brasileiro, que critica os EUA mas mantém alianças questionáveis. A soberania nacional está em risco diante dessas tensões. Qual sua opinião? Envie sua mensagem.",
+          "screen_text": [
+            "China e Lula condenam ataque dos EUA\nDefesa da soberania em risco\nCrise internacional"
+          ]
+        }
+      ]
+    }
+  ],
+  "excluidos": [],
+  "avisos": [
+    "option 'Análise da queda de engajamento nas redes sociais de Rogerio Pires' ficou sem fonte válida (url precisa ter vindo dos insumos)",
+    "option 'Perguntas e respostas sobre os temas do dia' ficou sem fonte válida (url precisa ter vindo dos insumos)",
+    "slot Noite sem option válida"
+  ]
+}
