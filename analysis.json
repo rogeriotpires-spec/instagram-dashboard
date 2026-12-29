@@ -1,112 +1,107 @@
 {
-  "generated": "2026-12-28T05:40:38-03:00",
+  "generated": "2026-12-29T05:40:52-03:00",
   "period": {
-    "start": "2026-12-21",
-    "end": "2026-12-27"
+    "start": "2026-12-22",
+    "end": "2026-12-28"
   },
   "compare": {
-    "start": "2026-12-14",
-    "end": "2026-12-20"
+    "start": "2026-12-15",
+    "end": "2026-12-21"
   },
-  "headline": "Na semana de 21 a 27/12/2026, o Instagram teve 1.803.718 views, 14.665 shares, 2.736 comentários e 2.985 saves, com queda de 48,9% em views e 79,5% em shares em relação à semana anterior.",
+  "headline": "Na semana de 22 a 28/12, o perfil teve 1.632.701 views, queda de 55,5% em relação à semana anterior.",
   "kpis": [
     {
       "label": "Views recebidas pela conta",
-      "value": "1,8 mi",
-      "delta": "−48,9%",
+      "value": "1,63 mi",
+      "delta": "−55,5%",
       "dir": "down"
     },
     {
       "label": "Novos seguidores",
-      "value": "1.375",
-      "delta": "−78,8%",
+      "value": "1.213",
+      "delta": "−81,9%",
       "dir": "down"
     },
     {
       "label": "Deixaram de seguir",
-      "value": "248",
-      "delta": "−6,8%",
+      "value": "249",
+      "delta": "−4,6%",
       "dir": "up"
     },
     {
       "label": "Compartilhamentos recebidos",
-      "value": "14.665",
-      "delta": "−79,5%",
+      "value": "11.514",
+      "delta": "−84,3%",
       "dir": "down"
     },
     {
       "label": "Comentários recebidos",
-      "value": "2.736",
-      "delta": "−35,2%",
+      "value": "2.589",
+      "delta": "−38,6%",
       "dir": "down"
     },
     {
       "label": "Alcance médio por dia",
-      "value": "83.067",
-      "delta": "−71,5%",
+      "value": "62.986",
+      "delta": "−79,5%",
       "dir": "down"
     }
   ],
   "cards": [
     {
       "title": "O que funcionou",
-      "status": "good",
-      "status_label": "Repetir",
-      "diagnosis": "O post 'HO-HO-HO!' alcançou 173.866 views e 501 shares, sendo o mais visto da semana, e 'Quando Dino derruba a decisão de Mendonça, Gilmar defende.' teve 97.809 views e 1.902 shares.",
+      "status": "warn",
+      "status_label": "Ajustar",
+      "diagnosis": "Os reels continuam sendo o formato dominante, com mediana de views em 14.393,5 e compartilhamentos medianos de 194. O post 'HO-HO-HO!' teve 174.198 views e 501 compartilhamentos, mostrando potencial em temas políticos.",
       "actions": [
-        "Continue investindo em reels com temas políticos atuais.",
-        "Publique em horários de maior audiência, como manhã e meio-dia.",
-        "Explore temas que gerem compartilhamentos, como decisões judiciais.",
-        "Aposte em vídeos com duração média entre 80 a 150 segundos."
+        "Mantenha a produção de reels com temas políticos.",
+        "Explore formatos e horários que geram mais compartilhamentos.",
+        "Incentive a interação para melhorar alcance orgânico.",
+        "Aposte em conteúdos que geram comentários, como o post com 79 comentários."
       ],
       "posts": [
         "DhQKTWFNR82",
-        "DhOCp8xNmDw"
+        "DhdPeQ8tSFr"
       ]
     },
     {
       "title": "O que não funcionou",
       "status": "bad",
-      "status_label": "Ajustar",
-      "diagnosis": "Posts como 'HO-HO-HO!' (DhQV4uDNYMu) e 'Gilmar Mendes acusou o golpe!!' (DhTHWvdBVjG) tiveram 0 e 1 views respectivamente, indicando problemas de distribuição ou engajamento.",
+      "status_label": "Atenção",
+      "diagnosis": "Houve queda forte em todas as métricas: shares caíram 84,3%, new followers 81,9%, alcance médio diário 79,5% e contas com interação 58,8%, indicando perda de engajamento e alcance.",
       "actions": [
-        "Revise a estratégia de publicação para evitar posts com baixa visibilidade.",
-        "Teste novos formatos e horários para esses conteúdos.",
-        "Analise possíveis problemas técnicos ou de conteúdo.",
-        "Evite repetir temas que não geram interesse."
-      ],
-      "posts": [
-        "DhQV4uDNYMu",
-        "DhTHWvdBVjG"
-      ]
-    },
-    {
-      "title": "Maior queda: novos seguidores",
-      "status": "bad",
-      "status_label": "Ajustar",
-      "diagnosis": "Novos seguidores caíram 78,8%, com média diária de 6 seguidores contra 29 na semana anterior.",
-      "actions": [
-        "Crie conteúdos que incentivem o follow, como chamadas diretas.",
-        "Realize interações nos stories para aumentar a conexão.",
-        "Utilize enquetes e perguntas para engajar o público.",
-        "Promova colaborações para alcançar novos seguidores."
+        "Revise a estratégia de captação de seguidores.",
+        "Aumente a frequência e qualidade dos posts para reverter a queda.",
+        "Invista em conteúdos que gerem mais compartilhamentos e salvamentos.",
+        "Analise os motivos da queda para ajustar o calendário editorial."
       ],
       "posts": []
     },
     {
-      "title": "Maior alta: comentários",
-      "status": "warn",
+      "title": "Maior queda: new followers",
+      "status": "bad",
       "status_label": "Atenção",
-      "diagnosis": "Comentários caíram 35,2%, mas posts como 'Quando Dino derruba a decisão de Mendonça, Gilmar defende.' ainda geraram 85 comentários, mostrando potencial para engajamento.",
+      "diagnosis": "O crescimento de seguidores caiu 81,9%, com média de 1213 novos seguidores em 6 dias, muito abaixo da semana anterior, impactando o crescimento do perfil.",
       "actions": [
-        "Estimule debates nos posts para aumentar comentários.",
-        "Responda aos comentários para manter a interação.",
-        "Use temas polêmicos para fomentar discussões.",
-        "Inclua chamadas para ação que incentivem comentários."
+        "Crie campanhas para atrair seguidores.",
+        "Use CTAs para seguir o perfil nos posts.",
+        "Promova conteúdos que gerem identificação e engajamento.",
+        "Analise o perfil dos seguidores para ajustar o conteúdo."
       ],
-      "posts": [
-        "DhOCp8xNmDw"
-      ]
+      "posts": []
+    },
+    {
+      "title": "Maior queda: alcance médio diário",
+      "status": "bad",
+      "status_label": "Atenção",
+      "diagnosis": "O alcance médio diário caiu para 62.986, redução de 79,5%, limitando a exposição dos posts e a captação de novos seguidores.",
+      "actions": [
+        "Aposte em parcerias para ampliar alcance.",
+        "Use hashtags estratégicas e localização.",
+        "Promova posts com maior potencial de viralização.",
+        "Ajuste horários de postagem para maior exposição."
+      ],
+      "posts": []
     }
   ],
   "week_plan": [
