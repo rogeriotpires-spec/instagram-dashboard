@@ -1,47 +1,47 @@
 {
-  "generated": "2026-12-29T05:40:52-03:00",
+  "generated": "2026-12-30T05:40:38-03:00",
   "dias": 60,
   "period": {
-    "start": "2026-10-30",
-    "end": "2026-12-28"
+    "start": "2026-10-31",
+    "end": "2026-12-29"
   },
-  "compare": "2026-08-31 a 2026-10-29",
-  "headline": "Nos últimos 60 dias, o perfil teve 14.718.183 views, queda de 60,7% em relação ao período anterior.",
+  "compare": "2026-09-01 a 2026-10-30",
+  "headline": "Nos últimos 60 dias até 29/12/2026, o perfil teve 14.304.417 views, queda de 62,1%, com 307.371 shares (-52%) e 35.925 saves (-55,8%).",
   "kpis": [
     {
       "label": "Views recebidas pela conta",
-      "value": "14,72 mi",
-      "delta": "−60,7%",
+      "value": "14,3 mi",
+      "delta": "−62,1%",
       "dir": "down"
     },
     {
       "label": "Novos seguidores",
-      "value": "21.781",
-      "delta": "−47,7%",
+      "value": "21.142",
+      "delta": "−50,1%",
       "dir": "down"
     },
     {
       "label": "Deixaram de seguir",
-      "value": "2.893",
-      "delta": "+81,3%",
+      "value": "2.854",
+      "delta": "+70,9%",
       "dir": "down"
     },
     {
       "label": "Compartilhamentos recebidos",
-      "value": "317 mil",
-      "delta": "−49,6%",
+      "value": "307 mil",
+      "delta": "−52%",
       "dir": "down"
     },
     {
       "label": "Comentários recebidos",
-      "value": "32.947",
-      "delta": "−31,9%",
+      "value": "32.704",
+      "delta": "−33%",
       "dir": "down"
     },
     {
       "label": "Alcance médio por dia",
-      "value": "90.597",
-      "delta": "−58,1%",
+      "value": "87.773",
+      "delta": "−60,1%",
       "dir": "down"
     }
   ],
@@ -50,58 +50,57 @@
       "title": "O que funcionou",
       "status": "warn",
       "status_label": "Ajustar",
-      "diagnosis": "Reels continuam sendo o formato principal, com mediana de views em 14.464 e compartilhamentos medianos de 193. O post 'Prometeram picanha.' segue como destaque com 1.728.927 views e 52.046 compartilhamentos.",
+      "diagnosis": "Posts como DhLBrKyMrXL continuam fortes com 1.729.009 views, mas a queda geral indica necessidade de ajustes para recuperar alcance e engajamento.",
       "actions": [
-        "Mantenha foco em reels políticos.",
-        "Ajuste conteúdos para recuperar engajamento perdido.",
-        "Explore formatos que geram mais salvamentos e compartilhamentos.",
-        "Analise posts com baixa performance para evitar repeti-los."
-      ],
-      "posts": [
-        "DhLBrKyMrXL",
-        "DgtByxsNrri"
-      ]
-    },
-    {
-      "title": "O que não funcionou",
-      "status": "bad",
-      "status_label": "Atenção",
-      "diagnosis": "Quedas expressivas em views (-60,7%), shares (-49,6%), comments (-31,9%) e saves (-52,4%) indicam perda significativa de engajamento e alcance.",
-      "actions": [
-        "Revise estratégia de conteúdo e frequência.",
-        "Invista em conteúdos que estimulem interação.",
-        "Aumente a promoção de posts estratégicos.",
-        "Analise causas da queda para ajustes rápidos."
-      ],
-      "posts": []
-    },
-    {
-      "title": "Maior queda: views",
-      "status": "bad",
-      "status_label": "Atenção",
-      "diagnosis": "As views caíram 60,7%, totalizando 14.718.183, impactando diretamente o alcance e engajamento do perfil.",
-      "actions": [
-        "Produza conteúdos mais atrativos e virais.",
-        "Aposte em temas atuais e polêmicos.",
-        "Use dados de posts de sucesso para replicar estratégias.",
-        "Invista em parcerias para ampliar alcance."
+        "Analise conteúdos que mantêm audiência.",
+        "Aposte em temas que geram maior interação.",
+        "Revise estratégias de publicação e formatos."
       ],
       "posts": [
         "DhLBrKyMrXL"
       ]
     },
     {
-      "title": "Maior queda: new followers",
+      "title": "O que não funcionou",
       "status": "bad",
       "status_label": "Atenção",
-      "diagnosis": "O crescimento de seguidores caiu 47,7%, com 21.781 novos seguidores em 59 dias, reduzindo o ritmo de crescimento da comunidade.",
+      "diagnosis": "Queda expressiva em todas as métricas, incluindo alcance médio diário (-60,1%) e contas com interação (-52,4%). Posts com 0 ou poucos views indicam problemas de distribuição.",
       "actions": [
-        "Crie campanhas para atrair seguidores.",
-        "Use CTAs para seguir o perfil.",
-        "Promova conteúdos que gerem identificação e engajamento.",
-        "Analise o perfil dos seguidores para ajustar o conteúdo."
+        "Reavalie calendário e frequência de posts.",
+        "Invista em impulsionamento para posts estratégicos.",
+        "Teste novos formatos para engajamento."
       ],
-      "posts": []
+      "posts": [
+        "DhQV4uDNYMu"
+      ]
+    },
+    {
+      "title": "Maior aumento: seguidores ganhos",
+      "status": "warn",
+      "status_label": "Ajustar",
+      "diagnosis": "Apesar da queda, alguns posts de opinião como DhgU_XrttM3 geraram seguidores, mostrando potencial para crescimento.",
+      "actions": [
+        "Foque em conteúdos que gerem seguidores.",
+        "Inclua CTAs para seguir o perfil.",
+        "Analise perfil dos seguidores para segmentar conteúdo."
+      ],
+      "posts": [
+        "DhgU_XrttM3"
+      ]
+    },
+    {
+      "title": "Maior queda: likes",
+      "status": "bad",
+      "status_label": "Atenção",
+      "diagnosis": "Likes caíram 55,8%, refletindo menor engajamento geral. É importante recuperar a interação para manter relevância.",
+      "actions": [
+        "Estimule curtidas com chamadas para ação.",
+        "Produza conteúdo mais envolvente.",
+        "Monitore feedbacks para ajustes."
+      ],
+      "posts": [
+        "DhQV4uDNYMu"
+      ]
     }
   ]
 }

@@ -1,47 +1,47 @@
 {
-  "generated": "2026-12-29T05:40:52-03:00",
+  "generated": "2026-12-30T05:40:38-03:00",
   "dias": 30,
   "period": {
-    "start": "2026-11-29",
-    "end": "2026-12-28"
+    "start": "2026-11-30",
+    "end": "2026-12-29"
   },
-  "compare": "2026-10-30 a 2026-11-28",
-  "headline": "No período de 29/11 a 28/12, o perfil acumulou 8.488.043 views, aumento de 36,2% em relação ao mês anterior.",
+  "compare": "2026-10-31 a 2026-11-29",
+  "headline": "No período de 30 dias até 29/12/2026, o perfil acumulou 8.604.409 views, aumento de 51%, com 130.713 shares e 17.140 saves, porém shares caíram 26%.",
   "kpis": [
     {
       "label": "Views recebidas pela conta",
-      "value": "8,49 mi",
-      "delta": "+36,2%",
+      "value": "8,6 mi",
+      "delta": "+51%",
       "dir": "up"
     },
     {
       "label": "Novos seguidores",
-      "value": "12.917",
-      "delta": "+45,7%",
+      "value": "12.931",
+      "delta": "+57,5%",
       "dir": "up"
     },
     {
       "label": "Deixaram de seguir",
-      "value": "1.344",
-      "delta": "−13,2%",
+      "value": "1.330",
+      "delta": "−12,7%",
       "dir": "up"
     },
     {
       "label": "Compartilhamentos recebidos",
       "value": "131 mil",
-      "delta": "−29,7%",
+      "delta": "−26%",
       "dir": "down"
     },
     {
       "label": "Comentários recebidos",
-      "value": "17.917",
-      "delta": "+19,2%",
+      "value": "17.930",
+      "delta": "+21,4%",
       "dir": "up"
     },
     {
       "label": "Alcance médio por dia",
-      "value": "117 mil",
-      "delta": "+81,4%",
+      "value": "119 mil",
+      "delta": "+113%",
       "dir": "up"
     }
   ],
@@ -50,60 +50,56 @@
       "title": "O que funcionou",
       "status": "good",
       "status_label": "Repetir",
-      "diagnosis": "O post 'Prometeram picanha.' teve 1.728.927 views, 52.046 compartilhamentos e 3.601 salvamentos, sendo o destaque do mês. Reels políticos dominam com mediana de 9.703,5 views e 163 compartilhamentos.",
+      "diagnosis": "O reel DhLBrKyMrXL alcançou 1.729.009 views e 52.047 shares, sendo o destaque do período. Conteúdos políticos continuam atraindo grande público.",
       "actions": [
-        "Continue investindo em reels políticos.",
-        "Reforce temas que geram muitos compartilhamentos e salvamentos.",
-        "Mantenha frequência alta de posts (44 no mês).",
-        "Explore mais conteúdos que geram seguidores, como o post de opinião com 21 seguidores ganhos."
-      ],
-      "posts": [
-        "DhLBrKyMrXL",
-        "DgtByxsNrri",
-        "DhJOTHPNwx_"
-      ]
-    },
-    {
-      "title": "O que não funcionou",
-      "status": "warn",
-      "status_label": "Ajustar",
-      "diagnosis": "Apesar do aumento em views e seguidores, os compartilhamentos caíram 29,7% e salvamentos 17,1%, indicando que o engajamento qualitativo pode melhorar.",
-      "actions": [
-        "Incentive mais compartilhamentos e salvamentos.",
-        "Teste novos formatos para aumentar o engajamento.",
-        "Use chamadas para ação específicas para salvar e compartilhar.",
-        "Analise posts com baixo engajamento para evitar repetir erros."
-      ],
-      "posts": []
-    },
-    {
-      "title": "Maior aumento: views",
-      "status": "good",
-      "status_label": "Repetir",
-      "diagnosis": "As views cresceram 36,2%, alcançando 8.488.043 no mês, com destaque para reels que ultrapassaram 1 milhão de views, ampliando o alcance do perfil.",
-      "actions": [
-        "Mantenha a produção de reels virais.",
-        "Aposte em temas atuais e polêmicos.",
-        "Use dados de posts de sucesso para replicar formatos.",
-        "Continue monitorando horários de pico para postagens."
+        "Produza reels políticos com alta qualidade.",
+        "Use temas atuais e provocativos.",
+        "Incentive compartilhamentos para ampliar alcance."
       ],
       "posts": [
         "DhLBrKyMrXL"
       ]
     },
     {
-      "title": "Maior aumento: new followers",
-      "status": "good",
-      "status_label": "Repetir",
-      "diagnosis": "O crescimento de seguidores aumentou 45,7%, com 12.917 novos seguidores em 29 dias, impulsionado por posts de opinião e reels engajadores.",
+      "title": "O que não funcionou",
+      "status": "warn",
+      "status_label": "Ajustar",
+      "diagnosis": "Shares caíram 26% e saves 8,8%, sinalizando queda no engajamento. Alguns reels tiveram desempenho muito baixo, como DhQV4uDNYMu com 0 views.",
       "actions": [
-        "Continue criando conteúdos que geram seguidores.",
-        "Use CTAs para seguir o perfil.",
-        "Explore temas que geram identificação.",
-        "Promova interações para aumentar a comunidade."
+        "Revise conteúdos com baixo desempenho.",
+        "Teste novos formatos para aumentar saves e shares.",
+        "Ajuste frequência para evitar saturação."
       ],
       "posts": [
-        "DhJOTHPNwx_"
+        "DhQV4uDNYMu"
+      ]
+    },
+    {
+      "title": "Maior aumento: views",
+      "status": "good",
+      "status_label": "Repetir",
+      "diagnosis": "Views subiram 51%, chegando a 8,6 milhões, com destaque para reels políticos que atraem grande audiência.",
+      "actions": [
+        "Continue investindo em reels políticos.",
+        "Explore temas com potencial viral.",
+        "Monitore tendências para aproveitar oportunidades."
+      ],
+      "posts": [
+        "DhLBrKyMrXL"
+      ]
+    },
+    {
+      "title": "Maior queda: shares",
+      "status": "warn",
+      "status_label": "Ajustar",
+      "diagnosis": "Apesar do aumento em views, shares caíram 26%, prejudicando a viralização dos conteúdos.",
+      "actions": [
+        "Inclua chamadas para compartilhar.",
+        "Aposte em conteúdos que gerem emoção e debate.",
+        "Analise horários para maximizar compartilhamentos."
+      ],
+      "posts": [
+        "DhQV4uDNYMu"
       ]
     }
   ]

@@ -1,107 +1,108 @@
 {
-  "generated": "2026-12-29T05:40:52-03:00",
+  "generated": "2026-12-30T05:40:38-03:00",
   "period": {
-    "start": "2026-12-22",
-    "end": "2026-12-28"
+    "start": "2026-12-23",
+    "end": "2026-12-29"
   },
   "compare": {
-    "start": "2026-12-15",
-    "end": "2026-12-21"
+    "start": "2026-12-16",
+    "end": "2026-12-22"
   },
-  "headline": "Na semana de 22 a 28/12, o perfil teve 1.632.701 views, queda de 55,5% em relação à semana anterior.",
+  "headline": "Na semana de 23 a 29/12/2026, o perfil teve 1.421.919 views e 11.373 shares, queda de 64,4% nas views e 84,8% nos shares em relação à semana anterior.",
   "kpis": [
     {
       "label": "Views recebidas pela conta",
-      "value": "1,63 mi",
-      "delta": "−55,5%",
+      "value": "1,42 mi",
+      "delta": "−64,4%",
       "dir": "down"
     },
     {
       "label": "Novos seguidores",
-      "value": "1.213",
-      "delta": "−81,9%",
+      "value": "1.037",
+      "delta": "−84,9%",
       "dir": "down"
     },
     {
       "label": "Deixaram de seguir",
-      "value": "249",
-      "delta": "−4,6%",
+      "value": "254",
+      "delta": "−1,9%",
       "dir": "up"
     },
     {
       "label": "Compartilhamentos recebidos",
-      "value": "11.514",
-      "delta": "−84,3%",
+      "value": "11.373",
+      "delta": "−84,8%",
       "dir": "down"
     },
     {
       "label": "Comentários recebidos",
-      "value": "2.589",
-      "delta": "−38,6%",
+      "value": "2.123",
+      "delta": "−55,6%",
       "dir": "down"
     },
     {
       "label": "Alcance médio por dia",
-      "value": "62.986",
-      "delta": "−79,5%",
+      "value": "55.148",
+      "delta": "−83%",
       "dir": "down"
     }
   ],
   "cards": [
     {
       "title": "O que funcionou",
-      "status": "warn",
-      "status_label": "Ajustar",
-      "diagnosis": "Os reels continuam sendo o formato dominante, com mediana de views em 14.393,5 e compartilhamentos medianos de 194. O post 'HO-HO-HO!' teve 174.198 views e 501 compartilhamentos, mostrando potencial em temas políticos.",
+      "status": "good",
+      "status_label": "Repetir",
+      "diagnosis": "O post de imagem DhgU_XrttM3 teve 135.921 views e 1.263 shares, além de 34 seguidores ganhos, mostrando força do formato e tema opinião.",
       "actions": [
-        "Mantenha a produção de reels com temas políticos.",
-        "Explore formatos e horários que geram mais compartilhamentos.",
-        "Incentive a interação para melhorar alcance orgânico.",
-        "Aposte em conteúdos que geram comentários, como o post com 79 comentários."
+        "Produza mais imagens com opinião para diversificar.",
+        "Explore temas que geram seguidores.",
+        "Aposte em conteúdos que gerem compartilhamentos."
       ],
       "posts": [
-        "DhQKTWFNR82",
-        "DhdPeQ8tSFr"
+        "DhgU_XrttM3"
       ]
     },
     {
       "title": "O que não funcionou",
       "status": "bad",
       "status_label": "Atenção",
-      "diagnosis": "Houve queda forte em todas as métricas: shares caíram 84,3%, new followers 81,9%, alcance médio diário 79,5% e contas com interação 58,8%, indicando perda de engajamento e alcance.",
+      "diagnosis": "Queda forte em todas as métricas: shares -84,8%, comentários -55,6%, saves -74,6%, alcance médio -83%. Posts como DhjBWxdNS06 tiveram apenas 4 views.",
       "actions": [
-        "Revise a estratégia de captação de seguidores.",
-        "Aumente a frequência e qualidade dos posts para reverter a queda.",
-        "Invista em conteúdos que gerem mais compartilhamentos e salvamentos.",
-        "Analise os motivos da queda para ajustar o calendário editorial."
+        "Reavalie temas e formatos que não performam.",
+        "Ajuste calendário para evitar horários de baixo alcance.",
+        "Teste novos formatos para recuperar engajamento."
       ],
-      "posts": []
+      "posts": [
+        "DhjBWxdNS06"
+      ]
     },
     {
-      "title": "Maior queda: new followers",
-      "status": "bad",
-      "status_label": "Atenção",
-      "diagnosis": "O crescimento de seguidores caiu 81,9%, com média de 1213 novos seguidores em 6 dias, muito abaixo da semana anterior, impactando o crescimento do perfil.",
+      "title": "Maior aumento: seguidores ganhos",
+      "status": "warn",
+      "status_label": "Ajustar",
+      "diagnosis": "Apesar da queda geral, o post DhgU_XrttM3 gerou 34 seguidores, maior número da semana, indicando potencial para crescimento de audiência.",
       "actions": [
-        "Crie campanhas para atrair seguidores.",
-        "Use CTAs para seguir o perfil nos posts.",
-        "Promova conteúdos que gerem identificação e engajamento.",
-        "Analise o perfil dos seguidores para ajustar o conteúdo."
+        "Foque em conteúdos que gerem seguidores.",
+        "Inclua chamadas para seguir o perfil.",
+        "Analise perfil dos seguidores para segmentar conteúdo."
       ],
-      "posts": []
+      "posts": [
+        "DhgU_XrttM3"
+      ]
     },
     {
-      "title": "Maior queda: alcance médio diário",
+      "title": "Maior queda: shares",
       "status": "bad",
       "status_label": "Atenção",
-      "diagnosis": "O alcance médio diário caiu para 62.986, redução de 79,5%, limitando a exposição dos posts e a captação de novos seguidores.",
+      "diagnosis": "Shares caíram 84,8%, de 74.5 mil para 11.373, indicando menor viralização. Posts com baixo compartilhamento prejudicam alcance geral.",
       "actions": [
-        "Aposte em parcerias para ampliar alcance.",
-        "Use hashtags estratégicas e localização.",
-        "Promova posts com maior potencial de viralização.",
-        "Ajuste horários de postagem para maior exposição."
+        "Incentive compartilhamentos com CTAs claros.",
+        "Revise temas para maior apelo social.",
+        "Considere impulsionamento para posts chave."
       ],
-      "posts": []
+      "posts": [
+        "DhjBWxdNS06"
+      ]
     }
   ],
   "week_plan": [

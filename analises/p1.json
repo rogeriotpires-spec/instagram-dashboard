@@ -1,17 +1,17 @@
 {
-  "generated": "2026-12-29T05:40:52-03:00",
+  "generated": "2026-12-30T05:40:38-03:00",
   "dias": 1,
   "period": {
-    "start": "2026-12-28",
-    "end": "2026-12-28"
+    "start": "2026-12-29",
+    "end": "2026-12-29"
   },
   "compare": "média dos 7 dias anteriores",
-  "headline": "No dia 28/12, o Instagram teve 164.176 views, queda de 36,4% em relação à média dos 7 dias anteriores.",
+  "headline": "Em 29/12/2026, foram 211.018 views, 2.311 shares e 201 comentários, com queda de 9,6% nas views e alta de 38,7% nos shares em relação à média da semana anterior.",
   "kpis": [
     {
       "label": "Views recebidas pela conta",
-      "value": "164 mil",
-      "delta": "−36,4%",
+      "value": "211 mil",
+      "delta": "−9,6%",
       "dir": "down"
     },
     {
@@ -28,80 +28,80 @@
     },
     {
       "label": "Compartilhamentos recebidos",
-      "value": "595",
-      "delta": "−71,6%",
-      "dir": "down"
+      "value": "2.311",
+      "delta": "+38,7%",
+      "dir": "up"
     },
     {
       "label": "Comentários recebidos",
-      "value": "106",
-      "delta": "−72,9%",
+      "value": "201",
+      "delta": "−45,7%",
       "dir": "down"
     },
     {
-      "label": "Salvamentos recebidos",
-      "value": "182",
-      "delta": "−57,3%",
-      "dir": "down"
+      "label": "Alcance médio por dia",
+      "value": "104 mil",
+      "delta": "+64,3%",
+      "dir": "up"
     }
   ],
   "cards": [
     {
       "title": "O que funcionou",
-      "status": "warn",
-      "status_label": "Ajustar",
-      "diagnosis": "O post de imagem 'A liberdade seletiva é a forma mais descarada de…' teve 9.956 views, 92 compartilhamentos e 27 salvamentos, mostrando bom engajamento em compartilhamentos e salvamentos. O reel 'A LIBERDADE para o povo Cuba se aproxima!' teve 10.661 views e 9 salvamentos, indicando interesse em temas políticos.",
+      "status": "good",
+      "status_label": "Repetir",
+      "diagnosis": "O post Dhif3C7t0ah teve 33.090 views e 835 shares, superando a mediana de reels (16.547 views). O aumento de shares em 38,7% indica maior engajamento na distribuição.",
       "actions": [
-        "Continue publicando reels curtos com temas políticos.",
-        "Explore mais posts de opinião que geram salvamentos e compartilhamentos.",
-        "Aumente a frequência de posts no horário das 08h e 17h.",
-        "Use chamadas para ação para aumentar comentários."
+        "Continue produzindo reels com temas políticos atuais.",
+        "Incentive compartilhamentos com chamadas diretas.",
+        "Monitore o desempenho dos posts para replicar formatos eficazes."
       ],
       "posts": [
-        "DhgU_XrttM3",
-        "Dhfbo6NNxnL"
+        "Dhif3C7t0ah"
       ]
     },
     {
       "title": "O que não funcionou",
-      "status": "bad",
-      "status_label": "Atenção",
-      "diagnosis": "Houve queda expressiva em todas as métricas: shares caíram 71,6%, comments 72,9%, saves 57,3% e alcance médio diário 49,8%. O alcance médio caiu para 41.806, indicando menor exposição dos posts.",
+      "status": "warn",
+      "status_label": "Ajustar",
+      "diagnosis": "Comentários caíram 45,7% e saves 19,9% no dia, indicando menor engajamento qualitativo. O segundo post DhjBWxdNS06 teve apenas 4 views e nenhum engajamento.",
       "actions": [
-        "Revise os horários de postagem para melhorar alcance.",
-        "Incentive mais interações nos posts para aumentar o alcance orgânico.",
-        "Teste formatos diferentes para aumentar o engajamento.",
-        "Analise conteúdos que não performaram para evitar repeti-los."
-      ],
-      "posts": []
-    },
-    {
-      "title": "Maior queda: shares",
-      "status": "bad",
-      "status_label": "Atenção",
-      "diagnosis": "Os compartilhamentos caíram 71,6% no dia 28/12 em relação à média da semana anterior, impactando diretamente o alcance e engajamento geral.",
-      "actions": [
-        "Crie conteúdos com chamadas claras para compartilhamento.",
-        "Use temas atuais e polêmicos para estimular o compartilhamento.",
-        "Aposte em reels com maior potencial viral.",
-        "Analise os posts com maior share para replicar estratégias."
+        "Evite publicar reels com pouca divulgação ou em horários inadequados.",
+        "Teste formatos e temas para aumentar comentários e saves.",
+        "Analise conteúdos com baixo desempenho para ajustes."
       ],
       "posts": [
-        "DhgU_XrttM3"
+        "DhjBWxdNS06"
       ]
     },
     {
-      "title": "Maior queda: alcance médio diário",
+      "title": "Maior aumento: shares",
+      "status": "good",
+      "status_label": "Repetir",
+      "diagnosis": "Shares subiram 38,7% no dia, puxados pelo post Dhif3C7t0ah com 835 compartilhamentos, acima da mediana semanal.",
+      "actions": [
+        "Estimule compartilhamentos em posts futuros.",
+        "Use chamadas para ação claras para compartilhar.",
+        "Aproveite temas políticos para engajamento viral."
+      ],
+      "posts": [
+        "Dhif3C7t0ah"
+      ]
+    },
+    {
+      "title": "Maior queda: alcance médio",
       "status": "bad",
       "status_label": "Atenção",
-      "diagnosis": "O alcance médio diário caiu quase 50%, para 41.806, indicando que menos seguidores e não seguidores estão vendo os posts, o que reduz o potencial de crescimento.",
+      "diagnosis": "Alcance médio diário caiu 64,3%, para 103.502, indicando menor exposição geral. Isso pode afetar crescimento e engajamento futuro.",
       "actions": [
-        "Invista em parcerias para aumentar o alcance.",
-        "Use hashtags relevantes para ampliar a visibilidade.",
-        "Promova posts estratégicos para alcançar novos públicos.",
-        "Ajuste o conteúdo para ser mais atrativo e compartilhável."
+        "Revise horários e frequência de publicações.",
+        "Invista em conteúdos com maior potencial de alcance.",
+        "Considere parcerias ou impulsionamento para ampliar alcance."
       ],
-      "posts": []
+      "posts": [
+        "Dhif3C7t0ah",
+        "DhjBWxdNS06"
+      ]
     }
   ]
 }
