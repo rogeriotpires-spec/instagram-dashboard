@@ -1,0 +1,210 @@
+{
+  "date": "2026-12-31",
+  "weekday": "Qui",
+  "generated": "2026-12-30T19:40:38-03:00",
+  "summary": "Internação de Daniel Vorcaro na Papuda, ataques dos EUA a Cuba e reação de Lula, além do acidente fatal em Búzios dominam a pauta. Justiça determina restabelecimento de energia no Rio em meio à crise e mercado reage à indicação no Banco do Brasil.",
+  "agenda": [
+    {
+      "time": "7h",
+      "text": "Análise das principais notícias do dia com enfoque político e internacional",
+      "source": {
+        "name": "BandNews",
+        "url": "https://www.band.com.br/politica/daniel-vorcaro-e-levado-para-hospital-no-df-apos-sentir-dores-na-prisao"
+      }
+    },
+    {
+      "time": "8h",
+      "text": "Comentário sobre política regional e impactos no Rio de Janeiro",
+      "source": {
+        "name": "CNN Brasil",
+        "url": "https://www.cnnbrasil.com.br/nacional/sudeste/rj/justica-determina-que-light-restabeleca-luz-na-zona-sul-do-rio-diretor-diz-que-empresa-nao-preparou-sistema-para-onda-de-calor/"
+      }
+    }
+  ],
+  "slots": [
+    {
+      "time": "07h",
+      "type": "r",
+      "kind": "Análise de notícias",
+      "options": [
+        {
+          "title": "Daniel Vorcaro é internado em hospital de Brasília após sentir dores abdominais na prisão",
+          "tone": "contundente",
+          "fact": "O ex-banqueiro Daniel Vorcaro foi levado ao Hospital DF Star para exames após passar mal na Papudinha, em Brasília, e permanece internado sob escolta, sem previsão de alta.",
+          "sources": [
+            {
+              "name": "BandNews",
+              "url": "https://www.band.com.br/politica/daniel-vorcaro-e-levado-para-hospital-no-df-apos-sentir-dores-na-prisao"
+            }
+          ],
+          "caption": "Daniel Vorcaro segue hospitalizado na Papuda; prisão sob escolta mantém controle. Você acha que a situação dele vai piorar?",
+          "risk": "baixo",
+          "risk_note": "Notícia médica e prisional confirmada, sem acusações criminais.",
+          "timeline": {
+            "rende": false,
+            "motivo": "Notícia curta para análise rápida."
+          },
+          "duration": "30",
+          "hooks": [
+            "Daniel Vorcaro hospitalizado na prisão",
+            "Crise no sistema prisional e governo Lula"
+          ],
+          "script": "Daniel Vorcaro, ex-banqueiro, foi internado após sentir fortes dores abdominais na prisão da Papuda, em Brasília. A defesa confirma exames e internação sob escolta. Essa situação reforça o desgaste do sistema prisional e a fragilidade do governo Lula em manter ordem e segurança. O que esperar das próximas semanas? Envie sua opinião.",
+          "screen_text": [
+            "Daniel Vorcaro internado na Papuda\nEx-banqueiro sob escolta médica\nCrise no sistema prisional"
+          ]
+        },
+        {
+          "title": "Lula telefona para presidente de Cuba e expressa solidariedade após ataque dos EUA",
+          "tone": "contundente",
+          "fact": "O presidente Lula ligou para Miguel Díaz-Canel após ataques dos Estados Unidos a Cuba, criticando a omissão do Conselho de Segurança da ONU e defendendo uma zona de paz na América Latina.",
+          "sources": [
+            {
+              "name": "Folha de S.Paulo",
+              "url": "https://www1.folha.uol.com.br/mundo/2026/12/lula-presta-solidariedade-a-lider-de-cuba-e-cita-outras-intervencoes-dos-eua-em-telefonema.shtml"
+            }
+          ],
+          "caption": "Lula reforça aliança ideológica com Cuba e critica EUA; reação da ONU é omissa. Essa postura ajuda o Brasil?",
+          "risk": "baixo",
+          "risk_note": "Posição oficial do governo confirmada, sem acusações.",
+          "timeline": {
+            "rende": false,
+            "motivo": "Análise de posicionamento político."
+          },
+          "duration": "30",
+          "hooks": [
+            "Lula defende Cuba após ataque dos EUA",
+            "Crítica à ONU e postura do governo brasileiro"
+          ],
+          "script": "Lula telefonou para o ditador de Cuba para expressar solidariedade após ataque dos EUA e criticou a omissão do Conselho de Segurança da ONU. Essa postura mostra o alinhamento ideológico do governo com regimes autoritários e a postura fraca diante dos interesses nacionais. O que isso significa para o Brasil e a América Latina? Participe enviando sua opinião.",
+          "screen_text": [
+            "Lula e Cuba unidos após ataque dos EUA\nCrítica à ONU e defesa da soberania\nBrasil alinhado com regimes autoritários"
+          ]
+        }
+      ]
+    },
+    {
+      "time": "08h",
+      "type": "r",
+      "kind": "Política regional",
+      "options": [
+        {
+          "title": "Justiça determina que Light restabeleça energia na Zona Sul do Rio",
+          "tone": "contundente",
+          "fact": "Decisão judicial obriga a Light a instalar geradores e restabelecer energia na Zona Sul do Rio em até 12 horas, sob pena de multas diárias de até R$ 200 mil, diante dos apagões e onda de calor.",
+          "sources": [
+            {
+              "name": "CNN Brasil",
+              "url": "https://www.cnnbrasil.com.br/nacional/sudeste/rj/justica-determina-que-light-restabeleca-luz-na-zona-sul-do-rio-diretor-diz-que-empresa-nao-preparou-sistema-para-onda-de-calor/"
+            }
+          ],
+          "caption": "Light é obrigada a agir após apagões no Rio; população sofre com falta de luz no verão. A empresa vai cumprir a ordem?",
+          "risk": "baixo",
+          "risk_note": "Decisão judicial pública confirmada, sem controvérsias.",
+          "timeline": {
+            "rende": false,
+            "motivo": "Notícia local para comentário regional."
+          },
+          "duration": "30",
+          "hooks": [
+            "Crise energética no Rio de Janeiro",
+            "Justiça pressiona Light após apagões"
+          ],
+          "script": "A Justiça do Rio determinou que a Light restabeleça a energia na Zona Sul em até 12 horas, sob risco de multa diária de R$ 200 mil. A empresa admitiu falta de preparo para a onda de calor e a população enfrenta transtornos graves. Essa situação expõe a incompetência do governo estadual e municipal em fiscalizar serviços essenciais. O que esperar para os próximos dias? Envie sua opinião.",
+          "screen_text": [
+            "Apagões no Rio e decisão judicial\nLight obrigada a restabelecer luz\nMultas diárias para descumprimento"
+          ]
+        },
+        {
+          "title": "Banco do Brasil fecha em alta após indicação de Rossano Maranhão à presidência",
+          "tone": "contundente",
+          "fact": "Rossano Maranhão, economista e funcionário de carreira do Banco do Brasil, foi indicado para presidir a instituição a partir de 2027, e as ações do banco fecharam em alta de mais de 2%.",
+          "sources": [
+            {
+              "name": "CBN",
+              "url": "https://cbn.globo.com/politica/noticia/2026/12/29/lula-escolhe-rossano-maranhao-para-o-comando-do-banco-do-brasil.ghtml"
+            }
+          ],
+          "caption": "Indicação técnica para o Banco do Brasil gera reação positiva no mercado. Será que o governo Lula vai manter a profissionalização?",
+          "risk": "baixo",
+          "risk_note": "Notícia econômica oficial confirmada.",
+          "timeline": {
+            "rende": false,
+            "motivo": "Comentário econômico breve."
+          },
+          "duration": "30",
+          "hooks": [
+            "Banco do Brasil com nova presidência",
+            "Mercado reage à indicação do governo"
+          ],
+          "script": "O governo Lula indicou Rossano Maranhão, economista de carreira, para presidir o Banco do Brasil, e o mercado reagiu positivamente com alta nas ações. Essa escolha técnica pode ser um ponto positivo em meio à gestão ideológica do PT. Mas será que essa profissionalização vai resistir às pressões políticas? Participe enviando sua opinião.",
+          "screen_text": [
+            "Rossano Maranhão indicado para BB\nAções do banco sobem mais de 2%\nMercado reage à escolha técnica"
+          ]
+        }
+      ]
+    },
+    {
+      "time": "Noite",
+      "type": "r",
+      "kind": "Debate ao vivo",
+      "options": [
+        {
+          "title": "Acidente em Búzios deixa três mortos, incluindo filho do goleiro do Santos",
+          "tone": "contundente",
+          "fact": "Acidente com duas lanchas em Armação dos Búzios matou três pessoas, entre elas a mãe e o filho de um ano do goleiro Diógenes, do Santos, que está desaparecido.",
+          "sources": [
+            {
+              "name": "Gazeta de Alagoas",
+              "url": "https://www.gazetaweb.com/noticias/esportes/nacional/santos-confirma-desaparecimento-do-goleiro-diogenes-apos-acidente-em-buzios-968181"
+            }
+          ],
+          "caption": "Tragédia em Búzios expõe falta de fiscalização e segurança náutica. O que o poder público vai fazer para evitar novos acidentes?",
+          "risk": "baixo",
+          "risk_note": "Notícia confirmada pela polícia e fontes oficiais.",
+          "timeline": {
+            "rende": true,
+            "angle": "Análise da crise na segurança pública e fiscalização em áreas turísticas, com impacto emocional e político."
+          },
+          "duration": "60",
+          "hooks": [
+            "Tragédia em Búzios e segurança pública",
+            "Debate ao vivo: responsabilidades e soluções"
+          ],
+          "script": "O acidente com duas lanchas em Búzios resultou em três mortes, incluindo a mãe e o filho do goleiro Diógenes, do Santos, que permanece desaparecido. Essa tragédia expõe a falta de fiscalização e segurança nas áreas turísticas do Rio, agravando o sofrimento das famílias e a insegurança da população. No debate de hoje, vamos discutir responsabilidades, falhas do governo e o que deve ser feito para evitar novas tragédias. Participe com sua opinião e perguntas.",
+          "screen_text": [
+            "Acidente fatal em Búzios\nMãe e filho do goleiro do Santos mortos\nDebate sobre segurança pública"
+          ]
+        },
+        {
+          "title": "Trump diz que paciência dos EUA com Cuba não é ilimitada em reunião do Escudo das Américas",
+          "tone": "contundente",
+          "fact": "Durante encontro no resort Mar-a-Lago, Trump afirmou que a paciência dos EUA com Cuba não é ilimitada, reunindo líderes latino-americanos como Javier Milei e Nayib Bukele.",
+          "sources": [
+            {
+              "name": "Poder360",
+              "url": "https://www.poder360.com.br/poder-internacional/paciencia-dos-eua-com-a-ditadura-cubana-nao-e-ilimitada-diz-trump/"
+            }
+          ],
+          "caption": "Trump pressiona Cuba e aliados na América Latina; Lula mantém discurso de solidariedade ao regime. Quem tem a razão nessa disputa?",
+          "risk": "baixo",
+          "risk_note": "Fato diplomático e político confirmado.",
+          "timeline": {
+            "rende": true,
+            "angle": "Debate sobre geopolítica, influência dos EUA e postura do governo brasileiro."
+          },
+          "duration": "60",
+          "hooks": [
+            "Disputa EUA x Cuba e América Latina",
+            "Posição do Brasil na crise internacional"
+          ],
+          "script": "Em reunião do Escudo das Américas, Trump afirmou que a paciência dos EUA com Cuba não é ilimitada, pressionando aliados latino-americanos como Javier Milei e Nayib Bukele. Enquanto isso, Lula mantém discurso de solidariedade ao regime cubano, criticando os EUA e a ONU. No debate de hoje, vamos analisar as consequências dessa disputa geopolítica para o Brasil e a América Latina, e o que isso significa para a segurança regional. Envie suas perguntas e opiniões.",
+          "screen_text": [
+            "Trump pressiona Cuba e aliados\nLula defende regime cubano\nDebate sobre geopolítica regional"
+          ]
+        }
+      ]
+    }
+  ],
+  "excluidos": []
+}
