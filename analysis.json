@@ -1,108 +1,110 @@
 {
-  "generated": "2026-12-30T05:40:38-03:00",
+  "generated": "2026-12-31T05:40:37-03:00",
   "period": {
-    "start": "2026-12-23",
-    "end": "2026-12-29"
+    "start": "2026-12-24",
+    "end": "2026-12-30"
   },
   "compare": {
-    "start": "2026-12-16",
-    "end": "2026-12-22"
+    "start": "2026-12-17",
+    "end": "2026-12-23"
   },
-  "headline": "Na semana de 23 a 29/12/2026, o perfil teve 1.421.919 views e 11.373 shares, queda de 64,4% nas views e 84,8% nos shares em relação à semana anterior.",
+  "headline": "Entre 24 e 30/12/2026, o perfil teve 1.394.564 views, queda de 64,8% em relação à semana anterior.",
   "kpis": [
     {
       "label": "Views recebidas pela conta",
-      "value": "1,42 mi",
-      "delta": "−64,4%",
+      "value": "1,39 mi",
+      "delta": "−64,8%",
       "dir": "down"
     },
     {
       "label": "Novos seguidores",
-      "value": "1.037",
-      "delta": "−84,9%",
+      "value": "959",
+      "delta": "−86%",
       "dir": "down"
     },
     {
       "label": "Deixaram de seguir",
-      "value": "254",
-      "delta": "−1,9%",
+      "value": "237",
+      "delta": "−10,9%",
       "dir": "up"
     },
     {
       "label": "Compartilhamentos recebidos",
-      "value": "11.373",
-      "delta": "−84,8%",
+      "value": "10.354",
+      "delta": "−86,2%",
       "dir": "down"
     },
     {
       "label": "Comentários recebidos",
-      "value": "2.123",
-      "delta": "−55,6%",
+      "value": "2.016",
+      "delta": "−55,3%",
       "dir": "down"
     },
     {
       "label": "Alcance médio por dia",
-      "value": "55.148",
-      "delta": "−83%",
+      "value": "54.119",
+      "delta": "−83,4%",
       "dir": "down"
     }
   ],
   "cards": [
     {
       "title": "O que funcionou",
-      "status": "good",
-      "status_label": "Repetir",
-      "diagnosis": "O post de imagem DhgU_XrttM3 teve 135.921 views e 1.263 shares, além de 34 seguidores ganhos, mostrando força do formato e tema opinião.",
+      "status": "warn",
+      "status_label": "Ajustar",
+      "diagnosis": "O post de imagem 'A liberdade seletiva é a forma mais descarada de…' (DhgU_XrttM3) teve 161.633 views e 1.371 shares, gerando 37 novos seguidores. O reel 'Seu chope de sexta vai ficar mais caro.' (DhdPeQ8tSFr) teve 118.913 views e 80 comentários, mostrando bom engajamento.",
       "actions": [
-        "Produza mais imagens com opinião para diversificar.",
-        "Explore temas que geram seguidores.",
-        "Aposte em conteúdos que gerem compartilhamentos."
+        "Invista em posts de opinião em formato imagem, que geram seguidores.",
+        "Aposte em reels com temas políticos atuais para comentários e shares.",
+        "Reforce a divulgação dos melhores posts para ampliar alcance.",
+        "Use os temas que geram mais interação para novos conteúdos."
       ],
       "posts": [
-        "DhgU_XrttM3"
+        "DhgU_XrttM3",
+        "DhdPeQ8tSFr"
       ]
     },
     {
       "title": "O que não funcionou",
       "status": "bad",
-      "status_label": "Atenção",
-      "diagnosis": "Queda forte em todas as métricas: shares -84,8%, comentários -55,6%, saves -74,6%, alcance médio -83%. Posts como DhjBWxdNS06 tiveram apenas 4 views.",
-      "actions": [
-        "Reavalie temas e formatos que não performam.",
-        "Ajuste calendário para evitar horários de baixo alcance.",
-        "Teste novos formatos para recuperar engajamento."
-      ],
-      "posts": [
-        "DhjBWxdNS06"
-      ]
-    },
-    {
-      "title": "Maior aumento: seguidores ganhos",
-      "status": "warn",
       "status_label": "Ajustar",
-      "diagnosis": "Apesar da queda geral, o post DhgU_XrttM3 gerou 34 seguidores, maior número da semana, indicando potencial para crescimento de audiência.",
+      "diagnosis": "Houve queda de 86% nos novos seguidores e 86,2% nos shares em relação à semana anterior. Alguns reels tiveram desempenho muito baixo, como 'Que coincidência maravilhosa!' (DhjBWxdNS06) com 6 views e 'Lula, o PT passou mais de 16 anos no comando do Brasil.' (DhcqOoftPH_) com 114 views.",
       "actions": [
-        "Foque em conteúdos que gerem seguidores.",
-        "Inclua chamadas para seguir o perfil.",
-        "Analise perfil dos seguidores para segmentar conteúdo."
+        "Evite publicar reels com baixa relevância ou em horários inadequados.",
+        "Analise os motivos dos piores posts para evitar repetições.",
+        "Aumente a frequência de posts que geram mais seguidores.",
+        "Teste novos formatos e temas para recuperar engajamento."
       ],
       "posts": [
-        "DhgU_XrttM3"
+        "DhjBWxdNS06",
+        "DhcqOoftPH_"
       ]
     },
     {
-      "title": "Maior queda: shares",
+      "title": "Maior queda: alcance médio diário (-83,4%)",
       "status": "bad",
-      "status_label": "Atenção",
-      "diagnosis": "Shares caíram 84,8%, de 74.5 mil para 11.373, indicando menor viralização. Posts com baixo compartilhamento prejudicam alcance geral.",
+      "status_label": "Ajustar",
+      "diagnosis": "O alcance médio diário caiu para 54.119, uma redução de 83,4% em relação à semana anterior, impactando diretamente o engajamento e visibilidade do perfil.",
       "actions": [
-        "Incentive compartilhamentos com CTAs claros.",
-        "Revise temas para maior apelo social.",
-        "Considere impulsionamento para posts chave."
+        "Publique conteúdos consistentes diariamente para aumentar o alcance.",
+        "Use hashtags relevantes e localização para ampliar visibilidade.",
+        "Interaja com seguidores para aumentar o alcance orgânico.",
+        "Aposte em horários de pico para publicar."
       ],
-      "posts": [
-        "DhjBWxdNS06"
-      ]
+      "posts": []
+    },
+    {
+      "title": "Maior queda: shares (-86,2%)",
+      "status": "bad",
+      "status_label": "Ajustar",
+      "diagnosis": "Os shares caíram 86,2% na semana de 24 a 30/12/2026, prejudicando a viralização dos conteúdos. Isso está ligado a poucos posts e baixa variedade de formatos.",
+      "actions": [
+        "Crie conteúdos que incentivem o compartilhamento.",
+        "Diversifique os formatos, incluindo mais reels e imagens.",
+        "Use chamadas para ação claras para compartilhar.",
+        "Analise os temas que geram mais compartilhamentos."
+      ],
+      "posts": []
     }
   ],
   "week_plan": [
@@ -111,18 +113,23 @@
       [
         [
           "r",
-          "07h",
+          "08h",
           "Política atual"
         ],
         [
-          "r",
-          "08h",
-          "Análise política"
+          "i",
+          "12h",
+          "Opinião forte"
         ],
         [
           "r",
+          "17h",
+          "Análise política"
+        ],
+        [
+          "s",
           "Noite",
-          "Debate político"
+          "Interação com seguidores"
         ]
       ]
     ],
@@ -131,18 +138,23 @@
       [
         [
           "r",
-          "07h30",
-          "Opinião forte"
-        ],
-        [
-          "r",
           "08h",
-          "Política nacional"
+          "Notícias do dia"
         ],
         [
           "r",
+          "12h",
+          "Comentário político"
+        ],
+        [
+          "i",
+          "17h",
+          "Opinião pessoal"
+        ],
+        [
+          "c",
           "Noite",
-          "Engajamento com seguidores"
+          "Resumo semanal"
         ]
       ]
     ],
@@ -151,16 +163,21 @@
       [
         [
           "r",
-          "07h",
-          "Atualização política"
-        ],
-        [
-          "r",
           "08h",
-          "Comentário político"
+          "Política nacional"
         ],
         [
           "r",
+          "12h",
+          "Tema polêmico"
+        ],
+        [
+          "i",
+          "17h",
+          "Análise crítica"
+        ],
+        [
+          "s",
           "Noite",
           "Perguntas e respostas"
         ]
@@ -171,18 +188,23 @@
       [
         [
           "r",
-          "07h",
-          "Análise de notícias"
-        ],
-        [
-          "r",
           "08h",
-          "Política regional"
+          "Atualização política"
         ],
         [
           "r",
+          "12h",
+          "Comentário de bastidores"
+        ],
+        [
+          "i",
+          "17h",
+          "Opinião contundente"
+        ],
+        [
+          "s",
           "Noite",
-          "Debate ao vivo"
+          "Enquete"
         ]
       ]
     ],
@@ -191,16 +213,21 @@
       [
         [
           "r",
-          "07h",
-          "Resumo da semana"
+          "08h",
+          "Notícias relevantes"
         ],
         [
           "r",
-          "08h",
+          "12h",
+          "Comentário político"
+        ],
+        [
+          "i",
+          "17h",
           "Opinião pessoal"
         ],
         [
-          "r",
+          "s",
           "Noite",
           "Interação com seguidores"
         ]
@@ -211,13 +238,18 @@
       [
         [
           "r",
-          "08h",
-          "Política e opinião"
+          "10h",
+          "Resumo da semana"
         ],
         [
-          "r",
+          "i",
+          "14h",
+          "Opinião sobre política"
+        ],
+        [
+          "s",
           "Noite",
-          "Conteúdo leve"
+          "Stories interativos"
         ]
       ]
     ],
@@ -225,14 +257,19 @@
       "Dom",
       [
         [
-          "r",
-          "08h",
-          "Análise semanal"
+          "i",
+          "10h",
+          "Opinião e análise"
         ],
         [
           "r",
+          "14h",
+          "Política e atualidades"
+        ],
+        [
+          "s",
           "Noite",
-          "Bastidores e pessoal"
+          "Feedback dos seguidores"
         ]
       ]
     ]

@@ -1,47 +1,47 @@
 {
-  "generated": "2026-12-30T05:40:38-03:00",
+  "generated": "2026-12-31T05:40:37-03:00",
   "dias": 90,
   "period": {
-    "start": "2026-10-01",
-    "end": "2026-12-29"
+    "start": "2026-10-02",
+    "end": "2026-12-30"
   },
-  "compare": "2026-07-03 a 2026-09-30",
-  "headline": "No período de 90 dias até 29/12/2026, o perfil acumulou 38.156.804 views, aumento de 43,5%, com 742.279 shares (+261%) e 98.549 saves (+429,9%).",
+  "compare": "2026-07-04 a 2026-10-01",
+  "headline": "Nos últimos 90 dias, o perfil teve 37.952.256 views, aumento de 41,2% em relação ao período anterior.",
   "kpis": [
     {
       "label": "Views recebidas pela conta",
-      "value": "38,16 mi",
-      "delta": "+43,5%",
+      "value": "37,95 mi",
+      "delta": "+41,2%",
       "dir": "up"
     },
     {
       "label": "Novos seguidores",
-      "value": "55.109",
-      "delta": "+553,9%",
+      "value": "54.853",
+      "delta": "+523,5%",
       "dir": "up"
     },
     {
       "label": "Deixaram de seguir",
-      "value": "4.196",
-      "delta": "+1179,3%",
+      "value": "4.215",
+      "delta": "+1121,7%",
       "dir": "down"
     },
     {
       "label": "Compartilhamentos recebidos",
-      "value": "742 mil",
-      "delta": "+261,4%",
+      "value": "733 mil",
+      "delta": "+240%",
       "dir": "up"
     },
     {
       "label": "Comentários recebidos",
-      "value": "68.951",
-      "delta": "+447,5%",
+      "value": "68.755",
+      "delta": "+432,6%",
       "dir": "up"
     },
     {
       "label": "Salvamentos recebidos",
-      "value": "98.549",
-      "delta": "+429,9%",
+      "value": "97.991",
+      "delta": "+409,9%",
       "dir": "up"
     }
   ],
@@ -50,58 +50,58 @@
       "title": "O que funcionou",
       "status": "good",
       "status_label": "Repetir",
-      "diagnosis": "Posts como DhLBrKyMrXL e Dd8pQedtGZL tiveram mais de 1 milhão de views e milhares de shares e seguidores, mostrando força em opinião e política.",
+      "diagnosis": "O reel 'Prometeram picanha.' (DhLBrKyMrXL) foi o destaque com 1.729.085 views e 52.047 shares. O crescimento de 41,2% nas views e 240% nos shares mostra recuperação e aumento do engajamento.",
       "actions": [
-        "Continue produzindo reels e imagens de opinião.",
-        "Explore temas atuais e polêmicos.",
-        "Incentive compartilhamentos e seguidores."
-      ],
-      "posts": [
-        "DhLBrKyMrXL",
-        "Dd8pQedtGZL"
-      ]
-    },
-    {
-      "title": "O que não funcionou",
-      "status": "warn",
-      "status_label": "Ajustar",
-      "diagnosis": "Alguns reels tiveram desempenho muito baixo, como DhQV4uDNYMu com 0 views, indicando necessidade de revisão.",
-      "actions": [
-        "Reavalie conteúdos com baixo alcance.",
-        "Teste novos formatos e horários.",
-        "Considere impulsionamento para posts estratégicos."
-      ],
-      "posts": [
-        "DhQV4uDNYMu"
-      ]
-    },
-    {
-      "title": "Maior aumento: shares",
-      "status": "good",
-      "status_label": "Repetir",
-      "diagnosis": "Shares aumentaram 261%, impulsionadas por posts virais como DhLBrKyMrXL com 52.047 compartilhamentos.",
-      "actions": [
-        "Aposte em conteúdos que gerem viralização.",
-        "Use chamadas para ação para compartilhar.",
-        "Monitore temas que geram debate."
+        "Continue investindo em reels políticos de alta performance.",
+        "Aposte em conteúdos que geram muitos shares e saves.",
+        "Mantenha a frequência de publicações para sustentar o crescimento.",
+        "Explore temas que geram mais seguidores."
       ],
       "posts": [
         "DhLBrKyMrXL"
       ]
     },
     {
-      "title": "Maior aumento: comentários",
-      "status": "good",
-      "status_label": "Repetir",
-      "diagnosis": "Comentários subiram 447%, com posts como Df-_XyhsPuG gerando 735 comentários, mostrando engajamento forte.",
+      "title": "O que não funcionou",
+      "status": "warn",
+      "status_label": "Ajustar",
+      "diagnosis": "Apesar do crescimento, alguns reels tiveram desempenho muito baixo, como 'HO-HO-HO!' (DhQV4uDNYMu) com 0 views e 'Gilmar Mendes acusou o golpe!!' (DhTHWvdBVjG) com 2 views.",
       "actions": [
-        "Estimule comentários com perguntas e debates.",
-        "Responda comentários para aumentar interação.",
-        "Produza conteúdo que provoque opiniões."
+        "Evite publicar conteúdos sem apelo ou em horários ruins.",
+        "Analise os motivos dos piores posts para melhorar o conteúdo.",
+        "Teste novos temas para recuperar a interação.",
+        "Ajuste a frequência e horários de publicação."
       ],
       "posts": [
-        "Df-_XyhsPuG"
+        "DhQV4uDNYMu",
+        "DhTHWvdBVjG"
       ]
+    },
+    {
+      "title": "Maior aumento: comments (+432,6%)",
+      "status": "good",
+      "status_label": "Repetir",
+      "diagnosis": "Os comentários aumentaram 432,6%, indicando maior engajamento e interação do público com os conteúdos.",
+      "actions": [
+        "Estimule comentários com perguntas e enquetes.",
+        "Responda comentários para aumentar a interação.",
+        "Crie conteúdos que gerem debate e opiniões.",
+        "Use temas atuais para estimular discussões."
+      ],
+      "posts": []
+    },
+    {
+      "title": "Maior aumento: new_followers (+523,5%)",
+      "status": "good",
+      "status_label": "Repetir",
+      "diagnosis": "O crescimento de seguidores aumentou 523,5%, mostrando que o perfil está atraindo mais público novo.",
+      "actions": [
+        "Continue produzindo conteúdos que geram seguidores.",
+        "Use chamadas para ação para seguir o perfil.",
+        "Aposte em posts de opinião e temas polêmicos.",
+        "Monitore o crescimento para ajustar estratégias."
+      ],
+      "posts": []
     }
   ]
 }

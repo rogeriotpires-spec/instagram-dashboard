@@ -1,17 +1,17 @@
 {
-  "generated": "2026-12-30T05:40:38-03:00",
+  "generated": "2026-12-31T05:40:37-03:00",
   "dias": 1,
   "period": {
-    "start": "2026-12-29",
-    "end": "2026-12-29"
+    "start": "2026-12-30",
+    "end": "2026-12-30"
   },
   "compare": "média dos 7 dias anteriores",
-  "headline": "Em 29/12/2026, foram 211.018 views, 2.311 shares e 201 comentários, com queda de 9,6% nas views e alta de 38,7% nos shares em relação à média da semana anterior.",
+  "headline": "No dia 30/12/2026, o Instagram teve 94.750 views, queda de 53,4% em relação à média dos 7 dias anteriores.",
   "kpis": [
     {
       "label": "Views recebidas pela conta",
-      "value": "211 mil",
-      "delta": "−9,6%",
+      "value": "94.750",
+      "delta": "−53,4%",
       "dir": "down"
     },
     {
@@ -28,80 +28,75 @@
     },
     {
       "label": "Compartilhamentos recebidos",
-      "value": "2.311",
-      "delta": "+38,7%",
-      "dir": "up"
-    },
-    {
-      "label": "Comentários recebidos",
-      "value": "201",
-      "delta": "−45,7%",
+      "value": "516",
+      "delta": "−68,2%",
       "dir": "down"
     },
     {
-      "label": "Alcance médio por dia",
-      "value": "104 mil",
-      "delta": "+64,3%",
-      "dir": "up"
+      "label": "Comentários recebidos",
+      "value": "122",
+      "delta": "−59,8%",
+      "dir": "down"
+    },
+    {
+      "label": "Salvamentos recebidos",
+      "value": "59",
+      "delta": "−80,7%",
+      "dir": "down"
     }
   ],
   "cards": [
     {
       "title": "O que funcionou",
-      "status": "good",
-      "status_label": "Repetir",
-      "diagnosis": "O post Dhif3C7t0ah teve 33.090 views e 835 shares, superando a mediana de reels (16.547 views). O aumento de shares em 38,7% indica maior engajamento na distribuição.",
+      "status": "bad",
+      "status_label": "Ajustar",
+      "diagnosis": "Nenhuma publicação foi feita no dia 30/12/2026, o que explica a queda de 53,4% nas views e 68,2% nos shares. A ausência de posts impactou negativamente o alcance médio diário, que caiu 30,5%.",
       "actions": [
-        "Continue produzindo reels com temas políticos atuais.",
-        "Incentive compartilhamentos com chamadas diretas.",
-        "Monitore o desempenho dos posts para replicar formatos eficazes."
+        "Planeje e publique ao menos um post por dia para manter o engajamento.",
+        "Use formatos que geram mais interação, como reels e imagens com opinião.",
+        "Monitore o desempenho dos posts para ajustar a frequência e horários.",
+        "Evite dias sem publicações para não perder alcance e engajamento."
       ],
-      "posts": [
-        "Dhif3C7t0ah"
-      ]
+      "posts": []
     },
     {
       "title": "O que não funcionou",
-      "status": "warn",
-      "status_label": "Ajustar",
-      "diagnosis": "Comentários caíram 45,7% e saves 19,9% no dia, indicando menor engajamento qualitativo. O segundo post DhjBWxdNS06 teve apenas 4 views e nenhum engajamento.",
-      "actions": [
-        "Evite publicar reels com pouca divulgação ou em horários inadequados.",
-        "Teste formatos e temas para aumentar comentários e saves.",
-        "Analise conteúdos com baixo desempenho para ajustes."
-      ],
-      "posts": [
-        "DhjBWxdNS06"
-      ]
-    },
-    {
-      "title": "Maior aumento: shares",
-      "status": "good",
-      "status_label": "Repetir",
-      "diagnosis": "Shares subiram 38,7% no dia, puxados pelo post Dhif3C7t0ah com 835 compartilhamentos, acima da mediana semanal.",
-      "actions": [
-        "Estimule compartilhamentos em posts futuros.",
-        "Use chamadas para ação claras para compartilhar.",
-        "Aproveite temas políticos para engajamento viral."
-      ],
-      "posts": [
-        "Dhif3C7t0ah"
-      ]
-    },
-    {
-      "title": "Maior queda: alcance médio",
       "status": "bad",
-      "status_label": "Atenção",
-      "diagnosis": "Alcance médio diário caiu 64,3%, para 103.502, indicando menor exposição geral. Isso pode afetar crescimento e engajamento futuro.",
+      "status_label": "Ajustar",
+      "diagnosis": "A falta de publicações no dia 30/12/2026 resultou em queda de 59,8% nos comentários e 80,7% nos saves, além de redução de 77,7% nas contas com interação média diária.",
       "actions": [
-        "Revise horários e frequência de publicações.",
-        "Invista em conteúdos com maior potencial de alcance.",
-        "Considere parcerias ou impulsionamento para ampliar alcance."
+        "Evite pausas na publicação para não perder o ritmo de engajamento.",
+        "Incentive comentários e saves com chamadas claras nos posts.",
+        "Reforce a divulgação dos conteúdos para aumentar o alcance.",
+        "Analise os motivos da ausência de posts para corrigir no futuro."
       ],
-      "posts": [
-        "Dhif3C7t0ah",
-        "DhjBWxdNS06"
-      ]
+      "posts": []
+    },
+    {
+      "title": "Maior queda: shares (-68,2%)",
+      "status": "bad",
+      "status_label": "Ajustar",
+      "diagnosis": "Os shares caíram 68,2% no dia 30/12/2026 comparado à média da semana anterior, reflexo da ausência de publicações. Isso prejudica a viralização do conteúdo.",
+      "actions": [
+        "Crie conteúdos que incentivem o compartilhamento, como opiniões fortes e notícias relevantes.",
+        "Use chamadas para ação específicas para compartilhar.",
+        "Aposte em formatos que geram mais compartilhamentos, como reels curtos.",
+        "Reavalie os temas para garantir relevância e interesse do público."
+      ],
+      "posts": []
+    },
+    {
+      "title": "Maior queda: contas com interação média diária (-77,7%)",
+      "status": "bad",
+      "status_label": "Ajustar",
+      "diagnosis": "A queda de 77,7% nas contas com interação média diária no dia 30/12/2026 está ligada à ausência de publicações, reduzindo o engajamento geral.",
+      "actions": [
+        "Mantenha uma frequência mínima diária de posts para manter o público ativo.",
+        "Estimule interações com perguntas e enquetes nos stories e posts.",
+        "Responda comentários para aumentar o engajamento.",
+        "Analise os horários de maior audiência para publicar."
+      ],
+      "posts": []
     }
   ]
 }
