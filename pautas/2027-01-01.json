@@ -1,0 +1,139 @@
+{
+  "date": "2027-01-01",
+  "weekday": "Sex",
+  "generated": "2026-12-31T19:40:34-03:00",
+  "summary": "Gleisi Hoffmann revela cirurgia para retirada de tumor e fim da quimioterapia; Jorge Viana assume Meio Ambiente e promete continuidade da política ambiental de Marina Silva; Mega da Virada 2026 terá prêmio estimado em R$ 1 bilhão; acidente em Búzios mata goleiro do Santos e familiares; governo prorroga desoneração da gasolina até janeiro com redução do desconto; prazo para cadastro biométrico em benefícios sociais é estendido até junho de 2027.",
+  "agenda": [
+    {
+      "time": "8h",
+      "text": "Mega da Virada 2026: sorteio e apostas até 31 de dezembro",
+      "source": {
+        "name": "O Popular",
+        "url": "https://opopular.com.br/cidades/mega-da-virada-bol-o-de-itumbiara-acumula-mais-de-50-quinas-e-ja-distribuiu-cerca-de-r-9-milh-es-em-premiac-es-1.3496905"
+      }
+    }
+  ],
+  "slots": [
+    {
+      "time": "17h",
+      "type": "i",
+      "kind": "Opinião pessoal",
+      "options": [
+        {
+          "title": "Mortes registradas pelo Samu no Rio sobem 168% durante onda de calor",
+          "tone": "contundente",
+          "fact": "O número de mortes constatadas pelo Samu na cidade do Rio de Janeiro aumentou 168% entre 24 e 29 de dezembro de 2026 em relação ao ano anterior, totalizando 619 óbitos contra 231 no ano passado.",
+          "sources": [
+            {
+              "name": "ICL Notícias",
+              "url": "https://iclnoticias.com.br/mortes-registradas-pelo-samu-na-cidade-do-rio/"
+            }
+          ],
+          "caption": "Mortes no Rio sobem 168% com onda de calor. Onde está a responsabilidade do governo? Concorda?",
+          "risk": "baixo",
+          "risk_note": "Dados oficiais do Samu e registros públicos.",
+          "timeline": {
+            "rende": true,
+            "angle": "Análise crítica da gestão pública e da falta de políticas eficazes para proteger a população do calor extremo."
+          },
+          "style": "realista",
+          "art_text": [
+            "Mortes no Rio sobem 168% com onda de calor\nOnde está a responsabilidade do governo?\nSiga @rogerrio (Instagram) @rogerrioX (X)"
+          ],
+          "faces": "Nenhum personagem público, foco em dados do Rio de Janeiro",
+          "prompt": "Crie uma imagem fotográfica realista, vertical 4:5 (1080x1350), estilo fotojornalismo, mostrando ambulâncias do Samu em ação no Rio de Janeiro durante onda de calor, com texto sobreposto em letras brancas e pesadas no topo: \"Mortes no Rio sobem 168% com onda de calor\", e abaixo em fonte menor: \"Onde está a responsabilidade do governo?\". No rodapé, centralizado, em letras pequenas e discretas: \"Siga\" + ícone do Instagram + \"@rogerrio\" + ícone do X + \"@rogerrioX\". Selo \"Imagem ilustrativa\" no canto inferior oposto."
+        },
+        {
+          "title": "Governo prorroga prazo para cadastro biométrico em benefícios sociais até junho de 2027",
+          "tone": "contundente",
+          "fact": "O governo ampliou o prazo para exigência do cadastro biométrico para concessão, manutenção e renovação de benefícios sociais e previdenciários até 30 de junho de 2027, beneficiando famílias que recebem Bolsa Família e BPC.",
+          "sources": [
+            {
+              "name": "ND Mais",
+              "url": "https://ndmais.com.br/economia/governo-adia-biometria-para-beneficios-ate-junho-de-2027/"
+            }
+          ],
+          "caption": "Prazo para biometria em benefícios é estendido até junho. Mais enrolação do governo Lula? O que pensa?",
+          "risk": "baixo",
+          "risk_note": "Medida oficial publicada no Diário Oficial da União.",
+          "timeline": {
+            "rende": true,
+            "angle": "Comentário crítico sobre a postergação e os impactos para a população e o controle social."
+          },
+          "style": "realista",
+          "art_text": [
+            "Prazo para biometria em benefícios sociais prorrogado até junho de 2027\nMais enrolação do governo Lula?\nSiga @rogerrio (Instagram) @rogerrioX (X)"
+          ],
+          "faces": "Nenhum personagem público, foco em documentos oficiais",
+          "prompt": "Crie uma imagem fotográfica realista, vertical 4:5 (1080x1350), estilo fotojornalismo, mostrando uma fila de pessoas comuns em agência de benefícios sociais, com texto sobreposto em letras brancas e pesadas no topo: \"Prazo para biometria em benefícios sociais prorrogado até junho de 2027\", e abaixo em fonte menor: \"Mais enrolação do governo Lula?\". No rodapé, centralizado, em letras pequenas e discretas: \"Siga\" + ícone do Instagram + \"@rogerrio\" + ícone do X + \"@rogerrioX\". Selo \"Imagem ilustrativa\" no canto inferior oposto."
+        }
+      ]
+    },
+    {
+      "time": "Noite",
+      "type": "s",
+      "kind": "Interação com seguidores",
+      "options": [
+        {
+          "title": "Enquete: Qual tema você quer que eu aborde mais em 2027?",
+          "tone": "contundente",
+          "fact": "Enquete para seguidores escolherem temas prioritários para os conteúdos de 2027, com opções como combate à corrupção, segurança pública, economia no bolso e crítica ao governo Lula.",
+          "sources": [
+            {
+              "name": "O Popular",
+              "url": "https://opopular.com.br/cidades/mega-da-virada-bol-o-de-itumbiara-acumula-mais-de-50-quinas-e-ja-distribuiu-cerca-de-r-9-milh-es-em-premiac-es-1.3496905"
+            }
+          ],
+          "caption": "Quer mais conteúdo de qual tema em 2027? Vote e participe!",
+          "risk": "baixo",
+          "risk_note": "Interação direta com o público, sem risco.",
+          "timeline": {
+            "rende": false,
+            "motivo": "Formato de enquete para engajamento."
+          },
+          "poll": {
+            "question": "Qual tema você quer que eu aborde mais em 2027?",
+            "options": [
+              "Combate à corrupção",
+              "Segurança pública"
+            ]
+          }
+        },
+        {
+          "title": "Pergunta aberta: O que você espera do Brasil em 2027?",
+          "tone": "contundente",
+          "fact": "Pergunta para seguidores expressarem suas expectativas para o Brasil em 2027, incentivando o debate sobre política, economia e segurança.",
+          "sources": [
+            {
+              "name": "O Popular",
+              "url": "https://opopular.com.br/cidades/mega-da-virada-bol-o-de-itumbiara-acumula-mais-de-50-quinas-e-ja-distribuiu-cerca-de-r-9-milh-es-em-premiac-es-1.3496905"
+            }
+          ],
+          "caption": "O que você espera do Brasil em 2027? Conte para mim!",
+          "risk": "baixo",
+          "risk_note": "Interação direta com o público, sem risco.",
+          "timeline": {
+            "rende": false,
+            "motivo": "Formato de interação para engajamento."
+          },
+          "poll": {
+            "question": "O que você espera do Brasil em 2027?",
+            "options": [
+              "Mais segurança",
+              "Melhor economia"
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "excluidos": [],
+  "avisos": [
+    "reel 'Gleisi Hoffmann revela cirurgia para retirar tumor no intestino e conclusão de quimioterapia' sem script",
+    "reel 'Jorge Viana assume Ministério do Meio Ambiente e garante continuidade da política ambiental de Marina Silva' sem script",
+    "slot 08h sem option válida",
+    "reel 'Mega da Virada 2026 movimenta economia com prêmio estimado em R$ 1 bilhão' sem script",
+    "reel 'Governo prorroga desoneração da gasolina até 31 de janeiro com redução no desconto' sem script",
+    "slot 12h sem option válida"
+  ]
+}
