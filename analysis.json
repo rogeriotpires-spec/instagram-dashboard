@@ -1,49 +1,49 @@
 {
-  "generated": "2026-12-31T05:40:37-03:00",
+  "generated": "2027-01-01T05:40:31-03:00",
   "period": {
-    "start": "2026-12-24",
-    "end": "2026-12-30"
+    "start": "2026-12-25",
+    "end": "2026-12-31"
   },
   "compare": {
-    "start": "2026-12-17",
-    "end": "2026-12-23"
+    "start": "2026-12-18",
+    "end": "2026-12-24"
   },
-  "headline": "Entre 24 e 30/12/2026, o perfil teve 1.394.564 views, queda de 64,8% em relação à semana anterior.",
+  "headline": "Na semana de 25 a 31/12/2026, 8 posts geraram 1,38 milhão de views, 9.697 shares e 1.880 comentários, queda de até 87% em seguidores novos e 82% no alcance médio diário.",
   "kpis": [
     {
       "label": "Views recebidas pela conta",
-      "value": "1,39 mi",
-      "delta": "−64,8%",
+      "value": "1,38 mi",
+      "delta": "−63%",
       "dir": "down"
     },
     {
       "label": "Novos seguidores",
-      "value": "959",
-      "delta": "−86%",
+      "value": "847",
+      "delta": "−87,1%",
       "dir": "down"
     },
     {
       "label": "Deixaram de seguir",
-      "value": "237",
-      "delta": "−10,9%",
+      "value": "248",
+      "delta": "−4,6%",
       "dir": "up"
     },
     {
       "label": "Compartilhamentos recebidos",
-      "value": "10.354",
-      "delta": "−86,2%",
+      "value": "9.697",
+      "delta": "−86,6%",
       "dir": "down"
     },
     {
       "label": "Comentários recebidos",
-      "value": "2.016",
-      "delta": "−55,3%",
+      "value": "1.880",
+      "delta": "−56,1%",
       "dir": "down"
     },
     {
       "label": "Alcance médio por dia",
-      "value": "54.119",
-      "delta": "−83,4%",
+      "value": "54.317",
+      "delta": "−82,6%",
       "dir": "down"
     }
   ],
@@ -52,59 +52,64 @@
       "title": "O que funcionou",
       "status": "warn",
       "status_label": "Ajustar",
-      "diagnosis": "O post de imagem 'A liberdade seletiva é a forma mais descarada de…' (DhgU_XrttM3) teve 161.633 views e 1.371 shares, gerando 37 novos seguidores. O reel 'Seu chope de sexta vai ficar mais caro.' (DhdPeQ8tSFr) teve 118.913 views e 80 comentários, mostrando bom engajamento.",
+      "diagnosis": "Post de imagem \"A liberdade seletiva é a forma mais descarada de…\" teve 189 mil views, 1.439 shares e 41 seguidores ganhos. Reels \"Seu chope de sexta vai ficar mais caro.\" e \"Que coincidência maravilhosa!\" tiveram bom engajamento com 119 mil e 47 mil views respectivamente.",
       "actions": [
-        "Invista em posts de opinião em formato imagem, que geram seguidores.",
-        "Aposte em reels com temas políticos atuais para comentários e shares.",
-        "Reforce a divulgação dos melhores posts para ampliar alcance.",
-        "Use os temas que geram mais interação para novos conteúdos."
+        "Investir mais em posts de opinião em imagem",
+        "Apostar em reels com temas políticos atuais",
+        "Incluir chamadas para seguir o perfil",
+        "Testar formatos semelhantes aos mais engajados"
       ],
       "posts": [
         "DhgU_XrttM3",
-        "DhdPeQ8tSFr"
+        "DhdPeQ8tSFr",
+        "Dhif3C7t0ah"
       ]
     },
     {
       "title": "O que não funcionou",
       "status": "bad",
-      "status_label": "Ajustar",
-      "diagnosis": "Houve queda de 86% nos novos seguidores e 86,2% nos shares em relação à semana anterior. Alguns reels tiveram desempenho muito baixo, como 'Que coincidência maravilhosa!' (DhjBWxdNS06) com 6 views e 'Lula, o PT passou mais de 16 anos no comando do Brasil.' (DhcqOoftPH_) com 114 views.",
+      "status_label": "Atenção",
+      "diagnosis": "Queda expressiva em todas as métricas: views -63%, shares -86%, comentários -56%, saves -77%, seguidores novos -87%, alcance médio -83%, contas em interação -69%. Alguns reels tiveram visualizações muito baixas, como \"HO-HO-HO!\" com 0 views.",
       "actions": [
-        "Evite publicar reels com baixa relevância ou em horários inadequados.",
-        "Analise os motivos dos piores posts para evitar repetições.",
-        "Aumente a frequência de posts que geram mais seguidores.",
-        "Teste novos formatos e temas para recuperar engajamento."
+        "Aumentar frequência de posts",
+        "Evitar posts com baixa qualidade ou pouco atrativos",
+        "Analisar concorrência para ajustar conteúdo",
+        "Promover posts para ampliar alcance"
       ],
       "posts": [
         "DhjBWxdNS06",
-        "DhcqOoftPH_"
+        "DhcqOoftPH_",
+        "DhX-MnntgvZ"
       ]
     },
     {
-      "title": "Maior queda: alcance médio diário (-83,4%)",
-      "status": "bad",
+      "title": "Maior aumento: seguidores ganhos",
+      "status": "warn",
       "status_label": "Ajustar",
-      "diagnosis": "O alcance médio diário caiu para 54.119, uma redução de 83,4% em relação à semana anterior, impactando diretamente o engajamento e visibilidade do perfil.",
+      "diagnosis": "Apesar da queda geral, o post de imagem \"A liberdade seletiva é a forma mais descarada de…\" ganhou 41 seguidores, sendo o destaque positivo da semana.",
       "actions": [
-        "Publique conteúdos consistentes diariamente para aumentar o alcance.",
-        "Use hashtags relevantes e localização para ampliar visibilidade.",
-        "Interaja com seguidores para aumentar o alcance orgânico.",
-        "Aposte em horários de pico para publicar."
+        "Criar mais posts de opinião em imagem",
+        "Incluir chamadas para seguir o perfil",
+        "Aproveitar temas polêmicos para atrair seguidores"
       ],
-      "posts": []
+      "posts": [
+        "DhgU_XrttM3"
+      ]
     },
     {
-      "title": "Maior queda: shares (-86,2%)",
+      "title": "Maior queda: alcance médio diário",
       "status": "bad",
-      "status_label": "Ajustar",
-      "diagnosis": "Os shares caíram 86,2% na semana de 24 a 30/12/2026, prejudicando a viralização dos conteúdos. Isso está ligado a poucos posts e baixa variedade de formatos.",
+      "status_label": "Atenção",
+      "diagnosis": "Alcance médio diário caiu 82,6% em relação à semana anterior, indicando menor exposição do conteúdo no feed dos seguidores.",
       "actions": [
-        "Crie conteúdos que incentivem o compartilhamento.",
-        "Diversifique os formatos, incluindo mais reels e imagens.",
-        "Use chamadas para ação claras para compartilhar.",
-        "Analise os temas que geram mais compartilhamentos."
+        "Ajustar horários de postagem para pico de audiência",
+        "Aumentar diversidade de formatos",
+        "Investir em conteúdo que gere engajamento imediato"
       ],
-      "posts": []
+      "posts": [
+        "DhgU_XrttM3",
+        "DhdPeQ8tSFr"
+      ]
     }
   ],
   "week_plan": [

@@ -1,17 +1,17 @@
 {
-  "generated": "2026-12-31T05:40:37-03:00",
+  "generated": "2027-01-01T05:40:31-03:00",
   "dias": 1,
   "period": {
-    "start": "2026-12-30",
-    "end": "2026-12-30"
+    "start": "2026-12-31",
+    "end": "2026-12-31"
   },
   "compare": "média dos 7 dias anteriores",
-  "headline": "No dia 30/12/2026, o Instagram teve 94.750 views, queda de 53,4% em relação à média dos 7 dias anteriores.",
+  "headline": "No dia 31/12/2026, o post reel teve 11.7133 mil views, 486 shares, 167 comentários e 104 saves, queda de até 67% em interações comparado à média da semana anterior.",
   "kpis": [
     {
       "label": "Views recebidas pela conta",
-      "value": "94.750",
-      "delta": "−53,4%",
+      "value": "117 mil",
+      "delta": "−41,3%",
       "dir": "down"
     },
     {
@@ -28,75 +28,81 @@
     },
     {
       "label": "Compartilhamentos recebidos",
-      "value": "516",
-      "delta": "−68,2%",
+      "value": "486",
+      "delta": "−67,1%",
       "dir": "down"
     },
     {
       "label": "Comentários recebidos",
-      "value": "122",
-      "delta": "−59,8%",
+      "value": "167",
+      "delta": "−42%",
       "dir": "down"
     },
     {
       "label": "Salvamentos recebidos",
-      "value": "59",
-      "delta": "−80,7%",
+      "value": "104",
+      "delta": "−63%",
       "dir": "down"
     }
   ],
   "cards": [
     {
       "title": "O que funcionou",
-      "status": "bad",
+      "status": "warn",
       "status_label": "Ajustar",
-      "diagnosis": "Nenhuma publicação foi feita no dia 30/12/2026, o que explica a queda de 53,4% nas views e 68,2% nos shares. A ausência de posts impactou negativamente o alcance médio diário, que caiu 30,5%.",
+      "diagnosis": "O único post do dia, um reel sobre política, teve 12.087 views e 91 compartilhamentos, mas shares e saves caíram 67% e 63% em relação à média anterior. O alcance médio diário também caiu 39%.",
       "actions": [
-        "Planeje e publique ao menos um post por dia para manter o engajamento.",
-        "Use formatos que geram mais interação, como reels e imagens com opinião.",
-        "Monitore o desempenho dos posts para ajustar a frequência e horários.",
-        "Evite dias sem publicações para não perder alcance e engajamento."
+        "Aumentar frequência de posts reels para testar engajamento",
+        "Investigar temas que geram mais saves e shares",
+        "Ajustar horários de postagem para maior alcance",
+        "Incentivar interações com chamadas diretas"
       ],
-      "posts": []
+      "posts": [
+        "Dhn_KYnNAit"
+      ]
     },
     {
       "title": "O que não funcionou",
       "status": "bad",
-      "status_label": "Ajustar",
-      "diagnosis": "A falta de publicações no dia 30/12/2026 resultou em queda de 59,8% nos comentários e 80,7% nos saves, além de redução de 77,7% nas contas com interação média diária.",
+      "status_label": "Atenção",
+      "diagnosis": "Queda forte em todas as métricas: views -41%, shares -67%, comentários -42%, saves -63%, alcance médio -39%, contas em interação -57%. Apenas um post no dia pode ter impactado negativamente.",
       "actions": [
-        "Evite pausas na publicação para não perder o ritmo de engajamento.",
-        "Incentive comentários e saves com chamadas claras nos posts.",
-        "Reforce a divulgação dos conteúdos para aumentar o alcance.",
-        "Analise os motivos da ausência de posts para corrigir no futuro."
+        "Evitar dias com poucas publicações",
+        "Diversificar formatos e temas",
+        "Monitorar concorrência e tendências",
+        "Revisar conteúdo para maior relevância"
       ],
-      "posts": []
+      "posts": [
+        "Dhn_KYnNAit"
+      ]
     },
     {
-      "title": "Maior queda: shares (-68,2%)",
+      "title": "Maior queda: shares",
       "status": "bad",
-      "status_label": "Ajustar",
-      "diagnosis": "Os shares caíram 68,2% no dia 30/12/2026 comparado à média da semana anterior, reflexo da ausência de publicações. Isso prejudica a viralização do conteúdo.",
+      "status_label": "Atenção",
+      "diagnosis": "Shares caíram 67% no dia comparado à média da semana anterior, indicando menor viralização do conteúdo recente.",
       "actions": [
-        "Crie conteúdos que incentivem o compartilhamento, como opiniões fortes e notícias relevantes.",
-        "Use chamadas para ação específicas para compartilhar.",
-        "Aposte em formatos que geram mais compartilhamentos, como reels curtos.",
-        "Reavalie os temas para garantir relevância e interesse do público."
+        "Criar conteúdos com apelo para compartilhamento",
+        "Usar chamadas para ação para compartilhar",
+        "Analisar posts com maiores shares para replicar formato"
       ],
-      "posts": []
+      "posts": [
+        "Dhn_KYnNAit"
+      ]
     },
     {
-      "title": "Maior queda: contas com interação média diária (-77,7%)",
+      "title": "Maior queda: alcance médio",
       "status": "bad",
-      "status_label": "Ajustar",
-      "diagnosis": "A queda de 77,7% nas contas com interação média diária no dia 30/12/2026 está ligada à ausência de publicações, reduzindo o engajamento geral.",
+      "status_label": "Atenção",
+      "diagnosis": "Alcance médio diário caiu 39%, sugerindo menor exposição do conteúdo no feed dos seguidores.",
       "actions": [
-        "Mantenha uma frequência mínima diária de posts para manter o público ativo.",
-        "Estimule interações com perguntas e enquetes nos stories e posts.",
-        "Responda comentários para aumentar o engajamento.",
-        "Analise os horários de maior audiência para publicar."
+        "Revisar horários de postagem",
+        "Investir em conteúdo que gere engajamento rápido",
+        "Aumentar uso de hashtags relevantes"
       ],
-      "posts": []
+      "posts": [
+        "Dhn_KYnNAit"
+      ]
     }
   ]
 }

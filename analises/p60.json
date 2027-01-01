@@ -1,47 +1,47 @@
 {
-  "generated": "2026-12-31T05:40:37-03:00",
+  "generated": "2027-01-01T05:40:31-03:00",
   "dias": 60,
   "period": {
-    "start": "2026-11-01",
-    "end": "2026-12-30"
+    "start": "2026-11-02",
+    "end": "2026-12-31"
   },
-  "compare": "2026-09-02 a 2026-10-31",
-  "headline": "Nos últimos 60 dias, o perfil acumulou 14.068.036 views, queda de 62,7% em relação aos 60 dias anteriores.",
+  "compare": "2026-09-03 a 2026-11-01",
+  "headline": "Nos últimos 60 dias, 72 posts geraram 14 milhões de views, 292 mil shares e 32 mil comentários, queda de 62% em views e 60% no alcance médio diário, e redução de 53% nas contas em interação.",
   "kpis": [
     {
       "label": "Views recebidas pela conta",
-      "value": "14,07 mi",
-      "delta": "−62,7%",
+      "value": "14,02 mi",
+      "delta": "−61,9%",
       "dir": "down"
     },
     {
       "label": "Novos seguidores",
-      "value": "20.720",
-      "delta": "−51,7%",
+      "value": "20.470",
+      "delta": "−52,7%",
       "dir": "down"
     },
     {
       "label": "Deixaram de seguir",
-      "value": "2.830",
-      "delta": "+63,6%",
+      "value": "2.797",
+      "delta": "+55,8%",
       "dir": "down"
     },
     {
       "label": "Compartilhamentos recebidos",
-      "value": "295 mil",
-      "delta": "−54,9%",
+      "value": "292 mil",
+      "delta": "−55,5%",
       "dir": "down"
     },
     {
       "label": "Comentários recebidos",
-      "value": "32.443",
-      "delta": "−34,1%",
+      "value": "32.426",
+      "delta": "−34,4%",
       "dir": "down"
     },
     {
       "label": "Alcance médio por dia",
-      "value": "85.625",
-      "delta": "−61,3%",
+      "value": "84.978",
+      "delta": "−59,6%",
       "dir": "down"
     }
   ],
@@ -50,57 +50,63 @@
       "title": "O que funcionou",
       "status": "warn",
       "status_label": "Ajustar",
-      "diagnosis": "O reel 'Prometeram picanha.' (DhLBrKyMrXL) manteve destaque com 1.729.085 views e 52.047 shares. Outros reels com temas políticos continuam sendo os mais vistos, apesar da queda geral.",
+      "diagnosis": "Reels políticos como \"Prometeram picanha.\" (1,7 milhão views) e \"A capa de Vossa Excelência é igual à minha.\" (1,1 milhão views) continuam sendo os destaques, com bom engajamento e compartilhamentos.",
       "actions": [
-        "Continue investindo em reels políticos de alta performance.",
-        "Aposte em conteúdos que geram muitos shares e saves.",
-        "Ajuste a frequência para evitar saturação.",
-        "Explore novos temas dentro do nicho político."
+        "Investir em reels políticos",
+        "Manter temas atuais e polêmicos",
+        "Apostar em formatos que geram seguidores",
+        "Testar novos horários de postagem"
       ],
       "posts": [
-        "DhLBrKyMrXL"
+        "DhLBrKyMrXL",
+        "DgtByxsNrri"
       ]
     },
     {
       "title": "O que não funcionou",
       "status": "bad",
-      "status_label": "Ajustar",
-      "diagnosis": "Houve queda de 62,7% nas views e 54,9% nos shares em 60 dias, com redução de 34,1% nos comentários. Alguns reels tiveram desempenho muito baixo, como 'HO-HO-HO!' (DhQV4uDNYMu) com 0 views.",
+      "status_label": "Atenção",
+      "diagnosis": "Queda forte em todas as métricas: views -62%, shares -56%, comentários -34%, saves -59%, seguidores novos -53%, alcance médio -60%, contas em interação -53%. Alguns reels tiveram visualizações muito baixas, como \"HO-HO-HO!\" com 0 views.",
       "actions": [
-        "Revise a estratégia de conteúdo para recuperar audiência.",
-        "Evite publicar conteúdos sem apelo ou em horários ruins.",
-        "Teste novos formatos e temas para aumentar engajamento.",
-        "Analise os piores posts para evitar erros."
+        "Revisar conteúdo para maior relevância",
+        "Aumentar frequência de posts",
+        "Diversificar formatos e temas",
+        "Investir em promoções e parcerias"
       ],
       "posts": [
-        "DhQV4uDNYMu"
+        "DhQV4uDNYMu",
+        "DhTHWvdBVjG",
+        "DhF9mF7tlmS"
       ]
     },
     {
-      "title": "Maior queda: alcance médio diário (-61,3%)",
-      "status": "bad",
+      "title": "Maior aumento: seguidores ganhos",
+      "status": "warn",
       "status_label": "Ajustar",
-      "diagnosis": "O alcance médio diário caiu para 85.625, uma redução de 61,3%, impactando o engajamento e visibilidade do perfil.",
+      "diagnosis": "Post de opinião em imagem \"A liberdade seletiva é a forma mais descarada de…\" ganhou 41 seguidores, sendo destaque positivo em meio à queda geral.",
       "actions": [
-        "Publique conteúdos consistentes diariamente para aumentar o alcance.",
-        "Use hashtags relevantes e localização para ampliar visibilidade.",
-        "Interaja com seguidores para aumentar o alcance orgânico.",
-        "Aposte em horários de pico para publicar."
+        "Criar mais posts de opinião em imagem",
+        "Incluir chamadas para seguir o perfil",
+        "Aproveitar temas polêmicos para atrair seguidores"
       ],
-      "posts": []
+      "posts": [
+        "DhgU_XrttM3"
+      ]
     },
     {
-      "title": "Maior queda: new_followers (-51,7%)",
+      "title": "Maior queda: alcance médio diário",
       "status": "bad",
-      "status_label": "Ajustar",
-      "diagnosis": "O crescimento de seguidores caiu 51,7% nos últimos 60 dias, indicando perda de atração para novos seguidores.",
+      "status_label": "Atenção",
+      "diagnosis": "Alcance médio diário caiu 59,6%, indicando menor exposição do conteúdo no feed dos seguidores.",
       "actions": [
-        "Crie conteúdos que incentivem seguir o perfil.",
-        "Use chamadas para ação para seguir.",
-        "Aposte em posts que geram muitos seguidores, como opiniões fortes.",
-        "Monitore o crescimento para ajustar estratégias."
+        "Ajustar horários de postagem",
+        "Investir em conteúdo viral",
+        "Aumentar diversidade de formatos"
       ],
-      "posts": []
+      "posts": [
+        "DhLBrKyMrXL",
+        "DgtByxsNrri"
+      ]
     }
   ]
 }

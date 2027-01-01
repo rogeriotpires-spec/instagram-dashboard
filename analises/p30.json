@@ -1,47 +1,47 @@
 {
-  "generated": "2026-12-31T05:40:37-03:00",
+  "generated": "2027-01-01T05:40:31-03:00",
   "dias": 30,
   "period": {
-    "start": "2026-12-01",
-    "end": "2026-12-30"
+    "start": "2026-12-02",
+    "end": "2026-12-31"
   },
-  "compare": "2026-11-01 a 2026-11-30",
-  "headline": "No mês de dezembro de 2026, o perfil teve 8.493.210 views, aumento de 52,3% em relação a novembro.",
+  "compare": "2026-11-02 a 2026-12-01",
+  "headline": "Em dezembro de 2026, 45 posts geraram 8,3 milhões de views, 123.776 shares e 14.155 comentários, com aumento de 45% em views e 142% no alcance médio diário, e 69% mais seguidores novos.",
   "kpis": [
     {
       "label": "Views recebidas pela conta",
-      "value": "8,49 mi",
-      "delta": "+52,3%",
+      "value": "8,3 mi",
+      "delta": "+45,2%",
       "dir": "up"
     },
     {
       "label": "Novos seguidores",
-      "value": "12.895",
-      "delta": "+64,8%",
+      "value": "12.866",
+      "delta": "+69,2%",
       "dir": "up"
     },
     {
       "label": "Deixaram de seguir",
-      "value": "1.332",
-      "delta": "−11,1%",
+      "value": "1.336",
+      "delta": "−8,6%",
       "dir": "up"
     },
     {
       "label": "Compartilhamentos recebidos",
-      "value": "126 mil",
-      "delta": "−25,4%",
+      "value": "124 mil",
+      "delta": "−26,5%",
       "dir": "down"
     },
     {
       "label": "Comentários recebidos",
-      "value": "15.599",
-      "delta": "−7,4%",
+      "value": "14.155",
+      "delta": "−22,5%",
       "dir": "down"
     },
     {
       "label": "Alcance médio por dia",
       "value": "120 mil",
-      "delta": "+131,4%",
+      "delta": "+142,7%",
       "dir": "up"
     }
   ],
@@ -50,12 +50,46 @@
       "title": "O que funcionou",
       "status": "good",
       "status_label": "Repetir",
-      "diagnosis": "O reel 'Prometeram picanha.' (DhLBrKyMrXL) teve 1.729.085 views e 52.047 shares, sendo o destaque do mês. Outros reels como 'A capa de Vossa Excelência é igual à minha.' (DgtByxsNrri) também performaram bem com mais de 1 milhão de views.",
+      "diagnosis": "Posts de reels políticos como \"Prometeram picanha.\" (1,7 milhão views) e \"A capa de Vossa Excelência é igual à minha.\" (1,1 milhão views) tiveram alto alcance e engajamento. Post de opinião em imagem \"A liberdade seletiva é a forma mais descarada de…\" também se destacou.",
       "actions": [
-        "Continue produzindo reels com temas políticos fortes.",
-        "Invista em conteúdos que geram muitos shares e saves.",
-        "Explore formatos de reels com duração entre 70 e 130 segundos.",
-        "Aposte em temas atuais e polêmicos para manter o interesse."
+        "Manter foco em reels políticos",
+        "Produzir mais posts de opinião em imagem",
+        "Apostar em temas atuais e polêmicos",
+        "Incentivar compartilhamentos e saves"
+      ],
+      "posts": [
+        "DhLBrKyMrXL",
+        "DgtByxsNrri",
+        "DhgU_XrttM3"
+      ]
+    },
+    {
+      "title": "O que não funcionou",
+      "status": "warn",
+      "status_label": "Ajustar",
+      "diagnosis": "Apesar do crescimento em views, shares caíram 26% e comentários 22%, indicando menor engajamento qualitativo. Alguns reels tiveram visualizações muito baixas, como \"HO-HO-HO!\" com 0 views.",
+      "actions": [
+        "Criar conteúdo mais atrativo para comentários",
+        "Evitar posts com baixa qualidade",
+        "Testar novos formatos e temas",
+        "Monitorar engajamento para ajustes rápidos"
+      ],
+      "posts": [
+        "DhQV4uDNYMu",
+        "DhTHWvdBVjG",
+        "DhF9mF7tlmS"
+      ]
+    },
+    {
+      "title": "Maior aumento: alcance médio diário",
+      "status": "good",
+      "status_label": "Repetir",
+      "diagnosis": "Alcance médio diário cresceu 142,7%, chegando a 120.369, ampliando a exposição do perfil e potencial de engajamento.",
+      "actions": [
+        "Manter frequência de posts",
+        "Apostar em horários de pico",
+        "Investir em conteúdo viral",
+        "Aumentar diversidade de formatos"
       ],
       "posts": [
         "DhLBrKyMrXL",
@@ -63,48 +97,19 @@
       ]
     },
     {
-      "title": "O que não funcionou",
+      "title": "Maior queda: shares",
       "status": "warn",
       "status_label": "Ajustar",
-      "diagnosis": "Apesar do aumento nas views, os shares caíram 25,4% e os comentários 7,4% em dezembro. Alguns reels tiveram desempenho muito baixo, como 'HO-HO-HO!' (DhQV4uDNYMu) com 0 views e 'Gilmar Mendes acusou o golpe!!' (DhTHWvdBVjG) com 2 views.",
+      "diagnosis": "Shares caíram 26,5%, apesar do aumento expressivo em views, sugerindo que o conteúdo não está sendo compartilhado proporcionalmente.",
       "actions": [
-        "Evite publicar conteúdos sem apelo ou em horários ruins.",
-        "Analise os motivos dos piores posts para melhorar o conteúdo.",
-        "Teste novos temas para recuperar a interação.",
-        "Ajuste a frequência e horários de publicação."
+        "Criar chamadas para compartilhamento",
+        "Produzir conteúdo com apelo viral",
+        "Analisar posts com mais shares para replicar"
       ],
       "posts": [
-        "DhQV4uDNYMu",
-        "DhTHWvdBVjG"
+        "DhLBrKyMrXL",
+        "DgtByxsNrri"
       ]
-    },
-    {
-      "title": "Maior aumento: views (+52,3%)",
-      "status": "good",
-      "status_label": "Repetir",
-      "diagnosis": "O aumento de 52,3% nas views em dezembro indica que a estratégia de reels e posts de opinião está atraindo mais audiência, especialmente com posts como 'Prometeram picanha.'",
-      "actions": [
-        "Mantenha a produção de reels com temas políticos.",
-        "Aposte em posts de opinião que geram seguidores.",
-        "Use dados de desempenho para replicar formatos de sucesso.",
-        "Continue monitorando métricas para ajustes."
-      ],
-      "posts": [
-        "DhLBrKyMrXL"
-      ]
-    },
-    {
-      "title": "Maior queda: shares (-25,4%)",
-      "status": "warn",
-      "status_label": "Ajustar",
-      "diagnosis": "Apesar do aumento nas views, os shares caíram 25,4%, indicando que o conteúdo pode não estar incentivando o compartilhamento como antes.",
-      "actions": [
-        "Inclua chamadas para ação para compartilhar nos posts.",
-        "Crie conteúdos mais virais e fáceis de compartilhar.",
-        "Aposte em formatos que gerem mais engajamento social.",
-        "Analise os temas que geram mais shares para focar neles."
-      ],
-      "posts": []
     }
   ]
 }
