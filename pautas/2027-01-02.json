@@ -1,0 +1,154 @@
+{
+  "date": "2027-01-02",
+  "weekday": "Sáb",
+  "generated": "2027-01-01T19:40:34-03:00",
+  "summary": "Trabalhador sofre queda durante montagem da estrutura para posse de Lula; Fux propõe extinguir turmas do STF e limitar decisões individuais; Lula veta proteção contra bloqueio de verbas em universidades e institutos federais; Mega da Virada 2026 tem sete ganhadores e prêmio de R$ 905 milhões; Lindemberg Alves, condenado pelo assassinato de Eloá Pimentel, é recapturado após descumprir saída temporária; Rio inicia 2027 com quase 40 mil casas sem energia e calor de 40 graus; Defesa Civil e Inmet emitem alertas de tempestade para 21 estados e onda de calor em Niterói.",
+  "agenda": [
+    {
+      "time": "10h",
+      "text": "Resumo da semana com análise dos resultados nas redes sociais e principais fatos políticos",
+      "source": {
+        "name": "Análise interna",
+        "url": "https://bhaz.com.br/noticias/brasil/aposta-de-nova-lima-leva-premio-da-mega-da-virada-2026/"
+      }
+    },
+    {
+      "time": "14h",
+      "text": "Opinião sobre política: Fux propõe extinguir turmas do STF e limitar decisões individuais; Lula veta proteção contra bloqueio de verbas em universidades e institutos federais",
+      "source": {
+        "name": "Pleno.News e UOL",
+        "url": "https://pleno.news/brasil/politica-nacional/trabalhador-fica-ferido-ao-cair-de-montagem-de-estrutura-da-posse.html"
+      }
+    }
+  ],
+  "slots": [
+    {
+      "time": "10h",
+      "type": "r",
+      "kind": "Resumo da semana",
+      "options": [
+        {
+          "title": "Análise mostra queda expressiva no engajamento das redes sociais de Rogerio Pires na última semana",
+          "tone": "contundente",
+          "fact": "Na semana de 25 a 31/12/2026, oito posts geraram 1,38 milhão de views, 9.697 shares e 1.880 comentários, mas houve queda de até 87% em seguidores novos e 82% no alcance médio diário.",
+          "sources": [
+            {
+              "name": "BHAZ",
+              "url": "https://bhaz.com.br/noticias/brasil/aposta-de-nova-lima-leva-premio-da-mega-da-virada-2026/"
+            }
+          ],
+          "caption": "A queda no alcance e seguidores preocupa: como reverter esse quadro em 2027?",
+          "risk": "baixo",
+          "risk_note": "Análise de métricas públicas e internas, sem risco de erro.",
+          "timeline": {
+            "rende": true,
+            "angle": "Análise detalhada do desempenho digital e estratégias para virar o jogo em 2027."
+          },
+          "duration": "60",
+          "hooks": [
+            "Você percebeu menos conteúdo meu no seu feed?",
+            "Quer saber o que vem por aí para mudar isso?"
+          ],
+          "script": "A semana que passou mostrou uma queda preocupante no engajamento das minhas redes sociais: menos seguidores, menos alcance, menos compartilhamentos. Precisamos entender o que está acontecendo e ajustar o discurso para retomar a força. Você também percebeu essa queda? Me conte.",
+          "screen_text": [
+            "Queda de até 87% em seguidores novos",
+            "Alcance médio diário caiu 82%",
+            "Engajamento em alerta"
+          ]
+        },
+        {
+          "title": "Sete apostas acertam as seis dezenas da Mega da Virada e dividem prêmio de R$ 905 milhões",
+          "tone": "contundente",
+          "fact": "Sete apostas dividiram o prêmio de R$ 905 milhões da Mega da Virada 2026, incluindo um bolão de 100 cotas de Nova Lima que faturou R$ 129 milhões.",
+          "sources": [
+            {
+              "name": "BHAZ",
+              "url": "https://bhaz.com.br/noticias/brasil/aposta-de-nova-lima-leva-premio-da-mega-da-virada-2026/"
+            }
+          ],
+          "caption": "Mega da Virada premiou sete sortudos; você conferiu seu bilhete?",
+          "risk": "baixo",
+          "risk_note": "Informação oficial da Caixa Econômica Federal divulgada em veículos confiáveis.",
+          "timeline": {
+            "rende": false,
+            "motivo": "Fato positivo para o público, com curiosidade e dicas para apostas."
+          },
+          "duration": "30",
+          "hooks": [
+            "Você conferiu seu bilhete da Mega?",
+            "Quer dicas para a próxima aposta?"
+          ],
+          "script": "A Mega da Virada 2026 premiou sete apostas, dividindo R$ 905 milhões. Um bolão de Nova Lima levou sozinho R$ 129 milhões. Se você apostou, confira seu bilhete. E se não, fica a dica para 2027. Quem sabe a sorte não vira para você?",
+          "screen_text": [
+            "R$ 905 milhões divididos",
+            "7 apostas ganhadoras",
+            "Bolão de Nova Lima fatura R$ 129 milhões"
+          ]
+        }
+      ]
+    },
+    {
+      "time": "Noite",
+      "type": "s",
+      "kind": "Stories interativos",
+      "options": [
+        {
+          "title": "Enquete: Qual tema você quer que eu aborde mais em 2027?",
+          "tone": "contundente",
+          "fact": "Enquete para seguidores escolherem temas prioritários para os conteúdos de 2027, com opções como combate à corrupção, segurança pública, economia no bolso e crítica ao governo Lula.",
+          "sources": [
+            {
+              "name": "BHAZ",
+              "url": "https://bhaz.com.br/noticias/brasil/aposta-de-nova-lima-leva-premio-da-mega-da-virada-2026/"
+            }
+          ],
+          "caption": "Vote e ajude a definir os temas que vamos aprofundar em 2027. Qual é sua prioridade?",
+          "risk": "baixo",
+          "risk_note": "Interação direta com público, sem risco de erro.",
+          "timeline": {
+            "rende": false,
+            "motivo": "Não sustenta artigo agora."
+          },
+          "poll": {
+            "question": "Qual tema você quer que eu aborde mais em 2027?",
+            "options": [
+              "Combate à corrupção",
+              "Segurança pública"
+            ]
+          }
+        },
+        {
+          "title": "Pergunta aberta: O que você espera do Brasil em 2027?",
+          "tone": "contundente",
+          "fact": "Pergunta para seguidores expressarem suas expectativas para o Brasil em 2027, incentivando o debate sobre política, economia e segurança.",
+          "sources": [
+            {
+              "name": "BHAZ",
+              "url": "https://bhaz.com.br/noticias/brasil/aposta-de-nova-lima-leva-premio-da-mega-da-virada-2026/"
+            }
+          ],
+          "caption": "Compartilhe sua opinião e participe do debate sobre o futuro do Brasil.",
+          "risk": "baixo",
+          "risk_note": "Interação direta com público, sem risco de erro.",
+          "timeline": {
+            "rende": false,
+            "motivo": "Não sustenta artigo agora."
+          },
+          "poll": {
+            "question": "O que você espera do Brasil em 2027?",
+            "options": [
+              "Mais segurança e ordem",
+              "Melhora na economia"
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "excluidos": [],
+  "avisos": [
+    "imagem 'Fux propõe extinguir turmas do STF e limitar decisões individuais para frear ativismo judicial' sem prompt ou art_text",
+    "imagem 'Lula veta proteção contra bloqueio de verbas em universidades e institutos federais' sem prompt ou art_text",
+    "slot 14h sem option válida"
+  ]
+}
