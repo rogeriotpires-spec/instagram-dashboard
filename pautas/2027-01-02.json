@@ -1,9 +1,26 @@
 {
   "date": "2027-01-02",
   "weekday": "Sáb",
-  "generated": "2027-01-02T13:19:09-03:00",
-  "summary": "Fachin tenta ampliar decisões monocráticas no STF, enquanto EUA e Israel intensificam ataques ao Irã. Crise no fornecimento de energia no Rio e casos de segurança pública marcam o dia.",
-  "agenda": [],
+  "generated": "2027-01-02T13:25:04-03:00",
+  "summary": "Fachin quer reunião para limitar decisões monocráticas no STF; EUA e Israel lançam 'mãe de todas as bombas' contra Irã; maquiador de celebridades é encontrado morto em São Paulo; crise de energia no Rio persiste com mais de 30 mil imóveis sem luz.",
+  "agenda": [
+    {
+      "time": "10h",
+      "text": "Resumo da semana com análise dos principais fatos políticos e internacionais",
+      "source": {
+        "name": "Jovem Pan",
+        "url": "https://jovempan.com.br/politica/fachin-propoe-reuniao-de-comissao-do-stf-para-discutir-mudancas-no-regimento-interno/"
+      }
+    },
+    {
+      "time": "14h",
+      "text": "Opinião sobre política: Fachin e o STF sob pressão para limitar decisões monocráticas",
+      "source": {
+        "name": "R7",
+        "url": "https://noticias.r7.com/brasilia/fachin-propoe-reuniao-para-buscar-consenso-sobre-mudancas-no-regimento-do-stf-02012027/"
+      }
+    }
+  ],
   "slots": [
     {
       "time": "10h",
@@ -11,83 +28,63 @@
       "kind": "Resumo da semana",
       "options": [
         {
-          "title": "STF tenta ampliar decisões monocráticas e Oriente Médio vive escalada de conflito",
+          "title": "Lula veta proteção de verbas para universidades contra bloqueio",
           "tone": "contundente",
-          "fact": "O presidente do STF, Edson Fachin, propõe reunião para mudar regimento e ampliar decisões monocráticas; EUA e Israel lançam ataques aéreos contra o Irã, reabrindo conflito no Oriente Médio.",
+          "fact": "O presidente Lula vetou a proteção a verbas de universidades no Orçamento federal de 2027, contrariando proposta do PT e da esquerda.",
           "sources": [
             {
-              "name": "Jovem Pan",
-              "url": "https://jovempan.com.br/politica/fachin-propoe-reuniao-de-comissao-do-stf-para-discutir-mudancas-no-regimento-interno/"
-            },
-            {
-              "name": "Correio (Bahia)",
-              "url": "https://www.correio24horas.com.br/mundo/eua-lancam-a-mae-de-todas-as-bombas-pela-1-vez-contra-o-ira-0127"
+              "name": "Gazeta do Povo",
+              "url": "https://www.gazetadopovo.com.br/republica/lula-contraria-o-pt-e-veta-protecao-de-verbas-para-universidades-contra-bloqueio/"
             }
           ],
-          "caption": "Fachin avança para transformar o STF em tribunal ativista e EUA e Israel intensificam guerra no Oriente Médio. Até quando o Brasil vai aceitar essa escalada de caos?",
+          "caption": "Lula trai a educação e veta proteção orçamentária para universidades. O brasileiro vai continuar aceitando esse ataque ao futuro do país?",
           "risk": "baixo",
-          "risk_note": "Fato confirmado por múltiplas fontes, sem acusações criminais.",
+          "risk_note": "Notícia oficial, sem acusações criminais.",
           "timeline": {
-            "rende": false,
-            "motivo": "Fachin quer transformar o STF num tribunal ativista que atropela regras para ampliar seu poder, enquanto EUA e Israel aprofundam um conflito que ameaça a estabilidade global. O Brasil vai continuar passivo diante desses abusos? Citação: \"O bem que o Estado pode fazer é limitado; o mal, infinito. O que ele nos pode dar é sempre menos do que nos pode tirar.\" (Roberto Campos, \"Na virada do milênio\" (Topbooks), p. 203, 1999): A tentativa do presidente do STF de ampliar decisões monocráticas representa mais um exemplo do Estado expandindo seu poder além do limite, causando prejuízo à liberdade e à segurança jurídica dos cidadãos. Como alertou Roberto Campos, o mal que o Estado pode fazer é infinito, e essa concentração de poder no STF é um claro abuso que ameaça a democracia.",
-            "angle": "Citação: \"O bem que o Estado pode fazer é limitado; o mal, infinito. O que ele nos pode dar é sempre menos do que nos pode tirar.\" (Roberto Campos, \"Na virada do milênio\" (Topbooks), p. 203, 1999): A tentativa do presidente do STF de ampliar decisões monocráticas representa mais um exemplo do Estado expandindo seu poder além do limite, causando prejuízo à liberdade e à segurança jurídica dos cidadãos. Como alertou Roberto Campos, o mal que o Estado pode fazer é infinito, e essa concentração de poder no STF é um claro abuso que ameaça a democracia."
+            "rende": true,
+            "angle": "Lula mostra total desprezo pela educação ao vetar a proteção orçamentária das universidades, colocando o futuro do país em risco e deixando claro que a prioridade do governo não é o ensino público."
           },
           "duration": "30",
           "hooks": [
-            "Fachin quer calar o STF para impor ativismo judicial",
-            "EUA e Israel aprofundam conflito no Oriente Médio sem limites"
+            "Lula corta proteção das universidades",
+            "Até quando o governo vai atacar a educação?"
           ],
-          "script": "Edson Fachin tenta impor mudanças no regimento do STF para ampliar decisões monocráticas e fortalecer o ativismo judicial que ameaça a democracia. Enquanto isso, EUA e Israel lançam ataques devastadores contra o Irã, reacendendo um conflito perigoso no Oriente Médio que pode desestabilizar o mundo. Essa escalada é um alerta para o Brasil: até quando vamos tolerar o abuso de poder interno e a instabilidade externa? Você aceita essa interferência do STF e essa guerra crescente?",
+          "script": "Lula vetou a proteção das verbas para universidades no orçamento de 2027, ignorando até sua própria base e a esquerda. O governo mostra, mais uma vez, que não se importa com o ensino público e joga nas costas do cidadão o preço desse descaso. O contribuinte vai continuar pagando por essa irresponsabilidade? Você acha que Lula está destruindo o futuro da educação no Brasil? Comente.",
           "screen_text": [
-            "STF quer ampliar decisões monocráticas",
-            "EUA e Israel atacam o Irã",
-            "Escalada perigosa no Oriente Médio",
-            "Até quando essa guerra?"
-          ],
-          "angulo_conservador": {
-            "modo": "citacao",
-            "citacao_id": "campos-02",
-            "autor": "Roberto Campos",
-            "texto": "O bem que o Estado pode fazer é limitado; o mal, infinito. O que ele nos pode dar é sempre menos do que nos pode tirar.",
-            "obra": "\"Na virada do milênio\" (Topbooks), p. 203",
-            "ano": 1999,
-            "traducao": false,
-            "fonte_url": "https://www.estadao.com.br/politica/blog-do-fucs/18-perolas-de-roberto-campos/",
-            "comentario": "A tentativa do presidente do STF de ampliar decisões monocráticas representa mais um exemplo do Estado expandindo seu poder além do limite, causando prejuízo à liberdade e à segurança jurídica dos cidadãos. Como alertou Roberto Campos, o mal que o Estado pode fazer é infinito, e essa concentração de poder no STF é um claro abuso que ameaça a democracia."
-          }
+            "Lula veta proteção",
+            "às verbas das universidades",
+            "Orçamento de 2027",
+            "Você aceita esse ataque?"
+          ]
         },
         {
-          "title": "Semana marcada por STF ampliando poder monocrático e conflito no Oriente Médio com ataques dos EUA e Israel ao Irã",
+          "title": "Apagão no Rio: mais de 30 mil imóveis seguem sem luz e bueiro explode em Copacabana",
           "tone": "contundente",
-          "fact": "Edson Fachin busca mudar regimento do STF para fortalecer decisões individuais; EUA e Israel lançam a 'mãe de todas as bombas' contra instalações iranianas, provocando retaliação.",
+          "fact": "O Rio de Janeiro enfrenta apagão com mais de 30 mil imóveis sem energia e explosão de bueiro em Copacabana, agravando a crise na cidade.",
           "sources": [
             {
-              "name": "CNN Brasil",
-              "url": "https://www.cnnbrasil.com.br/politica/fachin-quer-reunir-ministros-da-comissao-de-regimento-para-buscar-consenso-sobre-mudancas-nas-regras-do-stf/"
-            },
-            {
-              "name": "Pleno.News",
-              "url": "https://pleno.news/mundo/eua-lancaram-mae-de-todas-as-bombas-em-ofensiva-no-ira.html"
+              "name": "O Globo",
+              "url": "https://oglobo.globo.com/rio/noticia/2027/01/02/apagao-no-rio-cidade-ainda-tem-mais-de-30-mil-imoveis-sem-luz-mais-um-bueiro-explode-em-copacabana.ghtml"
             }
           ],
-          "caption": "Fachin tenta dar ao STF poder absoluto e EUA e Israel ampliam guerra contra Irã. O Brasil vai ficar de braços cruzados?",
+          "caption": "Apagão e explosão no Rio escancaram a falência da gestão e a insegurança. Até quando o cidadão vai ser refém do descaso?",
           "risk": "baixo",
-          "risk_note": "Informação oficial e confirmada, sem especulações.",
+          "risk_note": "Fato confirmado por veículo de grande circulação, sem imputação de culpa direta.",
           "timeline": {
-            "rende": false,
-            "motivo": "Fachin quer um STF sem freios, ampliando decisões individuais que ferem a Constituição, enquanto EUA e Israel elevam o conflito no Oriente Médio. O Brasil vai continuar omisso diante dessas ameaças internas e externas?"
+            "rende": true,
+            "angle": "O apagão e a explosão em Copacabana são provas da falência da gestão pública no Rio, colocando a população em risco e mostrando que o cidadão é sempre o maior prejudicado pela incompetência do Estado."
           },
           "duration": "30",
           "hooks": [
-            "Fachin quer STF ativista e sem limites",
-            "Oriente Médio vive nova escalada de guerra"
+            "Apagão e explosão no Rio",
+            "O cidadão vai continuar pagando por essa incompetência?"
           ],
-          "script": "O presidente do STF, Edson Fachin, quer mudar o regimento para fortalecer decisões monocráticas e ampliar o ativismo judicial que desrespeita a Constituição. Ao mesmo tempo, EUA e Israel lançam a 'mãe de todas as bombas' contra o Irã, provocando retaliação e agravando o conflito no Oriente Médio. Essa combinação de ativismo interno e instabilidade externa exige reação firme do Brasil. Você concorda com essa postura do STF e com a omissão do governo?",
+          "script": "O Rio de Janeiro segue no caos: mais de 30 mil imóveis sem energia e um bueiro explode em Copacabana. Essa crise é resultado direto da incompetência e abandono do poder público, que coloca a vida do cidadão em risco. Até quando a população vai aceitar essa falta de segurança e gestão? Você acha que o governo estadual está falhando com o povo do Rio? Dê sua opinião.",
           "screen_text": [
-            "STF quer poder monocrático absoluto",
-            "EUA lançam bomba poderosa no Irã",
-            "Conflito no Oriente Médio se agrava",
-            "Brasil vai reagir?"
+            "Apagão no Rio",
+            "30 mil imóveis no escuro",
+            "Bueiro explode em Copacabana",
+            "Até quando esse descaso?"
           ]
         }
       ]
@@ -98,57 +95,52 @@
       "kind": "Opinião sobre política",
       "options": [
         {
-          "title": "Humorista Nilton Pinto está internado em estado grave na UTI após complicações",
+          "title": "EUA e Israel intensificam ataques contra o Irã com uso da 'mãe de todas as bombas'",
           "tone": "contundente",
-          "fact": "Nilton Pinto, conhecido por resgatar a identidade do homem do campo no humor, está internado em estado grave na UTI de hospital em Goiânia após complicações na troca de marca-passo.",
+          "fact": "Estados Unidos e Israel lançaram ataques aéreos conjuntos contra o Irã, utilizando a arma convencional mais poderosa do arsenal americano, a GBU-43/B MOAB.",
+          "sources": [
+            {
+              "name": "Pleno.News",
+              "url": "https://pleno.news/mundo/eua-lancaram-mae-de-todas-as-bombas-em-ofensiva-no-ira.html"
+            }
+          ],
+          "caption": "EUA e Israel mostram força contra o autoritarismo do Irã, enquanto o mundo precisa escolher entre apoiar a liberdade ou se calar diante do terror. O Brasil vai ficar do lado certo ou vai se omitir?",
+          "risk": "baixo",
+          "risk_note": "Notícia de conflito internacional, sem envolvimento direto do Brasil ou acusações sem condenação.",
+          "timeline": {
+            "rende": true,
+            "angle": "A ação dos EUA e Israel contra o Irã é um recado direto contra o autoritarismo e o terrorismo. O Brasil não pode se acovardar: é hora de escolher o lado da liberdade."
+          },
+          "style": "ilustracao",
+          "art_text": [
+            "EUA e Israel atacam o Irã com a 'mãe de todas as bombas'\nAção mostra força contra regimes autoritários\nBrasil deve apoiar a liberdade\n\nSiga @rogerrio (Instagram) @rogerrioX (X)"
+          ],
+          "faces": "Nenhum personagem público brasileiro relacionado diretamente",
+          "prompt": "Crie uma ilustração editorial vertical 4:5 (1080x1350), estilo charge política em HQ / graphic novel, traço de nanquim marcado, hachuras e sombreamento chapado, paleta quente e dessaturada. Aparecem os presidentes dos EUA e de Israel em pose firme, olhando para um mapa do Oriente Médio com destaque para o Irã. Fundo com explosão estilizada e símbolos de liberdade. Texto no topo em letras brancas: \"EUA e Israel atacam o Irã\". Em destaque amarelo: \"A maior bomba convencional\". Na base, frase em vermelho sublinhado: \"Brasil, de que lado você está?\". No rodapé, centralizado, em letras pequenas e discretas: \"Siga\" + ícone do Instagram + \"@rogerrio\" + ícone do X + \"@rogerrioX\". Se não puder retratar essas pessoas, use silhuetas reconhecíveis pelo contexto e mantenha o resto da composição."
+        },
+        {
+          "title": "Recaptura de Lindemberg Alves expõe falhas no sistema prisional e segurança pública",
+          "tone": "contundente",
+          "fact": "Lindemberg Alves, condenado pelo assassinato de Eloá Pimentel, foi recapturado após descumprir regras da saída temporária e deixar a comarca sem autorização judicial.",
           "sources": [
             {
               "name": "Correio (Bahia)",
-              "url": "https://www.correio24horas.com.br/em-alta/humorista-nilton-pinto-esta-internado-em-estado-grave-na-uti-saiba-estado-de-saude-0127"
+              "url": "https://www.correio24horas.com.br/brasil/assassino-de-eloa-lindemberg-alves-e-preso-de-novo-apos-violar-regras-da-saidinha-de-fim-de-ano-e-passar-reveillon-no-litoral-0127"
             }
           ],
-          "caption": "Estado falha ao deixar Nilton Pinto à mercê do caos na saúde pública. Até quando o cidadão comum pagará o preço por essa negligência?",
+          "caption": "Permitir que um assassino condenado burle as regras e circule livremente é prova do fracasso do sistema prisional. Até quando a irresponsabilidade vai colocar a vida do cidadão em risco?",
           "risk": "baixo",
-          "risk_note": "Notícia de saúde com foco em estado grave, sem especulação.",
+          "risk_note": "Fato confirmado pela polícia, sem acusações não julgadas.",
           "timeline": {
             "rende": false,
-            "motivo": "O descaso do Estado com a saúde pública cobra vidas e deixa cidadãos como Nilton Pinto à beira da morte. Até quando essa incompetência vai continuar custando caro ao povo?"
+            "motivo": "A recaptura de Lindemberg Alves escancara o fracasso do sistema prisional, que permite criminosos perigosos burlarem a lei e ameaçarem a sociedade. Até quando o cidadão vai pagar por tanta irresponsabilidade?"
           },
           "style": "ilustracao",
           "art_text": [
-            "Nilton Pinto na UTI em estado grave",
-            "Complicações após troca de marca-passo",
-            "Referência do humor rural em luta",
-            "Siga @rogerrio (Instagram) @rogerrioX (X)"
+            "Lindemberg Alves é recapturado após descumprir saída temporária\nSistema prisional falha e põe em risco a segurança\nÉ hora de cobrar responsabilidade\n\nSiga @rogerrio (Instagram) @rogerrioX (X)"
           ],
-          "faces": "Nilton Pinto",
-          "prompt": "Crie uma ilustração editorial vertical 4:5 (1080x1350), estilo charge política em HQ / graphic novel, traço de nanquim marcado, hachuras e sombreamento chapado, paleta quente e dessaturada. Aparece Nilton Pinto, humorista, em pose pensativa e preocupada, com expressão séria. Fundo hospitalar com equipamentos médicos ao fundo. Texto no alto em letras brancas e pesadas: \"Nilton Pinto na UTI em estado grave\". Em quadro vermelho, destaque: \"Complicações após troca de marca-passo\". Embaixo, frase forte sublinhada em vermelho: \"Referência do humor rural em luta\". No rodapé, centralizado, em letras pequenas e discretas: \"Siga\" + ícone do Instagram + \"@rogerrio\" + ícone do X + \"@rogerrioX\". Se não puder retratar essas pessoas, use silhuetas reconhecíveis pelo contexto e mantenha o resto da composição."
-        },
-        {
-          "title": "Maquiador de celebridades é encontrado morto em São Paulo; polícia investiga",
-          "tone": "contundente",
-          "fact": "Eduardo de Souza Lima, maquiador conhecido como Edu Hyde, foi encontrado morto em frente ao Instituto do Câncer em São Paulo, com diversas lesões corporais; polícia trata o caso como morte suspeita.",
-          "sources": [
-            {
-              "name": "ND Mais",
-              "url": "https://ndmais.com.br/famosos/edu-hyde-maquiador-das-famosas-encontrado-morto/"
-            }
-          ],
-          "caption": "Mais uma morte suspeita que expõe a falência da segurança pública. Quem lucra com esse silêncio e impunidade?",
-          "risk": "baixo",
-          "risk_note": "Notícia factual confirmada, sem especulação sobre causas.",
-          "timeline": {
-            "rende": false,
-            "motivo": "A insegurança e a impunidade continuam alimentando mortes suspeitas sem respostas. Até quando o cidadão será refém desse abandono estatal?"
-          },
-          "style": "ilustracao",
-          "art_text": [
-            "Maquiador Edu Hyde é encontrado morto em São Paulo",
-            "Polícia investiga as circunstâncias da morte",
-            "Siga @rogerrio (Instagram) @rogerrioX (X)"
-          ],
-          "faces": "Eduardo de Souza Lima (Edu Hyde)",
-          "prompt": "Crie uma ilustração editorial vertical 4:5 (1080x1350), estilo charge política em HQ / graphic novel, traço de nanquim marcado, hachuras e sombreamento chapado, paleta quente e dessaturada. Silhueta de um homem caído em frente ao Instituto do Câncer de São Paulo, com viaturas policiais ao fundo. Texto grande no alto em letras brancas: \"Maquiador Edu Hyde é encontrado morto em São Paulo\". Em quadro vermelho abaixo: \"Polícia investiga as circunstâncias da morte\". No rodapé, centralizado, em letras pequenas e discretas: \"Siga\" + ícone do Instagram + \"@rogerrio\" + ícone do X + \"@rogerrioX\". Se não puder retratar essas pessoas, use silhuetas reconhecíveis pelo contexto e mantenha o resto da composição."
+          "faces": "Nenhum personagem público presente na notícia",
+          "prompt": "Crie uma ilustração editorial vertical 4:5 (1080x1350), estilo charge política em HQ / graphic novel, traço de nanquim marcado, hachuras e sombreamento chapado, paleta quente e dessaturada. Aparece uma cela de prisão com grades reforçadas, ao lado uma figura sombria representando Lindemberg Alves sendo escoltado por policiais. Fundo com símbolos de justiça e segurança pública. Texto no alto em letras brancas: \"Recaptura expõe falhas\". Em destaque vermelho: \"Segurança pública em alerta\". Na base, frase sublinhada em vermelho: \"Quem protege o cidadão?\". No rodapé, centralizado, em letras pequenas e discretas: \"Siga\" + ícone do Instagram + \"@rogerrio\" + ícone do X + \"@rogerrioX\". Se não puder retratar essas pessoas, use silhuetas reconhecíveis pelo contexto e mantenha o resto da composição."
         }
       ]
     },
@@ -158,53 +150,76 @@
       "kind": "Stories interativos",
       "options": [
         {
-          "title": "Inmet emite aviso de perigo para tempestade em 21 estados neste sábado",
+          "title": "Governo do Rio negocia acordo para isentar Flamengo e Fluminense de outorga do Maracanã em 2027",
           "tone": "contundente",
-          "fact": "O Instituto Nacional de Meteorologia emitiu aviso amarelo para tempestades em 21 estados, alertando para riscos de chuva intensa e queda de temperatura no fim de semana.",
+          "fact": "O governo do Rio negocia para que Flamengo e Fluminense fiquem um ano sem pagar outorga pela concessão do Maracanã durante a Copa Feminina, abrindo mão de receita pública importante.",
           "sources": [
             {
-              "name": "BandNews",
-              "url": "https://www.band.com.br/nacional/brasil/inmet-emite-aviso-de-perigo-para-tempestade-neste-sabado-em-21-estados"
+              "name": "ICL Notícias",
+              "url": "https://iclnoticias.com.br/maracana-a-copa-feminina-governo-couto/"
+            },
+            {
+              "name": "Estadão",
+              "url": "https://www.estadao.com.br/em-alta/esportes/futebol/copa-feminina-acordo-por-maracana-rendera-r-55-mi-a-mais-para-governo-do-rio-e-consorcio-fla-flu/"
             }
           ],
-          "caption": "O alerta do Inmet expõe a omissão do governo em garantir segurança diante das tempestades que ameaçam 21 estados. Até quando a população vai pagar o preço da falta de preparo?",
+          "caption": "O governo do Rio entrega dinheiro público para beneficiar clubes milionários, enquanto o cidadão paga a conta. Até quando a população vai aceitar esse privilégio para poucos?",
           "risk": "baixo",
-          "risk_note": "Alerta meteorológico oficial, sem riscos diretos para a pauta política.",
+          "risk_note": "Notícia factual sobre acordo público; sem alegação de ilegalidade.",
           "timeline": {
             "rende": false,
-            "motivo": "O governo demonstra descaso ao não apresentar um plano eficaz para proteger os cidadãos das tempestades previstas. A responsabilidade pela segurança pública não pode ser negligenciada."
+            "motivo": "O governo do Rio sacrifica o interesse público para favorecer clubes de futebol, ignorando o dever de zelar pelo dinheiro do contribuinte. Até quando a farra com o dinheiro do povo vai continuar?"
           },
           "poll": {
-            "question": "O governo está mesmo preparado para proteger a população das tempestades?",
+            "question": "Você concorda com o governo do Rio abrindo mão de receita pública para beneficiar Flamengo e Fluminense?",
             "options": [
-              "Sim, está preparado",
-              "Não, falta planejamento"
+              "Não, é privilégio e prejuízo ao povo",
+              "Sim, clubes merecem apoio especial"
             ]
           }
         },
         {
-          "title": "Nova regra muda destinação da poupança para financiamento imobiliário",
+          "title": "Fachin propõe discutir limites às decisões monocráticas no STF",
           "tone": "contundente",
-          "fact": "A partir de 2027, o Conselho Monetário Nacional alterou a destinação dos recursos da poupança para financiamento imobiliário, impactando o mercado e os consumidores.",
+          "fact": "O presidente do STF, Edson Fachin, propôs reunião para discutir mudanças no regimento interno do Supremo, incluindo limites às decisões monocráticas dos ministros.",
           "sources": [
             {
-              "name": "Diário de Pernambuco",
-              "url": "https://www.diariodepernambuco.com.br/brasil/2027/01/11732957-nova-regra-muda-destinacao-da-poupanca-para-financiamento-de-imoveis.html"
+              "name": "Jovem Pan",
+              "url": "https://jovempan.com.br/politica/fachin-propoe-reuniao-de-comissao-do-stf-para-discutir-mudancas-no-regimento-interno/"
+            },
+            {
+              "name": "R7",
+              "url": "https://noticias.r7.com/brasilia/fachin-propoe-reuniao-para-buscar-consenso-sobre-mudancas-no-regimento-do-stf-02012027/"
+            },
+            {
+              "name": "CNN Brasil",
+              "url": "https://www.cnnbrasil.com.br/politica/fachin-quer-reunir-ministros-da-comissao-de-regimento-para-buscar-consenso-sobre-mudancas-nas-regras-do-stf/"
             }
           ],
-          "caption": "A nova regra que muda a destinação da poupança para financiamento imobiliário vai fechar ainda mais as portas da casa própria para os brasileiros. Quem paga essa conta é o cidadão comum. Você aceita essa penalização?",
-          "risk": "baixo",
-          "risk_note": "Mudança regulatória oficial, sem controvérsias judiciais.",
+          "caption": "O STF finalmente admite que o poder absoluto dos ministros é um escândalo. Basta de decisões individuais que atropelam a democracia. O Congresso vai enfrentar esse abuso ou vai continuar de joelhos?",
+          "risk": "médio",
+          "risk_note": "Risco não informado pelo modelo; revisar antes de publicar.",
           "timeline": {
-            "rende": false,
-            "motivo": "O governo e o Conselho Monetário Nacional sacrificam o sonho da casa própria do brasileiro com regras que complicam o financiamento imobiliário. Essa política é um retrocesso que penaliza a população."
+            "rende": true,
+            "angle": "O STF reconhece o próprio excesso de poder, mas só discute mudanças quando pressionado. O Congresso vai impor limites de verdade ou vai continuar se acovardando diante dos ministros? Citação: \"É difícil imaginar uma maneira mais estúpida ou mais perigosa de tomar decisões do que colocá-las nas mãos de pessoas que não pagam preço algum por estarem erradas.\" (Thomas Sowell, Coluna \"Wake up, Parents\", Jewish World Review, 18 de agosto, 2000; tradução): O STF só cogita limitar decisões monocráticas depois de anos de abusos e arbitrariedades cometidas por ministros que não respondem a ninguém. Até quando o cidadão vai aceitar que decisões cruciais fiquem nas mãos de quem não paga preço algum por seus erros?"
           },
           "poll": {
-            "question": "Essa mudança vai dificultar o acesso à casa própria?",
+            "question": "Você acha que o STF deve limitar decisões monocráticas dos ministros?",
             "options": [
-              "Sim, vai dificultar",
-              "Não, vai melhorar"
+              "Sim, é urgente limitar o poder individual",
+              "Não, cada ministro deve decidir livremente"
             ]
+          },
+          "angulo_conservador": {
+            "modo": "citacao",
+            "citacao_id": "sowell-01",
+            "autor": "Thomas Sowell",
+            "texto": "É difícil imaginar uma maneira mais estúpida ou mais perigosa de tomar decisões do que colocá-las nas mãos de pessoas que não pagam preço algum por estarem erradas.",
+            "obra": "Coluna \"Wake up, Parents\", Jewish World Review, 18 de agosto",
+            "ano": 2000,
+            "traducao": true,
+            "fonte_url": "http://www.jewishworldreview.com/cols/sowell081800.asp",
+            "comentario": "O STF só cogita limitar decisões monocráticas depois de anos de abusos e arbitrariedades cometidas por ministros que não respondem a ninguém. Até quando o cidadão vai aceitar que decisões cruciais fiquem nas mãos de quem não paga preço algum por seus erros?"
           }
         }
       ]
@@ -212,7 +227,9 @@
   ],
   "excluidos": [],
   "avisos": [
-    "option 'Enquete: Qual tema você quer que eu aborde mais em 2027?' ficou sem fonte válida (url precisa ter vindo dos insumos)",
-    "option 'Pergunta aberta: O que você espera do Brasil em 2027?' ficou sem fonte válida (url precisa ter vindo dos insumos)"
+    "reel 'Fachin propõe reunião para discutir mudanças no regimento interno do STF' sem script",
+    "reel 'EUA e Israel lançam a 'mãe de todas as bombas' contra o Irã em ofensiva aérea' sem script",
+    "imagem 'Fachin quer limitar decisões monocráticas para conter ativismo do STF' sem prompt ou art_text",
+    "imagem 'Lindemberg Alves é recapturado após descumprir regras da saída temporária' sem prompt ou art_text"
   ]
 }
