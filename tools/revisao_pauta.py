@@ -465,7 +465,13 @@ Mantenha o tipo de cada campo (texto continua texto, lista continua lista)."""
                 normal["sources"] = copy.deepcopy(original["sources"])
                 contexto = json.dumps([original, self.fonte(original)], ensure_ascii=False)
                 nums_antes = set(re.findall(r"\d+(?:[.,]\d+)*", contexto))
-                nums_depois = set(re.findall(r"\d+(?:[.,]\d+)*", json.dumps(normal, ensure_ascii=False)))
+                conferencia_numeros = copy.deepcopy(normal)
+                # Proporção e resolução da imagem são dados técnicos, não números da notícia.
+                if tipo in ("i", "c") and isinstance(conferencia_numeros.get("prompt"), str):
+                    conferencia_numeros["prompt"] = re.sub(
+                        r"(?<![\d.,])(?:4:5|9:16|1:1|16:9|3:4)(?!\d)|(?<!\d)1080\s*[x×]\s*(?:1080|1350|1920)(?!\d)",
+                        "", conferencia_numeros["prompt"], flags=re.I)
+                nums_depois = set(re.findall(r"\d+(?:[.,]\d+)*", json.dumps(conferencia_numeros, ensure_ascii=False)))
                 if nums_depois - nums_antes:
                     raise ValueError(
                         "a reescrita trouxe números que não estavam no material: %s"

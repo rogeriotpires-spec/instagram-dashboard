@@ -338,6 +338,28 @@ def self_test():
             assert g.gerar(dia=DIA) == arquivo
             assert executar.call_count == 1
 
+    # formato técnico da imagem não é número inventado; número novo na legenda continua barrado
+    for legenda, aceita in (("Basta de descaso com as universidades!", True), ("Basta! São 47 universidades abandonadas.", False)):
+        d = documento()
+        o = d["slots"][1]["options"][0]
+        d["slots"][1]["options"] = [o]
+        chave = "1.0"
+
+        def imagem(mensagens, **kw):
+            x = json.loads(mensagens[1]["content"])["options"][0]
+            resp = {"id": x["id"], "angulo": "Basta de descaso."}
+            for k in x["campos_para_reescrever"]:
+                resp[k] = o[k]
+            resp["caption"] = legenda
+            resp["prompt"] = "Crie uma ilustração vertical 4:5 (1080x1350)."
+            return {"options": [resp]}
+
+        with tempfile.TemporaryDirectory() as td:
+            with mock.patch.object(g.modelos_ia, "completar", imagem):
+                rev = REF.Revisao(g, DIA, "x", {"noticias": []}, set(URLS), Path(td) / "p.json")
+                falhas = rev.reescrever_tom(d, [chave])
+        assert (chave not in falhas) == aceita, falhas
+
     print("teste_revisao_pauta: ok")
 
 
