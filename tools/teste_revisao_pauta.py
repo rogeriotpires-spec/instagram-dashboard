@@ -76,7 +76,7 @@ class Falsa:
             self.slots14 += 1
             if self.slots14 == 1:
                 ruim = op(4, "i", "Governo anuncia novas tarifas", "O governo anunciou tarifas.")
-                ruim["prompt"] = ""
+                ruim["sources"] = []
                 return {"slot": {"time": "14h", "options": [ruim]}}
             repetida = op(0, "i", "Fachin propõe mudanças no regimento do STF", "Fachin quer reunir ministros do STF para discutir o regimento.")
             nova = op(4, "i", "Senado discute imposto sobre apostas esportivas", "O Senado discute a cobrança de imposto sobre apostas.")
@@ -240,6 +240,49 @@ def self_test():
     f = SempreRuim()
     d = rodar(d, f, "completar_14h")
     assert f.slots14 == 3 and len(d["slots"][1]["options"]) == 1
+
+    # correção de fatos: troca a opção errada, recusa fonte inventada e completa imagem sem prompt
+    with tempfile.TemporaryDirectory() as td:
+        arquivo = Path(td) / "pautas" / "2027-01-02.json"
+        arquivo.parent.mkdir()
+        d = documento()
+        d["slots"][0]["options"][0]["fact"] = "Fachin quer ampliar decisões monocráticas."
+        noticias = [{"title": "Fachin propõe limitar decisões monocráticas", "summary": "Fachin quer discutir limites às decisões monocráticas.",
+                     "outlets": [{"name": "Exemplo", "url": URLS[0]}]}]
+        certa = copy.deepcopy(d["slots"][0]["options"][0])
+        certa["fact"] = "Fachin quer discutir limites às decisões monocráticas."
+        inventada = op(4, "i", "Outro assunto", "Outro fato.")
+        inventada["sources"] = [{"name": "Fake", "url": "https://inventado.example/x"}]
+        chamadas = []
+
+        def falso(mensagens, **kw):
+            chamadas.append(kw.get("schema_nome"))
+            if len(chamadas) == 1:
+                return {"trocas": [
+                    {"id": "0.0", "motivo": "inverteu a notícia", "option": certa},
+                    {"id": "1.0", "motivo": "teste", "option": inventada},
+                ]}
+            imagem = op(4, "i", "Senado discute imposto sobre apostas", "O Senado discute imposto sobre apostas.")
+            imagem.pop("prompt")
+            imagem.pop("art_text")
+            return {"trocas": [{"id": "1.0", "motivo": "troca de tema", "option": imagem}]}
+
+        insumos = {"slots": PLAN, "noticias": noticias, "pautas_recentes": [], "excluidos": []}
+        with mock.patch.object(g.modelos_ia, "completar", falso):
+            rev = REF.Revisao(g, DIA, "x", insumos, set(URLS), arquivo)
+            rev.corrigir_temas(d)
+        assert d["slots"][0]["options"][0]["fact"] == certa["fact"]
+        assert len(chamadas) == 2
+        im = d["slots"][1]["options"][0]
+        assert im["title"] == "Senado discute imposto sobre apostas" and im["prompt"] and im["art_text"]
+
+        # o modelo completo vale só durante a chamada de revisão e o ambiente volta ao normal
+        antes = os.environ.get("OPENAI_MODEL")
+        vistos = []
+        with mock.patch.object(g.modelos_ia, "completar", lambda *a, **k: vistos.append(os.environ.get("OPENAI_MODEL")) or {}):
+            rev.modelo_completo = True
+            rev.ia("sistema", {}, "teste")
+        assert vistos == ["gpt-4.1"] and os.environ.get("OPENAI_MODEL") == antes
 
     # o prompt exige tom contundente e citação
     sistema = g._prompt_sistema(48000)
