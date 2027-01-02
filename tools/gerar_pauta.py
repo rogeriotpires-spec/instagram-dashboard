@@ -539,7 +539,7 @@ def _prompt_slot(dia, gerado, insumos, esp, motivos, evitar):
         "generated": gerado,
         "slot_a_refazer": esp,
         "motivos_da_reprovacao": motivos,
-        "titulos_ja_usados_na_pauta": evitar,
+        "temas_proibidos_ja_usados_hoje_ou_nos_3_dias_anteriores": evitar,
         "noticias": insumos["noticias"],
         "x_trends_da_edicao": insumos["x_trends"],
         "trends_x_coletados_agora": insumos.get("trends_x"),
@@ -548,7 +548,7 @@ def _prompt_slot(dia, gerado, insumos, esp, motivos, evitar):
     }
     return (
         "Um horário da pauta ficou sem nenhuma opção válida e não pode sumir. "
-        "Refaça SOMENTE este horário, com DUAS options novas e completas, corrigindo os motivos abaixo. "
+        "Refaça SOMENTE este horário, com DUAS options novas e completas, de temas DIFERENTES entre si e DIFERENTES de todos os temas proibidos listados, corrigindo os motivos abaixo. "
         "Responda SOMENTE com um objeto JSON {\"slot\": {\"time\": \"...\", \"type\": \"...\", \"kind\": \"...\", \"options\": [option A, option B]}}. "
         "Para imagem, preencha prompt, art_text, faces e style. Use somente urls dos insumos.\n\n"
         + json.dumps(payload, ensure_ascii=False, indent=2)
@@ -570,6 +570,99 @@ def _encaixar_slot(doc, novo, slots_esperados):
     return doc
 
 
+def _evitar_do_doc(doc, insumos, exceto=None):
+    evitar = []
+    for s in (doc or {}).get("slots") or []:
+        if exceto is not None and str(s.get("time")) == str(exceto):
+            continue
+        for o in s.get("options") or []:
+            if o.get("title"):
+                evitar.append(o["title"])
+    for rp in insumos.get("pautas_recentes") or []:
+        if isinstance(rp, dict):
+            for k in ("titulos", "titles", "temas"):
+                if isinstance(rp.get(k), list):
+                    evitar.extend(str(x) for x in rp[k])
+        elif isinstance(rp, str):
+            evitar.append(rp)
+    for x in insumos.get("excluidos") or []:
+        evitar.append(x if isinstance(x, str) else str((x or {}).get("titulo") or ""))
+    return [e for e in evitar if e][:60]
+
+
+def _slots_repetidos(arquivo, doc, slots_esperados):
+    """Horários cujas options repetem outro horário do mesmo dia ou os dias anteriores.
+
+    Devolve {time: [mensagens]}. Numa repetição dentro do mesmo dia, refaz o horário
+    que vem depois na grade.
+    """
+    codigo, texto = _rodar_repeticao(arquivo)
+    if codigo == 0:
+        return {}, texto
+    ordem = [str(e["time"]) for e in slots_esperados]
+    dono = {}
+    for s in (doc or {}).get("slots") or []:
+        for o in s.get("options") or []:
+            dono[o.get("title") or ""] = str(s.get("time"))
+    alvos = {}
+    for linha in (texto or "").splitlines():
+        if "REPETIDO" not in linha:
+            continue
+        m = re.search(r'REPETIDO:\s*(\S+) op[çc][ãa]o \S+ "(.*?)" repete (.*)', linha)
+        if not m:
+            continue
+        t1, _tit, resto = m.group(1), m.group(2), m.group(3)
+        alvo = t1
+        m2 = re.match(r'(\S+) op[çc][ãa]o \S+ ".*?" no mesmo dia', resto)
+        if m2 and m2.group(1) in ordem and t1 in ordem:
+            alvo = max((t1, m2.group(1)), key=ordem.index)
+        if alvo in ordem:
+            alvos.setdefault(alvo, []).append(linha.strip())
+    if not alvos and codigo != 0:
+        # não deu para localizar: refaz o último horário da grade que existe
+        presentes = [str(s.get("time")) for s in doc.get("slots") or []]
+        if presentes:
+            alvos[presentes[-1]] = [l.strip() for l in texto.splitlines() if "REPETIDO" in l][:4]
+    return alvos, texto
+
+
+def _refazer_slots(doc, alvos, dia, gerado, insumos, permitidas, tentativas_por_slot=2):
+    """Refaz horários apontados (sumidos ou repetidos). Só troca um horário se a nova versão for válida."""
+    problemas = list(doc.get("avisos") or [])
+    for esp in insumos["slots"]:
+        t = str(esp["time"])
+        if t not in alvos:
+            continue
+        motivos = list(alvos[t]) + _motivos_do_slot(problemas, esp)
+        for n in range(1, tentativas_por_slot + 1):
+            mensagens = [
+                {"role": "system", "content": _prompt_sistema(insumos.get("seguidores"))},
+                {"role": "user", "content": _prompt_slot(dia, gerado, insumos, esp, motivos, _evitar_do_doc(doc, insumos, exceto=t))},
+            ]
+            try:
+                bruto = modelos_ia.completar(
+                    mensagens, schema_nome="pauta_slot", max_tokens=5000, temperature=0.3, timeout=180,
+                )
+                slot = bruto.get("slot") if isinstance(bruto, dict) and isinstance(bruto.get("slot"), dict) else bruto
+                if isinstance(bruto, dict) and isinstance(bruto.get("slots"), list) and not (isinstance(slot, dict) and slot.get("options")):
+                    slot = next((x for x in bruto["slots"] if isinstance(x, dict) and str(x.get("time")) == t), slot)
+                if not isinstance(slot, dict):
+                    raise ValueError("a nova tentativa não devolveu um slot")
+                slot = dict(slot, time=esp["time"])
+                parcial = normalizar_pauta({"slots": [slot]}, dia, gerado, [esp], permitidas, insumos["excluidos_hoje"])
+            except (modelos_ia.ModelError, ValueError, TypeError, AttributeError, json.JSONDecodeError) as e:
+                print(f"nova tentativa {n} do horário {t} falhou: {e}", file=sys.stderr)
+                motivos.append(str(e))
+                continue
+            novos = parcial.get("slots") or []
+            if novos and novos[0].get("options"):
+                _encaixar_slot(doc, novos[0], insumos["slots"])
+                print(f"horário {t} refeito na nova tentativa {n}", file=sys.stderr)
+                break
+            motivos.extend(parcial.get("avisos") or [])
+    return doc
+
+
 def _recuperar_slots(doc, dia, gerado, insumos, permitidas, tentativas_por_slot=2):
     """Nova tentativa só para cada horário que ficou sem opção válida, antes de publicar sem ele."""
     faltando = slots_faltando(doc, insumos["slots"])
@@ -578,7 +671,7 @@ def _recuperar_slots(doc, dia, gerado, insumos, permitidas, tentativas_por_slot=
     problemas = list(doc.get("avisos") or [])
     for esp in faltando:
         for n in range(1, tentativas_por_slot + 1):
-            evitar = [o.get("title") for s in doc.get("slots") or [] for o in s.get("options") or []]
+            evitar = _evitar_do_doc(doc, insumos, exceto=esp["time"])
             mensagens = [
                 {"role": "system", "content": _prompt_sistema(insumos.get("seguidores"))},
                 {"role": "user", "content": _prompt_slot(dia, gerado, insumos, esp, _motivos_do_slot(problemas, esp), evitar)},
@@ -990,7 +1083,7 @@ def gerar(dia=None, agora=None):
             continue
         if melhor is None or _n_options(doc) >= _n_options(melhor):
             melhor = doc
-        if _n_options(doc) < 2 * len(insumos["slots"]) and tentativa < 3:
+        if slots_faltando(doc, insumos["slots"]) and tentativa < 3:
             ultimo_erro = ValueError("pauta incompleta: " + "; ".join(doc.get("avisos") or []))
             aviso = "Algumas options vieram inválidas e foram descartadas; refaça todas completas:\n" + "\n".join(doc.get("avisos") or [])
             print(f"tentativa {tentativa}: {ultimo_erro}", file=sys.stderr)
@@ -1008,12 +1101,41 @@ def gerar(dia=None, agora=None):
         ultimo_erro = RuntimeError(texto.strip() or "repetição")
         aviso = "O verificador de repetição recusou a pauta:\n" + texto
         print(f"tentativa {tentativa}: repetição\n{texto}", file=sys.stderr)
+        if tentativa >= 2:
+            # refaz só o horário repetido, em vez de refazer a pauta inteira
+            if slots_faltando(doc, insumos["slots"]):
+                doc = _recuperar_slots(doc, dia, gerado, insumos, permitidas)
+            alvos, _t = _slots_repetidos(arquivo, doc, insumos["slots"])
+            if alvos:
+                print(f"refazendo por repetição os horários: {', '.join(alvos)}", file=sys.stderr)
+                doc = _refazer_slots(doc, alvos, dia, gerado, insumos, permitidas)
+                _gravar(doc, arquivo)
+                codigo2, texto2 = _rodar_repeticao(arquivo)
+                if melhor is None or (_n_options(doc) >= _n_options(melhor) and not slots_faltando(doc, insumos["slots"])):
+                    melhor = doc
+                if codigo2 == 0 and not slots_faltando(doc, insumos["slots"]):
+                    atualizar_index(dia)
+                    print(f"pauta gravada em {arquivo} após refazer horário repetido")
+                    _escrever_output(arquivo, dia)
+                    return arquivo
+                ultimo_erro = RuntimeError(texto2.strip() or "repetição")
+                aviso = "O verificador de repetição recusou a pauta:\n" + texto2
     if melhor is not None:
         # três tentativas sem pauta perfeita: antes de publicar sem um horário, tenta de novo só aquele horário
         if slots_faltando(melhor, insumos["slots"]):
             melhor = _recuperar_slots(melhor, dia, gerado, insumos, permitidas)
-        # três tentativas sem pauta perfeita: publica a melhor versão válida, com aviso
         _gravar(melhor, arquivo)
+        alvos, _t = _slots_repetidos(arquivo, melhor, insumos["slots"])
+        if alvos:
+            print(f"antes de publicar, refazendo por repetição os horários: {', '.join(alvos)}", file=sys.stderr)
+            candidato = _refazer_slots(json.loads(json.dumps(melhor)), alvos, dia, gerado, insumos, permitidas)
+            _gravar(candidato, arquivo)
+            cod3, txt3 = _rodar_repeticao(arquivo)
+            if cod3 == 0 and not slots_faltando(candidato, insumos["slots"]):
+                melhor = candidato
+            else:
+                _gravar(melhor, arquivo)
+        # três tentativas sem pauta perfeita: publica a melhor versão válida, com aviso
         atualizar_index(dia)
         print(f"aviso: publiquei a melhor versão após 3 tentativas ({_n_options(melhor)} options); último problema: {ultimo_erro}", file=sys.stderr)
         print(f"pauta gravada em {arquivo}")
