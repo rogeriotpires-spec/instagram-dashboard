@@ -20,14 +20,42 @@ LINHA = """LINHA EDITORIAL OBRIGATÓRIA E PRIORITÁRIA, EM TODOS OS HORÁRIOS (1
 - Não use travessão.
 """
 
+CRITERIO_CITACAO = """- O critério é o PRINCÍPIO que a citação expressa. A ligação é real quando esse princípio se aplica ao caso noticiado.
+  A citação NÃO precisa falar do mesmo assunto, da mesma pessoa ou do mesmo país da notícia.
+  Exemplo aprovado: Thomas Sowell diz que é perigoso deixar decisões nas mãos de quem não paga por estar errado,
+  e a notícia trata de decisões de ministros do STF. Outro exemplo aprovado: Ronald Reagan diz que, quando o governo
+  se expande, a liberdade se contrai, e a notícia trata de uma nova regra do governo que amplia seu controle.
+- Reprove somente ligação FORÇADA: quando o princípio não se aplica ao caso, quando é preciso inventar fatos ou fazer
+  uma cadeia de suposições, ou quando a citação distorce o sentido. Exemplo reprovado: usar uma frase sobre o fracasso
+  do socialismo numa notícia sobre ataque militar dos EUA e de Israel ao Irã, sem que a notícia trate de socialismo."""
+
 REGRA_CITACAO = """
 REGRA FINAL, QUE PREVALECE EM CASO DE CONFLITO: a pauta de cada dia precisa ter PELO MENOS UMA citação entre aspas.
-No assunto principal mais relevante, use obrigatoriamente angulo_conservador com modo "citacao" e o id da citação
-mais pertinente da lista. Escolha como assunto principal um tema que tenha ligação real e direta com alguma citação
-da lista. Não faça ligações fracas, como usar Thomas Sowell sobre socialismo numa notícia sobre o Irã.
+Escolha o tema PRINCIPAL mais relevante (política, STF, Congresso, economia ou segurança pública) e leia a lista inteira.
+Para esse tema principal, use obrigatoriamente angulo_conservador com modo "citacao" e o id da citação MAIS PERTINENTE
+ao princípio central do caso. Compare vários temas principais antes de decidir, e ponha a citação no tema em que o
+princípio se aplica com mais clareza. No comentário contundente, diga em uma frase como o princípio se aplica ao fato.
+""" + CRITERIO_CITACAO + """
 O ângulo conservador fica em 1 ou 2 assuntos. Cada horário, especialmente o das 14h, deve ter duas options completas.
 """
 
+TOM_FORTE = """
+EXIGÊNCIA DE TOM, EM TODAS AS OPTIONS DE TODOS OS HORÁRIOS:
+- A PRIMEIRA frase da legenda, da arte, dos ganchos, do roteiro, da capa e a pergunta da enquete precisam tomar posição,
+  com uma afirmação firme e contundente. Só depois vem o fato. Nomeie quem deve ser cobrado quando a fonte mostrar isso.
+- Use verbos e avaliações fortes (ataque, abuso, contradição, privilégio, descaso, fracasso, basta, exigimos), sempre como
+  opinião sobre o fato, sem inventar fatos. Feche com uma pergunta que já indique a posição do público.
+- Não escreva no texto publicado as cautelas da revisão, como "isso não permite cravar", "isso não significa",
+  "as lesões não bastam", "sem acusações sem prova", "não foi informado no material coletado" ou "o projeto ainda não derruba".
+  Essas cautelas vão somente em risk_note. Explicar o fato com ressalvas educadas deixa o texto morno.
+- Exemplos de tom: "Lula vetou a proteção das universidades e contrariou até o próprio PT! Até quando o governo vai
+  brincar com a educação?" Em crime sem autoria conhecida: "Basta de famílias chorando vítimas enquanto a polícia demora!
+  A Polícia Civil tem que encontrar os responsáveis e dar justiça à família!" Em governo estrangeiro autoritário:
+  "O regime iraniano espalha terror e ameaça países inteiros. O mundo livre não pode se calar diante de uma ditadura!"
+  Em tema econômico: "O Conselho Monetário Nacional muda as regras da poupança por cima da cabeça de quem trabalha.
+  Quem economiza merece transparência, não conta complexa de banco!"
+- Releia cada option antes de responder. Se alguma parecer notícia de jornal ou comunicado oficial, reescreva com mais força.
+"""
 
 ERROS_EXTRA = (ValueError, TypeError, AttributeError, KeyError, IndexError)
 
@@ -330,7 +358,7 @@ class Revisao:
             if avisos and avisos.get(chave):
                 item["problema_anterior"] = avisos[chave]
             enviadas.append(item)
-        sistema = LINHA + """
+        sistema = LINHA + TOM_FORTE + """
 Você revisa a pauta de Rogerio Pires. Reescreva TODAS as options recebidas para deixá-las contundentes.
 Mantenha o assunto, os fatos e o formato de cada uma. Não altere title, fact nem sources.
 Não cite autores e não escreva frases entre aspas atribuídas a ninguém.
@@ -339,7 +367,14 @@ manter o estilo e usar o mesmo texto da arte. Carrossel: de 6 a 10 slides. Stori
 Responda {"options": [{"id": "mesmo id", ...cada campo listado em campos_para_reescrever,
 "angulo": "ângulo contundente em uma ou duas frases"}]}.
 Mantenha o tipo de cada campo (texto continua texto, lista continua lista)."""
-        r = self.ia(sistema, {"options": enviadas}, "pauta_tom", max_tokens=6000)
+        # Primeira reescrita no modelo econômico; se ainda faltar tom, a seguinte vai para o modelo forte.
+        anterior = getattr(self, "modelo_completo", False)
+        if getattr(self, "tom_economico", False):
+            self.modelo_completo = False
+        try:
+            r = self.ia(sistema, {"options": enviadas}, "pauta_tom", max_tokens=6000)
+        finally:
+            self.modelo_completo = anterior
         respostas = r.get("options") or []
         falhas = {}
         feitos = set()
@@ -419,10 +454,8 @@ Você é o revisor independente e rigoroso da pauta. Avalie cada option.
   inverter o sentido da notícia, acrescentar fato, número, fala ou relação de causa que não esteja na fonte,
   atribuir culpa ou negligência sem apoio na fonte, misturar assuntos diferentes ou afirmar crime sem condenação.
   Opinião forte sobre o fato é permitida. Se não houver fonte coletada, compare com fact.
-- citacao_ok: somente quando houver citacao. true apenas se o assunto central da citação for diretamente o mesmo
-  assunto da notícia, sem precisar de uma cadeia de suposições. Exemplo de ligação fraca, que deve ser false:
-  usar a frase de Thomas Sowell sobre o fracasso do socialismo numa notícia sobre ataque dos EUA e de Israel ao Irã.
-  Se não houver citacao, use false.
+- citacao_ok: somente quando houver citacao. Se não houver citacao, use false. Se houver, aplique:
+""" + CRITERIO_CITACAO + """
 - principais: escolha os 1 ou 2 ids dos assuntos mais relevantes do dia, dando preferência aos temas políticos.
 Responda {"options": [{"id": "...", "tom_ok": true, "fatos_ok": true, "citacao_ok": false, "motivo": "explicação curta"}],
 "principais": ["id", "id"]}."""
@@ -434,7 +467,7 @@ Responda {"options": [{"id": "...", "tom_ok": true, "fatos_ok": true, "citacao_o
         principais = [str(x) for x in (r.get("principais") or []) if str(x) in self.itens(doc)]
         return res, principais[:2]
 
-    def reforcar_tom(self, doc, tentativas=2):
+    def reforcar_tom(self, doc, tentativas=3):
         falhas = {}
         pendentes = list(self.itens(doc))
         for n in range(1, tentativas + 1):
@@ -446,6 +479,7 @@ Responda {"options": [{"id": "...", "tom_ok": true, "fatos_ok": true, "citacao_o
             for chave in pendentes:
                 grupos.setdefault(chave.split(".")[0], []).append(chave)
             anteriores = {k: copy.deepcopy(itens[k][2]) for k in pendentes}
+            self.tom_economico = (n == 1)
             for _, grupo in grupos.items():
                 try:
                     falhas.update(self.reescrever_tom(doc, grupo, falhas))
@@ -476,6 +510,7 @@ Responda {"options": [{"id": "...", "tom_ok": true, "fatos_ok": true, "citacao_o
                 else:
                     falhas.pop(chave, None)
             pendentes = novos
+        self.tom_economico = False
         for chave in pendentes:
             _, _, o = self.itens(doc)[chave]
             print("aviso: tom ainda não confirmado em '%s': %s" % (o.get("title"), falhas.get(chave) or ""), file=sys.stderr)
@@ -516,12 +551,11 @@ Responda {"options": [{"id": "...", "tom_ok": true, "fatos_ok": true, "citacao_o
         if not self.citacao_visivel(o):
             return False, "a citação não aparece com o texto exato, autor e obra"
         c = self.idx[cid]
-        sistema = """Você confere se uma citação tem ligação real e direta com uma notícia.
-Aprove somente se o assunto central da citação tratar diretamente do assunto central da notícia.
-Reprove ligações forçadas ou que dependam de uma cadeia de suposições.
-Exemplo reprovado: frase de Thomas Sowell sobre o fracasso do socialismo usada numa notícia sobre
-ataque dos EUA e de Israel ao Irã. A explicação escrita para ligar as duas coisas não torna a ligação boa.
-Reprove também se o comentário inventar fato. O comentário deve ser contundente e conservador.
+        sistema = """Você confere se uma citação tem ligação real com uma notícia.""" + "\n" + CRITERIO_CITACAO + """
+Aprove (pertinente true) quando o princípio da citação se aplicar ao caso noticiado. Não exija que a citação fale do mesmo assunto.
+Só reprove quando a ligação for forçada, conforme o critério acima.
+Reprove (fatos_ok false) se o comentário inventar fato ou distorcer o sentido da citação. Opinião forte é permitida.
+O comentário deve ser contundente e conservador.
 Responda {"pertinente": true ou false, "fatos_ok": true ou false, "motivo": "explicação curta"}."""
         r = self.ia(
             sistema,
@@ -554,13 +588,13 @@ Responda {"pertinente": true ou false, "fatos_ok": true ou false, "motivo": "exp
         permitidas = [c for c in self.lista if not incompatibilidade(c["id"], o, self.idx) and c["id"] not in recusadas]
         sistema = LINHA + """
 Refaça o ÂNGULO deste tema principal para incluir OBRIGATORIAMENTE uma citação entre aspas da lista verificada.
-Leia a lista inteira e escolha a citação MAIS PERTINENTE ao assunto central desta notícia.
-A ligação precisa ser real e direta. Não use, por exemplo, uma frase sobre o fracasso do socialismo
-numa notícia sobre um ataque militar ao Irã.
+Leia a lista inteira e escolha a citação MAIS PERTINENTE ao tema PRINCIPAL desta notícia.""" + "\n" + CRITERIO_CITACAO + """
+A citação não precisa citar o mesmo assunto. Não devolva a lista sem escolha só porque nenhuma frase cita o mesmo assunto.
 Use somente o id. Não escreva o texto da citação: o sistema copia o texto exato, o autor e a obra da lista.
-O comentário deve ter uma ou duas frases contundentes, ligando a citação ao fato, sem aspas e sem inventar fatos.
+O comentário deve ter uma ou duas frases contundentes, mostrando como o princípio da citação se aplica ao fato,
+sem aspas e sem inventar fatos.
 Responda {"modo": "citacao", "citacao_id": "id", "comentario": "..."}.
-Somente se NENHUMA citação da lista tiver ligação real com este tema, responda {"modo": "nenhuma", "motivo": "..."}."""
+Somente se TODAS as citações da lista forem ligações forçadas neste tema, responda {"modo": "nenhuma", "motivo": "..."}."""
         return self.ia(
             sistema,
             {
@@ -602,16 +636,26 @@ Somente se NENHUMA citação da lista tiver ligação real com este tema, respon
                 s["options"][oi] = self.tirar_angulo(o)
                 motivos_por_item.setdefault(chave, []).append("A citação %s foi recusada: %s" % (cid, motivo))
                 recusadas.setdefault(chave, set()).add(cid)
+        principais = self.temas_principais(doc)
+        fora_dos_principais = []
+        if boas and not any(k in principais for k in boas):
+            # a citação do dia precisa estar num tema principal
+            fora_dos_principais = list(boas)
+            for k in fora_dos_principais:
+                s0, oi0, o0 = self.itens(doc)[k]
+                print("citação retirada de tema secundário '%s'" % o0.get("title"), file=sys.stderr)
+                s0["options"][oi0] = self.tirar_angulo(o0)
+            boas = []
         if boas:
             # uma citação já basta; as demais referências inspiradas continuam
             return self._limitar_inspiracoes(doc, boas)
 
         # 2) refaz o tema principal pedindo explicitamente a citação mais pertinente
-        # O primeiro tema principal tem duas tentativas; se não houver citação adequada, passa aos seguintes.
+        # O primeiro tema principal tem duas tentativas; se não houver citação adequada, passa ao segundo.
         for pos, chave in enumerate(ordem):
             s, oi, o = self.itens(doc)[chave]
-            if pos >= 2 and not re.search(POLITICA, _n(_tema(o))) and pos >= 4:
-                continue
+            if pos >= 2:
+                break
             tentativas = 2 if pos < 2 else 1
             motivos = list(motivos_por_item.get(chave) or [])
             rec = recusadas.setdefault(chave, set())
@@ -657,9 +701,90 @@ Somente se NENHUMA citação da lista tiver ligação real com este tema, respon
                     print("citação não incluída em '%s', tentativa %d: %s" % (o.get("title"), n, e), file=sys.stderr)
                     if n == tentativas:
                         break
+        # 3) última tentativa: o modelo forte, com raciocínio médio, compara todos os temas principais de uma vez
+        if self.citacao_conjunta(doc, ordem, recusadas, motivos_por_item):
+            return doc
         print("aviso: nenhuma citação pertinente foi aprovada", file=sys.stderr)
         doc.setdefault("avisos", []).append("nenhuma citação pertinente foi aprovada após novas tentativas")
         return doc
+
+    def temas_principais(self, doc):
+        itens = self.itens(doc)
+        p = [k for k in (getattr(self, "principais", []) or []) if k in itens]
+        return p or self.ordem_principais(doc)[:2]
+
+    def citacao_conjunta(self, doc, ordem, recusadas, motivos_por_item):
+        """Seleção final: compara os temas principais e escolhe o melhor par entre tema e citação."""
+        itens = self.itens(doc)
+        principais = self.temas_principais(doc)
+        temas = []
+        for k in ordem:
+            s, _, o = itens[k]
+            if k in principais or re.search(POLITICA, _n(_tema(o))):
+                temas.append({
+                    "id": k, "horario": s.get("time"), "principal": k in principais,
+                    "title": o.get("title"), "fact": o.get("fact"), "fonte": self.fonte(o),
+                    "citacoes_recusadas": sorted(recusadas.get(k) or []),
+                    "problemas_anteriores": list(motivos_por_item.get(k) or [])[-4:],
+                })
+        if not temas:
+            return False
+        sistema = LINHA + """
+Escolha UMA citação entre aspas da lista verificada para um dos temas PRINCIPAIS do dia.
+Compare todos os temas enviados com a lista inteira. Dê preferência aos temas com principal true.
+Escolha o par em que o princípio da citação se aplica com mais clareza ao tema.""" + chr(10) + CRITERIO_CITACAO + """
+Não repita uma citação listada em citacoes_recusadas do mesmo tema.
+Envie até 3 pares, do melhor para o pior, para que outro possa entrar se o primeiro for recusado.
+O comentário deve ter uma ou duas frases contundentes, mostrando como o princípio se aplica ao fato,
+sem aspas e sem inventar fatos.
+Responda {"pares": [{"id": "id do tema", "citacao_id": "id da citação", "comentario": "..."}]}."""
+        anterior_modelo = getattr(self, "modelo_completo", False)
+        anterior_esforco = os.environ.get("OPENAI_REASONING_FORTE")
+        try:
+            self.modelo_completo = True
+            os.environ["OPENAI_REASONING_FORTE"] = "medium"
+            print("seleção conjunta de citação com raciocínio médio", file=sys.stderr)
+            r = self.ia(sistema, {"temas": temas, "lista_verificada": CIT.lista_para_prompt(self.lista)},
+                        "pauta_citacao_conjunta", max_tokens=1500, temperature=0.2)
+        except self.erros() as e:
+            print("seleção conjunta de citação falhou: %s" % e, file=sys.stderr)
+            return False
+        finally:
+            self.modelo_completo = anterior_modelo
+            if anterior_esforco is None:
+                os.environ.pop("OPENAI_REASONING_FORTE", None)
+            else:
+                os.environ["OPENAI_REASONING_FORTE"] = anterior_esforco
+        permitidos = {t["id"] for t in temas}
+        pares = r.get("pares") or []
+        for par in pares[:3] if isinstance(pares, list) else []:
+            try:
+                if not isinstance(par, dict):
+                    raise ValueError("par de citação inválido")
+                chave = str(par.get("id") or "")
+                if chave not in permitidos:
+                    raise ValueError("tema inválido: %s" % chave)
+                s, oi, o = itens[chave]
+                cid = str(par.get("citacao_id") or "").strip()
+                problema = incompatibilidade(cid, o, self.idx)
+                if problema:
+                    raise ValueError(problema)
+                if cid in recusadas.get(chave, set()):
+                    raise ValueError("a citação %s já foi recusada para este tema" % cid)
+                comentario = self.g.sem_travessao(str(par.get("comentario") or "")).strip()
+                if not comentario:
+                    raise ValueError("faltou o comentário ligando a citação ao tema")
+                candidato = self.colocar_angulo(o, {"modo": "citacao", "citacao_id": cid, "comentario": comentario})
+                ok, motivo = self.conferir_citacao(candidato)
+                if not ok:
+                    raise ValueError("a citação %s não foi aceita: %s" % (cid, motivo))
+                s["options"][oi] = candidato
+                print("citação %s incluída em '%s' (seleção conjunta)" % (cid, o.get("title")), file=sys.stderr)
+                self._limitar_inspiracoes(doc, [chave])
+                return True
+            except self.erros() as e:
+                print("citação da seleção conjunta não incluída: %s" % e, file=sys.stderr)
+        return False
 
     def _limitar_inspiracoes(self, doc, com_citacao):
         # ângulo conservador em no máximo 2 assuntos
@@ -714,6 +839,8 @@ Devolva uma option completa nova para substituir cada option que:
    pública ainda não usada. Troque essas por notícias políticas.
 Se o assunto for bom, corrija mantendo o mesmo assunto. Caso contrário, use outra notícia coletada ainda não usada.
 Preserve as options que estão corretas. Planeje todas as trocas juntas para não criar repetição.
+Toda option corrigida ou nova deve começar com uma afirmação firme e ter tom claramente contundente em todos os campos.
+Não coloque no texto publicado as cautelas da revisão; elas vão em risk_note.
 Responda {"trocas": [{"id": "id da option", "motivo": "...", "option": {option completa}}]}.
 A option completa tem: title, tone ("contundente"), fact, sources [{"name": "...", "url": "..."}] (somente urls coletadas),
 caption, risk ("baixo", "médio" ou "alto"), risk_note, timeline {"rende": true, "angle": "..."}.
@@ -809,6 +936,17 @@ Todos os campos do tipo são obrigatórios. Não escreva citações de autores c
         finally:
             self.modelo_completo = False
 
+    def atualizar_resumo(self, doc):
+        """Refaz o resumo com os temas finais, depois de todas as correções. Não chama a IA."""
+        titulos = []
+        for s in doc.get("slots") or []:
+            opcoes = [str(o.get("title") or "").strip().rstrip(".;") for o in s.get("options") or []]
+            opcoes = [t for t in opcoes if t]
+            if opcoes:
+                titulos.extend(opcoes)
+        doc["summary"] = self.g.sem_travessao("; ".join(titulos) + ".") if titulos else ""
+        return doc["summary"]
+
     def _executar_resto(self, doc):
         self.reforcar_tom(doc)
         self.garantir_citacao(doc)
@@ -818,5 +956,6 @@ Todos os campos do tipo são obrigatórios. Não escreva citações de autores c
                 problemas = CIT.conferir_angulo(o, self.lista) + CIT.citacoes_irregulares(o, self.lista)
                 if problemas:
                     raise ValueError("option '%s': %s" % (o.get("title") or "?", "; ".join(problemas)))
+        self.atualizar_resumo(doc)
         self.g._gravar(doc, self.arquivo)
         return doc

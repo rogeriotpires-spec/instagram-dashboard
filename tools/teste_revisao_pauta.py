@@ -68,6 +68,7 @@ class Falsa:
         self.citacoes = list(citacoes or [])
         self.tom_falha = tom_falha
         self.slots14 = 0
+        self.pares = []
 
     def __call__(self, mensagens, **kw):
         nome = kw.get("schema_nome")
@@ -106,6 +107,10 @@ class Falsa:
             if self.citacoes:
                 return self.citacoes.pop(0)
             return {"modo": "nenhuma", "motivo": "nenhuma"}
+        if nome == "pauta_citacao_conjunta":
+            self.esforco = os.environ.get("OPENAI_REASONING_FORTE")
+            self.modelo_conjunto = os.environ.get("OPENAI_MODEL")
+            return {"pares": self.pares}
         if nome == "pauta_conferir_citacao":
             cid = dados["citacao"]["id"]
             return {"pertinente": cid != "chesterton-04", "fatos_ok": True, "motivo": "teste"}
@@ -283,6 +288,36 @@ def self_test():
             rev.modelo_completo = True
             rev.ia("sistema", {}, "teste")
         assert vistos == [g.modelos_ia.MODELO_CONFERENCIA] and os.environ.get("OPENAI_MODEL") == antes
+
+    # se as tentativas falharem, o modelo forte escolhe entre os temas principais com raciocínio médio
+    d = documento()
+    f = Falsa()
+    f.pares = [
+        {"id": "9.9", "citacao_id": "sowell-01", "comentario": "Tema inexistente."},
+        {"id": "0.0", "citacao_id": "chesterton-04", "comentario": "Ligação forçada."},
+        {"id": "1.0", "citacao_id": "campos-02", "comentario": "O governo tira das universidades o que toma do cidadão."},
+    ]
+    antes_esforco = os.environ.get("OPENAI_REASONING_FORTE")
+    antes_modelo = os.environ.get("OPENAI_MODEL")
+    d = rodar(d, f, "garantir_citacao")
+    assert [a["citacao_id"] for _, a in citacoes(d)] == ["campos-02"], citacoes(d)
+    assert d["slots"][1]["options"][0].get("angulo_conservador")
+    assert f.esforco == "medium" and f.modelo_conjunto == g.modelos_ia.MODELO_CONFERENCIA
+    assert os.environ.get("OPENAI_REASONING_FORTE") == antes_esforco
+    assert os.environ.get("OPENAI_MODEL") == antes_modelo
+
+    # o resumo é refeito com os temas finais
+    d = documento()
+    d["summary"] = "À noite, os seguidores escolhem o tema numa enquete."
+    d["slots"][2]["options"] = [
+        op(2, "s", "Irã lança mísseis contra Israel", "O Irã lançou mísseis."),
+    ]
+    f = Falsa(citacoes=[{"modo": "citacao", "citacao_id": "sowell-01", "comentario": "O STF decide sem pagar pelo estrago."}])
+    d = rodar(d, f)
+    assert "enquete" not in d["summary"], d["summary"]
+    for sl in d["slots"]:
+        for o in sl["options"]:
+            assert o["title"] in d["summary"], (o["title"], d["summary"])
 
     # o prompt exige tom contundente e citação
     sistema = g._prompt_sistema(48000)
