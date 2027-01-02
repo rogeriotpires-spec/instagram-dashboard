@@ -68,6 +68,7 @@ class Falsa:
         self.citacoes = list(citacoes or [])
         self.tom_falha = tom_falha
         self.slots14 = 0
+        self.pares = []
 
     def __call__(self, mensagens, **kw):
         nome = kw.get("schema_nome")
@@ -106,6 +107,10 @@ class Falsa:
             if self.citacoes:
                 return self.citacoes.pop(0)
             return {"modo": "nenhuma", "motivo": "nenhuma"}
+        if nome == "pauta_citacao_conjunta":
+            self.esforco = os.environ.get("OPENAI_REASONING_FORTE")
+            self.modelo_conjunto = os.environ.get("OPENAI_MODEL")
+            return {"pares": self.pares}
         if nome == "pauta_conferir_citacao":
             cid = dados["citacao"]["id"]
             return {"pertinente": cid != "chesterton-04", "fatos_ok": True, "motivo": "teste"}
@@ -282,7 +287,37 @@ def self_test():
         with mock.patch.object(g.modelos_ia, "completar", lambda *a, **k: vistos.append(os.environ.get("OPENAI_MODEL")) or {}):
             rev.modelo_completo = True
             rev.ia("sistema", {}, "teste")
-        assert vistos == ["gpt-4.1"] and os.environ.get("OPENAI_MODEL") == antes
+        assert vistos == [g.modelos_ia.MODELO_CONFERENCIA] and os.environ.get("OPENAI_MODEL") == antes
+
+    # se as tentativas falharem, o modelo forte escolhe entre os temas principais com raciocínio médio
+    d = documento()
+    f = Falsa()
+    f.pares = [
+        {"id": "9.9", "citacao_id": "sowell-01", "comentario": "Tema inexistente."},
+        {"id": "0.0", "citacao_id": "chesterton-04", "comentario": "Ligação forçada."},
+        {"id": "1.0", "citacao_id": "campos-02", "comentario": "O governo tira das universidades o que toma do cidadão."},
+    ]
+    antes_esforco = os.environ.get("OPENAI_REASONING_FORTE")
+    antes_modelo = os.environ.get("OPENAI_MODEL")
+    d = rodar(d, f, "garantir_citacao")
+    assert [a["citacao_id"] for _, a in citacoes(d)] == ["campos-02"], citacoes(d)
+    assert d["slots"][1]["options"][0].get("angulo_conservador")
+    assert f.esforco == "medium" and f.modelo_conjunto == g.modelos_ia.MODELO_CONFERENCIA
+    assert os.environ.get("OPENAI_REASONING_FORTE") == antes_esforco
+    assert os.environ.get("OPENAI_MODEL") == antes_modelo
+
+    # o resumo é refeito com os temas finais
+    d = documento()
+    d["summary"] = "À noite, os seguidores escolhem o tema numa enquete."
+    d["slots"][2]["options"] = [
+        op(2, "s", "Irã lança mísseis contra Israel", "O Irã lançou mísseis."),
+    ]
+    f = Falsa(citacoes=[{"modo": "citacao", "citacao_id": "sowell-01", "comentario": "O STF decide sem pagar pelo estrago."}])
+    d = rodar(d, f)
+    assert "enquete" not in d["summary"], d["summary"]
+    for sl in d["slots"]:
+        for o in sl["options"]:
+            assert o["title"] in d["summary"], (o["title"], d["summary"])
 
     # o prompt exige tom contundente e citação
     sistema = g._prompt_sistema(48000)
@@ -302,6 +337,53 @@ def self_test():
              mock.patch.object(REF.Revisao, "executar", autospec=True) as executar:
             assert g.gerar(dia=DIA) == arquivo
             assert executar.call_count == 1
+
+    # formato técnico da imagem não é número inventado; número novo na legenda continua barrado
+    for legenda, aceita in (("Basta de descaso com as universidades!", True), ("Basta! São 47 universidades abandonadas.", False)):
+        d = documento()
+        o = d["slots"][1]["options"][0]
+        d["slots"][1]["options"] = [o]
+        chave = "1.0"
+
+        def imagem(mensagens, **kw):
+            x = json.loads(mensagens[1]["content"])["options"][0]
+            resp = {"id": x["id"], "angulo": "Basta de descaso."}
+            for k in x["campos_para_reescrever"]:
+                resp[k] = o[k]
+            resp["caption"] = legenda
+            resp["prompt"] = "Crie uma ilustração vertical 4:5 (1080x1350)."
+            return {"options": [resp]}
+
+        with tempfile.TemporaryDirectory() as td:
+            with mock.patch.object(g.modelos_ia, "completar", imagem):
+                rev = REF.Revisao(g, DIA, "x", {"noticias": []}, set(URLS), Path(td) / "p.json")
+                falhas = rev.reescrever_tom(d, [chave])
+        assert (chave not in falhas) == aceita, falhas
+
+    # erro factual no próprio fact pode ser corrigido somente quando a conferência apontou erro de fato
+    for permitido in (False, True):
+        d = documento()
+        o = d["slots"][0]["options"][0]
+
+        def corrige(mensagens, **kw):
+            x = json.loads(mensagens[1]["content"])["options"][0]
+            assert bool(x.get("pode_corrigir_title_e_fact")) == permitido
+            resp = {"id": x["id"], "angulo": "Basta de poder sem limites.", "fact": "Fachin quer reunir ministros para discutir limites."}
+            for k in x["campos_para_reescrever"]:
+                resp[k] = o[k]
+            resp["caption"] = "Basta de poder sem limites! Até quando o STF vai decidir sozinho?"
+            return {"options": [resp]}
+
+        with tempfile.TemporaryDirectory() as td:
+            arquivo = Path(td) / "2027-01-02.json"
+            with mock.patch.object(g.modelos_ia, "completar", corrige):
+                rev = REF.Revisao(g, DIA, "x", {"noticias": []}, set(URLS), arquivo)
+                rev.fatos_pendentes = {"0.0"} if permitido else set()
+                falhas = rev.reescrever_tom(d, ["0.0"], {"0.0": "fact com detalhe sem fonte"})
+        assert not falhas, falhas
+        final = d["slots"][0]["options"][0]
+        assert (final["fact"] != o["fact"]) == permitido, final
+        assert final["sources"] == o["sources"]
 
     print("teste_revisao_pauta: ok")
 

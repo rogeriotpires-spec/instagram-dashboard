@@ -7,6 +7,12 @@ on:
         description: "Deixe em nao no botão Run workflow (roda a qualquer hora). O agendador manda sim e só gera a edição das 06h."
         required: false
         default: "nao"
+      ensaio:
+        description: "sim = gera a edição e guarda como artefato, sem publicar (não faz commit)"
+        required: false
+        default: "nao"
+        type: choice
+        options: ["nao", "sim"]
   schedule:
     - cron: "5 15,22 * * *"
   push:
@@ -190,7 +196,7 @@ jobs:
 
       - name: Publicar edição
         id: publicar
-        if: steps.qa_ia.outcome == 'success' || steps.regras.outcome == 'success' || steps.resgate.outcome == 'success'
+        if: github.event.inputs.ensaio != 'sim' && (steps.qa_ia.outcome == 'success' || steps.regras.outcome == 'success' || steps.resgate.outcome == 'success')
         env:
           ED: ${{ steps.janela.outputs.arquivo }}
         run: |
@@ -243,8 +249,12 @@ jobs:
           fi
           echo "publicada=sim" >> "$GITHUB_OUTPUT"
 
+      - name: Avisar que o ensaio não publicou
+        if: always() && github.event.inputs.ensaio == 'sim'
+        run: |
+          echo "::notice::Ensaio: a edição gerada ficou só no artefato edicao-gerada. Nada foi publicado."
       - name: Avisar se a edição anterior ficou no ar
-        if: always() && steps.publicar.outputs.publicada != 'sim'
+        if: always() && github.event.inputs.ensaio != 'sim' && steps.publicar.outputs.publicada != 'sim'
         env:
           ED: ${{ steps.janela.outputs.arquivo }}
         run: |

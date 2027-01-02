@@ -12,6 +12,12 @@ on:
         description: "Opcional. Data da pauta a gerar (AAAA-MM-DD), para refazer um dia específico. Vazio = regra normal (amanhã, ou hoje antes das 6h)."
         required: false
         default: ""
+      ensaio:
+        description: "sim = gera a pauta e guarda como artefato, sem publicar (não faz commit)"
+        required: false
+        default: "nao"
+        type: choice
+        options: ["nao", "sim"]
 
 permissions:
   contents: write
@@ -37,7 +43,10 @@ jobs:
       - name: Esperar a vez (outra ação mexendo no mesmo arquivo)
         env:
           GH_TOKEN: ${{ github.token }}
+          ENSAIO: ${{ github.event.inputs.ensaio }}
         run: |
+          # No ensaio a branch pode ser diferente da main; alinhar com a main apagaria a versão em teste.
+          if [ "$ENSAIO" = "sim" ]; then echo "ensaio: mantém o código da branch escolhida"; exit 0; fi
           python3 tools/esperar.py pauta-excluir.yml
           git pull -q --ff-only origin main || git reset -q --hard origin/main
       - name: Teste rápido do gerador
@@ -67,8 +76,17 @@ jobs:
           else
             python3 tools/gerar_pauta.py
           fi
+      - name: Guardar pauta do ensaio
+        if: steps.chk.outputs.skip != '1' && github.event.inputs.ensaio == 'sim'
+        uses: actions/upload-artifact@v5
+        with:
+          name: pauta-ensaio-${{ github.run_id }}
+          path: |
+            pautas/*.json
+          if-no-files-found: warn
+          retention-days: 7
       - name: Publicar pauta
-        if: steps.chk.outputs.skip != '1'
+        if: steps.chk.outputs.skip != '1' && github.event.inputs.ensaio != 'sim'
         run: |
           ARQ="${{ steps.ia.outputs.arquivo }}"
           test -n "$ARQ" && test -f "$ARQ"
