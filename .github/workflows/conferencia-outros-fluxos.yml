@@ -1,0 +1,79 @@
+name: Conferência dos outros fluxos sem publicar
+on:
+  push:
+    branches: [ensaio-outros-fluxos]
+permissions:
+  contents: read
+jobs:
+  conferir:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      TZ: America/Sao_Paulo
+      PYTHONDONTWRITEBYTECODE: "1"
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          fetch-depth: 0
+      - name: Juntar dados atuais da main somente no executor
+        run: |
+          git -c user.name=ensaio -c user.email=ensaio@local merge --no-edit origin/main
+          git log -1 --format='commit local %H'
+      - name: Conferir apenas existência de configurações
+        env:
+          S_OPENAI_MODEL: ${{ secrets.OPENAI_MODEL != '' }}
+          V_OPENAI_MODEL: ${{ vars.OPENAI_MODEL != '' }}
+          S_OPENAI_MODEL_MINI: ${{ secrets.OPENAI_MODEL_MINI != '' }}
+          V_OPENAI_MODEL_MINI: ${{ vars.OPENAI_MODEL_MINI != '' }}
+          S_OPENAI_MODEL_RESERVA: ${{ secrets.OPENAI_MODEL_RESERVA != '' }}
+          V_OPENAI_MODEL_RESERVA: ${{ vars.OPENAI_MODEL_RESERVA != '' }}
+          S_GITHUB_MODELS_MODEL: ${{ secrets.GITHUB_MODELS_MODEL != '' }}
+          V_GITHUB_MODELS_MODEL: ${{ vars.GITHUB_MODELS_MODEL != '' }}
+          S_OPENAI_REASONING_FORTE: ${{ secrets.OPENAI_REASONING_FORTE != '' }}
+          V_OPENAI_REASONING_FORTE: ${{ vars.OPENAI_REASONING_FORTE != '' }}
+          S_OPENAI_REASONING_GERACAO: ${{ secrets.OPENAI_REASONING_GERACAO != '' }}
+          V_OPENAI_REASONING_GERACAO: ${{ vars.OPENAI_REASONING_GERACAO != '' }}
+          S_OPENAI_BASE_URL: ${{ secrets.OPENAI_BASE_URL != '' }}
+          V_OPENAI_BASE_URL: ${{ vars.OPENAI_BASE_URL != '' }}
+        run: |
+          python3 - <<'PY'
+          import os
+          for k in sorted(os.environ):
+              if k.startswith(("S_OPENAI","V_OPENAI","S_GITHUB_MODELS","V_GITHUB_MODELS")):
+                  tipo = "secret" if k.startswith("S_") else "variável"
+                  print("CONFIG", tipo, k[2:], "existe" if os.environ[k].lower() == "true" else "ausente")
+          print("NOMES NO AMBIENTE", sorted(k for k in os.environ if k.startswith(("OPENAI_", "GITHUB_MODELS_"))))
+          PY
+      - name: Executar fluxos com saída em arquivo
+        env:
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY || secrets.OPENAI_API_AKEY }}
+        run: |
+          set +e
+          mkdir -p /tmp/conferencia
+          pids=""
+          for f in programa artigo analises programa_avulso sob_demanda quentes brasil_exterior qa; do
+            git worktree add --detach -q /tmp/copias/$f HEAD
+            (
+              cd /tmp/copias/$f
+              timeout 1200 python3 tools/conferir_fluxos.py "$f" > /tmp/conferencia/$f.log 2>&1
+              echo $? > /tmp/conferencia/$f.exit
+            ) &
+            pids="$pids $!"
+          done
+          for p in $pids; do wait "$p" || true; done
+          falhou=0
+          for f in programa artigo analises programa_avulso sob_demanda quentes brasil_exterior qa; do
+            echo "===== $f"
+            cat /tmp/conferencia/$f.log | sed -E 's/^chave_openai=.*$//' | tail -n 35
+            if ! python3 -c 'import json,sys; d=json.load(open(sys.argv[1])); sys.exit(0 if d["status"]=="ok" else 1)' /tmp/conferencia/$f.json; then
+              falhou=1
+            fi
+          done
+          exit $falhou
+      - name: Guardar resultados
+        if: always()
+        uses: actions/upload-artifact@v5
+        with:
+          name: conferencia-outros-fluxos
+          path: /tmp/conferencia/
+          retention-days: 3
