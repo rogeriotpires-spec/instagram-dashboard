@@ -272,8 +272,10 @@ def main():
                 k += 1
             usados.add(it["id"])
             selected.append(it)
+    if len(selected) < 2:
+        raise SystemExit(f"Poucos assuntos com cobertura suficiente ({len(selected)}): edição não publicada")
     if len(selected) < 8:
-        raise SystemExit("Poucos assuntos com cobertura suficiente: edição não publicada")
+        print(f"aviso: só {len(selected)} assuntos com cobertura suficiente; a edição sai com menos assuntos", file=sys.stderr)
     fundidos = []
     for it in selected:
         alvo = None
@@ -328,8 +330,8 @@ def main():
         fix = subprocess.run([sys.executable, str(ROOT / "tools/noticias_reparar.py"), str(dest), "--aplicar"], cwd=ROOT, capture_output=True, text=True)
         print(fix.stdout.strip())
         final = json.loads(dest.read_text(encoding="utf-8"))
-        if len(final.get("items") or []) < 12:
-            raise ValueError("edição por regras ficou com menos de 12 notícias depois do reparo")
+        if len(final.get("items") or []) < 2:
+            raise ValueError("edição por regras ficou com menos de 2 notícias depois do reparo")
         final["gerador"] = "regras"
         final["modelo"] = None
         dest.write_text(json.dumps(final, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")

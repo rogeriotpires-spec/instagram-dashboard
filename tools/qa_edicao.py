@@ -445,6 +445,120 @@ def completar_editorias(edicao, coleta, cfg):
     return edicao
 
 
+MINIMO_PUBLICAVEL = 2
+
+# Erros da edição inteira que falam só de quantidade. Não derrubam a edição
+# quando ainda sobram pelo menos MINIMO_PUBLICAVEL notícias.
+def _erro_de_quantidade(erro):
+    el = (erro or "").lower()
+    return el.startswith("só ") or el.startswith("editoria abaixo do mínimo")
+
+
+def _itens_do_erro(erro, itens):
+    """Itens citados pelo erro (o título aparece no texto do erro)."""
+    achados = []
+    for it in itens:
+        titulo = (it.get("title") or "").strip()
+        if titulo and titulo in erro:
+            achados.append(it)
+    # Um título pode estar contido em outro; fica só o mais longo.
+    if len(achados) > 1:
+        maior = max(len(it.get("title") or "") for it in achados)
+        longos = [it for it in achados if len(it.get("title") or "") == maior]
+        if len(longos) == 1 and not erro.startswith("fato duplicado"):
+            achados = longos
+    return achados
+
+
+def _frase_do_erro(erro):
+    m = re.match(r"frase sem (?:manchete de )?apoio: «(.*)» \(.*\)$", erro, re.S)
+    return m.group(1) if m else None
+
+
+def _tirar_frase(item, frase):
+    frases = notas.frases_resumo(item.get("summary") or "")
+    alvo = frase.strip().rstrip(".!?")
+    restantes = [f for f in frases if f.rstrip(".!?") != alvo]
+    if len(restantes) == len(frases):
+        return False
+    item["summary"] = " ".join(restantes)
+    return True
+
+
+def _refazer_destaques(edicao, cfg):
+    itens = edicao.get("items") or []
+    ids = {it.get("id") for it in itens}
+    top = [i for i in dict.fromkeys(edicao.get("top") or []) if i in ids]
+    top.extend(it["id"] for it in itens if it.get("id") not in top)
+    edicao["top"] = top[: cfg.get("top_overall", 5)]
+    if itens:
+        edicao["headline"] = "; ".join(it["title"] for it in itens[:3])
+    edicao["x_trends"] = reparar.limpar_trends(edicao.get("x_trends") or [], itens)
+
+
+def remover_reprovados(edicao, coleta, cfg, graves):
+    """Tira só o que a conferência reprovou e devolve a lista do que saiu.
+
+    Frase sem apoio sai do resumo; se o resumo ficar vazio, sai o item.
+    Erro de um item tira o item. Trend reprovado sai. A regra de não publicar
+    frase sem fonte continua: o trecho reprovado nunca fica na edição.
+    """
+    removidos = []
+    itens = list(edicao.get("items") or [])
+    tirar_itens = set()
+    for erro in graves:
+        if _erro_de_quantidade(erro) or erro == "destaque sem item correspondente":
+            continue
+        if erro.startswith("trend «"):
+            nome = erro.split("«", 1)[1].split("»", 1)[0]
+            antes = edicao.get("x_trends") or []
+            depois = [x for x in antes if (x.get("nome") or "") != nome]
+            if len(depois) != len(antes):
+                edicao["x_trends"] = depois
+                removidos.append(f"assunto em alta removido: {nome} ({erro})")
+            continue
+        if erro == "trend repetido no X":
+            vistos, novos = set(), []
+            for x in edicao.get("x_trends") or []:
+                n = notas.norm(x.get("nome") or "")
+                if n in vistos:
+                    removidos.append(f"assunto em alta repetido removido: {x.get('nome')}")
+                    continue
+                vistos.add(n)
+                novos.append(x)
+            edicao["x_trends"] = novos
+            continue
+        alvos = _itens_do_erro(erro, itens)
+        if erro.startswith("fato duplicado") and len(alvos) >= 2:
+            alvos = alvos[-1:]
+        frase = _frase_do_erro(erro)
+        if frase is not None and alvos:
+            for it in alvos:
+                if id(it) in tirar_itens:
+                    continue
+                if _tirar_frase(it, frase):
+                    removidos.append(f"frase removida de «{it.get('title')}»: «{frase}»")
+                elif frase.strip().rstrip(".!?") in (it.get("summary") or ""):
+                    # não deu para separar a frase: sai o item inteiro, nunca a frase sem fonte
+                    tirar_itens.add(id(it))
+                    removidos.append(f"item removido: {it.get('title')} (frase sem apoio que não deu para separar)")
+                    continue
+                if reparar.resumo_curto(it):
+                    tirar_itens.add(id(it))
+                    removidos.append(f"item removido: {it.get('title')} (ficou sem frase com fonte depois de tirar frase sem apoio)")
+            continue
+        if alvos:
+            for it in alvos:
+                if id(it) not in tirar_itens:
+                    tirar_itens.add(id(it))
+                    removidos.append(f"item removido: {it.get('title')} ({erro})")
+            continue
+        removidos.append(f"erro sem item identificado, mantido como erro: {erro}")
+    if tirar_itens:
+        edicao["items"] = [it for it in itens if id(it) not in tirar_itens]
+    _refazer_destaques(edicao, cfg)
+    return removidos
+
 def main():
     if "--self-test" in sys.argv:
 
@@ -488,7 +602,35 @@ def main():
     for e in graves:
         print("ERRO " + e)
     print(f"qa: {len(graves)} erros, {len(avisos)} avisos")
-    sys.exit(1 if graves else 0)
+    if graves:
+        # Uma reprovação não derruba a edição: sai só o trecho ou o item reprovado.
+        for _ in range(3):
+            removidos = remover_reprovados(edicao, coleta, cfg, graves)
+            for r in removidos:
+                print("REMOVIDO " + r)
+            ed_path.write_text(json.dumps(edicao, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+            graves = list(reparar.conferir_graves(edicao, cfg))
+            erros, avisos2, metricas = conferir(edicao, coleta, cfg)
+            for e in erros_bloqueantes(erros):
+                if e not in graves:
+                    graves.append(e)
+            if not graves or not removidos or all(r.startswith("erro sem item") for r in removidos):
+                break
+        n = len(edicao.get("items") or [])
+        restantes = [e for e in graves if not _erro_de_quantidade(e)]
+        if n < MINIMO_PUBLICAVEL:
+            restantes.append(f"só {n} notícias depois da conferência (mínimo {MINIMO_PUBLICAVEL})")
+        for e in graves:
+            if _erro_de_quantidade(e) and n >= MINIMO_PUBLICAVEL:
+                print("AVISO quantidade, edição segue com o que sobrou: " + e)
+        for e in restantes:
+            print("ERRO ainda presente depois da limpeza: " + e)
+        print(f"qa depois da limpeza: {n} notícias, {len(restantes)} erros restantes")
+        if restantes:
+            sys.exit(1)
+        print("qa: edição aprovada depois de remover só o que foi reprovado")
+        return
+    sys.exit(0)
 
 
 def _coleta_de_itens(*itens):
@@ -945,6 +1087,25 @@ def _self_test():
     assert any("educacao tem 0/2" in f for f in falhas)
     assert any("ciencia tem 0/2" in f for f in falhas)
     assert "destaque sem item correspondente" in falhas
+
+    # Reprovação tira só a frase ou o item reprovado; a edição sai com o resto.
+    ruim = dict(item_apoio)
+    ed_teste = {"items": [dict(ruim)] + [dict(e) for e in extras], "top": [ruim["id"]]}
+    col_teste = _coleta_de_itens(item_apoio, *extras)
+    erros_t, _, _ = conferir(ed_teste, col_teste)
+    graves_t = erros_bloqueantes(erros_t)
+    assert any("Petrobras" in e for e in graves_t), graves_t
+    rem_t = remover_reprovados(ed_teste, col_teste, {}, graves_t)
+    assert rem_t, "nada foi removido"
+    assert not any("Petrobras" in (it.get("summary") or "") for it in ed_teste["items"]), ed_teste["items"][0]
+    assert len(ed_teste["items"]) >= 7, len(ed_teste["items"])
+    erros_d, _, _ = conferir(ed_teste, col_teste)
+    assert not [e for e in erros_bloqueantes(erros_d) if not _erro_de_quantidade(e)], erros_d
+    ids_t = {it.get("id") for it in ed_teste["items"]}
+    assert all(x in ids_t for x in ed_teste["top"]), ed_teste["top"]
+    # Menos assuntos não derruba a edição: quantidade vira aviso a partir de 2.
+    assert _erro_de_quantidade("só 7 notícias") and _erro_de_quantidade("editoria abaixo do mínimo: rio tem 0/3")
+    assert not _erro_de_quantidade("frase sem manchete de apoio: «x» (y)")
 
     print("qa_edicao: ok")
 
