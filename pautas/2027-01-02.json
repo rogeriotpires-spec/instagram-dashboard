@@ -1,23 +1,23 @@
 {
   "date": "2027-01-02",
   "weekday": "Sáb",
-  "generated": "2027-01-01T19:40:34-03:00",
-  "summary": "Trabalhador sofre queda durante montagem da estrutura para posse de Lula; Fux propõe extinguir turmas do STF e limitar decisões individuais; Lula veta proteção contra bloqueio de verbas em universidades e institutos federais; Mega da Virada 2026 tem sete ganhadores e prêmio de R$ 905 milhões; Lindemberg Alves, condenado pelo assassinato de Eloá Pimentel, é recapturado após descumprir saída temporária; Rio inicia 2027 com quase 40 mil casas sem energia e calor de 40 graus; Defesa Civil e Inmet emitem alertas de tempestade para 21 estados e onda de calor em Niterói.",
+  "generated": "2027-01-02T12:57:34-03:00",
+  "summary": "Fachin quer reunião para mudar regimento interno do STF e limitar decisões monocráticas; EUA e Israel lançam 'mãe de todas as bombas' contra instalações nucleares do Irã; maquiador famoso é encontrado morto em São Paulo; Inmet alerta para tempestades em 21 estados.",
   "agenda": [
     {
       "time": "10h",
-      "text": "Resumo da semana com análise dos resultados nas redes sociais e principais fatos políticos",
+      "text": "Resumo da semana com análise dos principais fatos políticos e internacionais",
       "source": {
-        "name": "Análise interna",
-        "url": "https://bhaz.com.br/noticias/brasil/aposta-de-nova-lima-leva-premio-da-mega-da-virada-2026/"
+        "name": "Jovem Pan",
+        "url": "https://jovempan.com.br/politica/fachin-propoe-reuniao-de-comissao-do-stf-para-discutir-mudancas-no-regimento-interno/"
       }
     },
     {
       "time": "14h",
-      "text": "Opinião sobre política: Fux propõe extinguir turmas do STF e limitar decisões individuais; Lula veta proteção contra bloqueio de verbas em universidades e institutos federais",
+      "text": "Opinião sobre política: Fachin tenta controlar decisões do STF e EUA atacam Irã com bomba poderosa",
       "source": {
-        "name": "Pleno.News e UOL",
-        "url": "https://pleno.news/brasil/politica-nacional/trabalhador-fica-ferido-ao-cair-de-montagem-de-estrutura-da-posse.html"
+        "name": "Pleno.News",
+        "url": "https://pleno.news/mundo/eua-lancaram-mae-de-todas-as-bombas-em-ofensiva-no-ira.html"
       }
     }
   ],
@@ -28,62 +28,157 @@
       "kind": "Resumo da semana",
       "options": [
         {
-          "title": "Análise mostra queda expressiva no engajamento das redes sociais de Rogerio Pires na última semana",
+          "title": "Fachin propõe reunião para mudar regimento interno do STF e limitar decisões monocráticas",
           "tone": "contundente",
-          "fact": "Na semana de 25 a 31/12/2026, oito posts geraram 1,38 milhão de views, 9.697 shares e 1.880 comentários, mas houve queda de até 87% em seguidores novos e 82% no alcance médio diário.",
+          "fact": "O presidente do STF, Edson Fachin, quer reunião com ministros para discutir mudanças no regimento interno que limitem decisões monocráticas e reforcem o colegiado.",
           "sources": [
             {
-              "name": "BHAZ",
-              "url": "https://bhaz.com.br/noticias/brasil/aposta-de-nova-lima-leva-premio-da-mega-da-virada-2026/"
+              "name": "Jovem Pan",
+              "url": "https://jovempan.com.br/politica/fachin-propoe-reuniao-de-comissao-do-stf-para-discutir-mudancas-no-regimento-interno/"
             }
           ],
-          "caption": "A queda no alcance e seguidores preocupa: como reverter esse quadro em 2027?",
+          "caption": "Fachin tenta controlar o STF com mudanças no regimento. Isso vai garantir mais justiça?",
           "risk": "baixo",
-          "risk_note": "Análise de métricas públicas e internas, sem risco de erro.",
+          "risk_note": "Fato oficial, sem acusações.",
           "timeline": {
             "rende": true,
-            "angle": "Análise detalhada do desempenho digital e estratégias para virar o jogo em 2027."
-          },
-          "duration": "60",
-          "hooks": [
-            "Você percebeu menos conteúdo meu no seu feed?",
-            "Quer saber o que vem por aí para mudar isso?"
-          ],
-          "script": "A semana que passou mostrou uma queda preocupante no engajamento das minhas redes sociais: menos seguidores, menos alcance, menos compartilhamentos. Precisamos entender o que está acontecendo e ajustar o discurso para retomar a força. Você também percebeu essa queda? Me conte.",
-          "screen_text": [
-            "Queda de até 87% em seguidores novos",
-            "Alcance médio diário caiu 82%",
-            "Engajamento em alerta"
-          ]
-        },
-        {
-          "title": "Sete apostas acertam as seis dezenas da Mega da Virada e dividem prêmio de R$ 905 milhões",
-          "tone": "contundente",
-          "fact": "Sete apostas dividiram o prêmio de R$ 905 milhões da Mega da Virada 2026, incluindo um bolão de 100 cotas de Nova Lima que faturou R$ 129 milhões.",
-          "sources": [
-            {
-              "name": "BHAZ",
-              "url": "https://bhaz.com.br/noticias/brasil/aposta-de-nova-lima-leva-premio-da-mega-da-virada-2026/"
-            }
-          ],
-          "caption": "Mega da Virada premiou sete sortudos; você conferiu seu bilhete?",
-          "risk": "baixo",
-          "risk_note": "Informação oficial da Caixa Econômica Federal divulgada em veículos confiáveis.",
-          "timeline": {
-            "rende": false,
-            "motivo": "Fato positivo para o público, com curiosidade e dicas para apostas."
+            "angle": "Análise crítica da tentativa de Fachin de controlar decisões do STF, inspirada em Edmund Burke sobre a importância da estabilidade das instituições. Ângulo inspirado em Edmund Burke: A tentativa de Fachin revela o perigo de um Judiciário que quer controlar o próprio funcionamento para ampliar seu poder, ameaçando a estabilidade institucional."
           },
           "duration": "30",
           "hooks": [
-            "Você conferiu seu bilhete da Mega?",
-            "Quer dicas para a próxima aposta?"
+            "Fachin tenta controlar o STF com mudanças no regimento",
+            "O que isso significa para a democracia brasileira?"
           ],
-          "script": "A Mega da Virada 2026 premiou sete apostas, dividindo R$ 905 milhões. Um bolão de Nova Lima levou sozinho R$ 129 milhões. Se você apostou, confira seu bilhete. E se não, fica a dica para 2027. Quem sabe a sorte não vira para você?",
+          "script": "Fachin quer mudar o regimento interno do STF para limitar decisões monocráticas e fortalecer o colegiado. Essa manobra é um claro sinal do ativismo judicial que ameaça a democracia. Vamos analisar o que isso significa para o Brasil e para a liberdade. Você concorda com essa tentativa de controle do STF? Envie sua opinião.",
           "screen_text": [
-            "R$ 905 milhões divididos",
-            "7 apostas ganhadoras",
-            "Bolão de Nova Lima fatura R$ 129 milhões"
-          ]
+            "Fachin quer mudar regimento do STF",
+            "Limitar decisões monocráticas",
+            "Ativismo judicial em foco",
+            "Você concorda?"
+          ],
+          "angulo_conservador": {
+            "modo": "inspiracao",
+            "autor": "Edmund Burke",
+            "comentario": "A tentativa de Fachin revela o perigo de um Judiciário que quer controlar o próprio funcionamento para ampliar seu poder, ameaçando a estabilidade institucional."
+          }
+        },
+        {
+          "title": "EUA e Israel lançam 'mãe de todas as bombas' contra instalações nucleares do Irã",
+          "tone": "contundente",
+          "fact": "Estados Unidos e Israel lançaram ataques aéreos conjuntos contra o Irã usando a GBU-43/B Massive Ordnance Air Blast, a arma convencional mais poderosa do arsenal americano.",
+          "sources": [
+            {
+              "name": "Correio (Bahia)",
+              "url": "https://www.correio24horas.com.br/mundo/eua-lancam-a-mae-de-todas-as-bombas-pela-1-vez-contra-o-ira-0127"
+            }
+          ],
+          "caption": "A mãe de todas as bombas foi usada contra o Irã. Isso vai acabar com a ameaça nuclear?",
+          "risk": "baixo",
+          "risk_note": "Fato confirmado por fontes oficiais.",
+          "timeline": {
+            "rende": true,
+            "angle": "Comentário sobre a ação militar dos EUA e Israel no Oriente Médio, com base na visão realista de Thomas Sowell sobre o fracasso do socialismo e regimes autoritários. Citação: \"O socialismo em geral tem um histórico de fracasso tão evidente que só um intelectual poderia ignorá-lo ou contorná-lo.\" (Thomas Sowell, Coluna \"The Survival of the Left\", Forbes, 8 de setembro, 1997; tradução): O uso da força contra o Irã mostra que regimes autoritários e socialistas fracassam e precisam ser enfrentados com firmeza para garantir a segurança."
+          },
+          "duration": "30",
+          "hooks": [
+            "A maior bomba convencional foi usada contra o Irã",
+            "Isso vai garantir a paz no Oriente Médio?"
+          ],
+          "script": "Os Estados Unidos e Israel usaram a 'mãe de todas as bombas' contra instalações nucleares do Irã, mostrando que não vão tolerar ameaças à segurança internacional. Essa ação é um recado claro contra o regime iraniano e seus aliados. O Brasil precisa acompanhar de perto essa escalada no Oriente Médio. Você acha que essa ofensiva vai garantir a paz? Mande sua opinião.",
+          "screen_text": [
+            "EUA e Israel atacam Irã",
+            "Usam a mãe de todas as bombas",
+            "Mensagem clara contra o regime",
+            "Qual seu palpite?"
+          ],
+          "angulo_conservador": {
+            "modo": "citacao",
+            "citacao_id": "sowell-02",
+            "autor": "Thomas Sowell",
+            "texto": "O socialismo em geral tem um histórico de fracasso tão evidente que só um intelectual poderia ignorá-lo ou contorná-lo.",
+            "obra": "Coluna \"The Survival of the Left\", Forbes, 8 de setembro",
+            "ano": 1997,
+            "traducao": true,
+            "fonte_url": "https://www.forbes.com/forbes/1997/0908/6005128a.html",
+            "comentario": "O uso da força contra o Irã mostra que regimes autoritários e socialistas fracassam e precisam ser enfrentados com firmeza para garantir a segurança."
+          }
+        }
+      ]
+    },
+    {
+      "time": "14h",
+      "type": "i",
+      "kind": "Opinião sobre política",
+      "options": [
+        {
+          "title": "Fachin busca controlar decisões do STF com mudanças no regimento interno",
+          "tone": "contundente",
+          "fact": "Edson Fachin quer reunião com ministros para discutir mudanças no regimento interno do STF, buscando consenso para limitar decisões monocráticas e reforçar o colegiado.",
+          "sources": [
+            {
+              "name": "R7",
+              "url": "https://noticias.r7.com/brasilia/fachin-propoe-reuniao-para-buscar-consenso-sobre-mudancas-no-regimento-do-stf-02012027/"
+            }
+          ],
+          "caption": "Fachin tenta controlar o STF com mudanças no regimento. Isso vai garantir mais justiça?",
+          "risk": "baixo",
+          "risk_note": "Fato oficial, sem acusações.",
+          "timeline": {
+            "rende": true,
+            "angle": "Análise crítica da tentativa de Fachin de controlar decisões do STF, inspirada em Edmund Burke sobre a importância da estabilidade das instituições. Ângulo inspirado em Edmund Burke: A tentativa de Fachin revela o perigo de um Judiciário que quer controlar o próprio funcionamento para ampliar seu poder, ameaçando a estabilidade institucional."
+          },
+          "style": "ilustracao",
+          "art_text": [
+            "Fachin quer controlar decisões do STF",
+            "Mudanças no regimento interno",
+            "Limitar decisões monocráticas",
+            "Siga @rogerrio (Instagram) @rogerrioX (X)"
+          ],
+          "faces": "Edson Fachin, Alexandre de Moraes, Luiz Fux, Kassio Nunes Marques",
+          "prompt": "Crie uma ilustração editorial vertical 4:5 (1080x1350), estilo charge política em HQ / graphic novel, traço de nanquim marcado, hachuras e sombreamento chapado, paleta quente e dessaturada. Aparecem Edson Fachin (presidente do STF) com expressão séria e dedo em riste, Luiz Fux, Alexandre de Moraes e Kassio Nunes Marques ao lado, com semblantes desconfiados, em fundo escuro com textura e o símbolo do STF ao fundo. No alto, texto grande em branco: \"Fachin quer controlar decisões do STF\". Em quadros amarelos, números \"2027\" e \"Regimento Interno\". Embaixo, frase em vermelho sublinhado: \"Limitar decisões monocráticas\". No rodapé, centralizado, em letras pequenas e discretas: \"Siga\" + ícone do Instagram + \"@rogerrio\" + ícone do X + \"@rogerrioX\". Se não puder retratar essas pessoas, use silhuetas reconhecíveis pelo contexto e mantenha o resto da composição.",
+          "angulo_conservador": {
+            "modo": "inspiracao",
+            "autor": "Edmund Burke",
+            "comentario": "A tentativa de Fachin revela o perigo de um Judiciário que quer controlar o próprio funcionamento para ampliar seu poder, ameaçando a estabilidade institucional."
+          }
+        },
+        {
+          "title": "EUA e Israel usam 'mãe de todas as bombas' contra instalações nucleares do Irã",
+          "tone": "contundente",
+          "fact": "Os Estados Unidos e Israel lançaram ataques aéreos conjuntos contra o Irã usando a GBU-43/B Massive Ordnance Air Blast, a arma convencional mais poderosa do arsenal americano.",
+          "sources": [
+            {
+              "name": "Pleno.News",
+              "url": "https://pleno.news/mundo/eua-lancaram-mae-de-todas-as-bombas-em-ofensiva-no-ira.html"
+            }
+          ],
+          "caption": "A maior bomba convencional foi usada contra o Irã. Isso vai garantir a paz?",
+          "risk": "baixo",
+          "risk_note": "Fato confirmado por fontes oficiais.",
+          "timeline": {
+            "rende": true,
+            "angle": "Comentário sobre a ação militar dos EUA e Israel no Oriente Médio, com base na visão realista de Thomas Sowell sobre o fracasso do socialismo e regimes autoritários. Citação: \"O socialismo em geral tem um histórico de fracasso tão evidente que só um intelectual poderia ignorá-lo ou contorná-lo.\" (Thomas Sowell, Coluna \"The Survival of the Left\", Forbes, 8 de setembro, 1997; tradução): O uso da força contra o Irã mostra que regimes autoritários e socialistas fracassam e precisam ser enfrentados com firmeza para garantir a segurança."
+          },
+          "style": "ilustracao",
+          "art_text": [
+            "EUA e Israel atacam o Irã",
+            "Usam a mãe de todas as bombas",
+            "Mensagem clara contra o regime",
+            "Siga @rogerrio (Instagram) @rogerrioX (X)"
+          ],
+          "faces": "Soldados e bombas, mapa do Irã e símbolos militares",
+          "prompt": "Crie uma ilustração editorial vertical 4:5 (1080x1350), estilo charge política em HQ / graphic novel, traço de nanquim marcado, hachuras e sombreamento chapado, paleta quente e dessaturada. Mostre soldados americanos e israelenses em ação, com a bomba MOAB em destaque, fundo com mapa do Irã e símbolos militares. No alto, texto branco: \"EUA e Israel atacam o Irã\". Em quadros vermelhos, números \"2027\" e \"Mãe de Todas as Bombas\". Embaixo, frase em vermelho sublinhado: \"Mensagem clara contra o regime\". No rodapé, centralizado, em letras pequenas e discretas: \"Siga\" + ícone do Instagram + \"@rogerrio\" + ícone do X + \"@rogerrioX\". Se não puder retratar essas pessoas, use silhuetas reconhecíveis pelo contexto e mantenha o resto da composição.",
+          "angulo_conservador": {
+            "modo": "citacao",
+            "citacao_id": "sowell-02",
+            "autor": "Thomas Sowell",
+            "texto": "O socialismo em geral tem um histórico de fracasso tão evidente que só um intelectual poderia ignorá-lo ou contorná-lo.",
+            "obra": "Coluna \"The Survival of the Left\", Forbes, 8 de setembro",
+            "ano": 1997,
+            "traducao": true,
+            "fonte_url": "https://www.forbes.com/forbes/1997/0908/6005128a.html",
+            "comentario": "O uso da força contra o Irã mostra que regimes autoritários e socialistas fracassam e precisam ser enfrentados com firmeza para garantir a segurança."
+          }
         }
       ]
     },
@@ -98,13 +193,13 @@
           "fact": "Enquete para seguidores escolherem temas prioritários para os conteúdos de 2027, com opções como combate à corrupção, segurança pública, economia no bolso e crítica ao governo Lula.",
           "sources": [
             {
-              "name": "BHAZ",
-              "url": "https://bhaz.com.br/noticias/brasil/aposta-de-nova-lima-leva-premio-da-mega-da-virada-2026/"
+              "name": "Jovem Pan",
+              "url": "https://jovempan.com.br/politica/fachin-propoe-reuniao-de-comissao-do-stf-para-discutir-mudancas-no-regimento-interno/"
             }
           ],
-          "caption": "Vote e ajude a definir os temas que vamos aprofundar em 2027. Qual é sua prioridade?",
+          "caption": "Qual tema você quer que eu aborde mais em 2027? Vote e participe!",
           "risk": "baixo",
-          "risk_note": "Interação direta com público, sem risco de erro.",
+          "risk_note": "Enquete sem risco, com tema alinhado à pauta do Rogerio.",
           "timeline": {
             "rende": false,
             "motivo": "Não sustenta artigo agora."
@@ -116,39 +211,13 @@
               "Segurança pública"
             ]
           }
-        },
-        {
-          "title": "Pergunta aberta: O que você espera do Brasil em 2027?",
-          "tone": "contundente",
-          "fact": "Pergunta para seguidores expressarem suas expectativas para o Brasil em 2027, incentivando o debate sobre política, economia e segurança.",
-          "sources": [
-            {
-              "name": "BHAZ",
-              "url": "https://bhaz.com.br/noticias/brasil/aposta-de-nova-lima-leva-premio-da-mega-da-virada-2026/"
-            }
-          ],
-          "caption": "Compartilhe sua opinião e participe do debate sobre o futuro do Brasil.",
-          "risk": "baixo",
-          "risk_note": "Interação direta com público, sem risco de erro.",
-          "timeline": {
-            "rende": false,
-            "motivo": "Não sustenta artigo agora."
-          },
-          "poll": {
-            "question": "O que você espera do Brasil em 2027?",
-            "options": [
-              "Mais segurança e ordem",
-              "Melhora na economia"
-            ]
-          }
         }
       ]
     }
   ],
   "excluidos": [],
   "avisos": [
-    "imagem 'Fux propõe extinguir turmas do STF e limitar decisões individuais para frear ativismo judicial' sem prompt ou art_text",
-    "imagem 'Lula veta proteção contra bloqueio de verbas em universidades e institutos federais' sem prompt ou art_text",
-    "slot 14h sem option válida"
+    "option 'Enquete: Qual tema você quer que eu aborde mais em 2027?' ficou sem fonte válida (url precisa ter vindo dos insumos)",
+    "option 'Pergunta aberta: O que você espera do Brasil em 2027?' ficou sem fonte válida (url precisa ter vindo dos insumos)"
   ]
 }
