@@ -40,6 +40,20 @@ O ângulo conservador fica em 1 ou 2 assuntos. Cada horário, especialmente o da
 """
 
 TOM_FORTE = """
+PADRÃO DE TOM DA PAUTA PUBLICADA. Compare:
+- Morno: "O governo do Rio deve abrir as contas antes de abrir mão de receita pública."
+  Contundente: "O governo do Rio entrega dinheiro público para beneficiar clubes milionários, enquanto o cidadão paga a conta! Até quando a população vai aceitar esse privilégio para poucos?"
+- Morno: "A portaria do MEC exige escrutínio, não aprovação automática."
+  Contundente: "O MEC não pode mandar na educação por portaria, sem satisfações ao Congresso! Júlia Zanatta apresentou um projeto para sustar a norma. O Congresso vai enfrentar o MEC ou vai baixar a cabeça?"
+- Morno: "A morte exige uma resposta firme das autoridades."
+  Contundente: "Mais uma vida destruída pela violência! Basta! A família merece justiça, e a polícia tem que prender quem fez isso e garantir punição sem impunidade. Até quando famílias vão chorar suas vítimas?"
+- Morno: "O Conselho Monetário Nacional deve explicar a mudança."
+  Contundente: "O Conselho Monetário Nacional muda as regras da poupança sem dar explicações a quem trabalha e economiza. O cidadão não é cobaia dos bancos! Até quando vão tratar o dinheiro do trabalhador como se fosse deles?"
+Escreva como um comentarista indignado, com juízo de valor explícito e frases curtas. Cobrar educadamente transparência,
+esclarecimentos ou explicações NÃO é contundente. Não invente fatos: a indignação recai sobre o que a notícia relata.
+Faça isso na legenda, na arte, nos ganchos, no texto de tela, nos slides, no ângulo e na enquete.
+A opinião da enquete deve aparecer na pergunta, e uma das respostas deve tomar o lado conservador com firmeza.
+
 EXIGÊNCIA DE TOM, EM TODAS AS OPTIONS DE TODOS OS HORÁRIOS:
 - A PRIMEIRA frase da legenda, da arte, dos ganchos, do roteiro, da capa e a pergunta da enquete precisam tomar posição,
   com uma afirmação firme e contundente. Só depois vem o fato. Nomeie quem deve ser cobrado quando a fonte mostrar isso.
@@ -367,7 +381,7 @@ manter o estilo e usar o mesmo texto da arte. Carrossel: de 6 a 10 slides. Stori
 Responda {"options": [{"id": "mesmo id", ...cada campo listado em campos_para_reescrever,
 "angulo": "ângulo contundente em uma ou duas frases"}]}.
 Mantenha o tipo de cada campo (texto continua texto, lista continua lista)."""
-        # Primeira reescrita no modelo econômico; se ainda faltar tom, a seguinte vai para o modelo forte.
+        # A reescrita de tom fica com o modelo forte durante a revisão final.
         anterior = getattr(self, "modelo_completo", False)
         if getattr(self, "tom_economico", False):
             self.modelo_completo = False
@@ -454,6 +468,10 @@ Você é o revisor independente e rigoroso da pauta. Avalie cada option.
   inverter o sentido da notícia, acrescentar fato, número, fala ou relação de causa que não esteja na fonte,
   atribuir culpa ou negligência sem apoio na fonte, misturar assuntos diferentes ou afirmar crime sem condenação.
   Opinião forte sobre o fato é permitida. Se não houver fonte coletada, compare com fact.
+- tom_ok também é false quando a legenda, a arte, os slides ou a enquete apenas pedem transparência, esclarecimento ou
+  explicações de forma educada, ou apenas relatam o fato. Exija indignação ou juízo de valor explícito e firme.
+  Exemplo morno: "O governo do Rio deve abrir as contas antes de abrir mão de receita pública." Separe tom de fatos:
+  se o texto for forte mas trouxer um fato sem fonte, marque fatos_ok false e tom_ok true, e explique no motivo.
 - citacao_ok: somente quando houver citacao. Se não houver citacao, use false. Se houver, aplique:
 """ + CRITERIO_CITACAO + """
 - principais: escolha os 1 ou 2 ids dos assuntos mais relevantes do dia, dando preferência aos temas políticos.
@@ -479,7 +497,7 @@ Responda {"options": [{"id": "...", "tom_ok": true, "fatos_ok": true, "citacao_o
             for chave in pendentes:
                 grupos.setdefault(chave.split(".")[0], []).append(chave)
             anteriores = {k: copy.deepcopy(itens[k][2]) for k in pendentes}
-            self.tom_economico = (n == 1)
+            self.tom_economico = False  # Sol reescreve o tom; o Luna ficou morno no ensaio
             for _, grupo in grupos.items():
                 try:
                     falhas.update(self.reescrever_tom(doc, grupo, falhas))
@@ -588,10 +606,10 @@ Responda {"pertinente": true ou false, "fatos_ok": true ou false, "motivo": "exp
         permitidas = [c for c in self.lista if not incompatibilidade(c["id"], o, self.idx) and c["id"] not in recusadas]
         sistema = LINHA + """
 Refaça o ÂNGULO deste tema principal para incluir OBRIGATORIAMENTE uma citação entre aspas da lista verificada.
-Leia a lista inteira e escolha a citação MAIS PERTINENTE ao tema PRINCIPAL desta notícia.""" + "\n" + CRITERIO_CITACAO + """
+Leia a lista inteira e escolha a citação MAIS PERTINENTE ao tema PRINCIPAL desta notícia. Prefira a citação cujo princípio aparece de forma evidente no fato, e não uma frase genérica quando houver outra mais específica.""" + "\n" + CRITERIO_CITACAO + """
 A citação não precisa citar o mesmo assunto. Não devolva a lista sem escolha só porque nenhuma frase cita o mesmo assunto.
 Use somente o id. Não escreva o texto da citação: o sistema copia o texto exato, o autor e a obra da lista.
-O comentário deve ter uma ou duas frases contundentes, mostrando como o princípio da citação se aplica ao fato,
+O comentário deve ter uma ou duas frases contundentes, dizendo explicitamente qual é o princípio da citação e como ele se aplica ao fato,
 sem aspas e sem inventar fatos.
 Responda {"modo": "citacao", "citacao_id": "id", "comentario": "..."}.
 Somente se TODAS as citações da lista forem ligações forçadas neste tema, responda {"modo": "nenhuma", "motivo": "..."}."""
@@ -734,7 +752,7 @@ Escolha UMA citação entre aspas da lista verificada para um dos temas PRINCIPA
 Compare todos os temas enviados com a lista inteira. Dê preferência aos temas com principal true.
 Escolha o par em que o princípio da citação se aplica com mais clareza ao tema.""" + chr(10) + CRITERIO_CITACAO + """
 Não repita uma citação listada em citacoes_recusadas do mesmo tema.
-Envie até 3 pares, do melhor para o pior, para que outro possa entrar se o primeiro for recusado.
+Envie até 3 pares, do melhor para o pior, para que outro possa entrar se o primeiro for recusado. Prefira citações cujo princípio aparece de forma evidente no fato, e não frases genéricas quando houver outras mais específicas.
 O comentário deve ter uma ou duas frases contundentes, mostrando como o princípio se aplica ao fato,
 sem aspas e sem inventar fatos.
 Responda {"pares": [{"id": "id do tema", "citacao_id": "id da citação", "comentario": "..."}]}."""
