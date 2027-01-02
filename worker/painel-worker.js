@@ -19,6 +19,7 @@ const JOBS = {
   programa: "programa.yml",
   analises: "analises.yml",
   quentes: "quentes.yml",
+  manha: "manha.yml",
 };
 // Ações novas não exigem trocar este código: um nome simples (letras, números e hífen)
 // aciona o arquivo .github/workflows/<nome>.yml, se ele existir no repositório.
@@ -30,7 +31,8 @@ const TZ = "America/Sao_Paulo";
 const AGENDAVEIS = {
   noticias: "Edição de notícias (6h)",
   programa: "Pauta do programa",
-  pautas: "Pauta do dia seguinte",
+  pautas: "Pauta do dia",
+  manha: "Manhã: notícias, pauta do dia e programa",
   analises: "Análise por período",
   quentes: "Alerta de pauta quente",
   coleta: "Coleta rápida do Instagram",
@@ -40,8 +42,10 @@ const AGENDAVEIS = {
 const INPUTS_AGENDA = {
   coleta: { agendado: "sim", completa: "false" },
   "coleta-completa": { agendado: "sim", completa: "true" },
+  manha: { agendado: "sim", ensaio: "nao", somente_se_faltar: "nao" },
+  "manha-reserva": { agendado: "sim", ensaio: "nao", somente_se_faltar: "sim" },
 };
-const inputsAgenda = (job) => INPUTS_AGENDA[job] || { agendado: "sim" };
+const inputsAgenda = (job, id) => INPUTS_AGENDA[id] || INPUTS_AGENDA[job] || { agendado: "sim" };
 const JANELA_MIN = 20; // se um tique de 5 em 5 minutos falhar, ainda dispara até 20 minutos depois do horário
 const TODOS_DIAS = [0, 1, 2, 3, 4, 5, 6]; // 0 = domingo
 const UTEIS = [1, 2, 3, 4, 5];
@@ -49,14 +53,13 @@ const UTEIS = [1, 2, 3, 4, 5];
 const PADRAO = [
   { id: "coleta-completa", job: "coleta-completa", hora: "04:20", dias: TODOS_DIAS, ativo: true },
   { id: "coleta-hora", job: "coleta", hora: "00:35", dias: TODOS_DIAS, ativo: true, repetir: 60 },
-  { id: "ed-manha", job: "noticias", hora: "05:00", dias: TODOS_DIAS, ativo: true },
+  { id: "manha", job: "manha", hora: "08:15", dias: UTEIS, ativo: true },
+  { id: "manha-reserva", job: "manha", hora: "09:05", dias: UTEIS, ativo: true },
   { id: "analises", job: "analises", hora: "05:40", dias: TODOS_DIAS, ativo: true },
   { id: "quentes-1", job: "quentes", hora: "08:52", dias: TODOS_DIAS, ativo: true },
-  { id: "programa", job: "programa", hora: "09:15", dias: UTEIS, ativo: true },
   { id: "quentes-2", job: "quentes", hora: "11:52", dias: TODOS_DIAS, ativo: true },
   { id: "quentes-3", job: "quentes", hora: "14:52", dias: TODOS_DIAS, ativo: true },
   { id: "quentes-4", job: "quentes", hora: "17:52", dias: TODOS_DIAS, ativo: true },
-  { id: "pautas", job: "pautas", hora: "19:40", dias: TODOS_DIAS, ativo: true },
 ];
 const agoraSP = (d = new Date()) => {
   const p = new Intl.DateTimeFormat("en-CA", {
@@ -92,10 +95,15 @@ const limparAgenda = (arr) => {
     return out;
   });
 };
+const agendaDaManha = (itens) => {
+  const outros = itens.filter((it) => !["noticias", "pautas", "programa", "manha"].includes(it.job));
+  const manha = PADRAO.filter((it) => it.job === "manha");
+  return [...outros, ...manha];
+};
 const lerAgenda = async (env) => {
   const t = await env.AGENDA.get("config");
   if (!t) return PADRAO;
-  try { return limparAgenda(JSON.parse(t)); } catch (e) { return PADRAO; }
+  try { return agendaDaManha(limparAgenda(JSON.parse(t))); } catch (e) { return PADRAO; }
 };
 const lerLog = async (env) => {
   try { return JSON.parse((await env.AGENDA.get("log")) || "[]"); } catch (e) { return []; }
@@ -117,14 +125,14 @@ const ghx = (env, path, init = {}) =>
     },
   });
 // Dispara o workflow da agenda, sem duplicar se já houver uma geração em andamento.
-const dispararAgendado = async (env, job) => {
+const dispararAgendado = async (env, job, id) => {
   const wf = JOBS[job];
   const r = await ghx(env, `/actions/workflows/${wf}/runs?per_page=1`);
   const last = r.ok ? ((await r.json()).workflow_runs || [])[0] : null;
   if (last && last.status !== "completed" && Date.now() - new Date(last.created_at).getTime() < 60 * 60e3)
     return { ok: true, resultado: "já em andamento, não duplicou" };
   const d = await ghx(env, `/actions/workflows/${wf}/dispatches`, {
-    method: "POST", body: JSON.stringify({ ref: "main", inputs: inputsAgenda(job) }),
+    method: "POST", body: JSON.stringify({ ref: "main", inputs: inputsAgenda(job, id) }),
   });
   if (d.status === 204) return { ok: true, resultado: "disparado" };
   return { ok: false, resultado: `GitHub respondeu ${d.status}: ${(await d.text()).slice(0, 160)}` };
@@ -145,15 +153,15 @@ const rodarAgenda = async (env) => {
   const n = agoraSP();
   for (const it of itens) {
     if (!it.ativo || !it.dias.includes(n.dia) || !JOBS[it.job]) continue;
-    // Notícias automáticas só na edição das 06h. 12h e 19h ficam no botão do painel.
-    if (it.job === "noticias" && (n.min < 5 * 60 || n.min >= 8 * 60)) continue;
+    // Notícias, pauta e programa automáticos só pela cadeia da manhã.
+    if (["noticias", "pautas", "programa"].includes(it.job)) continue;
     const slot = slotAtual(it, n.min);
     if (slot === null) continue;
     const marca = it.repetir ? `${n.data} ${hhmm(slot)}` : n.data;
     if ((await env.AGENDA.get(`ult:${it.id}`)) === marca) continue;
     await env.AGENDA.put(`ult:${it.id}`, marca, { expirationTtl: 172800 }); // marca antes, para nunca disparar duas vezes
     let res;
-    try { res = await dispararAgendado(env, it.job); } catch (e) { res = { ok: false, resultado: "erro: " + String(e).slice(0, 120) }; }
+    try { res = await dispararAgendado(env, it.job, it.id); } catch (e) { res = { ok: false, resultado: "erro: " + String(e).slice(0, 120) }; }
     // a coleta de hora em hora não enche o log (que guarda só 30 linhas); falhas entram sempre
     if (!(it.repetir && res.ok)) await anotar(env, { id: it.id, job: it.job, hora: it.repetir ? hhmm(slot) : it.hora, ok: res.ok, resultado: res.resultado });
   }

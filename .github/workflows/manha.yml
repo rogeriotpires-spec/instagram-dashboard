@@ -1,0 +1,210 @@
+name: Manhã do painel
+
+# Cadeia de segunda a sexta, disparada pelo agendador da Cloudflare.
+# Gera a edição de notícias das 06h, a pauta do próprio dia e a pauta do programa.
+# Se uma etapa falhar, tenta essa etapa mais uma vez antes de desistir.
+on:
+  workflow_dispatch:
+    inputs:
+      agendado:
+        description: "sim = disparo do agendador do painel"
+        required: false
+        default: "nao"
+      ensaio:
+        description: "sim = gera e guarda como artefato, sem publicar"
+        required: false
+        default: "nao"
+        type: choice
+        options: ["nao", "sim"]
+      somente_se_faltar:
+        description: "sim = não refaz o que já foi publicado hoje de manhã"
+        required: false
+        default: "nao"
+        type: choice
+        options: ["nao", "sim"]
+
+permissions:
+  contents: write
+  models: read
+  actions: write
+
+concurrency:
+  group: manha
+  cancel-in-progress: false
+
+jobs:
+  gerar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    env:
+      TZ: America/Sao_Paulo
+      EDICAO_MANHA: sim
+    steps:
+      - uses: actions/checkout@v5
+      - name: Configurar git
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+      - name: Alinhar com a main, exceto no ensaio
+        env:
+          ENSAIO: ${{ github.event.inputs.ensaio }}
+        run: |
+          if [ "$ENSAIO" = "sim" ]; then
+            echo "ensaio: mantém o código da branch escolhida"
+            exit 0
+          fi
+          git pull -q --ff-only origin main || git reset -q --hard origin/main
+      - name: Ver o que já está pronto hoje
+        id: pronto
+        env:
+          SOMENTE: ${{ github.event.inputs.somente_se_faltar }}
+        run: |
+          H=$(date +%F)
+          falta_noticias=1
+          falta_pauta=1
+          falta_programa=1
+          if [ "$SOMENTE" = "sim" ]; then
+            G=$(python3 -c "import json;print(json.load(open('noticias/$H-06h.json')).get('generated',''))" 2>/dev/null || true)
+            [[ "$G" == $H* ]] && falta_noticias=0
+            G=$(python3 -c "import json;print(json.load(open('pautas/$H.json')).get('generated',''))" 2>/dev/null || true)
+            [[ "$G" == $H* ]] && falta_pauta=0
+            G=$(python3 -c "import json;p=json.load(open('programa/$H.json'));n=sum(1 for i in p.get('itens',[]) if not (i.get('avulsa') or i.get('pedido')));print(p.get('generated','') if n>=3 else '')" 2>/dev/null || true)
+            [[ "$G" == $H* ]] && falta_programa=0
+          fi
+          echo "noticias=$falta_noticias" >> "$GITHUB_OUTPUT"
+          echo "pauta=$falta_pauta" >> "$GITHUB_OUTPUT"
+          echo "programa=$falta_programa" >> "$GITHUB_OUTPUT"
+          echo "faltam noticias=$falta_noticias pauta=$falta_pauta programa=$falta_programa"
+      - name: Coletar assuntos em alta
+        run: python3 tools/coleta_trends.py || true
+      - name: Instalar leitor reserva de feed
+        continue-on-error: true
+        run: pip install --quiet "scrapling[fetchers]"
+      - name: Coletar notícias uma vez
+        if: steps.pronto.outputs.noticias == '1' || steps.pronto.outputs.programa == '1'
+        run: python3 tools/coleta_noticias.py 12 > coleta-noticias.json
+      - name: Gerar edição de notícias
+        id: noticias
+        if: steps.pronto.outputs.noticias == '1'
+        continue-on-error: true
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY || secrets.OPENAI_API_AKEY }}
+        run: |
+          set +e
+          python3 tools/editar_com_ia.py coleta-noticias.json
+          ia=$?
+          ED="noticias/$(date +%F)-06h.json"
+          echo "arquivo=$ED" >> "$GITHUB_OUTPUT"
+          if [ "$ia" -eq 0 ]; then
+            python3 tools/qa_edicao.py "$ED" coleta-noticias.json
+            qa=$?
+          else
+            qa=1
+          fi
+          if [ "$ia" -ne 0 ] || [ "$qa" -ne 0 ]; then
+            echo "primeira tentativa da edição falhou; nova tentativa"
+            git restore -- noticias/ || true
+            python3 tools/editar_com_ia.py coleta-noticias.json && python3 tools/qa_edicao.py "$ED" coleta-noticias.json
+            exit $?
+          fi
+      - name: Gerar pauta do dia e pauta do programa
+        id: pautas
+        env:
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY || secrets.OPENAI_API_AKEY }}
+          GITHUB_TOKEN: ${{ github.token }}
+          FAZER_PAUTA: ${{ steps.pronto.outputs.pauta }}
+          FAZER_PROGRAMA: ${{ steps.pronto.outputs.programa }}
+        run: |
+          set +e
+          H=$(date +%F)
+          if [ -f coleta-noticias.json ]; then
+            cp coleta-noticias.json coleta-programa.json
+          fi
+          gerar_pauta() {
+            python3 tools/gerar_pauta.py --data "$H"
+          }
+          gerar_programa() {
+            python3 tools/gerar_programa.py
+          }
+          if [ "$FAZER_PAUTA" = "1" ]; then
+            gerar_pauta > /tmp/pauta.log 2>&1 &
+            pid_pauta=$!
+          fi
+          if [ "$FAZER_PROGRAMA" = "1" ]; then
+            gerar_programa > /tmp/programa.log 2>&1 &
+            pid_programa=$!
+          fi
+          st_pauta=0
+          st_programa=0
+          if [ -n "${pid_pauta:-}" ]; then wait "$pid_pauta" || st_pauta=$?; fi
+          if [ -n "${pid_programa:-}" ]; then wait "$pid_programa" || st_programa=$?; fi
+          if [ "$FAZER_PAUTA" = "1" ] && [ "$st_pauta" -ne 0 ]; then
+            echo "pauta falhou; nova tentativa"
+            if gerar_pauta >> /tmp/pauta.log 2>&1; then st_pauta=0; fi
+          fi
+          if [ "$FAZER_PROGRAMA" = "1" ] && [ "$st_programa" -ne 0 ]; then
+            echo "programa falhou; nova tentativa"
+            gerar_programa >> /tmp/programa.log 2>&1 && st_programa=0 || st_programa=$?
+          fi
+          echo "===== pauta ====="
+          cat /tmp/pauta.log 2>/dev/null || true
+          echo "===== programa ====="
+          cat /tmp/programa.log 2>/dev/null || true
+          echo "pauta=$st_pauta" >> "$GITHUB_OUTPUT"
+          echo "programa=$st_programa" >> "$GITHUB_OUTPUT"
+          if [ "$st_pauta" -ne 0 ] || [ "$st_programa" -ne 0 ]; then exit 1; fi
+      - name: Guardar ensaio
+        if: always() && github.event.inputs.ensaio == 'sim'
+        uses: actions/upload-artifact@v5
+        with:
+          name: manha-ensaio-${{ github.run_id }}
+          path: |
+            noticias/20*.json
+            pautas/*.json
+            programa/*.json
+            coleta-noticias.json
+          if-no-files-found: warn
+          retention-days: 7
+      - name: Publicar o que ficou pronto
+        if: github.event.inputs.ensaio != 'sim'
+        env:
+          NOTICIAS_OK: ${{ steps.noticias.outcome }}
+          PAUTA_ST: ${{ steps.pautas.outputs.pauta }}
+          PROGRAMA_ST: ${{ steps.pautas.outputs.programa }}
+          FAZER_NOTICIAS: ${{ steps.pronto.outputs.noticias }}
+          FAZER_PAUTA: ${{ steps.pronto.outputs.pauta }}
+          FAZER_PROGRAMA: ${{ steps.pronto.outputs.programa }}
+        run: |
+          H=$(date +%F)
+          publicar() {
+            git add "$@"
+            if git diff --cached --quiet; then return 0; fi
+            git commit -m "$MSG"
+            ok=0
+            for i in 1 2 3; do
+              if git pull --rebase origin main && git push origin HEAD:main; then ok=1; break; fi
+              git rebase --abort 2>/dev/null || true
+              sleep $((i * 4))
+            done
+            test "$ok" = 1
+          }
+          if [ "$FAZER_NOTICIAS" = "1" ] && [ "$NOTICIAS_OK" = "success" ]; then
+            MSG="Notícias: edição com IA"
+            publicar noticias/index.json "noticias/$H-06h.json"
+          fi
+          if [ "$FAZER_PAUTA" = "1" ] && [ "$PAUTA_ST" = "0" ] && [ -f "pautas/$H.json" ]; then
+            MSG="Pautas de $(date +%d/%m)"
+            publicar "pautas/$H.json" pautas/index.json
+          fi
+          if [ "$FAZER_PROGRAMA" = "1" ] && [ "$PROGRAMA_ST" = "0" ] && [ -f "programa/$H.json" ]; then
+            MSG="Pauta do programa $(date +%d/%m)"
+            publicar "programa/$H.json" programa/index.json
+            gh workflow run programa-pdf.yml --ref main || true
+          fi
+      - name: Avisar ensaio
+        if: always() && github.event.inputs.ensaio == 'sim'
+        run: echo "::notice::Ensaio da manhã, nada foi publicado."
+      - name: Falhar se alguma parte não ficou pronta
+        if: steps.noticias.outcome == 'failure' || steps.pautas.outcome == 'failure'
+        run: exit 1

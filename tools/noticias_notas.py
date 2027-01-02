@@ -1,3 +1,4 @@
+import os
 """Notas, seção, assimetria e o que fica de fora da edição.
 
 Usado pela redação com IA e pelo fallback de regras, para a conta não mudar
@@ -864,6 +865,9 @@ def id_edicao_da_coleta(coleta, agora):
 
 
 def id_edicao(agora):
+    # A cadeia da manhã grava sempre a edição das 06h, mesmo se a nova tentativa passar das 9h.
+    if os.environ.get("EDICAO_MANHA") == "sim":
+        return agora.strftime("%Y-%m-%d") + "-06h"
     faixa = "06h" if agora.hour < 9 else "12h" if agora.hour < 16 else "19h"
     return agora.strftime("%Y-%m-%d") + "-" + faixa
 

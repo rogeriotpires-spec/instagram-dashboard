@@ -1,4 +1,4 @@
-name: Gerar pauta do dia seguinte
+name: Gerar pauta do dia
 
 on:
   # Horário (19h40 de Brasília) na agenda do painel (Worker da Cloudflare).
@@ -9,7 +9,7 @@ on:
         required: false
         default: "nao"
       data:
-        description: "Opcional. Data da pauta a gerar (AAAA-MM-DD), para refazer um dia específico. Vazio = regra normal (amanhã, ou hoje antes das 6h)."
+        description: "Opcional. Data da pauta a gerar (AAAA-MM-DD), para refazer um dia específico. Vazio = a pauta do próprio dia."
         required: false
         default: ""
       ensaio:
@@ -55,13 +55,13 @@ jobs:
           python3 tools/gerar_pauta.py --self-test
       - name: Coletar os assuntos em alta no X
         run: python3 tools/coleta_trends.py || true
-      - name: Já existe o conteúdo de amanhã?
+      - name: Já existe a pauta de hoje?
         id: chk
         env:
           DATA_PAUTA: ${{ github.event.inputs.data }}
         run: |
-          A=$(date -d tomorrow +%F); H=$(date +%F); G=$(python3 -c "import json;print(json.load(open('pautas/$A.json')).get('generated',''))" 2>/dev/null || true)
-          if [ -z "$DATA_PAUTA" ] && [ "${{ github.event.inputs.agendado }}" = "sim" ] && [[ "$G" == $H* ]] && [[ "${G:11:5}" > "15:00" ]]; then echo "skip=1" >> "$GITHUB_OUTPUT"; echo "::notice::Conteúdo de amanhã já gerado hoje às ${G:11:5} pelo botão; mantido."; fi
+          H=$(date +%F); A=$H; G=$(python3 -c "import json;print(json.load(open('pautas/$A.json')).get('generated',''))" 2>/dev/null || true)
+          if [ -z "$DATA_PAUTA" ] && [ "${{ github.event.inputs.agendado }}" = "sim" ] && [[ "$G" == $H* ]] && [[ "${G:11:5}" > "06:00" ]]; then echo "skip=1" >> "$GITHUB_OUTPUT"; echo "::notice::Pauta de hoje já gerada hoje às ${G:11:5} pelo botão; mantido."; fi
       - name: Gerar pauta com IA
         id: ia
         if: steps.chk.outputs.skip != '1'

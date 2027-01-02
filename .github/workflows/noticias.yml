@@ -13,8 +13,6 @@ on:
         default: "nao"
         type: choice
         options: ["nao", "sim"]
-  schedule:
-    - cron: "5 15,22 * * *"
   push:
     branches: [main]
     paths:
