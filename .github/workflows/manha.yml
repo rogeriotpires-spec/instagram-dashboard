@@ -105,7 +105,14 @@ jobs:
           if [ "$ia" -ne 0 ] || [ "$qa" -ne 0 ]; then
             echo "primeira tentativa da edição falhou; nova tentativa"
             git restore -- noticias/ || true
-            python3 tools/editar_com_ia.py coleta-noticias.json && python3 tools/qa_edicao.py "$ED" coleta-noticias.json
+            if python3 tools/editar_com_ia.py coleta-noticias.json && python3 tools/qa_edicao.py "$ED" coleta-noticias.json; then
+              exit 0
+            fi
+            echo "IA não fechou a edição; tentando o fallback por regras"
+            git restore -- noticias/ || true
+            if ! git ls-files --error-unmatch "$ED" >/dev/null 2>&1; then rm -f -- "$ED"; fi
+            python3 tools/gerar_edicao.py coleta-noticias.json
+            python3 tools/qa_edicao.py "$ED" coleta-noticias.json
             exit $?
           fi
       - name: Gerar pauta do dia e pauta do programa
