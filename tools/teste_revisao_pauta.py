@@ -360,6 +360,31 @@ def self_test():
                 falhas = rev.reescrever_tom(d, [chave])
         assert (chave not in falhas) == aceita, falhas
 
+    # erro factual no próprio fact pode ser corrigido somente quando a conferência apontou erro de fato
+    for permitido in (False, True):
+        d = documento()
+        o = d["slots"][0]["options"][0]
+
+        def corrige(mensagens, **kw):
+            x = json.loads(mensagens[1]["content"])["options"][0]
+            assert bool(x.get("pode_corrigir_title_e_fact")) == permitido
+            resp = {"id": x["id"], "angulo": "Basta de poder sem limites.", "fact": "Fachin quer reunir ministros para discutir limites."}
+            for k in x["campos_para_reescrever"]:
+                resp[k] = o[k]
+            resp["caption"] = "Basta de poder sem limites! Até quando o STF vai decidir sozinho?"
+            return {"options": [resp]}
+
+        with tempfile.TemporaryDirectory() as td:
+            arquivo = Path(td) / "2027-01-02.json"
+            with mock.patch.object(g.modelos_ia, "completar", corrige):
+                rev = REF.Revisao(g, DIA, "x", {"noticias": []}, set(URLS), arquivo)
+                rev.fatos_pendentes = {"0.0"} if permitido else set()
+                falhas = rev.reescrever_tom(d, ["0.0"], {"0.0": "fact com detalhe sem fonte"})
+        assert not falhas, falhas
+        final = d["slots"][0]["options"][0]
+        assert (final["fact"] != o["fact"]) == permitido, final
+        assert final["sources"] == o["sources"]
+
     print("teste_revisao_pauta: ok")
 
 

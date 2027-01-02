@@ -41,6 +41,9 @@ O ângulo conservador fica em 1 ou 2 assuntos. Cada horário, especialmente o da
 
 TOM_FORTE = """
 EXIGÊNCIA DE TOM, EM TODAS AS OPTIONS DE TODOS OS HORÁRIOS:
+A indignação precisa aparecer na legenda inteira, não só na primeira palavra. Depois de trazer o fato, condene o problema
+ou defenda com veemência a posição conservadora. A pergunta final já deve tomar partido, por exemplo "Até quando o
+brasileiro vai pagar por esse abuso?". Não termine com perguntas neutras como "Você apoia isso?" ou "Você condena isso?".
 Escreva como colunista de opinião indignado, falando diretamente ao público conservador.
 Exemplos de legendas reais publicadas no Instagram de Rogerio Pires (use apenas o estilo; não copie os fatos):
 - Lula prometeu acabar com a fome. Não disse com a fome de quem. Olhando para essa turma, parece que a promessa foi cumprida. O problema é que esqueceram de convidar o povo para a mesa.
@@ -168,6 +171,8 @@ def _formato_arte(x):
 REGRA_DESDOBRAMENTO = """
 RETOMADA DE TEMAS: um tema político forte dos últimos dias pode e deve voltar quando a notícia coletada trouxer fato novo,
 em vez de recorrer a temas secundários (serviço, técnico, cotidiano, celebridade, clima). Prefira temas políticos fortes.
+A retomada prioriza temas políticos, judiciais e de segurança pública; um detalhe novo em notícia de serviço não torna
+essa notícia mais importante que um tema político.
 Fato novo é uma decisão, declaração, reação, consequência, número ou detalhe relevante que não apareceu na pauta anterior.
 Compare a notícia coletada com os fatos das pautas anteriores. A option deve começar o relato pelo fato novo e levar
 "desdobramento": "o fato novo, em uma frase". Não vale apenas mudar o título, o ângulo ou a manchete, repetir o mesmo fato
@@ -426,6 +431,8 @@ class Revisao:
                 item["corrigir_sem_perder_a_forca"] = {k: rp[k] for k in campos + ("timeline",) if k in rp}
             if avisos and avisos.get(chave):
                 item["problema_anterior"] = avisos[chave]
+            if chave in getattr(self, "fatos_pendentes", set()):
+                item["pode_corrigir_title_e_fact"] = True
             enviadas.append(item)
         sistema = LINHA + TOM_FORTE + """
 Você é o colunista de opinião de Rogerio Pires. Escreva do ZERO TODAS as options recebidas, a partir de fact e fonte,
@@ -433,6 +440,9 @@ para deixá-las muito contundentes. Os campos enviados vazios só indicam o form
 Se houver corrigir_sem_perder_a_forca, mantenha a indignação daquele texto e corrija apenas o fato apontado em problema_anterior.
 Em imagem, mantenha os selos e assine a arte, e escreva o prompt descrevendo a imagem no estilo informado.
 Mantenha o assunto, os fatos e o formato de cada uma. Não altere title, fact nem sources.
+Exceção: se pode_corrigir_title_e_fact for true e o erro apontado em problema_anterior estiver no title ou no fact,
+devolva também "title" e/ou "fact" corrigidos, estritamente conforme a fonte. Se o erro estiver só nos outros campos,
+não devolva title nem fact. Mantenha o mesmo assunto.
 Não cite autores e não escreva frases entre aspas atribuídas a ninguém.
 Em imagem, art_text deve continuar com a linha "Siga @rogerrio (Instagram) @rogerrioX (X)", e o prompt deve
 manter o estilo e usar o mesmo texto da arte. Carrossel: de 6 a 10 slides. Stories: poll com question e duas respostas em options.
@@ -480,6 +490,14 @@ Mantenha o tipo de cada campo (texto continua texto, lista continua lista)."""
                 normal = g._normalizar_option(novo, tipo, permitidas)
                 normal["title"] = original["title"]
                 normal["fact"] = original["fact"]
+                if chave in getattr(self, "fatos_pendentes", set()):
+                    for campo, limite in (("title", 140), ("fact", 800)):
+                        valor = resp.get(campo)
+                        if isinstance(valor, str) and valor.strip():
+                            valor = g.sem_travessao(valor.strip())
+                            if len(valor) > limite:
+                                raise ValueError("correção de %s longa demais" % campo)
+                            normal[campo] = valor
                 normal["sources"] = copy.deepcopy(original["sources"])
                 contexto = json.dumps([original, self.fonte(original)], ensure_ascii=False)
                 nums_antes = set(re.findall(r"\d+(?:[.,]\d+)*", contexto))
@@ -497,6 +515,22 @@ Mantenha o tipo de cada campo (texto continua texto, lista continua lista)."""
                     )
                 if isinstance(original.get("angulo_conservador"), dict):
                     normal = self.colocar_angulo(normal, original["angulo_conservador"])
+                if normal["title"] != original["title"] or normal["fact"] != original["fact"]:
+                    antes = self.repeticoes(doc) or []
+                    s["options"][oi] = normal
+                    depois = self.repeticoes(doc)
+                    extras = list(depois or [])
+                    for linha in antes:
+                        if linha in extras:
+                            extras.remove(linha)
+                    # Mudar o texto pode fazer uma repetição já existente aparecer com outro título.
+                    # Com os dias anteriores, o verificador publicado ainda aponta qualquer repetição restante.
+                    if depois is None:
+                        s["options"][oi] = original
+                        raise ValueError("não foi possível conferir repetição após corrigir o fato")
+                    if any("no mesmo dia" in l or "excluído" in l for l in extras):
+                        s["options"][oi] = original
+                        raise ValueError("a correção do fato cria repetição: " + "; ".join(extras[:2]))
                 s["options"][oi] = normal
                 feitos.add(chave)
             except self.erros() as e:
@@ -546,10 +580,14 @@ Você é o revisor independente e rigoroso da pauta. Avalie cada option.
   se o texto for forte mas trouxer um fato sem fonte, marque fatos_ok false e tom_ok true, e explique no motivo.
 - citacao_ok: somente quando houver citacao. Se não houver citacao, use false. Se houver, aplique:
 """ + CRITERIO_CITACAO + """
+- Datas: o mês e o ano podem ser deduzidos da data da pauta e da data da edição quando a fonte informa apenas o dia
+  ou o dia da semana. Se a dedução estiver correta no calendário, não a trate como fato inventado.
+- tom_ok também é false quando a pergunta final é neutra ou apenas consulta o público, como "Você apoia...?" ou
+  "Você condena...?". A pergunta deve trazer uma cobrança firme.
 - principais: escolha os 1 ou 2 ids dos assuntos mais relevantes do dia, dando preferência aos temas políticos.
 Responda {"options": [{"id": "...", "tom_ok": true, "fatos_ok": true, "citacao_ok": false, "motivo": "explicação curta"}],
 "principais": ["id", "id"]}."""
-        r = self.ia(sistema, {"options": enviadas}, "pauta_conferencia", max_tokens=3000, temperature=0.0)
+        r = self.ia(sistema, {"data_da_pauta": str(self.dia), "edicao_noticias": self.insumos.get("edicao_quando") or self.insumos.get("edicao_nome"), "options": enviadas}, "pauta_conferencia", max_tokens=3000, temperature=0.0)
         res = {}
         for x in r.get("options") or []:
             if isinstance(x, dict):
@@ -560,6 +598,7 @@ Responda {"options": [{"id": "...", "tom_ok": true, "fatos_ok": true, "citacao_o
     def reforcar_tom(self, doc, tentativas=3):
         falhas = {}
         pendentes = list(self.itens(doc))
+        self.fatos_pendentes = set()
         if getattr(self, "preservar_primeira_versao", False):
             try:
                 res, principais = self.auditar(doc)
@@ -568,6 +607,8 @@ Responda {"options": [{"id": "...", "tom_ok": true, "fatos_ok": true, "citacao_o
                 pendentes = []
                 for chave in self.itens(doc):
                     x = res.get(chave) or {}
+                    if x.get("fatos_ok") is False:
+                        self.fatos_pendentes.add(chave)
                     if x.get("tom_ok") is not True or x.get("fatos_ok") is not True:
                         pendentes.append(chave)
                         falhas[chave] = str(x.get("motivo") or "texto ainda morno ou sem conferência; deixe mais contundente sem inventar fatos")
@@ -606,6 +647,10 @@ Responda {"options": [{"id": "...", "tom_ok": true, "fatos_ok": true, "citacao_o
                 x = res.get(chave) or {}
                 if not hasattr(self, "reparos"):
                     self.reparos = {}
+                if x.get("fatos_ok") is False:
+                    self.fatos_pendentes.add(chave)
+                elif x.get("fatos_ok") is True:
+                    self.fatos_pendentes.discard(chave)
                 if x.get("fatos_ok") is False:
                     s, oi, _ = self.itens(doc)[chave]
                     if chave in anteriores:
