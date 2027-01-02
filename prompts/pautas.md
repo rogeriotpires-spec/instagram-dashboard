@@ -38,3 +38,9 @@ Crie ou altere apenas pautas/AAAA-MM-DD.json e pautas/index.json. Scripts auxili
 4. Grave pautas/AAAA-MM-DD.json (com "generated" em ISO -03:00), inclua a data em pautas/index.json ("days", sem duplicar, ordenada) e valide: python3 -c "import json;p=json.load(open('pautas/ARQUIVO'));assert all(len(s['options'])==2 for s in p['slots'])" e grep sem "—" nem "–".
    Depois rode `python3 tools/repeticao.py pautas/AAAA-MM-DD.json`. Se ele apontar REPETIDO, troque a opção por outro tema (ou, se for desdobramento real, refaça-a em torno do fato novo e preencha "desdobramento") e rode de novo até sair sem erro.
 5. git status (desfaça o que não for permitido), git add só dos dois arquivos, commit "Pautas de DD/MM" e push para main (git pull --rebase origin main antes; repita até 3 vezes se recusado).
+
+## Linha editorial e citações (desde 02/01/2027)
+- A pauta é sempre conservadora e de oposição ao governo Lula, ao PT e aos ministros do STF indicados ou alinhados a eles (especialmente Alexandre de Moraes, Flávio Dino, Gilmar Mendes, Dias Toffoli e Cristiano Zanin). Tom contundente, sem concessões. Os fatos continuam presos às fontes coletadas; a opinião fica no ângulo e na abordagem.
+- Nos 1 ou 2 assuntos mais relevantes do dia, inclua um ângulo inspirado em Olavo de Carvalho, Roberto Campos, Nelson Rodrigues, Edmund Burke, Margaret Thatcher, Ronald Reagan, Roger Scruton, Thomas Sowell ou G. K. Chesterton, no campo "angulo_conservador" da option.
+- Citação só da lista tools/citacoes_conservadoras.json, pelo id, com o texto exato. Se nenhuma couber, use interpretação inspirada no autor, sem aspas e sem atribuir frase. O gerador (tools/citacoes_pauta.py) descarta a option que trouxer texto entre aspas atribuído a esses autores fora da lista.
+- Se um horário ficar sem opção válida, o gerador faz nova tentativa só para aquele horário antes de publicar sem ele.

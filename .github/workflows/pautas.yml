@@ -8,6 +8,10 @@ on:
         description: "sim = disparo do agendador do painel (Worker da Cloudflare); deixe nao no botão"
         required: false
         default: "nao"
+      data:
+        description: "Opcional. Data da pauta a gerar (AAAA-MM-DD), para refazer um dia específico. Vazio = regra normal (amanhã, ou hoje antes das 6h)."
+        required: false
+        default: ""
 
 permissions:
   contents: write
@@ -44,16 +48,25 @@ jobs:
         run: python3 tools/coleta_trends.py || true
       - name: Já existe o conteúdo de amanhã?
         id: chk
+        env:
+          DATA_PAUTA: ${{ github.event.inputs.data }}
         run: |
           A=$(date -d tomorrow +%F); H=$(date +%F); G=$(python3 -c "import json;print(json.load(open('pautas/$A.json')).get('generated',''))" 2>/dev/null || true)
-          if [ "${{ github.event.inputs.agendado }}" = "sim" ] && [[ "$G" == $H* ]] && [[ "${G:11:5}" > "15:00" ]]; then echo "skip=1" >> "$GITHUB_OUTPUT"; echo "::notice::Conteúdo de amanhã já gerado hoje às ${G:11:5} pelo botão; mantido."; fi
+          if [ -z "$DATA_PAUTA" ] && [ "${{ github.event.inputs.agendado }}" = "sim" ] && [[ "$G" == $H* ]] && [[ "${G:11:5}" > "15:00" ]]; then echo "skip=1" >> "$GITHUB_OUTPUT"; echo "::notice::Conteúdo de amanhã já gerado hoje às ${G:11:5} pelo botão; mantido."; fi
       - name: Gerar pauta com IA
         id: ia
         if: steps.chk.outputs.skip != '1'
         env:
           OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY || secrets.OPENAI_API_AKEY }}
           GITHUB_TOKEN: ${{ github.token }}
-        run: python3 tools/gerar_pauta.py
+          DATA_PAUTA: ${{ github.event.inputs.data }}
+        run: |
+          if [ -n "$DATA_PAUTA" ]; then
+            echo "$DATA_PAUTA" | grep -Eq '^[0-9]{4}-[0-9]{2}-[0-9]{2}$' || { echo "::error::data inválida: $DATA_PAUTA"; exit 1; }
+            python3 tools/gerar_pauta.py --data "$DATA_PAUTA"
+          else
+            python3 tools/gerar_pauta.py
+          fi
       - name: Publicar pauta
         if: steps.chk.outputs.skip != '1'
         run: |

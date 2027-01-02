@@ -23,6 +23,7 @@ from pathlib import Path
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import ia_comum as C
 import modelos_ia
+import citacoes_pauta as CIT
 
 ROOT = Path(__file__).resolve().parent.parent
 BRT = timezone(timedelta(hours=-3))
@@ -452,6 +453,9 @@ def carregar_insumos(dia, agora=None):
     }
 
 
+BLOCO_EDITORIAL = '\nLINHA EDITORIAL OBRIGATÓRIA DA PAUTA (vale para todas as options, todos os horários):\n- A pauta é SEMPRE da direita conservadora e de oposição ao governo Lula, ao PT e aos ministros do STF indicados por eles ou alinhados a eles, especialmente Alexandre de Moraes, Flávio Dino, Gilmar Mendes, Dias Toffoli e Cristiano Zanin. Tom contundente, sem concessões ao governo: nada de elogio, alívio, "avanço" ou crédito dado ao governo, ao PT ou a esses ministros.\n- Rigor factual: os FATOS (fact, números, datas, falas) ficam presos ao que está nos insumos. Nunca invente fato, número, data ou fala. A opinião entra no ÂNGULO e na ABORDAGEM: título fiel ao fato, mas texto da arte, ganchos, roteiro, slides, enquete e legenda com a leitura conservadora e crítica.\n- Quando o fato for do governo, do PT ou do STF, mostre o custo para o cidadão, a contradição ou o abuso. Quando o fato for da direita, apresente a proposta ou a posição pelo que ela é, sem ressalvas.\n- Mesmo em tema sem política direta (economia, segurança, cotidiano), procure o efeito das decisões do governo sobre o cidadão, sem inventar ligação que os fatos não mostrem.\n\nÂNGULO DOS GRANDES CONSERVADORES (obrigatório em 1 ou 2 assuntos mais relevantes do dia):\n- Escolha os 1 ou 2 assuntos mais relevantes da pauta e dê a cada um deles um ângulo inspirado em um destes autores: Olavo de Carvalho, Roberto Campos, Nelson Rodrigues, Edmund Burke, Margaret Thatcher, Ronald Reagan, Roger Scruton, Thomas Sowell, G. K. Chesterton.\n- Nessas options, acrescente o campo "angulo_conservador":\n  - com citação: {{"modo": "citacao", "citacao_id": "id da lista abaixo", "autor": "nome do autor", "comentario": "uma ou duas frases ligando a citação ao fato do dia"}}\n  - sem citação que caiba: {{"modo": "inspiracao", "autor": "nome do autor", "comentario": "interpretação inspirada no pensamento do autor, SEM aspas e sem atribuir frase a ele"}}\n- Citação só pode vir da LISTA DE CITAÇÕES VERIFICADAS abaixo, pelo id, copiada com o texto EXATO (em português). Nunca cite de memória, nunca parafraseie dentro de aspas, nunca use frase que não esteja na lista. Se nenhuma citação couber bem, use o modo "inspiracao".\n- Qualquer texto entre aspas atribuído a um desses autores que não esteja na lista com o texto exato faz a option ser descartada.\n- As outras options não precisam do campo.\n\nLISTA DE CITAÇÕES VERIFICADAS (id | autor | texto exato | obra, ano):\n{citacoes}\n'
+
+
 def _prompt_sistema(seguidores):
     voz = _texto(ROOT / "prompts" / "voz-editorial.md")
     estilo = _texto(ROOT / "prompts" / "estilo-imagem.md")
@@ -488,7 +492,7 @@ Cada slot: {{"time": "...", "type": "...", "kind": "...", "options": [option A, 
 - Ignore notícias que sejam claramente moda, novela, horóscopo, celebridade ou lifestyle sem interesse público, mesmo que apareçam na lista.
 - Priorize temas com histórico de bom desempenho: STF, corrupção, economia no bolso, imprensa, eleição, segurança pública, Rio de Janeiro. Um fato forte que também está em alta no X ganha prioridade; um ataque à direita em alta pode virar pauta de resposta com fato.
 - Fontes só no campo sources. No máximo uma atribuição por texto.
-"""
+""" + BLOCO_EDITORIAL.format(citacoes=CIT.lista_para_prompt())
 
 
 def _prompt_usuario(dia, gerado, insumos, aviso=None):
@@ -526,6 +530,91 @@ def _prompt_usuario(dia, gerado, insumos, aviso=None):
         + json.dumps(payload, ensure_ascii=False, indent=2)
         + extra
     )
+
+
+def _prompt_slot(dia, gerado, insumos, esp, motivos, evitar):
+    payload = {
+        "date": dia.isoformat(),
+        "weekday": weekday_de(dia),
+        "generated": gerado,
+        "slot_a_refazer": esp,
+        "motivos_da_reprovacao": motivos,
+        "titulos_ja_usados_na_pauta": evitar,
+        "noticias": insumos["noticias"],
+        "x_trends_da_edicao": insumos["x_trends"],
+        "trends_x_coletados_agora": insumos.get("trends_x"),
+        "pautas_recentes": insumos["pautas_recentes"],
+        "excluidos": insumos["excluidos"],
+    }
+    return (
+        "Um horário da pauta ficou sem nenhuma opção válida e não pode sumir. "
+        "Refaça SOMENTE este horário, com DUAS options novas e completas, corrigindo os motivos abaixo. "
+        "Responda SOMENTE com um objeto JSON {\"slot\": {\"time\": \"...\", \"type\": \"...\", \"kind\": \"...\", \"options\": [option A, option B]}}. "
+        "Para imagem, preencha prompt, art_text, faces e style. Use somente urls dos insumos.\n\n"
+        + json.dumps(payload, ensure_ascii=False, indent=2)
+    )
+
+
+def _motivos_do_slot(problemas, esp):
+    t = str(esp["time"])
+    return [p for p in problemas or [] if t in p] or list(problemas or [])[:6]
+
+
+def _encaixar_slot(doc, novo, slots_esperados):
+    """Coloca o horário recuperado na posição da grade."""
+    ordem = {str(e["time"]): i for i, e in enumerate(slots_esperados)}
+    slots = [s for s in doc.get("slots") or [] if str(s.get("time")) != str(novo.get("time"))]
+    slots.append(novo)
+    slots.sort(key=lambda s: ordem.get(str(s.get("time")), 99))
+    doc["slots"] = slots
+    return doc
+
+
+def _recuperar_slots(doc, dia, gerado, insumos, permitidas, tentativas_por_slot=2):
+    """Nova tentativa só para cada horário que ficou sem opção válida, antes de publicar sem ele."""
+    faltando = slots_faltando(doc, insumos["slots"])
+    if not faltando:
+        return doc
+    problemas = list(doc.get("avisos") or [])
+    for esp in faltando:
+        for n in range(1, tentativas_por_slot + 1):
+            evitar = [o.get("title") for s in doc.get("slots") or [] for o in s.get("options") or []]
+            mensagens = [
+                {"role": "system", "content": _prompt_sistema(insumos.get("seguidores"))},
+                {"role": "user", "content": _prompt_slot(dia, gerado, insumos, esp, _motivos_do_slot(problemas, esp), evitar)},
+            ]
+            try:
+                bruto = modelos_ia.completar(
+                    mensagens, schema_nome="pauta_slot", max_tokens=5000, temperature=0.3, timeout=180,
+                )
+                slot = bruto.get("slot") if isinstance(bruto, dict) and isinstance(bruto.get("slot"), dict) else bruto
+                if isinstance(bruto, dict) and isinstance(bruto.get("slots"), list) and not (isinstance(slot, dict) and slot.get("options")):
+                    slot = next((x for x in bruto["slots"] if isinstance(x, dict) and str(x.get("time")) == str(esp["time"])), slot)
+                if not isinstance(slot, dict):
+                    raise ValueError("a nova tentativa não devolveu um slot")
+                slot = dict(slot, time=esp["time"])
+                parcial = normalizar_pauta(
+                    {"slots": [slot]}, dia, gerado, [esp], permitidas, insumos["excluidos_hoje"],
+                )
+            except (modelos_ia.ModelError, ValueError, TypeError, AttributeError, json.JSONDecodeError) as e:
+                print(f"nova tentativa {n} do horário {esp['time']} falhou: {e}", file=sys.stderr)
+                problemas.append(f"slot {esp['time']}: {e}")
+                continue
+            novos = parcial.get("slots") or []
+            if novos and novos[0].get("options"):
+                _encaixar_slot(doc, novos[0], insumos["slots"])
+                print(f"horário {esp['time']} recuperado na nova tentativa {n}", file=sys.stderr)
+                break
+            problemas.extend(parcial.get("avisos") or [])
+    ainda = slots_faltando(doc, insumos["slots"])
+    avisos = [a for a in doc.get("avisos") or [] if "sem option válida" not in a and "não veio na resposta" not in a]
+    for e in ainda:
+        avisos.append(f"slot {e['time']} sem option válida mesmo após nova tentativa")
+    if avisos:
+        doc["avisos"] = avisos[:10]
+    else:
+        doc.pop("avisos", None)
+    return doc
 
 
 def _filtrar_fontes(sources, permitidas):
@@ -706,7 +795,53 @@ def _normalizar_option(opt, tipo, permitidas):
         raise ValueError(f"tipo de slot desconhecido: {tipo}")
     if not out.get("caption"):
         raise ValueError(f"option '{title}' sem caption")
+    if isinstance(opt.get("angulo_conservador"), dict):
+        out["angulo_conservador"] = opt["angulo_conservador"]
+    # citação de conservador fora da lista verificada, ou com texto diferente, derruba só esta option
+    CIT.aplicar_angulo(out)
     return out
+
+
+def _casar_slots(slots_esperados, slots_in):
+    """Liga cada horário da grade ao slot devolvido pela IA com o mesmo horário.
+
+    Antes a ligação era só pela posição: se a IA pulasse ou trocasse um horário,
+    os seguintes andavam uma casa e um horário podia sumir. Sem horário igual,
+    usa a posição, como antes.
+    """
+    def chave(t):
+        return str(t or "").strip().lower().replace(" ", "")
+
+    usados = set()
+    pares = []
+    for esp in slots_esperados:
+        achado = None
+        for i, s in enumerate(slots_in):
+            if i in usados or not isinstance(s, dict):
+                continue
+            if chave(s.get("time")) and chave(s.get("time")) == chave(esp["time"]):
+                achado = i
+                break
+        if achado is not None:
+            usados.add(achado)
+        pares.append(achado)
+    horarios = {chave(e["time"]) for e in slots_esperados}
+    for k, esp in enumerate(slots_esperados):
+        if pares[k] is not None:
+            continue
+        if k < len(slots_in) and k not in usados:
+            s = slots_in[k]
+            # não rouba pela posição um slot que diz ser de outro horário da grade
+            if isinstance(s, dict) and chave(s.get("time")) in horarios and chave(s.get("time")) != chave(esp["time"]):
+                continue
+            pares[k] = k
+            usados.add(k)
+    return [(esp, slots_in[i] if i is not None else None) for esp, i in zip(slots_esperados, pares)]
+
+
+def slots_faltando(doc, slots_esperados):
+    presentes = {str(s.get("time")) for s in (doc or {}).get("slots") or [] if s.get("options")}
+    return [e for e in slots_esperados if str(e["time"]) not in presentes]
 
 
 def normalizar_pauta(bruto, dia, gerado, slots_esperados, permitidas, excluidos_hoje):
@@ -720,7 +855,10 @@ def normalizar_pauta(bruto, dia, gerado, slots_esperados, permitidas, excluidos_
     if len(slots_in) != len(slots_esperados):
         print(f"aviso: esperava {len(slots_esperados)} slots, veio {len(slots_in)}; sigo com os que vieram", file=sys.stderr)
     slots, problemas = [], []
-    for esp, s in zip(slots_esperados, slots_in):
+    for esp, s in _casar_slots(slots_esperados, slots_in):
+        if s is None:
+            problemas.append(f"slot {esp['time']} não veio na resposta")
+            continue
         if not isinstance(s, dict):
             problemas.append(f"slot {esp['time']} inválido")
             continue
@@ -871,6 +1009,9 @@ def gerar(dia=None, agora=None):
         aviso = "O verificador de repetição recusou a pauta:\n" + texto
         print(f"tentativa {tentativa}: repetição\n{texto}", file=sys.stderr)
     if melhor is not None:
+        # três tentativas sem pauta perfeita: antes de publicar sem um horário, tenta de novo só aquele horário
+        if slots_faltando(melhor, insumos["slots"]):
+            melhor = _recuperar_slots(melhor, dia, gerado, insumos, permitidas)
         # três tentativas sem pauta perfeita: publica a melhor versão válida, com aviso
         _gravar(melhor, arquivo)
         atualizar_index(dia)
@@ -1033,6 +1174,98 @@ def _self_test():
     plano = {"week_plan": [["Sex", [["r", "8h", "tema velho"], ["s", "Noite", "enquete"]]]]}
     sl = slots_do_plano(plano, datetime(2026, 11, 20).date())
     assert [s["type"] for s in sl] == ["r", "s"] and sl[0]["time"] == "8h"
+
+
+    # --- linha editorial, citações e horários que somem ---
+    sab = [
+        {"time": "10h", "type": "r", "kind": "Resumo"},
+        {"time": "14h", "type": "i", "kind": "Opinião"},
+        {"time": "Noite", "type": "s", "kind": "Stories"},
+    ]
+    opt_i = {
+        "title": "Lula veta proteção contra bloqueio de verbas",
+        "tone": "contundente",
+        "fact": "O presidente vetou o trecho aprovado pelo Congresso.",
+        "sources": [{"name": "Exemplo", "url": "https://exemplo.com/materia"}],
+        "caption": "O veto protege quem?",
+        "risk": "baixo",
+        "risk_note": "Ato oficial.",
+        "timeline": {"rende": False, "motivo": "Tema pontual."},
+        "style": "ilustracao",
+        "faces": "Lula",
+        "art_text": ["Veto"],
+        "prompt": "Ilustração.",
+    }
+    opt_s = {
+        "title": "Enquete sobre 2027",
+        "tone": "sóbrio",
+        "fact": "O ano começa com o Congresso em recesso.",
+        "sources": [{"name": "Exemplo", "url": "https://exemplo.com/materia"}],
+        "caption": "Qual tema você quer mais?",
+        "risk": "baixo",
+        "risk_note": "Enquete.",
+        "timeline": {"rende": False, "motivo": "Interação."},
+        "poll": {"question": "Qual tema?", "options": ["STF", "Economia"]},
+    }
+    dia_s = datetime(2027, 1, 2).date()
+    ger = "2027-01-01T19:40:00-03:00"
+    # a IA pula o 10h e manda 14h e Noite: antes, o 14h era lido como 10h e o Noite sumia
+    pulou = {"slots": [
+        {"time": "14h", "type": "i", "options": [opt_i, dict(opt_i, title="Outra imagem")]},
+        {"time": "Noite", "type": "s", "options": [opt_s, dict(opt_s, title="Outra enquete")]},
+    ]}
+    d_p = normalizar_pauta(pulou, dia_s, ger, sab, permitidas, [])
+    assert [x["time"] for x in d_p["slots"]] == ["14h", "Noite"], d_p["slots"]
+    assert [x["time"] for x in slots_faltando(d_p, sab)] == ["10h"]
+    # caso de 02/01: as duas imagens das 14h sem prompt ou art_text derrubam o horário
+    sem_img = json.loads(json.dumps(opt_i))
+    sem_img.pop("prompt")
+    caso = {"slots": [
+        {"time": "10h", "type": "r", "options": [opt_r, dict(opt_r, title="Outro reel")]},
+        {"time": "14h", "type": "i", "options": [sem_img, dict(sem_img, title="Outra sem prompt")]},
+        {"time": "Noite", "type": "s", "options": [opt_s]},
+    ]}
+    d_c = normalizar_pauta(caso, dia_s, ger, sab, permitidas, [])
+    assert [x["time"] for x in slots_faltando(d_c, sab)] == ["14h"], d_c.get("avisos")
+    # nova tentativa só das 14h recupera o horário, na posição certa
+    chamadas = []
+    original = modelos_ia.completar
+    def falso_ok(mensagens, **kw):
+        chamadas.append(mensagens[1]["content"])
+        return {"slot": {"time": "14h", "type": "i", "options": [opt_i, dict(opt_i, title="Imagem refeita")]}}
+    modelos_ia.completar = falso_ok
+    try:
+        ins = {"slots": sab, "noticias": [], "x_trends": [], "pautas_recentes": [], "excluidos": [], "excluidos_hoje": [], "seguidores": None}
+        d_r = _recuperar_slots(json.loads(json.dumps(d_c)), dia_s, ger, ins, permitidas)
+    finally:
+        modelos_ia.completar = original
+    assert len(chamadas) == 1 and "14h" in chamadas[0]
+    assert [x["time"] for x in d_r["slots"]] == ["10h", "14h", "Noite"], d_r["slots"]
+    assert not slots_faltando(d_r, sab)
+    assert not any("sem option válida" in a for a in d_r.get("avisos") or [])
+    # se a nova tentativa também falha, a pauta sai sem o horário, com aviso, sem derrubar o resto
+    def falso_ruim(mensagens, **kw):
+        return {"slot": {"time": "14h", "options": [sem_img]}}
+    modelos_ia.completar = falso_ruim
+    try:
+        d_f = _recuperar_slots(json.loads(json.dumps(d_c)), dia_s, ger, ins, permitidas)
+    finally:
+        modelos_ia.completar = original
+    assert [x["time"] for x in d_f["slots"]] == ["10h", "Noite"]
+    assert any("14h sem option válida mesmo após nova tentativa" in a for a in d_f["avisos"]), d_f["avisos"]
+    # citação fora da lista derruba só a option; citação da lista aparece no ângulo mostrado no site
+    ruim_cit = dict(opt_r, script="Como disse Thatcher, \"o socialismo acaba quando acaba o dinheiro dos outros\". Roteiro.")
+    try:
+        _normalizar_option(ruim_cit, "r", permitidas)
+        raise SystemExit("deveria recusar citação fora da lista")
+    except ValueError as e:
+        assert "não está na lista" in str(e), e
+    boa_cit = dict(opt_r, angulo_conservador={"modo": "citacao", "citacao_id": "reagan-01", "comentario": "O governo cresce e o cidadão paga."})
+    o_cit = _normalizar_option(boa_cit, "r", permitidas)
+    assert "Citação: \"Nesta presente crise" in o_cit["timeline"]["motivo"], o_cit["timeline"]
+    assert o_cit["angulo_conservador"]["autor"] == "Ronald Reagan"
+    sistema = _prompt_sistema(None)
+    assert "LINHA EDITORIAL OBRIGATÓRIA" in sistema and "nelson-01" in sistema and "Alexandre de Moraes" in sistema
 
     print("gerar_pauta: ok")
 
