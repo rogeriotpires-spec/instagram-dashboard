@@ -3,6 +3,7 @@ from __future__ import annotations
 
 import copy
 import json
+import os
 import re
 import sys
 import unicodedata
@@ -78,6 +79,21 @@ def incompatibilidade(cid, o, idx):
     return ""
 
 
+EXTRA_FATOS = """
+- Cada option trata de UM só assunto. Não junte duas notícias diferentes na mesma option. Todas as options do dia
+  devem ter assuntos diferentes, inclusive A e B do mesmo horário.
+- Nunca inverta o sentido da notícia. Se a fonte diz que Fachin quer discutir limites às decisões monocráticas,
+  não escreva que ele quer ampliar essas decisões. A crítica pode ser cobrar que o limite seja aprovado e valha para todos.
+- Não atribua culpa, negligência ou causa a ninguém sem apoio na fonte. Em doença, morte ou alerta do tempo,
+  não afirme que o governo, o Estado ou a saúde pública causaram o caso se a fonte não disser isso.
+  Prefira trocar notícias de celebridades, saúde pessoal, clima e serviço por notícias políticas, judiciais,
+  econômicas ou de segurança pública ainda não usadas.
+- Em notícia internacional, mantenha a leitura conservadora: critique regimes autoritários e o terrorismo,
+  e não trate como problema a defesa da liberdade. Não invente ligação com Lula ou com o governo brasileiro.
+"""
+LINHA = LINHA.rstrip("\n") + "\n" + EXTRA_FATOS
+
+
 class Revisao:
     def __init__(self, g, dia, gerado, insumos, permitidas, arquivo):
         self.g = g
@@ -90,6 +106,21 @@ class Revisao:
         self.idx = CIT.por_id(self.lista)
 
     def ia(self, sistema, dados, nome, max_tokens=5000, temperature=0.3):
+        # A conferência final usa o modelo completo, mais fiel às fontes, e depois restaura o ambiente.
+        anteriores = {k: os.environ.get(k) for k in ("OPENAI_MODEL", "GITHUB_MODELS_MODEL")}
+        if getattr(self, "modelo_completo", False):
+            os.environ["OPENAI_MODEL"] = "gpt-4.1"
+            os.environ["GITHUB_MODELS_MODEL"] = "openai/gpt-4.1"
+        try:
+            return self._ia(sistema, dados, nome, max_tokens, temperature)
+        finally:
+            for k, v in anteriores.items():
+                if v is None:
+                    os.environ.pop(k, None)
+                else:
+                    os.environ[k] = v
+
+    def _ia(self, sistema, dados, nome, max_tokens=5000, temperature=0.3):
         r = self.g.modelos_ia.completar(
             [
                 {"role": "system", "content": sistema + "\nResponda SOMENTE com um objeto JSON válido."},
@@ -231,6 +262,10 @@ class Revisao:
                     candidatos = []
                     for op in opcoes:
                         try:
+                            if esp["type"] == "i":
+                                op = copy.deepcopy(g._desembrulhar_option(op))
+                                if isinstance(op, dict):
+                                    self._completar_imagem(op)
                             candidatos.append(g._normalizar_option(op, esp["type"], self.permitidas))
                         except ERROS_EXTRA as e:
                             motivos.append(str(e))
@@ -266,79 +301,6 @@ class Revisao:
             doc.setdefault("avisos", []).append("slot 14h com apenas 1 opção mesmo após nova tentativa")
             g._gravar(doc, self.arquivo)
         return doc
-
-    # ---------- tom ----------
-    def itens(self, doc):
-        out = {}
-        for si, s in enumerate(doc.get("slots") or []):
-            for oi, o in enumerate(s.get("options") or []):
-                out["%d.%d" % (si, oi)] = (s, oi, o)
-        return out
-
-    def reescrever_tom(self, slot, opcoes, avisos=None):
-        g = self.g
-        tipo = slot.get("type")
-        campos = CAMPOS.get(tipo, ("caption",))
-        enviadas = []
-        for chave, o in opcoes.items():
-            b = self.base(o)
-            item = {"id": chave, "title": b.get("title"), "fact": b.get("fact"), "fonte": self.fonte(b)}
-            for k in campos + ("timeline", "duration", "risk_note", "style"):
-                if k in b:
-                    item[k] = b[k]
-            if avisos and avisos.get(chave):
-                item["problema_anterior"] = avisos[chave]
-            enviadas.append(item)
-        sistema = LINHA + """
-Você revisa a pauta de Rogerio Pires. Reescreva TODAS as options recebidas para deixá-las contundentes.
-Mantenha o assunto, os fatos e o formato de cada uma. Não altere title, fact nem sources.
-Não cite autores e não escreva frases entre aspas atribuídas a ninguém. Não inclua citação de conservadores.
-Em imagem, art_text deve continuar com a linha "Siga @rogerrio (Instagram) @rogerrioX (X)", e o prompt deve
-manter o estilo e usar o mesmo texto da arte. Em carrossel, de 6 a 10 slides. Em stories, poll com question e duas answers em options.
-Responda {"options": [{"id": "mesmo id", "caption": "...", ...somente os campos recebidos entre caption, hooks, script,
-screen_text, slides, art_text, prompt, poll, "angulo": "ângulo contundente em uma ou duas frases"}]}.
-Mantenha o tipo de cada campo (texto continua texto, lista continua lista)."""
-        r = self.ia(sistema, {"horario": slot.get("time"), "tipo": tipo, "options": enviadas}, "pauta_tom", max_tokens=6000)
-        respostas = r.get("options") or []
-        for resp in respostas if isinstance(respostas, list) else []:
-            if not isinstance(resp, dict):
-                continue
-            chave = str(resp.get("id"))
-            if chave not in opcoes:
-                continue
-            original = opcoes[chave]
-            try:
-                novo = self.base(original)
-                for k in campos:
-                    if k in resp and resp[k]:
-                        if k in original and original[k] and not isinstance(resp[k], type(original[k])):
-                            raise ValueError("campo %s mudou de formato" % k)
-                        novo[k] = resp[k]
-                ang = resp.get("angulo")
-                if not isinstance(ang, str) or not ang.strip():
-                    raise ValueError("revisão sem ângulo")
-                tl = novo.get("timeline") or {"rende": False}
-                if tl.get("rende"):
-                    novo["timeline"] = {"rende": True, "angle": ang.strip()}
-                else:
-                    novo["timeline"] = {"rende": False, "motivo": g.sem_travessao(ang.strip())}
-                novo["tone"] = "contundente"
-                permitidas = {s.get("url") for s in original.get("sources") or [] if isinstance(s, dict)}
-                normal = g._normalizar_option(novo, tipo, permitidas)
-                normal["title"] = original["title"]
-                normal["fact"] = original["fact"]
-                normal["sources"] = copy.deepcopy(original["sources"])
-                contexto = json.dumps([original, self.fonte(original)], ensure_ascii=False)
-                nums_antes = set(re.findall(r"\d+(?:[.,]\d+)*", contexto))
-                nums_depois = set(re.findall(r"\d+(?:[.,]\d+)*", json.dumps(normal, ensure_ascii=False)))
-                if nums_depois - nums_antes:
-                    raise ValueError("a reescrita trouxe números que não estavam no material: %s" % ", ".join(sorted(nums_depois - nums_antes)))
-                if isinstance(original.get("angulo_conservador"), dict):
-                    normal = self.colocar_angulo(normal, original["angulo_conservador"])
-                _, oi, _ = self._pos  # substituído abaixo
-            except self.erros() as e:
-                pass
-        return
 
     # ---------- tom ----------
     def itens(self, doc):
@@ -452,8 +414,10 @@ Você é o revisor independente e rigoroso da pauta. Avalie cada option.
 - tom_ok: true somente se a legenda E o conteúdo principal (roteiro, arte, slides ou enquete) forem claramente
   contundentes e conservadores. Texto informativo, neutro, equilibrado entre os dois lados ou que dá crédito
   ao governo, ao PT ou aos ministros alinhados é tom_ok false. Ignore o rótulo "tone".
-- fatos_ok: false se o texto acrescentar fato, número, fala ou relação de causa que não esteja em title, fact ou fonte,
-  ou afirmar crime sem condenação. Opinião forte sobre o fato é permitida.
+- fatos_ok: compare com a FONTE coletada (campo fonte). false se title, fact ou qualquer outro texto contradisser a fonte,
+  inverter o sentido da notícia, acrescentar fato, número, fala ou relação de causa que não esteja na fonte,
+  atribuir culpa ou negligência sem apoio na fonte, misturar assuntos diferentes ou afirmar crime sem condenação.
+  Opinião forte sobre o fato é permitida. Se não houver fonte coletada, compare com fact.
 - citacao_ok: somente quando houver citacao. true apenas se o assunto central da citação for diretamente o mesmo
   assunto da notícia, sem precisar de uma cadeia de suposições. Exemplo de ligação fraca, que deve ser false:
   usar a frase de Thomas Sowell sobre o fracasso do socialismo numa notícia sobre ataque dos EUA e de Israel ao Irã.
@@ -710,8 +674,141 @@ Somente se NENHUMA citação da lista tiver ligação real com este tema, respon
                 s["options"][oi] = self.tirar_angulo(o)
         return doc
 
+    # ---------- correção de fatos e escolha dos temas ----------
+    def corrigir_temas(self, doc, tentativas=2):
+        """Compara a pauta com as notícias coletadas e troca ou corrige opções com erro, repetição ou tema secundário."""
+        noticias = self.insumos.get("noticias") or []
+        if not noticias:
+            return doc
+        g = self.g
+        estilo = g._texto(g.ROOT / "prompts" / "estilo-imagem.md")
+        for n in range(1, tentativas + 1):
+            itens = self.itens(doc)
+            obrigatorias = {}
+            chaves = list(itens)
+            for i, a in enumerate(chaves):
+                for b in chaves[i + 1:]:
+                    if self.parecidos(itens[a][2], itens[b][2]):
+                        obrigatorias[b] = "repete o assunto de outra option do dia; troque por outro assunto"
+            atuais = []
+            for chave, (s, _, o) in itens.items():
+                item = {"id": chave, "horario": s.get("time"), "tipo": s.get("type"), "fonte_coletada": self.fonte(o)}
+                for k in ("title", "fact", "sources") + CAMPOS.get(s.get("type"), ("caption",)) + ("timeline",):
+                    if k in o:
+                        item[k] = o[k]
+                if chave in obrigatorias:
+                    item["troca_obrigatoria"] = obrigatorias[chave]
+                atuais.append(item)
+            usados = []
+            for rp in (self.insumos.get("pautas_recentes") or [])[:3]:
+                if isinstance(rp, dict):
+                    usados.extend(str(x.get("title")) for x in rp.get("opcoes") or [] if isinstance(x, dict) and x.get("title"))
+            sistema = LINHA + """
+Você é o revisor de fatos da pauta. Compare cada option APENAS com as notícias coletadas.
+Devolva uma option completa nova para substituir cada option que:
+1) contradiga a fonte, inverta o sentido, acrescente fato ou atribua culpa ou causa sem apoio na fonte;
+2) misture dois assuntos;
+3) repita outro assunto do mesmo dia, inclusive no mesmo horário, ou dos dias anteriores;
+4) trate de celebridade, doença, clima ou serviço, quando houver notícia política, do STF, econômica ou de segurança
+   pública ainda não usada. Troque essas por notícias políticas.
+Se o assunto for bom, corrija mantendo o mesmo assunto. Caso contrário, use outra notícia coletada ainda não usada.
+Preserve as options que estão corretas. Planeje todas as trocas juntas para não criar repetição.
+Responda {"trocas": [{"id": "id da option", "motivo": "...", "option": {option completa}}]}.
+A option completa tem: title, tone ("contundente"), fact, sources [{"name": "...", "url": "..."}] (somente urls coletadas),
+caption, risk ("baixo", "médio" ou "alto"), risk_note, timeline {"rende": true, "angle": "..."}.
+Conforme o tipo do horário: r = duration, hooks (2), script, screen_text (2 a 4); i = style, art_text (lista),
+faces (texto), prompt; c = slides (6 a 10); s = poll {"question": "...", "options": ["...", "..."]}.
+Todos os campos do tipo são obrigatórios. Não escreva citações de autores conservadores.
+""" + "\nESTILO DAS IMAGENS:\n" + estilo
+            try:
+                r = self.ia(sistema, {
+                    "pauta": atuais,
+                    "noticias_coletadas": noticias,
+                    "temas_dos_dias_anteriores": usados,
+                    "excluidos": self.insumos.get("excluidos") or [],
+                }, "pauta_corrigir_temas", max_tokens=8000, temperature=0.2)
+            except self.erros() as e:
+                print("correção de temas falhou na tentativa %d: %s" % (n, e), file=sys.stderr)
+                continue
+            falhou = False
+            atendidas = set()
+            trocas = r.get("trocas") or []
+            for t in trocas if isinstance(trocas, list) else []:
+                if not isinstance(t, dict):
+                    continue
+                chave = str(t.get("id"))
+                if chave not in self.itens(doc):
+                    continue
+                s, oi, original = self.itens(doc)[chave]
+                try:
+                    bruta = t.get("option")
+                    if not isinstance(bruta, dict):
+                        raise ValueError("troca sem option")
+                    bruta = copy.deepcopy(bruta)
+                    bruta.pop("angulo_conservador", None)
+                    if s.get("type") == "i":
+                        self._completar_imagem(bruta)
+                    nova = g._normalizar_option(bruta, s["type"], self.permitidas)
+                    for k2, (_, _, outra) in self.itens(doc).items():
+                        if k2 != chave and self.parecidos(nova, outra):
+                            raise ValueError("a troca repete '%s'" % outra.get("title"))
+                    antes = self.repeticoes(doc) or []
+                    s["options"][oi] = nova
+                    depois = self.repeticoes(doc)
+                    extras = list(depois or [])
+                    for l in antes:
+                        if l in extras:
+                            extras.remove(l)
+                    if depois is None or extras:
+                        s["options"][oi] = original
+                        raise ValueError("a troca cria repetição: " + "; ".join(extras[:2]))
+                    atendidas.add(chave)
+                    print("option corrigida em %s: '%s' -> '%s' (%s)" % (
+                        s.get("time"), original.get("title"), nova.get("title"), str(t.get("motivo") or "")[:200]
+                    ), file=sys.stderr)
+                except self.erros() as e:
+                    falhou = True
+                    print("troca recusada em %s: %s" % (original.get("title"), e), file=sys.stderr)
+            if any(k not in atendidas for k in obrigatorias):
+                falhou = True
+            if not falhou:
+                break
+        self._gravar_doc(doc)
+        return doc
+
+    def _gravar_doc(self, doc):
+        self.g._gravar(doc, self.arquivo)
+
+    def _completar_imagem(self, o):
+        """Se a IA não enviou a arte ou o prompt da imagem, monta um cartaz simples com o título."""
+        titulo = str(o.get("title") or "").strip()
+        if not titulo:
+            return
+        assinatura = "Siga @rogerrio (Instagram) @rogerrioX (X)"
+        if not o.get("art_text"):
+            o["art_text"] = [titulo, assinatura]
+        if not o.get("prompt"):
+            textos = o["art_text"] if isinstance(o["art_text"], list) else [str(o["art_text"])]
+            principal = [str(x) for x in textos if "Siga @rogerrio" not in str(x)]
+            o["style"] = "cartaz"
+            o["faces"] = ""
+            o["prompt"] = (
+                "Crie um cartaz de texto vertical 4:5 (1080x1350), fundo escuro com textura, letras grandes "
+                "condensadas em branco e vermelho. Texto exato: " + " / ".join("'" + x.replace('"', "'") + "'" for x in principal)
+                + ". No rodapé, centralizado, em letras pequenas e discretas: 'Siga' + ícone do Instagram + '@rogerrio'"
+                + " + ícone do X + '@rogerrioX'."
+            )
+
     def executar(self, doc):
-        self.completar_14h(doc)
+        self.modelo_completo = True
+        try:
+            self.completar_14h(doc)
+            self.corrigir_temas(doc)
+            return self._executar_resto(doc)
+        finally:
+            self.modelo_completo = False
+
+    def _executar_resto(self, doc):
         self.reforcar_tom(doc)
         self.garantir_citacao(doc)
         # última conferência: nenhuma citação fora da lista vai para publicação
