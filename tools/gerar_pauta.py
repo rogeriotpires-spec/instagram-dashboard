@@ -454,7 +454,7 @@ def carregar_insumos(dia, agora=None):
     }
 
 
-BLOCO_EDITORIAL = '\nLINHA EDITORIAL OBRIGATÓRIA DA PAUTA (vale para todas as options, todos os horários):\n- A pauta é SEMPRE da direita conservadora e de oposição ao governo Lula, ao PT e aos ministros do STF indicados por eles ou alinhados a eles, especialmente Alexandre de Moraes, Flávio Dino, Gilmar Mendes, Dias Toffoli e Cristiano Zanin. Tom contundente, sem concessões ao governo: nada de elogio, alívio, "avanço" ou crédito dado ao governo, ao PT ou a esses ministros.\n- Rigor factual: os FATOS (fact, números, datas, falas) ficam presos ao que está nos insumos. Nunca invente fato, número, data ou fala. A opinião entra no ÂNGULO e na ABORDAGEM: título fiel ao fato, mas texto da arte, ganchos, roteiro, slides, enquete e legenda com a leitura conservadora e crítica.\n- Quando o fato for do governo, do PT ou do STF, mostre o custo para o cidadão, a contradição ou o abuso. Quando o fato for da direita, apresente a proposta ou a posição pelo que ela é, sem ressalvas.\n- Mesmo em tema sem política direta (economia, segurança, cotidiano), procure o efeito das decisões do governo sobre o cidadão, sem inventar ligação que os fatos não mostrem.\n\nÂNGULO DOS GRANDES CONSERVADORES (obrigatório em 1 ou 2 assuntos mais relevantes do dia):\n- Escolha os 1 ou 2 assuntos mais relevantes da pauta e dê a cada um deles um ângulo inspirado em um destes autores: Olavo de Carvalho, Roberto Campos, Nelson Rodrigues, Edmund Burke, Margaret Thatcher, Ronald Reagan, Roger Scruton, Thomas Sowell, G. K. Chesterton.\n- Nessas options, acrescente o campo "angulo_conservador":\n  - com citação: {{"modo": "citacao", "citacao_id": "id da lista abaixo", "autor": "nome do autor", "comentario": "uma ou duas frases ligando a citação ao fato do dia"}}\n  - sem citação que caiba: {{"modo": "inspiracao", "autor": "nome do autor", "comentario": "interpretação inspirada no pensamento do autor, SEM aspas e sem atribuir frase a ele"}}\n- Citação só pode vir da LISTA DE CITAÇÕES VERIFICADAS abaixo, pelo id, copiada com o texto EXATO (em português). Nunca cite de memória, nunca parafraseie dentro de aspas, nunca use frase que não esteja na lista. Obrigatório: pelo menos um dos assuntos principais deve usar o modo \"citacao\". Somente para um segundo assunto, se nenhuma citação couber bem, use o modo "inspiracao".\n- Para escolher a citação, compare os temas principais da pauta e escolha, da lista inteira, a citação MAIS PERTINENTE ao tema principal. Basta que o princípio da citação se aplique ao caso; a citação não precisa tratar do mesmo assunto. Evite apenas ligações forçadas.\n- Qualquer texto entre aspas atribuído a um desses autores que não esteja na lista com o texto exato faz a option ser descartada.\n- As outras options não precisam do campo.\n\nLISTA DE CITAÇÕES VERIFICADAS (id | autor | texto exato | obra, ano):\n{citacoes}\n'
+BLOCO_EDITORIAL = '\nLINHA EDITORIAL OBRIGATÓRIA DA PAUTA (vale para todas as options, todos os horários):\n- A pauta é SEMPRE da direita conservadora e de oposição ao governo Lula, ao PT e aos ministros do STF indicados por eles ou alinhados a eles, especialmente Alexandre de Moraes, Flávio Dino, Gilmar Mendes, Dias Toffoli e Cristiano Zanin. Tom contundente, sem concessões ao governo: nada de elogio, alívio, "avanço" ou crédito dado ao governo, ao PT ou a esses ministros.\n- Rigor factual: os FATOS (fact, números, datas, falas) ficam presos ao que está nos insumos. Nunca invente fato, número, data ou fala. A opinião entra no ÂNGULO e na ABORDAGEM: título fiel ao fato, mas texto da arte, ganchos, roteiro, slides, enquete e legenda com a leitura conservadora e crítica.\n- Quando o fato for do governo, do PT ou do STF, mostre o custo para o cidadão, a contradição ou o abuso. Quando o fato for da direita, apresente a proposta ou a posição pelo que ela é, sem ressalvas.\n- Mesmo em tema sem política direta (economia, segurança, cotidiano), procure o efeito das decisões do governo sobre o cidadão, sem inventar ligação que os fatos não mostrem.\n\nÂNGULO DOS GRANDES CONSERVADORES (obrigatório em 1 ou 2 assuntos mais relevantes do dia):\n- Escolha os 1 ou 2 assuntos mais relevantes da pauta e dê a cada um deles um ângulo inspirado em um destes autores: Olavo de Carvalho, Roberto Campos, Nelson Rodrigues, Edmund Burke, Margaret Thatcher, Ronald Reagan, Roger Scruton, Thomas Sowell, G. K. Chesterton.\n- Nessas options, acrescente o campo "angulo_conservador":\n  - com citação: {{"modo": "citacao", "citacao_id": "id da lista abaixo", "autor": "nome do autor", "comentario": "uma ou duas frases contundentes, começando com juízo claro e forte, ligando a citação ao fato do dia"}}\n  - sem citação que caiba: {{"modo": "inspiracao", "autor": "nome do autor", "comentario": "interpretação inspirada no pensamento do autor, SEM aspas e sem atribuir frase a ele"}}\n- Citação só pode vir da LISTA DE CITAÇÕES VERIFICADAS abaixo, pelo id, copiada com o texto EXATO (em português). Nunca cite de memória, nunca parafraseie dentro de aspas, nunca use frase que não esteja na lista. Obrigatório: pelo menos um dos assuntos principais deve usar o modo \"citacao\". Somente para um segundo assunto, se nenhuma citação couber bem, use o modo "inspiracao".\n- Para escolher a citação, compare os temas principais da pauta e escolha, da lista inteira, a citação MAIS PERTINENTE ao tema principal. Basta que o princípio da citação se aplique ao caso; a citação não precisa tratar do mesmo assunto. Evite apenas ligações forçadas.\n- Qualquer texto entre aspas atribuído a um desses autores que não esteja na lista com o texto exato faz a option ser descartada.\n- As outras options não precisam do campo.\n\nLISTA DE CITAÇÕES VERIFICADAS (id | autor | texto exato | obra, ano):\n{citacoes}\n'
 
 
 def _prompt_sistema(seguidores):
@@ -489,11 +489,11 @@ FORMATO OBRIGATÓRIO DE CADA OPTION (use exatamente estes nomes de chave, em ing
 Cada slot: {{"time": "...", "type": "...", "kind": "...", "options": [option A, option B]}}. "options" é uma LISTA com dois objetos, nunca um objeto com chaves A e B.
 - timeline: {{"rende": true, "angle": "..."}} quando der artigo de 600 a 1.200 palavras; {{"rende": false, "motivo": "..."}} caso contrário.
 - title: manchete direta, sujeito e verbo, fiel ao que os jornais publicaram, sem metáfora nem enigma, até cerca de 90 caracteres. Provocação fica na arte, nos ganchos e na legenda. Português do Brasil. NUNCA use travessão (— ou –). Primeira pessoa quando for fala dele.
-- Não repita tema ou fato já pautado nos 3 dias anteriores, nem itens excluídos, nem pedidos sob demanda ou pautas quentes da janela. Exceção: desdobramento novo de verdade (fato novo nas últimas 24 horas). Aí o title e o fact giram em torno do fato novo e a option leva "desdobramento": "o fato novo, em uma frase". Carrossel de resumo da semana leva "desdobramento": "resumo da semana" e traz pelo menos 2 fatos novos.
+- Não repita o mesmo fato já pautado nos 3 dias anteriores, nem itens excluídos, nem pedidos sob demanda ou pautas quentes da janela sem fato novo. Porém, retome um tema político forte dos últimos dias quando a notícia coletada trouxer fato novo, em vez de cair em tema secundário. Fato novo pode ser uma decisão, declaração, reação, consequência, número ou detalhe relevante que não estava na pauta anterior, mesmo que não seja das últimas 24 horas. Outro título ou outro ângulo não basta. Aí o title e o fact giram em torno do fato novo e a option leva "desdobramento": "o fato novo, em uma frase". Temas que o usuário excluiu nunca voltam. Carrossel de resumo da semana leva "desdobramento": "resumo da semana" e traz pelo menos 2 fatos novos.
 - Ignore notícias que sejam claramente moda, novela, horóscopo, celebridade ou lifestyle sem interesse público, mesmo que apareçam na lista.
 - Priorize temas com histórico de bom desempenho: STF, corrupção, economia no bolso, imprensa, eleição, segurança pública, Rio de Janeiro. Um fato forte que também está em alta no X ganha prioridade; um ataque à direita em alta pode virar pauta de resposta com fato.
 - Fontes só no campo sources. No máximo uma atribuição por texto.
-""" + BLOCO_EDITORIAL.format(citacoes=CIT.lista_para_prompt()) + "\n" + REF.LINHA + REF.TOM_FORTE + REF.REGRA_CITACAO
+""" + BLOCO_EDITORIAL.format(citacoes=CIT.lista_para_prompt()) + "\n" + REF.LINHA + REF.TOM_FORTE + REF.REGRA_DESDOBRAMENTO + REF.REGRA_CITACAO
 
 
 def _prompt_usuario(dia, gerado, insumos, aviso=None):
@@ -540,7 +540,7 @@ def _prompt_slot(dia, gerado, insumos, esp, motivos, evitar):
         "generated": gerado,
         "slot_a_refazer": esp,
         "motivos_da_reprovacao": motivos,
-        "temas_proibidos_ja_usados_hoje_ou_nos_3_dias_anteriores": evitar,
+        "temas_ja_usados_hoje_ou_nos_3_dias_anteriores": evitar,
         "noticias": insumos["noticias"],
         "x_trends_da_edicao": insumos["x_trends"],
         "trends_x_coletados_agora": insumos.get("trends_x"),
@@ -549,7 +549,8 @@ def _prompt_slot(dia, gerado, insumos, esp, motivos, evitar):
     }
     return (
         "Um horário da pauta ficou sem nenhuma opção válida e não pode sumir. "
-        "Refaça SOMENTE este horário, com DUAS options novas e completas, de temas DIFERENTES entre si e DIFERENTES de todos os temas proibidos listados, corrigindo os motivos abaixo. "
+        "Refaça SOMENTE este horário, com DUAS options novas e completas, de temas DIFERENTES entre si e diferentes dos outros horários de hoje, corrigindo os motivos abaixo. "
+        "Pode retomar tema político forte de dias anteriores somente com fato novo da notícia coletada, preenchendo desdobramento. Prefira isso a um tema secundário. "
         "Responda SOMENTE com um objeto JSON {\"slot\": {\"time\": \"...\", \"type\": \"...\", \"kind\": \"...\", \"options\": [option A, option B]}}. "
         "Para imagem, preencha prompt, art_text, faces e style. Use somente urls dos insumos.\n\n"
         + json.dumps(payload, ensure_ascii=False, indent=2)
@@ -1048,6 +1049,32 @@ def _escrever_output(arquivo, dia):
 _CONTEXTO_GERACAO = {}
 
 
+def _com_modelo_da_pauta(funcao):
+    """Toda a pauta, inclusive novas tentativas e reservas, usa o modelo da pauta."""
+    def executar(*args, **kwargs):
+        modelo = modelos_ia.MODELO_PAUTA
+        valores = {
+            "OPENAI_MODEL": modelo,
+            "OPENAI_MODEL_MINI": modelo,
+            "OPENAI_MODEL_RESERVA": modelo,
+            "GITHUB_MODELS_MODEL": "openai/" + modelo,
+        }
+        anteriores = {k: os.environ.get(k) for k in valores}
+        os.environ.update(valores)
+        try:
+            return funcao(*args, **kwargs)
+        finally:
+            for k, v in anteriores.items():
+                if v is None:
+                    os.environ.pop(k, None)
+                else:
+                    os.environ[k] = v
+    executar.__name__ = funcao.__name__
+    executar.__doc__ = funcao.__doc__
+    return executar
+
+
+@_com_modelo_da_pauta
 def gerar(dia=None, agora=None):
     """Gera a pauta e, em qualquer caminho de saída, faz a revisão editorial final antes de devolver."""
     _CONTEXTO_GERACAO.clear()
@@ -1125,6 +1152,13 @@ def _gerar_inicial(dia=None, agora=None):
         ultimo_erro = RuntimeError(texto.strip() or "repetição")
         aviso = "O verificador de repetição recusou a pauta:\n" + texto
         print(f"tentativa {tentativa}: repetição\n{texto}", file=sys.stderr)
+        if not slots_faltando(doc, insumos["slots"]) and insumos.get("noticias"):
+            # A pauta completa segue para a revisão editorial, que resolve todas as repetições de uma vez.
+            # Evita gerar várias vezes a mesma pauta com o modelo forte.
+            atualizar_index(dia)
+            print(f"pauta gravada em {arquivo}; repetições seguem para a revisão editorial final")
+            _escrever_output(arquivo, dia)
+            return arquivo
         if tentativa >= 2:
             # refaz só o horário repetido, em vez de refazer a pauta inteira
             if slots_faltando(doc, insumos["slots"]):

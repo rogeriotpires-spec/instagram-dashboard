@@ -41,12 +41,20 @@ O ângulo conservador fica em 1 ou 2 assuntos. Cada horário, especialmente o da
 
 TOM_FORTE = """
 EXIGÊNCIA DE TOM, EM TODAS AS OPTIONS DE TODOS OS HORÁRIOS:
-Escreva como colunista de opinião indignado, falando diretamente ao público conservador. O padrão é este, de legendas publicadas:
-- Lula trai a educação e veta proteção orçamentária para universidades. O brasileiro vai continuar aceitando esse ataque ao futuro do país?
-- Apagão e explosão no Rio escancaram a falência da gestão e a insegurança. Até quando o cidadão vai ser refém do descaso?
-- O governo do Rio entrega dinheiro público para beneficiar clubes milionários, enquanto o cidadão paga a conta. Até quando a população vai aceitar esse privilégio para poucos?
-- EUA e Israel mostram força contra o autoritarismo do Irã, enquanto o mundo precisa escolher entre apoiar a liberdade ou se calar diante do terror. O Brasil vai ficar do lado certo ou vai se omitir?
-- O STF finalmente admite que o poder absoluto dos ministros é um escândalo. Basta de decisões individuais que atropelam a democracia. O Congresso vai enfrentar esse abuso ou vai continuar de joelhos?
+Escreva como colunista de opinião indignado, falando diretamente ao público conservador.
+Exemplos de legendas reais publicadas no Instagram de Rogerio Pires (use apenas o estilo; não copie os fatos):
+- Lula prometeu acabar com a fome. Não disse com a fome de quem. Olhando para essa turma, parece que a promessa foi cumprida. O problema é que esqueceram de convidar o povo para a mesa.
+- Que coincidência maravilhosa! O auxílio-moradia dos nossos pobres e coitados senadores pode subir quase 90% justamente no dia da eleição para a presidência do Senado. O poder é deles. As regalias são deles. A negociação é entre eles. A conta, como sempre, é nossa.
+- A liberdade seletiva é a forma mais descarada de hipocrisia ideológica. Para essa turma, a liberdade não é um princípio. É uma conveniência política. Quando a ditadura é de estimação, a opressão vira resistência e o silêncio diante da tirania vira militância.
+- Seu chope de sexta vai ficar mais caro. E a culpa tem nome. 89% dos bares de SP já avisaram que vão subir os preços, e outros 25% pensam em fechar as portas. O PT chamou de conquista. Quem paga a conta é você.
+- Gilmar Mendes acusou o golpe!! Galvãoooo!!! Antes de dar lição de moral no país, Gilmar Mendes devia se olhar no espelho.
+
+ABERTURA OBRIGATÓRIA, DESDE A PRIMEIRA VERSÃO:
+Toda legenda, arte, gancho, roteiro, capa, primeiro slide, enquete e comentário de citação começa com uma frase forte
+e um juízo de valor claro. Exemplos de abertura: "É inaceitável que...", "Absurdo: ...", "O governo Lula..." seguido
+de uma crítica contundente, "É uma vergonha...", "Basta de...". Varie as aberturas entre as opções.
+Em iniciativa da direita, comece com apoio firme. O juízo é opinião; não invente fato, número, fala, culpa ou relação
+de causa. Se a notícia não envolver o governo Lula, não o culpe.
 
 MODELO OBRIGATÓRIO DA LEGENDA, em duas ou três frases curtas (até 40 palavras):
 1) Primeira frase: uma condenação ou defesa enfática, já com o fato principal. Use julgamento explícito, como traição,
@@ -155,6 +163,16 @@ def _formato_arte(x):
     if not isinstance(x, str):
         return _formato_vazio(x)
     return "\n".join(l if ("Siga @" in l or l.strip() == "Imagem ilustrativa") else "" for l in x.split("\n"))
+
+
+REGRA_DESDOBRAMENTO = """
+RETOMADA DE TEMAS: um tema político forte dos últimos dias pode e deve voltar quando a notícia coletada trouxer fato novo,
+em vez de recorrer a temas secundários (serviço, técnico, cotidiano, celebridade, clima). Prefira temas políticos fortes.
+Fato novo é uma decisão, declaração, reação, consequência, número ou detalhe relevante que não apareceu na pauta anterior.
+Compare a notícia coletada com os fatos das pautas anteriores. A option deve começar o relato pelo fato novo e levar
+"desdobramento": "o fato novo, em uma frase". Não vale apenas mudar o título, o ângulo ou a manchete, repetir o mesmo fato
+ou inventar novidade. No mesmo dia, não repita assuntos. Temas excluídos pelo usuário continuam proibidos.
+"""
 
 
 class Revisao:
@@ -510,6 +528,8 @@ Você é o revisor independente e rigoroso da pauta. Avalie cada option.
 - tom_ok: true somente se a legenda E o conteúdo principal (roteiro, arte, slides ou enquete) forem claramente
   contundentes e conservadores. Texto informativo, neutro, equilibrado entre os dois lados ou que dá crédito
   ao governo, ao PT ou aos ministros alinhados é tom_ok false. Ignore o rótulo "tone".
+- tom_ok é false se a primeira frase da legenda não trouxer um juízo de valor claro e forte, como "É inaceitável",
+  "Absurdo" ou "O governo Lula trai...". A abertura pode usar outras palavras igualmente fortes.
 - O padrão mínimo de tom é o desta legenda publicada: "Lula trai a educação e veta proteção orçamentária para
   universidades. O brasileiro vai continuar aceitando esse ataque ao futuro do país?" Se a legenda não começar com
   uma condenação ou defesa enfática, ou se a pergunta final for neutra, tom_ok é false. Ponto de exclamação sozinho
@@ -540,6 +560,21 @@ Responda {"options": [{"id": "...", "tom_ok": true, "fatos_ok": true, "citacao_o
     def reforcar_tom(self, doc, tentativas=3):
         falhas = {}
         pendentes = list(self.itens(doc))
+        if getattr(self, "preservar_primeira_versao", False):
+            try:
+                res, principais = self.auditar(doc)
+                if principais:
+                    self.principais = principais
+                pendentes = []
+                for chave in self.itens(doc):
+                    x = res.get(chave) or {}
+                    if x.get("tom_ok") is not True or x.get("fatos_ok") is not True:
+                        pendentes.append(chave)
+                        falhas[chave] = str(x.get("motivo") or "texto ainda morno ou sem conferência; deixe mais contundente sem inventar fatos")
+                print("primeira versão: %d de %d options precisam de reescrita de tom" % (len(pendentes), len(self.itens(doc))), file=sys.stderr)
+            except self.erros() as e:
+                print("conferência da primeira versão falhou: %s" % e, file=sys.stderr)
+                pendentes = list(self.itens(doc))
         for n in range(1, tentativas + 1):
             if not pendentes:
                 break
@@ -671,7 +706,7 @@ Leia a lista inteira e escolha a citação MAIS PERTINENTE ao tema PRINCIPAL des
 A citação não precisa citar o mesmo assunto. Não devolva a lista sem escolha só porque nenhuma frase cita o mesmo assunto.
 Use somente o id. Não escreva o texto da citação: o sistema copia o texto exato, o autor e a obra da lista.
 O comentário deve ter uma ou duas frases contundentes, dizendo explicitamente qual é o princípio da citação e como ele se aplica ao fato,
-sem aspas e sem inventar fatos.
+sem aspas e sem inventar fatos. Comece com um juízo de valor claro e forte, como "É inaceitável", "Absurdo" ou "Basta de".
 Responda {"modo": "citacao", "citacao_id": "id", "comentario": "..."}.
 Somente se TODAS as citações da lista forem ligações forçadas neste tema, responda {"modo": "nenhuma", "motivo": "..."}."""
         return self.ia(
@@ -829,7 +864,7 @@ Escolha o par em que o princípio da citação se aplica com mais clareza ao tem
 Não repita uma citação listada em citacoes_recusadas do mesmo tema.
 Envie até 3 pares, do melhor para o pior, para que outro possa entrar se o primeiro for recusado. Prefira citações cujo princípio aparece de forma evidente no fato, e não frases genéricas quando houver outras mais específicas.
 O comentário deve ter uma ou duas frases contundentes, mostrando como o princípio se aplica ao fato,
-sem aspas e sem inventar fatos.
+sem aspas e sem inventar fatos. Comece com um juízo de valor claro e forte, como "É inaceitável", "Absurdo" ou "Basta de".
 Responda {"pares": [{"id": "id do tema", "citacao_id": "id da citação", "comentario": "..."}]}."""
         anterior_modelo = getattr(self, "modelo_completo", False)
         anterior_esforco = os.environ.get("OPENAI_REASONING_FORTE")
@@ -912,33 +947,39 @@ Responda {"pares": [{"id": "id do tema", "citacao_id": "id da citação", "comen
             atuais = []
             for chave, (s, _, o) in itens.items():
                 item = {"id": chave, "horario": s.get("time"), "tipo": s.get("type"), "fonte_coletada": self.fonte(o)}
-                for k in ("title", "fact", "sources") + CAMPOS.get(s.get("type"), ("caption",)) + ("timeline",):
+                for k in ("title", "fact", "sources", "desdobramento") + CAMPOS.get(s.get("type"), ("caption",)) + ("timeline",):
                     if k in o:
                         item[k] = o[k]
                 if chave in obrigatorias:
                     item["troca_obrigatoria"] = obrigatorias[chave]
                 atuais.append(item)
             usados = []
-            for rp in (self.insumos.get("pautas_recentes") or [])[:3]:
+            for rp in (self.insumos.get("pautas_recentes") or [])[-3:]:
                 if isinstance(rp, dict):
-                    usados.extend(str(x.get("title")) for x in rp.get("opcoes") or [] if isinstance(x, dict) and x.get("title"))
-            sistema = LINHA + TOM_FORTE + """
+                    for x in rp.get("opcoes") or []:
+                        if isinstance(x, dict) and x.get("title"):
+                            usados.append({"data": rp.get("date"), "title": str(x.get("title")), "fact": str(x.get("fact") or "")})
+            repetidas = self.repeticoes(doc) or []
+            sistema = LINHA + TOM_FORTE + REGRA_DESDOBRAMENTO + """
 Você é o revisor de fatos da pauta. Compare cada option APENAS com as notícias coletadas.
 Devolva uma option completa nova para substituir cada option que:
 1) contradiga a fonte, inverta o sentido, acrescente fato ou atribua culpa ou causa sem apoio na fonte;
 2) misture dois assuntos;
-3) repita outro assunto do mesmo dia, inclusive no mesmo horário, ou dos dias anteriores;
+3) repita outro assunto do mesmo dia, inclusive no mesmo horário. Com os dias anteriores, só é repetição se não houver
+   fato novo. Se o tema político anterior tiver fato novo na fonte, preserve ou corrija a option, centralizando-a no fato
+   novo e preenchendo "desdobramento", em vez de trocá-la por tema secundário;
 4) trate de celebridade, doença, clima ou serviço, quando houver notícia política, do STF, econômica ou de segurança
    pública ainda não usada. Troque essas por notícias políticas.
 Troque também notícias técnicas ou burocráticas (como mudança contábil) e casos sem conflito claro quando houver outra
-notícia política, judicial, econômica ou de segurança pública ainda não usada que permita uma crítica conservadora firme.
+notícia política, judicial, econômica ou de segurança pública ainda não usada, ou com fato novo, que permita uma crítica conservadora firme.
+Troque também pela notícia política forte com fato novo qualquer tema secundário, se existir essa notícia.
 Se o assunto for bom, corrija mantendo o mesmo assunto. Caso contrário, use outra notícia coletada ainda não usada.
 Preserve as options que estão corretas. Planeje todas as trocas juntas para não criar repetição.
 Toda option corrigida ou nova deve começar com uma afirmação firme e ter tom claramente contundente em todos os campos.
 Não coloque no texto publicado as cautelas da revisão; elas vão em risk_note.
 Responda {"trocas": [{"id": "id da option", "motivo": "...", "option": {option completa}}]}.
 A option completa tem: title, tone ("contundente"), fact, sources [{"name": "...", "url": "..."}] (somente urls coletadas),
-caption, risk ("baixo", "médio" ou "alto"), risk_note, timeline {"rende": true, "angle": "..."}.
+caption, "desdobramento" (somente quando retomar tema anterior), risk ("baixo", "médio" ou "alto"), risk_note, timeline {"rende": true, "angle": "..."}.
 Conforme o tipo do horário: r = duration, hooks (2), script, screen_text (2 a 4); i = style, art_text (lista),
 faces (texto), prompt; c = slides (6 a 10); s = poll {"question": "...", "options": ["...", "..."]}.
 Todos os campos do tipo são obrigatórios. Não escreva citações de autores conservadores.
@@ -948,6 +989,7 @@ Todos os campos do tipo são obrigatórios. Não escreva citações de autores c
                     "pauta": atuais,
                     "noticias_coletadas": noticias,
                     "temas_dos_dias_anteriores": usados,
+                    "repeticoes_apontadas": repetidas,
                     "excluidos": self.insumos.get("excluidos") or [],
                 }, "pauta_corrigir_temas", max_tokens=8000, temperature=0.2)
             except self.erros() as e:
@@ -972,6 +1014,8 @@ Todos os campos do tipo são obrigatórios. Não escreva citações de autores c
                     if s.get("type") == "i":
                         self._completar_imagem(bruta)
                     nova = g._normalizar_option(bruta, s["type"], self.permitidas)
+                    if not nova.get("desdobramento") and original.get("desdobramento") and nova.get("fact") == original.get("fact"):
+                        nova["desdobramento"] = original["desdobramento"]
                     for k2, (_, _, outra) in self.itens(doc).items():
                         if k2 != chave and self.parecidos(nova, outra):
                             raise ValueError("a troca repete '%s'" % outra.get("title"))
@@ -1024,12 +1068,14 @@ Todos os campos do tipo são obrigatórios. Não escreva citações de autores c
 
     def executar(self, doc):
         self.modelo_completo = True
+        self.preservar_primeira_versao = True
         try:
             self.completar_14h(doc)
             self.corrigir_temas(doc)
             return self._executar_resto(doc)
         finally:
             self.modelo_completo = False
+            self.preservar_primeira_versao = False
 
     def atualizar_resumo(self, doc):
         """Refaz o resumo com os temas finais, depois de todas as correções. Não chama a IA."""

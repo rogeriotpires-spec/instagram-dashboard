@@ -47,6 +47,9 @@ MODELO_GERACAO = "gpt-6-luna"
 # O substituto oficial do GPT-4.1 também é o gpt-6-luna, o econômico; para manter a
 # conferência mais forte que a geração, usa-se o gpt-6.2-sol.
 MODELO_CONFERENCIA = "gpt-6.2-sol"
+# A pauta diária inteira, desde a primeira versão, usa o modelo forte.
+# As notícias continuam com MODELO_GERACAO.
+MODELO_PAUTA = MODELO_CONFERENCIA
 
 
 def _redigir(texto):
