@@ -1,0 +1,647 @@
+{
+  "descricao": "Lista curada de citações verificadas de grandes conservadores, para a pauta diária. A IA só pode citar frases desta lista, pelo id, com o texto exato do campo 'texto'. Frases apócrifas ou de atribuição duvidosa ficaram de fora, como 'Tudo o que é necessário para o triunfo do mal é que os homens bons não façam nada' (atribuída a Burke) e a forma popular 'O problema do socialismo é que uma hora acaba o dinheiro dos outros' (atribuída a Thatcher; a frase real dela está em thatcher-01).",
+  "verificacao": "Cada citação foi conferida na fonte indicada em fonte_url: texto do próprio autor (site oficial de Olavo de Carvalho, discurso de posse na ABL, Margaret Thatcher Foundation, Ronald Reagan Presidential Library, American Presidency Project, Project Gutenberg) ou reprodução em veículo de referência que indica a obra (Estadão, Revista Galileu, AEI, National Review, City Journal, New Criterion). As traduções para o português foram feitas para esta lista.",
+  "citacoes": [
+    {
+      "id": "olavo-01",
+      "autor": "Olavo de Carvalho",
+      "texto": "O socialismo consiste na promessa de obter um resultado pelos meios que produzem necessariamente o resultado inverso.",
+      "traducao": false,
+      "obra": "Artigo \"Que é ser socialista?\", Jornal da Tarde",
+      "ano": 1999,
+      "fonte_url": "https://olavodecarvalho.org/que-e-ser-socialista/"
+    },
+    {
+      "id": "olavo-02",
+      "autor": "Olavo de Carvalho",
+      "texto": "Ser socialista é recusar-se, por orgulho, a assumir as responsabilidades de uma consciência humana.",
+      "traducao": false,
+      "obra": "Artigo \"Que é ser socialista?\", Jornal da Tarde",
+      "ano": 1999,
+      "fonte_url": "https://olavodecarvalho.org/que-e-ser-socialista/"
+    },
+    {
+      "id": "olavo-03",
+      "autor": "Olavo de Carvalho",
+      "texto": "O socialismo matou mais de 100 milhões de dissidentes e espalhou o terror, a miséria e a fome por um quarto da superfície da Terra.",
+      "traducao": false,
+      "obra": "Artigo \"Que é ser socialista?\", Jornal da Tarde",
+      "ano": 1999,
+      "fonte_url": "https://olavodecarvalho.org/que-e-ser-socialista/",
+      "nota_verificacao": "Afirmação do próprio autor, publicada em sua coluna; usar como opinião atribuída a ele."
+    },
+    {
+      "id": "olavo-04",
+      "autor": "Olavo de Carvalho",
+      "texto": "Se o socialismo é o que é, não pode valer o que dizem que vale.",
+      "traducao": false,
+      "obra": "Artigo \"A mentira básica do socialismo\", O Globo",
+      "ano": 2002,
+      "fonte_url": "https://olavodecarvalho.org/a-mentira-basica-do-socialismo/"
+    },
+    {
+      "id": "olavo-05",
+      "autor": "Olavo de Carvalho",
+      "texto": "O imbecil coletivo não é, de fato, a mera soma de um certo número de imbecis individuais. É, ao contrário, uma coletividade de pessoas de inteligência normal ou mesmo superior que se reúnem movidas pelo desejo comum de imbecilizar-se umas às outras.",
+      "traducao": false,
+      "obra": "Prólogo de \"O Imbecil Coletivo\"",
+      "ano": 1996,
+      "fonte_url": "https://olavodecarvalho.org/prologo-de-o-imbecil-coletivo/"
+    },
+    {
+      "id": "olavo-06",
+      "autor": "Olavo de Carvalho",
+      "texto": "Cronicamente incapaz de qualquer pensamento independente, a intelectualidade brasileira compensa sua míngua de força criadora com um excesso de sensibilidade para as oscilações do mercado de idéias no mundo.",
+      "traducao": false,
+      "obra": "Prólogo de \"O Imbecil Coletivo\"",
+      "ano": 1996,
+      "fonte_url": "https://olavodecarvalho.org/prologo-de-o-imbecil-coletivo/"
+    },
+    {
+      "id": "campos-01",
+      "autor": "Roberto Campos",
+      "texto": "Segundo Marx, para acabar com os males do mundo, bastava distribuir. Foi fatal. Os socialistas nunca mais entenderam a escassez.",
+      "traducao": false,
+      "obra": "\"Na virada do milênio\" (Topbooks), p. 104",
+      "ano": 1999,
+      "fonte_url": "https://www.estadao.com.br/politica/blog-do-fucs/18-perolas-de-roberto-campos/"
+    },
+    {
+      "id": "campos-02",
+      "autor": "Roberto Campos",
+      "texto": "O bem que o Estado pode fazer é limitado; o mal, infinito. O que ele nos pode dar é sempre menos do que nos pode tirar.",
+      "traducao": false,
+      "obra": "\"Na virada do milênio\" (Topbooks), p. 203",
+      "ano": 1999,
+      "fonte_url": "https://www.estadao.com.br/politica/blog-do-fucs/18-perolas-de-roberto-campos/"
+    },
+    {
+      "id": "campos-03",
+      "autor": "Roberto Campos",
+      "texto": "Uma vez criada a entidade burocrática, ela, como a matéria de Lavoisier, jamais se destrói, apenas se transforma.",
+      "traducao": false,
+      "obra": "\"A técnica e o riso\" (APEC)",
+      "ano": 1967,
+      "fonte_url": "https://www.estadao.com.br/politica/blog-do-fucs/18-perolas-de-roberto-campos/"
+    },
+    {
+      "id": "campos-04",
+      "autor": "Roberto Campos",
+      "texto": "O PT é um partido de trabalhadores que não trabalham, estudantes que não estudam e intelectuais que não pensam.",
+      "traducao": false,
+      "obra": "Frase atribuída a Roberto Campos, reproduzida pelo Estadão",
+      "ano": "s.d.",
+      "fonte_url": "https://www.estadao.com.br/politica/blog-do-fucs/18-perolas-de-roberto-campos/"
+    },
+    {
+      "id": "campos-05",
+      "autor": "Roberto Campos",
+      "texto": "Nossas esquerdas não gostam dos pobres. Gostam mesmo é dos funcionários públicos. São estes que, gozando de estabilidade, fazem greves, votam no Lula, pagam contribuição para a CUT. Os pobres não fazem nada disso. São uns chatos.",
+      "traducao": false,
+      "obra": "\"Na virada do milênio\" (Topbooks), p. 234",
+      "ano": 1999,
+      "fonte_url": "https://www.estadao.com.br/politica/blog-do-fucs/18-perolas-de-roberto-campos/"
+    },
+    {
+      "id": "campos-06",
+      "autor": "Roberto Campos",
+      "texto": "O mundo não será salvo pelos caridosos, mas pelos eficientes.",
+      "traducao": false,
+      "obra": "Frase atribuída a Roberto Campos, reproduzida pelo Estadão",
+      "ano": "s.d.",
+      "fonte_url": "https://www.estadao.com.br/politica/blog-do-fucs/18-perolas-de-roberto-campos/"
+    },
+    {
+      "id": "campos-07",
+      "autor": "Roberto Campos",
+      "texto": "Fui um bom profeta. Pelo menos, melhor que Marx. Ele previra o colapso do capitalismo; eu previ o contrário, o fracasso do socialismo.",
+      "traducao": false,
+      "obra": "Frase atribuída a Roberto Campos, reproduzida pelo Estadão",
+      "ano": "s.d.",
+      "fonte_url": "https://www.estadao.com.br/politica/blog-do-fucs/18-perolas-de-roberto-campos/"
+    },
+    {
+      "id": "campos-08",
+      "autor": "Roberto Campos",
+      "texto": "Defino-me como um \"liberista\" que vê no governo um mal necessário. Às vezes, absolutamente necessário.",
+      "traducao": false,
+      "obra": "Discurso de posse na Academia Brasileira de Letras",
+      "ano": 1999,
+      "fonte_url": "https://www.academia.org.br/academicos/roberto-campos/discurso-de-posse"
+    },
+    {
+      "id": "campos-09",
+      "autor": "Roberto Campos",
+      "texto": "A primeira coisa a fazer-se no Brasil é abandonarmos a chupeta das utopias em favor da bigorna do realismo.",
+      "traducao": false,
+      "obra": "Discurso de posse na Academia Brasileira de Letras",
+      "ano": 1999,
+      "fonte_url": "https://www.academia.org.br/academicos/roberto-campos/discurso-de-posse"
+    },
+    {
+      "id": "nelson-01",
+      "autor": "Nelson Rodrigues",
+      "texto": "Toda unanimidade é burra.",
+      "traducao": false,
+      "obra": "Frase de Nelson Rodrigues, reproduzida pela Revista Galileu a partir de \"Flor de obsessão\" (org. Ruy Castro)",
+      "ano": "s.d.",
+      "fonte_url": "https://revistagalileu.globo.com/Cultura/noticia/2016/08/13-frases-inesqueciveis-de-nelson-rodrigues.html"
+    },
+    {
+      "id": "nelson-02",
+      "autor": "Nelson Rodrigues",
+      "texto": "Não admito censura nem de Jesus Cristo.",
+      "traducao": false,
+      "obra": "\"A última entrevista de Nelson Rodrigues\", reproduzida pela Revista Galileu",
+      "ano": "s.d.",
+      "fonte_url": "https://revistagalileu.globo.com/Cultura/noticia/2016/08/13-frases-inesqueciveis-de-nelson-rodrigues.html"
+    },
+    {
+      "id": "nelson-03",
+      "autor": "Nelson Rodrigues",
+      "texto": "O Brasil é muito impopular no Brasil.",
+      "traducao": false,
+      "obra": "\"Flor de obsessão\" (org. Ruy Castro), reproduzida pela Revista Galileu",
+      "ano": 1997,
+      "fonte_url": "https://revistagalileu.globo.com/Cultura/noticia/2016/08/13-frases-inesqueciveis-de-nelson-rodrigues.html"
+    },
+    {
+      "id": "nelson-04",
+      "autor": "Nelson Rodrigues",
+      "texto": "Subdesenvolvimento não se improvisa; é obra de séculos.",
+      "traducao": false,
+      "obra": "Frase de Nelson Rodrigues, reproduzida pela Revista Galileu",
+      "ano": "s.d.",
+      "fonte_url": "https://revistagalileu.globo.com/Cultura/noticia/2016/08/13-frases-inesqueciveis-de-nelson-rodrigues.html"
+    },
+    {
+      "id": "nelson-05",
+      "autor": "Nelson Rodrigues",
+      "texto": "Eu me nego a acreditar que um político, mesmo o mais doce político, tenha senso moral.",
+      "traducao": false,
+      "obra": "Frase de Nelson Rodrigues, reproduzida pela Revista Galileu",
+      "ano": "s.d.",
+      "fonte_url": "https://revistagalileu.globo.com/Cultura/noticia/2016/08/13-frases-inesqueciveis-de-nelson-rodrigues.html"
+    },
+    {
+      "id": "nelson-06",
+      "autor": "Nelson Rodrigues",
+      "texto": "Por \"complexo de vira-latas\" entendo eu a inferioridade em que o brasileiro se coloca, voluntariamente, em face do resto do mundo.",
+      "traducao": false,
+      "obra": "Crônica \"Complexo de vira-latas\", Manchete Esportiva",
+      "ano": 1958,
+      "fonte_url": "https://www.diariodocentrodomundo.com.br/complexo-de-vira-latas-leia-a-cronica-de-nelson-rodrigues-que-deu-origem-ao-termo/"
+    },
+    {
+      "id": "nelson-07",
+      "autor": "Nelson Rodrigues",
+      "texto": "O homem não nasceu para ser grande. Um mínimo de grandeza já o desumaniza. Por exemplo: um ministro. Não é nada, dirão. Mas o fato de ser ministro já o empalha. É como se ele tivesse algodão por dentro e não entranhas vivas.",
+      "traducao": false,
+      "obra": "\"O óbvio ululante\"",
+      "ano": "s.d.",
+      "fonte_url": "https://www.nelsonrodrigues.com.br/",
+      "nota_verificacao": "No site, o 'Por exemplo:' é seguido de travessão; aqui o travessão foi trocado por dois-pontos, porque a pauta proíbe travessão."
+    },
+    {
+      "id": "burke-01",
+      "autor": "Edmund Burke",
+      "texto": "A sociedade é, de fato, um contrato.",
+      "traducao": true,
+      "original": "Society is, indeed, a contract.",
+      "nota_traducao": "Tradução para o português feita para esta lista; o texto original está em 'original'.",
+      "obra": "\"Reflexões sobre a Revolução em França\" (Reflections on the Revolution in France)",
+      "ano": 1790,
+      "fonte_url": "https://www.gutenberg.org/ebooks/15679"
+    },
+    {
+      "id": "burke-02",
+      "autor": "Edmund Burke",
+      "texto": "É uma parceria em toda ciência; uma parceria em toda arte; uma parceria em toda virtude e em toda perfeição. Como os fins de tal parceria não podem ser alcançados em muitas gerações, ela se torna uma parceria não só entre os que vivem, mas entre os que vivem, os que morreram e os que hão de nascer.",
+      "traducao": true,
+      "original": "It is a partnership in all science, a partnership in all art, a partnership in every virtue and in all perfection. As the ends of such a partnership cannot be obtained in many generations, it becomes a partnership not only between those who are living, but between those who are living, those who are dead, and those who are to be born.",
+      "nota_traducao": "Tradução para o português feita para esta lista; o texto original está em 'original'.",
+      "obra": "\"Reflexões sobre a Revolução em França\"",
+      "ano": 1790,
+      "fonte_url": "https://www.gutenberg.org/ebooks/15679"
+    },
+    {
+      "id": "burke-03",
+      "autor": "Edmund Burke",
+      "texto": "Para nos fazer amar o nosso país, o nosso país deve ser amável.",
+      "traducao": true,
+      "original": "To make us love our country, our country ought to be lovely.",
+      "nota_traducao": "Tradução para o português feita para esta lista; o texto original está em 'original'.",
+      "obra": "\"Reflexões sobre a Revolução em França\"",
+      "ano": 1790,
+      "fonte_url": "https://www.gutenberg.org/ebooks/15679"
+    },
+    {
+      "id": "burke-04",
+      "autor": "Edmund Burke",
+      "texto": "Mas a idade da cavalaria se foi. A dos sofistas, economistas e calculistas a sucedeu; e a glória da Europa se extinguiu para sempre.",
+      "traducao": true,
+      "original": "But the age of chivalry is gone. That of sophisters, economists, and calculators has succeeded; and the glory of Europe is extinguished forever.",
+      "nota_traducao": "Tradução para o português feita para esta lista; o texto original está em 'original'.",
+      "obra": "\"Reflexões sobre a Revolução em França\"",
+      "ano": 1790,
+      "fonte_url": "https://www.gutenberg.org/ebooks/15679"
+    },
+    {
+      "id": "burke-05",
+      "autor": "Edmund Burke",
+      "texto": "Ser afeiçoado à subdivisão, amar o pequeno pelotão a que pertencemos na sociedade, é o primeiro princípio (o germe, por assim dizer) das afeições públicas.",
+      "traducao": true,
+      "original": "To be attached to the subdivision, to love the little platoon we belong to in society, is the first principle (the germ, as it were) of public affections.",
+      "nota_traducao": "Tradução para o português feita para esta lista; o texto original está em 'original'.",
+      "obra": "\"Reflexões sobre a Revolução em França\"",
+      "ano": 1790,
+      "fonte_url": "https://www.gutenberg.org/ebooks/15679"
+    },
+    {
+      "id": "burke-06",
+      "autor": "Edmund Burke",
+      "texto": "Uma democracia perfeita é, portanto, a coisa mais despudorada do mundo.",
+      "traducao": true,
+      "original": "A perfect democracy is therefore the most shameless thing in the world.",
+      "nota_traducao": "Tradução para o português feita para esta lista; o texto original está em 'original'.",
+      "obra": "\"Reflexões sobre a Revolução em França\"",
+      "ano": 1790,
+      "fonte_url": "https://www.gutenberg.org/ebooks/15679"
+    },
+    {
+      "id": "burke-07",
+      "autor": "Edmund Burke",
+      "texto": "O preconceito torna a virtude de um homem o seu hábito, e não uma série de atos desconexos.",
+      "traducao": true,
+      "original": "Prejudice renders a man's virtue his habit, and not a series of unconnected acts.",
+      "nota_traducao": "Tradução para o português feita para esta lista; o texto original está em 'original'.",
+      "obra": "\"Reflexões sobre a Revolução em França\"",
+      "ano": 1790,
+      "fonte_url": "https://www.gutenberg.org/ebooks/15679"
+    },
+    {
+      "id": "thatcher-01",
+      "autor": "Margaret Thatcher",
+      "texto": "É o governo trabalhista que nos trouxe a maior carga tributária em tempos de paz. Eles pegaram a doença socialista de sempre: ficaram sem o dinheiro dos outros.",
+      "traducao": true,
+      "original": "It's the Labour Government that have brought us record peace-time taxation. They've got the usual Socialist disease—they've run out of other people's money.",
+      "nota_traducao": "Tradução para o português feita para esta lista; o texto original está em 'original'.",
+      "obra": "Discurso na Conferência do Partido Conservador, Blackpool",
+      "ano": 1975,
+      "fonte_url": "https://www.margaretthatcher.org/document/102777"
+    },
+    {
+      "id": "thatcher-02",
+      "autor": "Margaret Thatcher",
+      "texto": "Os centavos não caem do céu; eles têm de ser ganhos aqui na terra.",
+      "traducao": true,
+      "original": "Pennies don't fall from heaven, they have to be earned here on earth.",
+      "nota_traducao": "Tradução para o português feita para esta lista; o texto original está em 'original'.",
+      "obra": "Discurso no Banquete do Lord Mayor",
+      "ano": 1979,
+      "fonte_url": "https://www.margaretthatcher.org/document/104167"
+    },
+    {
+      "id": "thatcher-03",
+      "autor": "Margaret Thatcher",
+      "texto": "Ninguém se lembraria do bom samaritano se ele tivesse tido apenas boas intenções; ele também tinha dinheiro.",
+      "traducao": true,
+      "original": "No-one would remember the good Samaritan if he'd only had good intentions; he had money as well.",
+      "nota_traducao": "Tradução para o português feita para esta lista; o texto original está em 'original'.",
+      "obra": "Entrevista ao programa Weekend World, London Weekend Television",
+      "ano": 1980,
+      "fonte_url": "https://www.margaretthatcher.org/document/104210"
+    },
+    {
+      "id": "thatcher-04",
+      "autor": "Margaret Thatcher",
+      "texto": "Vire você, se quiser. A dama não é de virar.",
+      "traducao": true,
+      "original": "You turn if you want to. The lady's not for turning.",
+      "nota_traducao": "Tradução para o português feita para esta lista; o texto original está em 'original'.",
+      "obra": "Discurso na Conferência do Partido Conservador (\"The lady's not for turning\")",
+      "ano": 1980,
+      "fonte_url": "https://www.margaretthatcher.org/document/104431"
+    },
+    {
+      "id": "thatcher-05",
+      "autor": "Margaret Thatcher",
+      "texto": "Não existe tal coisa! Existem homens e mulheres individuais e existem famílias.",
+      "traducao": true,
+      "original": "There is no such thing! There are individual men and women and there are families.",
+      "nota_traducao": "Tradução para o português feita para esta lista; o texto original está em 'original'.",
+      "obra": "Entrevista à revista Woman's Own",
+      "ano": 1987,
+      "fonte_url": "https://www.margaretthatcher.org/document/106689",
+      "nota_verificacao": "A transcrição oficial registra \"There is no such thing!\"; a forma popular \"não existe sociedade\" foi montada pela revista e costuma ser citada fora de contexto."
+    },
+    {
+      "id": "thatcher-06",
+      "autor": "Margaret Thatcher",
+      "texto": "Se um conservador não acredita que a propriedade privada é um dos principais baluartes da liberdade individual, então é melhor que se torne socialista e acabe logo com isso.",
+      "traducao": true,
+      "original": "If a Tory does not believe that private property is one of the main bulwarks of individual freedom, then he had better become a socialist and have done with it.",
+      "nota_traducao": "Tradução para o português feita para esta lista; o texto original está em 'original'.",
+      "obra": "Artigo \"My Kind of Tory Party\", Daily Telegraph",
+      "ano": 1975,
+      "fonte_url": "https://www.margaretthatcher.org/document/102600"
+    },
+    {
+      "id": "thatcher-07",
+      "autor": "Margaret Thatcher",
+      "texto": "A economia é o método; o objetivo é mudar o coração e a alma.",
+      "traducao": true,
+      "original": "Economics are the method; the object is to change the heart and soul.",
+      "nota_traducao": "Tradução para o português feita para esta lista; o texto original está em 'original'.",
+      "obra": "Entrevista ao Sunday Times",
+      "ano": 1981,
+      "fonte_url": "https://www.margaretthatcher.org/document/104475"
+    },
+    {
+      "id": "reagan-01",
+      "autor": "Ronald Reagan",
+      "texto": "Nesta presente crise, o governo não é a solução para o nosso problema; o governo é o problema.",
+      "traducao": true,
+      "original": "In this present crisis, government is not the solution to our problem; government is the problem.",
+      "nota_traducao": "Tradução para o português feita para esta lista; o texto original está em 'original'.",
+      "obra": "Discurso de posse como presidente dos Estados Unidos",
+      "ano": 1981,
+      "fonte_url": "https://www.reaganlibrary.gov/archives/speech/inaugural-address-1981"
+    },
+    {
+      "id": "reagan-02",
+      "autor": "Ronald Reagan",
+      "texto": "Acho que todos vocês sabem que sempre considerei que as nove palavras mais aterrorizantes da língua inglesa são: sou do governo e estou aqui para ajudar.",
+      "traducao": true,
+      "original": "I think you all know that I've always felt the nine most terrifying words in the English language are: I'm from the Government, and I'm here to help.",
+      "nota_traducao": "Tradução para o português feita para esta lista; o texto original está em 'original'.",
+      "obra": "Coletiva de imprensa na Casa Branca, 12 de agosto",
+      "ano": 1986,
+      "fonte_url": "https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-957"
+    },
+    {
+      "id": "reagan-03",
+      "autor": "Ronald Reagan",
+      "texto": "Naquela época, a visão do governo sobre a economia podia ser resumida em poucas frases curtas: se se mexe, tribute. Se continua se mexendo, regulamente. E se para de se mexer, subsidie.",
+      "traducao": true,
+      "original": "Back then, government's view of the economy could be summed up in a few short phrases: If it moves, tax it. If it keeps moving, regulate it. And if it stops moving, subsidize it.",
+      "nota_traducao": "Tradução para o português feita para esta lista; o texto original está em 'original'.",
+      "obra": "Discurso aos presidentes estaduais da Conferência da Casa Branca sobre Pequenas Empresas",
+      "ano": 1986,
+      "fonte_url": "https://www.presidency.ucsb.edu/documents/remarks-state-chairpersons-the-national-white-house-conference-small-business"
+    },
+    {
+      "id": "reagan-04",
+      "autor": "Ronald Reagan",
+      "texto": "Espero que tenhamos lembrado mais uma vez às pessoas que o homem não é livre se o governo não for limitado. Há aqui uma relação clara de causa e efeito, tão precisa e previsível quanto uma lei da física: quando o governo se expande, a liberdade se contrai.",
+      "traducao": true,
+      "original": "I hope we have once again reminded people that man is not free unless government is limited. There's a clear cause and effect here that is as neat and predictable as a law of physics: As government expands, liberty contracts.",
+      "nota_traducao": "Tradução para o português feita para esta lista; o texto original está em 'original'.",
+      "obra": "Discurso de despedida à nação",
+      "ano": 1989,
+      "fonte_url": "https://www.reaganlibrary.gov/archives/speech/farewell-address-nation"
+    },
+    {
+      "id": "reagan-05",
+      "autor": "Ronald Reagan",
+      "texto": "Sr. Gorbachev, derrube este muro!",
+      "traducao": true,
+      "original": "Mr. Gorbachev, tear down this wall!",
+      "nota_traducao": "Tradução para o português feita para esta lista; o texto original está em 'original'.",
+      "obra": "Discurso no Portão de Brandemburgo, Berlim Ocidental",
+      "ano": 1987,
+      "fonte_url": "https://www.presidency.ucsb.edu/documents/remarks-east-west-relations-the-brandenburg-gate-west-berlin"
+    },
+    {
+      "id": "reagan-06",
+      "autor": "Ronald Reagan",
+      "texto": "A liberdade é coisa frágil e nunca está a mais de uma geração da extinção. Não a recebemos por herança; ela precisa ser lutada e defendida constantemente por cada geração, pois só chega uma vez a um povo.",
+      "traducao": true,
+      "original": "Freedom is a fragile thing and is never more than one generation away from extinction. It is not our by inheritance, it must be fought for and defended constantly by each generation, for it comes only once to a people.",
+      "nota_traducao": "Tradução para o português feita para esta lista; o texto original está em 'original'.",
+      "obra": "Discurso de posse como governador da Califórnia",
+      "ano": 1967,
+      "fonte_url": "https://www.presidency.ucsb.edu/documents/first-inaugural-address-governor-california"
+    },
+    {
+      "id": "scruton-01",
+      "autor": "Roger Scruton",
+      "texto": "O mundo moderno dá prova, a cada passo, de que é muito mais fácil destruir instituições do que criá-las. No entanto, poucas pessoas parecem entender essa verdade.",
+      "traducao": true,
+      "original": "The modern world gives proof at every point that it is far easier to destroy institutions than to create them. Nevertheless, few people seem to understand this truth.",
+      "nota_traducao": "Tradução para o português feita para esta lista; o texto original está em 'original'.",
+      "obra": "Ensaio \"Rousseau & the origins of liberalism\", The New Criterion",
+      "ano": 1998,
+      "fonte_url": "https://www.newcriterion.com/article/rousseau-the-origins-of-liberalism/"
+    },
+    {
+      "id": "scruton-02",
+      "autor": "Roger Scruton",
+      "texto": "Na Grã-Bretanha dos anos 1970, a filosofia conservadora era preocupação de uns poucos reclusos meio loucos.",
+      "traducao": true,
+      "original": "In 1970s Britain, conservative philosophy was the preoccupation of a few half-mad recluses.",
+      "nota_traducao": "Tradução para o português feita para esta lista; o texto original está em 'original'.",
+      "obra": "Ensaio \"Why I became a conservative\", The New Criterion",
+      "ano": 2003,
+      "fonte_url": "https://www.newcriterion.com/article/why-i-became-a-conservative/"
+    },
+    {
+      "id": "scruton-03",
+      "autor": "Roger Scruton",
+      "texto": "A felicidade não vem da busca do prazer, nem é garantida pela liberdade. Ela vem do sacrifício.",
+      "traducao": true,
+      "original": "Happiness does not come from the pursuit of pleasure, nor is it guaranteed by freedom. It comes from sacrifice.",
+      "nota_traducao": "Tradução para o português feita para esta lista; o texto original está em 'original'.",
+      "obra": "Ensaio \"Forgiveness and Irony\", City Journal",
+      "ano": 2009,
+      "fonte_url": "https://www.city-journal.org/article/forgiveness-and-irony"
+    },
+    {
+      "id": "scruton-04",
+      "autor": "Roger Scruton",
+      "texto": "O conservadorismo parte do sentimento de que as coisas boas são facilmente destruídas, mas não facilmente criadas.",
+      "traducao": true,
+      "original": "the sentiment that good things are easily destroyed but not easily created",
+      "nota_traducao": "Tradução para o português feita para esta lista; o texto original está em 'original'.",
+      "obra": "Citado por Gerald J. Russello em \"Roger Scruton, on the Heart of Conservatism\", National Review",
+      "ano": "s.d.",
+      "fonte_url": "https://www.nationalreview.com/articles/roger-scruton-heart-conservatism-gerald-j-russello"
+    },
+    {
+      "id": "scruton-05",
+      "autor": "Roger Scruton",
+      "texto": "Os intelectuais são naturalmente atraídos pela ideia de uma sociedade planejada, na crença de que serão eles a comandá-la.",
+      "traducao": true,
+      "original": "Intellectuals are naturally attracted by the idea of a planned society, in the belief that they will be in charge of it.",
+      "nota_traducao": "Tradução para o português feita para esta lista; o texto original está em 'original'.",
+      "obra": "\"Fools, Frauds and Firebrands: Thinkers of the New Left\"",
+      "ano": 2015,
+      "fonte_url": "https://www.freespeechbacklash.com/sites/default/files/assets/library/download/Scruton,%20Roger%20-%20Fools,%20Frauds,%20and%20Firebrands%20(2015).pdf"
+    },
+    {
+      "id": "scruton-06",
+      "autor": "Roger Scruton",
+      "texto": "A natureza contraditória das utopias socialistas é uma explicação da violência envolvida na tentativa de impô-las: é preciso força infinita para fazer as pessoas fazerem o que é impossível.",
+      "traducao": true,
+      "original": "The contradictory nature of the socialist utopias is one explanation of the violence involved in the attempt to impose them: it takes infinite force to make people do what is impossible.",
+      "nota_traducao": "Tradução para o português feita para esta lista; o texto original está em 'original'.",
+      "obra": "\"Fools, Frauds and Firebrands: Thinkers of the New Left\"",
+      "ano": 2015,
+      "fonte_url": "https://www.freespeechbacklash.com/sites/default/files/assets/library/download/Scruton,%20Roger%20-%20Fools,%20Frauds,%20and%20Firebrands%20(2015).pdf"
+    },
+    {
+      "id": "sowell-01",
+      "autor": "Thomas Sowell",
+      "texto": "É difícil imaginar uma maneira mais estúpida ou mais perigosa de tomar decisões do que colocá-las nas mãos de pessoas que não pagam preço algum por estarem erradas.",
+      "traducao": true,
+      "original": "It is hard to imagine a more stupid or more dangerous way of making decisions than by putting those decisions in the hands of people who pay no price for being wrong.",
+      "nota_traducao": "Tradução para o português feita para esta lista; o texto original está em 'original'.",
+      "obra": "Coluna \"Wake up, Parents\", Jewish World Review, 18 de agosto",
+      "ano": 2000,
+      "fonte_url": "http://www.jewishworldreview.com/cols/sowell081800.asp"
+    },
+    {
+      "id": "sowell-02",
+      "autor": "Thomas Sowell",
+      "texto": "O socialismo em geral tem um histórico de fracasso tão evidente que só um intelectual poderia ignorá-lo ou contorná-lo.",
+      "traducao": true,
+      "original": "Socialism in general has a record of failure so blatant that only an intellectual could ignore or evade it.",
+      "nota_traducao": "Tradução para o português feita para esta lista; o texto original está em 'original'.",
+      "obra": "Coluna \"The Survival of the Left\", Forbes, 8 de setembro",
+      "ano": 1997,
+      "fonte_url": "https://www.forbes.com/forbes/1997/0908/6005128a.html"
+    },
+    {
+      "id": "sowell-03",
+      "autor": "Thomas Sowell",
+      "texto": "Grande parte da história social do mundo ocidental nas últimas três décadas consistiu em substituir o que funcionava pelo que soava bem.",
+      "traducao": true,
+      "original": "Much of the social history of the Western world over the past three decades has involved replacing what worked with what sounded good.",
+      "nota_traducao": "Tradução para o português feita para esta lista; o texto original está em 'original'.",
+      "obra": "\"Is Reality Optional?\", ensaio \"Social Deterioration\", citado pela AEI",
+      "ano": 1993,
+      "fonte_url": "https://www.aei.org/economics/quotation-of-the-day-replacing-what-works-with-what-sounds-good/"
+    },
+    {
+      "id": "sowell-04",
+      "autor": "Thomas Sowell",
+      "texto": "Praticamente nenhuma ideia é ridícula demais para ser aceita, mesmo por pessoas muito inteligentes e muito instruídas, se lhes oferecer um meio de se sentirem especiais e importantes.",
+      "traducao": true,
+      "original": "Virtually no idea is too ridiculous to be accepted, even by very intelligent and highly educated people, if it provides a way for them to feel special and important.",
+      "nota_traducao": "Tradução para o português feita para esta lista; o texto original está em 'original'.",
+      "obra": "Coluna \"Random Thoughts\", Jewish World Review, 17 de outubro",
+      "ano": 2005,
+      "fonte_url": "http://www.jewishworldreview.com/cols/sowell101705.asp"
+    },
+    {
+      "id": "sowell-05",
+      "autor": "Thomas Sowell",
+      "texto": "Alguns dos críticos mais vocais do modo como as coisas são feitas são pessoas que não fizeram nada elas mesmas e cujas únicas contribuições à sociedade são suas queixas e seu exibicionismo moral.",
+      "traducao": true,
+      "original": "Some of the most vocal critics of the way things are being done are people who have done nothing themselves, and whose only contributions to society are their complaints and moral exhibitionism.",
+      "nota_traducao": "Tradução para o português feita para esta lista; o texto original está em 'original'.",
+      "obra": "Coluna \"Random Thoughts\", Jewish World Review, 17 de outubro",
+      "ano": 2005,
+      "fonte_url": "http://www.jewishworldreview.com/cols/sowell101705.asp"
+    },
+    {
+      "id": "sowell-06",
+      "autor": "Thomas Sowell",
+      "texto": "Sempre fico sem graça quando as pessoas dizem que sou corajoso. Soldados são corajosos. Policiais são corajosos. Bombeiros são corajosos. Eu só tenho o couro duro e não ligo para o que pessoas tolas dizem.",
+      "traducao": true,
+      "original": "I'm always embarrassed when people say that I'm courageous. Soldiers are courageous. Policemen are courageous. Firemen are courageous. I just have a thick hide and disregard what silly people say.",
+      "nota_traducao": "Tradução para o português feita para esta lista; o texto original está em 'original'.",
+      "obra": "Entrevista \"Live with Thomas Sowell\", The American Enterprise (AEI)",
+      "ano": 2004,
+      "fonte_url": "https://www.aei.org/publication/live-thomas-sowell/"
+    },
+    {
+      "id": "chesterton-01",
+      "autor": "G. K. Chesterton",
+      "texto": "O ideal cristão não foi experimentado e considerado insuficiente. Foi considerado difícil e deixado sem experimentar.",
+      "traducao": true,
+      "original": "The Christian ideal has not been tried and found wanting. It has been found difficult; and left untried.",
+      "nota_traducao": "Tradução para o português feita para esta lista; o texto original está em 'original'.",
+      "obra": "\"O que há de errado com o mundo\" (What's Wrong with the World)",
+      "ano": 1910,
+      "fonte_url": "https://www.gutenberg.org/ebooks/1717"
+    },
+    {
+      "id": "chesterton-02",
+      "autor": "G. K. Chesterton",
+      "texto": "Tradição significa dar o voto à mais obscura de todas as classes, os nossos antepassados. É a democracia dos mortos.",
+      "traducao": true,
+      "original": "Tradition means giving votes to the most obscure of all classes, our ancestors. It is the democracy of the dead.",
+      "nota_traducao": "Tradução para o português feita para esta lista; o texto original está em 'original'.",
+      "obra": "\"Ortodoxia\" (Orthodoxy)",
+      "ano": 1908,
+      "fonte_url": "https://www.gutenberg.org/ebooks/130"
+    },
+    {
+      "id": "chesterton-03",
+      "autor": "G. K. Chesterton",
+      "texto": "O louco não é o homem que perdeu a razão. O louco é o homem que perdeu tudo, menos a razão.",
+      "traducao": true,
+      "original": "The madman is not the man who has lost his reason. The madman is the man who has lost everything except his reason.",
+      "nota_traducao": "Tradução para o português feita para esta lista; o texto original está em 'original'.",
+      "obra": "\"Ortodoxia\" (Orthodoxy), capítulo \"The Maniac\"",
+      "ano": 1908,
+      "fonte_url": "https://www.gutenberg.org/ebooks/130"
+    },
+    {
+      "id": "chesterton-04",
+      "autor": "G. K. Chesterton",
+      "texto": "Os anjos podem voar porque podem levar a si mesmos com leveza.",
+      "traducao": true,
+      "original": "Angels can fly because they can take themselves lightly.",
+      "nota_traducao": "Tradução para o português feita para esta lista; o texto original está em 'original'.",
+      "obra": "\"Ortodoxia\" (Orthodoxy)",
+      "ano": 1908,
+      "fonte_url": "https://www.gutenberg.org/ebooks/130"
+    },
+    {
+      "id": "chesterton-05",
+      "autor": "G. K. Chesterton",
+      "texto": "O compromisso costumava significar que meio pão era melhor do que nenhum pão. Entre os estadistas modernos, parece mesmo significar que meio pão é melhor do que um pão inteiro.",
+      "traducao": true,
+      "original": "Compromise used to mean that half a loaf was better than no bread. Among modern statesmen it really seems to mean that half a loaf is better than a whole loaf.",
+      "nota_traducao": "Tradução para o português feita para esta lista; o texto original está em 'original'.",
+      "obra": "\"O que há de errado com o mundo\" (What's Wrong with the World)",
+      "ano": 1910,
+      "fonte_url": "https://www.gutenberg.org/ebooks/1717"
+    },
+    {
+      "id": "chesterton-06",
+      "autor": "G. K. Chesterton",
+      "texto": "'Meu país, certo ou errado' é algo que nenhum patriota pensaria em dizer, exceto num caso desesperado. É como dizer 'minha mãe, bêbada ou sóbria'.",
+      "traducao": true,
+      "original": "'My country, right or wrong,' is a thing that no patriot would think of saying except in a desperate case. It is like saying, 'My mother, drunk or sober.'",
+      "nota_traducao": "Tradução para o português feita para esta lista; o texto original está em 'original'.",
+      "obra": "\"O defensor\" (The Defendant)",
+      "ano": 1901,
+      "fonte_url": "https://www.gutenberg.org/ebooks/12245"
+    },
+    {
+      "id": "chesterton-07",
+      "autor": "G. K. Chesterton",
+      "texto": "O mundo nunca passará fome por falta de maravilhas, mas apenas por falta de capacidade de se maravilhar.",
+      "traducao": true,
+      "original": "The world will never starve for want of wonders; but only for want of wonder.",
+      "nota_traducao": "Tradução para o português feita para esta lista; o texto original está em 'original'.",
+      "obra": "\"Bagatelas tremendas\" (Tremendous Trifles)",
+      "ano": 1909,
+      "fonte_url": "https://www.gutenberg.org/ebooks/8092"
+    },
+    {
+      "id": "chesterton-08",
+      "autor": "G. K. Chesterton",
+      "texto": "Os pobres às vezes se opuseram a ser mal governados; os ricos sempre se opuseram a ser governados.",
+      "traducao": true,
+      "original": "The poor have sometimes objected to being governed badly; the rich have always objected to being governed at all.",
+      "nota_traducao": "Tradução para o português feita para esta lista; o texto original está em 'original'.",
+      "obra": "\"O homem que foi Quinta-Feira\" (The Man Who Was Thursday)",
+      "ano": 1908,
+      "fonte_url": "https://www.gutenberg.org/ebooks/1695"
+    }
+  ]
+}
