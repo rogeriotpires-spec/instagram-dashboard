@@ -35,7 +35,7 @@ jobs:
         run: |
           set -e
           for t in modelos_ia ia_comum noticias_notas editar_com_ia qa_edicao noticias_reparar \
-                   gerar_programa gerar_programa_avulso gerar_pauta citacoes_pauta gerar_analises coleta_trends; do
+                   gerar_programa gerar_programa_avulso gerar_pauta citacoes_pauta teste_revisao_pauta gerar_analises coleta_trends; do
             echo "::group::$t"
             python3 "tools/$t.py" --self-test
             echo "::endgroup::"

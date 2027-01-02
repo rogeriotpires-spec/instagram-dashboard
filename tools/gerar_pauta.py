@@ -24,6 +24,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import ia_comum as C
 import modelos_ia
 import citacoes_pauta as CIT
+import revisao_pauta as REF
 
 ROOT = Path(__file__).resolve().parent.parent
 BRT = timezone(timedelta(hours=-3))
@@ -453,14 +454,14 @@ def carregar_insumos(dia, agora=None):
     }
 
 
-BLOCO_EDITORIAL = '\nLINHA EDITORIAL OBRIGATÓRIA DA PAUTA (vale para todas as options, todos os horários):\n- A pauta é SEMPRE da direita conservadora e de oposição ao governo Lula, ao PT e aos ministros do STF indicados por eles ou alinhados a eles, especialmente Alexandre de Moraes, Flávio Dino, Gilmar Mendes, Dias Toffoli e Cristiano Zanin. Tom contundente, sem concessões ao governo: nada de elogio, alívio, "avanço" ou crédito dado ao governo, ao PT ou a esses ministros.\n- Rigor factual: os FATOS (fact, números, datas, falas) ficam presos ao que está nos insumos. Nunca invente fato, número, data ou fala. A opinião entra no ÂNGULO e na ABORDAGEM: título fiel ao fato, mas texto da arte, ganchos, roteiro, slides, enquete e legenda com a leitura conservadora e crítica.\n- Quando o fato for do governo, do PT ou do STF, mostre o custo para o cidadão, a contradição ou o abuso. Quando o fato for da direita, apresente a proposta ou a posição pelo que ela é, sem ressalvas.\n- Mesmo em tema sem política direta (economia, segurança, cotidiano), procure o efeito das decisões do governo sobre o cidadão, sem inventar ligação que os fatos não mostrem.\n\nÂNGULO DOS GRANDES CONSERVADORES (obrigatório em 1 ou 2 assuntos mais relevantes do dia):\n- Escolha os 1 ou 2 assuntos mais relevantes da pauta e dê a cada um deles um ângulo inspirado em um destes autores: Olavo de Carvalho, Roberto Campos, Nelson Rodrigues, Edmund Burke, Margaret Thatcher, Ronald Reagan, Roger Scruton, Thomas Sowell, G. K. Chesterton.\n- Nessas options, acrescente o campo "angulo_conservador":\n  - com citação: {{"modo": "citacao", "citacao_id": "id da lista abaixo", "autor": "nome do autor", "comentario": "uma ou duas frases ligando a citação ao fato do dia"}}\n  - sem citação que caiba: {{"modo": "inspiracao", "autor": "nome do autor", "comentario": "interpretação inspirada no pensamento do autor, SEM aspas e sem atribuir frase a ele"}}\n- Citação só pode vir da LISTA DE CITAÇÕES VERIFICADAS abaixo, pelo id, copiada com o texto EXATO (em português). Nunca cite de memória, nunca parafraseie dentro de aspas, nunca use frase que não esteja na lista. Se nenhuma citação couber bem, use o modo "inspiracao".\n- Qualquer texto entre aspas atribuído a um desses autores que não esteja na lista com o texto exato faz a option ser descartada.\n- As outras options não precisam do campo.\n\nLISTA DE CITAÇÕES VERIFICADAS (id | autor | texto exato | obra, ano):\n{citacoes}\n'
+BLOCO_EDITORIAL = '\nLINHA EDITORIAL OBRIGATÓRIA DA PAUTA (vale para todas as options, todos os horários):\n- A pauta é SEMPRE da direita conservadora e de oposição ao governo Lula, ao PT e aos ministros do STF indicados por eles ou alinhados a eles, especialmente Alexandre de Moraes, Flávio Dino, Gilmar Mendes, Dias Toffoli e Cristiano Zanin. Tom contundente, sem concessões ao governo: nada de elogio, alívio, "avanço" ou crédito dado ao governo, ao PT ou a esses ministros.\n- Rigor factual: os FATOS (fact, números, datas, falas) ficam presos ao que está nos insumos. Nunca invente fato, número, data ou fala. A opinião entra no ÂNGULO e na ABORDAGEM: título fiel ao fato, mas texto da arte, ganchos, roteiro, slides, enquete e legenda com a leitura conservadora e crítica.\n- Quando o fato for do governo, do PT ou do STF, mostre o custo para o cidadão, a contradição ou o abuso. Quando o fato for da direita, apresente a proposta ou a posição pelo que ela é, sem ressalvas.\n- Mesmo em tema sem política direta (economia, segurança, cotidiano), procure o efeito das decisões do governo sobre o cidadão, sem inventar ligação que os fatos não mostrem.\n\nÂNGULO DOS GRANDES CONSERVADORES (obrigatório em 1 ou 2 assuntos mais relevantes do dia):\n- Escolha os 1 ou 2 assuntos mais relevantes da pauta e dê a cada um deles um ângulo inspirado em um destes autores: Olavo de Carvalho, Roberto Campos, Nelson Rodrigues, Edmund Burke, Margaret Thatcher, Ronald Reagan, Roger Scruton, Thomas Sowell, G. K. Chesterton.\n- Nessas options, acrescente o campo "angulo_conservador":\n  - com citação: {{"modo": "citacao", "citacao_id": "id da lista abaixo", "autor": "nome do autor", "comentario": "uma ou duas frases ligando a citação ao fato do dia"}}\n  - sem citação que caiba: {{"modo": "inspiracao", "autor": "nome do autor", "comentario": "interpretação inspirada no pensamento do autor, SEM aspas e sem atribuir frase a ele"}}\n- Citação só pode vir da LISTA DE CITAÇÕES VERIFICADAS abaixo, pelo id, copiada com o texto EXATO (em português). Nunca cite de memória, nunca parafraseie dentro de aspas, nunca use frase que não esteja na lista. Obrigatório: pelo menos um dos assuntos principais deve usar o modo \"citacao\". Somente para um segundo assunto, se nenhuma citação couber bem, use o modo "inspiracao".\n- Qualquer texto entre aspas atribuído a um desses autores que não esteja na lista com o texto exato faz a option ser descartada.\n- As outras options não precisam do campo.\n\nLISTA DE CITAÇÕES VERIFICADAS (id | autor | texto exato | obra, ano):\n{citacoes}\n'
 
 
 def _prompt_sistema(seguidores):
     voz = _texto(ROOT / "prompts" / "voz-editorial.md")
     estilo = _texto(ROOT / "prompts" / "estilo-imagem.md")
     publico = f"cerca de {seguidores:,} seguidores".replace(",", ".") if seguidores else "cerca de 80 mil seguidores"
-    return f"""Você é o pauteiro de Rogerio Pires (@rogerrio, Instagram verificado, {publico}). Ele é jornalista, professor, gestor público no Rio de Janeiro, comentarista da Jovem Pan News Rio e escreve na Revista Timeline. Linha editorial: direita conservadora, crítica ao governo Lula, ao PT, ao ativismo do STF e à grande mídia; apoio a Flávio Bolsonaro e ao PL. Tom: contundente na maior parte das pautas, variando conforme o tema (irônico, sóbrio, emocional). Público: maioria acima de 45 anos, Rio e São Paulo à frente, compartilha muito por mensagem.
+    return f"""Você é o pauteiro de Rogerio Pires (@rogerrio, Instagram verificado, {publico}). Ele é jornalista, professor, gestor público no Rio de Janeiro, comentarista da Jovem Pan News Rio e escreve na Revista Timeline. Linha editorial: direita conservadora, crítica ao governo Lula, ao PT, ao ativismo do STF e à grande mídia; apoio a Flávio Bolsonaro e ao PL. Tom: contundente em todos os horários e em todas as pautas, sem concessões. Público: maioria acima de 45 anos, Rio e São Paulo à frente, compartilha muito por mensagem.
 
 Responda SOMENTE com um objeto JSON da pauta, sem markdown e sem texto fora do JSON.
 
@@ -492,7 +493,7 @@ Cada slot: {{"time": "...", "type": "...", "kind": "...", "options": [option A, 
 - Ignore notícias que sejam claramente moda, novela, horóscopo, celebridade ou lifestyle sem interesse público, mesmo que apareçam na lista.
 - Priorize temas com histórico de bom desempenho: STF, corrupção, economia no bolso, imprensa, eleição, segurança pública, Rio de Janeiro. Um fato forte que também está em alta no X ganha prioridade; um ataque à direita em alta pode virar pauta de resposta com fato.
 - Fontes só no campo sources. No máximo uma atribuição por texto.
-""" + BLOCO_EDITORIAL.format(citacoes=CIT.lista_para_prompt())
+""" + BLOCO_EDITORIAL.format(citacoes=CIT.lista_para_prompt()) + "\n" + REF.LINHA + REF.REGRA_CITACAO
 
 
 def _prompt_usuario(dia, gerado, insumos, aviso=None):
@@ -580,6 +581,9 @@ def _evitar_do_doc(doc, insumos, exceto=None):
                 evitar.append(o["title"])
     for rp in insumos.get("pautas_recentes") or []:
         if isinstance(rp, dict):
+            for op in rp.get("opcoes") or []:
+                if isinstance(op, dict) and op.get("title"):
+                    evitar.append(str(op["title"]))
             for k in ("titulos", "titles", "temas"):
                 if isinstance(rp.get(k), list):
                     evitar.extend(str(x) for x in rp[k])
@@ -1041,11 +1045,30 @@ def _escrever_output(arquivo, dia):
         fh.write(f"data={dia.isoformat()}\n")
 
 
+_CONTEXTO_GERACAO = {}
+
+
 def gerar(dia=None, agora=None):
+    """Gera a pauta e, em qualquer caminho de saída, faz a revisão editorial final antes de devolver."""
+    _CONTEXTO_GERACAO.clear()
+    arquivo = _gerar_inicial(dia=dia, agora=agora)
+    ctx = dict(_CONTEXTO_GERACAO)
+    doc = _ler_json(arquivo)
+    anterior = json.loads(json.dumps(doc))
+    try:
+        REF.Revisao(__import__("sys").modules[__name__], ctx["dia"], ctx["gerado"], ctx["insumos"], ctx["permitidas"], arquivo).executar(doc)
+    except (modelos_ia.ModelError, ValueError, TypeError, AttributeError, KeyError, IndexError) as e:
+        print(f"aviso: revisão editorial final não concluída; mantida a pauta anterior ({e})", file=sys.stderr)
+        _gravar(anterior, arquivo)
+    return arquivo
+
+
+def _gerar_inicial(dia=None, agora=None):
     agora = agora_sp(agora)
     dia = dia or data_da_pauta(agora)
     gerado = agora.replace(microsecond=0).isoformat()
     insumos = carregar_insumos(dia, agora)
+    _CONTEXTO_GERACAO.update(dia=dia, gerado=gerado, insumos=insumos)
     permitidas = _urls_permitidas(
         insumos["noticias"], insumos["x_trends"], insumos.get("trends_x"),
         insumos["pautas_recentes"], insumos["sob"], insumos["quentes"],
@@ -1056,6 +1079,7 @@ def gerar(dia=None, agora=None):
         f"notícias={len(insumos['noticias'])}, slots={len(insumos['slots'])}",
         file=sys.stderr,
     )
+    _CONTEXTO_GERACAO.update(permitidas=permitidas)
     arquivo = ROOT / "pautas" / f"{dia.isoformat()}.json"
     aviso = None
     ultimo_erro = None

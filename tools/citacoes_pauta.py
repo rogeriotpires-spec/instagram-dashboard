@@ -108,7 +108,21 @@ def citacoes_irregulares(opt, lista=None):
     """Trechos entre aspas atribuídos a um autor da lista que não batem com o texto exato."""
     lista = carregar_lista() if lista is None else lista
     problemas = []
+    # Linhas geradas pelo próprio sistema com a citação exata, o autor e a obra da lista.
+    # O título da obra também pode estar entre aspas e não deve ser confundido com uma fala.
+    canonicas = []
+    for c in lista:
+        canonica = linha_do_angulo({"modo": "citacao", "citacao_id": c["id"]}, lista)
+        canonicas.append(canonica)
+        sem = canonica.replace("\u2014", "-").replace("\u2013", "-")
+        if sem != canonica:
+            canonicas.append(sem)
+    canonicas.sort(key=len, reverse=True)
     for texto in _textos_da_option(opt):
+        if "Citação: " in texto:
+            for canonica in canonicas:
+                if canonica in texto:
+                    texto = texto.replace(canonica, " ")
         for m in ASPAS_RE.finditer(texto):
             trecho = next(g for g in m.groups() if g is not None)
             antes = texto[max(0, m.start() - 110):m.start()]

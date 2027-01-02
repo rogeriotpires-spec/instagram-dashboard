@@ -1,0 +1,724 @@
+"""Revisão editorial final da pauta: tom contundente, citação pertinente e duas opções às 14h."""
+from __future__ import annotations
+
+import copy
+import json
+import re
+import sys
+import unicodedata
+
+import citacoes_pauta as CIT
+
+LINHA = """LINHA EDITORIAL OBRIGATÓRIA E PRIORITÁRIA, EM TODOS OS HORÁRIOS (10h, 14h e Noite) E EM TODAS AS OPTIONS:
+- Tom contundente, direto e sem concessões, na linha conservadora de oposição ao governo Lula, ao PT e aos ministros do STF indicados por eles ou alinhados a eles, especialmente Alexandre de Moraes, Flávio Dino, Gilmar Mendes, Dias Toffoli e Cristiano Zanin.
+- É proibido texto morno, neutro, burocrático ou apenas informativo. A legenda, os ganchos, o roteiro, o texto da arte, os slides, a enquete e o ângulo precisam mostrar uma posição clara. Não basta escrever "contundente" no campo tone.
+- Comece a opinião com uma afirmação firme. Aponte o custo para o cidadão, a contradição, o abuso de poder ou a responsabilidade, conforme o fato. Feche com uma pergunta que tome posição. Nada de "entendemos os dois lados", "resta saber", "é importante acompanhar", elogio ou crédito ao governo, ao PT ou a esses ministros.
+- Priorize notícias políticas (Lula, PT, STF, impostos, gastos públicos, corrupção, segurança pública, liberdade de expressão) nos três horários, inclusive nos Stories da noite. Evite montar o dia com notícias de serviço, clima ou celebridades quando houver política disponível.
+- Se o tema não for político, trate-o com firmeza pelos valores conservadores (liberdade individual, propriedade, segurança, família, responsabilidade do poder público), somente quando o próprio fato permitir. Não invente culpa do governo. Em mortes, doenças e tragédias, não deboce das vítimas; seja firme ao cobrar segurança e responsabilidade, se o fato sustentar isso.
+- RIGOR FACTUAL: use somente os fatos das fontes coletadas. Não invente fato, número, data, fala, crime ou relação de causa. Nunca afirme crime sem condenação. A contundência está no ângulo e na linguagem. Title e fact continuam fiéis ao fato.
+- Não use travessão.
+"""
+
+REGRA_CITACAO = """
+REGRA FINAL, QUE PREVALECE EM CASO DE CONFLITO: a pauta de cada dia precisa ter PELO MENOS UMA citação entre aspas.
+No assunto principal mais relevante, use obrigatoriamente angulo_conservador com modo "citacao" e o id da citação
+mais pertinente da lista. Escolha como assunto principal um tema que tenha ligação real e direta com alguma citação
+da lista. Não faça ligações fracas, como usar Thomas Sowell sobre socialismo numa notícia sobre o Irã.
+O ângulo conservador fica em 1 ou 2 assuntos. Cada horário, especialmente o das 14h, deve ter duas options completas.
+"""
+
+
+ERROS_EXTRA = (ValueError, TypeError, AttributeError, KeyError, IndexError)
+
+# Frases que tratam especificamente de socialismo: exigem que o próprio assunto fale disso.
+ESPECIFICAS_SOCIALISMO = {
+    "olavo-01", "olavo-02", "olavo-03", "olavo-04", "campos-01", "campos-07",
+    "scruton-05", "scruton-06", "sowell-02",
+}
+PALAVRAS_SOCIALISMO = (
+    r"\bsocialis\w*|\bcomunis\w*|\bmarx\w*|\besquerd\w*|\bpt\b|\bpetis\w*|"
+    r"\blula\b|\bestatiza\w*|\bdistribu\w* de renda"
+)
+POLITICA = (
+    r"\blula\b|\bpt\b|\bpetis\w*|\bgoverno\b|\bstf\b|\bsupremo\b|\bfachin\b|\bmoraes\b|"
+    r"\bdino\b|\bgilmar\b|\btoffoli\b|\bzanin\b|\bministro\w*|\bimposto\w*|\btribut\w*|"
+    r"\bveto\b|\bveta\b|\bvetou\b|\bcongresso\b|\bsenado\b|\bcamara\b|\bcorrup\w*|"
+    r"\borcamento\b|\bsocialis\w*|\bcomunis\w*|\bcensura\b|\bmec\b|\bprefeitura\b|"
+    r"\beleic\w*|\bdeputad\w*|\bjudiciar\w*|\bjuiz\w*"
+)
+CAMPOS = {
+    "r": ("caption", "hooks", "script", "screen_text"),
+    "i": ("caption", "art_text", "prompt"),
+    "c": ("caption", "slides", "art_text", "prompt"),
+    "s": ("caption", "poll", "slides"),
+}
+
+
+def _n(s):
+    return "".join(
+        c for c in unicodedata.normalize("NFD", str(s or "").lower())
+        if unicodedata.category(c) != "Mn"
+    )
+
+
+def _tema(o):
+    return "%s. %s" % (o.get("title") or "", o.get("fact") or "")
+
+
+def incompatibilidade(cid, o, idx):
+    """Barra id desconhecido e citação cujo assunto específico não aparece no tema."""
+    c = idx.get(cid)
+    if not c:
+        return "citação fora da lista verificada: %r" % (cid,)
+    tema = _n(_tema(o))
+    if cid in ESPECIFICAS_SOCIALISMO and not re.search(PALAVRAS_SOCIALISMO, tema):
+        return "a citação %s trata de socialismo ou da esquerda, e o tema não trata disso" % cid
+    if cid == "campos-04" and not re.search(r"\bpt\b|\bpetis\w*|\blula\b", tema):
+        return "a citação campos-04 trata do PT, e o tema não trata do PT"
+    return ""
+
+
+class Revisao:
+    def __init__(self, g, dia, gerado, insumos, permitidas, arquivo):
+        self.g = g
+        self.dia = dia
+        self.gerado = gerado
+        self.insumos = insumos
+        self.permitidas = permitidas
+        self.arquivo = arquivo
+        self.lista = CIT.carregar_lista()
+        self.idx = CIT.por_id(self.lista)
+
+    def ia(self, sistema, dados, nome, max_tokens=5000, temperature=0.3):
+        r = self.g.modelos_ia.completar(
+            [
+                {"role": "system", "content": sistema + "\nResponda SOMENTE com um objeto JSON válido."},
+                {"role": "user", "content": json.dumps(dados, ensure_ascii=False)},
+            ],
+            schema_nome=nome, max_tokens=max_tokens, temperature=temperature, timeout=180,
+        )
+        if not isinstance(r, dict):
+            raise ValueError("a IA não devolveu um objeto JSON")
+        return r
+
+    def erros(self):
+        return (self.g.modelos_ia.ModelError,) + ERROS_EXTRA
+
+    def fonte(self, o):
+        urls = {s.get("url") for s in o.get("sources") or [] if isinstance(s, dict)}
+        out = []
+        for n in self.insumos.get("noticias") or []:
+            if any(isinstance(x, dict) and x.get("url") in urls for x in n.get("outlets") or []):
+                out.append({"title": n.get("title"), "summary": n.get("summary")})
+        return out
+
+    def base(self, o):
+        """Cópia da option sem o ângulo conservador já escrito."""
+        o = copy.deepcopy(o)
+        a = o.pop("angulo_conservador", None)
+        if isinstance(a, dict):
+            linha = self.g.sem_travessao(CIT.linha_do_angulo(a, self.lista))
+            tl = o.get("timeline") or {}
+            for k in ("angle", "motivo"):
+                if isinstance(tl.get(k), str):
+                    tl[k] = tl[k].replace(linha, "").strip()
+        return o
+
+    def colocar_angulo(self, o, angulo):
+        novo = self.base(o)
+        if angulo:
+            novo["angulo_conservador"] = copy.deepcopy(angulo)
+            CIT.aplicar_angulo(novo, self.lista)
+            if novo["angulo_conservador"].get("modo") == "citacao":
+                # a página mostra timeline.angle; garante que a citação apareça
+                tl = novo["timeline"]
+                linha = CIT.linha_do_angulo(novo["angulo_conservador"], self.lista)
+                if not tl.get("rende"):
+                    tl["angle"] = linha
+        problemas = CIT.conferir_angulo(novo, self.lista) + CIT.citacoes_irregulares(novo, self.lista)
+        if problemas:
+            raise ValueError("; ".join(problemas))
+        novo = self.g.sem_travessao(novo)
+        return novo
+
+    def citacao_visivel(self, o):
+        a = o.get("angulo_conservador")
+        if not isinstance(a, dict) or a.get("modo") != "citacao":
+            return False
+        c = self.idx.get(a.get("citacao_id"))
+        if not c:
+            return False
+        texto = self.g.sem_travessao(c["texto"])
+        tl = o.get("timeline") or {}
+        visivel = str(tl.get("angle") or "")
+        return (
+            '"%s"' % texto in visivel
+            and c["autor"] in visivel
+            and self.g.sem_travessao(str(c.get("obra") or "")) in visivel
+            and not CIT.conferir_angulo(o, self.lista)
+            and not CIT.citacoes_irregulares(o, self.lista)
+        )
+
+    # ---------- duas opções às 14h ----------
+    def repeticoes(self, doc):
+        self.g._gravar(doc, self.arquivo)
+        codigo, texto = self.g._rodar_repeticao(self.arquivo)
+        linhas = []
+        for l in (texto or "").splitlines():
+            if "REPETIDO" in l:
+                # retira a posição, que muda quando entra uma opção, mantendo o conteúdo
+                linhas.append(re.sub(r"op[çc][ãa]o \S+ ", "", l.strip()))
+        if codigo != 0 and not linhas:
+            return None
+        return linhas
+
+    def parecidos(self, a, b):
+        import repeticao
+        wa = repeticao.norm(_tema(a))
+        wb = repeticao.norm(_tema(b))
+        if a.get("title") == b.get("title"):
+            return True
+        ua = {s.get("url") for s in a.get("sources") or [] if isinstance(s, dict)}
+        ub = {s.get("url") for s in b.get("sources") or [] if isinstance(s, dict)}
+        return bool(ua & ub) or repeticao.sim(wa, wb) >= 0.38
+
+    def completar_14h(self, doc, tentativas=3):
+        g = self.g
+        for esp in self.insumos.get("slots") or []:
+            if str(esp.get("time")) != "14h":
+                continue
+            slot = next((s for s in doc.get("slots") or [] if str(s.get("time")) == "14h"), None)
+            if not slot or len(slot.get("options") or []) != 1:
+                continue
+            existente = slot["options"][0]
+            antes = self.repeticoes(doc)
+            motivos = [
+                "O horário 14h ficou com apenas uma option válida. Refaça o horário para ter DUAS. "
+                "Mantenha a option que já existe e crie outra, de tema diferente dela. "
+                "Preencha todos os campos obrigatórios do tipo %s." % esp.get("type")
+            ] + g._motivos_do_slot(doc.get("avisos") or [], esp)
+            for n in range(1, tentativas + 1):
+                print("14h com 1 opção; refazendo o horário, tentativa %d" % n, file=sys.stderr)
+                evitar = g._evitar_do_doc(doc, self.insumos)
+                pedido = g._prompt_slot(self.dia, self.gerado, self.insumos, esp, motivos, evitar).replace(
+                    "Um horário da pauta ficou sem nenhuma opção válida e não pode sumir. ", ""
+                )
+                pedido = (
+                    "O horário 14h tem somente UMA option válida. É obrigatório completar com uma SEGUNDA option "
+                    "de tema diferente. A option existente será mantida: "
+                    + json.dumps({"title": existente.get("title"), "fact": existente.get("fact")}, ensure_ascii=False)
+                    + ". Envie duas options novas e completas, para haver uma reserva. "
+                    + pedido
+                )
+                try:
+                    bruto = g.modelos_ia.completar(
+                        [
+                            {"role": "system", "content": g._prompt_sistema(self.insumos.get("seguidores"))},
+                            {"role": "user", "content": pedido},
+                        ],
+                        schema_nome="pauta_slot", max_tokens=6000, temperature=0.3, timeout=180,
+                    )
+                    novo = bruto.get("slot") if isinstance(bruto, dict) and isinstance(bruto.get("slot"), dict) else bruto
+                    if isinstance(bruto, dict) and isinstance(bruto.get("slots"), list) and not (
+                        isinstance(novo, dict) and novo.get("options")
+                    ):
+                        novo = next((x for x in bruto["slots"] if isinstance(x, dict)), bruto)
+                    if not isinstance(novo, dict):
+                        raise ValueError("a nova tentativa não devolveu um slot")
+                    opcoes = novo.get("options") or []
+                    if isinstance(opcoes, dict):
+                        opcoes = list(opcoes.values())
+                    candidatos = []
+                    for op in opcoes:
+                        try:
+                            candidatos.append(g._normalizar_option(op, esp["type"], self.permitidas))
+                        except ERROS_EXTRA as e:
+                            motivos.append(str(e))
+                    pares = [[existente, c] for c in candidatos]
+                    if len(candidatos) >= 2:
+                        pares.append(candidatos[:2])
+                    for par in pares:
+                        if self.parecidos(par[0], par[1]):
+                            motivos.append("as duas opções das 14h tratam do mesmo tema; escolha outro assunto")
+                            continue
+                        teste = copy.deepcopy(doc)
+                        alvo = next(s for s in teste["slots"] if str(s.get("time")) == "14h")
+                        alvo["options"] = copy.deepcopy(par)
+                        depois = self.repeticoes(teste)
+                        if depois is None:
+                            continue
+                        extras = list(depois)
+                        for antigo in antes or []:
+                            if antigo in extras:
+                                extras.remove(antigo)
+                        if extras:
+                            motivos.extend(extras[:4])
+                            continue
+                        slot["options"] = copy.deepcopy(par)
+                        g._gravar(doc, self.arquivo)
+                        print("14h completado com 2 opções na tentativa %d" % n, file=sys.stderr)
+                        return doc
+                except self.erros() as e:
+                    motivos.append(str(e))
+                    print("nova tentativa %d das 14h falhou: %s" % (n, e), file=sys.stderr)
+                motivos = motivos[:2] + motivos[-8:] if len(motivos) > 10 else motivos
+            print("aviso: 14h continua com 1 opção após novas tentativas", file=sys.stderr)
+            doc.setdefault("avisos", []).append("slot 14h com apenas 1 opção mesmo após nova tentativa")
+            g._gravar(doc, self.arquivo)
+        return doc
+
+    # ---------- tom ----------
+    def itens(self, doc):
+        out = {}
+        for si, s in enumerate(doc.get("slots") or []):
+            for oi, o in enumerate(s.get("options") or []):
+                out["%d.%d" % (si, oi)] = (s, oi, o)
+        return out
+
+    def reescrever_tom(self, slot, opcoes, avisos=None):
+        g = self.g
+        tipo = slot.get("type")
+        campos = CAMPOS.get(tipo, ("caption",))
+        enviadas = []
+        for chave, o in opcoes.items():
+            b = self.base(o)
+            item = {"id": chave, "title": b.get("title"), "fact": b.get("fact"), "fonte": self.fonte(b)}
+            for k in campos + ("timeline", "duration", "risk_note", "style"):
+                if k in b:
+                    item[k] = b[k]
+            if avisos and avisos.get(chave):
+                item["problema_anterior"] = avisos[chave]
+            enviadas.append(item)
+        sistema = LINHA + """
+Você revisa a pauta de Rogerio Pires. Reescreva TODAS as options recebidas para deixá-las contundentes.
+Mantenha o assunto, os fatos e o formato de cada uma. Não altere title, fact nem sources.
+Não cite autores e não escreva frases entre aspas atribuídas a ninguém. Não inclua citação de conservadores.
+Em imagem, art_text deve continuar com a linha "Siga @rogerrio (Instagram) @rogerrioX (X)", e o prompt deve
+manter o estilo e usar o mesmo texto da arte. Em carrossel, de 6 a 10 slides. Em stories, poll com question e duas answers em options.
+Responda {"options": [{"id": "mesmo id", "caption": "...", ...somente os campos recebidos entre caption, hooks, script,
+screen_text, slides, art_text, prompt, poll, "angulo": "ângulo contundente em uma ou duas frases"}]}.
+Mantenha o tipo de cada campo (texto continua texto, lista continua lista)."""
+        r = self.ia(sistema, {"horario": slot.get("time"), "tipo": tipo, "options": enviadas}, "pauta_tom", max_tokens=6000)
+        respostas = r.get("options") or []
+        for resp in respostas if isinstance(respostas, list) else []:
+            if not isinstance(resp, dict):
+                continue
+            chave = str(resp.get("id"))
+            if chave not in opcoes:
+                continue
+            original = opcoes[chave]
+            try:
+                novo = self.base(original)
+                for k in campos:
+                    if k in resp and resp[k]:
+                        if k in original and original[k] and not isinstance(resp[k], type(original[k])):
+                            raise ValueError("campo %s mudou de formato" % k)
+                        novo[k] = resp[k]
+                ang = resp.get("angulo")
+                if not isinstance(ang, str) or not ang.strip():
+                    raise ValueError("revisão sem ângulo")
+                tl = novo.get("timeline") or {"rende": False}
+                if tl.get("rende"):
+                    novo["timeline"] = {"rende": True, "angle": ang.strip()}
+                else:
+                    novo["timeline"] = {"rende": False, "motivo": g.sem_travessao(ang.strip())}
+                novo["tone"] = "contundente"
+                permitidas = {s.get("url") for s in original.get("sources") or [] if isinstance(s, dict)}
+                normal = g._normalizar_option(novo, tipo, permitidas)
+                normal["title"] = original["title"]
+                normal["fact"] = original["fact"]
+                normal["sources"] = copy.deepcopy(original["sources"])
+                contexto = json.dumps([original, self.fonte(original)], ensure_ascii=False)
+                nums_antes = set(re.findall(r"\d+(?:[.,]\d+)*", contexto))
+                nums_depois = set(re.findall(r"\d+(?:[.,]\d+)*", json.dumps(normal, ensure_ascii=False)))
+                if nums_depois - nums_antes:
+                    raise ValueError("a reescrita trouxe números que não estavam no material: %s" % ", ".join(sorted(nums_depois - nums_antes)))
+                if isinstance(original.get("angulo_conservador"), dict):
+                    normal = self.colocar_angulo(normal, original["angulo_conservador"])
+                _, oi, _ = self._pos  # substituído abaixo
+            except self.erros() as e:
+                pass
+        return
+
+    # ---------- tom ----------
+    def itens(self, doc):
+        out = {}
+        for si, s in enumerate(doc.get("slots") or []):
+            for oi, o in enumerate(s.get("options") or []):
+                out["%d.%d" % (si, oi)] = (s, oi, o)
+        return out
+
+    def reescrever_tom(self, doc, chaves, avisos=None):
+        g = self.g
+        itens = self.itens(doc)
+        enviadas = []
+        for chave in chaves:
+            s, _, o = itens[chave]
+            b = self.base(o)
+            campos = CAMPOS.get(s.get("type"), ("caption",))
+            item = {
+                "id": chave, "horario": s.get("time"), "tipo": s.get("type"),
+                "title": b.get("title"), "fact": b.get("fact"), "fonte": self.fonte(b),
+                "campos_para_reescrever": [k for k in campos if k in b],
+            }
+            for k in campos + ("timeline", "duration", "risk_note", "style"):
+                if k in b:
+                    item[k] = b[k]
+            if avisos and avisos.get(chave):
+                item["problema_anterior"] = avisos[chave]
+            enviadas.append(item)
+        sistema = LINHA + """
+Você revisa a pauta de Rogerio Pires. Reescreva TODAS as options recebidas para deixá-las contundentes.
+Mantenha o assunto, os fatos e o formato de cada uma. Não altere title, fact nem sources.
+Não cite autores e não escreva frases entre aspas atribuídas a ninguém.
+Em imagem, art_text deve continuar com a linha "Siga @rogerrio (Instagram) @rogerrioX (X)", e o prompt deve
+manter o estilo e usar o mesmo texto da arte. Carrossel: de 6 a 10 slides. Stories: poll com question e duas respostas em options.
+Responda {"options": [{"id": "mesmo id", ...cada campo listado em campos_para_reescrever,
+"angulo": "ângulo contundente em uma ou duas frases"}]}.
+Mantenha o tipo de cada campo (texto continua texto, lista continua lista)."""
+        r = self.ia(sistema, {"options": enviadas}, "pauta_tom", max_tokens=6000)
+        respostas = r.get("options") or []
+        falhas = {}
+        feitos = set()
+        for resp in respostas if isinstance(respostas, list) else []:
+            if not isinstance(resp, dict):
+                continue
+            chave = str(resp.get("id"))
+            if chave not in chaves or chave in feitos:
+                continue
+            s, oi, original = itens[chave]
+            tipo = s.get("type")
+            try:
+                novo = self.base(original)
+                for k in CAMPOS.get(tipo, ("caption",)):
+                    if k in original and original[k]:
+                        if k not in resp or not resp[k]:
+                            raise ValueError("a reescrita não trouxe o campo %s" % k)
+                        if not isinstance(resp[k], type(original[k])):
+                            raise ValueError("campo %s mudou de formato" % k)
+                        novo[k] = resp[k]
+                ang = resp.get("angulo")
+                if not isinstance(ang, str) or not ang.strip():
+                    raise ValueError("revisão sem ângulo")
+                tl = novo.get("timeline") or {"rende": False}
+                if tl.get("rende"):
+                    novo["timeline"] = {"rende": True, "angle": ang.strip()}
+                else:
+                    novo["timeline"] = {"rende": False, "motivo": ang.strip()}
+                novo["tone"] = "contundente"
+                permitidas = {x.get("url") for x in original.get("sources") or [] if isinstance(x, dict)}
+                normal = g._normalizar_option(novo, tipo, permitidas)
+                normal["title"] = original["title"]
+                normal["fact"] = original["fact"]
+                normal["sources"] = copy.deepcopy(original["sources"])
+                contexto = json.dumps([original, self.fonte(original)], ensure_ascii=False)
+                nums_antes = set(re.findall(r"\d+(?:[.,]\d+)*", contexto))
+                nums_depois = set(re.findall(r"\d+(?:[.,]\d+)*", json.dumps(normal, ensure_ascii=False)))
+                if nums_depois - nums_antes:
+                    raise ValueError(
+                        "a reescrita trouxe números que não estavam no material: %s"
+                        % ", ".join(sorted(nums_depois - nums_antes))
+                    )
+                if isinstance(original.get("angulo_conservador"), dict):
+                    normal = self.colocar_angulo(normal, original["angulo_conservador"])
+                s["options"][oi] = normal
+                feitos.add(chave)
+            except self.erros() as e:
+                falhas[chave] = str(e)
+                print("reescrita de tom recusada em %s: %s" % (original.get("title"), e), file=sys.stderr)
+        return falhas
+
+    def auditar(self, doc):
+        """Conferência separada: tom de cada option, fidelidade aos fatos e pertinência das citações."""
+        enviadas = []
+        for chave, (s, _, o) in self.itens(doc).items():
+            b = self.base(o)
+            item = {"id": chave, "horario": s.get("time"), "fonte": self.fonte(o)}
+            for k in ("title", "fact") + CAMPOS.get(s.get("type"), ("caption",)) + ("timeline",):
+                if k in b:
+                    item[k] = b[k]
+            a = o.get("angulo_conservador")
+            if isinstance(a, dict) and a.get("modo") == "citacao":
+                c = self.idx.get(a.get("citacao_id"))
+                item["citacao"] = {
+                    "citacao_id": a.get("citacao_id"),
+                    "texto": c.get("texto") if c else None,
+                    "autor": c.get("autor") if c else None,
+                    "comentario": a.get("comentario"),
+                }
+            enviadas.append(item)
+        sistema = LINHA + """
+Você é o revisor independente e rigoroso da pauta. Avalie cada option.
+- tom_ok: true somente se a legenda E o conteúdo principal (roteiro, arte, slides ou enquete) forem claramente
+  contundentes e conservadores. Texto informativo, neutro, equilibrado entre os dois lados ou que dá crédito
+  ao governo, ao PT ou aos ministros alinhados é tom_ok false. Ignore o rótulo "tone".
+- fatos_ok: false se o texto acrescentar fato, número, fala ou relação de causa que não esteja em title, fact ou fonte,
+  ou afirmar crime sem condenação. Opinião forte sobre o fato é permitida.
+- citacao_ok: somente quando houver citacao. true apenas se o assunto central da citação for diretamente o mesmo
+  assunto da notícia, sem precisar de uma cadeia de suposições. Exemplo de ligação fraca, que deve ser false:
+  usar a frase de Thomas Sowell sobre o fracasso do socialismo numa notícia sobre ataque dos EUA e de Israel ao Irã.
+  Se não houver citacao, use false.
+- principais: escolha os 1 ou 2 ids dos assuntos mais relevantes do dia, dando preferência aos temas políticos.
+Responda {"options": [{"id": "...", "tom_ok": true, "fatos_ok": true, "citacao_ok": false, "motivo": "explicação curta"}],
+"principais": ["id", "id"]}."""
+        r = self.ia(sistema, {"options": enviadas}, "pauta_conferencia", max_tokens=3000, temperature=0.0)
+        res = {}
+        for x in r.get("options") or []:
+            if isinstance(x, dict):
+                res[str(x.get("id"))] = x
+        principais = [str(x) for x in (r.get("principais") or []) if str(x) in self.itens(doc)]
+        return res, principais[:2]
+
+    def reforcar_tom(self, doc, tentativas=2):
+        falhas = {}
+        pendentes = list(self.itens(doc))
+        for n in range(1, tentativas + 1):
+            if not pendentes:
+                break
+            # por horário, para a resposta não ficar grande demais
+            grupos = {}
+            itens = self.itens(doc)
+            for chave in pendentes:
+                grupos.setdefault(chave.split(".")[0], []).append(chave)
+            anteriores = {k: copy.deepcopy(itens[k][2]) for k in pendentes}
+            for _, grupo in grupos.items():
+                try:
+                    falhas.update(self.reescrever_tom(doc, grupo, falhas))
+                except self.erros() as e:
+                    print("revisão de tom falhou na tentativa %d: %s" % (n, e), file=sys.stderr)
+            try:
+                res, principais = self.auditar(doc)
+                if principais:
+                    self.principais = principais
+            except self.erros() as e:
+                print("conferência de tom falhou na tentativa %d: %s" % (n, e), file=sys.stderr)
+                # sem conferência, não publica a reescrita
+                for chave, anterior in anteriores.items():
+                    s, oi, _ = self.itens(doc)[chave]
+                    s["options"][oi] = anterior
+                continue
+            novos = []
+            for chave in list(self.itens(doc)):
+                x = res.get(chave) or {}
+                if x.get("fatos_ok") is False:
+                    s, oi, _ = self.itens(doc)[chave]
+                    if chave in anteriores:
+                        s["options"][oi] = anteriores[chave]
+                        print("reescrita desfeita por fato sem fonte em %s" % s["options"][oi].get("title"), file=sys.stderr)
+                if x.get("tom_ok") is not True or x.get("fatos_ok") is not True:
+                    novos.append(chave)
+                    falhas[chave] = str(x.get("motivo") or "texto ainda morno ou sem conferência; deixe mais contundente sem inventar fatos")
+                else:
+                    falhas.pop(chave, None)
+            pendentes = novos
+        for chave in pendentes:
+            _, _, o = self.itens(doc)[chave]
+            print("aviso: tom ainda não confirmado em '%s': %s" % (o.get("title"), falhas.get(chave) or ""), file=sys.stderr)
+            doc.setdefault("avisos", []).append("tom contundente não confirmado: %s" % o.get("title"))
+        return doc
+
+    # ---------- citações ----------
+    def ordem_principais(self, doc, principais=None):
+        itens = self.itens(doc)
+        principais = principais or getattr(self, "principais", []) or []
+
+        def nota(chave):
+            s, oi, o = itens[chave]
+            p = 0
+            if chave in principais:
+                p += 100 - 10 * principais.index(chave)
+            if re.search(POLITICA, _n(_tema(o))):
+                p += 20
+            if o.get("angulo_conservador"):
+                p += 8
+            if (o.get("timeline") or {}).get("rende"):
+                p += 4
+            if str(s.get("time")) == "14h":
+                p += 2
+            if oi == 0:
+                p += 1
+            return -p
+
+        return sorted(itens, key=nota)
+
+    def conferir_citacao(self, o):
+        """Segunda opinião, só sobre a ligação entre a citação e o tema."""
+        a = o.get("angulo_conservador") or {}
+        cid = str(a.get("citacao_id") or "")
+        problema = incompatibilidade(cid, o, self.idx)
+        if problema:
+            return False, problema
+        if not self.citacao_visivel(o):
+            return False, "a citação não aparece com o texto exato, autor e obra"
+        c = self.idx[cid]
+        sistema = """Você confere se uma citação tem ligação real e direta com uma notícia.
+Aprove somente se o assunto central da citação tratar diretamente do assunto central da notícia.
+Reprove ligações forçadas ou que dependam de uma cadeia de suposições.
+Exemplo reprovado: frase de Thomas Sowell sobre o fracasso do socialismo usada numa notícia sobre
+ataque dos EUA e de Israel ao Irã. A explicação escrita para ligar as duas coisas não torna a ligação boa.
+Reprove também se o comentário inventar fato. O comentário deve ser contundente e conservador.
+Responda {"pertinente": true ou false, "fatos_ok": true ou false, "motivo": "explicação curta"}."""
+        r = self.ia(
+            sistema,
+            {
+                "noticia": {"title": o.get("title"), "fact": o.get("fact"), "fonte": self.fonte(o)},
+                "citacao": {"id": cid, "autor": c["autor"], "texto": c["texto"], "obra": c.get("obra")},
+                "comentario": a.get("comentario"),
+            },
+            "pauta_conferir_citacao", max_tokens=800, temperature=0.0,
+        )
+        ok = r.get("pertinente") is True and r.get("fatos_ok") is True
+        return ok, str(r.get("motivo") or ("ligação aprovada" if ok else "ligação fraca entre citação e tema"))
+
+    def tirar_angulo(self, o):
+        b = self.base(o)
+        tl = b.get("timeline") or {}
+        if tl.get("rende") and not tl.get("angle"):
+            if tl.get("motivo"):
+                tl["angle"] = tl["motivo"]
+            else:
+                b["timeline"] = {"rende": False, "motivo": "Não sustenta artigo agora."}
+        elif not tl.get("rende"):
+            # coloca_angulo grava a citação também em angle para o site mostrar
+            tl.pop("angle", None)
+            if not tl.get("motivo"):
+                tl["motivo"] = "Não sustenta artigo agora."
+        return b
+
+    def pedir_citacao(self, o, slot, motivos, recusadas):
+        permitidas = [c for c in self.lista if not incompatibilidade(c["id"], o, self.idx) and c["id"] not in recusadas]
+        sistema = LINHA + """
+Refaça o ÂNGULO deste tema principal para incluir OBRIGATORIAMENTE uma citação entre aspas da lista verificada.
+Leia a lista inteira e escolha a citação MAIS PERTINENTE ao assunto central desta notícia.
+A ligação precisa ser real e direta. Não use, por exemplo, uma frase sobre o fracasso do socialismo
+numa notícia sobre um ataque militar ao Irã.
+Use somente o id. Não escreva o texto da citação: o sistema copia o texto exato, o autor e a obra da lista.
+O comentário deve ter uma ou duas frases contundentes, ligando a citação ao fato, sem aspas e sem inventar fatos.
+Responda {"modo": "citacao", "citacao_id": "id", "comentario": "..."}.
+Somente se NENHUMA citação da lista tiver ligação real com este tema, responda {"modo": "nenhuma", "motivo": "..."}."""
+        return self.ia(
+            sistema,
+            {
+                "horario": slot.get("time"),
+                "tema": {"title": o.get("title"), "fact": o.get("fact"), "fonte": self.fonte(o)},
+                "problemas_anteriores": motivos[-6:],
+                "lista_verificada": CIT.lista_para_prompt(permitidas),
+            },
+            "pauta_citacao", max_tokens=1200, temperature=0.2,
+        )
+
+    def garantir_citacao(self, doc):
+        # 1) mantém somente as citações que já vieram e têm ligação real, no máximo uma ou duas
+        boas = []
+        motivos_por_item = {}
+        recusadas = {}
+        ordem = self.ordem_principais(doc)
+        for chave in ordem:
+            s, oi, o = self.itens(doc)[chave]
+            a = o.get("angulo_conservador")
+            if not isinstance(a, dict) or a.get("modo") != "citacao":
+                continue
+            cid = str(a.get("citacao_id") or "")
+            ok = False
+            motivo = ""
+            try:
+                candidato = self.colocar_angulo(o, a)
+                if len(boas) < 2:
+                    ok, motivo = self.conferir_citacao(candidato)
+                else:
+                    motivo = "já há citações em dois temas principais"
+            except self.erros() as e:
+                motivo = str(e)
+            if ok:
+                s["options"][oi] = candidato
+                boas.append(chave)
+            else:
+                print("citação %s retirada de '%s': %s" % (cid, o.get("title"), motivo), file=sys.stderr)
+                s["options"][oi] = self.tirar_angulo(o)
+                motivos_por_item.setdefault(chave, []).append("A citação %s foi recusada: %s" % (cid, motivo))
+                recusadas.setdefault(chave, set()).add(cid)
+        if boas:
+            # uma citação já basta; as demais referências inspiradas continuam
+            return self._limitar_inspiracoes(doc, boas)
+
+        # 2) refaz o tema principal pedindo explicitamente a citação mais pertinente
+        # O primeiro tema principal tem duas tentativas; se não houver citação adequada, passa aos seguintes.
+        for pos, chave in enumerate(ordem):
+            s, oi, o = self.itens(doc)[chave]
+            if pos >= 2 and not re.search(POLITICA, _n(_tema(o))) and pos >= 4:
+                continue
+            tentativas = 2 if pos < 2 else 1
+            motivos = list(motivos_por_item.get(chave) or [])
+            rec = recusadas.setdefault(chave, set())
+            for n in range(1, tentativas + 1):
+                cid = ""
+                try:
+                    print("refazendo '%s' para incluir citação verificada, tentativa %d" % (o.get("title"), n), file=sys.stderr)
+                    r = self.pedir_citacao(s["options"][oi], s, motivos, rec)
+                    a = r.get("angulo_conservador") if isinstance(r.get("angulo_conservador"), dict) else r
+                    if str(a.get("modo") or "").strip().lower() != "citacao":
+                        raise ValueError(
+                            "faltou a citação: é obrigatório enviar modo citacao e o id da citação mais pertinente da lista"
+                        )
+                    cid = str(a.get("citacao_id") or "").strip()
+                    problema = incompatibilidade(cid, o, self.idx)
+                    if problema:
+                        raise ValueError(problema)
+                    if cid in rec:
+                        raise ValueError("a citação %s já foi recusada para este tema; escolha outra" % cid)
+                    autor = str(a.get("autor") or "").strip()
+                    if autor and CIT.normalizar(autor) != CIT.normalizar(self.idx[cid]["autor"]):
+                        raise ValueError("autor não confere com o id %s" % cid)
+                    texto_ia = str(a.get("texto") or "").strip()
+                    if texto_ia and CIT.normalizar(texto_ia) != CIT.normalizar(self.idx[cid]["texto"]):
+                        raise ValueError("texto da citação diferente do texto exato da lista")
+                    comentario = self.g.sem_travessao(str(a.get("comentario") or "")).strip()
+                    if not comentario:
+                        raise ValueError("faltou o comentário ligando a citação ao tema")
+                    candidato = self.colocar_angulo(
+                        s["options"][oi],
+                        {"modo": "citacao", "citacao_id": cid, "comentario": comentario},
+                    )
+                    ok, motivo = self.conferir_citacao(candidato)
+                    if not ok:
+                        raise ValueError("a citação %s não foi aceita: %s" % (cid, motivo))
+                    s["options"][oi] = candidato
+                    print("citação %s incluída em '%s'" % (cid, o.get("title")), file=sys.stderr)
+                    return self._limitar_inspiracoes(doc, [chave])
+                except self.erros() as e:
+                    motivos.append(str(e))
+                    if cid and cid in self.idx:
+                        rec.add(cid)
+                    print("citação não incluída em '%s', tentativa %d: %s" % (o.get("title"), n, e), file=sys.stderr)
+                    if n == tentativas:
+                        break
+        print("aviso: nenhuma citação pertinente foi aprovada", file=sys.stderr)
+        doc.setdefault("avisos", []).append("nenhuma citação pertinente foi aprovada após novas tentativas")
+        return doc
+
+    def _limitar_inspiracoes(self, doc, com_citacao):
+        # ângulo conservador em no máximo 2 assuntos
+        restantes = 2 - len(com_citacao)
+        for chave in self.ordem_principais(doc):
+            s, oi, o = self.itens(doc)[chave]
+            a = o.get("angulo_conservador")
+            if chave in com_citacao or not isinstance(a, dict):
+                continue
+            if restantes > 0:
+                restantes -= 1
+            else:
+                s["options"][oi] = self.tirar_angulo(o)
+        return doc
+
+    def executar(self, doc):
+        self.completar_14h(doc)
+        self.reforcar_tom(doc)
+        self.garantir_citacao(doc)
+        # última conferência: nenhuma citação fora da lista vai para publicação
+        for s in doc.get("slots") or []:
+            for oi, o in enumerate(list(s.get("options") or [])):
+                problemas = CIT.conferir_angulo(o, self.lista) + CIT.citacoes_irregulares(o, self.lista)
+                if problemas:
+                    raise ValueError("option '%s': %s" % (o.get("title") or "?", "; ".join(problemas)))
+        self.g._gravar(doc, self.arquivo)
+        return doc
