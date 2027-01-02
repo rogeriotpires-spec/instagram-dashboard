@@ -43,7 +43,10 @@ jobs:
       - name: Esperar a vez (outra ação mexendo no mesmo arquivo)
         env:
           GH_TOKEN: ${{ github.token }}
+          ENSAIO: ${{ github.event.inputs.ensaio }}
         run: |
+          # No ensaio a branch pode ser diferente da main; alinhar com a main apagaria a versão em teste.
+          if [ "$ENSAIO" = "sim" ]; then echo "ensaio: mantém o código da branch escolhida"; exit 0; fi
           python3 tools/esperar.py pauta-excluir.yml
           git pull -q --ff-only origin main || git reset -q --hard origin/main
       - name: Teste rápido do gerador
