@@ -1,47 +1,47 @@
 {
-  "generated": "2027-01-01T05:40:31-03:00",
+  "generated": "2027-01-02T05:40:31-03:00",
   "dias": 60,
   "period": {
-    "start": "2026-11-02",
-    "end": "2026-12-31"
+    "start": "2026-11-03",
+    "end": "2027-01-01"
   },
-  "compare": "2026-09-03 a 2026-11-01",
-  "headline": "Nos últimos 60 dias, 72 posts geraram 14 milhões de views, 292 mil shares e 32 mil comentários, queda de 62% em views e 60% no alcance médio diário, e redução de 53% nas contas em interação.",
+  "compare": "2026-09-04 a 2026-11-02",
+  "headline": "Nos últimos 60 dias, você teve 13.702.068 views, 265.172 shares e 30.554 comentários, com alcance médio diário 58,4% menor que o período anterior.",
   "kpis": [
     {
       "label": "Views recebidas pela conta",
-      "value": "14,02 mi",
-      "delta": "−61,9%",
+      "value": "13,7 mi",
+      "delta": "−62,9%",
       "dir": "down"
     },
     {
       "label": "Novos seguidores",
-      "value": "20.470",
-      "delta": "−52,7%",
+      "value": "20.198",
+      "delta": "−53,6%",
       "dir": "down"
     },
     {
       "label": "Deixaram de seguir",
-      "value": "2.797",
-      "delta": "+55,8%",
+      "value": "2.762",
+      "delta": "+48,6%",
       "dir": "down"
     },
     {
       "label": "Compartilhamentos recebidos",
-      "value": "292 mil",
-      "delta": "−55,5%",
+      "value": "265 mil",
+      "delta": "−61,3%",
       "dir": "down"
     },
     {
       "label": "Comentários recebidos",
-      "value": "32.426",
-      "delta": "−34,4%",
+      "value": "30.554",
+      "delta": "−40,5%",
       "dir": "down"
     },
     {
-      "label": "Alcance médio por dia",
-      "value": "84.978",
-      "delta": "−59,6%",
+      "label": "Salvamentos recebidos",
+      "value": "32.254",
+      "delta": "−62,2%",
       "dir": "down"
     }
   ],
@@ -50,62 +50,61 @@
       "title": "O que funcionou",
       "status": "warn",
       "status_label": "Ajustar",
-      "diagnosis": "Reels políticos como \"Prometeram picanha.\" (1,7 milhão views) e \"A capa de Vossa Excelência é igual à minha.\" (1,1 milhão views) continuam sendo os destaques, com bom engajamento e compartilhamentos.",
+      "diagnosis": "Posts de imagem tiveram mediana de views em 66.478, com destaque para 'A liberdade seletiva é a forma mais descarada de…' com 226.059 views e 1.550 compartilhamentos.",
       "actions": [
-        "Investir em reels políticos",
-        "Manter temas atuais e polêmicos",
-        "Apostar em formatos que geram seguidores",
-        "Testar novos horários de postagem"
-      ],
-      "posts": [
-        "DhLBrKyMrXL",
-        "DgtByxsNrri"
-      ]
-    },
-    {
-      "title": "O que não funcionou",
-      "status": "bad",
-      "status_label": "Atenção",
-      "diagnosis": "Queda forte em todas as métricas: views -62%, shares -56%, comentários -34%, saves -59%, seguidores novos -53%, alcance médio -60%, contas em interação -53%. Alguns reels tiveram visualizações muito baixas, como \"HO-HO-HO!\" com 0 views.",
-      "actions": [
-        "Revisar conteúdo para maior relevância",
-        "Aumentar frequência de posts",
-        "Diversificar formatos e temas",
-        "Investir em promoções e parcerias"
-      ],
-      "posts": [
-        "DhQV4uDNYMu",
-        "DhTHWvdBVjG",
-        "DhF9mF7tlmS"
-      ]
-    },
-    {
-      "title": "Maior aumento: seguidores ganhos",
-      "status": "warn",
-      "status_label": "Ajustar",
-      "diagnosis": "Post de opinião em imagem \"A liberdade seletiva é a forma mais descarada de…\" ganhou 41 seguidores, sendo destaque positivo em meio à queda geral.",
-      "actions": [
-        "Criar mais posts de opinião em imagem",
-        "Incluir chamadas para seguir o perfil",
-        "Aproveitar temas polêmicos para atrair seguidores"
+        "Invista mais em posts de imagem com temas de opinião.",
+        "Explore formatos que geram seguidores.",
+        "Mantenha frequência consistente.",
+        "Aposte em temas que geram engajamento."
       ],
       "posts": [
         "DhgU_XrttM3"
       ]
     },
     {
-      "title": "Maior queda: alcance médio diário",
+      "title": "O que não funcionou",
       "status": "bad",
-      "status_label": "Atenção",
-      "diagnosis": "Alcance médio diário caiu 59,6%, indicando menor exposição do conteúdo no feed dos seguidores.",
+      "status_label": "Ajustar",
+      "diagnosis": "Houve queda de 62,9% em views, 61,3% em shares e 40,5% em comentários, além de alcance médio diário 58,4% menor, indicando queda geral no desempenho.",
       "actions": [
-        "Ajustar horários de postagem",
-        "Investir em conteúdo viral",
-        "Aumentar diversidade de formatos"
+        "Revise a estratégia de conteúdo para melhorar engajamento.",
+        "Teste novos formatos e temas.",
+        "Incentive mais interações.",
+        "Avalie horários e frequência de postagens."
       ],
       "posts": [
-        "DhLBrKyMrXL",
-        "DgtByxsNrri"
+        "DhQV4uDNYMu",
+        "DhTHWvdBVjG"
+      ]
+    },
+    {
+      "title": "Maior aumento: Compartilhamentos medianos por post",
+      "status": "warn",
+      "status_label": "Ajustar",
+      "diagnosis": "Compartilhamentos medianos por post ficaram em 174, maior que em períodos anteriores, indicando que alguns posts ainda geram bom engajamento.",
+      "actions": [
+        "Aposte em conteúdos que geram compartilhamentos.",
+        "Use formatos que incentivem o compartilhamento.",
+        "Explore temas que viralizam.",
+        "Mantenha qualidade do conteúdo."
+      ],
+      "posts": [
+        "DhLBrKyMrXL"
+      ]
+    },
+    {
+      "title": "Maior queda: Novos seguidores",
+      "status": "bad",
+      "status_label": "Ajustar",
+      "diagnosis": "Novos seguidores caíram 53,6%, com 20.198 ganhos em 59 dias, sinalizando necessidade de ações para atrair mais seguidores.",
+      "actions": [
+        "Crie chamadas para ação para seguir o perfil.",
+        "Explore temas que atraem seguidores.",
+        "Use interações para converter seguidores.",
+        "Promova o perfil em outras redes."
+      ],
+      "posts": [
+        "DhgU_XrttM3"
       ]
     }
   ]

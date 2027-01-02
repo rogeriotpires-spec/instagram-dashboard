@@ -1,47 +1,47 @@
 {
-  "generated": "2027-01-01T05:40:31-03:00",
+  "generated": "2027-01-02T05:40:31-03:00",
   "dias": 30,
   "period": {
-    "start": "2026-12-02",
-    "end": "2026-12-31"
+    "start": "2026-12-03",
+    "end": "2027-01-01"
   },
-  "compare": "2026-11-02 a 2026-12-01",
-  "headline": "Em dezembro de 2026, 45 posts geraram 8,3 milhões de views, 123.776 shares e 14.155 comentários, com aumento de 45% em views e 142% no alcance médio diário, e 69% mais seguidores novos.",
+  "compare": "2026-11-03 a 2026-12-02",
+  "headline": "Nos últimos 30 dias, você alcançou 8.382.045 views, 123.942 shares e 13.719 comentários, com alcance médio diário 152,1% maior que o mês anterior.",
   "kpis": [
     {
       "label": "Views recebidas pela conta",
-      "value": "8,3 mi",
-      "delta": "+45,2%",
+      "value": "8,38 mi",
+      "delta": "+57,6%",
       "dir": "up"
     },
     {
       "label": "Novos seguidores",
-      "value": "12.866",
-      "delta": "+69,2%",
+      "value": "12.871",
+      "delta": "+75,7%",
       "dir": "up"
     },
     {
       "label": "Deixaram de seguir",
-      "value": "1.336",
-      "delta": "−8,6%",
+      "value": "1.330",
+      "delta": "−7,1%",
       "dir": "up"
     },
     {
       "label": "Compartilhamentos recebidos",
       "value": "124 mil",
-      "delta": "−26,5%",
+      "delta": "−12,2%",
       "dir": "down"
     },
     {
       "label": "Comentários recebidos",
-      "value": "14.155",
-      "delta": "−22,5%",
+      "value": "13.719",
+      "delta": "−18,5%",
       "dir": "down"
     },
     {
       "label": "Alcance médio por dia",
-      "value": "120 mil",
-      "delta": "+142,7%",
+      "value": "123 mil",
+      "delta": "+152,1%",
       "dir": "up"
     }
   ],
@@ -50,46 +50,45 @@
       "title": "O que funcionou",
       "status": "good",
       "status_label": "Repetir",
-      "diagnosis": "Posts de reels políticos como \"Prometeram picanha.\" (1,7 milhão views) e \"A capa de Vossa Excelência é igual à minha.\" (1,1 milhão views) tiveram alto alcance e engajamento. Post de opinião em imagem \"A liberdade seletiva é a forma mais descarada de…\" também se destacou.",
+      "diagnosis": "Reels dominaram com 42 posts e mediana de views em 11.637, com destaque para 'Prometeram picanha.' com 1.729.179 views e 52.047 compartilhamentos.",
       "actions": [
-        "Manter foco em reels políticos",
-        "Produzir mais posts de opinião em imagem",
-        "Apostar em temas atuais e polêmicos",
-        "Incentivar compartilhamentos e saves"
+        "Continue investindo em reels com temas políticos.",
+        "Explore formatos que geram alto compartilhamento.",
+        "Mantenha frequência alta de postagens.",
+        "Aposte em temas atuais e polêmicos."
       ],
       "posts": [
         "DhLBrKyMrXL",
         "DgtByxsNrri",
-        "DhgU_XrttM3"
+        "DhEBsYyyMyQ"
       ]
     },
     {
       "title": "O que não funcionou",
       "status": "warn",
       "status_label": "Ajustar",
-      "diagnosis": "Apesar do crescimento em views, shares caíram 26% e comentários 22%, indicando menor engajamento qualitativo. Alguns reels tiveram visualizações muito baixas, como \"HO-HO-HO!\" com 0 views.",
+      "diagnosis": "Shares caíram 12,2% e comentários 18,5%, apesar do aumento de views e alcance, indicando que o engajamento não cresceu na mesma proporção.",
       "actions": [
-        "Criar conteúdo mais atrativo para comentários",
-        "Evitar posts com baixa qualidade",
-        "Testar novos formatos e temas",
-        "Monitorar engajamento para ajustes rápidos"
+        "Incentive mais comentários e compartilhamentos.",
+        "Teste chamadas para ação mais fortes.",
+        "Avalie o conteúdo para aumentar engajamento.",
+        "Explore formatos que gerem mais interação."
       ],
       "posts": [
         "DhQV4uDNYMu",
-        "DhTHWvdBVjG",
-        "DhF9mF7tlmS"
+        "DhTHWvdBVjG"
       ]
     },
     {
-      "title": "Maior aumento: alcance médio diário",
+      "title": "Maior aumento: Alcance médio diário",
       "status": "good",
       "status_label": "Repetir",
-      "diagnosis": "Alcance médio diário cresceu 142,7%, chegando a 120.369, ampliando a exposição do perfil e potencial de engajamento.",
+      "diagnosis": "Alcance médio diário subiu 152,1%, chegando a 123.328, mostrando que o conteúdo atingiu muito mais pessoas.",
       "actions": [
-        "Manter frequência de posts",
-        "Apostar em horários de pico",
-        "Investir em conteúdo viral",
-        "Aumentar diversidade de formatos"
+        "Mantenha a consistência de conteúdo que amplia alcance.",
+        "Explore temas que geram maior alcance.",
+        "Use horários de pico para postagens.",
+        "Aposte em formatos que ampliam alcance."
       ],
       "posts": [
         "DhLBrKyMrXL",
@@ -97,18 +96,18 @@
       ]
     },
     {
-      "title": "Maior queda: shares",
+      "title": "Maior queda: Shares",
       "status": "warn",
       "status_label": "Ajustar",
-      "diagnosis": "Shares caíram 26,5%, apesar do aumento expressivo em views, sugerindo que o conteúdo não está sendo compartilhado proporcionalmente.",
+      "diagnosis": "Compartilhamentos caíram 12,2% apesar do aumento de views, o que pode indicar menor viralização do conteúdo.",
       "actions": [
-        "Criar chamadas para compartilhamento",
-        "Produzir conteúdo com apelo viral",
-        "Analisar posts com mais shares para replicar"
+        "Revise o conteúdo para estimular mais compartilhamentos.",
+        "Use chamadas diretas para compartilhar.",
+        "Explore parcerias para ampliar alcance.",
+        "Teste formatos que incentivem compartilhamento."
       ],
       "posts": [
-        "DhLBrKyMrXL",
-        "DgtByxsNrri"
+        "DhQV4uDNYMu"
       ]
     }
   ]

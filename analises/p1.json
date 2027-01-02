@@ -1,18 +1,18 @@
 {
-  "generated": "2027-01-01T05:40:31-03:00",
+  "generated": "2027-01-02T05:40:31-03:00",
   "dias": 1,
   "period": {
-    "start": "2026-12-31",
-    "end": "2026-12-31"
+    "start": "2027-01-01",
+    "end": "2027-01-01"
   },
   "compare": "média dos 7 dias anteriores",
-  "headline": "No dia 31/12/2026, o post reel teve 11.7133 mil views, 486 shares, 167 comentários e 104 saves, queda de até 67% em interações comparado à média da semana anterior.",
+  "headline": "Em 1 dia, você teve 198.313 views, 994 shares e 103 comentários, com alcance médio diário 68,3% menor que a média da semana anterior.",
   "kpis": [
     {
       "label": "Views recebidas pela conta",
-      "value": "117 mil",
-      "delta": "−41,3%",
-      "dir": "down"
+      "value": "198 mil",
+      "delta": "+0,1%",
+      "dir": "up"
     },
     {
       "label": "Novos seguidores",
@@ -28,80 +28,82 @@
     },
     {
       "label": "Compartilhamentos recebidos",
-      "value": "486",
-      "delta": "−67,1%",
+      "value": "994",
+      "delta": "−28,2%",
       "dir": "down"
     },
     {
       "label": "Comentários recebidos",
-      "value": "167",
-      "delta": "−42%",
+      "value": "103",
+      "delta": "−61,6%",
       "dir": "down"
     },
     {
-      "label": "Salvamentos recebidos",
-      "value": "104",
-      "delta": "−63%",
-      "dir": "down"
+      "label": "Alcance médio por dia",
+      "value": "91.557",
+      "delta": "+68,3%",
+      "dir": "up"
     }
   ],
   "cards": [
     {
       "title": "O que funcionou",
-      "status": "warn",
-      "status_label": "Ajustar",
-      "diagnosis": "O único post do dia, um reel sobre política, teve 12.087 views e 91 compartilhamentos, mas shares e saves caíram 67% e 63% em relação à média anterior. O alcance médio diário também caiu 39%.",
+      "status": "good",
+      "status_label": "Repetir",
+      "diagnosis": "O post 'Lula prometeu acabar com a fome.' teve 87.085 views, 330 compartilhamentos e 84 salvamentos, além de gerar 14 seguidores. Esse conteúdo de opinião no horário das 18h gerou boa interação.",
       "actions": [
-        "Aumentar frequência de posts reels para testar engajamento",
-        "Investigar temas que geram mais saves e shares",
-        "Ajustar horários de postagem para maior alcance",
-        "Incentivar interações com chamadas diretas"
+        "Continue postando conteúdo de opinião próximo ao horário das 18h.",
+        "Explore temas semelhantes ao do post que gerou seguidores.",
+        "Mantenha o formato imagem para posts de opinião.",
+        "Use chamadas diretas como no post citado."
       ],
       "posts": [
-        "Dhn_KYnNAit"
+        "DhqvLPYtjoH"
       ]
     },
     {
       "title": "O que não funcionou",
       "status": "bad",
-      "status_label": "Atenção",
-      "diagnosis": "Queda forte em todas as métricas: views -41%, shares -67%, comentários -42%, saves -63%, alcance médio -39%, contas em interação -57%. Apenas um post no dia pode ter impactado negativamente.",
+      "status_label": "Ajustar",
+      "diagnosis": "Apesar do bom número de views, houve queda de 28,2% em shares, 61,6% em comentários e 18,6% em salvamentos, além de alcance médio diário 68,3% menor que a média anterior, indicando menor engajamento geral.",
       "actions": [
-        "Evitar dias com poucas publicações",
-        "Diversificar formatos e temas",
-        "Monitorar concorrência e tendências",
-        "Revisar conteúdo para maior relevância"
+        "Revise o conteúdo para aumentar o engajamento em comentários e compartilhamentos.",
+        "Teste formatos diferentes para aumentar a interação.",
+        "Incentive mais comentários com perguntas no post.",
+        "Avalie o timing de postagem para melhorar o alcance."
       ],
       "posts": [
-        "Dhn_KYnNAit"
+        "DhqvLPYtjoH"
       ]
     },
     {
-      "title": "Maior queda: shares",
-      "status": "bad",
-      "status_label": "Atenção",
-      "diagnosis": "Shares caíram 67% no dia comparado à média da semana anterior, indicando menor viralização do conteúdo recente.",
+      "title": "Maior aumento: Views",
+      "status": "good",
+      "status_label": "Repetir",
+      "diagnosis": "Views mantiveram estabilidade com leve alta de 0,1% em relação à média dos 7 dias anteriores, mostrando consistência no alcance.",
       "actions": [
-        "Criar conteúdos com apelo para compartilhamento",
-        "Usar chamadas para ação para compartilhar",
-        "Analisar posts com maiores shares para replicar formato"
+        "Mantenha a frequência de postagens.",
+        "Continue monitorando a performance para ajustes rápidos.",
+        "Aposte em temas que geram views constantes.",
+        "Explore formatos que mantêm o público."
       ],
       "posts": [
-        "Dhn_KYnNAit"
+        "DhqvLPYtjoH"
       ]
     },
     {
-      "title": "Maior queda: alcance médio",
+      "title": "Maior queda: Alcance médio diário",
       "status": "bad",
-      "status_label": "Atenção",
-      "diagnosis": "Alcance médio diário caiu 39%, sugerindo menor exposição do conteúdo no feed dos seguidores.",
+      "status_label": "Ajustar",
+      "diagnosis": "Alcance médio diário caiu 68,3% em relação à média da semana anterior, indicando que o conteúdo não atingiu tantas contas quanto antes.",
       "actions": [
-        "Revisar horários de postagem",
-        "Investir em conteúdo que gere engajamento rápido",
-        "Aumentar uso de hashtags relevantes"
+        "Invista em estratégias para ampliar o alcance, como parcerias ou hashtags.",
+        "Aposte em conteúdos que já tiveram bom alcance.",
+        "Reavalie horários de postagem para maximizar alcance.",
+        "Use recursos de impulsionamento se possível."
       ],
       "posts": [
-        "Dhn_KYnNAit"
+        "DhqvLPYtjoH"
       ]
     }
   ]

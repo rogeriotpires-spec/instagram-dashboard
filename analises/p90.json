@@ -1,47 +1,47 @@
 {
-  "generated": "2027-01-01T05:40:31-03:00",
+  "generated": "2027-01-02T05:40:31-03:00",
   "dias": 90,
   "period": {
-    "start": "2026-10-03",
-    "end": "2026-12-31"
+    "start": "2026-10-04",
+    "end": "2027-01-01"
   },
-  "compare": "2026-07-05 a 2026-10-02",
-  "headline": "Nos últimos 90 dias, 143 posts geraram 37,8 milhões de views, 733 mil shares e 68 mil comentários, com aumento de 40% em views, 240% em shares e 434% em comentários, e 505% mais seguidores novos.",
+  "compare": "2026-07-06 a 2026-10-03",
+  "headline": "Nos últimos 90 dias, você teve 37.877.677 views, 734.148 shares e 69.024 comentários, com alcance médio diário 43,6% maior que o período anterior.",
   "kpis": [
     {
       "label": "Views recebidas pela conta",
-      "value": "37,84 mi",
-      "delta": "+39,6%",
+      "value": "37,88 mi",
+      "delta": "+38,9%",
       "dir": "up"
     },
     {
       "label": "Novos seguidores",
-      "value": "54.679",
-      "delta": "+505,3%",
+      "value": "54.539",
+      "delta": "+490,8%",
       "dir": "up"
     },
     {
       "label": "Deixaram de seguir",
-      "value": "4.247",
-      "delta": "+1131%",
+      "value": "4.276",
+      "delta": "+1139,4%",
       "dir": "down"
     },
     {
       "label": "Compartilhamentos recebidos",
-      "value": "733 mil",
-      "delta": "+240,2%",
+      "value": "734 mil",
+      "delta": "+240,7%",
       "dir": "up"
     },
     {
       "label": "Comentários recebidos",
-      "value": "68.921",
-      "delta": "+433,9%",
+      "value": "69.024",
+      "delta": "+434,7%",
       "dir": "up"
     },
     {
       "label": "Salvamentos recebidos",
-      "value": "98.095",
-      "delta": "+410,5%",
+      "value": "98.310",
+      "delta": "+411,6%",
       "dir": "up"
     }
   ],
@@ -50,59 +50,60 @@
       "title": "O que funcionou",
       "status": "good",
       "status_label": "Repetir",
-      "diagnosis": "Posts como \"Prometeram picanha.\" (1,7 milhão views), \"A capa de Vossa Excelência é igual à minha.\" (1,1 milhão views) e \"Fiz a conta do primeiro para o segundo turno e ela não…\" (983 mil views) tiveram grande alcance, engajamento e compartilhamentos.",
+      "diagnosis": "Posts de imagem tiveram mediana de views em 19.624, com destaque para 'Como dizia o TAXAD, quem foge do debate é bundão?' com 926.486 views e 1.5977 compartilhamentos.",
       "actions": [
-        "Manter foco em reels políticos",
-        "Produzir mais posts de opinião em imagem",
-        "Apostar em temas atuais e polêmicos",
-        "Incentivar compartilhamentos e saves"
+        "Continue investindo em posts de opinião em formato imagem.",
+        "Explore temas que geram seguidores e engajamento.",
+        "Mantenha frequência alta de postagens.",
+        "Aposte em conteúdos que geram comentários."
       ],
       "posts": [
-        "DhLBrKyMrXL",
-        "DgtByxsNrri",
-        "De8Q_S9MAJt"
+        "DeVAkiqtPwL",
+        "DemP7GNt_P7",
+        "DeGlubltKVX"
       ]
     },
     {
       "title": "O que não funcionou",
-      "status": "warn",
+      "status": "bad",
       "status_label": "Ajustar",
-      "diagnosis": "Alguns reels tiveram visualizações muito baixas, como \"HO-HO-HO!\" com 0 views e \"Gilmar Mendes acusou o golpe!!\" com 2 views, indicando necessidade de revisão do conteúdo.",
+      "diagnosis": "Apesar do aumento em views e shares, houve posts com desempenho muito baixo, como 'HO-HO-HO!' com 0 views e 'Gilmar Mendes acusou o golpe!!' com 2 views, indicando necessidade de revisão de conteúdo.",
       "actions": [
-        "Evitar posts com baixa qualidade",
-        "Testar novos formatos e temas",
-        "Monitorar engajamento para ajustes rápidos",
-        "Investir em promoções para ampliar alcance"
+        "Evite conteúdos que não geram interesse.",
+        "Teste formatos e temas antes de publicar em massa.",
+        "Analise o público para ajustar conteúdo.",
+        "Revise qualidade e relevância dos posts."
       ],
       "posts": [
         "DhQV4uDNYMu",
-        "DhTHWvdBVjG",
-        "DhF9mF7tlmS"
+        "DhTHWvdBVjG"
       ]
     },
     {
-      "title": "Maior aumento: comentários",
+      "title": "Maior aumento: Comentários",
       "status": "good",
       "status_label": "Repetir",
-      "diagnosis": "Comentários aumentaram 434%, indicando maior interação qualitativa com o público. Posts como \"Engraçadinhos?\" tiveram 735 comentários.",
+      "diagnosis": "Comentários aumentaram 434,7%, com posts como 'Engraçadinhos?' gerando 735 comentários, mostrando maior engajamento.",
       "actions": [
-        "Estimular debates nos posts",
-        "Responder comentários para aumentar engajamento",
-        "Criar conteúdo que provoque opiniões"
+        "Incentive debates e perguntas nos posts.",
+        "Aposte em temas polêmicos para gerar comentários.",
+        "Use formatos que facilitam interação.",
+        "Mantenha frequência constante."
       ],
       "posts": [
         "Df-_XyhsPuG"
       ]
     },
     {
-      "title": "Maior aumento: seguidores ganhos",
-      "status": "good",
-      "status_label": "Repetir",
-      "diagnosis": "Seguidores novos aumentaram 505%, com posts de opinião como \"Como dizia o TAXAD, quem foge do debate é bundão?\" ganhando 1.175 seguidores.",
+      "title": "Maior queda: Perda de seguidores",
+      "status": "bad",
+      "status_label": "Atenção",
+      "diagnosis": "Perda de seguidores aumentou 1139,4%, com 4.276 perdidos em 89 dias, o que pode impactar crescimento do perfil.",
       "actions": [
-        "Criar mais posts de opinião em imagem",
-        "Incluir chamadas para seguir o perfil",
-        "Aproveitar temas polêmicos para atrair seguidores"
+        "Analise motivos da perda de seguidores.",
+        "Ajuste conteúdo para reter seguidores.",
+        "Interaja mais com a audiência.",
+        "Promova o perfil para novos seguidores."
       ],
       "posts": [
         "DeVAkiqtPwL"
