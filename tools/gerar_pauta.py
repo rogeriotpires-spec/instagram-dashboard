@@ -65,10 +65,9 @@ def agora_sp(agora=None):
 
 
 def data_da_pauta(agora=None):
-    """Amanhã, salvo se ainda for antes das 6h em Brasília: aí é hoje."""
+    """A pauta é a do próprio dia, em Brasília. Use --data para outro dia."""
     agora = agora_sp(agora)
-    dia = agora.date() if agora.hour < 6 else (agora + timedelta(days=1)).date()
-    return dia
+    return agora.date()
 
 
 def weekday_de(dia):
@@ -1211,8 +1210,8 @@ def _self_test():
     d6 = agora_sp(datetime(2026, 11, 19, 5, 59, tzinfo=BRT))
     d7 = agora_sp(datetime(2026, 11, 19, 6, 0, tzinfo=BRT))
     assert data_da_pauta(d6).isoformat() == "2026-11-19", data_da_pauta(d6)
-    assert data_da_pauta(d7).isoformat() == "2026-11-20", data_da_pauta(d7)
-    assert weekday_de(data_da_pauta(d7)) == "Sex"
+    assert data_da_pauta(d7).isoformat() == "2026-11-19", data_da_pauta(d7)
+    assert weekday_de(data_da_pauta(d7)) == "Qui"
 
     # hora marcada, nunca data
     assert normalizar_hora("10h") == "10h"

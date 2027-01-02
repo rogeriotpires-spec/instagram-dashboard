@@ -394,13 +394,22 @@ def redigir(grupos, por_id, recentes_lista, cfg, completar):
             "descarte": {"type": "boolean"},
         }, ["cid", "ids", "segmento", "titulo", "resumo", "frases", "reuse_id", "desdobramento", "peso_voce", "descarte"])},
     }, ["itens"])
-    for lote in _fatiar(grupos, 6):
+    lotes_redacao = list(_fatiar(grupos, 6))
+
+    def _um_lote_redacao(lote):
         sistema, usuario = _prompt_redacao(lote, por_id, recentes_txt, cfg)
         resp = completar(
             [{"role": "system", "content": sistema}, {"role": "user", "content": usuario}],
             schema=schema, schema_nome="itens", max_tokens=4500, temperature=0.1, timeout=120, barato=True,
         )
-        saida.extend(resp.get("itens") or [])
+        return resp.get("itens") or []
+
+    from concurrent.futures import ThreadPoolExecutor
+    trabalhadores = min(4, max(1, len(lotes_redacao)))
+    with ThreadPoolExecutor(max_workers=trabalhadores) as ex:
+        partes = list(ex.map(_um_lote_redacao, lotes_redacao))
+    for parte in partes:
+        saida.extend(parte)
     return saida
 
 
@@ -1133,17 +1142,24 @@ def unir_fatos_entre_lotes(fatos, por_id, completar):
 def agrupar_fatos(manchetes, completar):
     lotes = _lotes(manchetes)
     print(f"IA: {len(manchetes)} manchetes em {len(lotes)} lote(s) para o modelo", file=sys.stderr)
-    fatos = []
-    for i, lote in enumerate(lotes):
+    def _um_lote(par):
+        i, lote = par
         prefixo = chr(ord("a") + i) if i < 26 else f"l{i}"
         try:
-            fatos.extend(_fatos_do_lote(lote, completar, prefixo))
+            return _fatos_do_lote(lote, completar, prefixo)
         except modelos_ia.ModelError as e:
             print(f"IA: lote {prefixo} falhou ({e}); reserva só deste lote", file=sys.stderr)
             locais = reserva_por_palavra(lote)
             for j, f in enumerate(locais):
                 f["cid"] = f"{prefixo}r{j}"
-            fatos.extend(locais)
+            return locais
+
+    # Lotes independentes: mesmo prompt e mesmo modelo, executados em paralelo.
+    from concurrent.futures import ThreadPoolExecutor
+    trabalhadores = min(4, max(1, len(lotes)))
+    with ThreadPoolExecutor(max_workers=trabalhadores) as ex:
+        partes = list(ex.map(_um_lote, enumerate(lotes)))
+    fatos = [f for parte in partes for f in parte]
     print(f"IA: {len(fatos)} fatos nos lotes", file=sys.stderr)
     por_id = {h["id"]: h for h in manchetes}
 

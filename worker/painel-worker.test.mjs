@@ -44,19 +44,23 @@ async function tique(amb, isoUTC) {
   globalThis.Date = RealDate;
 }
 
-// 1) padrão (KV vazio): 9h15 BRT de quarta = 12h15 UTC dispara a pauta do programa
+// 1) padrão: 8h15 BRT de quarta = 11h15 UTC dispara a cadeia da manhã
 let a = ambiente(null);
-await tique(a, "2026-12-02T12:15:00Z");
-assert.deepEqual(a.disparos.map((d) => d.wf), ["programa.yml"]);
-assert.deepEqual(a.disparos[0].body.inputs, { agendado: "sim" });
-// o mesmo tique de novo não duplica
-await tique(a, "2026-12-02T12:20:00Z");
+await tique(a, "2026-12-02T11:15:00Z");
+assert.deepEqual(a.disparos.map((d) => d.wf), ["manha.yml"]);
+assert.deepEqual(a.disparos[0].body.inputs, { agendado: "sim", ensaio: "nao", somente_se_faltar: "nao" });
+await tique(a, "2026-12-02T11:20:00Z");
 assert.equal(a.disparos.length, 1);
+// 9h05 BRT = 12h05 UTC: nova tentativa só do que faltar
+await tique(a, "2026-12-02T12:05:00Z");
+assert.equal(a.disparos.filter((d) => d.wf === "manha.yml").length, 2);
+assert.deepEqual(a.disparos.filter((d) => d.wf === "manha.yml")[1].body.inputs, { agendado: "sim", ensaio: "nao", somente_se_faltar: "sim" });
 
-// 2) sábado não tem pauta do programa
+// 2) sábado não tem cadeia da manhã
 a = ambiente(null);
-await tique(a, "2026-12-05T12:15:00Z");
-assert.equal(a.disparos.length, 0);
+await tique(a, "2026-12-05T11:15:00Z");
+await tique(a, "2026-12-05T12:05:00Z");
+assert.equal(a.disparos.filter((d) => d.wf === "manha.yml").length, 0);
 
 // 3) coleta de hora em hora: 10h35 e 11h35 BRT disparam, cada uma uma vez, como coleta rápida
 a = ambiente(null);
@@ -72,13 +76,13 @@ a = ambiente(null);
 await tique(a, "2026-12-02T07:20:00Z");
 assert.deepEqual(a.disparos.map((d) => [d.wf, d.body.inputs.completa]), [["coleta-instagram.yml", "true"]]);
 
-// 5) 19h40 BRT: pauta do dia seguinte; 5h BRT: notícias
+// 5) 19h40 e 5h não disparam mais pauta nem notícias separadas
 a = ambiente(null);
 await tique(a, "2026-12-02T22:40:00Z");
-assert.deepEqual(a.disparos.map((d) => d.wf).filter((w) => w !== "coleta-instagram.yml"), ["pautas.yml"]);
+assert.deepEqual(a.disparos.map((d) => d.wf).filter((w) => w !== "coleta-instagram.yml"), []);
 a = ambiente(null);
 await tique(a, "2026-12-02T08:00:00Z");
-assert.deepEqual(a.disparos.map((d) => d.wf), ["noticias.yml"]);
+assert.equal(a.disparos.filter((d) => d.wf === "noticias.yml").length, 0);
 
 // 6) agenda antiga com notícias às 9h30 e 18h: não dispara mais
 a = ambiente([
@@ -94,7 +98,7 @@ a = ambiente(null);
 const r = await worker.fetch(new Request("https://w/agenda/ler", { method: "POST", headers: { "X-Painel-Key": "k" }, body: "{}" }), a.env);
 const j = await r.json();
 assert.equal(r.status, 200);
-assert.ok(j.itens.length >= 10 && j.jobs.pautas);
+assert.ok(j.itens.length >= 8 && j.jobs.manha);
 const salvo = await worker.fetch(new Request("https://w/agenda/salvar", { method: "POST", headers: { "X-Painel-Key": "k" }, body: JSON.stringify({ itens: j.itens }) }), a.env);
 assert.equal(salvo.status, 200);
 // 8) clique no botão devolve o run_id da execução criada por ele; /status lê com o token do Worker
