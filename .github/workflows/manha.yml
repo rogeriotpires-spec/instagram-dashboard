@@ -1,7 +1,7 @@
 name: Manhã do painel
 
 # Cadeia de segunda a sexta, disparada pelo agendador da Cloudflare.
-# Gera a edição de notícias das 06h, a pauta do próprio dia e a pauta do programa.
+# Gera a edição de notícias das 06h, a pauta do próprio dia, a pauta do programa e o Brasil no exterior.
 # Se uma etapa falhar, tenta essa etapa mais uma vez antes de desistir.
 on:
   workflow_dispatch:
@@ -63,6 +63,7 @@ jobs:
           falta_noticias=1
           falta_pauta=1
           falta_programa=1
+          falta_brasil=1
           if [ "$SOMENTE" = "sim" ]; then
             G=$(python3 -c "import json;print(json.load(open('noticias/$H-06h.json')).get('generated',''))" 2>/dev/null || true)
             [[ "$G" == $H* ]] && falta_noticias=0
@@ -70,19 +71,58 @@ jobs:
             [[ "$G" == $H* ]] && falta_pauta=0
             G=$(python3 -c "import json;p=json.load(open('programa/$H.json'));n=sum(1 for i in p.get('itens',[]) if not (i.get('avulsa') or i.get('pedido')));print(p.get('generated','') if n>=3 else '')" 2>/dev/null || true)
             [[ "$G" == $H* ]] && falta_programa=0
+            G=$(python3 -c "import json;from datetime import datetime,timezone,timedelta;d=json.load(open('noticias/brasil-no-exterior.json'));t=datetime.fromisoformat(d.get('atualizado','').replace('Z','+00:00'));print(t.astimezone(timezone(timedelta(hours=-3))).date().isoformat())" 2>/dev/null || true)
+            [ "$G" = "$H" ] && falta_brasil=0
           fi
           echo "noticias=$falta_noticias" >> "$GITHUB_OUTPUT"
           echo "pauta=$falta_pauta" >> "$GITHUB_OUTPUT"
           echo "programa=$falta_programa" >> "$GITHUB_OUTPUT"
-          echo "faltam noticias=$falta_noticias pauta=$falta_pauta programa=$falta_programa"
+          echo "brasil=$falta_brasil" >> "$GITHUB_OUTPUT"
+          echo "faltam noticias=$falta_noticias pauta=$falta_pauta programa=$falta_programa brasil=$falta_brasil"
       - name: Coletar assuntos em alta
         run: python3 tools/coleta_trends.py || true
       - name: Instalar leitor reserva de feed
         continue-on-error: true
         run: pip install --quiet "scrapling[fetchers]"
-      - name: Coletar notícias uma vez
-        if: steps.pronto.outputs.noticias == '1' || steps.pronto.outputs.programa == '1'
-        run: python3 tools/coleta_noticias.py 12 > coleta-noticias.json
+      - name: Coletar notícias e atualizar o Brasil no exterior
+        id: coleta
+        env:
+          FAZER_COLETA: ${{ steps.pronto.outputs.noticias }}${{ steps.pronto.outputs.programa }}
+          FAZER_BRASIL: ${{ steps.pronto.outputs.brasil }}
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY || secrets.OPENAI_API_AKEY }}
+          GITHUB_TOKEN: ${{ github.token }}
+        run: |
+          set +e
+          st_coleta=0
+          st_brasil=0
+          if [ "${{ steps.pronto.outputs.noticias }}" = "1" ] || [ "${{ steps.pronto.outputs.programa }}" = "1" ]; then
+            python3 tools/coleta_noticias.py 12 > coleta-noticias.json &
+            pid_coleta=$!
+          fi
+          if [ "$FAZER_BRASIL" = "1" ]; then
+            (
+              python3 tools/brasil_exterior.py noticias/brasil-no-exterior.json > /tmp/brasil.log 2>&1
+              st=$?
+              if [ "$st" -ne 0 ]; then
+                echo "Brasil no exterior falhou; nova tentativa" >> /tmp/brasil.log
+                python3 tools/brasil_exterior.py noticias/brasil-no-exterior.json >> /tmp/brasil.log 2>&1
+                st=$?
+              fi
+              echo "$st" > /tmp/brasil.status
+            ) &
+            pid_brasil=$!
+          else
+            echo "Brasil no exterior já atualizado hoje; mantido."
+          fi
+          if [ -n "${pid_coleta:-}" ]; then wait "$pid_coleta" || st_coleta=$?; fi
+          if [ -n "${pid_brasil:-}" ]; then
+            wait "$pid_brasil" || true
+            st_brasil=$(cat /tmp/brasil.status 2>/dev/null || echo 1)
+          fi
+          echo "===== brasil ====="
+          cat /tmp/brasil.log 2>/dev/null || true
+          echo "brasil=$st_brasil" >> "$GITHUB_OUTPUT"
+          if [ "$st_coleta" -ne 0 ]; then exit "$st_coleta"; fi
       - name: Gerar edição de notícias
         id: noticias
         if: steps.pronto.outputs.noticias == '1'
@@ -170,6 +210,7 @@ jobs:
             noticias/20*.json
             pautas/*.json
             programa/*.json
+            noticias/brasil-no-exterior.json
             coleta-noticias.json
           if-no-files-found: warn
           retention-days: 7
@@ -182,6 +223,8 @@ jobs:
           FAZER_NOTICIAS: ${{ steps.pronto.outputs.noticias }}
           FAZER_PAUTA: ${{ steps.pronto.outputs.pauta }}
           FAZER_PROGRAMA: ${{ steps.pronto.outputs.programa }}
+          BRASIL_ST: ${{ steps.coleta.outputs.brasil }}
+          FAZER_BRASIL: ${{ steps.pronto.outputs.brasil }}
         run: |
           H=$(date +%F)
           publicar() {
@@ -204,6 +247,10 @@ jobs:
             MSG="Pautas de $(date +%d/%m)"
             publicar "pautas/$H.json" pautas/index.json
           fi
+          if [ "$FAZER_BRASIL" = "1" ] && [ "$BRASIL_ST" = "0" ] && [ -f noticias/brasil-no-exterior.json ]; then
+            MSG="Atualiza Brasil na imprensa internacional"
+            publicar noticias/brasil-no-exterior.json
+          fi
           if [ "$FAZER_PROGRAMA" = "1" ] && [ "$PROGRAMA_ST" = "0" ] && [ -f "programa/$H.json" ]; then
             MSG="Pauta do programa $(date +%d/%m)"
             publicar "programa/$H.json" programa/index.json
@@ -213,5 +260,5 @@ jobs:
         if: always() && github.event.inputs.ensaio == 'sim'
         run: echo "::notice::Ensaio da manhã, nada foi publicado."
       - name: Falhar se alguma parte não ficou pronta
-        if: steps.noticias.outcome == 'failure' || steps.pautas.outcome == 'failure'
+        if: steps.noticias.outcome == 'failure' || steps.pautas.outcome == 'failure' || steps.coleta.outputs.brasil != '0'
         run: exit 1
