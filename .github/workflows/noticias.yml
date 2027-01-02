@@ -251,7 +251,8 @@ jobs:
 
       - name: Avisar que o ensaio não publicou
         if: always() && github.event.inputs.ensaio == 'sim'
-        run: echo "::notice::Ensaio: a edição gerada ficou só no artefato edicao-gerada. Nada foi publicado."
+        run: |
+          echo "::notice::Ensaio: a edição gerada ficou só no artefato edicao-gerada. Nada foi publicado."
       - name: Avisar se a edição anterior ficou no ar
         if: always() && github.event.inputs.ensaio != 'sim' && steps.publicar.outputs.publicada != 'sim'
         env:
