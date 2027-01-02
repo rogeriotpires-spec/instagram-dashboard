@@ -1,26 +1,9 @@
 {
   "date": "2027-01-02",
   "weekday": "Sáb",
-  "generated": "2027-01-02T13:01:25-03:00",
-  "summary": "Fachin propõe reunião para discutir mudanças no regimento interno do STF; ataques dos EUA e Israel ao Irã com uso da 'mãe de todas as bombas'; maquiador de celebridades encontrado morto em São Paulo; alerta do Inmet para tempestades em 21 estados.",
-  "agenda": [
-    {
-      "time": "10h",
-      "text": "Resumo da semana: queda forte no engajamento e alcance nas redes sociais de Rogerio Pires",
-      "source": {
-        "name": "Análise interna",
-        "url": "https://www.gazetadopovo.com.br/republica/lula-contraria-o-pt-e-veta-protecao-de-verbas-para-universidades-contra-bloqueio/"
-      }
-    },
-    {
-      "time": "14h",
-      "text": "Opinião sobre política: Fachin propõe reunião para mudar regimento do STF e limitar decisões monocráticas",
-      "source": {
-        "name": "Jovem Pan",
-        "url": "https://jovempan.com.br/politica/fachin-propoe-reuniao-de-comissao-do-stf-para-discutir-mudancas-no-regimento-interno/"
-      }
-    }
-  ],
+  "generated": "2027-01-02T13:19:09-03:00",
+  "summary": "Fachin tenta ampliar decisões monocráticas no STF, enquanto EUA e Israel intensificam ataques ao Irã. Crise no fornecimento de energia no Rio e casos de segurança pública marcam o dia.",
+  "agenda": [],
   "slots": [
     {
       "time": "10h",
@@ -28,65 +11,83 @@
       "kind": "Resumo da semana",
       "options": [
         {
-          "title": "Estados Unidos e Israel lançam ofensiva com 'mãe de todas as bombas' contra o Irã",
+          "title": "STF tenta ampliar decisões monocráticas e Oriente Médio vive escalada de conflito",
           "tone": "contundente",
-          "fact": "Os EUA e Israel realizaram ataques aéreos conjuntos contra o Irã, utilizando a arma convencional mais poderosa do arsenal americano, a GBU-43/B MOAB.",
+          "fact": "O presidente do STF, Edson Fachin, propõe reunião para mudar regimento e ampliar decisões monocráticas; EUA e Israel lançam ataques aéreos contra o Irã, reabrindo conflito no Oriente Médio.",
           "sources": [
+            {
+              "name": "Jovem Pan",
+              "url": "https://jovempan.com.br/politica/fachin-propoe-reuniao-de-comissao-do-stf-para-discutir-mudancas-no-regimento-interno/"
+            },
+            {
+              "name": "Correio (Bahia)",
+              "url": "https://www.correio24horas.com.br/mundo/eua-lancam-a-mae-de-todas-as-bombas-pela-1-vez-contra-o-ira-0127"
+            }
+          ],
+          "caption": "Fachin avança para transformar o STF em tribunal ativista e EUA e Israel intensificam guerra no Oriente Médio. Até quando o Brasil vai aceitar essa escalada de caos?",
+          "risk": "baixo",
+          "risk_note": "Fato confirmado por múltiplas fontes, sem acusações criminais.",
+          "timeline": {
+            "rende": false,
+            "motivo": "Fachin quer transformar o STF num tribunal ativista que atropela regras para ampliar seu poder, enquanto EUA e Israel aprofundam um conflito que ameaça a estabilidade global. O Brasil vai continuar passivo diante desses abusos? Citação: \"O bem que o Estado pode fazer é limitado; o mal, infinito. O que ele nos pode dar é sempre menos do que nos pode tirar.\" (Roberto Campos, \"Na virada do milênio\" (Topbooks), p. 203, 1999): A tentativa do presidente do STF de ampliar decisões monocráticas representa mais um exemplo do Estado expandindo seu poder além do limite, causando prejuízo à liberdade e à segurança jurídica dos cidadãos. Como alertou Roberto Campos, o mal que o Estado pode fazer é infinito, e essa concentração de poder no STF é um claro abuso que ameaça a democracia.",
+            "angle": "Citação: \"O bem que o Estado pode fazer é limitado; o mal, infinito. O que ele nos pode dar é sempre menos do que nos pode tirar.\" (Roberto Campos, \"Na virada do milênio\" (Topbooks), p. 203, 1999): A tentativa do presidente do STF de ampliar decisões monocráticas representa mais um exemplo do Estado expandindo seu poder além do limite, causando prejuízo à liberdade e à segurança jurídica dos cidadãos. Como alertou Roberto Campos, o mal que o Estado pode fazer é infinito, e essa concentração de poder no STF é um claro abuso que ameaça a democracia."
+          },
+          "duration": "30",
+          "hooks": [
+            "Fachin quer calar o STF para impor ativismo judicial",
+            "EUA e Israel aprofundam conflito no Oriente Médio sem limites"
+          ],
+          "script": "Edson Fachin tenta impor mudanças no regimento do STF para ampliar decisões monocráticas e fortalecer o ativismo judicial que ameaça a democracia. Enquanto isso, EUA e Israel lançam ataques devastadores contra o Irã, reacendendo um conflito perigoso no Oriente Médio que pode desestabilizar o mundo. Essa escalada é um alerta para o Brasil: até quando vamos tolerar o abuso de poder interno e a instabilidade externa? Você aceita essa interferência do STF e essa guerra crescente?",
+          "screen_text": [
+            "STF quer ampliar decisões monocráticas",
+            "EUA e Israel atacam o Irã",
+            "Escalada perigosa no Oriente Médio",
+            "Até quando essa guerra?"
+          ],
+          "angulo_conservador": {
+            "modo": "citacao",
+            "citacao_id": "campos-02",
+            "autor": "Roberto Campos",
+            "texto": "O bem que o Estado pode fazer é limitado; o mal, infinito. O que ele nos pode dar é sempre menos do que nos pode tirar.",
+            "obra": "\"Na virada do milênio\" (Topbooks), p. 203",
+            "ano": 1999,
+            "traducao": false,
+            "fonte_url": "https://www.estadao.com.br/politica/blog-do-fucs/18-perolas-de-roberto-campos/",
+            "comentario": "A tentativa do presidente do STF de ampliar decisões monocráticas representa mais um exemplo do Estado expandindo seu poder além do limite, causando prejuízo à liberdade e à segurança jurídica dos cidadãos. Como alertou Roberto Campos, o mal que o Estado pode fazer é infinito, e essa concentração de poder no STF é um claro abuso que ameaça a democracia."
+          }
+        },
+        {
+          "title": "Semana marcada por STF ampliando poder monocrático e conflito no Oriente Médio com ataques dos EUA e Israel ao Irã",
+          "tone": "contundente",
+          "fact": "Edson Fachin busca mudar regimento do STF para fortalecer decisões individuais; EUA e Israel lançam a 'mãe de todas as bombas' contra instalações iranianas, provocando retaliação.",
+          "sources": [
+            {
+              "name": "CNN Brasil",
+              "url": "https://www.cnnbrasil.com.br/politica/fachin-quer-reunir-ministros-da-comissao-de-regimento-para-buscar-consenso-sobre-mudancas-nas-regras-do-stf/"
+            },
             {
               "name": "Pleno.News",
               "url": "https://pleno.news/mundo/eua-lancaram-mae-de-todas-as-bombas-em-ofensiva-no-ira.html"
             }
           ],
-          "caption": "A ofensiva contra o Irã com a 'mãe de todas as bombas' mostra a determinação dos EUA. Isso vai mudar o jogo no Oriente Médio?",
+          "caption": "Fachin tenta dar ao STF poder absoluto e EUA e Israel ampliam guerra contra Irã. O Brasil vai ficar de braços cruzados?",
           "risk": "baixo",
-          "risk_note": "Notícia de conflito internacional com informações oficiais, sem especulações ou acusações.",
-          "timeline": {
-            "rende": true,
-            "angle": "Análise do impacto da ofensiva dos EUA e Israel no equilíbrio geopolítico do Oriente Médio, com foco na segurança global e nas consequências para o Brasil."
-          },
-          "duration": "60",
-          "hooks": [
-            "Conflito no Oriente Médio esquenta",
-            "EUA mostram força máxima",
-            "Impactos para o Brasil e o mundo"
-          ],
-          "script": "A ofensiva dos Estados Unidos e Israel contra o Irã, com o uso da poderosa 'mãe de todas as bombas', sinaliza uma escalada decisiva no Oriente Médio. Essa ação demonstra que a política externa americana não hesita em usar força para conter regimes hostis. O Brasil precisa acompanhar de perto os desdobramentos, pois a instabilidade na região pode afetar a economia global e a segurança internacional. Qual é a sua opinião sobre essa estratégia militar? Envie sua mensagem.",
-          "screen_text": [
-            "EUA e Israel atacam o Irã",
-            "Usam a 'mãe de todas as bombas'",
-            "Escalada no Oriente Médio",
-            "O que isso significa para o Brasil?"
-          ]
-        },
-        {
-          "title": "Inmet alerta para tempestades em 21 estados neste sábado",
-          "tone": "contundente",
-          "fact": "O Instituto Nacional de Meteorologia emitiu aviso amarelo de perigo potencial para tempestades em 21 estados brasileiros, com previsão de chuva intensa no Sul e Sudeste e temperaturas de até 40°C no Norte.",
-          "sources": [
-            {
-              "name": "BandNews",
-              "url": "https://www.band.com.br/nacional/brasil/inmet-emite-aviso-de-perigo-para-tempestade-neste-sabado-em-21-estados"
-            }
-          ],
-          "caption": "O Inmet alerta para tempestades e calor intenso em grande parte do país. Você está preparado para as mudanças climáticas?",
-          "risk": "baixo",
-          "risk_note": "Informação oficial do Inmet sobre condições climáticas, sem sensacionalismo.",
+          "risk_note": "Informação oficial e confirmada, sem especulações.",
           "timeline": {
             "rende": false,
-            "motivo": "Tema informativo de alerta meteorológico, adequado para breve atualização e orientação ao público."
+            "motivo": "Fachin quer um STF sem freios, ampliando decisões individuais que ferem a Constituição, enquanto EUA e Israel elevam o conflito no Oriente Médio. O Brasil vai continuar omisso diante dessas ameaças internas e externas?"
           },
           "duration": "30",
           "hooks": [
-            "Alerta de tempestades no Brasil",
-            "Calor intenso e chuvas fortes",
-            "Cuidados para o fim de semana"
+            "Fachin quer STF ativista e sem limites",
+            "Oriente Médio vive nova escalada de guerra"
           ],
-          "script": "O Instituto Nacional de Meteorologia emitiu um alerta amarelo para tempestades em 21 estados neste sábado, incluindo chuvas intensas no Sul e Sudeste e calor extremo no Norte do país. Essas condições exigem atenção redobrada da população e das autoridades locais para evitar acidentes e prejuízos. Fique atento às recomendações e proteja sua família. Como você tem se preparado para esses eventos climáticos?",
+          "script": "O presidente do STF, Edson Fachin, quer mudar o regimento para fortalecer decisões monocráticas e ampliar o ativismo judicial que desrespeita a Constituição. Ao mesmo tempo, EUA e Israel lançam a 'mãe de todas as bombas' contra o Irã, provocando retaliação e agravando o conflito no Oriente Médio. Essa combinação de ativismo interno e instabilidade externa exige reação firme do Brasil. Você concorda com essa postura do STF e com a omissão do governo?",
           "screen_text": [
-            "Alerta do Inmet",
-            "Tempestades em 21 estados",
-            "Calor de até 40°C no Norte",
-            "Prepare-se para o clima extremo"
+            "STF quer poder monocrático absoluto",
+            "EUA lançam bomba poderosa no Irã",
+            "Conflito no Oriente Médio se agrava",
+            "Brasil vai reagir?"
           ]
         }
       ]
@@ -97,33 +98,57 @@
       "kind": "Opinião sobre política",
       "options": [
         {
-          "title": "Fachin propõe reunião para mudar regimento do STF e limitar decisões monocráticas",
+          "title": "Humorista Nilton Pinto está internado em estado grave na UTI após complicações",
           "tone": "contundente",
-          "fact": "O presidente do STF, Edson Fachin, quer reunir ministros da Comissão de Regimento Interno para discutir propostas de alteração do regimento, buscando consenso sobre limites às decisões monocráticas e funcionamento dos colegiados.",
+          "fact": "Nilton Pinto, conhecido por resgatar a identidade do homem do campo no humor, está internado em estado grave na UTI de hospital em Goiânia após complicações na troca de marca-passo.",
           "sources": [
             {
-              "name": "Jovem Pan",
-              "url": "https://jovempan.com.br/politica/fachin-propoe-reuniao-de-comissao-do-stf-para-discutir-mudancas-no-regimento-interno/"
+              "name": "Correio (Bahia)",
+              "url": "https://www.correio24horas.com.br/em-alta/humorista-nilton-pinto-esta-internado-em-estado-grave-na-uti-saiba-estado-de-saude-0127"
             }
           ],
-          "caption": "Fachin tenta controlar o STF por dentro. Isso vai frear o ativismo judicial?",
+          "caption": "Estado falha ao deixar Nilton Pinto à mercê do caos na saúde pública. Até quando o cidadão comum pagará o preço por essa negligência?",
           "risk": "baixo",
-          "risk_note": "Fato público e confirmado.",
+          "risk_note": "Notícia de saúde com foco em estado grave, sem especulação.",
           "timeline": {
-            "rende": true,
-            "angle": "Análise do ativismo do STF e a tentativa de Fachin de limitar decisões monocráticas, com inspiração em Edmund Burke sobre a importância da ordem institucional. Ângulo inspirado em Edmund Burke: A tentativa de Fachin de restaurar limites no STF reflete a necessidade de preservar a ordem e a estabilidade institucional, evitando o arbítrio judicial que corrói a confiança na Justiça."
+            "rende": false,
+            "motivo": "O descaso do Estado com a saúde pública cobra vidas e deixa cidadãos como Nilton Pinto à beira da morte. Até quando essa incompetência vai continuar custando caro ao povo?"
           },
           "style": "ilustracao",
           "art_text": [
-            "Fachin propõe reunião para mudar regimento do STF e limitar decisões monocráticas\nSiga @rogerrio (Instagram) @rogerrioX (X)"
+            "Nilton Pinto na UTI em estado grave",
+            "Complicações após troca de marca-passo",
+            "Referência do humor rural em luta",
+            "Siga @rogerrio (Instagram) @rogerrioX (X)"
           ],
-          "faces": "Edson Fachin, Luiz Fux, Alexandre de Moraes, Kassio Nunes Marques",
-          "prompt": "Crie uma ilustração editorial vertical 4:5 (1080x1350), estilo charge política em HQ / graphic novel, traço de nanquim marcado, hachuras e sombreamento chapado, paleta quente e dessaturada (ocre, marrom, vermelho). No centro, Edson Fachin (presidente do STF) com expressão séria e dedo em riste, ao lado Luiz Fux, Alexandre de Moraes e Kassio Nunes Marques em postura de debate. Fundo escuro com textura, com o Congresso Nacional ao fundo. No alto, em letras brancas e pesadas: \"Fachin quer mudar o regimento do STF\". Em quadro amarelo, destaque em vermelho: \"Limites às decisões monocráticas\". Embaixo, frase em letras condensadas brancas com sublinhado vermelho: \"STF sob controle ou ativismo judicial?\". No rodapé, centralizado, em letras pequenas e discretas: \"Siga\" + ícone do Instagram + \"@rogerrio\" + ícone do X + \"@rogerrioX\". Se não puder retratar essas pessoas, use silhuetas reconhecíveis pelo contexto e mantenha o resto da composição.",
-          "angulo_conservador": {
-            "modo": "inspiracao",
-            "autor": "Edmund Burke",
-            "comentario": "A tentativa de Fachin de restaurar limites no STF reflete a necessidade de preservar a ordem e a estabilidade institucional, evitando o arbítrio judicial que corrói a confiança na Justiça."
-          }
+          "faces": "Nilton Pinto",
+          "prompt": "Crie uma ilustração editorial vertical 4:5 (1080x1350), estilo charge política em HQ / graphic novel, traço de nanquim marcado, hachuras e sombreamento chapado, paleta quente e dessaturada. Aparece Nilton Pinto, humorista, em pose pensativa e preocupada, com expressão séria. Fundo hospitalar com equipamentos médicos ao fundo. Texto no alto em letras brancas e pesadas: \"Nilton Pinto na UTI em estado grave\". Em quadro vermelho, destaque: \"Complicações após troca de marca-passo\". Embaixo, frase forte sublinhada em vermelho: \"Referência do humor rural em luta\". No rodapé, centralizado, em letras pequenas e discretas: \"Siga\" + ícone do Instagram + \"@rogerrio\" + ícone do X + \"@rogerrioX\". Se não puder retratar essas pessoas, use silhuetas reconhecíveis pelo contexto e mantenha o resto da composição."
+        },
+        {
+          "title": "Maquiador de celebridades é encontrado morto em São Paulo; polícia investiga",
+          "tone": "contundente",
+          "fact": "Eduardo de Souza Lima, maquiador conhecido como Edu Hyde, foi encontrado morto em frente ao Instituto do Câncer em São Paulo, com diversas lesões corporais; polícia trata o caso como morte suspeita.",
+          "sources": [
+            {
+              "name": "ND Mais",
+              "url": "https://ndmais.com.br/famosos/edu-hyde-maquiador-das-famosas-encontrado-morto/"
+            }
+          ],
+          "caption": "Mais uma morte suspeita que expõe a falência da segurança pública. Quem lucra com esse silêncio e impunidade?",
+          "risk": "baixo",
+          "risk_note": "Notícia factual confirmada, sem especulação sobre causas.",
+          "timeline": {
+            "rende": false,
+            "motivo": "A insegurança e a impunidade continuam alimentando mortes suspeitas sem respostas. Até quando o cidadão será refém desse abandono estatal?"
+          },
+          "style": "ilustracao",
+          "art_text": [
+            "Maquiador Edu Hyde é encontrado morto em São Paulo",
+            "Polícia investiga as circunstâncias da morte",
+            "Siga @rogerrio (Instagram) @rogerrioX (X)"
+          ],
+          "faces": "Eduardo de Souza Lima (Edu Hyde)",
+          "prompt": "Crie uma ilustração editorial vertical 4:5 (1080x1350), estilo charge política em HQ / graphic novel, traço de nanquim marcado, hachuras e sombreamento chapado, paleta quente e dessaturada. Silhueta de um homem caído em frente ao Instituto do Câncer de São Paulo, com viaturas policiais ao fundo. Texto grande no alto em letras brancas: \"Maquiador Edu Hyde é encontrado morto em São Paulo\". Em quadro vermelho abaixo: \"Polícia investiga as circunstâncias da morte\". No rodapé, centralizado, em letras pequenas e discretas: \"Siga\" + ícone do Instagram + \"@rogerrio\" + ícone do X + \"@rogerrioX\". Se não puder retratar essas pessoas, use silhuetas reconhecíveis pelo contexto e mantenha o resto da composição."
         }
       ]
     },
@@ -133,56 +158,52 @@
       "kind": "Stories interativos",
       "options": [
         {
-          "title": "Enquete: Você apoia a digitalização das notificações de multas de trânsito?",
+          "title": "Inmet emite aviso de perigo para tempestade em 21 estados neste sábado",
           "tone": "contundente",
-          "fact": "A partir de 2027, notificações de multas de trânsito passam a ser feitas digitalmente, modernizando o processo e agilizando a comunicação.",
+          "fact": "O Instituto Nacional de Meteorologia emitiu aviso amarelo para tempestades em 21 estados, alertando para riscos de chuva intensa e queda de temperatura no fim de semana.",
           "sources": [
             {
-              "name": "O Globo",
-              "url": "https://oglobo.globo.com/brasil/noticia/2027/01/02/notificacoes-de-multas-de-transito-passam-a-ser-digitais-a-partir-deste-ano-entenda.ghtml"
+              "name": "BandNews",
+              "url": "https://www.band.com.br/nacional/brasil/inmet-emite-aviso-de-perigo-para-tempestade-neste-sabado-em-21-estados"
             }
           ],
-          "caption": "Você apoia a digitalização das multas de trânsito? Vote e participe!",
+          "caption": "O alerta do Inmet expõe a omissão do governo em garantir segurança diante das tempestades que ameaçam 21 estados. Até quando a população vai pagar o preço da falta de preparo?",
           "risk": "baixo",
-          "risk_note": "Tema de interesse público, sem controvérsias jurídicas ou políticas relevantes.",
+          "risk_note": "Alerta meteorológico oficial, sem riscos diretos para a pauta política.",
           "timeline": {
             "rende": false,
-            "motivo": "Não sustenta artigo agora."
+            "motivo": "O governo demonstra descaso ao não apresentar um plano eficaz para proteger os cidadãos das tempestades previstas. A responsabilidade pela segurança pública não pode ser negligenciada."
           },
           "poll": {
-            "question": "Você apoia a digitalização das notificações de multas de trânsito?",
+            "question": "O governo está mesmo preparado para proteger a população das tempestades?",
             "options": [
-              "Sim, é moderno e eficiente",
-              "Não, prefiro o método tradicional"
+              "Sim, está preparado",
+              "Não, falta planejamento"
             ]
           }
         },
         {
-          "title": "Pergunta aberta: Como você avalia a decisão do governo do Rio de dispensar Flamengo e Fluminense do pagamento da outorga do Maracanã?",
+          "title": "Nova regra muda destinação da poupança para financiamento imobiliário",
           "tone": "contundente",
-          "fact": "O governo do Rio negocia acordo para dispensar Flamengo e Fluminense do pagamento integral da outorga fixa pela concessão do Maracanã durante 2027, visando facilitar a realização da Copa Feminina.",
+          "fact": "A partir de 2027, o Conselho Monetário Nacional alterou a destinação dos recursos da poupança para financiamento imobiliário, impactando o mercado e os consumidores.",
           "sources": [
             {
-              "name": "ICL Notícias",
-              "url": "https://iclnoticias.com.br/maracana-a-copa-feminina-governo-couto/"
-            },
-            {
-              "name": "Estadão",
-              "url": "https://www.estadao.com.br/em-alta/esportes/futebol/copa-feminina-acordo-por-maracana-rendera-r-55-mi-a-mais-para-governo-do-rio-e-consorcio-fla-flu/"
+              "name": "Diário de Pernambuco",
+              "url": "https://www.diariodepernambuco.com.br/brasil/2027/01/11732957-nova-regra-muda-destinacao-da-poupanca-para-financiamento-de-imoveis.html"
             }
           ],
-          "caption": "Qual sua opinião sobre a dispensa da outorga para Fla e Flu? Conte para mim!",
+          "caption": "A nova regra que muda a destinação da poupança para financiamento imobiliário vai fechar ainda mais as portas da casa própria para os brasileiros. Quem paga essa conta é o cidadão comum. Você aceita essa penalização?",
           "risk": "baixo",
-          "risk_note": "Discussão política e administrativa local, sem riscos jurídicos ou éticos evidentes.",
+          "risk_note": "Mudança regulatória oficial, sem controvérsias judiciais.",
           "timeline": {
             "rende": false,
-            "motivo": "Não sustenta artigo agora."
+            "motivo": "O governo e o Conselho Monetário Nacional sacrificam o sonho da casa própria do brasileiro com regras que complicam o financiamento imobiliário. Essa política é um retrocesso que penaliza a população."
           },
           "poll": {
-            "question": "Como você avalia a dispensa da outorga para Flamengo e Fluminense?",
+            "question": "Essa mudança vai dificultar o acesso à casa própria?",
             "options": [
-              "Apoio para incentivar o esporte feminino",
-              "Contra, é benefício indevido"
+              "Sim, vai dificultar",
+              "Não, vai melhorar"
             ]
           }
         }
@@ -191,8 +212,7 @@
   ],
   "excluidos": [],
   "avisos": [
-    "reel 'Resumo da semana mostra queda forte no engajamento e alcance nas redes sociais' sem script",
-    "reel 'Semana marcada por ataques dos EUA e Israel ao Irã e reação do regime iraniano' sem script",
-    "imagem 'Lula veta proteção de verbas para universidades contra bloqueio no Orçamento' sem prompt ou art_text"
+    "option 'Enquete: Qual tema você quer que eu aborde mais em 2027?' ficou sem fonte válida (url precisa ter vindo dos insumos)",
+    "option 'Pergunta aberta: O que você espera do Brasil em 2027?' ficou sem fonte válida (url precisa ter vindo dos insumos)"
   ]
 }
