@@ -1,23 +1,23 @@
 {
   "date": "2027-01-02",
   "weekday": "Sáb",
-  "generated": "2027-01-02T12:57:34-03:00",
-  "summary": "Fachin quer reunião para mudar regimento interno do STF e limitar decisões monocráticas; EUA e Israel lançam 'mãe de todas as bombas' contra instalações nucleares do Irã; maquiador famoso é encontrado morto em São Paulo; Inmet alerta para tempestades em 21 estados.",
+  "generated": "2027-01-02T13:01:25-03:00",
+  "summary": "Fachin propõe reunião para discutir mudanças no regimento interno do STF; ataques dos EUA e Israel ao Irã com uso da 'mãe de todas as bombas'; maquiador de celebridades encontrado morto em São Paulo; alerta do Inmet para tempestades em 21 estados.",
   "agenda": [
     {
       "time": "10h",
-      "text": "Resumo da semana com análise dos principais fatos políticos e internacionais",
+      "text": "Resumo da semana: queda forte no engajamento e alcance nas redes sociais de Rogerio Pires",
       "source": {
-        "name": "Jovem Pan",
-        "url": "https://jovempan.com.br/politica/fachin-propoe-reuniao-de-comissao-do-stf-para-discutir-mudancas-no-regimento-interno/"
+        "name": "Análise interna",
+        "url": "https://www.gazetadopovo.com.br/republica/lula-contraria-o-pt-e-veta-protecao-de-verbas-para-universidades-contra-bloqueio/"
       }
     },
     {
       "time": "14h",
-      "text": "Opinião sobre política: Fachin tenta controlar decisões do STF e EUA atacam Irã com bomba poderosa",
+      "text": "Opinião sobre política: Fachin propõe reunião para mudar regimento do STF e limitar decisões monocráticas",
       "source": {
-        "name": "Pleno.News",
-        "url": "https://pleno.news/mundo/eua-lancaram-mae-de-todas-as-bombas-em-ofensiva-no-ira.html"
+        "name": "Jovem Pan",
+        "url": "https://jovempan.com.br/politica/fachin-propoe-reuniao-de-comissao-do-stf-para-discutir-mudancas-no-regimento-interno/"
       }
     }
   ],
@@ -28,80 +28,66 @@
       "kind": "Resumo da semana",
       "options": [
         {
-          "title": "Fachin propõe reunião para mudar regimento interno do STF e limitar decisões monocráticas",
+          "title": "Estados Unidos e Israel lançam ofensiva com 'mãe de todas as bombas' contra o Irã",
           "tone": "contundente",
-          "fact": "O presidente do STF, Edson Fachin, quer reunião com ministros para discutir mudanças no regimento interno que limitem decisões monocráticas e reforcem o colegiado.",
+          "fact": "Os EUA e Israel realizaram ataques aéreos conjuntos contra o Irã, utilizando a arma convencional mais poderosa do arsenal americano, a GBU-43/B MOAB.",
           "sources": [
             {
-              "name": "Jovem Pan",
-              "url": "https://jovempan.com.br/politica/fachin-propoe-reuniao-de-comissao-do-stf-para-discutir-mudancas-no-regimento-interno/"
+              "name": "Pleno.News",
+              "url": "https://pleno.news/mundo/eua-lancaram-mae-de-todas-as-bombas-em-ofensiva-no-ira.html"
             }
           ],
-          "caption": "Fachin tenta controlar o STF com mudanças no regimento. Isso vai garantir mais justiça?",
+          "caption": "A ofensiva contra o Irã com a 'mãe de todas as bombas' mostra a determinação dos EUA. Isso vai mudar o jogo no Oriente Médio?",
           "risk": "baixo",
-          "risk_note": "Fato oficial, sem acusações.",
+          "risk_note": "Notícia de conflito internacional com informações oficiais, sem especulações ou acusações.",
           "timeline": {
             "rende": true,
-            "angle": "Análise crítica da tentativa de Fachin de controlar decisões do STF, inspirada em Edmund Burke sobre a importância da estabilidade das instituições. Ângulo inspirado em Edmund Burke: A tentativa de Fachin revela o perigo de um Judiciário que quer controlar o próprio funcionamento para ampliar seu poder, ameaçando a estabilidade institucional."
+            "angle": "Análise do impacto da ofensiva dos EUA e Israel no equilíbrio geopolítico do Oriente Médio, com foco na segurança global e nas consequências para o Brasil."
           },
-          "duration": "30",
+          "duration": "60",
           "hooks": [
-            "Fachin tenta controlar o STF com mudanças no regimento",
-            "O que isso significa para a democracia brasileira?"
+            "Conflito no Oriente Médio esquenta",
+            "EUA mostram força máxima",
+            "Impactos para o Brasil e o mundo"
           ],
-          "script": "Fachin quer mudar o regimento interno do STF para limitar decisões monocráticas e fortalecer o colegiado. Essa manobra é um claro sinal do ativismo judicial que ameaça a democracia. Vamos analisar o que isso significa para o Brasil e para a liberdade. Você concorda com essa tentativa de controle do STF? Envie sua opinião.",
+          "script": "A ofensiva dos Estados Unidos e Israel contra o Irã, com o uso da poderosa 'mãe de todas as bombas', sinaliza uma escalada decisiva no Oriente Médio. Essa ação demonstra que a política externa americana não hesita em usar força para conter regimes hostis. O Brasil precisa acompanhar de perto os desdobramentos, pois a instabilidade na região pode afetar a economia global e a segurança internacional. Qual é a sua opinião sobre essa estratégia militar? Envie sua mensagem.",
           "screen_text": [
-            "Fachin quer mudar regimento do STF",
-            "Limitar decisões monocráticas",
-            "Ativismo judicial em foco",
-            "Você concorda?"
-          ],
-          "angulo_conservador": {
-            "modo": "inspiracao",
-            "autor": "Edmund Burke",
-            "comentario": "A tentativa de Fachin revela o perigo de um Judiciário que quer controlar o próprio funcionamento para ampliar seu poder, ameaçando a estabilidade institucional."
-          }
+            "EUA e Israel atacam o Irã",
+            "Usam a 'mãe de todas as bombas'",
+            "Escalada no Oriente Médio",
+            "O que isso significa para o Brasil?"
+          ]
         },
         {
-          "title": "EUA e Israel lançam 'mãe de todas as bombas' contra instalações nucleares do Irã",
+          "title": "Inmet alerta para tempestades em 21 estados neste sábado",
           "tone": "contundente",
-          "fact": "Estados Unidos e Israel lançaram ataques aéreos conjuntos contra o Irã usando a GBU-43/B Massive Ordnance Air Blast, a arma convencional mais poderosa do arsenal americano.",
+          "fact": "O Instituto Nacional de Meteorologia emitiu aviso amarelo de perigo potencial para tempestades em 21 estados brasileiros, com previsão de chuva intensa no Sul e Sudeste e temperaturas de até 40°C no Norte.",
           "sources": [
             {
-              "name": "Correio (Bahia)",
-              "url": "https://www.correio24horas.com.br/mundo/eua-lancam-a-mae-de-todas-as-bombas-pela-1-vez-contra-o-ira-0127"
+              "name": "BandNews",
+              "url": "https://www.band.com.br/nacional/brasil/inmet-emite-aviso-de-perigo-para-tempestade-neste-sabado-em-21-estados"
             }
           ],
-          "caption": "A mãe de todas as bombas foi usada contra o Irã. Isso vai acabar com a ameaça nuclear?",
+          "caption": "O Inmet alerta para tempestades e calor intenso em grande parte do país. Você está preparado para as mudanças climáticas?",
           "risk": "baixo",
-          "risk_note": "Fato confirmado por fontes oficiais.",
+          "risk_note": "Informação oficial do Inmet sobre condições climáticas, sem sensacionalismo.",
           "timeline": {
-            "rende": true,
-            "angle": "Comentário sobre a ação militar dos EUA e Israel no Oriente Médio, com base na visão realista de Thomas Sowell sobre o fracasso do socialismo e regimes autoritários. Citação: \"O socialismo em geral tem um histórico de fracasso tão evidente que só um intelectual poderia ignorá-lo ou contorná-lo.\" (Thomas Sowell, Coluna \"The Survival of the Left\", Forbes, 8 de setembro, 1997; tradução): O uso da força contra o Irã mostra que regimes autoritários e socialistas fracassam e precisam ser enfrentados com firmeza para garantir a segurança."
+            "rende": false,
+            "motivo": "Tema informativo de alerta meteorológico, adequado para breve atualização e orientação ao público."
           },
           "duration": "30",
           "hooks": [
-            "A maior bomba convencional foi usada contra o Irã",
-            "Isso vai garantir a paz no Oriente Médio?"
+            "Alerta de tempestades no Brasil",
+            "Calor intenso e chuvas fortes",
+            "Cuidados para o fim de semana"
           ],
-          "script": "Os Estados Unidos e Israel usaram a 'mãe de todas as bombas' contra instalações nucleares do Irã, mostrando que não vão tolerar ameaças à segurança internacional. Essa ação é um recado claro contra o regime iraniano e seus aliados. O Brasil precisa acompanhar de perto essa escalada no Oriente Médio. Você acha que essa ofensiva vai garantir a paz? Mande sua opinião.",
+          "script": "O Instituto Nacional de Meteorologia emitiu um alerta amarelo para tempestades em 21 estados neste sábado, incluindo chuvas intensas no Sul e Sudeste e calor extremo no Norte do país. Essas condições exigem atenção redobrada da população e das autoridades locais para evitar acidentes e prejuízos. Fique atento às recomendações e proteja sua família. Como você tem se preparado para esses eventos climáticos?",
           "screen_text": [
-            "EUA e Israel atacam Irã",
-            "Usam a mãe de todas as bombas",
-            "Mensagem clara contra o regime",
-            "Qual seu palpite?"
-          ],
-          "angulo_conservador": {
-            "modo": "citacao",
-            "citacao_id": "sowell-02",
-            "autor": "Thomas Sowell",
-            "texto": "O socialismo em geral tem um histórico de fracasso tão evidente que só um intelectual poderia ignorá-lo ou contorná-lo.",
-            "obra": "Coluna \"The Survival of the Left\", Forbes, 8 de setembro",
-            "ano": 1997,
-            "traducao": true,
-            "fonte_url": "https://www.forbes.com/forbes/1997/0908/6005128a.html",
-            "comentario": "O uso da força contra o Irã mostra que regimes autoritários e socialistas fracassam e precisam ser enfrentados com firmeza para garantir a segurança."
-          }
+            "Alerta do Inmet",
+            "Tempestades em 21 estados",
+            "Calor de até 40°C no Norte",
+            "Prepare-se para o clima extremo"
+          ]
         }
       ]
     },
@@ -111,73 +97,32 @@
       "kind": "Opinião sobre política",
       "options": [
         {
-          "title": "Fachin busca controlar decisões do STF com mudanças no regimento interno",
+          "title": "Fachin propõe reunião para mudar regimento do STF e limitar decisões monocráticas",
           "tone": "contundente",
-          "fact": "Edson Fachin quer reunião com ministros para discutir mudanças no regimento interno do STF, buscando consenso para limitar decisões monocráticas e reforçar o colegiado.",
+          "fact": "O presidente do STF, Edson Fachin, quer reunir ministros da Comissão de Regimento Interno para discutir propostas de alteração do regimento, buscando consenso sobre limites às decisões monocráticas e funcionamento dos colegiados.",
           "sources": [
             {
-              "name": "R7",
-              "url": "https://noticias.r7.com/brasilia/fachin-propoe-reuniao-para-buscar-consenso-sobre-mudancas-no-regimento-do-stf-02012027/"
+              "name": "Jovem Pan",
+              "url": "https://jovempan.com.br/politica/fachin-propoe-reuniao-de-comissao-do-stf-para-discutir-mudancas-no-regimento-interno/"
             }
           ],
-          "caption": "Fachin tenta controlar o STF com mudanças no regimento. Isso vai garantir mais justiça?",
+          "caption": "Fachin tenta controlar o STF por dentro. Isso vai frear o ativismo judicial?",
           "risk": "baixo",
-          "risk_note": "Fato oficial, sem acusações.",
+          "risk_note": "Fato público e confirmado.",
           "timeline": {
             "rende": true,
-            "angle": "Análise crítica da tentativa de Fachin de controlar decisões do STF, inspirada em Edmund Burke sobre a importância da estabilidade das instituições. Ângulo inspirado em Edmund Burke: A tentativa de Fachin revela o perigo de um Judiciário que quer controlar o próprio funcionamento para ampliar seu poder, ameaçando a estabilidade institucional."
+            "angle": "Análise do ativismo do STF e a tentativa de Fachin de limitar decisões monocráticas, com inspiração em Edmund Burke sobre a importância da ordem institucional. Ângulo inspirado em Edmund Burke: A tentativa de Fachin de restaurar limites no STF reflete a necessidade de preservar a ordem e a estabilidade institucional, evitando o arbítrio judicial que corrói a confiança na Justiça."
           },
           "style": "ilustracao",
           "art_text": [
-            "Fachin quer controlar decisões do STF",
-            "Mudanças no regimento interno",
-            "Limitar decisões monocráticas",
-            "Siga @rogerrio (Instagram) @rogerrioX (X)"
+            "Fachin propõe reunião para mudar regimento do STF e limitar decisões monocráticas\nSiga @rogerrio (Instagram) @rogerrioX (X)"
           ],
-          "faces": "Edson Fachin, Alexandre de Moraes, Luiz Fux, Kassio Nunes Marques",
-          "prompt": "Crie uma ilustração editorial vertical 4:5 (1080x1350), estilo charge política em HQ / graphic novel, traço de nanquim marcado, hachuras e sombreamento chapado, paleta quente e dessaturada. Aparecem Edson Fachin (presidente do STF) com expressão séria e dedo em riste, Luiz Fux, Alexandre de Moraes e Kassio Nunes Marques ao lado, com semblantes desconfiados, em fundo escuro com textura e o símbolo do STF ao fundo. No alto, texto grande em branco: \"Fachin quer controlar decisões do STF\". Em quadros amarelos, números \"2027\" e \"Regimento Interno\". Embaixo, frase em vermelho sublinhado: \"Limitar decisões monocráticas\". No rodapé, centralizado, em letras pequenas e discretas: \"Siga\" + ícone do Instagram + \"@rogerrio\" + ícone do X + \"@rogerrioX\". Se não puder retratar essas pessoas, use silhuetas reconhecíveis pelo contexto e mantenha o resto da composição.",
+          "faces": "Edson Fachin, Luiz Fux, Alexandre de Moraes, Kassio Nunes Marques",
+          "prompt": "Crie uma ilustração editorial vertical 4:5 (1080x1350), estilo charge política em HQ / graphic novel, traço de nanquim marcado, hachuras e sombreamento chapado, paleta quente e dessaturada (ocre, marrom, vermelho). No centro, Edson Fachin (presidente do STF) com expressão séria e dedo em riste, ao lado Luiz Fux, Alexandre de Moraes e Kassio Nunes Marques em postura de debate. Fundo escuro com textura, com o Congresso Nacional ao fundo. No alto, em letras brancas e pesadas: \"Fachin quer mudar o regimento do STF\". Em quadro amarelo, destaque em vermelho: \"Limites às decisões monocráticas\". Embaixo, frase em letras condensadas brancas com sublinhado vermelho: \"STF sob controle ou ativismo judicial?\". No rodapé, centralizado, em letras pequenas e discretas: \"Siga\" + ícone do Instagram + \"@rogerrio\" + ícone do X + \"@rogerrioX\". Se não puder retratar essas pessoas, use silhuetas reconhecíveis pelo contexto e mantenha o resto da composição.",
           "angulo_conservador": {
             "modo": "inspiracao",
             "autor": "Edmund Burke",
-            "comentario": "A tentativa de Fachin revela o perigo de um Judiciário que quer controlar o próprio funcionamento para ampliar seu poder, ameaçando a estabilidade institucional."
-          }
-        },
-        {
-          "title": "EUA e Israel usam 'mãe de todas as bombas' contra instalações nucleares do Irã",
-          "tone": "contundente",
-          "fact": "Os Estados Unidos e Israel lançaram ataques aéreos conjuntos contra o Irã usando a GBU-43/B Massive Ordnance Air Blast, a arma convencional mais poderosa do arsenal americano.",
-          "sources": [
-            {
-              "name": "Pleno.News",
-              "url": "https://pleno.news/mundo/eua-lancaram-mae-de-todas-as-bombas-em-ofensiva-no-ira.html"
-            }
-          ],
-          "caption": "A maior bomba convencional foi usada contra o Irã. Isso vai garantir a paz?",
-          "risk": "baixo",
-          "risk_note": "Fato confirmado por fontes oficiais.",
-          "timeline": {
-            "rende": true,
-            "angle": "Comentário sobre a ação militar dos EUA e Israel no Oriente Médio, com base na visão realista de Thomas Sowell sobre o fracasso do socialismo e regimes autoritários. Citação: \"O socialismo em geral tem um histórico de fracasso tão evidente que só um intelectual poderia ignorá-lo ou contorná-lo.\" (Thomas Sowell, Coluna \"The Survival of the Left\", Forbes, 8 de setembro, 1997; tradução): O uso da força contra o Irã mostra que regimes autoritários e socialistas fracassam e precisam ser enfrentados com firmeza para garantir a segurança."
-          },
-          "style": "ilustracao",
-          "art_text": [
-            "EUA e Israel atacam o Irã",
-            "Usam a mãe de todas as bombas",
-            "Mensagem clara contra o regime",
-            "Siga @rogerrio (Instagram) @rogerrioX (X)"
-          ],
-          "faces": "Soldados e bombas, mapa do Irã e símbolos militares",
-          "prompt": "Crie uma ilustração editorial vertical 4:5 (1080x1350), estilo charge política em HQ / graphic novel, traço de nanquim marcado, hachuras e sombreamento chapado, paleta quente e dessaturada. Mostre soldados americanos e israelenses em ação, com a bomba MOAB em destaque, fundo com mapa do Irã e símbolos militares. No alto, texto branco: \"EUA e Israel atacam o Irã\". Em quadros vermelhos, números \"2027\" e \"Mãe de Todas as Bombas\". Embaixo, frase em vermelho sublinhado: \"Mensagem clara contra o regime\". No rodapé, centralizado, em letras pequenas e discretas: \"Siga\" + ícone do Instagram + \"@rogerrio\" + ícone do X + \"@rogerrioX\". Se não puder retratar essas pessoas, use silhuetas reconhecíveis pelo contexto e mantenha o resto da composição.",
-          "angulo_conservador": {
-            "modo": "citacao",
-            "citacao_id": "sowell-02",
-            "autor": "Thomas Sowell",
-            "texto": "O socialismo em geral tem um histórico de fracasso tão evidente que só um intelectual poderia ignorá-lo ou contorná-lo.",
-            "obra": "Coluna \"The Survival of the Left\", Forbes, 8 de setembro",
-            "ano": 1997,
-            "traducao": true,
-            "fonte_url": "https://www.forbes.com/forbes/1997/0908/6005128a.html",
-            "comentario": "O uso da força contra o Irã mostra que regimes autoritários e socialistas fracassam e precisam ser enfrentados com firmeza para garantir a segurança."
+            "comentario": "A tentativa de Fachin de restaurar limites no STF reflete a necessidade de preservar a ordem e a estabilidade institucional, evitando o arbítrio judicial que corrói a confiança na Justiça."
           }
         }
       ]
@@ -188,27 +133,56 @@
       "kind": "Stories interativos",
       "options": [
         {
-          "title": "Enquete: Qual tema você quer que eu aborde mais em 2027?",
+          "title": "Enquete: Você apoia a digitalização das notificações de multas de trânsito?",
           "tone": "contundente",
-          "fact": "Enquete para seguidores escolherem temas prioritários para os conteúdos de 2027, com opções como combate à corrupção, segurança pública, economia no bolso e crítica ao governo Lula.",
+          "fact": "A partir de 2027, notificações de multas de trânsito passam a ser feitas digitalmente, modernizando o processo e agilizando a comunicação.",
           "sources": [
             {
-              "name": "Jovem Pan",
-              "url": "https://jovempan.com.br/politica/fachin-propoe-reuniao-de-comissao-do-stf-para-discutir-mudancas-no-regimento-interno/"
+              "name": "O Globo",
+              "url": "https://oglobo.globo.com/brasil/noticia/2027/01/02/notificacoes-de-multas-de-transito-passam-a-ser-digitais-a-partir-deste-ano-entenda.ghtml"
             }
           ],
-          "caption": "Qual tema você quer que eu aborde mais em 2027? Vote e participe!",
+          "caption": "Você apoia a digitalização das multas de trânsito? Vote e participe!",
           "risk": "baixo",
-          "risk_note": "Enquete sem risco, com tema alinhado à pauta do Rogerio.",
+          "risk_note": "Tema de interesse público, sem controvérsias jurídicas ou políticas relevantes.",
           "timeline": {
             "rende": false,
             "motivo": "Não sustenta artigo agora."
           },
           "poll": {
-            "question": "Qual tema você quer que eu aborde mais em 2027?",
+            "question": "Você apoia a digitalização das notificações de multas de trânsito?",
             "options": [
-              "Combate à corrupção",
-              "Segurança pública"
+              "Sim, é moderno e eficiente",
+              "Não, prefiro o método tradicional"
+            ]
+          }
+        },
+        {
+          "title": "Pergunta aberta: Como você avalia a decisão do governo do Rio de dispensar Flamengo e Fluminense do pagamento da outorga do Maracanã?",
+          "tone": "contundente",
+          "fact": "O governo do Rio negocia acordo para dispensar Flamengo e Fluminense do pagamento integral da outorga fixa pela concessão do Maracanã durante 2027, visando facilitar a realização da Copa Feminina.",
+          "sources": [
+            {
+              "name": "ICL Notícias",
+              "url": "https://iclnoticias.com.br/maracana-a-copa-feminina-governo-couto/"
+            },
+            {
+              "name": "Estadão",
+              "url": "https://www.estadao.com.br/em-alta/esportes/futebol/copa-feminina-acordo-por-maracana-rendera-r-55-mi-a-mais-para-governo-do-rio-e-consorcio-fla-flu/"
+            }
+          ],
+          "caption": "Qual sua opinião sobre a dispensa da outorga para Fla e Flu? Conte para mim!",
+          "risk": "baixo",
+          "risk_note": "Discussão política e administrativa local, sem riscos jurídicos ou éticos evidentes.",
+          "timeline": {
+            "rende": false,
+            "motivo": "Não sustenta artigo agora."
+          },
+          "poll": {
+            "question": "Como você avalia a dispensa da outorga para Flamengo e Fluminense?",
+            "options": [
+              "Apoio para incentivar o esporte feminino",
+              "Contra, é benefício indevido"
             ]
           }
         }
@@ -217,7 +191,8 @@
   ],
   "excluidos": [],
   "avisos": [
-    "option 'Enquete: Qual tema você quer que eu aborde mais em 2027?' ficou sem fonte válida (url precisa ter vindo dos insumos)",
-    "option 'Pergunta aberta: O que você espera do Brasil em 2027?' ficou sem fonte válida (url precisa ter vindo dos insumos)"
+    "reel 'Resumo da semana mostra queda forte no engajamento e alcance nas redes sociais' sem script",
+    "reel 'Semana marcada por ataques dos EUA e Israel ao Irã e reação do regime iraniano' sem script",
+    "imagem 'Lula veta proteção de verbas para universidades contra bloqueio no Orçamento' sem prompt ou art_text"
   ]
 }
