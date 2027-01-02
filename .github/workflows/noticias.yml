@@ -127,6 +127,8 @@ jobs:
         continue-on-error: true
         env:
           ED: ${{ steps.janela.outputs.arquivo }}
+          GITHUB_TOKEN: ${{ github.token }}
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY || secrets.OPENAI_API_AKEY }}
         run: python3 tools/qa_edicao.py "$ED" coleta-noticias.json
 
       - name: Guardar a edição da IA antes do fallback
@@ -144,6 +146,8 @@ jobs:
         continue-on-error: true
         env:
           ED: ${{ steps.janela.outputs.arquivo }}
+          GITHUB_TOKEN: ${{ github.token }}
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY || secrets.OPENAI_API_AKEY }}
         run: |
           git restore -- noticias/
           if ! git ls-files --error-unmatch "$ED" >/dev/null 2>&1; then
@@ -159,6 +163,8 @@ jobs:
         continue-on-error: true
         env:
           ED: ${{ steps.janela.outputs.arquivo }}
+          GITHUB_TOKEN: ${{ github.token }}
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY || secrets.OPENAI_API_AKEY }}
         run: |
           BASE=$(basename "$ED")
           if [ "${{ steps.ia.outcome }}" != "success" ] || [ ! -f "/tmp/edicao-ia/$BASE" ]; then
