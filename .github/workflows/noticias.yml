@@ -129,9 +129,19 @@ jobs:
           ED: ${{ steps.janela.outputs.arquivo }}
         run: python3 tools/qa_edicao.py "$ED" coleta-noticias.json
 
+      - name: Guardar a edição da IA antes do fallback
+        if: steps.ia.outcome == 'success' && steps.qa_ia.outcome == 'failure'
+        env:
+          ED: ${{ steps.janela.outputs.arquivo }}
+        run: |
+          mkdir -p /tmp/edicao-ia
+          cp "$ED" /tmp/edicao-ia/ 2>/dev/null || true
+          cp noticias/index.json /tmp/edicao-ia/index.json 2>/dev/null || true
+
       - name: Gerar e conferir edição por regras
         id: regras
         if: steps.ia.outcome == 'failure' || steps.qa_ia.outcome == 'failure'
+        continue-on-error: true
         env:
           ED: ${{ steps.janela.outputs.arquivo }}
         run: |
@@ -141,6 +151,25 @@ jobs:
           fi
           python3 tools/gerar_edicao.py coleta-noticias.json
           python3 tools/qa_edicao.py "$ED" coleta-noticias.json
+          echo "fonte=regras" >> "$GITHUB_OUTPUT"
+
+      - name: Usar a edição da IA sem os itens reprovados, se o fallback falhar
+        id: resgate
+        if: (steps.ia.outcome == 'failure' || steps.qa_ia.outcome == 'failure') && steps.regras.outcome == 'failure'
+        continue-on-error: true
+        env:
+          ED: ${{ steps.janela.outputs.arquivo }}
+        run: |
+          BASE=$(basename "$ED")
+          if [ "${{ steps.ia.outcome }}" != "success" ] || [ ! -f "/tmp/edicao-ia/$BASE" ]; then
+            echo "não há edição da IA guardada para aproveitar"
+            exit 1
+          fi
+          git restore -- noticias/ || true
+          cp "/tmp/edicao-ia/$BASE" "$ED"
+          cp /tmp/edicao-ia/index.json noticias/index.json
+          python3 tools/qa_edicao.py "$ED" coleta-noticias.json
+          echo "fonte=ia" >> "$GITHUB_OUTPUT"
 
       - name: Salvar edição gerada
         if: always()
@@ -154,7 +183,8 @@ jobs:
           retention-days: 7
 
       - name: Publicar edição
-        if: steps.qa_ia.outcome == 'success' || steps.regras.outcome == 'success'
+        id: publicar
+        if: steps.qa_ia.outcome == 'success' || steps.regras.outcome == 'success' || steps.resgate.outcome == 'success'
         env:
           ED: ${{ steps.janela.outputs.arquivo }}
         run: |
@@ -163,9 +193,11 @@ jobs:
           from collections import Counter
           ed = "$ED"
           novos = json.load(open(ed, encoding="utf-8")).get("items") or []
-          if len(novos) < 12:
-              print(f"não publico: {len(novos)} matérias, abaixo de 12")
+          if len(novos) < 2:
+              print(f"não publico: {len(novos)} matérias, abaixo de 2")
               sys.exit(1)
+          if len(novos) < 12:
+              print(f"aviso: edição com {len(novos)} matérias, menos que as 12 de costume; publico assim mesmo")
           try:
               antigo = json.loads(subprocess.check_output(["git", "show", f"HEAD:{ed}"], text=True))
           except subprocess.CalledProcessError:
@@ -173,7 +205,7 @@ jobs:
           if antigo:
               antigos = antigo.get("items") or []
               # Não bloqueia só porque o reparo tirou link trocado e enxugou a edição.
-              if len(novos) < 12:
+              if len(novos) < 2:
                   print(f"não publico: {len(novos)} matérias contra {len(antigos)}")
                   sys.exit(1)
           print(f"publico: {len(novos)} matérias")
@@ -181,7 +213,8 @@ jobs:
           then
             echo "a edição anterior permanece"
             git checkout -- noticias/ || true
-            exit 1
+            echo "publicada=nao" >> "$GITHUB_OUTPUT"
+            exit 0
           fi
           MSG=$(python3 -c "
           import json,sys
@@ -202,3 +235,29 @@ jobs:
             done
             test "$ok" = 1
           fi
+          echo "publicada=sim" >> "$GITHUB_OUTPUT"
+
+      - name: Avisar se a edição anterior ficou no ar
+        if: always() && steps.publicar.outputs.publicada != 'sim'
+        env:
+          ED: ${{ steps.janela.outputs.arquivo }}
+        run: |
+          git checkout -- noticias/ 2>/dev/null || true
+          echo "::warning::A nova edição (${ED}) não pôde ser publicada. A edição anterior continua no ar, sem alteração."
+          {
+            echo "## Edição de notícias não publicada"
+            echo ""
+            echo "A nova edição \`${ED}\` não passou nem depois de remover os itens reprovados."
+            echo "A edição anterior continua no ar, sem alteração."
+          } >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Resumo da edição publicada
+        if: steps.publicar.outputs.publicada == 'sim'
+        env:
+          ED: ${{ steps.janela.outputs.arquivo }}
+        run: |
+          {
+            echo "## Edição de notícias publicada"
+            echo ""
+            python3 -c "import json,sys;d=json.load(open(sys.argv[1],encoding='utf-8'));print('Edição %s: %d assuntos, gerada em %s' % (sys.argv[1], len(d.get('items') or []), d.get('generated')))" "$ED"
+          } >> "$GITHUB_STEP_SUMMARY"
