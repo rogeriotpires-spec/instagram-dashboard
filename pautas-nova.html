@@ -496,7 +496,7 @@ function option(o,type,idx,ctx){
   let more="";
   if(o.faces)more+=block("Rostos e imagem base",`<p>${esc(o.faces)}</p>`);
   if(o.risk_note)more+=`<div class="note"><b>Cuidado:</b> ${esc(o.risk_note)}</div>`;
-  if(o.timeline&&o.timeline.angle)more+=`<div class="note tl"><b>${o.timeline.rende?"Ângulo para a Timeline":"Por que só rede"}:</b> ${esc(o.timeline.angle)}</div>`;
+  if(o.timeline&&o.timeline.angle)more+=`<div class="note tl"><b>${(o.timeline.rende||(o.angulo_conservador&&o.angulo_conservador.modo==="citacao"))?"Ângulo para a Timeline":"Por que só rede"}:</b> ${esc(o.timeline.angle)}</div>`;
   if((o.sources||[]).length)more+=`<div class="src">${srcs(o.sources)}</div>`;
   if(more)body+=`<details class="more"><summary>Fontes, rostos e cuidados</summary>${more}</details>`;
   if(ctx&&ctx.del&&gone(ctx.del,ctx.delDay||"",o.title))return"";
