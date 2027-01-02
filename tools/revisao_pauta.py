@@ -23,8 +23,8 @@ LINHA = """LINHA EDITORIAL OBRIGATÓRIA E PRIORITÁRIA, EM TODOS OS HORÁRIOS (1
 CRITERIO_CITACAO = """- O critério é o PRINCÍPIO que a citação expressa. A ligação é real quando esse princípio se aplica ao caso noticiado.
   A citação NÃO precisa falar do mesmo assunto, da mesma pessoa ou do mesmo país da notícia.
   Exemplo aprovado: Thomas Sowell diz que é perigoso deixar decisões nas mãos de quem não paga por estar errado,
-  e a notícia trata de decisões de ministros do STF. Outro exemplo aprovado: Ronald Reagan diz que, quando o governo
-  se expande, a liberdade se contrai, e a notícia trata de uma nova regra do governo que amplia seu controle.
+  e a notícia trata de decisões de ministros do STF. Compare várias citações da lista e fique com a mais específica
+  para o princípio central da notícia; evite frases genéricas quando outra citação descrever melhor o caso.
 - Reprove somente ligação FORÇADA: quando o princípio não se aplica ao caso, quando é preciso inventar fatos ou fazer
   uma cadeia de suposições, ou quando a citação distorce o sentido. Exemplo reprovado: usar uma frase sobre o fracasso
   do socialismo numa notícia sobre ataque militar dos EUA e de Israel ao Irã, sem que a notícia trate de socialismo."""
@@ -40,35 +40,40 @@ O ângulo conservador fica em 1 ou 2 assuntos. Cada horário, especialmente o da
 """
 
 TOM_FORTE = """
-PADRÃO DE TOM DA PAUTA PUBLICADA. Compare:
-- Morno: "O governo do Rio deve abrir as contas antes de abrir mão de receita pública."
-  Contundente: "O governo do Rio entrega dinheiro público para beneficiar clubes milionários, enquanto o cidadão paga a conta! Até quando a população vai aceitar esse privilégio para poucos?"
-- Morno: "A portaria do MEC exige escrutínio, não aprovação automática."
-  Contundente: "O MEC não pode mandar na educação por portaria, sem satisfações ao Congresso! Júlia Zanatta apresentou um projeto para sustar a norma. O Congresso vai enfrentar o MEC ou vai baixar a cabeça?"
-- Morno: "A morte exige uma resposta firme das autoridades."
-  Contundente: "Mais uma vida destruída pela violência! Basta! A família merece justiça, e a polícia tem que prender quem fez isso e garantir punição sem impunidade. Até quando famílias vão chorar suas vítimas?"
-- Morno: "O Conselho Monetário Nacional deve explicar a mudança."
-  Contundente: "O Conselho Monetário Nacional muda as regras da poupança sem dar explicações a quem trabalha e economiza. O cidadão não é cobaia dos bancos! Até quando vão tratar o dinheiro do trabalhador como se fosse deles?"
-Escreva como um comentarista indignado, com juízo de valor explícito e frases curtas. Cobrar educadamente transparência,
-esclarecimentos ou explicações NÃO é contundente. Não invente fatos: a indignação recai sobre o que a notícia relata.
-Faça isso na legenda, na arte, nos ganchos, no texto de tela, nos slides, no ângulo e na enquete.
-A opinião da enquete deve aparecer na pergunta, e uma das respostas deve tomar o lado conservador com firmeza.
-
 EXIGÊNCIA DE TOM, EM TODAS AS OPTIONS DE TODOS OS HORÁRIOS:
-- A PRIMEIRA frase da legenda, da arte, dos ganchos, do roteiro, da capa e a pergunta da enquete precisam tomar posição,
-  com uma afirmação firme e contundente. Só depois vem o fato. Nomeie quem deve ser cobrado quando a fonte mostrar isso.
-- Use verbos e avaliações fortes (ataque, abuso, contradição, privilégio, descaso, fracasso, basta, exigimos), sempre como
-  opinião sobre o fato, sem inventar fatos. Feche com uma pergunta que já indique a posição do público.
-- Não escreva no texto publicado as cautelas da revisão, como "isso não permite cravar", "isso não significa",
-  "as lesões não bastam", "sem acusações sem prova", "não foi informado no material coletado" ou "o projeto ainda não derruba".
-  Essas cautelas vão somente em risk_note. Explicar o fato com ressalvas educadas deixa o texto morno.
-- Exemplos de tom: "Lula vetou a proteção das universidades e contrariou até o próprio PT! Até quando o governo vai
-  brincar com a educação?" Em crime sem autoria conhecida: "Basta de famílias chorando vítimas enquanto a polícia demora!
-  A Polícia Civil tem que encontrar os responsáveis e dar justiça à família!" Em governo estrangeiro autoritário:
-  "O regime iraniano espalha terror e ameaça países inteiros. O mundo livre não pode se calar diante de uma ditadura!"
-  Em tema econômico: "O Conselho Monetário Nacional muda as regras da poupança por cima da cabeça de quem trabalha.
-  Quem economiza merece transparência, não conta complexa de banco!"
-- Releia cada option antes de responder. Se alguma parecer notícia de jornal ou comunicado oficial, reescreva com mais força.
+Escreva como colunista de opinião indignado, falando diretamente ao público conservador. O padrão é este, de legendas publicadas:
+- Lula trai a educação e veta proteção orçamentária para universidades. O brasileiro vai continuar aceitando esse ataque ao futuro do país?
+- Apagão e explosão no Rio escancaram a falência da gestão e a insegurança. Até quando o cidadão vai ser refém do descaso?
+- O governo do Rio entrega dinheiro público para beneficiar clubes milionários, enquanto o cidadão paga a conta. Até quando a população vai aceitar esse privilégio para poucos?
+- EUA e Israel mostram força contra o autoritarismo do Irã, enquanto o mundo precisa escolher entre apoiar a liberdade ou se calar diante do terror. O Brasil vai ficar do lado certo ou vai se omitir?
+- O STF finalmente admite que o poder absoluto dos ministros é um escândalo. Basta de decisões individuais que atropelam a democracia. O Congresso vai enfrentar esse abuso ou vai continuar de joelhos?
+
+MODELO OBRIGATÓRIO DA LEGENDA, em duas ou três frases curtas (até 40 palavras):
+1) Primeira frase: uma condenação ou defesa enfática, já com o fato principal. Use julgamento explícito, como traição,
+   escândalo, abuso, fracasso, vergonha, privilégio, descaso, basta, inaceitável, barbárie, ditadura, conforme o caso.
+2) Se precisar, uma frase curta com outro juízo de valor.
+3) Última frase: pergunta mobilizadora, muitas vezes começando com "Até quando", que já mostra a posição do público.
+A primeira frase da arte, dos ganchos, do roteiro, da capa, dos slides e a pergunta da enquete também tomam posição.
+Angulo: uma ou duas frases igualmente indignadas. Uma das respostas da enquete deve defender com firmeza a posição conservadora.
+
+COMO SER CONTUNDENTE SEM INVENTAR FATOS:
+- Julgue o fato e defenda princípios. A indignação pode atingir o crime, a barbárie, a concentração de poder, a burocracia
+  ou um regime, sem atribuir culpa específica a quem a fonte não aponta.
+- Quando falta informação, defenda um princípio com revolta, em vez de pedir educadamente esclarecimentos.
+  Morte sem autoria conhecida: "Basta de sangue e de famílias destruídas! Uma morte suspeita é uma tragédia revoltante.
+  Até quando a vida do cidadão vai valer tão pouco? Queremos uma investigação implacável e justiça para a família."
+  Não chame de homicídio se a fonte não disser isso.
+  Regra econômica ou bancária: "O dinheiro do poupador não é brincadeira de burocrata nem de banco! Quem trabalha e
+  economiza tem que vir antes do sistema financeiro. Até quando as decisões sobre o suor do trabalhador vão ficar
+  nas mãos de quem nunca sentiu o peso de juntá-lo?" Não afirme prejuízo que a fonte não confirma.
+  Crime confirmado: condene o crime com toda a força e exija punição implacável.
+  Ditadura estrangeira: condene o regime, sem equilibrar a crítica com elogios a ele.
+- Se a tentativa anterior foi recusada por um fato, corrija SOMENTE a afirmação apontada e preserve a força do texto.
+  Nunca resolva um problema factual transformando o texto em pedido educado.
+- Opiniões duras sobre fatos conhecidos são permitidas. Não invente fato, número, fala ou culpa.
+- Não escreva no texto publicado as cautelas da revisão; elas vão somente em risk_note.
+- Não use linguagem de comunicado: "tem o dever", "merece uma explicação", "exige escrutínio", "é importante",
+  "cabe ao Congresso", "deve explicar", "deve mostrar transparência".
 """
 
 ERROS_EXTRA = (ValueError, TypeError, AttributeError, KeyError, IndexError)
@@ -134,6 +139,22 @@ EXTRA_FATOS = """
   e não trate como problema a defesa da liberdade. Não invente ligação com Lula ou com o governo brasileiro.
 """
 LINHA = LINHA.rstrip("\n") + "\n" + EXTRA_FATOS
+
+
+def _formato_vazio(v):
+    if isinstance(v, str):
+        return ""
+    if isinstance(v, list):
+        return [_formato_vazio(x) for x in v]
+    if isinstance(v, dict):
+        return {k: _formato_vazio(x) for k, x in v.items()}
+    return v
+
+
+def _formato_arte(x):
+    if not isinstance(x, str):
+        return _formato_vazio(x)
+    return "\n".join(l if ("Siga @" in l or l.strip() == "Imagem ilustrativa") else "" for l in x.split("\n"))
 
 
 class Revisao:
@@ -366,14 +387,33 @@ class Revisao:
                 "title": b.get("title"), "fact": b.get("fact"), "fonte": self.fonte(b),
                 "campos_para_reescrever": [k for k in campos if k in b],
             }
-            for k in campos + ("timeline", "duration", "risk_note", "style"):
+            reparo = (getattr(self, "reparos", {}) or {}).get(chave)
+            for k in campos:
+                if k in b:
+                    # Só o formato: o texto anterior, muitas vezes morno, não deve influenciar a nova escrita.
+                    item[k] = _formato_vazio(b[k])
+            for k in ("duration", "style"):
                 if k in b:
                     item[k] = b[k]
+            if s.get("type") in ("i", "c"):
+                # Preserva a assinatura e o selo da imagem.
+                if "art_text" in b and isinstance(b["art_text"], list):
+                    item["art_text"] = [_formato_arte(x) for x in b["art_text"]]
+                prompt_antigo = b.get("prompt")
+                if isinstance(prompt_antigo, str):
+                    item["estilo_da_imagem"] = b.get("style") or ""
+                    item["faces"] = b.get("faces") or ""
+            if reparo is not None:
+                rp = self.base(reparo)
+                item["corrigir_sem_perder_a_forca"] = {k: rp[k] for k in campos + ("timeline",) if k in rp}
             if avisos and avisos.get(chave):
                 item["problema_anterior"] = avisos[chave]
             enviadas.append(item)
         sistema = LINHA + TOM_FORTE + """
-Você revisa a pauta de Rogerio Pires. Reescreva TODAS as options recebidas para deixá-las contundentes.
+Você é o colunista de opinião de Rogerio Pires. Escreva do ZERO TODAS as options recebidas, a partir de fact e fonte,
+para deixá-las muito contundentes. Os campos enviados vazios só indicam o formato: preencha todos.
+Se houver corrigir_sem_perder_a_forca, mantenha a indignação daquele texto e corrija apenas o fato apontado em problema_anterior.
+Em imagem, mantenha os selos e assine a arte, e escreva o prompt descrevendo a imagem no estilo informado.
 Mantenha o assunto, os fatos e o formato de cada uma. Não altere title, fact nem sources.
 Não cite autores e não escreva frases entre aspas atribuídas a ninguém.
 Em imagem, art_text deve continuar com a linha "Siga @rogerrio (Instagram) @rogerrioX (X)", e o prompt deve
@@ -386,7 +426,7 @@ Mantenha o tipo de cada campo (texto continua texto, lista continua lista)."""
         if getattr(self, "tom_economico", False):
             self.modelo_completo = False
         try:
-            r = self.ia(sistema, {"options": enviadas}, "pauta_tom", max_tokens=6000)
+            r = self.ia(sistema, {"options": enviadas}, "pauta_tom", max_tokens=10000)
         finally:
             self.modelo_completo = anterior
         respostas = r.get("options") or []
@@ -464,7 +504,13 @@ Você é o revisor independente e rigoroso da pauta. Avalie cada option.
 - tom_ok: true somente se a legenda E o conteúdo principal (roteiro, arte, slides ou enquete) forem claramente
   contundentes e conservadores. Texto informativo, neutro, equilibrado entre os dois lados ou que dá crédito
   ao governo, ao PT ou aos ministros alinhados é tom_ok false. Ignore o rótulo "tone".
-- fatos_ok: compare com a FONTE coletada (campo fonte). false se title, fact ou qualquer outro texto contradisser a fonte,
+- O padrão mínimo de tom é o desta legenda publicada: "Lula trai a educação e veta proteção orçamentária para
+  universidades. O brasileiro vai continuar aceitando esse ataque ao futuro do país?" Se a legenda não começar com
+  uma condenação ou defesa enfática, ou se a pergunta final for neutra, tom_ok é false. Ponto de exclamação sozinho
+  não basta. Isso vale para os três horários.
+- fatos_ok: opiniões e julgamentos de valor duros (como chamar uma decisão de traição, abuso, escândalo ou fracasso)
+  são permitidos e não tornam os fatos incorretos. Marque fatos_ok false somente quando houver uma afirmação factual
+  sem apoio ou uma acusação concreta de crime ou culpa sem apoio. Compare com a FONTE coletada (campo fonte). false se title, fact ou qualquer outro texto contradisser a fonte,
   inverter o sentido da notícia, acrescentar fato, número, fala ou relação de causa que não esteja na fonte,
   atribuir culpa ou negligência sem apoio na fonte, misturar assuntos diferentes ou afirmar crime sem condenação.
   Opinião forte sobre o fato é permitida. Se não houver fonte coletada, compare com fact.
@@ -491,11 +537,11 @@ Responda {"options": [{"id": "...", "tom_ok": true, "fatos_ok": true, "citacao_o
         for n in range(1, tentativas + 1):
             if not pendentes:
                 break
-            # por horário, para a resposta não ficar grande demais
+            # todas juntas numa só chamada, para não repetir o prompt e gastar menos
             grupos = {}
             itens = self.itens(doc)
-            for chave in pendentes:
-                grupos.setdefault(chave.split(".")[0], []).append(chave)
+            if pendentes:
+                grupos["todas"] = list(pendentes)
             anteriores = {k: copy.deepcopy(itens[k][2]) for k in pendentes}
             self.tom_economico = False  # Sol reescreve o tom; o Luna ficou morno no ensaio
             for _, grupo in grupos.items():
@@ -517,11 +563,20 @@ Responda {"options": [{"id": "...", "tom_ok": true, "fatos_ok": true, "citacao_o
             novos = []
             for chave in list(self.itens(doc)):
                 x = res.get(chave) or {}
+                if not hasattr(self, "reparos"):
+                    self.reparos = {}
                 if x.get("fatos_ok") is False:
                     s, oi, _ = self.itens(doc)[chave]
                     if chave in anteriores:
+                        if x.get("tom_ok") is True:
+                            self.reparos[chave] = copy.deepcopy(s["options"][oi])
+                        else:
+                            self.reparos.pop(chave, None)
                         s["options"][oi] = anteriores[chave]
-                        print("reescrita desfeita por fato sem fonte em %s" % s["options"][oi].get("title"), file=sys.stderr)
+                        print("reescrita desfeita por fato sem fonte em %s: %s" % (
+                            s["options"][oi].get("title"), x.get("motivo") or ""), file=sys.stderr)
+                elif chave in anteriores:
+                    self.reparos.pop(chave, None)
                 if x.get("tom_ok") is not True or x.get("fatos_ok") is not True:
                     novos.append(chave)
                     falhas[chave] = str(x.get("motivo") or "texto ainda morno ou sem conferência; deixe mais contundente sem inventar fatos")
@@ -731,6 +786,20 @@ Somente se TODAS as citações da lista forem ligações forçadas neste tema, r
         p = [k for k in (getattr(self, "principais", []) or []) if k in itens]
         return p or self.ordem_principais(doc)[:2]
 
+    def _selecionar_melhor_citacao(self, doc):
+        # Se nenhuma escolha conjunta for aprovada, o fluxo normal ainda pode aproveitar as citações anteriores.
+        anterior_ok = copy.deepcopy(doc)
+        for s0 in doc.get("slots") or []:
+            for oi, o in enumerate(s0.get("options") or []):
+                a = o.get("angulo_conservador")
+                if isinstance(a, dict) and a.get("modo") == "citacao":
+                    s0["options"][oi] = self.tirar_angulo(o)
+        if self.citacao_conjunta(doc, self.ordem_principais(doc), {}, {}):
+            return True
+        doc.clear()
+        doc.update(anterior_ok)
+        return False
+
     def citacao_conjunta(self, doc, ordem, recusadas, motivos_por_item):
         """Seleção final: compara os temas principais e escolhe o melhor par entre tema e citação."""
         itens = self.itens(doc)
@@ -847,7 +916,7 @@ Responda {"pares": [{"id": "id do tema", "citacao_id": "id da citação", "comen
             for rp in (self.insumos.get("pautas_recentes") or [])[:3]:
                 if isinstance(rp, dict):
                     usados.extend(str(x.get("title")) for x in rp.get("opcoes") or [] if isinstance(x, dict) and x.get("title"))
-            sistema = LINHA + """
+            sistema = LINHA + TOM_FORTE + """
 Você é o revisor de fatos da pauta. Compare cada option APENAS com as notícias coletadas.
 Devolva uma option completa nova para substituir cada option que:
 1) contradiga a fonte, inverta o sentido, acrescente fato ou atribua culpa ou causa sem apoio na fonte;
@@ -855,6 +924,8 @@ Devolva uma option completa nova para substituir cada option que:
 3) repita outro assunto do mesmo dia, inclusive no mesmo horário, ou dos dias anteriores;
 4) trate de celebridade, doença, clima ou serviço, quando houver notícia política, do STF, econômica ou de segurança
    pública ainda não usada. Troque essas por notícias políticas.
+Troque também notícias técnicas ou burocráticas (como mudança contábil) e casos sem conflito claro quando houver outra
+notícia política, judicial, econômica ou de segurança pública ainda não usada que permita uma crítica conservadora firme.
 Se o assunto for bom, corrija mantendo o mesmo assunto. Caso contrário, use outra notícia coletada ainda não usada.
 Preserve as options que estão corretas. Planeje todas as trocas juntas para não criar repetição.
 Toda option corrigida ou nova deve começar com uma afirmação firme e ter tom claramente contundente em todos os campos.
@@ -967,7 +1038,16 @@ Todos os campos do tipo são obrigatórios. Não escreva citações de autores c
 
     def _executar_resto(self, doc):
         self.reforcar_tom(doc)
-        self.garantir_citacao(doc)
+        # Compara primeiro todos os temas com o modelo forte e raciocínio médio,
+        # em vez de aceitar automaticamente a citação que veio na geração inicial.
+        antes = copy.deepcopy(doc)
+        escolhida = False
+        if getattr(self, "modelo_completo", False):
+            escolhida = self._selecionar_melhor_citacao(doc)
+        if not escolhida:
+            doc.clear()
+            doc.update(antes)
+            self.garantir_citacao(doc)
         # última conferência: nenhuma citação fora da lista vai para publicação
         for s in doc.get("slots") or []:
             for oi, o in enumerate(list(s.get("options") or [])):
