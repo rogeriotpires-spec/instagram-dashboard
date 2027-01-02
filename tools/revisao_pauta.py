@@ -109,8 +109,9 @@ class Revisao:
         # A conferência final usa o modelo completo, mais fiel às fontes, e depois restaura o ambiente.
         anteriores = {k: os.environ.get(k) for k in ("OPENAI_MODEL", "GITHUB_MODELS_MODEL")}
         if getattr(self, "modelo_completo", False):
-            os.environ["OPENAI_MODEL"] = "gpt-4.1"
-            os.environ["GITHUB_MODELS_MODEL"] = "openai/gpt-4.1"
+            forte = self.g.modelos_ia.MODELO_CONFERENCIA
+            os.environ["OPENAI_MODEL"] = forte
+            os.environ["GITHUB_MODELS_MODEL"] = "openai/" + forte
         try:
             return self._ia(sistema, dados, nome, max_tokens, temperature)
         finally:

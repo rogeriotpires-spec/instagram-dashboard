@@ -766,7 +766,7 @@ def _grupos_de(manchetes):
 
 
 def unir_por_ia(grupos, por_id, completar):
-    """gpt-4.1-mini junta grupos do mesmo fato antes da redação, para subir a cobertura."""
+    """O modelo econômico junta grupos do mesmo fato antes da redação, para subir a cobertura."""
     candidatos = list(grupos)
     if len(candidatos) < 2:
         return grupos

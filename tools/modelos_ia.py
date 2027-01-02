@@ -7,12 +7,15 @@ pautas sob demanda / itens avulsos.
 
 Provedor:
 - Se OPENAI_API_KEY estiver definida, as chamadas vão para
-  https://api.openai.com/v1 com o modelo OPENAI_MODEL (padrão gpt-4.1-mini) e,
-  se estourar taxa ou contexto, OPENAI_MODEL_MINI (padrão gpt-4.1-mini).
-  Para voltar ao modelo cheio, defina OPENAI_MODEL=gpt-4.1 no segredo do repositório.
+  https://api.openai.com/v1 com o modelo OPENAI_MODEL (padrão MODELO_GERACAO) e,
+  se estourar taxa ou contexto, OPENAI_MODEL_MINI (padrão MODELO_GERACAO).
+  A reserva OPENAI_MODEL_RESERVA (padrão MODELO_CONFERENCIA) entra quando o principal falha.
 - Senão, usa o GitHub Models em https://models.github.ai/inference
-  (OpenAI-compatível), com GITHUB_TOKEN e o modelo openai/gpt-4.1
-  (reserva openai/gpt-4.1-mini). Permissão da action: models: read.
+  (OpenAI-compatível), com GITHUB_TOKEN. Permissão da action: models: read.
+
+Os nomes dos modelos ficam só aqui (MODELO_GERACAO e MODELO_CONFERENCIA).
+GPT-4.1 e GPT-4.1 mini desligam em 14/01/2027; a OpenAI indica gpt-6-luna
+como substituto dos dois (deprecations, aviso de 14/10/2026).
 
 A chave e o token não são impressos. Corpo de erro é cortado e mascarado.
 """
@@ -37,6 +40,14 @@ class ModelError(Exception):
 
 _estado = {"modelos": [], "ultima": 0.0, "uso": []}
 
+# Único lugar com os nomes dos modelos.
+# Geração (pauta, notícias e demais chamadas): substituto econômico indicado pela OpenAI.
+MODELO_GERACAO = "gpt-6-luna"
+# Conferência final de fatos e citações da pauta: modelo forte.
+# O substituto oficial do GPT-4.1 também é o gpt-6-luna, o econômico; para manter a
+# conferência mais forte que a geração, usa-se o gpt-6.2-sol.
+MODELO_CONFERENCIA = "gpt-6.2-sol"
+
 
 def _redigir(texto):
     s = str(texto or "")
@@ -58,10 +69,10 @@ def configuracao():
             "provedor": "openai",
             "base": base,
             "chave": openai,
-            "modelo": os.environ.get("OPENAI_MODEL") or "gpt-4.1-mini",
-            "mini": os.environ.get("OPENAI_MODEL_MINI") or "gpt-4.1-mini",
+            "modelo": os.environ.get("OPENAI_MODEL") or MODELO_GERACAO,
+            "mini": os.environ.get("OPENAI_MODEL_MINI") or MODELO_GERACAO,
             # reserva de verdade: outro modelo, para quando o principal falha (antes os dois eram o mesmo)
-            "reserva": os.environ.get("OPENAI_MODEL_RESERVA") or "gpt-4.1",
+            "reserva": os.environ.get("OPENAI_MODEL_RESERVA") or MODELO_CONFERENCIA,
         }
     token = (os.environ.get("GITHUB_TOKEN") or os.environ.get("GH_TOKEN") or os.environ.get("GITHUB_MODELS_TOKEN") or "").strip()
     if not token:
@@ -71,9 +82,9 @@ def configuracao():
         "provedor": "github",
         "base": base,
         "chave": token,
-        "modelo": os.environ.get("GITHUB_MODELS_MODEL") or "openai/gpt-4.1-mini",
-        "mini": os.environ.get("GITHUB_MODELS_MODEL_MINI") or "openai/gpt-4.1-mini",
-        "reserva": os.environ.get("GITHUB_MODELS_MODEL_RESERVA") or "openai/gpt-4.1",
+        "modelo": os.environ.get("GITHUB_MODELS_MODEL") or "openai/" + MODELO_GERACAO,
+        "mini": os.environ.get("GITHUB_MODELS_MODEL_MINI") or "openai/" + MODELO_GERACAO,
+        "reserva": os.environ.get("GITHUB_MODELS_MODEL_RESERVA") or "openai/" + MODELO_CONFERENCIA,
     }
 
 
@@ -141,9 +152,12 @@ def _anotar_uso(corpo, modelo):
         uso = dados.get("usage") or {}
         prompt = int(uso.get("prompt_tokens") or 0)
         saida = int(uso.get("completion_tokens") or 0)
+        det = uso.get("completion_tokens_details") or {}
+        raciocinio = int(det.get("reasoning_tokens") or 0) if isinstance(det, dict) else 0
     except (ValueError, TypeError, AttributeError):
         return
-    _estado["uso"].append({"modelo": modelo, "prompt": prompt, "saida": saida})
+    _estado["uso"].append({"modelo": modelo, "prompt": prompt, "saida": saida, "raciocinio": raciocinio})
+    print(f"uso IA: {modelo} entrada={prompt} saída={saida} raciocínio={raciocinio}", file=sys.stderr)
 
 
 def custo_usd():
@@ -151,6 +165,10 @@ def custo_usd():
     tabela = {
         "gpt-4.1": (2.0, 8.0),
         "gpt-4.1-mini": (0.40, 1.60),
+        "gpt-6-luna": (0.10, 0.50),
+        "gpt-6.1-terra": (1.00, 5.00),
+        "gpt-6.2-sol": (2.00, 10.00),
+        "gpt-6.3-astra": (8.00, 40.00),
     }
     total = 0.0
     por = {}
@@ -243,10 +261,35 @@ def _classificar_http(status, corpo, headers):
     return ModelError(f"HTTP {status} {texto[:200]}", status=status), ""
 
 
+def parametros_do_modelo(modelo, max_tokens, temperature):
+    """Parâmetros aceitos por cada família, no Chat Completions.
+
+    GPT-6: max_tokens é recusado; usa max_completion_tokens, que também conta o raciocínio.
+    Luna (e Terra) aceitam reasoning_effort=none, e só assim aceitam temperature própria;
+    o guia de migração da OpenAI manda começar por none. Sol e Astra recusam none e
+    só aceitam a temperature padrão, então a temperature é omitida e o esforço fica em low.
+    Modelos antigos seguem com max_tokens e temperature.
+    """
+    nome = (modelo or "").split("/")[-1]
+    if not nome.startswith("gpt-6"):
+        return {"max_tokens": max_tokens, "temperature": temperature}
+    if nome.startswith("gpt-6.2") or nome.startswith("gpt-6.3") or nome.startswith("gpt-6-astra"):
+        esforco = (os.environ.get("OPENAI_REASONING_FORTE") or "low").strip()
+        if esforco == "none":
+            esforco = "low"
+        # o raciocínio consome o mesmo limite da resposta; dá folga para não cortar o JSON
+        return {"max_completion_tokens": int(max_tokens) + 4000, "reasoning_effort": esforco}
+    esforco = (os.environ.get("OPENAI_REASONING_GERACAO") or "none").strip()
+    p = {"max_completion_tokens": int(max_tokens) + (0 if esforco == "none" else 4000), "reasoning_effort": esforco}
+    if esforco == "none":
+        p["temperature"] = temperature
+    return p
+
+
 def completar(mensagens, *, schema=None, schema_nome="resposta", max_tokens=4000, temperature=0.2, timeout=120, barato=False):
     """Devolve o objeto JSON da resposta. Levanta ModelError se os dois modelos falharem.
 
-    barato=True começa pelo modelo menor (gpt-4.1-mini). A redação da matéria fica no modelo cheio.
+    barato=True começa pelo modelo menor. Hoje geração e modelo menor são o mesmo (MODELO_GERACAO).
     """
     cfg = configuracao()
     url = cfg["base"] + "/chat/completions"
@@ -258,9 +301,8 @@ def completar(mensagens, *, schema=None, schema_nome="resposta", max_tokens=4000
             payload = {
                 "model": modelo,
                 "messages": mensagens,
-                "temperature": temperature,
-                "max_tokens": max_tokens,
             }
+            payload.update(parametros_do_modelo(modelo, max_tokens, temperature))
             if usar_schema and schema:
                 payload["response_format"] = {
                     "type": "json_schema",
@@ -330,17 +372,23 @@ def _self_test():
         assert "não devolveu" in str(e)
     mascarado = _redigir("Bearer ghs_abcdefghijklmnop e sk-proj-abcdefghij")
     assert "ghs_abcdefghijklmnop" not in mascarado and "sk-proj" not in mascarado
-    cfg = {"modelo": "gpt-4.1-mini", "mini": "gpt-4.1-mini", "reserva": "gpt-4.1"}
-    assert ordem_modelos(cfg) == ["gpt-4.1-mini", "gpt-4.1"]
-    assert ordem_modelos(cfg, barato=True) == ["gpt-4.1-mini", "gpt-4.1"]
-    assert ordem_modelos({"modelo": "gpt-4.1", "mini": "gpt-4.1-mini", "reserva": "gpt-4.1"}) == ["gpt-4.1", "gpt-4.1-mini"]
+    cfg = {"modelo": MODELO_GERACAO, "mini": MODELO_GERACAO, "reserva": MODELO_CONFERENCIA}
+    assert ordem_modelos(cfg) == [MODELO_GERACAO, MODELO_CONFERENCIA]
+    assert ordem_modelos(cfg, barato=True) == [MODELO_GERACAO, MODELO_CONFERENCIA]
+    luna = parametros_do_modelo("gpt-6-luna", 5000, 0.3)
+    assert luna == {"max_completion_tokens": 5000, "reasoning_effort": "none", "temperature": 0.3}, luna
+    sol = parametros_do_modelo("gpt-6.2-sol", 3000, 0.0)
+    assert sol["max_completion_tokens"] == 7000 and sol["reasoning_effort"] == "low" and "temperature" not in sol, sol
+    assert "max_tokens" not in sol
+    antigo = parametros_do_modelo("gpt-4.1-mini", 100, 0.2)
+    assert antigo == {"max_tokens": 100, "temperature": 0.2}
     import tempfile
     with tempfile.TemporaryDirectory() as td:
-        _estado["uso"] = [{"modelo": "gpt-4.1-mini", "prompt": 1000, "saida": 500}]
+        _estado["uso"] = [{"modelo": MODELO_GERACAO, "prompt": 1000, "saida": 500}]
         os.environ["GITHUB_STEP_SUMMARY"] = os.path.join(td, "sum.md")
         os.environ["IA_CUSTO_ARQUIVO"] = os.path.join(td, "custo.jsonl")
         _registrar_custo()
-        assert "gpt-4.1-mini" in open(os.environ["GITHUB_STEP_SUMMARY"]).read()
+        assert MODELO_GERACAO in open(os.environ["GITHUB_STEP_SUMMARY"]).read()
         assert json.loads(open(os.environ["IA_CUSTO_ARQUIVO"]).read())["usd"] > 0
         del os.environ["GITHUB_STEP_SUMMARY"], os.environ["IA_CUSTO_ARQUIVO"]
         _estado["uso"] = []

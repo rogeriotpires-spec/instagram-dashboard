@@ -282,7 +282,7 @@ def self_test():
         with mock.patch.object(g.modelos_ia, "completar", lambda *a, **k: vistos.append(os.environ.get("OPENAI_MODEL")) or {}):
             rev.modelo_completo = True
             rev.ia("sistema", {}, "teste")
-        assert vistos == ["gpt-4.1"] and os.environ.get("OPENAI_MODEL") == antes
+        assert vistos == [g.modelos_ia.MODELO_CONFERENCIA] and os.environ.get("OPENAI_MODEL") == antes
 
     # o prompt exige tom contundente e citação
     sistema = g._prompt_sistema(48000)

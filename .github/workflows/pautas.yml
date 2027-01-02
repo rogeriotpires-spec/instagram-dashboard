@@ -12,6 +12,12 @@ on:
         description: "Opcional. Data da pauta a gerar (AAAA-MM-DD), para refazer um dia específico. Vazio = regra normal (amanhã, ou hoje antes das 6h)."
         required: false
         default: ""
+      ensaio:
+        description: "sim = gera a pauta e guarda como artefato, sem publicar (não faz commit)"
+        required: false
+        default: "nao"
+        type: choice
+        options: ["nao", "sim"]
 
 permissions:
   contents: write
@@ -67,8 +73,17 @@ jobs:
           else
             python3 tools/gerar_pauta.py
           fi
+      - name: Guardar pauta do ensaio
+        if: steps.chk.outputs.skip != '1' && github.event.inputs.ensaio == 'sim'
+        uses: actions/upload-artifact@v5
+        with:
+          name: pauta-ensaio-${{ github.run_id }}
+          path: |
+            pautas/*.json
+          if-no-files-found: warn
+          retention-days: 7
       - name: Publicar pauta
-        if: steps.chk.outputs.skip != '1'
+        if: steps.chk.outputs.skip != '1' && github.event.inputs.ensaio != 'sim'
         run: |
           ARQ="${{ steps.ia.outputs.arquivo }}"
           test -n "$ARQ" && test -f "$ARQ"
